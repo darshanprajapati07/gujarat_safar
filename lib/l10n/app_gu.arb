@@ -280,5 +280,13 @@
   "authErrorEmailInUse": "આ ઈમેઇલથી ખાતું પહેલેથી જ નોંધાયેલું છે",
   "authErrorWeakPassword": "આ પાસવર્ડ ખૂબ નબળો છે",
   "authErrorInvalidEmail": "ઈમેઇલનું ફોર્મેટ સાચું નથી",
-  "authErrorDefault": "પ્રમાણીકરણ નિષ્ફળ ગયું. માહિતી ચકાસી ફરી પ્રયાસ કરો."
+  "authErrorDefault": "પ્રમાણીકરણ નિષ્ફળ ગયું. માહિતી ચકાસી ફરી પ્રયાસ કરો.",
+  "visitedMark": "મેં અહીં મુલાકાત લીધી છે",
+  "visitedOn": "મુલાકાત લીધી · {date}",
+  "visitedRemoveHint": "મુલાકાત લીધેલાં સ્થળોમાંથી કાઢવા ટૅપ કરો",
+  "visitedRemoved": "મુલાકાત લીધેલાં સ્થળોમાંથી કાઢ્યું",
+  "journeyVisitedTitle": "મેં મુલાકાત લીધેલાં સ્થળો",
+  "journeyVisitedEmpty": "કોઈ સ્થળ ખોલો અને “મેં અહીં મુલાકાત લીધી છે” ટૅપ કરો — તે તમારી પ્રવાસ ડાયરીમાં ઉમેરાશે.",
+  "journeyVisitedCount": "{count, plural, =0{હજી કોઈ સ્થળની મુલાકાત નથી} other{{count} સ્થળોની મુલાકાત}}",
+  "homeRecentTitle": "તાજેતરમાં શોધ્યું"
 }

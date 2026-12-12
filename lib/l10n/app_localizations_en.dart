@@ -766,4 +766,40 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get authErrorDefault =>
       'Authentication failed. Please check your credentials and network.';
+
+  @override
+  String get visitedMark => 'I\'ve been here';
+
+  @override
+  String visitedOn(Object date) {
+    return 'Visited · $date';
+  }
+
+  @override
+  String get visitedRemoveHint => 'Tap to remove from places visited';
+
+  @override
+  String get visitedRemoved => 'Removed from places visited';
+
+  @override
+  String get journeyVisitedTitle => 'Places I\'ve visited';
+
+  @override
+  String get journeyVisitedEmpty =>
+      'Open a place and tap “I\'ve been here” to add it to your travel diary.';
+
+  @override
+  String journeyVisitedCount(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count places visited',
+      one: '1 place visited',
+      zero: 'No places visited yet',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeRecentTitle => 'Recently discovered';
 }

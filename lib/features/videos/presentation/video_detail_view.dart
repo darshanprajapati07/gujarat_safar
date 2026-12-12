@@ -16,6 +16,7 @@ import '../../../models/localized_text.dart';
 import '../../../models/video_item.dart';
 import '../../saved/application/saved_video_controller.dart';
 import '../../../core/widgets/gs_save_icon.dart';
+import '../../../core/utils/share_content.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 //
@@ -53,6 +54,21 @@ class VideoDetailView extends ConsumerWidget {
       backgroundColor: Colors.transparent,
       appBar: AppBar(
         actions: <Widget>[
+          Builder(
+            builder: (BuildContext anchor) => IconButton(
+              tooltip: l10n.share,
+              icon: const Icon(Icons.share_outlined),
+              onPressed: () => shareContent(
+                anchor,
+                text: buildShareText(
+                  context,
+                  title: item.title,
+                  excerpt: item.description,
+                ),
+                subject: item.title.resolve(Localizations.localeOf(context)),
+              ),
+            ),
+          ),
           IconButton(
             tooltip: saved ? l10n.cultureUnsave : l10n.cultureSave,
             icon: GSSaveIcon(saved: saved),

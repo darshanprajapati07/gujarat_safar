@@ -20,6 +20,8 @@ import '../../../core/widgets/gs_text_section.dart';
 import '../../../core/widgets/video/gs_video_section.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
 import '../../../core/utils/share_content.dart';
+import '../../../models/culture_category.dart';
+import '../../journey/presentation/visited_button.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [CultureItem]. It does no loading or publishing
@@ -247,6 +249,17 @@ class _Body extends StatelessWidget {
                   ),
                 ),
               ],
+            ),
+          ],
+          if (item.category == CultureCategory.places) ...<Widget>[
+            const SizedBox(height: AppSpacing.md),
+            Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: VisitedButton(
+                placeId: item.id,
+                title: item.title,
+                location: item.location,
+              ),
             ),
           ],
           if (item.tags.isNotEmpty) ...<Widget>[

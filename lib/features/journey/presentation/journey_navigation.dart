@@ -2,6 +2,7 @@ import 'package:flutter/widgets.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/router/app_routes.dart';
+import '../../../l10n/app_localizations.dart';
 import '../../../models/journey_entry.dart';
 import '../../../models/region.dart';
 
@@ -33,3 +34,13 @@ void openJourneyEntry(BuildContext context, JourneyEntry entry) {
     context.push(route);
   }
 }
+
+/// Short label for the kind of page an entry points to.
+String journeyKindLabel(AppLocalizations l10n, JourneyKind kind) =>
+    switch (kind) {
+      JourneyKind.region => l10n.regionOverline,
+      JourneyKind.culture => l10n.journeyKindCulture,
+      JourneyKind.artisan => l10n.artisanOverline,
+      JourneyKind.story => l10n.storyOverline,
+      JourneyKind.video => l10n.videoOverline,
+    };

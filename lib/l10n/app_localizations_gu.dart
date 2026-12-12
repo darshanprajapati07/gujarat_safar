@@ -757,4 +757,39 @@ class AppLocalizationsGu extends AppLocalizations {
   @override
   String get authErrorDefault =>
       'પ્રમાણીકરણ નિષ્ફળ ગયું. માહિતી ચકાસી ફરી પ્રયાસ કરો.';
+
+  @override
+  String get visitedMark => 'મેં અહીં મુલાકાત લીધી છે';
+
+  @override
+  String visitedOn(Object date) {
+    return 'મુલાકાત લીધી · $date';
+  }
+
+  @override
+  String get visitedRemoveHint => 'મુલાકાત લીધેલાં સ્થળોમાંથી કાઢવા ટૅપ કરો';
+
+  @override
+  String get visitedRemoved => 'મુલાકાત લીધેલાં સ્થળોમાંથી કાઢ્યું';
+
+  @override
+  String get journeyVisitedTitle => 'મેં મુલાકાત લીધેલાં સ્થળો';
+
+  @override
+  String get journeyVisitedEmpty =>
+      'કોઈ સ્થળ ખોલો અને “મેં અહીં મુલાકાત લીધી છે” ટૅપ કરો — તે તમારી પ્રવાસ ડાયરીમાં ઉમેરાશે.';
+
+  @override
+  String journeyVisitedCount(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count સ્થળોની મુલાકાત',
+      zero: 'હજી કોઈ સ્થળની મુલાકાત નથી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get homeRecentTitle => 'તાજેતરમાં શોધ્યું';
 }

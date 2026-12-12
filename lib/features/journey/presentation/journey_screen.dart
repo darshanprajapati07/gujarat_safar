@@ -12,12 +12,15 @@ import '../../../core/widgets/gs_section_header.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/journey_entry.dart';
 import '../../../models/region.dart';
+import '../../../models/visited_place.dart';
 import '../../explore/presentation/region_presentation.dart';
 import '../application/journey_controller.dart';
+import '../application/visited_places_controller.dart';
 import '../journey_constants.dart';
 import 'journey_navigation.dart';
 import 'journey_thread.dart';
 import 'journey_actions.dart';
+import 'visited_button.dart';
 
 class JourneyScreen extends ConsumerWidget {
   const JourneyScreen({super.key});
@@ -28,6 +31,7 @@ class JourneyScreen extends ConsumerWidget {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final List<JourneyEntry> entries = ref.watch(journeyProvider);
     final Set<Region> explored = ref.watch(exploredRegionsProvider);
+    final List<VisitedPlace> visited = ref.watch(visitedPlacesProvider);
 
     List<JourneyEntry> only(Set<JourneyKind> kinds) => entries
         .where((JourneyEntry e) => kinds.contains(e.kind))
@@ -59,12 +63,19 @@ class JourneyScreen extends ConsumerWidget {
             l10n.journeyProgress(explored.length, Region.values.length),
             style: AppTextStyles.title.copyWith(color: AppColors.maroon),
           ),
+          const SizedBox(height: AppSpacing.xxs),
+          Text(
+            l10n.journeyVisitedCount(visited.length),
+            style: AppTextStyles.body.copyWith(color: AppColors.green),
+          ),
           if (entries.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.xl),
             GSSectionHeader(title: l10n.journeyContinueTitle),
             const SizedBox(height: AppSpacing.sm),
             _EntryTile(entry: entries.first, color: AppColors.lightGold),
           ],
+          const SizedBox(height: AppSpacing.xxl),
+          _VisitedSection(places: visited),
           const SizedBox(height: AppSpacing.xxl),
           GSSectionHeader(title: l10n.journeyRegionsTitle),
           const SizedBox(height: AppSpacing.sm),
@@ -121,13 +132,8 @@ class JourneyScreen extends ConsumerWidget {
   }
 }
 
-String _kindLabel(AppLocalizations l10n, JourneyKind kind) => switch (kind) {
-  JourneyKind.region => l10n.regionOverline,
-  JourneyKind.culture => l10n.journeyKindCulture,
-  JourneyKind.artisan => l10n.artisanOverline,
-  JourneyKind.story => l10n.storyOverline,
-  JourneyKind.video => l10n.videoOverline,
-};
+String _kindLabel(AppLocalizations l10n, JourneyKind kind) =>
+    journeyKindLabel(l10n, kind);
 
 String _titleOf(BuildContext context, JourneyEntry entry) {
   final AppLocalizations l10n = AppLocalizations.of(context);
@@ -215,6 +221,148 @@ class _EntryTile extends StatelessWidget {
               ],
             ),
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The travel diary: places the user marked "I've been here", newest first,
+/// drawn as stops on a thread.
+class _VisitedSection extends StatelessWidget {
+  const _VisitedSection({required this.places});
+
+  final List<VisitedPlace> places;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final Locale locale = Localizations.localeOf(context);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        GSSectionHeader(title: l10n.journeyVisitedTitle),
+        const SizedBox(height: AppSpacing.sm),
+        if (places.isEmpty)
+          Text(
+            l10n.journeyVisitedEmpty,
+            style: AppTextStyles.body.copyWith(color: AppColors.mutedBrown),
+          )
+        else
+          DecoratedBox(
+            decoration: AppDecorations.card(),
+            child: Material(
+              type: MaterialType.transparency,
+              child: Column(
+                children: <Widget>[
+                  for (int i = 0; i < places.length; i++)
+                    _VisitedStop(
+                      place: places[i],
+                      first: i == 0,
+                      last: i == places.length - 1,
+                      locale: locale,
+                    ),
+                ],
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+class _VisitedStop extends StatelessWidget {
+  const _VisitedStop({
+    required this.place,
+    required this.first,
+    required this.last,
+    required this.locale,
+  });
+
+  final VisitedPlace place;
+  final bool first;
+  final bool last;
+  final Locale locale;
+
+  static const double _railWidth = 24;
+  static const double _dot = 12;
+
+  @override
+  Widget build(BuildContext context) {
+    final String? location = place.location?.resolve(locale);
+    return InkWell(
+      onTap: () => context.push(AppRoutes.cultureItem(place.id)),
+      child: IntrinsicHeight(
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            const SizedBox(width: AppSpacing.md),
+            SizedBox(
+              width: _railWidth,
+              child: Stack(
+                alignment: Alignment.center,
+                children: <Widget>[
+                  Column(
+                    children: <Widget>[
+                      Expanded(
+                        child: Container(
+                          width: 2,
+                          color: first ? Colors.transparent : AppColors.border,
+                        ),
+                      ),
+                      Expanded(
+                        child: Container(
+                          width: 2,
+                          color: last ? Colors.transparent : AppColors.border,
+                        ),
+                      ),
+                    ],
+                  ),
+                  Container(
+                    width: _dot,
+                    height: _dot,
+                    decoration: const BoxDecoration(
+                      color: AppColors.green,
+                      shape: BoxShape.circle,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(width: AppSpacing.sm),
+            Expanded(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: AppSpacing.sm),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: <Widget>[
+                    Text(
+                      place.title.resolve(locale),
+                      style: AppTextStyles.body
+                          .copyWith(fontWeight: FontWeight.w600),
+                    ),
+                    const SizedBox(height: AppSpacing.xxs),
+                    Text(
+                      <String>[
+                        if (location != null && location.isNotEmpty) location,
+                        formatVisitDate(context, place.visitedOn),
+                      ].join(' · '),
+                      style: AppTextStyles.caption
+                          .copyWith(color: AppColors.mutedBrown),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: AppSpacing.sm),
+              child: Icon(
+                Icons.chevron_right_rounded,
+                color: AppColors.mutedBrown,
+              ),
+            ),
+          ],
         ),
       ),
     );

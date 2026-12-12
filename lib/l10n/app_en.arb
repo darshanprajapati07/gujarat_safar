@@ -245,5 +245,13 @@
   "authErrorEmailInUse": "An account already exists with this email",
   "authErrorWeakPassword": "The password provided is too weak",
   "authErrorInvalidEmail": "Invalid email format",
-  "authErrorDefault": "Authentication failed. Please check your credentials and network."
+  "authErrorDefault": "Authentication failed. Please check your credentials and network.",
+  "visitedMark": "I've been here",
+  "visitedOn": "Visited · {date}",
+  "visitedRemoveHint": "Tap to remove from places visited",
+  "visitedRemoved": "Removed from places visited",
+  "journeyVisitedTitle": "Places I've visited",
+  "journeyVisitedEmpty": "Open a place and tap “I've been here” to add it to your travel diary.",
+  "journeyVisitedCount": "{count, plural, =0{No places visited yet} =1{1 place visited} other{{count} places visited}}",
+  "homeRecentTitle": "Recently discovered"
 }

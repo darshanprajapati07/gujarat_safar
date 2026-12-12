@@ -1,3 +1,4 @@
+import 'culture_category.dart';
 import 'featured_item.dart';
 import 'localized_text.dart';
 import 'verification_status.dart';
@@ -13,6 +14,7 @@ class CultureItem {
     required this.id,
     required this.title,
     this.status = VerificationStatus.unverified,
+    this.category,
     this.imageUrl,
     this.imageDescription,
     this.location,
@@ -32,6 +34,9 @@ class CultureItem {
   final String id;
   final LocalizedText title;
   final VerificationStatus status;
+
+  /// Explore category; `null` when missing or unknown.
+  final CultureCategory? category;
 
   /// Hero image. Large, but still an optimised rendition, not the original.
   final String? imageUrl;

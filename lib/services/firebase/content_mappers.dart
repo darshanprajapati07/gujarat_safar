@@ -11,6 +11,7 @@ import '../../models/region_info.dart';
 import '../../models/story_item.dart';
 import '../../models/video_item.dart';
 import 'doc_parsing.dart';
+import '../../models/culture_category.dart';
 
 typedef Doc = Map<String, Object?>;
 
@@ -90,6 +91,7 @@ abstract final class ContentMappers {
       id: id,
       title: title,
       status: DocParsing.status(d['status']),
+      category: CultureCategory.values.asNameMap()[d['category']],
       imageUrl: DocParsing.httpsUrl(d['imageUrl']),
       imageDescription: DocParsing.text(d['imageDescription']),
       location: DocParsing.text(d['location']),

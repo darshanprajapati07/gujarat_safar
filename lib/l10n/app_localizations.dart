@@ -1477,6 +1477,54 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'પ્રમાણીકરણ નિષ્ફળ ગયું. માહિતી ચકાસી ફરી પ્રયાસ કરો.'**
   String get authErrorDefault;
+
+  /// No description provided for @visitedMark.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેં અહીં મુલાકાત લીધી છે'**
+  String get visitedMark;
+
+  /// No description provided for @visitedOn.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાત લીધી · {date}'**
+  String visitedOn(Object date);
+
+  /// No description provided for @visitedRemoveHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાત લીધેલાં સ્થળોમાંથી કાઢવા ટૅપ કરો'**
+  String get visitedRemoveHint;
+
+  /// No description provided for @visitedRemoved.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાત લીધેલાં સ્થળોમાંથી કાઢ્યું'**
+  String get visitedRemoved;
+
+  /// No description provided for @journeyVisitedTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેં મુલાકાત લીધેલાં સ્થળો'**
+  String get journeyVisitedTitle;
+
+  /// No description provided for @journeyVisitedEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ સ્થળ ખોલો અને “મેં અહીં મુલાકાત લીધી છે” ટૅપ કરો — તે તમારી પ્રવાસ ડાયરીમાં ઉમેરાશે.'**
+  String get journeyVisitedEmpty;
+
+  /// No description provided for @journeyVisitedCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{હજી કોઈ સ્થળની મુલાકાત નથી} other{{count} સ્થળોની મુલાકાત}}'**
+  String journeyVisitedCount(num count);
+
+  /// No description provided for @homeRecentTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાજેતરમાં શોધ્યું'**
+  String get homeRecentTitle;
 }
 
 class _AppLocalizationsDelegate

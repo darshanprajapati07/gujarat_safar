@@ -23,6 +23,8 @@ import '../../profile/application/profile_name_controller.dart';
 import '../application/home_providers.dart';
 import '../domain/home_content.dart';
 import 'widgets/category_tile.dart';
+import '../../journey/presentation/journey_navigation.dart';
+import '../../../models/journey_entry.dart';
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
@@ -253,6 +255,7 @@ class _HomeSections extends StatelessWidget {
             ),
           ),
         const _Spaced(child: _JourneyCard()),
+        const _RecentSection(),
       ],
     );
   }
@@ -354,6 +357,86 @@ class _JourneyCard extends ConsumerWidget {
           OutlinedButton(
             onPressed: () => context.go(AppRoutes.journey),
             child: Text(l10n.homeJourneyOpen),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// The last few culture, artisan, story and video pages the user opened
+/// (spec section 17, "Recently discovered"). Hidden until there is one.
+class _RecentSection extends ConsumerWidget {
+  const _RecentSection();
+
+  static const int _maxShown = 6;
+  static const double _cardWidth = 168;
+  static const double _cardHeight = 92;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final Locale locale = Localizations.localeOf(context);
+    final List<JourneyEntry> recent = ref
+        .watch(journeyProvider)
+        .where((JourneyEntry e) => e.kind != JourneyKind.region)
+        .take(_maxShown)
+        .toList();
+    if (recent.isEmpty) return const SizedBox.shrink();
+    return _Spaced(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          GSSectionHeader(title: l10n.homeRecentTitle),
+          const SizedBox(height: AppSpacing.sm),
+          SizedBox(
+            height: _cardHeight,
+            child: ListView.separated(
+              scrollDirection: Axis.horizontal,
+              itemCount: recent.length,
+              separatorBuilder: (_, __) =>
+                  const SizedBox(width: AppSpacing.sm),
+              itemBuilder: (BuildContext context, int i) {
+                final JourneyEntry e = recent[i];
+                final String kind = journeyKindLabel(l10n, e.kind);
+                return SizedBox(
+                  width: _cardWidth,
+                  child: DecoratedBox(
+                    decoration: AppDecorations.card(),
+                    child: Material(
+                      type: MaterialType.transparency,
+                      child: InkWell(
+                        borderRadius: AppRadius.cardBorder,
+                        onTap: () => openJourneyEntry(context, e),
+                        child: Padding(
+                          padding: const EdgeInsets.all(AppSpacing.sm),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: <Widget>[
+                              Text(
+                                kind.toUpperCase(),
+                                style: AppTextStyles.overline
+                                    .copyWith(color: AppColors.maroon),
+                              ),
+                              const SizedBox(height: AppSpacing.xxs),
+                              Expanded(
+                                child: Text(
+                                  e.title?.resolve(locale) ?? kind,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: AppTextStyles.body
+                                      .copyWith(fontWeight: FontWeight.w600),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                );
+              },
+            ),
           ),
         ],
       ),
