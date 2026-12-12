@@ -61,7 +61,10 @@ class _ReferenceRow extends StatelessWidget {
         child: Text(reference, style: muted),
       );
     }
-    final String path = Uri.decodeFull(link.path).replaceAll('/', ' › ').trim();
+    final String path = Uri.decodeFull(link.path)
+        .split('/')
+        .where((String part) => part.isNotEmpty)
+        .join(' › ');
     return Semantics(
       link: true,
       label: referenceSiteName(link),
@@ -97,9 +100,9 @@ class _ReferenceRow extends StatelessWidget {
                         fontWeight: FontWeight.w600,
                       ),
                     ),
-                    if (path.isNotEmpty && path != '›')
+                    if (path.isNotEmpty)
                       Text(
-                        path.startsWith('›') ? path.substring(1).trim() : path,
+                        path,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: muted,

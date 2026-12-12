@@ -114,6 +114,7 @@ void main() {
       ),
     );
     expect(find.text('example.invalid'), findsOneWidget);
+    expect(find.text('tourist-place › rann'), findsOneWidget);
     expect(find.byIcon(Icons.open_in_new_rounded), findsOneWidget);
     expect(find.text('TEST BOOK, page 12'), findsOneWidget);
   });
