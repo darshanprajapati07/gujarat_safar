@@ -3,7 +3,11 @@ import 'dart:convert';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/storage/shared_preferences_provider.dart';
+import '../../../models/featured_item.dart';
 import '../../../models/localized_text.dart';
+import '../../../models/region.dart';
+import '../../../models/region_info.dart';
+import '../../regions/application/region_providers.dart';
 import '../../../models/visited_place.dart';
 
 /// Places the user marked "I've been here", most recent first.
@@ -19,6 +23,24 @@ final isPlaceVisitedProvider = Provider.family<bool, String>(
       .watch(visitedPlacesProvider)
       .any((VisitedPlace p) => p.id == id),
 );
+
+/// Visited places per region, matched against each region's place list.
+/// Reads the regions only once something has been visited.
+final visitedByRegionProvider = Provider.autoDispose<Map<Region, int>>((ref) {
+  final Set<String> ids = <String>{
+    for (final VisitedPlace p in ref.watch(visitedPlacesProvider)) p.id,
+  };
+  if (ids.isEmpty) return const <Region, int>{};
+  final Map<Region, int> out = <Region, int>{};
+  for (final Region region in Region.values) {
+    final RegionInfo? info = ref.watch(regionInfoProvider(region)).value;
+    if (info == null) continue;
+    final int n =
+        info.places.where((FeaturedItem p) => ids.contains(p.id)).length;
+    if (n > 0) out[region] = n;
+  }
+  return out;
+});
 
 class VisitedPlacesController extends Notifier<List<VisitedPlace>> {
   static const String storageKey = 'visited_places_v1';

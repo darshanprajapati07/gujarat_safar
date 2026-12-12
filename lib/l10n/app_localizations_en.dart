@@ -427,11 +427,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get journeyRegionsTitle => 'Thread through the regions';
+  String get journeyRegionsTitle => 'My journey map';
 
   @override
   String get journeyThreadNote =>
-      'This thread is decorative, not a map of Gujarat.';
+      'An illustration of Gujarat\'s regions, not a map to scale. Tap a region to explore it.';
 
   @override
   String get journeyRegionExplored => 'Explored';
@@ -983,4 +983,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeEventsTitle => 'This season in Gujarat';
+
+  @override
+  String get journeyMapNotYet => 'not explored yet';
 }

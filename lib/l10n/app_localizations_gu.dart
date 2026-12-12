@@ -423,10 +423,11 @@ class AppLocalizationsGu extends AppLocalizations {
   }
 
   @override
-  String get journeyRegionsTitle => 'પ્રદેશોનો દોર';
+  String get journeyRegionsTitle => 'મારી સફરનો નકશો';
 
   @override
-  String get journeyThreadNote => 'આ દોર સજાવટ માટે છે, ગુજરાતનો નકશો નથી.';
+  String get journeyThreadNote =>
+      'ગુજરાતના પ્રદેશોનું ચિત્ર છે, માપ મુજબનો નકશો નથી. પ્રદેશ જોવા તેના પર ટૅપ કરો.';
 
   @override
   String get journeyRegionExplored => 'શોધ્યું';
@@ -972,4 +973,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get homeEventsTitle => 'આ મોસમમાં ગુજરાત';
+
+  @override
+  String get journeyMapNotYet => 'હજી શોધવાનું બાકી';
 }

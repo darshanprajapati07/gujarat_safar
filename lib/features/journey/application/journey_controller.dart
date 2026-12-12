@@ -25,6 +25,16 @@ final exploredRegionsProvider = Provider<Set<Region>>((ref) {
   return explored;
 });
 
+/// Explored regions, first explored first (the log is newest first; a
+/// revisit moves a region later).
+final exploredRegionOrderProvider = Provider<List<Region>>((ref) {
+  final Map<String, Region> byName = Region.values.asNameMap();
+  return <Region>[
+    for (final JourneyEntry e in ref.watch(journeyProvider).reversed)
+      if (e.kind == JourneyKind.region && byName[e.id] != null) byName[e.id]!,
+  ];
+});
+
 class JourneyController extends Notifier<List<JourneyEntry>> {
   static const String storageKey = 'journey_log_v1';
   static const int maxEntries = 500;

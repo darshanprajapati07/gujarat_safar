@@ -143,8 +143,8 @@
   "storySectionVideos": "Videos",
   "journeySubtitle": "What you discover is stitched into your travel diary here.",
   "journeyProgress": "{explored} of {total} regions explored",
-  "journeyRegionsTitle": "Thread through the regions",
-  "journeyThreadNote": "This thread is decorative, not a map of Gujarat.",
+  "journeyRegionsTitle": "My journey map",
+  "journeyThreadNote": "An illustration of Gujarat's regions, not a map to scale. Tap a region to explore it.",
   "journeyRegionExplored": "Explored",
   "journeyRegionPending": "Not yet",
   "journeyContinueTitle": "Continue your journey",
@@ -304,5 +304,7 @@
   "eventsEndsIn": "{count, plural, =0{Ends today} =1{Ends tomorrow} other{Ends in {count} days}}",
   "eventsRelated": "Related culture",
   "eventsDatesNote": "Dates as announced by the organisers. Please confirm before you travel.",
-  "homeEventsTitle": "This season in Gujarat"
+  "homeEventsTitle": "This season in Gujarat",
+
+  "journeyMapNotYet": "not explored yet"
 }

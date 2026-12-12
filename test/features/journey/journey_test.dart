@@ -190,8 +190,13 @@ void main() {
         expect(find.text('1 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
         expect(find.text('TEST ITEM'), findsWidgets);
 
-        await tester.scrollUntilVisible(find.text('શોધ્યું'), 200);
-        expect(find.text('શોધ્યું'), findsOneWidget);
+        final Finder kutch = find.bySemanticsLabel(RegExp('^કચ્છ, શોધ્યું'));
+        await tester.scrollUntilVisible(kutch, 200);
+        expect(kutch, findsOneWidget);
+        expect(
+          find.bySemanticsLabel(RegExp('^સૌરાષ્ટ્ર, હજી શોધવાનું બાકી')),
+          findsOneWidget,
+        );
 
         await tester.scrollUntilVisible(find.text('મારી સફર સાફ કરો'), 300);
         await tester.tap(find.text('મારી સફર સાફ કરો'));

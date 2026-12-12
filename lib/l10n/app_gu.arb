@@ -167,8 +167,8 @@
       "total": { "type": "int" }
     }
   },
-  "journeyRegionsTitle": "પ્રદેશોનો દોર",
-  "journeyThreadNote": "આ દોર સજાવટ માટે છે, ગુજરાતનો નકશો નથી.",
+  "journeyRegionsTitle": "મારી સફરનો નકશો",
+  "journeyThreadNote": "ગુજરાતના પ્રદેશોનું ચિત્ર છે, માપ મુજબનો નકશો નથી. પ્રદેશ જોવા તેના પર ટૅપ કરો.",
   "journeyRegionExplored": "શોધ્યું",
   "journeyRegionPending": "હજી બાકી",
   "journeyContinueTitle": "સફર ચાલુ રાખો",
@@ -339,5 +339,7 @@
   "eventsEndsIn": "{count, plural, =0{આજે પૂરો} =1{આવતીકાલે પૂરો} other{{count} દિવસમાં પૂરો}}",
   "eventsRelated": "સંબંધિત સંસ્કૃતિ",
   "eventsDatesNote": "તારીખો આયોજકોએ જાહેર કર્યા મુજબ છે. પ્રવાસ પહેલાં ખાતરી કરી લો.",
-  "homeEventsTitle": "આ મોસમમાં ગુજરાત"
+  "homeEventsTitle": "આ મોસમમાં ગુજરાત",
+
+  "journeyMapNotYet": "હજી શોધવાનું બાકી"
 }

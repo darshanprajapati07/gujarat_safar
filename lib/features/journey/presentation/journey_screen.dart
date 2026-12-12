@@ -18,7 +18,7 @@ import '../application/journey_controller.dart';
 import '../application/visited_places_controller.dart';
 import '../journey_constants.dart';
 import 'journey_navigation.dart';
-import 'journey_thread.dart';
+import 'journey_map.dart';
 import 'journey_actions.dart';
 import 'visited_button.dart';
 
@@ -82,12 +82,10 @@ class JourneyScreen extends ConsumerWidget {
           Container(
             padding: const EdgeInsets.all(AppSpacing.md),
             decoration: AppDecorations.card(),
-            child: Material(
-              type: MaterialType.transparency,
-              child: JourneyThread(
-                explored: explored,
-                onOpen: (Region r) => context.go(AppRoutes.exploreRegion(r)),
-              ),
+            child: JourneyMap(
+              exploredInOrder: ref.watch(exploredRegionOrderProvider),
+              visitedCounts: ref.watch(visitedByRegionProvider),
+              onOpen: (Region r) => context.go(AppRoutes.exploreRegion(r)),
             ),
           ),
           const SizedBox(height: AppSpacing.xs),

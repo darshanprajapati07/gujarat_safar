@@ -863,13 +863,13 @@ abstract class AppLocalizations {
   /// No description provided for @journeyRegionsTitle.
   ///
   /// In gu, this message translates to:
-  /// **'પ્રદેશોનો દોર'**
+  /// **'મારી સફરનો નકશો'**
   String get journeyRegionsTitle;
 
   /// No description provided for @journeyThreadNote.
   ///
   /// In gu, this message translates to:
-  /// **'આ દોર સજાવટ માટે છે, ગુજરાતનો નકશો નથી.'**
+  /// **'ગુજરાતના પ્રદેશોનું ચિત્ર છે, માપ મુજબનો નકશો નથી. પ્રદેશ જોવા તેના પર ટૅપ કરો.'**
   String get journeyThreadNote;
 
   /// No description provided for @journeyRegionExplored.
@@ -1807,6 +1807,12 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'આ મોસમમાં ગુજરાત'**
   String get homeEventsTitle;
+
+  /// No description provided for @journeyMapNotYet.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી શોધવાનું બાકી'**
+  String get journeyMapNotYet;
 }
 
 class _AppLocalizationsDelegate
