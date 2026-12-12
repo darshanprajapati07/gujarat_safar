@@ -255,5 +255,16 @@
   "journeyVisitedCount": "{count, plural, =0{No places visited yet} =1{1 place visited} other{{count} places visited}}",
   "homeRecentTitle": "Recently discovered",
   "homeHeroTitle": "Every corner of Gujarat",
-  "journeyKindPlace": "Place"
+  "journeyKindPlace": "Place",
+
+  "syncBackedUp": "Backed up to your account",
+  "syncSyncing": "Backing up…",
+  "syncFailed": "Couldn't back up. Tap to try again.",
+  "syncSignInHint": "Sign in to keep your collection and journey safe on every phone.",
+  "accountDelete": "Delete account",
+  "accountDeleteTitle": "Delete your account?",
+  "accountDeleteBody": "Your account and its backup will be deleted. What is saved on this phone stays here. This cannot be undone.",
+  "accountDeleteRelogin": "For your safety, please sign out, sign in again, and then delete.",
+  "accountDeleted": "Your account was deleted",
+  "accountDeleteFailed": "Couldn't delete the account. Please try again."
 }

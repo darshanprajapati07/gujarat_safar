@@ -3,6 +3,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'features/profile/application/locale_controller.dart';
 import 'core/router/app_router.dart';
+import 'features/sync/application/library_sync_controller.dart';
 import 'core/theme/app_theme.dart';
 import 'l10n/app_localizations.dart';
 
@@ -11,6 +12,9 @@ class GujaratSafarApp extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    // Keeps account backup running for the life of the app, without
+    // rebuilding the app when its status changes.
+    ref.listen<SyncStatus>(librarySyncProvider, (SyncStatus? _, SyncStatus _) {});
     return MaterialApp.router(
       debugShowCheckedModeBanner: false,
       onGenerateTitle: (BuildContext context) =>

@@ -10,6 +10,8 @@ import '../../../core/theme/app_radius.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
 import '../../../core/widgets/gs_medallion.dart';
+import '../../sync/application/library_sync_controller.dart';
+import '../../sync/presentation/sync_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/region.dart';
 import '../../auth/application/auth_controller.dart';
@@ -68,6 +70,43 @@ class ProfileScreen extends ConsumerWidget {
     if (confirm == true) {
       await ref.read(authControllerProvider.notifier).signOut();
     }
+  }
+
+  Future<void> _confirmDeleteAccount(BuildContext context, WidgetRef ref) async {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final ScaffoldMessengerState messenger = ScaffoldMessenger.of(context);
+    final bool? confirm = await showDialog<bool>(
+      context: context,
+      builder: (BuildContext dialogContext) => AlertDialog(
+        title: Text(l10n.accountDeleteTitle),
+        content: Text(l10n.accountDeleteBody),
+        actions: <Widget>[
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(false),
+            child: Text(MaterialLocalizations.of(context).cancelButtonLabel),
+          ),
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(true),
+            child: Text(
+              l10n.accountDelete,
+              style: const TextStyle(color: AppColors.maroon),
+            ),
+          ),
+        ],
+      ),
+    );
+    if (confirm != true) return;
+    final AccountDeleteResult result =
+        await ref.read(librarySyncProvider.notifier).deleteAccount();
+    messenger.showSnackBar(
+      SnackBar(
+        content: Text(switch (result) {
+          AccountDeleteResult.deleted => l10n.accountDeleted,
+          AccountDeleteResult.needsRecentLogin => l10n.accountDeleteRelogin,
+          AccountDeleteResult.failed => l10n.accountDeleteFailed,
+        }),
+      ),
+    );
   }
 
   @override
@@ -140,6 +179,10 @@ class ProfileScreen extends ConsumerWidget {
                     ),
                   ],
                 ),
+                if (user != null) ...<Widget>[
+                  const SizedBox(height: AppSpacing.xs),
+                  const SyncStatusLine(),
+                ],
                 if (user == null) ...<Widget>[
                   const SizedBox(height: AppSpacing.md),
                   const Divider(),
@@ -223,6 +266,12 @@ class ProfileScreen extends ConsumerWidget {
                   icon: Icons.logout_rounded,
                   title: l10n.authSignOut,
                   onTap: () => _confirmSignOut(context, ref),
+                ),
+              if (user != null)
+                ProfileRow(
+                  icon: Icons.person_remove_outlined,
+                  title: l10n.accountDelete,
+                  onTap: () => _confirmDeleteAccount(context, ref),
                 ),
             ],
           ),

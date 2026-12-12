@@ -798,4 +798,37 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get journeyKindPlace => 'સ્થળ';
+
+  @override
+  String get syncBackedUp => 'તમારા એકાઉન્ટમાં બેકઅપ લેવાયો';
+
+  @override
+  String get syncSyncing => 'બેકઅપ લઈ રહ્યાં છીએ…';
+
+  @override
+  String get syncFailed => 'બેકઅપ લઈ શકાયો નહીં. ફરી પ્રયાસ કરવા ટૅપ કરો.';
+
+  @override
+  String get syncSignInHint =>
+      'તમારો સંગ્રહ અને સફર દરેક ફોનમાં સુરક્ષિત રાખવા સાઇન ઇન કરો.';
+
+  @override
+  String get accountDelete => 'એકાઉન્ટ કાઢી નાખો';
+
+  @override
+  String get accountDeleteTitle => 'તમારું એકાઉન્ટ કાઢી નાખવું છે?';
+
+  @override
+  String get accountDeleteBody =>
+      'તમારું એકાઉન્ટ અને તેનો બેકઅપ કાઢી નખાશે. આ ફોનમાં સાચવેલું અહીં જ રહેશે. આ પાછું લાવી શકાશે નહીં.';
+
+  @override
+  String get accountDeleteRelogin =>
+      'તમારી સુરક્ષા માટે, સાઇન આઉટ કરી ફરી સાઇન ઇન કરો, પછી કાઢી નાખો.';
+
+  @override
+  String get accountDeleted => 'તમારું એકાઉન્ટ કાઢી નખાયું';
+
+  @override
+  String get accountDeleteFailed => 'એકાઉન્ટ કાઢી શકાયું નહીં. ફરી પ્રયાસ કરો.';
 }

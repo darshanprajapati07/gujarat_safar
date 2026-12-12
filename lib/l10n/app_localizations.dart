@@ -1537,6 +1537,66 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'સ્થળ'**
   String get journeyKindPlace;
+
+  /// No description provided for @syncBackedUp.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા એકાઉન્ટમાં બેકઅપ લેવાયો'**
+  String get syncBackedUp;
+
+  /// No description provided for @syncSyncing.
+  ///
+  /// In gu, this message translates to:
+  /// **'બેકઅપ લઈ રહ્યાં છીએ…'**
+  String get syncSyncing;
+
+  /// No description provided for @syncFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'બેકઅપ લઈ શકાયો નહીં. ફરી પ્રયાસ કરવા ટૅપ કરો.'**
+  String get syncFailed;
+
+  /// No description provided for @syncSignInHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારો સંગ્રહ અને સફર દરેક ફોનમાં સુરક્ષિત રાખવા સાઇન ઇન કરો.'**
+  String get syncSignInHint;
+
+  /// No description provided for @accountDelete.
+  ///
+  /// In gu, this message translates to:
+  /// **'એકાઉન્ટ કાઢી નાખો'**
+  String get accountDelete;
+
+  /// No description provided for @accountDeleteTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું એકાઉન્ટ કાઢી નાખવું છે?'**
+  String get accountDeleteTitle;
+
+  /// No description provided for @accountDeleteBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું એકાઉન્ટ અને તેનો બેકઅપ કાઢી નખાશે. આ ફોનમાં સાચવેલું અહીં જ રહેશે. આ પાછું લાવી શકાશે નહીં.'**
+  String get accountDeleteBody;
+
+  /// No description provided for @accountDeleteRelogin.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી સુરક્ષા માટે, સાઇન આઉટ કરી ફરી સાઇન ઇન કરો, પછી કાઢી નાખો.'**
+  String get accountDeleteRelogin;
+
+  /// No description provided for @accountDeleted.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું એકાઉન્ટ કાઢી નખાયું'**
+  String get accountDeleted;
+
+  /// No description provided for @accountDeleteFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'એકાઉન્ટ કાઢી શકાયું નહીં. ફરી પ્રયાસ કરો.'**
+  String get accountDeleteFailed;
 }
 
 class _AppLocalizationsDelegate

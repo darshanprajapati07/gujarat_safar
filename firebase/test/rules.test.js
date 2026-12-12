@@ -8,6 +8,7 @@ const {
 } = require('@firebase/rules-unit-testing');
 const {
   doc, getDoc, setDoc, getDocs, collection, query, where,
+  deleteDoc, serverTimestamp,
 } = require('firebase/firestore');
 
 let env;
@@ -132,4 +133,30 @@ test('contacts: only verifiers read or write', async () => {
   await assertSucceeds(setDoc(doc(asRole('verifier'), 'artisan_contacts/new'), { consent: true }));
   await assertFails(getDoc(doc(asRole('editor'), 'artisan_contacts/avn')));
   await assertFails(setDoc(doc(asRole('editor'), 'artisan_contacts/new2'), { consent: true }));
+});
+// Account backup: users/{uid}. Test data only.
+const asUser = (uid) => env.authenticatedContext(uid).firestore();
+const backup = (library = { saved_culture_ids: ['c1'] }) => ({
+  schema: 1, library, updatedAt: serverTimestamp(),
+});
+
+test('backup: a user reads and writes only their own document', async () => {
+  await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup()));
+  await assertSucceeds(getDoc(doc(asUser('alice'), 'users/alice')));
+  await assertFails(getDoc(doc(asUser('bob'), 'users/alice')));
+  await assertFails(setDoc(doc(asUser('bob'), 'users/alice'), backup()));
+  await assertFails(getDoc(doc(anon(), 'users/alice')));
+  await assertFails(setDoc(doc(anon(), 'users/anon'), backup()));
+  await assertFails(deleteDoc(doc(asUser('bob'), 'users/alice')));
+  await assertSucceeds(deleteDoc(doc(asUser('alice'), 'users/alice')));
+});
+
+test('backup: shape is fixed', async () => {
+  const db = asUser('alice');
+  await assertFails(setDoc(doc(db, 'users/alice'), { ...backup(), extra: 1 }));
+  await assertFails(setDoc(doc(db, 'users/alice'), backup({ notes: 'x' })));
+  await assertFails(setDoc(doc(db, 'users/alice'), { ...backup(), schema: 2 }));
+  await assertFails(setDoc(doc(db, 'users/alice'),
+    { schema: 1, library: {}, updatedAt: new Date(0) }));
+  await assertFails(getDocs(collection(db, 'users')));
 });

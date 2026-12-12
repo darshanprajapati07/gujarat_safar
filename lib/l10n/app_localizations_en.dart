@@ -808,4 +808,38 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get journeyKindPlace => 'Place';
+
+  @override
+  String get syncBackedUp => 'Backed up to your account';
+
+  @override
+  String get syncSyncing => 'Backing up…';
+
+  @override
+  String get syncFailed => 'Couldn\'t back up. Tap to try again.';
+
+  @override
+  String get syncSignInHint =>
+      'Sign in to keep your collection and journey safe on every phone.';
+
+  @override
+  String get accountDelete => 'Delete account';
+
+  @override
+  String get accountDeleteTitle => 'Delete your account?';
+
+  @override
+  String get accountDeleteBody =>
+      'Your account and its backup will be deleted. What is saved on this phone stays here. This cannot be undone.';
+
+  @override
+  String get accountDeleteRelogin =>
+      'For your safety, please sign out, sign in again, and then delete.';
+
+  @override
+  String get accountDeleted => 'Your account was deleted';
+
+  @override
+  String get accountDeleteFailed =>
+      'Couldn\'t delete the account. Please try again.';
 }

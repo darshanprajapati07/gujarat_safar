@@ -10,6 +10,7 @@ import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
 import '../../../core/widgets/gs_empty_state.dart';
 import '../../../core/widgets/gs_section_header.dart';
+import '../../sync/presentation/sync_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/saved_item.dart';
 import '../application/saved_ids_controller.dart';
@@ -89,6 +90,7 @@ class SavedScreen extends ConsumerWidget {
             l10n.savedCount(items.length),
             style: AppTextStyles.title.copyWith(color: AppColors.maroon),
           ),
+          const SyncSignInHint(),
           if (items.isEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.xl),
             Container(
