@@ -57,18 +57,89 @@ class TextilePainter extends CustomPainter {
 /// corners. Diagonal lattice; dots shrink and fade with distance; an
 /// occasional gold dot. Everything stays in the corners so the centre of the
 /// screen remains clean.
+///
+/// The dots (about 700 circles) are drawn once into an image by
+/// [BandhaniCorner.load] and this painter only places that image. Drawing
+/// the circles directly cost several milliseconds on every frame of every
+/// page transition, because the renderer does not cache them.
 class BandhaniCornerPainter extends CustomPainter {
-  const BandhaniCornerPainter({required this.opacity});
+  const BandhaniCornerPainter({required this.corner});
 
-  final double opacity;
+  /// The top-right corner, in device pixels. Null until generated.
+  final ui.Image? corner;
 
   @override
   void paint(Canvas canvas, Size size) {
-    _corner(canvas, Offset(size.width, 0), -1, 1);
-    _corner(canvas, Offset(0, size.height), 1, -1);
+    final ui.Image? image = corner;
+    if (image == null) return;
+    const double reach = TextileConstants.bandhaniReach;
+    final Rect src = Rect.fromLTWH(
+      0,
+      0,
+      image.width.toDouble(),
+      image.height.toDouble(),
+    );
+    final Paint paint = Paint()..filterQuality = FilterQuality.low;
+
+    // Top right.
+    canvas.drawImageRect(
+      image,
+      src,
+      Rect.fromLTWH(size.width - reach, 0, reach, reach),
+      paint,
+    );
+    // Bottom left: the same corner turned half a circle.
+    canvas.save();
+    canvas.translate(reach, size.height);
+    canvas.rotate(math.pi);
+    canvas.drawImageRect(
+      image,
+      src,
+      const Rect.fromLTWH(0, 0, reach, reach),
+      paint,
+    );
+    canvas.restore();
   }
 
-  void _corner(Canvas canvas, Offset origin, double dirX, double dirY) {
+  @override
+  bool shouldRepaint(BandhaniCornerPainter old) => old.corner != corner;
+}
+
+/// Generates and caches the top-right Bandhani corner as an image.
+abstract final class BandhaniCorner {
+  static final Map<String, Future<ui.Image>> _cache =
+      <String, Future<ui.Image>>{};
+
+  static Future<ui.Image> load(double devicePixelRatio, double opacity) {
+    final String key = '${devicePixelRatio.toStringAsFixed(2)}/'
+        '${opacity.toStringAsFixed(3)}';
+    return _cache.putIfAbsent(
+      key,
+      () => _generate(devicePixelRatio, opacity),
+    );
+  }
+
+  static Future<ui.Image> _generate(double dpr, double opacity) async {
+    const double reach = TextileConstants.bandhaniReach;
+    final int side = (reach * dpr).ceil();
+    final ui.PictureRecorder recorder = ui.PictureRecorder();
+    final Canvas canvas = Canvas(recorder)..scale(dpr);
+    paintDots(canvas, const Offset(reach, 0), -1, 1, opacity);
+    final ui.Picture picture = recorder.endRecording();
+    final ui.Image image = await picture.toImage(side, side);
+    picture.dispose();
+    return image;
+  }
+
+  /// Draws one corner of dots spreading from [origin] in direction
+  /// ([dirX], [dirY]).
+  static void paintDots(
+    Canvas canvas,
+    Offset origin,
+    double dirX,
+    double dirY,
+    double opacity,
+  ) {
     const double step = TextileConstants.bandhaniStep;
     const double reach = TextileConstants.bandhaniReach;
     final int rows = (reach / (step / 2)).ceil();
@@ -97,9 +168,6 @@ class BandhaniCornerPainter extends CustomPainter {
       }
     }
   }
-
-  @override
-  bool shouldRepaint(BandhaniCornerPainter old) => old.opacity != opacity;
 }
 
 /// Fine woven-border stripes down both long edges, like the kinari of a

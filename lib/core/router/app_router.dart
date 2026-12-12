@@ -80,7 +80,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
               GoRoute(
                 path: AppRoutes.searchSegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _fadePage(state, const SearchScreen()),
+                    _slidePage(state, const SearchScreen()),
               ),
               GoRoute(
                 path: AppRoutes.categorySegment,
@@ -91,7 +91,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                         ? null
                         : AppRoutes.explore,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _fadePage(
+                    _slidePage(
                   state,
                   CategoryScreen(
                     category: CultureCategory.values
@@ -108,7 +108,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                         ? null
                         : AppRoutes.explore,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _fadePage(
+                    _slidePage(
                   state,
                   RegionScreen(
                     region: Region.values
@@ -127,17 +127,17 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
               GoRoute(
                 path: AppRoutes.settingsSegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _fadePage(state, const SettingsScreen()),
+                    _slidePage(state, const SettingsScreen()),
               ),
               GoRoute(
                 path: AppRoutes.aboutSegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _fadePage(state, const AboutScreen()),
+                    _slidePage(state, const AboutScreen()),
               ),
               GoRoute(
                 path: AppRoutes.privacySegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _fadePage(state, const PrivacyScreen()),
+                    _slidePage(state, const PrivacyScreen()),
               ),
             ],
           ),
@@ -147,35 +147,35 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
       // Top-level detail routes
       GoRoute(
         path: AppRoutes.cultureRoute,
-        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
           state,
           CultureDetailScreen(id: state.pathParameters['id']!),
         ),
       ),
       GoRoute(
         path: AppRoutes.artisanRoute,
-        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
           state,
           ArtisanDetailScreen(id: state.pathParameters['id']!),
         ),
       ),
       GoRoute(
         path: AppRoutes.productRoute,
-        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
           state,
           ProductDetailScreen(id: state.pathParameters['id']!),
         ),
       ),
       GoRoute(
         path: AppRoutes.storyRoute,
-        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
           state,
           StoryDetailScreen(id: state.pathParameters['id']!),
         ),
       ),
       GoRoute(
         path: AppRoutes.videoRoute,
-        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
           state,
           VideoDetailScreen(id: state.pathParameters['id']!),
         ),
@@ -236,7 +236,41 @@ StatefulShellBranch _branch(
   );
 }
 
-/// Cross-fade transition.
+/// Content pages slide in from the right and slide back out on Back.
+///
+/// A slide only moves already-painted pages, so it stays smooth at 120 Hz.
+/// The cross-fade it replaced had to repaint the whole page off-screen every
+/// frame: on a 120 Hz phone most Back frames missed their deadline.
+CustomTransitionPage<void> _slidePage(GoRouterState state, Widget child) {
+  return CustomTransitionPage<void>(
+    key: state.pageKey,
+    child: child,
+    transitionDuration: AppMotion.page,
+    reverseTransitionDuration: AppMotion.page,
+    transitionsBuilder: (
+      BuildContext context,
+      Animation<double> animation,
+      Animation<double> secondaryAnimation,
+      Widget child,
+    ) {
+      return SlideTransition(
+        position: Tween<Offset>(
+          begin: const Offset(1, 0),
+          end: Offset.zero,
+        ).animate(
+          CurvedAnimation(
+            parent: animation,
+            curve: AppMotion.curve,
+            reverseCurve: AppMotion.curveIn,
+          ),
+        ),
+        child: child,
+      );
+    },
+  );
+}
+
+/// Cross-fade, for one-way steps (onboarding, sign-in, entering the app).
 CustomTransitionPage<void> _fadePage(GoRouterState state, Widget child) {
   return CustomTransitionPage<void>(
     key: state.pageKey,

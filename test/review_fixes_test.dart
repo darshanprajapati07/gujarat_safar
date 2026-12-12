@@ -7,7 +7,9 @@ import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
 import 'package:gujarat_safar/core/theme/app_colors.dart';
 import 'package:gujarat_safar/core/theme/app_theme.dart';
 import 'package:gujarat_safar/core/utils/media_url.dart';
+import 'package:gujarat_safar/core/constants/textile_constants.dart';
 import 'package:gujarat_safar/core/widgets/gs_references.dart';
+import 'package:gujarat_safar/core/widgets/textile/textile_painters.dart';
 import 'package:gujarat_safar/features/journey/presentation/journey_screen.dart';
 import 'package:gujarat_safar/l10n/app_localizations.dart';
 import 'package:gujarat_safar/models/featured_kind.dart';
@@ -43,6 +45,17 @@ Future<void> _pump(
 }
 
 void main() {
+  testWidgets('Bandhani corner dots are drawn once into a cached image',
+      (tester) async {
+    await tester.runAsync(() async {
+      final a = await BandhaniCorner.load(3, 0.12);
+      final b = await BandhaniCorner.load(3, 0.12);
+      expect(identical(a, b), isTrue);
+      expect(a.width, (TextileConstants.bandhaniReach * 3).ceil());
+      expect(a.height, a.width);
+    });
+  });
+
   group('MediaUrl', () {
     test('videos must be video files or Firebase Storage', () {
       expect(MediaUrl.video('https://example.invalid/a.mp4'), isNotNull);

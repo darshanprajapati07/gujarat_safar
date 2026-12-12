@@ -55,8 +55,10 @@ class GSTextileBackground extends StatefulWidget {
 
 class _GSTextileBackgroundState extends State<GSTextileBackground> {
   ui.Image? _tile;
+  ui.Image? _corner;
   double _devicePixelRatio = 1;
   int? _loadedPitch;
+  String? _cornerKey;
 
   @override
   void didChangeDependencies() {
@@ -69,6 +71,27 @@ class _GSTextileBackgroundState extends State<GSTextileBackground> {
       // The cached image is shared app-wide: never dispose it here.
       if (!mounted || _loadedPitch != pitch) return;
       setState(() => _tile = image);
+    });
+    _loadCorner();
+  }
+
+  @override
+  void didUpdateWidget(GSTextileBackground oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    _loadCorner();
+  }
+
+  void _loadCorner() {
+    if (!widget.showPattern) return;
+    final double dpr = _devicePixelRatio;
+    final double opacity = widget.patternOpacity;
+    final String key = '$dpr/$opacity';
+    if (key == _cornerKey) return;
+    _cornerKey = key;
+    BandhaniCorner.load(dpr, opacity).then((ui.Image image) {
+      // Shared app-wide like the tile: never dispose it here.
+      if (!mounted || _cornerKey != key) return;
+      setState(() => _corner = image);
     });
   }
 
@@ -91,7 +114,7 @@ class _GSTextileBackgroundState extends State<GSTextileBackground> {
           IgnorePointer(
             child: RepaintBoundary(
               child: CustomPaint(
-                painter: BandhaniCornerPainter(opacity: widget.patternOpacity),
+                painter: BandhaniCornerPainter(corner: _corner),
               ),
             ),
           ),

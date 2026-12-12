@@ -16,6 +16,7 @@ code and data audit. Status: ☐ to do · ◐ in progress · ☑ done.
 | A4 | Home never shows any of the 10 published places; "ગુજરાત શોધો" appears twice in a row | Load places onto Home (featured first, else latest); rename the hero/section | ☑ |
 | A5 | Journey labels the White Rann "સંસ્કૃતિ" (culture); an empty region counts as "explored" | Places labelled "સ્થળ"; only regions with content count | ☑ |
 | A6 | Sources are raw, untappable URLs | Tappable source links showing the site name | ☑ |
+| A7 | Going back from any page stutters: on a 120 Hz phone 60–95% of Back frames missed their deadline (12–17 ms vs 8.3 ms). Cause: ~700 Bandhani corner dots redrawn every frame | Dots drawn once into a cached image; content pages slide instead of cross-fade. Back frames now ~6 ms, 0–1 slow | ☑ |
 
 ## Phase B — Content quality & backend integrity
 

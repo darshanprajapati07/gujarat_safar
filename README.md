@@ -93,9 +93,11 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | 14 Firebase integration | ✅ done (Firestore repos, auth screens, consent-gated analytics) |
 | 15 Admin / content management | ✅ CLI + web panel, review workflow (unverified → inReview → published) |
 | 16 Performance | ✅ assets resized to display size (29 MB → 7.7 MB), cached + down-sampled network images, Firestore offline cache |
-| 17 Testing | ✅ 153 unit/widget tests + 20 admin tests passing, rules tests, integration test |
+| 17 Testing | ✅ 154 unit/widget tests + 20 admin tests passing, rules tests, integration test |
 | 18 Android release | 🔄 signing config, app name, intent queries done — see [docs/RELEASE_ANDROID.md](docs/RELEASE_ANDROID.md); upload key + Play Console listing pending |
 | 19 iOS release | ⏳ next (needs a Mac + Apple developer account) |
+
+**Measuring smoothness on a phone:** build with `flutter build apk --profile --dart-define=GS_FRAME_LOG=true`, install with `adb install -r` (keeps the user's data; avoid `flutter drive`, which uninstalls the app afterwards), and read `adb logcat -s flutter | grep frames`. Each line counts the frames in one second that missed the 120 Hz budget.
 
 **Improvement plan:** the full review (Dec 2026) and what is being fixed next is in [docs/IMPROVEMENT_PLAN.md](docs/IMPROVEMENT_PLAN.md).
 
