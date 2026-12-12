@@ -1,0 +1,224 @@
+import '../../models/artisan_contact.dart';
+import '../../models/artisan_item.dart';
+import '../../models/culture_item.dart';
+import '../../models/featured_item.dart';
+import '../../models/featured_kind.dart';
+import '../../models/localized_text.dart';
+import '../../models/product_availability.dart';
+import '../../models/product_item.dart';
+import '../../models/region.dart';
+import '../../models/region_info.dart';
+import '../../models/story_item.dart';
+import '../../models/video_item.dart';
+import 'doc_parsing.dart';
+
+typedef Doc = Map<String, Object?>;
+
+abstract final class ContentMappers {
+  static const FeaturedKind _culture = FeaturedKind.culture;
+
+  static LocalizedText? _text(Object? v) {
+    if (v is String && v.trim().isNotEmpty) {
+      return LocalizedText(gu: v.trim(), en: v.trim());
+    }
+    return DocParsing.text(v);
+  }
+
+  static String? _extractImage(Doc d) {
+    String? check(Object? v) {
+      if (v == null) return null;
+      if (v is String) return DocParsing.httpsUrl(v);
+      if (v is Map) {
+        return DocParsing.httpsUrl(v['url']) ??
+            DocParsing.httpsUrl(v['imageUrl']) ??
+            DocParsing.httpsUrl(v['photoUrl']) ??
+            DocParsing.httpsUrl(v['src']);
+      }
+      return null;
+    }
+
+    // Direct image fields
+    String? url = check(d['thumbUrl']) ??
+        check(d['imageUrl']) ??
+        check(d['photoUrl']) ??
+        check(d['coverUrl']) ??
+        check(d['image']) ??
+        check(d['photo']);
+
+    if (url != null) return url;
+
+    // List/Map fields: images, photos, gallery
+    final Object? images = d['images'] ?? d['photos'] ?? d['gallery'];
+    if (images is List && images.isNotEmpty) {
+      for (final Object? item in images) {
+        final String? extracted = check(item);
+        if (extracted != null) return extracted;
+      }
+    } else if (images != null) {
+      url = check(images);
+      if (url != null) return url;
+    }
+
+    return null;
+  }
+
+  static FeaturedItem? summary(
+    String id,
+    Doc d,
+    FeaturedKind kind, {
+    String titleField = 'title',
+    String subtitleField = 'location',
+  }) {
+    final LocalizedText? title = _text(d[titleField]);
+    if (title == null) return null;
+
+    final String? imageUrl = _extractImage(d);
+
+    return FeaturedItem(
+      id: id,
+      kind: kind,
+      title: title,
+      subtitle: _text(d[subtitleField]),
+      imageUrl: imageUrl,
+    );
+  }
+
+  static CultureItem? culture(String id, Doc d) {
+    final LocalizedText? title = DocParsing.text(d['title']);
+    if (title == null) return null;
+    return CultureItem(
+      id: id,
+      title: title,
+      status: DocParsing.status(d['status']),
+      imageUrl: DocParsing.httpsUrl(d['imageUrl']),
+      imageDescription: DocParsing.text(d['imageDescription']),
+      location: DocParsing.text(d['location']),
+      tags: DocParsing.texts(d['tags']),
+      about: DocParsing.text(d['about']),
+      history: DocParsing.text(d['history']),
+      howItsMade: DocParsing.text(d['howItsMade']),
+      significance: DocParsing.text(d['significance']),
+      videoUrl: DocParsing.httpsUrl(d['videoUrl']),
+      makers: DocParsing.featuredList(d['makers'],
+          fallbackKind: FeaturedKind.artisan),
+      products: DocParsing.featuredList(d['products'],
+          fallbackKind: FeaturedKind.product),
+      places: DocParsing.featuredList(d['places'],
+          fallbackKind: FeaturedKind.place),
+      stories: DocParsing.featuredList(d['stories'],
+          fallbackKind: FeaturedKind.story),
+      references: DocParsing.strings(d['references']),
+    );
+  }
+
+  static ArtisanItem? artisan(String id, Doc d, {ArtisanContact? contact}) {
+    final LocalizedText? name = _text(d['name']);
+    if (name == null) return null;
+    return ArtisanItem(
+      id: id,
+      name: name,
+      status: DocParsing.status(d['status']),
+      photoUrl: _extractImage(d) ?? DocParsing.httpsUrl(d['photoUrl']),
+      photoDescription: _text(d['photoDescription']),
+      location: _text(d['location']),
+      craft: _text(d['craft']),
+      yearsActive: DocParsing.positiveInt(d['yearsActive']),
+      generations: DocParsing.positiveInt(d['generations']),
+      about: _text(d['about']),
+      story: _text(d['story']),
+      familyTradition: _text(d['familyTradition']),
+      howTheyLearned: _text(d['howTheyLearned']),
+      gallery: DocParsing.images(d['gallery']),
+      videoUrl: DocParsing.httpsUrl(d['videoUrl']),
+      crafts: DocParsing.featuredList(d['crafts'], fallbackKind: _culture),
+      products: DocParsing.featuredList(d['products'],
+          fallbackKind: FeaturedKind.product),
+      contact: contact,
+      contactConsent: contact != null,
+      references: DocParsing.strings(d['references']),
+    );
+  }
+
+  static ProductItem? product(String id, Doc d) {
+    final LocalizedText? name = _text(d['name']);
+    if (name == null) return null;
+    final Object? availability = d['availability'];
+    return ProductItem(
+      id: id,
+      name: name,
+      status: DocParsing.status(d['status']),
+      images: DocParsing.images(d['images']),
+      craftCategory: _text(d['craftCategory']),
+      location: _text(d['location']),
+      description: _text(d['description']),
+      materials: DocParsing.texts(d['materials']),
+      makingProcess: _text(d['makingProcess']),
+      culturalBackground: _text(d['culturalBackground']),
+      price: _text(d['price']),
+      availability: (availability is String
+              ? ProductAvailability.values.asNameMap()[availability]
+              : null) ??
+          ProductAvailability.unknown,
+      artisan: DocParsing.featured(d['artisan'],
+          fallbackKind: FeaturedKind.artisan),
+      craft: DocParsing.featured(d['craft'], fallbackKind: _culture),
+      references: DocParsing.strings(d['references']),
+    );
+  }
+
+  static StoryItem? story(String id, Doc d) {
+    final LocalizedText? title = _text(d['title']);
+    if (title == null) return null;
+    return StoryItem(
+      id: id,
+      title: title,
+      status: DocParsing.status(d['status']),
+      imageUrl: _extractImage(d) ?? DocParsing.httpsUrl(d['imageUrl']),
+      imageDescription: _text(d['imageDescription']),
+      location: _text(d['location']),
+      summary: _text(d['summary']),
+      body: DocParsing.texts(d['body']),
+      photos: DocParsing.images(d['photos']),
+      videos: DocParsing.featuredList(d['videos'],
+          fallbackKind: FeaturedKind.video),
+      crafts: DocParsing.featuredList(d['crafts'], fallbackKind: _culture),
+      artisans: DocParsing.featuredList(d['artisans'],
+          fallbackKind: FeaturedKind.artisan),
+      places: DocParsing.featuredList(d['places'],
+          fallbackKind: FeaturedKind.place),
+      references: DocParsing.strings(d['references']),
+    );
+  }
+
+  static VideoItem? video(String id, Doc d) {
+    final LocalizedText? title = _text(d['title']);
+    if (title == null) return null;
+    return VideoItem(
+      id: id,
+      title: title,
+      status: DocParsing.status(d['status']),
+      videoUrl: DocParsing.httpsUrl(d['videoUrl']),
+      posterUrl: DocParsing.httpsUrl(d['posterUrl']),
+      duration: DocParsing.seconds(d['durationSeconds']),
+      description: _text(d['description']),
+      transcript: _text(d['transcript']),
+      related: DocParsing.featuredList(d['related']),
+      references: DocParsing.strings(d['references']),
+    );
+  }
+
+  static RegionInfo region(Region region, Doc d) {
+    return RegionInfo(
+      region: region,
+      status: DocParsing.status(d['status']),
+      intro: _text(d['intro']),
+      places: DocParsing.featuredList(d['places'],
+          fallbackKind: FeaturedKind.place),
+      crafts: DocParsing.featuredList(d['crafts'], fallbackKind: _culture),
+      artisans: DocParsing.featuredList(d['artisans'],
+          fallbackKind: FeaturedKind.artisan),
+      stories: DocParsing.featuredList(d['stories'],
+          fallbackKind: FeaturedKind.story),
+    );
+  }
+}

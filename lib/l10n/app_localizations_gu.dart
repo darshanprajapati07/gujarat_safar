@@ -1,0 +1,751 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Gujarati (`gu`).
+class AppLocalizationsGu extends AppLocalizations {
+  AppLocalizationsGu([String locale = 'gu']) : super(locale);
+
+  @override
+  String get appName => 'ગુજરાત સફર';
+
+  @override
+  String get onboardingSkip => 'છોડો';
+
+  @override
+  String get onboardingNext => 'આગળ';
+
+  @override
+  String get onboardingStart => 'શરૂ કરો';
+
+  @override
+  String onboardingPageOf(int current, int total) {
+    return 'પાનું $current / $total';
+  }
+
+  @override
+  String get onboarding1Title => 'ગુજરાતને ફરીથી શોધો';
+
+  @override
+  String get onboarding1Body =>
+      'દરેક ખૂણાની પરંપરા, કળા અને વાર્તાઓ, એક જ જગ્યાએ.';
+
+  @override
+  String get onboarding2Title => 'કળા પાછળના લોકોને મળો';
+
+  @override
+  String get onboarding2Body =>
+      'દરેક પરંપરા પાછળ એક કારીગર અને એક પરિવાર છે. તેમની વાર્તા જાણો.';
+
+  @override
+  String get onboarding3Title => 'તમારી ગુજરાત સફર શરૂ કરો';
+
+  @override
+  String get onboarding3Body =>
+      'સ્થળો સાચવો, વાર્તાઓ જુઓ અને તમારી પોતાની સફરનો નકશો બનાવો.';
+
+  @override
+  String get navHome => 'હોમ';
+
+  @override
+  String get navExplore => 'શોધો';
+
+  @override
+  String get navJourney => 'સફર';
+
+  @override
+  String get navSaved => 'સાચવેલું';
+
+  @override
+  String get navProfile => 'પ્રોફાઇલ';
+
+  @override
+  String get comingSoonBody => 'આ વિભાગ ટૂંક સમયમાં આવશે.';
+
+  @override
+  String get commonLoading => 'લોડ થઈ રહ્યું છે';
+
+  @override
+  String get homeGreeting => 'નમસ્તે';
+
+  @override
+  String get homeHeadline => 'ગુજરાતને ફરીથી શોધો';
+
+  @override
+  String get homeSearchHint => 'પરંપરા, કળા, કારીગર કે સ્થળ શોધો';
+
+  @override
+  String get homeExploreTitle => 'ગુજરાત શોધો';
+
+  @override
+  String get homeSeeAll => 'બધું જુઓ';
+
+  @override
+  String get homeSectionStories => 'ખાસ વાર્તા';
+
+  @override
+  String get homeSectionCrafts => 'ખાસ કળા';
+
+  @override
+  String get homeSectionArtisans => 'ખાસ કારીગર';
+
+  @override
+  String get homeSectionPlaces => 'ખાસ સ્થળ';
+
+  @override
+  String get homeEmptyTitle => 'વાર્તાઓ ભેગી થઈ રહી છે';
+
+  @override
+  String get homeEmptyBody =>
+      'ગુજરાતના દરેક ખૂણેથી કળા, કારીગરો અને વાર્તાઓ ઉમેરાઈ રહ્યાં છે. જલ્દી પાછા આવજો.';
+
+  @override
+  String get homeJourneyTitle => 'તમારી ગુજરાત સફર';
+
+  @override
+  String get homeJourneyBody =>
+      'તમારી સફર હજી શરૂ થઈ નથી. જે જુઓ અને સાચવો તે અહીં નકશા પર દેખાશે.';
+
+  @override
+  String get homeJourneyOpen => 'સફર ખોલો';
+
+  @override
+  String get homeLoadError => 'સામગ્રી લોડ થઈ શકી નહીં';
+
+  @override
+  String get homeRetry => 'ફરી પ્રયત્ન કરો';
+
+  @override
+  String get catCrafts => 'હસ્તકલા';
+
+  @override
+  String get catFolkMusic => 'લોકસંગીત';
+
+  @override
+  String get catFolkDance => 'લોકનૃત્ય';
+
+  @override
+  String get catFood => 'ખાણીપીણી';
+
+  @override
+  String get catLiterature => 'લોકસાહિત્ય';
+
+  @override
+  String get catFestivals => 'તહેવારો';
+
+  @override
+  String get catHeritage => 'વારસો';
+
+  @override
+  String get catPlaces => 'સ્થળો';
+
+  @override
+  String get catPeople => 'લોકો અને વાર્તાઓ';
+
+  @override
+  String get catLocalProducts => 'સ્થાનિક વસ્તુઓ';
+
+  @override
+  String get exploreTitle => 'શોધો';
+
+  @override
+  String get exploreSubtitle => 'ગુજરાતની પરંપરાઓ, કળા અને લોકોને જાણો.';
+
+  @override
+  String get exploreCategoriesTitle => 'શ્રેણીઓ';
+
+  @override
+  String get exploreRegionsTitle => 'પ્રદેશ પ્રમાણે';
+
+  @override
+  String get regionKutch => 'કચ્છ';
+
+  @override
+  String get regionNorthGujarat => 'ઉત્તર ગુજરાત';
+
+  @override
+  String get regionCentralGujarat => 'મધ્ય ગુજરાત';
+
+  @override
+  String get regionEastGujarat => 'પૂર્વ ગુજરાત (પંચમહાલ)';
+
+  @override
+  String get regionSaurashtra => 'સૌરાષ્ટ્ર';
+
+  @override
+  String get regionSouthGujarat => 'દક્ષિણ ગુજરાત';
+
+  @override
+  String get exploreEmptyTitle => 'સામગ્રી ભેગી થઈ રહી છે';
+
+  @override
+  String get categoryEmptyBody =>
+      'આ વિભાગમાં ચકાસેલી માહિતી ઉમેરાઈ રહી છે. જલ્દી પાછા આવજો.';
+
+  @override
+  String get regionEmptyBody =>
+      'આ પ્રદેશની ચકાસેલી કળા, લોકો અને વાર્તાઓ ઉમેરાઈ રહી છે. જલ્દી પાછા આવજો.';
+
+  @override
+  String get searchFieldHint => 'શોધો';
+
+  @override
+  String get searchClear => 'સાફ કરો';
+
+  @override
+  String get searchPromptTitle => 'શું શોધવું છે?';
+
+  @override
+  String get searchPromptBody =>
+      'કળા, કારીગર કે સ્થળનું નામ લખો, અથવા નીચેની શ્રેણી પસંદ કરો.';
+
+  @override
+  String get searchNoResultsTitle => 'કંઈ મળ્યું નહીં';
+
+  @override
+  String searchNoResultsBody(String query) {
+    return '“$query” માટે પરિણામ મળ્યું નથી. બીજા શબ્દથી શોધો અથવા શ્રેણીઓ જુઓ. સામગ્રી હજી ઉમેરાઈ રહી છે.';
+  }
+
+  @override
+  String get searchError => 'શોધ થઈ શકી નહીં';
+
+  @override
+  String get regionOverline => 'ગુજરાતનો પ્રદેશ';
+
+  @override
+  String get regionDraftBadge => 'ડ્રાફ્ટ · ચકાસણી બાકી';
+
+  @override
+  String get regionSectionArtisans => 'કારીગરો';
+
+  @override
+  String get regionSectionStories => 'વાર્તાઓ';
+
+  @override
+  String get regionOtherRegions => 'બીજા પ્રદેશો શોધો';
+
+  @override
+  String get cultureSectionAbout => 'પરિચય';
+
+  @override
+  String get cultureSectionHistory => 'ઇતિહાસ';
+
+  @override
+  String get cultureSectionHowMade => 'કેવી રીતે બને છે';
+
+  @override
+  String get cultureSectionSignificance => 'સાંસ્કૃતિક મહત્વ';
+
+  @override
+  String get cultureSectionMaker => 'કારીગરને મળો';
+
+  @override
+  String get cultureSectionProducts => 'સંબંધિત વસ્તુઓ';
+
+  @override
+  String get cultureSectionPlaces => 'સંબંધિત સ્થળો';
+
+  @override
+  String get cultureSectionStories => 'સંબંધિત વાર્તાઓ';
+
+  @override
+  String get cultureSectionReferences => 'સ્ત્રોતો';
+
+  @override
+  String get cultureSave => 'સાચવો';
+
+  @override
+  String get cultureUnsave => 'સાચવેલું કાઢો';
+
+  @override
+  String get cultureNotFoundTitle => 'આ પાનું મળ્યું નથી';
+
+  @override
+  String get cultureNotFoundBody =>
+      'આ સામગ્રી હજી ઉપલબ્ધ નથી અથવા દૂર કરવામાં આવી છે.';
+
+  @override
+  String get artisanOverline => 'કારીગર';
+
+  @override
+  String get artisanSectionStory => 'તેમની વાર્તા';
+
+  @override
+  String get artisanSectionFamily => 'પારિવારિક પરંપરા';
+
+  @override
+  String get artisanSectionLearned => 'કળા કેવી રીતે શીખ્યા';
+
+  @override
+  String get artisanSectionGallery => 'તેમનું કામ';
+
+  @override
+  String get artisanSectionCrafts => 'તેમની કળા';
+
+  @override
+  String get artisanSectionProducts => 'તેમની બનાવટો';
+
+  @override
+  String get artisanSectionContact => 'સંપર્ક કરો';
+
+  @override
+  String get artisanContactNote =>
+      'કારીગરની સંમતિથી તેમની સંપર્ક માહિતી અહીં દર્શાવી છે.';
+
+  @override
+  String get artisanCall => 'ફોન કરો';
+
+  @override
+  String get artisanWhatsApp => 'WhatsApp';
+
+  @override
+  String get artisanEmail => 'ઈમેઇલ';
+
+  @override
+  String get artisanWebsite => 'વેબસાઇટ';
+
+  @override
+  String get artisanContactFailed => 'આ ખોલી શકાયું નથી';
+
+  @override
+  String artisanGenerations(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count પેઢી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String artisanYears(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count વર્ષનો અનુભવ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get productOverline => 'વસ્તુ';
+
+  @override
+  String get productSectionMaterials => 'સામગ્રી';
+
+  @override
+  String get productSectionMaking => 'બનાવવાની પ્રક્રિયા';
+
+  @override
+  String get productSectionBackground => 'સાંસ્કૃતિક પૃષ્ઠભૂમિ';
+
+  @override
+  String get productSectionPhotos => 'વધુ ફોટા';
+
+  @override
+  String get productSectionMaker => 'બનાવનાર કારીગર';
+
+  @override
+  String get productSectionCraft => 'સંબંધિત કળા';
+
+  @override
+  String get productAvailable => 'ઉપલબ્ધ';
+
+  @override
+  String get productMadeToOrder => 'ઓર્ડર મુજબ બને છે';
+
+  @override
+  String get productUnavailable => 'હાલ ઉપલબ્ધ નથી';
+
+  @override
+  String get productContactHint =>
+      'ખરીદી કે પૂછપરછ માટે કારીગરનો સીધો સંપર્ક કરો.';
+
+  @override
+  String get videoOverline => 'વિડિઓ';
+
+  @override
+  String get storyOverline => 'વાર્તા';
+
+  @override
+  String get videoWatchProcess => 'પ્રક્રિયા જુઓ';
+
+  @override
+  String get videoWatchArtisan => 'વિડિઓ જુઓ';
+
+  @override
+  String get videoPlay => 'ચલાવો';
+
+  @override
+  String get videoPause => 'થોભાવો';
+
+  @override
+  String get videoFullscreen => 'પૂર્ણ સ્ક્રીન';
+
+  @override
+  String get videoCloseFullscreen => 'પૂર્ણ સ્ક્રીન બંધ કરો';
+
+  @override
+  String get videoLoadFailed => 'વિડિઓ ચાલી શક્યો નહીં';
+
+  @override
+  String get videoNoSource => 'આ વિડિઓ હજી ઉપલબ્ધ નથી';
+
+  @override
+  String get videoTranscript => 'લખાણ (ટ્રાન્સક્રિપ્ટ)';
+
+  @override
+  String get videoRelatedTo => 'સંબંધિત';
+
+  @override
+  String get storySectionVideos => 'વિડિઓ';
+
+  @override
+  String get journeySubtitle =>
+      'તમે જે જુઓ છો તે અહીં તમારી સફરની ડાયરીમાં જોડાતું જાય છે.';
+
+  @override
+  String journeyProgress(int explored, int total) {
+    return '$explored / $total પ્રદેશ શોધ્યા';
+  }
+
+  @override
+  String get journeyRegionsTitle => 'પ્રદેશોનો દોર';
+
+  @override
+  String get journeyThreadNote => 'આ દોર સજાવટ માટે છે, ગુજરાતનો નકશો નથી.';
+
+  @override
+  String get journeyRegionExplored => 'શોધ્યું';
+
+  @override
+  String get journeyRegionPending => 'હજી બાકી';
+
+  @override
+  String get journeyContinueTitle => 'સફર ચાલુ રાખો';
+
+  @override
+  String get journeyCultureArtisans => 'શોધેલી સંસ્કૃતિ અને કારીગરો';
+
+  @override
+  String get journeyStoriesVideos => 'ખોલેલી વાર્તાઓ અને વિડિઓ';
+
+  @override
+  String get journeyEmptySection => 'હજી કંઈ નથી.';
+
+  @override
+  String get journeyKindCulture => 'સંસ્કૃતિ';
+
+  @override
+  String get journeyClear => 'મારી સફર સાફ કરો';
+
+  @override
+  String get journeyClearTitle => 'સફર સાફ કરવી છે?';
+
+  @override
+  String get journeyClearBody =>
+      'આ ફક્ત આ ફોનમાંથી તમારી સફરનો ઇતિહાસ કાઢી નાખશે. સાચવેલી વસ્તુઓ રહેશે.';
+
+  @override
+  String get journeyClearConfirm => 'સાફ કરો';
+
+  @override
+  String get journeyPrivacyNote => 'તમારી સફર ફક્ત આ ફોનમાં સંગ્રહાય છે.';
+
+  @override
+  String get savedTitle => 'મારો ગુજરાત સંગ્રહ';
+
+  @override
+  String savedCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count વસ્તુ સાચવી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get savedEmptyTitle => 'હજી કંઈ સાચવ્યું નથી';
+
+  @override
+  String get savedEmptyBody =>
+      'કળા, કારીગર, વાર્તા કે વસ્તુ પર બુકમાર્કનું ચિહ્ન દબાવો. તે અહીં તમારા સંગ્રહમાં જોડાશે.';
+
+  @override
+  String get savedSectionCrafts => 'સાચવેલી કળા';
+
+  @override
+  String get savedSectionArtisans => 'સાચવેલા કારીગરો';
+
+  @override
+  String get savedSectionStories => 'સાચવેલી વાર્તાઓ અને વિડિઓ';
+
+  @override
+  String get savedSectionProducts => 'સાચવેલી વસ્તુઓ';
+
+  @override
+  String get savedDetailsUnavailable => 'વિગતો સાચવાઈ નથી, ખોલવા ટેપ કરો';
+
+  @override
+  String get savedRemoved => 'સાચવેલામાંથી કાઢ્યું';
+
+  @override
+  String get savedUndo => 'પાછું લાવો';
+
+  @override
+  String homeGreetingNamed(String name) {
+    return 'નમસ્તે, $name';
+  }
+
+  @override
+  String get profileTitle => 'મારી પ્રોફાઇલ';
+
+  @override
+  String get profileNameLabel => 'તમારું નામ';
+
+  @override
+  String get profileNameAdd => 'નામ ઉમેરો';
+
+  @override
+  String get profileNameFieldHint => 'તમારું નામ (વૈકલ્પિક)';
+
+  @override
+  String get profileNameHelp =>
+      'આ નામ ફક્ત આ ફોનમાં રહેશે અને હોમ પર શુભેચ્છામાં દેખાશે.';
+
+  @override
+  String get profileEditName => 'નામ બદલો';
+
+  @override
+  String get profileNotifications => 'સૂચનાઓ';
+
+  @override
+  String get profileSettings => 'સેટિંગ્સ';
+
+  @override
+  String get profilePrivacy => 'ગોપનીયતા';
+
+  @override
+  String get profileAbout => 'ગુજરાત સફર વિશે';
+
+  @override
+  String get profileContact => 'સંપર્ક';
+
+  @override
+  String get profileContactSoon => 'સંપર્ક માહિતી ટૂંક સમયમાં ઉમેરાશે';
+
+  @override
+  String get profileComingSoon => 'ટૂંક સમયમાં';
+
+  @override
+  String get settingsLanguage => 'ભાષા';
+
+  @override
+  String get languageGujarati => 'ગુજરાતી';
+
+  @override
+  String get languageEnglish => 'English';
+
+  @override
+  String get settingsReplayOnboarding => 'પરિચય ફરી જુઓ';
+
+  @override
+  String aboutVersion(String version) {
+    return 'સંસ્કરણ $version';
+  }
+
+  @override
+  String get aboutPurpose =>
+      'ગુજરાત સફર ગુજરાતના દરેક ભાગની સંસ્કૃતિને શોધવા, નોંધવા, સાચવવા, જોડવા અને ફેલાવવા માટેની એપ છે.';
+
+  @override
+  String get aboutMission => 'ગુજરાતના દરેક ખૂણાની ઓળખ, ગુજરાતના દરેક ઘર સુધી.';
+
+  @override
+  String get privacyIntro =>
+      'આ એપ તમારું નામ, સંગ્રહ અને સફર ફક્ત આ ફોનમાં રાખે છે. તે કોઈ સર્વર પર મોકલાતાં નથી.';
+
+  @override
+  String get privacyNetwork =>
+      'સામગ્રી, ફોટા અને વિડિઓ ઇન્ટરનેટ પરથી Google Firebase દ્વારા લોડ થાય છે. તેથી તમારું ઇન્ટરનેટ સરનામું (IP) અને ફોનની મૂળભૂત તકનીકી માહિતી તે સેવા સુધી પહોંચે છે.';
+
+  @override
+  String get privacyStoredTitle => 'ફોનમાં શું સંગ્રહાય છે';
+
+  @override
+  String get privacyItemName => 'તમારું નામ, જો તમે ઉમેર્યું હોય';
+
+  @override
+  String get privacyItemSaved => 'તમે સાચવેલી વસ્તુઓ';
+
+  @override
+  String get privacyItemJourney => 'તમે ખોલેલાં પાનાંનો સફર ઇતિહાસ';
+
+  @override
+  String get privacyItemSettings =>
+      'ભાષાની પસંદગી, પરિચય જોયાની નોંધ અને રિપોર્ટ અંગેની તમારી પસંદગી';
+
+  @override
+  String get privacyControlTitle => 'તમારું નિયંત્રણ';
+
+  @override
+  String get privacyControlBody =>
+      'નામ ખાલી કરીને કાઢી શકાય છે. સફર સેટિંગ્સમાંથી સાફ થાય છે. સાચવેલું દરેક વસ્તુમાંથી કાઢી શકાય છે. એપ કાઢી નાખવાથી બધું જતું રહે છે.';
+
+  @override
+  String get analyticsPromptTitle => 'એપ સુધારવામાં મદદ કરશો?';
+
+  @override
+  String get analyticsPromptBody =>
+      'ઉપયોગના આંકડા અને ક્રેશ રિપોર્ટ ભેગા કરવાની મંજૂરી આપશો? તે રેન્ડમ એપ ID સાથે જોડાય છે, તમારા નામ સાથે નહીં, અને તમારા સંગ્રહ કે સફરની માહિતી તેમાં હોતી નથી. સેટિંગ્સમાંથી ગમે ત્યારે બદલી શકાય છે.';
+
+  @override
+  String get analyticsAllow => 'હા, મંજૂરી છે';
+
+  @override
+  String get analyticsDeny => 'ના, આભાર';
+
+  @override
+  String get settingsAnalytics => 'ઉપયોગના આંકડા અને ક્રેશ રિપોર્ટ';
+
+  @override
+  String get settingsAnalyticsHelp =>
+      'રેન્ડમ એપ ID સાથે જોડાય છે, તમારા નામ સાથે નહીં.';
+
+  @override
+  String get privacyItemCache =>
+      'સર્વરથી લીધેલી સામગ્રીની કામચલાઉ નકલ, ઑફલાઇન માટે';
+
+  @override
+  String get privacyOptionalTitle =>
+      'વૈકલ્પિક: ઉપયોગના આંકડા અને ક્રેશ રિપોર્ટ';
+
+  @override
+  String get privacyOptionalBody =>
+      'ફક્ત તમારી મંજૂરી હોય તો જ મોકલાય છે. તેમાં ફોનનું મોડેલ, એપનું સંસ્કરણ, ક્રેશની વિગતો અને રેન્ડમ એપ ID હોય છે. સેટિંગ્સમાંથી ગમે ત્યારે બંધ કરી શકાય છે.';
+
+  @override
+  String get authLoginTitle => 'સાදර આવકાર';
+
+  @override
+  String get authLoginSubtitle => 'ગુજરાતની સાંસ્કૃતિક સફર માટે સાઇન ઇન કરો';
+
+  @override
+  String get authRegisterTitle => 'ખાતું બનાવો';
+
+  @override
+  String get authRegisterSubtitle => 'ગુજરાત સફરમાં જોડાઓ અને તમારી શોધ સાચવો';
+
+  @override
+  String get authForgotPasswordTitle => 'પાસવર્ડ ફરી સેટ કરો';
+
+  @override
+  String get authForgotPasswordSubtitle =>
+      'પાસવર્ડ સેટ કરવા માટે લિંક મેળવવા ઈમેઇલ નાખો';
+
+  @override
+  String get authEmailLabel => 'ઈમેઇલ સરનામું';
+
+  @override
+  String get authEmailHint => 'તમારું ઈમેઇલ સરનામું લખો';
+
+  @override
+  String get authPasswordLabel => 'પાસવર્ડ';
+
+  @override
+  String get authPasswordHint => 'તમારો પાસવર્ડ લખો';
+
+  @override
+  String get authConfirmPasswordLabel => 'પાસવર્ડની ખાતરી કરો';
+
+  @override
+  String get authConfirmPasswordHint => 'પાસવર્ડ ફરીથી લખો';
+
+  @override
+  String get authFullNameLabel => 'પૂરું નામ';
+
+  @override
+  String get authFullNameHint => 'તમારું પૂરું નામ લખો';
+
+  @override
+  String get authLoginButton => 'સાઇન ઇન કરો';
+
+  @override
+  String get authRegisterButton => 'ખાતું બનાવો';
+
+  @override
+  String get authSendResetLinkButton => 'લિંક મોકલો';
+
+  @override
+  String get authForgotPasswordLink => 'પાસવર્ડ ભૂલી ગયા?';
+
+  @override
+  String get authNoAccountPrompt => 'ખાતું નથી?';
+
+  @override
+  String get authAlreadyHaveAccountPrompt => 'પહેલેથી ખાતું છે?';
+
+  @override
+  String get authRegisterLink => 'સાઇન અપ કરો';
+
+  @override
+  String get authLoginLink => 'સાઇન ઇન કરો';
+
+  @override
+  String get authBackToLogin => 'સાઇન ઇન તરફ પાછા જાઓ';
+
+  @override
+  String get authResetEmailSent => 'પાસવર્ડ રીસેટ લિંક ઈમેઇલ પર મોકલી છે.';
+
+  @override
+  String get authSignOut => 'સાઇન આઉટ';
+
+  @override
+  String get authSignOutConfirmTitle => 'સાઇન આઉટ કરવું છે?';
+
+  @override
+  String get authSignOutConfirmBody =>
+      'શું તમે ગુજરાત સફરમાંથી સાઇન આઉટ કરવા માગો છો?';
+
+  @override
+  String get authValEmailRequired => 'કૃપા કરીને ઈમેઇલ લખો';
+
+  @override
+  String get authValEmailInvalid => 'કૃપા કરીને સાચું ઈમેઇલ સરનામું લખો';
+
+  @override
+  String get authValPasswordRequired => 'કૃપા કરીને પાસવર્ડ લખો';
+
+  @override
+  String get authValPasswordLength => 'પાસવર્ડ ઓછામાં ઓછો 6 અક્ષરનો હોવો જોઈએ';
+
+  @override
+  String get authValNameRequired => 'કૃપા કરીને તમારું નામ લખો';
+
+  @override
+  String get authValPasswordMatch => 'પાસવર્ડ સરખા નથી';
+
+  @override
+  String get authErrorUserNotFound => 'આ ઈમેઇલવાળું ખાતું મળ્યું નથી';
+
+  @override
+  String get authErrorWrongPassword => 'પાસવર્ડ ખોટો છે. ફરી પ્રયત્ન કરો.';
+
+  @override
+  String get authErrorEmailInUse => 'આ ઈમેઇલથી ખાતું પહેલેથી જ નોંધાયેલું છે';
+
+  @override
+  String get authErrorWeakPassword => 'આ પાસવર્ડ ખૂબ નબળો છે';
+
+  @override
+  String get authErrorInvalidEmail => 'ઈમેઇલનું ફોર્મેટ સાચું નથી';
+
+  @override
+  String get authErrorDefault =>
+      'પ્રમાણીકરણ નિષ્ફળ ગયું. માહિતી ચકાસી ફરી પ્રયાસ કરો.';
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292890525637",
+    "project_id": "gujarat-safar",
+    "storage_bucket": "gujarat-safar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292890525637:android:d8dc9127e610077f3315ac",
+        "android_client_info": {
+          "package_name": "com.gujaratsafar.gujarat_safar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZkPQULcPq6eOt4CLRqQCbwOqxCZ2qPgE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

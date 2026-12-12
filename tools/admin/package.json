@@ -1,0 +1,11 @@
+{
+  "name": "gujarat-safar-admin",
+  "private": true,
+  "version": "0.1.0",
+  "engines": { "node": ">=18.3" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "cli": "node src/cli.js"
+  },
+  "dependencies": { "firebase-admin": "^12.0.0" }
+}

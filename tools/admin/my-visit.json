@@ -1,0 +1,35 @@
+{
+  "culture": [
+    {
+      "id": "practice-craft",
+      "category": "crafts",
+      "title": { "gu": "Practice Craft", "en": "Practice Craft" },
+      "location": { "gu": "Practice Place" },
+      "about": { "gu": "Practice text only. Not real culture." },
+      "makers": ["practice-maker"],
+      "products": ["practice-product"],
+      "references": ["Practice run, not a real source"]
+    }
+  ],
+  "artisans": [
+    {
+      "id": "practice-maker",
+      "name": { "gu": "Practice Maker" },
+      "craft": { "gu": "Practice Craft" },
+      "about": { "gu": "Practice text only. Not a real person." },
+      "crafts": ["practice-craft"],
+      "references": ["Practice run, not a real source"]
+    }
+  ],
+  "products": [
+    {
+      "id": "practice-product",
+      "name": { "gu": "Practice Product" },
+      "description": { "gu": "Practice text only. Not a real product." },
+      "availability": "unknown",
+      "artisan": "practice-maker",
+      "craft": "practice-craft",
+      "references": ["Practice run, not a real source"]
+    }
+  ]
+}

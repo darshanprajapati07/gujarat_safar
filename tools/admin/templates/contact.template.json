@@ -1,0 +1,15 @@
+{
+  "_note": "One file per artisan. Only use after the artisan has agreed. Numbers need the country code.",
+  "artisanId": "fill-in-artisan-id",
+  "phone": "+FILL-IN",
+  "whatsapp": "+FILL-IN",
+  "email": "fill-in@example.invalid",
+  "website": "https://FILL-IN.invalid",
+  "consent": {
+    "givenAt": "2025-01-31",
+    "method": "written",
+    "_method_options": "written | recorded-verbal | in-person-form",
+    "givenBy": "FILL IN: the artisan's name, or the family member who agreed",
+    "note": "FILL IN: where the signed form or recording is kept"
+  }
+}

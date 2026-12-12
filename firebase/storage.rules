@@ -1,0 +1,30 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function staff() {
+      return request.auth != null
+        && request.auth.token.get('role', '') in ['editor', 'verifier'];
+    }
+    function verifier() {
+      return request.auth != null && request.auth.token.get('role', '') == 'verifier';
+    }
+    function image() {
+      return request.resource.contentType.matches('image/(jpeg|png|webp)')
+        && request.resource.size < 10 * 1024 * 1024;
+    }
+    function video() {
+      return request.resource.contentType == 'video/mp4'
+        && request.resource.size < 100 * 1024 * 1024;
+    }
+
+    // Public files: readable by link, not listable. Only verifiers publish.
+    match /images/{allPaths=**} { allow get: if true; allow create: if verifier() && image(); }
+    match /videos/{allPaths=**} { allow get: if true; allow create: if verifier() && video(); }
+
+    // Private until verified: staff only.
+    match /drafts/images/{allPaths=**} { allow read, delete: if staff(); allow create: if staff() && image(); }
+    match /drafts/videos/{allPaths=**} { allow read, delete: if staff(); allow create: if staff() && video(); }
+
+    match /{allPaths=**} { allow read, write: if false; }
+  }
+}

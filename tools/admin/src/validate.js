@@ -1,0 +1,263 @@
+'use strict';
+
+const { SCHEMAS, REGIONS } = require('./schema');
+
+const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
+const MAX_TEXT = 20000;
+const MAX_LIST = 100;
+const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+
+function httpsUrl(v) {
+  if (typeof v !== 'string') return null;
+  const s = v.trim();
+  try {
+    const u = new URL(s);
+    return u.protocol === 'https:' && u.hostname ? s : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Phone numbers must carry the country code ("+..."), 7-15 digits. */
+function phoneOk(v) {
+  if (typeof v !== 'string') return false;
+  const t = v.trim();
+  if (!/^\+[\d\s\-()]+$/.test(t)) return false;
+  const digits = t.replace(/\D/g, '').length;
+  return digits >= 7 && digits <= 15;
+}
+
+const emailOk = (v) => typeof v === 'string' && EMAIL_RE.test(v.trim());
+
+function checkText(v, path, errors) {
+  if (!isObj(v)) {
+    errors.push(`${path}: must look like {"gu": "...", "en": "..."}`);
+    return undefined;
+  }
+  const extra = Object.keys(v).filter((k) => k !== 'gu' && k !== 'en');
+  if (extra.length) errors.push(`${path}: unknown key(s) ${extra.join(', ')}`);
+  const gu = typeof v.gu === 'string' ? v.gu.trim() : '';
+  if (!gu) {
+    errors.push(`${path}.gu: Gujarati text is required`);
+    return undefined;
+  }
+  if (gu.length > MAX_TEXT) {
+    errors.push(`${path}.gu: longer than ${MAX_TEXT} characters`);
+    return undefined;
+  }
+  const out = { gu };
+  if (v.en !== undefined) {
+    if (typeof v.en !== 'string') errors.push(`${path}.en: must be text`);
+    else if (v.en.length > MAX_TEXT) errors.push(`${path}.en: too long`);
+    else if (v.en.trim()) out.en = v.en.trim();
+  }
+  return out;
+}
+
+function checkList(v, path, errors, item) {
+  if (!Array.isArray(v)) {
+    errors.push(`${path}: must be a list`);
+    return undefined;
+  }
+  if (v.length > MAX_LIST) {
+    errors.push(`${path}: more than ${MAX_LIST} entries`);
+    return undefined;
+  }
+  return v.map((x, i) => item(x, `${path}[${i}]`)).filter((x) => x !== undefined);
+}
+
+function checkRef(v, kinds, path, errors) {
+  let id;
+  let kind;
+  if (typeof v === 'string') {
+    if (kinds.length !== 1) {
+      errors.push(`${path}: write {"id": "...", "kind": "${kinds.join('|')}"}`);
+      return undefined;
+    }
+    id = v;
+    kind = kinds[0];
+  } else if (isObj(v)) {
+    id = v.id;
+    kind = v.kind !== undefined ? v.kind : kinds.length === 1 ? kinds[0] : undefined;
+  } else {
+    errors.push(`${path}: must be an id string or an object`);
+    return undefined;
+  }
+  if (typeof id !== 'string' || !ID_RE.test(id)) {
+    errors.push(`${path}: bad id (lowercase letters, digits and hyphens only)`);
+    return undefined;
+  }
+  if (!kinds.includes(kind)) {
+    errors.push(`${path}: kind must be one of ${kinds.join(', ')}`);
+    return undefined;
+  }
+  if (kind === 'place') {
+    if (typeof v === 'string') {
+      return { id: v.trim(), kind: 'place' };
+    }
+    if (isObj(v)) {
+      const allowed = new Set(['id', 'kind', 'title', 'subtitle', 'imageUrl']);
+      const extra = Object.keys(v).filter((k) => !allowed.has(k));
+      if (extra.length) errors.push(`${path}: unknown key(s) ${extra.join(', ')}`);
+      const out = { id, kind: 'place' };
+      if (v.title !== undefined) {
+        const title = checkText(v.title, `${path}.title`, errors);
+        if (title) out.title = title;
+      }
+      if (v.subtitle !== undefined) {
+        const s = checkText(v.subtitle, `${path}.subtitle`, errors);
+        if (s) out.subtitle = s;
+      }
+      if (v.imageUrl !== undefined) {
+        const u = httpsUrl(v.imageUrl);
+        if (u) out.imageUrl = u;
+        else errors.push(`${path}.imageUrl: must be an https link`);
+      }
+      return out;
+    }
+    return { id, kind: 'place' };
+  }
+  if (isObj(v)) {
+    const extra = Object.keys(v).filter((k) => k !== 'id' && k !== 'kind');
+    if (extra.length) {
+      errors.push(`${path}: unknown key(s) ${extra.join(', ')} (titles are filled in automatically)`);
+    }
+  }
+  return { id, kind };
+}
+
+function checkImage(v, path, errors) {
+  if (!isObj(v)) {
+    errors.push(`${path}: must look like {"url": "https://...", "description": {...}}`);
+    return undefined;
+  }
+  const extra = Object.keys(v).filter((k) => k !== 'url' && k !== 'description');
+  if (extra.length) errors.push(`${path}: unknown key(s) ${extra.join(', ')}`);
+  const url = httpsUrl(v.url);
+  if (!url) {
+    errors.push(`${path}.url: must be an https link`);
+    return undefined;
+  }
+  const out = { url };
+  if (v.description !== undefined) {
+    const d = checkText(v.description, `${path}.description`, errors);
+    if (d) out.description = d;
+  }
+  return out;
+}
+
+function checkField(type, v, path, errors) {
+  if (typeof type === 'string') {
+    switch (type) {
+      case 'text':
+        return checkText(v, path, errors);
+      case 'texts':
+        return checkList(v, path, errors, (x, p) => checkText(x, p, errors));
+      case 'str':
+      case 'strs': {
+        const one = (x, p) => {
+          if (typeof x === 'string' && x.trim() && x.length <= MAX_TEXT) return x.trim();
+          errors.push(`${p}: must be non-empty text`);
+          return undefined;
+        };
+        return type === 'str' ? one(v, path) : checkList(v, path, errors, one);
+      }
+      case 'url': {
+        const u = httpsUrl(v);
+        if (!u) errors.push(`${path}: must be an https link`);
+        return u || undefined;
+      }
+      case 'int':
+        if (Number.isInteger(v) && v > 0 && v < 1e7) return v;
+        errors.push(`${path}: must be a positive whole number`);
+        return undefined;
+      case 'bool':
+        if (typeof v === 'boolean') return v;
+        errors.push(`${path}: must be true or false`);
+        return undefined;
+      case 'images':
+        return checkList(v, path, errors, (x, p) => checkImage(x, p, errors));
+      default:
+        throw new Error(`schema bug: unknown type ${type}`);
+    }
+  }
+  if (type.oneOf) {
+    if (type.oneOf.includes(v)) return v;
+    errors.push(`${path}: must be one of ${type.oneOf.join(', ')}`);
+    return undefined;
+  }
+  if (type.ref) return checkRef(v, type.ref, path, errors);
+  return checkList(v, path, errors, (x, p) => checkRef(x, type.refs, p, errors));
+}
+
+/** Checks one document. `clean` is the normalised copy that gets stored. */
+function validateDoc(collection, id, raw) {
+  const schema = SCHEMAS[collection];
+  if (!schema) return { errors: [`unknown collection "${collection}"`], clean: {} };
+  const errors = [];
+  const at = `${collection}/${id}`;
+  if (collection === 'regions') {
+    if (!REGIONS.includes(id)) errors.push(`${at}: id must be one of ${REGIONS.join(', ')}`);
+  } else if (!ID_RE.test(id)) {
+    errors.push(`${at}: id must be lowercase letters, digits and hyphens`);
+  }
+  if (!isObj(raw)) return { errors: [...errors, `${at}: must be an object`], clean: {} };
+
+  const clean = {};
+  for (const [key, value] of Object.entries(raw)) {
+    if (key === 'id' || key.startsWith('_')) continue;
+    const type = schema.fields[key];
+    if (!type) {
+      errors.push(`${at}.${key}: unknown field`);
+      continue;
+    }
+    const v = checkField(type, value, `${at}.${key}`, errors);
+    if (v !== undefined) clean[key] = v;
+  }
+  for (const r of schema.required || []) {
+    if (!(r in clean)) errors.push(`${at}.${r}: required`);
+  }
+  return { errors, clean };
+}
+
+/** A bundle is {"culture": [...], "artisans": [...], ...}. */
+function parseBundle(bundle) {
+  const errors = [];
+  const items = [];
+  if (!isObj(bundle)) return { errors: ['the file must contain a JSON object'], items };
+  const seen = new Set();
+  for (const [collection, list] of Object.entries(bundle)) {
+    if (collection.startsWith('_')) continue;
+    if (!SCHEMAS[collection]) {
+      errors.push(`unknown top-level key "${collection}"`);
+      continue;
+    }
+    if (!Array.isArray(list)) {
+      errors.push(`${collection}: must be a list`);
+      continue;
+    }
+    list.forEach((raw, i) => {
+      const id = isObj(raw) ? raw.id : undefined;
+      if (typeof id !== 'string') {
+        errors.push(`${collection}[${i}]: "id" is required`);
+        return;
+      }
+      const key = `${collection}/${id}`;
+      if (seen.has(key)) {
+        errors.push(`${key}: listed twice`);
+        return;
+      }
+      seen.add(key);
+      const r = validateDoc(collection, id, raw);
+      errors.push(...r.errors);
+      items.push({ collection, id, key, clean: r.clean });
+    });
+  }
+  return { errors, items };
+}
+
+module.exports = {
+  ID_RE, httpsUrl, phoneOk, emailOk, isObj, validateDoc, parseBundle,
+};

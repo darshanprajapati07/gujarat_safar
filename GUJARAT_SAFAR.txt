@@ -1,0 +1,2026 @@
+# GUJARAT SAFAR
+
+## Complete Product, UI/UX, Design System & Development Specification
+
+You are a senior product designer, Flutter architect, UI/UX designer, Firebase architect, and mobile application developer.
+
+We are building a premium cultural discovery application called:
+
+# “ગુજરાત સફર”
+
+## Gujarat Safar
+
+The purpose of this application is not simply to provide information about Gujarat.
+
+Its purpose is to **discover, document, preserve, connect, celebrate and spread the culture of every part of Gujarat**.
+
+The long-term vision is:
+
+> **ગુજરાતના દરેક ઘર સુધી ગુજરાતના દરેક ખૂણાનું culture પહોંચાડવું.**
+>
+> Bring the culture of every corner of Gujarat into every Gujarati home, and eventually introduce Gujarat's living culture to the world.
+
+The application should help people discover:
+
+* Gujarati folk culture
+* regional traditions
+* folk literature
+* folk songs
+* folk dance
+* traditional clothing
+* handicrafts
+* artisans
+* traditional food
+* festivals
+* heritage sites
+* local stories
+* traditional skills
+* regional products
+* cultural history
+* people preserving traditional arts
+
+The application should also help users discover the actual people behind these traditions.
+
+For example:
+
+A user discovers Patola in Patan.
+
+They should not only see information about Patola.
+
+They should be able to:
+
+1. Learn about Patola
+2. See its history
+3. Understand how it is made
+4. Watch the making process
+5. Meet the artisan/family
+6. See their story
+7. See their location
+8. Discover their products
+9. Save the craft
+10. Eventually contact/buy from the maker
+
+The ultimate objective is to make Gujarat's culture **visible, accessible, relevant and loved by the next generation**, while helping traditional artisans and cultural practitioners receive recognition and economic opportunities.
+
+---
+
+# 1. CORE BRAND PHILOSOPHY
+
+The app should communicate:
+
+> **Modern technology, rooted in Gujarat.**
+
+The app must NOT look like an old-fashioned government portal, textbook, or generic tourism application.
+
+It should feel:
+
+* premium
+* emotional
+* modern
+* warm
+* authentic
+* artistic
+* culturally rich
+* easy to use
+* globally presentable
+
+The design philosophy is:
+
+> **70% Modern UI**
+>
+> **20% Gujarati Heritage**
+>
+> **10% Folk-art decoration**
+
+Traditional design should be FELT rather than forced into every component.
+
+Do not put Gujarati motifs everywhere.
+
+Use culture intelligently through:
+
+* typography
+* colors
+* photography
+* textile textures
+* patterns
+* illustrations
+* icons
+* borders
+* storytelling
+* animations
+* micro-interactions
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use:
+
+## Frontend
+
+Flutter
+
+## Programming language
+
+Dart
+
+## Platforms
+
+* Android
+* iOS
+
+Use a single Flutter codebase for both.
+
+## Backend
+
+Firebase
+
+Use:
+
+* Firebase Authentication when required
+* Cloud Firestore
+* Firebase Storage
+* Firebase Analytics
+* Firebase Crashlytics
+* Firebase Cloud Messaging when required
+
+The architecture must allow future expansion.
+
+Do NOT create a throwaway prototype architecture.
+
+---
+
+# 3. DEVELOPMENT PHILOSOPHY
+
+IMPORTANT:
+
+Do NOT build the entire application in one step.
+
+Build it incrementally.
+
+The development order should be:
+
+PHASE 0
+Project foundation
+
+↓
+
+PHASE 1
+Brand & Design System
+
+↓
+
+PHASE 2
+Splash Screen
+
+↓
+
+PHASE 3
+Onboarding
+
+↓
+
+PHASE 4
+Home
+
+↓
+
+PHASE 5
+Explore
+
+↓
+
+PHASE 6
+Regional Gujarat
+
+↓
+
+PHASE 7
+Culture Detail
+
+↓
+
+PHASE 8
+Artisan Detail
+
+↓
+
+PHASE 9
+Product Detail
+
+↓
+
+PHASE 10
+Video / Stories
+
+↓
+
+PHASE 11
+Gujarat Journey / Map
+
+↓
+
+PHASE 12
+Saved / Collections
+
+↓
+
+PHASE 13
+Profile
+
+↓
+
+PHASE 14
+Firebase integration
+
+↓
+
+PHASE 15
+Admin/content management architecture
+
+↓
+
+PHASE 16
+Performance
+
+↓
+
+PHASE 17
+Testing
+
+↓
+
+PHASE 18
+Android release
+
+↓
+
+PHASE 19
+iOS release
+
+Only work on the current phase unless explicitly asked to continue.
+
+At the end of every phase:
+
+1. Explain what was implemented.
+2. Explain which files were created/modified.
+3. Explain how to test it.
+4. Identify the next logical phase.
+5. Do not unnecessarily rewrite existing code.
+
+---
+
+# 4. BRAND NAME
+
+Primary Gujarati brand:
+
+## ગુજરાત સફર
+
+English:
+
+## Gujarat Safar
+
+Possible brand philosophy:
+
+> Our Culture • Our Pride • Our Gujarat
+
+Gujarati conceptual meaning:
+
+> એક સફર ગુજરાતની ઓળખની.
+
+The exact tagline can be refined later, but the core brand name must remain:
+
+**ગુજરાત સફર**
+
+---
+
+# 5. BRAND COLORS
+
+Use this exact base palette.
+
+## Primary
+
+Heritage Maroon
+
+```text
+#8B1E2D
+```
+
+## Dark Maroon
+
+```text
+#681521
+```
+
+## Terracotta
+
+```text
+#D66A2C
+```
+
+## Gujarati Gold
+
+```text
+#D4A72C
+```
+
+## Peacock / Cultural Green
+
+```text
+#236B55
+```
+
+## Heritage Blue
+
+```text
+#24527A
+```
+
+## Main Cream
+
+```text
+#FFF8E8
+```
+
+## Warm White
+
+```text
+#FFFDF7
+```
+
+## Deep Brown
+
+```text
+#3B2922
+```
+
+## Muted Brown
+
+```text
+#806B61
+```
+
+## Border
+
+```text
+#E8D8C4
+```
+
+## Light Maroon
+
+```text
+#F6E8EA
+```
+
+## Light Gold
+
+```text
+#FAF1D8
+```
+
+Use the following approximate visual ratio:
+
+```text
+Cream / Warm White     60–70%
+Maroon                10–15%
+Photography           10–15%
+Gold                   ~5%
+Green / Blue / Orange  5–10%
+```
+
+Do not make every screen extremely colorful.
+
+The interface should remain elegant.
+
+---
+
+# 6. TYPOGRAPHY
+
+Use:
+
+## Gujarati UI font
+
+Noto Sans Gujarati
+
+## Gujarati heritage headings
+
+Noto Serif Gujarati
+
+## English
+
+Noto Sans
+
+Typography hierarchy:
+
+```text
+Display        32 px / Bold
+H1             28 px / Bold
+H2             24 px / SemiBold
+H3             20 px / SemiBold
+Title          18 px / SemiBold
+Body Large     16 px / Regular
+Body           14 px / Regular
+Body Small     13 px / Regular
+Caption        12 px / Medium
+Button         14 px / SemiBold
+Overline       11 px / Bold
+```
+
+Use Gujarati Serif typography primarily for important cultural/heritage headings.
+
+Use Sans Gujarati for normal UI.
+
+Logo typography can be custom/artistic and does NOT need to use the UI font.
+
+---
+
+# 7. GLOBAL SPACING SYSTEM
+
+Use a consistent 4-based spacing system:
+
+```text
+4
+8
+12
+16
+20
+24
+32
+40
+48
+64
+```
+
+Standard screen horizontal padding:
+
+```text
+16 px
+```
+
+Never randomly use 13, 17, 23 etc. unless there is a strong visual reason.
+
+---
+
+# 8. BORDER RADIUS
+
+Use:
+
+```text
+Small       8 px
+Medium      12 px
+Large       16 px
+XL          20 px
+Pill        999 px
+```
+
+Recommended:
+
+Buttons: 12
+
+Cards: 16
+
+Images: 16
+
+Chips: 999
+
+Bottom sheets: 24 top corners
+
+---
+
+# 9. GLOBAL APP BACKGROUND
+
+This is a very important part of the Gujarat Safar identity.
+
+Do NOT use a plain white background.
+
+The application should have a very subtle **woven Gujarati textile background**.
+
+The base should be:
+
+```text
+Warm Cream
+approximately #FFF8E8
+```
+
+The background should visually resemble **light, fine woven fabric**.
+
+The fabric texture must show:
+
+* very thin horizontal threads
+* very thin vertical threads
+* actual warp and weft arrangement
+* tiny square gaps between threads
+* gaps small enough to be subtle but visible to the naked eye
+* natural textile irregularity
+* soft cream/off-white thread color
+* extremely subtle depth
+
+The user should be able to look closely and realize:
+
+> “This is woven fabric.”
+
+It should NOT look like:
+
+* paper grain
+* noise texture
+* concrete
+* marble
+* generic beige texture
+
+It must look like a **fine traditional textile**, while still being modern.
+
+The textile texture must be very subtle so text remains readable.
+
+The base background remains light cream.
+
+---
+
+# 10. BACKGROUND DECORATIVE LANGUAGE
+
+Use subtle Gujarati textile-inspired decorative elements around selected areas.
+
+Possible inspirations:
+
+* Bandhani-inspired dots
+* Kutch embroidery geometry
+* Gujarati folk motifs
+* textile borders
+* small floral motifs
+* thread-like curves
+* traditional tassel details
+* subtle geometric patterns
+
+Do not overload every screen.
+
+The background should remain mostly empty in the central content area.
+
+Use decorative elements primarily around:
+
+* edges
+* corners
+* section separators
+* empty states
+* special cultural screens
+
+The main content area must remain clean.
+
+---
+
+# 11. CARD SYSTEM
+
+Default card:
+
+```text
+Background: #FFFDF7
+Border: #E8D8C4
+Radius: 16 px
+Elevation: 1–2
+Padding: 16 px
+```
+
+Use very subtle shadows.
+
+Avoid modern glassmorphism.
+
+Avoid excessive gradients.
+
+Avoid huge shadows.
+
+Cards should feel like premium editorial/product cards.
+
+---
+
+# 12. BUTTON SYSTEM
+
+## Primary
+
+Background:
+
+```text
+#8B1E2D
+```
+
+Text:
+
+```text
+#FFF8E8
+```
+
+Height:
+
+```text
+48 px
+```
+
+Radius:
+
+```text
+12 px
+```
+
+Horizontal padding:
+
+```text
+20 px
+```
+
+## Secondary
+
+Transparent / Warm White background
+
+Border:
+
+```text
+#8B1E2D
+```
+
+Text:
+
+```text
+#8B1E2D
+```
+
+## Special Gold CTA
+
+Background:
+
+```text
+#D4A72C
+```
+
+Text:
+
+```text
+#3B2922
+```
+
+Use Gold buttons sparingly.
+
+---
+
+# 13. CHIP SYSTEM
+
+Pill-shaped.
+
+Height approximately:
+
+```text
+32 px
+```
+
+Example:
+
+```text
+હસ્તકલા
+પરંપરાગત
+પાટણ
+Handwoven
+Heritage
+સ્થાનિક
+```
+
+Default background:
+
+```text
+#F6E8EA
+```
+
+Text:
+
+```text
+#8B1E2D
+```
+
+---
+
+# 14. ICON SYSTEM
+
+Use a consistent rounded-outline icon language.
+
+Stroke:
+
+approximately 1.8–2 px.
+
+Icons should feel:
+
+* simple
+* elegant
+* friendly
+* modern
+
+Important cultural categories should have custom SVG/illustrated icons.
+
+Examples:
+
+Food:
+Gujarati thali
+
+Craft:
+embroidery/textile motif
+
+Music:
+dhol/traditional instrument
+
+Dance:
+Garba/folk dancer
+
+Literature:
+traditional manuscript/book
+
+Heritage:
+stepwell/heritage architecture
+
+Journey:
+Gujarat map + route
+
+Artisan:
+hand + craft
+
+Festival:
+folk decorative motif
+
+Do NOT use emojis as final UI icons.
+
+---
+
+# 15. NAVIGATION
+
+Use 5-item bottom navigation:
+
+```text
+Home
+Explore
+Journey
+Saved
+Profile
+```
+
+The navigation should be minimal and elegant.
+
+Selected state:
+
+Maroon
+
+Selected indicator:
+
+Light Maroon
+
+Unselected:
+
+Muted Brown
+
+Bottom navigation height:
+
+approximately 70 px.
+
+Journey can receive slightly stronger visual emphasis because the Gujarat journey is a major part of the product.
+
+---
+
+# 16. MAIN APP INFORMATION ARCHITECTURE
+
+The app should eventually contain:
+
+```text
+Home
+│
+├── Featured Culture
+├── Featured Artisan
+├── Featured Product
+├── Featured Story
+├── Discover Gujarat
+└── Continue Journey
+
+
+Explore
+│
+├── Regions
+├── Handicrafts
+├── Folk Music
+├── Folk Dance
+├── Food
+├── Literature
+├── Festivals
+├── Heritage
+├── People & Stories
+└── Local Products
+
+
+Journey
+│
+├── Gujarat Map
+├── Visited Places
+├── Current Journey
+└── Journey History
+
+
+Saved
+│
+├── Saved Crafts
+├── Saved Places
+├── Saved Artisans
+├── Saved Stories
+└── Saved Products
+
+
+Profile
+│
+├── My Profile
+├── My Journey
+├── My Collection
+├── Notifications
+├── Settings
+├── About Gujarat Safar
+└── Contact
+```
+
+---
+
+# 17. HOME SCREEN
+
+The Home screen must immediately communicate Gujarat.
+
+Suggested structure:
+
+```text
+Greeting
+
+ગુજરાતને ફરીથી શોધો
+
+Search
+
+Featured Story / Hero
+
+Explore Gujarat
+
+Culture Categories
+
+Featured Craft
+
+Featured Artisan
+
+Featured Place
+
+Your Journey
+
+Recently Discovered
+```
+
+The Home screen should be image-driven.
+
+Use real photography wherever available.
+
+---
+
+# 18. EXPLORE SCREEN
+
+The Explore screen is the main discovery hub.
+
+Categories:
+
+```text
+હસ્તકલા
+લોકસંગીત
+લોકનૃત્ય
+ખાણીપીણી
+લોકસાહિત્ય
+તહેવારો
+વારસો
+સ્થળો
+લોકો અને વાર્તાઓ
+સ્થાનિક વસ્તુઓ
+```
+
+Each category should have its own visual identity but still belong to the same design system.
+
+---
+
+# 19. REGIONAL GUJARAT
+
+The app must represent Gujarat geographically.
+
+At minimum consider:
+
+* Kutch
+* North Gujarat
+* Central Gujarat
+* East/Panchmahal belt
+* Saurashtra
+* South Gujarat
+
+However:
+
+IMPORTANT:
+
+Do not invent or incorrectly assign cultural elements to regions.
+
+Cultural associations must be researched and verified before publishing.
+
+For example, the visual map should not randomly place a camel, monument, craft or food in a region just because it looks attractive.
+
+Every cultural element shown geographically must have a defensible regional connection.
+
+---
+
+# 20. REGIONAL VISUAL LANGUAGE
+
+Examples of visual storytelling:
+
+## Kutch
+
+Potential visual themes:
+
+* Rann / salt landscape
+* embroidery
+* Ajrakh
+* traditional textiles
+* camel
+* Kutch craft traditions
+
+## North Gujarat
+
+Potential themes:
+
+* Patan Patola
+* Modhera
+* Rani ki Vav
+* regional textile/craft heritage
+
+## Central Gujarat
+
+Potential themes:
+
+* Ahmedabad heritage
+* Vadodara cultural traditions
+* local crafts
+* architecture
+* festivals and performing arts
+
+## East / Panchmahal
+
+Potential themes:
+
+* tribal traditions
+* folk art
+* Pithora-related traditions where appropriately documented
+* local festivals
+
+## Saurashtra
+
+Potential themes:
+
+* coastal heritage
+* Somnath
+* Dwarka
+* regional folk traditions
+* embroidery/crafts
+* local food
+
+## South Gujarat
+
+Potential themes:
+
+* tribal traditions
+* forest/nature
+* local crafts
+* folk music
+* regional cuisine
+
+These are starting examples only.
+
+The final content must be verified from reliable sources and local practitioners.
+
+---
+
+# 21. CULTURE DETAIL PAGE
+
+Every cultural item should have a rich detail page.
+
+Example:
+
+## Patola
+
+```text
+Large image
+
+Patola
+પટોળું
+
+📍 Patan, Gujarat
+
+Tags
+
+About
+
+History
+
+How it is made
+
+Cultural significance
+
+Watch the process
+
+Meet the maker
+
+Related products
+
+Related places
+
+Related stories
+
+Save
+Share
+```
+
+The page should feel editorial and premium.
+
+---
+
+# 22. ARTISAN DETAIL PAGE
+
+The artisan is one of the most important parts of the app.
+
+Example:
+
+```text
+Artisan photograph
+
+Name
+
+Location
+
+Craft
+
+Years / generations involved
+
+About the artisan
+
+Their story
+
+Their family tradition
+
+How they learned the craft
+
+Their work
+
+Photo gallery
+
+Video
+
+Products
+
+Contact / Buy
+```
+
+The artisan should never feel like an anonymous seller.
+
+The app should communicate:
+
+> There is a person and a family behind this culture.
+
+---
+
+# 23. PRODUCT DETAIL PAGE
+
+Example:
+
+```text
+Product images
+
+Product name
+
+Craft category
+
+Location
+
+Artisan
+
+Description
+
+Materials
+
+Making process
+
+Cultural background
+
+Price (if available)
+
+Availability
+
+Artisan profile
+
+Contact / Buy
+
+Save
+
+Share
+```
+
+Do not turn the application into a generic e-commerce marketplace in the first version.
+
+Culture and story should remain the primary experience.
+
+Commerce should support the cultural mission.
+
+---
+
+# 24. VIDEO / STORY EXPERIENCE
+
+Video content is an important part of the user's Gujarat journey.
+
+Video categories can include:
+
+* artisan stories
+* craft-making process
+* folk music
+* folk dance
+* regional food
+* festivals
+* travel
+* heritage
+* interviews
+
+Every video should connect back to culture/location/person whenever possible.
+
+---
+
+# 25. GUJARAT JOURNEY
+
+This is one of the most distinctive features.
+
+The user should be able to see:
+
+```text
+My Gujarat Journey
+```
+
+with a Gujarat map.
+
+The map can show:
+
+* visited places
+* saved places
+* current journey
+* discovered crafts
+* artisans discovered
+* stories watched
+
+Example:
+
+```text
+Kutch
+   ↓
+Saurashtra
+   ↓
+Patan
+   ↓
+Ahmedabad
+   ↓
+Vadodara
+   ↓
+South Gujarat
+```
+
+The journey should feel like a visual travel diary.
+
+Use subtle animated route drawing.
+
+---
+
+# 26. SAVED / COLLECTION
+
+Users should be able to save:
+
+* crafts
+* products
+* artisans
+* places
+* stories
+* videos
+
+The saved section can eventually become:
+
+> “My Gujarat Collection”
+
+This directly supports the mission of bringing Gujarat into people's homes.
+
+---
+
+# 27. PROFILE
+
+Profile should remain simple.
+
+Possible sections:
+
+```text
+Profile
+
+My Journey
+
+My Collection
+
+Visited Places
+
+Saved Culture
+
+Notifications
+
+Settings
+
+About Gujarat Safar
+
+Contact
+```
+
+---
+
+# 28. LOGO DIRECTION
+
+The logo should represent the entire mission.
+
+The visual concept can combine:
+
+* Gujarat map
+* regional cultural elements
+* textile
+* folk dance
+* heritage
+* craft
+* travel/journey
+
+But the elements must be geographically and culturally appropriate.
+
+The Gujarat map should not contain randomly placed regional objects.
+
+The logo should feel like it was created by a professional branding designer, not an AI-generated collage.
+
+It should work in:
+
+* full logo
+* app icon
+* splash screen
+* social media
+* website
+* merchandise
+* watermark
+
+---
+
+# 29. ANIMATION SYSTEM
+
+Animations should be subtle.
+
+Standard:
+
+```text
+100–150ms
+micro interaction
+
+200ms
+button/card interaction
+
+250ms
+standard UI transition
+
+300ms
+page transition
+
+300–400ms
+hero/content transition
+```
+
+Use:
+
+```text
+Curves.easeOut
+```
+
+or other natural Material motion curves.
+
+Avoid:
+
+* excessive bouncing
+* spinning everything
+* flashy transitions
+* unnecessary particle effects
+
+Special branded animations can include:
+
+* textile thread drawing
+* Gujarat map route drawing
+* heart/save animation
+* subtle folk motif fade
+* image reveal
+
+---
+
+# 30. SHADOW SYSTEM
+
+Use very subtle shadows.
+
+Normal card:
+
+```text
+blurRadius: 8
+offset: (0,3)
+low opacity
+```
+
+No strong black shadows.
+
+The application should feel like premium editorial design.
+
+---
+
+# 31. ACCESSIBILITY
+
+The application must remain usable.
+
+Ensure:
+
+* readable contrast
+* minimum touch targets around 44–48 px
+* scalable text
+* semantic labels
+* screen-reader friendly labels
+* meaningful button names
+* no information conveyed only through color
+* images can have descriptions where appropriate
+
+Do not sacrifice usability for decoration.
+
+---
+
+# 32. RESPONSIVE DESIGN
+
+The UI must work on:
+
+* small Android phones
+* large Android phones
+* iPhones
+* future tablets
+
+Do not hard-code screen widths.
+
+Use:
+
+* MediaQuery
+* LayoutBuilder
+* Flexible
+* Expanded
+* responsive spacing
+
+Avoid overflow.
+
+---
+
+# 33. FIREBASE ARCHITECTURE
+
+Eventually structure Firestore logically.
+
+Potential collections:
+
+```text
+users
+regions
+places
+crafts
+artisans
+products
+stories
+videos
+festivals
+foods
+folk_music
+folk_dance
+literature
+collections
+journeys
+```
+
+Relationships should allow:
+
+```text
+Region
+ ↓
+Place
+ ↓
+Culture
+ ↓
+Artisan
+ ↓
+Product
+ ↓
+Story
+ ↓
+Video
+```
+
+Do not duplicate large amounts of data unnecessarily.
+
+---
+
+# 34. IMAGE / VIDEO STORAGE
+
+Use Firebase Storage for media.
+
+Organize logically.
+
+Example:
+
+```text
+/images/regions/
+images/crafts/
+images/artisans/
+images/products/
+images/places/
+images/stories/
+
+/videos/artisans/
+videos/crafts/
+videos/journey/
+```
+
+Use optimized images.
+
+Do not load massive original images everywhere.
+
+Use thumbnails for lists.
+
+---
+
+# 35. CONTENT QUALITY
+
+This is extremely important.
+
+The application is cultural documentation.
+
+Never invent:
+
+* historical facts
+* artisan names
+* cultural origins
+* regional associations
+* traditions
+* product claims
+* dates
+* prices
+
+If information is uncertain:
+
+mark it for verification.
+
+Content should eventually be sourced from:
+
+* government cultural resources
+* museums
+* credible publications
+* academic sources
+* local organizations
+* artisans/practitioners
+* field interviews
+* primary documentation
+
+---
+
+# 36. CONTENT CREATION WORKFLOW
+
+The project team will eventually travel throughout Gujarat.
+
+Team:
+
+```text
+Founder / Field Researcher
+        +
+Video Editor
+        +
+Content Writer / Researcher
+        +
+Designer
+```
+
+During each location visit, collect:
+
+```text
+Location
+
+Region
+
+Culture
+
+Craft
+
+Artisan
+
+Artisan story
+
+Photos
+
+Videos
+
+Making process
+
+Historical information
+
+Local terminology
+
+Products
+
+Contact details
+
+Social links
+
+References
+
+Verification status
+```
+
+This should eventually map directly into the app's content model.
+
+---
+
+# 37. ADMIN SYSTEM
+
+The long-term application needs an admin/content management system.
+
+Admin should be able to:
+
+```text
+Add region
+
+Add place
+
+Add artisan
+
+Add craft
+
+Add product
+
+Add story
+
+Upload photos
+
+Upload video
+
+Add references
+
+Edit content
+
+Publish
+
+Unpublish
+
+Feature content
+```
+
+The field team should not need to modify application code every time they discover a new artisan.
+
+---
+
+# 38. SECURITY
+
+Never put Firebase secrets or sensitive configuration in unsafe places.
+
+Use Firebase Security Rules.
+
+Users should not be able to arbitrarily modify cultural content.
+
+Separate:
+
+```text
+Public user data
+Authenticated user data
+Admin data
+```
+
+Admin permissions must be protected.
+
+---
+
+# 39. PERFORMANCE
+
+The app should feel fast.
+
+Use:
+
+* lazy lists
+* cached images
+* thumbnails
+* pagination
+* efficient Firestore queries
+* minimal rebuilds
+* optimized assets
+* compressed images
+* lazy video loading
+
+Do not load every Gujarat culture item on app startup.
+
+---
+
+# 40. OFFLINE / NETWORK CONSIDERATION
+
+Some basic content can eventually be cached for users with poor connectivity.
+
+Especially:
+
+* previously viewed content
+* saved items
+* basic journey data
+
+Design the architecture so offline support can be added later.
+
+---
+
+# 41. CODE QUALITY
+
+Use:
+
+* clean architecture principles
+* reusable widgets
+* reusable design tokens
+* feature-based folder structure
+* constants instead of magic numbers
+* clear naming
+* comments only where useful
+
+Avoid:
+
+* giant files
+* duplicate widgets
+* repeated colors
+* repeated padding values
+* hard-coded strings everywhere
+* hard-coded Firebase document IDs
+
+---
+
+# 42. INITIAL PROJECT STRUCTURE
+
+Use:
+
+```text
+lib/
+│
+├── main.dart
+│
+├── core/
+│   ├── theme/
+│   │   ├── app_colors.dart
+│   │   ├── app_theme.dart
+│   │   ├── app_text_styles.dart
+│   │   ├── app_spacing.dart
+│   │   └── app_radius.dart
+│   │
+│   ├── constants/
+│   ├── utils/
+│   └── widgets/
+│
+├── features/
+│   ├── splash/
+│   ├── onboarding/
+│   ├── home/
+│   ├── explore/
+│   ├── journey/
+│   ├── saved/
+│   ├── profile/
+│   ├── regions/
+│   ├── culture/
+│   ├── artisans/
+│   ├── products/
+│   ├── stories/
+│   └── videos/
+│
+├── models/
+│
+├── services/
+│   ├── firebase/
+│   ├── storage/
+│   └── analytics/
+│
+└── assets/
+    ├── images/
+    ├── icons/
+    ├── patterns/
+    ├── illustrations/
+    └── fonts/
+```
+
+---
+
+# 43. DEVELOPMENT RULE
+
+This is critical.
+
+When I say:
+
+> “Start Phase 1”
+
+you should ONLY implement Phase 1.
+
+When I say:
+
+> “Start Splash Screen”
+
+implement only the Splash Screen.
+
+When I say:
+
+> “Start Home Screen”
+
+implement Home Screen using the already-created design system.
+
+Do not redesign the entire application every time.
+
+Reuse the established:
+
+* colors
+* typography
+* spacing
+* radius
+* shadows
+* icons
+* navigation
+* background
+* components
+
+---
+
+# 44. REUSABLE COMPONENTS
+
+Build reusable components such as:
+
+```text
+GSAppBar
+GSText
+GSButton
+GSSecondaryButton
+GSCard
+GSCulturalCard
+GSArtisanCard
+GSProductCard
+GSPlaceCard
+GSStoryCard
+GSChip
+GSSectionHeader
+GSSearchBar
+GSBottomNavigation
+GSCulturalDivider
+GSTextileBackground
+GSImageCard
+GSCulturalIcon
+GSLoading
+GSEmptyState
+```
+
+Prefix reusable components with:
+
+```text
+GS
+```
+
+for Gujarat Safar.
+
+---
+
+# 45. CULTURAL BACKGROUND COMPONENT
+
+Create a reusable widget:
+
+```text
+GSTextileBackground
+```
+
+It should provide:
+
+* cream textile texture
+* visible fine warp/weft threads
+* tiny woven square gaps
+* subtle Gujarati textile character
+* optional decorative border
+* clean central content area
+
+It should be configurable:
+
+```text
+showPattern
+showBorder
+patternOpacity
+textureOpacity
+```
+
+Do not make it visually heavy.
+
+---
+
+# 46. DESIGN QUALITY STANDARD
+
+Before considering a screen complete, check:
+
+### Visual
+
+* Does it look premium?
+* Does it feel Gujarati?
+* Is it modern?
+* Is there enough whitespace?
+* Is the hierarchy obvious?
+* Are decorative elements subtle?
+
+### UX
+
+* Can the user understand the screen immediately?
+* Are buttons obvious?
+* Is navigation intuitive?
+* Is text readable?
+
+### Cultural
+
+* Is every cultural representation accurate?
+* Is the region association correct?
+* Is the visual element actually related to Gujarat?
+* Is the artisan represented respectfully?
+
+### Technical
+
+* Responsive?
+* No overflow?
+* Reusable widgets?
+* No duplicated constants?
+* Efficient images?
+* Clean code?
+
+---
+
+# 47. IMPORTANT DESIGN PRINCIPLE
+
+Do NOT make the application look like:
+
+“AI generated Indian cultural template.”
+
+Avoid generic:
+
+* random mandalas
+* excessive gold
+* random Indian motifs
+* unnecessary temples
+* random dancers
+* excessive red/orange
+* generic stock illustrations
+
+Every decorative element should have a reason.
+
+The design should feel like:
+
+> A premium cultural brand created by a professional Gujarati design studio.
+
+---
+
+# 48. EMOTIONAL EXPERIENCE
+
+The application should make a Gujarati user feel:
+
+> “આ મારું છે.”
+
+A user from Kutch should recognize Kutch.
+
+A user from Saurashtra should recognize Saurashtra.
+
+A user from North Gujarat should recognize North Gujarat.
+
+A user from Central Gujarat should recognize Central Gujarat.
+
+A user from South Gujarat should recognize South Gujarat.
+
+And most importantly:
+
+> Each region should discover and appreciate the culture of the other regions.
+
+The application should create cultural curiosity inside Gujarat itself.
+
+---
+
+# 49. LONG-TERM VISION
+
+The final ecosystem can eventually become:
+
+```text
+                GUJARAT SAFAR
+                      │
+        ┌─────────────┼─────────────┐
+        │             │             │
+     DISCOVER       LEARN        EXPERIENCE
+        │             │             │
+      Places       Stories       Videos
+      Crafts       Literature    Journey
+      Food         History       Festivals
+        │             │             │
+        └─────────────┼─────────────┘
+                      │
+                    PEOPLE
+                      │
+                  Artisans
+                      │
+                   PRODUCTS
+                      │
+                   SUPPORT
+                      │
+             PRESERVE CULTURE
+```
+
+The app should eventually connect:
+
+**Culture → People → Stories → Products → Community → Preservation**
+
+---
+
+# 50. FIRST DEVELOPMENT TASK
+
+Do NOT start by building the entire app.
+
+Start with:
+
+## PHASE 0 — PROJECT FOUNDATION
+
+Create the Flutter project:
+
+```text
+gujarat_safar
+```
+
+Configure:
+
+* Flutter
+* Dart
+* Android
+* iOS-ready structure
+* Material 3
+* assets folder
+* fonts
+* theme architecture
+* design tokens
+* reusable components architecture
+
+Then implement:
+
+## PHASE 1 — DESIGN SYSTEM
+
+Create:
+
+* AppColors
+* AppTypography
+* AppSpacing
+* AppRadius
+* AppTheme
+* Button styles
+* Card styles
+* Chip styles
+* Input styles
+* Navigation styles
+* Icon guidelines
+* Shadow system
+* Animation constants
+* Textile background component
+
+Do NOT implement Firebase yet.
+
+Do NOT implement the full Home screen yet.
+
+Do NOT create dummy screens just for the sake of creating screens.
+
+First establish a strong foundation.
+
+---
+
+# FINAL INSTRUCTION
+
+Treat this application as a serious long-term cultural product, not as a simple student project.
+
+Prioritize:
+
+1. Authenticity
+2. Cultural accuracy
+3. Beautiful visual identity
+4. User experience
+5. Scalability
+6. Performance
+7. Maintainable architecture
+8. Accessibility
+9. Real artisan visibility
+10. Long-term cultural preservation
+
+Every technical decision should support the larger mission:
+
+> **“ગુજરાતના દરેક ખૂણાની ઓળખ, ગુજરાતના દરેક ઘર સુધી.”**
+
+And eventually:
+
+> **“From every corner of Gujarat to every corner of the world.”**
+
+Now begin with **PHASE 0 — Flutter project foundation and project structure only**.
+
+Before writing code, briefly explain what you are going to create in Phase 0, then provide the exact steps and code required for Phase 0.
+Do not move to Phase 1 until explicitly instructed.
+
+
+## HUMAN-DESIGNED UI REQUIREMENT
+
+Design the application so it feels **professionally designed by an experienced human designer, not generated by AI**. Every element should have a clear design purpose, natural visual balance, thoughtful spacing, subtle imperfections where appropriate, and strong cultural context. Avoid generic AI-style layouts, repetitive patterns, excessive decoration, predictable gradients, unnecessary animations, or visually overloaded screens. The final result should feel **original, intentional, premium, authentic, and handcrafted**, as if a professional Gujarati brand/design studio created the entire product from scratch.

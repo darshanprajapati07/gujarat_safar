@@ -1,0 +1,1496 @@
+import 'dart:async';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations_en.dart';
+import 'app_localizations_gu.dart';
+
+// ignore_for_file: type=lint
+
+/// Callers can lookup localized strings with an instance of AppLocalizations
+/// returned by `AppLocalizations.of(context)`.
+///
+/// Applications need to include `AppLocalizations.delegate()` in their app's
+/// `localizationDelegates` list, and the locales they support in the app's
+/// `supportedLocales` list. For example:
+///
+/// ```dart
+/// import 'l10n/app_localizations.dart';
+///
+/// return MaterialApp(
+///   localizationsDelegates: AppLocalizations.localizationsDelegates,
+///   supportedLocales: AppLocalizations.supportedLocales,
+///   home: MyApplicationHome(),
+/// );
+/// ```
+///
+/// ## Update pubspec.yaml
+///
+/// Please make sure to update your pubspec.yaml to include the following
+/// packages:
+///
+/// ```yaml
+/// dependencies:
+///   # Internationalization support.
+///   flutter_localizations:
+///     sdk: flutter
+///   intl: any # Use the pinned version from flutter_localizations
+///
+///   # Rest of dependencies
+/// ```
+///
+/// ## iOS Applications
+///
+/// iOS applications define key application metadata, including supported
+/// locales, in an Info.plist file that is built into the application bundle.
+/// To configure the locales supported by your app, you’ll need to edit this
+/// file.
+///
+/// First, open your project’s ios/Runner.xcworkspace Xcode workspace file.
+/// Then, in the Project Navigator, open the Info.plist file under the Runner
+/// project’s Runner folder.
+///
+/// Next, select the Information Property List item, select Add Item from the
+/// Editor menu, then select Localizations from the pop-up menu.
+///
+/// Select and expand the newly-created Localizations item then, for each
+/// locale your application supports, add a new item and select the locale
+/// you wish to add from the pop-up menu in the Value field. This list should
+/// be consistent with the languages listed in the AppLocalizations.supportedLocales
+/// property.
+abstract class AppLocalizations {
+  AppLocalizations(String locale)
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+
+  final String localeName;
+
+  static AppLocalizations of(BuildContext context) {
+    return Localizations.of<AppLocalizations>(context, AppLocalizations)!;
+  }
+
+  static const LocalizationsDelegate<AppLocalizations> delegate =
+      _AppLocalizationsDelegate();
+
+  /// A list of this localizations delegate along with the default localizations
+  /// delegates.
+  ///
+  /// Returns a list of localizations delegates containing this delegate along with
+  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
+  /// and GlobalWidgetsLocalizations.delegate.
+  ///
+  /// Additional delegates can be added by appending to this list in
+  /// MaterialApp. This list does not have to be used at all if a custom list
+  /// of delegates is preferred or required.
+  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
+      <LocalizationsDelegate<dynamic>>[
+        delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+      ];
+
+  /// A list of this localizations delegate's supported locales.
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('en'),
+    Locale('gu'),
+  ];
+
+  /// Primary brand name. Must always remain 'ગુજરાત સફર'.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફર'**
+  String get appName;
+
+  /// No description provided for @onboardingSkip.
+  ///
+  /// In gu, this message translates to:
+  /// **'છોડો'**
+  String get onboardingSkip;
+
+  /// No description provided for @onboardingNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ'**
+  String get onboardingNext;
+
+  /// No description provided for @onboardingStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'શરૂ કરો'**
+  String get onboardingStart;
+
+  /// No description provided for @onboardingPageOf.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાનું {current} / {total}'**
+  String onboardingPageOf(int current, int total);
+
+  /// No description provided for @onboarding1Title.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતને ફરીથી શોધો'**
+  String get onboarding1Title;
+
+  /// No description provided for @onboarding1Body.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક ખૂણાની પરંપરા, કળા અને વાર્તાઓ, એક જ જગ્યાએ.'**
+  String get onboarding1Body;
+
+  /// No description provided for @onboarding2Title.
+  ///
+  /// In gu, this message translates to:
+  /// **'કળા પાછળના લોકોને મળો'**
+  String get onboarding2Title;
+
+  /// No description provided for @onboarding2Body.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક પરંપરા પાછળ એક કારીગર અને એક પરિવાર છે. તેમની વાર્તા જાણો.'**
+  String get onboarding2Body;
+
+  /// No description provided for @onboarding3Title.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી ગુજરાત સફર શરૂ કરો'**
+  String get onboarding3Title;
+
+  /// No description provided for @onboarding3Body.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળો સાચવો, વાર્તાઓ જુઓ અને તમારી પોતાની સફરનો નકશો બનાવો.'**
+  String get onboarding3Body;
+
+  /// No description provided for @navHome.
+  ///
+  /// In gu, this message translates to:
+  /// **'હોમ'**
+  String get navHome;
+
+  /// No description provided for @navExplore.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધો'**
+  String get navExplore;
+
+  /// No description provided for @navJourney.
+  ///
+  /// In gu, this message translates to:
+  /// **'સફર'**
+  String get navJourney;
+
+  /// No description provided for @navSaved.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલું'**
+  String get navSaved;
+
+  /// No description provided for @navProfile.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રોફાઇલ'**
+  String get navProfile;
+
+  /// No description provided for @comingSoonBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વિભાગ ટૂંક સમયમાં આવશે.'**
+  String get comingSoonBody;
+
+  /// No description provided for @commonLoading.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોડ થઈ રહ્યું છે'**
+  String get commonLoading;
+
+  /// No description provided for @homeGreeting.
+  ///
+  /// In gu, this message translates to:
+  /// **'નમસ્તે'**
+  String get homeGreeting;
+
+  /// No description provided for @homeHeadline.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતને ફરીથી શોધો'**
+  String get homeHeadline;
+
+  /// No description provided for @homeSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરંપરા, કળા, કારીગર કે સ્થળ શોધો'**
+  String get homeSearchHint;
+
+  /// No description provided for @homeExploreTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત શોધો'**
+  String get homeExploreTitle;
+
+  /// No description provided for @homeSeeAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું જુઓ'**
+  String get homeSeeAll;
+
+  /// No description provided for @homeSectionStories.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાસ વાર્તા'**
+  String get homeSectionStories;
+
+  /// No description provided for @homeSectionCrafts.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાસ કળા'**
+  String get homeSectionCrafts;
+
+  /// No description provided for @homeSectionArtisans.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાસ કારીગર'**
+  String get homeSectionArtisans;
+
+  /// No description provided for @homeSectionPlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાસ સ્થળ'**
+  String get homeSectionPlaces;
+
+  /// No description provided for @homeEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાર્તાઓ ભેગી થઈ રહી છે'**
+  String get homeEmptyTitle;
+
+  /// No description provided for @homeEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતના દરેક ખૂણેથી કળા, કારીગરો અને વાર્તાઓ ઉમેરાઈ રહ્યાં છે. જલ્દી પાછા આવજો.'**
+  String get homeEmptyBody;
+
+  /// No description provided for @homeJourneyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી ગુજરાત સફર'**
+  String get homeJourneyTitle;
+
+  /// No description provided for @homeJourneyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી સફર હજી શરૂ થઈ નથી. જે જુઓ અને સાચવો તે અહીં નકશા પર દેખાશે.'**
+  String get homeJourneyBody;
+
+  /// No description provided for @homeJourneyOpen.
+  ///
+  /// In gu, this message translates to:
+  /// **'સફર ખોલો'**
+  String get homeJourneyOpen;
+
+  /// No description provided for @homeLoadError.
+  ///
+  /// In gu, this message translates to:
+  /// **'સામગ્રી લોડ થઈ શકી નહીં'**
+  String get homeLoadError;
+
+  /// No description provided for @homeRetry.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી પ્રયત્ન કરો'**
+  String get homeRetry;
+
+  /// No description provided for @catCrafts.
+  ///
+  /// In gu, this message translates to:
+  /// **'હસ્તકલા'**
+  String get catCrafts;
+
+  /// No description provided for @catFolkMusic.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકસંગીત'**
+  String get catFolkMusic;
+
+  /// No description provided for @catFolkDance.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકનૃત્ય'**
+  String get catFolkDance;
+
+  /// No description provided for @catFood.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાણીપીણી'**
+  String get catFood;
+
+  /// No description provided for @catLiterature.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકસાહિત્ય'**
+  String get catLiterature;
+
+  /// No description provided for @catFestivals.
+  ///
+  /// In gu, this message translates to:
+  /// **'તહેવારો'**
+  String get catFestivals;
+
+  /// No description provided for @catHeritage.
+  ///
+  /// In gu, this message translates to:
+  /// **'વારસો'**
+  String get catHeritage;
+
+  /// No description provided for @catPlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળો'**
+  String get catPlaces;
+
+  /// No description provided for @catPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકો અને વાર્તાઓ'**
+  String get catPeople;
+
+  /// No description provided for @catLocalProducts.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થાનિક વસ્તુઓ'**
+  String get catLocalProducts;
+
+  /// No description provided for @exploreTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધો'**
+  String get exploreTitle;
+
+  /// No description provided for @exploreSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતની પરંપરાઓ, કળા અને લોકોને જાણો.'**
+  String get exploreSubtitle;
+
+  /// No description provided for @exploreCategoriesTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શ્રેણીઓ'**
+  String get exploreCategoriesTitle;
+
+  /// No description provided for @exploreRegionsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ પ્રમાણે'**
+  String get exploreRegionsTitle;
+
+  /// No description provided for @regionKutch.
+  ///
+  /// In gu, this message translates to:
+  /// **'કચ્છ'**
+  String get regionKutch;
+
+  /// No description provided for @regionNorthGujarat.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉત્તર ગુજરાત'**
+  String get regionNorthGujarat;
+
+  /// No description provided for @regionCentralGujarat.
+  ///
+  /// In gu, this message translates to:
+  /// **'મધ્ય ગુજરાત'**
+  String get regionCentralGujarat;
+
+  /// No description provided for @regionEastGujarat.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂર્વ ગુજરાત (પંચમહાલ)'**
+  String get regionEastGujarat;
+
+  /// No description provided for @regionSaurashtra.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૌરાષ્ટ્ર'**
+  String get regionSaurashtra;
+
+  /// No description provided for @regionSouthGujarat.
+  ///
+  /// In gu, this message translates to:
+  /// **'દક્ષિણ ગુજરાત'**
+  String get regionSouthGujarat;
+
+  /// No description provided for @exploreEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સામગ્રી ભેગી થઈ રહી છે'**
+  String get exploreEmptyTitle;
+
+  /// No description provided for @categoryEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વિભાગમાં ચકાસેલી માહિતી ઉમેરાઈ રહી છે. જલ્દી પાછા આવજો.'**
+  String get categoryEmptyBody;
+
+  /// No description provided for @regionEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પ્રદેશની ચકાસેલી કળા, લોકો અને વાર્તાઓ ઉમેરાઈ રહી છે. જલ્દી પાછા આવજો.'**
+  String get regionEmptyBody;
+
+  /// No description provided for @searchFieldHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધો'**
+  String get searchFieldHint;
+
+  /// No description provided for @searchClear.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાફ કરો'**
+  String get searchClear;
+
+  /// No description provided for @searchPromptTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું શોધવું છે?'**
+  String get searchPromptTitle;
+
+  /// No description provided for @searchPromptBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કળા, કારીગર કે સ્થળનું નામ લખો, અથવા નીચેની શ્રેણી પસંદ કરો.'**
+  String get searchPromptBody;
+
+  /// No description provided for @searchNoResultsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કંઈ મળ્યું નહીં'**
+  String get searchNoResultsTitle;
+
+  /// No description provided for @searchNoResultsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'“{query}” માટે પરિણામ મળ્યું નથી. બીજા શબ્દથી શોધો અથવા શ્રેણીઓ જુઓ. સામગ્રી હજી ઉમેરાઈ રહી છે.'**
+  String searchNoResultsBody(String query);
+
+  /// No description provided for @searchError.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધ થઈ શકી નહીં'**
+  String get searchError;
+
+  /// No description provided for @regionOverline.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતનો પ્રદેશ'**
+  String get regionOverline;
+
+  /// No description provided for @regionDraftBadge.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડ્રાફ્ટ · ચકાસણી બાકી'**
+  String get regionDraftBadge;
+
+  /// No description provided for @regionSectionArtisans.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરો'**
+  String get regionSectionArtisans;
+
+  /// No description provided for @regionSectionStories.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાર્તાઓ'**
+  String get regionSectionStories;
+
+  /// No description provided for @regionOtherRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજા પ્રદેશો શોધો'**
+  String get regionOtherRegions;
+
+  /// No description provided for @cultureSectionAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરિચય'**
+  String get cultureSectionAbout;
+
+  /// No description provided for @cultureSectionHistory.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઇતિહાસ'**
+  String get cultureSectionHistory;
+
+  /// No description provided for @cultureSectionHowMade.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેવી રીતે બને છે'**
+  String get cultureSectionHowMade;
+
+  /// No description provided for @cultureSectionSignificance.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાંસ્કૃતિક મહત્વ'**
+  String get cultureSectionSignificance;
+
+  /// No description provided for @cultureSectionMaker.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરને મળો'**
+  String get cultureSectionMaker;
+
+  /// No description provided for @cultureSectionProducts.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંબંધિત વસ્તુઓ'**
+  String get cultureSectionProducts;
+
+  /// No description provided for @cultureSectionPlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંબંધિત સ્થળો'**
+  String get cultureSectionPlaces;
+
+  /// No description provided for @cultureSectionStories.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંબંધિત વાર્તાઓ'**
+  String get cultureSectionStories;
+
+  /// No description provided for @cultureSectionReferences.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્ત્રોતો'**
+  String get cultureSectionReferences;
+
+  /// No description provided for @cultureSave.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવો'**
+  String get cultureSave;
+
+  /// No description provided for @cultureUnsave.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલું કાઢો'**
+  String get cultureUnsave;
+
+  /// No description provided for @cultureNotFoundTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પાનું મળ્યું નથી'**
+  String get cultureNotFoundTitle;
+
+  /// No description provided for @cultureNotFoundBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ સામગ્રી હજી ઉપલબ્ધ નથી અથવા દૂર કરવામાં આવી છે.'**
+  String get cultureNotFoundBody;
+
+  /// No description provided for @artisanOverline.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર'**
+  String get artisanOverline;
+
+  /// No description provided for @artisanSectionStory.
+  ///
+  /// In gu, this message translates to:
+  /// **'તેમની વાર્તા'**
+  String get artisanSectionStory;
+
+  /// No description provided for @artisanSectionFamily.
+  ///
+  /// In gu, this message translates to:
+  /// **'પારિવારિક પરંપરા'**
+  String get artisanSectionFamily;
+
+  /// No description provided for @artisanSectionLearned.
+  ///
+  /// In gu, this message translates to:
+  /// **'કળા કેવી રીતે શીખ્યા'**
+  String get artisanSectionLearned;
+
+  /// No description provided for @artisanSectionGallery.
+  ///
+  /// In gu, this message translates to:
+  /// **'તેમનું કામ'**
+  String get artisanSectionGallery;
+
+  /// No description provided for @artisanSectionCrafts.
+  ///
+  /// In gu, this message translates to:
+  /// **'તેમની કળા'**
+  String get artisanSectionCrafts;
+
+  /// No description provided for @artisanSectionProducts.
+  ///
+  /// In gu, this message translates to:
+  /// **'તેમની બનાવટો'**
+  String get artisanSectionProducts;
+
+  /// No description provided for @artisanSectionContact.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંપર્ક કરો'**
+  String get artisanSectionContact;
+
+  /// No description provided for @artisanContactNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરની સંમતિથી તેમની સંપર્ક માહિતી અહીં દર્શાવી છે.'**
+  String get artisanContactNote;
+
+  /// No description provided for @artisanCall.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોન કરો'**
+  String get artisanCall;
+
+  /// No description provided for @artisanWhatsApp.
+  ///
+  /// In gu, this message translates to:
+  /// **'WhatsApp'**
+  String get artisanWhatsApp;
+
+  /// No description provided for @artisanEmail.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈમેઇલ'**
+  String get artisanEmail;
+
+  /// No description provided for @artisanWebsite.
+  ///
+  /// In gu, this message translates to:
+  /// **'વેબસાઇટ'**
+  String get artisanWebsite;
+
+  /// No description provided for @artisanContactFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ખોલી શકાયું નથી'**
+  String get artisanContactFailed;
+
+  /// No description provided for @artisanGenerations.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} પેઢી}}'**
+  String artisanGenerations(int count);
+
+  /// No description provided for @artisanYears.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} વર્ષનો અનુભવ}}'**
+  String artisanYears(int count);
+
+  /// No description provided for @productOverline.
+  ///
+  /// In gu, this message translates to:
+  /// **'વસ્તુ'**
+  String get productOverline;
+
+  /// No description provided for @productSectionMaterials.
+  ///
+  /// In gu, this message translates to:
+  /// **'સામગ્રી'**
+  String get productSectionMaterials;
+
+  /// No description provided for @productSectionMaking.
+  ///
+  /// In gu, this message translates to:
+  /// **'બનાવવાની પ્રક્રિયા'**
+  String get productSectionMaking;
+
+  /// No description provided for @productSectionBackground.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાંસ્કૃતિક પૃષ્ઠભૂમિ'**
+  String get productSectionBackground;
+
+  /// No description provided for @productSectionPhotos.
+  ///
+  /// In gu, this message translates to:
+  /// **'વધુ ફોટા'**
+  String get productSectionPhotos;
+
+  /// No description provided for @productSectionMaker.
+  ///
+  /// In gu, this message translates to:
+  /// **'બનાવનાર કારીગર'**
+  String get productSectionMaker;
+
+  /// No description provided for @productSectionCraft.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંબંધિત કળા'**
+  String get productSectionCraft;
+
+  /// No description provided for @productAvailable.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉપલબ્ધ'**
+  String get productAvailable;
+
+  /// No description provided for @productMadeToOrder.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર મુજબ બને છે'**
+  String get productMadeToOrder;
+
+  /// No description provided for @productUnavailable.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાલ ઉપલબ્ધ નથી'**
+  String get productUnavailable;
+
+  /// No description provided for @productContactHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખરીદી કે પૂછપરછ માટે કારીગરનો સીધો સંપર્ક કરો.'**
+  String get productContactHint;
+
+  /// No description provided for @videoOverline.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિડિઓ'**
+  String get videoOverline;
+
+  /// No description provided for @storyOverline.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાર્તા'**
+  String get storyOverline;
+
+  /// No description provided for @videoWatchProcess.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રક્રિયા જુઓ'**
+  String get videoWatchProcess;
+
+  /// No description provided for @videoWatchArtisan.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિડિઓ જુઓ'**
+  String get videoWatchArtisan;
+
+  /// No description provided for @videoPlay.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચલાવો'**
+  String get videoPlay;
+
+  /// No description provided for @videoPause.
+  ///
+  /// In gu, this message translates to:
+  /// **'થોભાવો'**
+  String get videoPause;
+
+  /// No description provided for @videoFullscreen.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂર્ણ સ્ક્રીન'**
+  String get videoFullscreen;
+
+  /// No description provided for @videoCloseFullscreen.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂર્ણ સ્ક્રીન બંધ કરો'**
+  String get videoCloseFullscreen;
+
+  /// No description provided for @videoLoadFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિડિઓ ચાલી શક્યો નહીં'**
+  String get videoLoadFailed;
+
+  /// No description provided for @videoNoSource.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વિડિઓ હજી ઉપલબ્ધ નથી'**
+  String get videoNoSource;
+
+  /// No description provided for @videoTranscript.
+  ///
+  /// In gu, this message translates to:
+  /// **'લખાણ (ટ્રાન્સક્રિપ્ટ)'**
+  String get videoTranscript;
+
+  /// No description provided for @videoRelatedTo.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંબંધિત'**
+  String get videoRelatedTo;
+
+  /// No description provided for @storySectionVideos.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિડિઓ'**
+  String get storySectionVideos;
+
+  /// No description provided for @journeySubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે જે જુઓ છો તે અહીં તમારી સફરની ડાયરીમાં જોડાતું જાય છે.'**
+  String get journeySubtitle;
+
+  /// No description provided for @journeyProgress.
+  ///
+  /// In gu, this message translates to:
+  /// **'{explored} / {total} પ્રદેશ શોધ્યા'**
+  String journeyProgress(int explored, int total);
+
+  /// No description provided for @journeyRegionsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશોનો દોર'**
+  String get journeyRegionsTitle;
+
+  /// No description provided for @journeyThreadNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ દોર સજાવટ માટે છે, ગુજરાતનો નકશો નથી.'**
+  String get journeyThreadNote;
+
+  /// No description provided for @journeyRegionExplored.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધ્યું'**
+  String get journeyRegionExplored;
+
+  /// No description provided for @journeyRegionPending.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી બાકી'**
+  String get journeyRegionPending;
+
+  /// No description provided for @journeyContinueTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સફર ચાલુ રાખો'**
+  String get journeyContinueTitle;
+
+  /// No description provided for @journeyCultureArtisans.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધેલી સંસ્કૃતિ અને કારીગરો'**
+  String get journeyCultureArtisans;
+
+  /// No description provided for @journeyStoriesVideos.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખોલેલી વાર્તાઓ અને વિડિઓ'**
+  String get journeyStoriesVideos;
+
+  /// No description provided for @journeyEmptySection.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી કંઈ નથી.'**
+  String get journeyEmptySection;
+
+  /// No description provided for @journeyKindCulture.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંસ્કૃતિ'**
+  String get journeyKindCulture;
+
+  /// No description provided for @journeyClear.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી સફર સાફ કરો'**
+  String get journeyClear;
+
+  /// No description provided for @journeyClearTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સફર સાફ કરવી છે?'**
+  String get journeyClearTitle;
+
+  /// No description provided for @journeyClearBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ફક્ત આ ફોનમાંથી તમારી સફરનો ઇતિહાસ કાઢી નાખશે. સાચવેલી વસ્તુઓ રહેશે.'**
+  String get journeyClearBody;
+
+  /// No description provided for @journeyClearConfirm.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાફ કરો'**
+  String get journeyClearConfirm;
+
+  /// No description provided for @journeyPrivacyNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી સફર ફક્ત આ ફોનમાં સંગ્રહાય છે.'**
+  String get journeyPrivacyNote;
+
+  /// No description provided for @savedTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારો ગુજરાત સંગ્રહ'**
+  String get savedTitle;
+
+  /// No description provided for @savedCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} વસ્તુ સાચવી}}'**
+  String savedCount(int count);
+
+  /// No description provided for @savedEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી કંઈ સાચવ્યું નથી'**
+  String get savedEmptyTitle;
+
+  /// No description provided for @savedEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કળા, કારીગર, વાર્તા કે વસ્તુ પર બુકમાર્કનું ચિહ્ન દબાવો. તે અહીં તમારા સંગ્રહમાં જોડાશે.'**
+  String get savedEmptyBody;
+
+  /// No description provided for @savedSectionCrafts.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલી કળા'**
+  String get savedSectionCrafts;
+
+  /// No description provided for @savedSectionArtisans.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલા કારીગરો'**
+  String get savedSectionArtisans;
+
+  /// No description provided for @savedSectionStories.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલી વાર્તાઓ અને વિડિઓ'**
+  String get savedSectionStories;
+
+  /// No description provided for @savedSectionProducts.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલી વસ્તુઓ'**
+  String get savedSectionProducts;
+
+  /// No description provided for @savedDetailsUnavailable.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિગતો સાચવાઈ નથી, ખોલવા ટેપ કરો'**
+  String get savedDetailsUnavailable;
+
+  /// No description provided for @savedRemoved.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલામાંથી કાઢ્યું'**
+  String get savedRemoved;
+
+  /// No description provided for @savedUndo.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાછું લાવો'**
+  String get savedUndo;
+
+  /// No description provided for @homeGreetingNamed.
+  ///
+  /// In gu, this message translates to:
+  /// **'નમસ્તે, {name}'**
+  String homeGreetingNamed(String name);
+
+  /// No description provided for @profileTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી પ્રોફાઇલ'**
+  String get profileTitle;
+
+  /// No description provided for @profileNameLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું નામ'**
+  String get profileNameLabel;
+
+  /// No description provided for @profileNameAdd.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ ઉમેરો'**
+  String get profileNameAdd;
+
+  /// No description provided for @profileNameFieldHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું નામ (વૈકલ્પિક)'**
+  String get profileNameFieldHint;
+
+  /// No description provided for @profileNameHelp.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ નામ ફક્ત આ ફોનમાં રહેશે અને હોમ પર શુભેચ્છામાં દેખાશે.'**
+  String get profileNameHelp;
+
+  /// No description provided for @profileEditName.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ બદલો'**
+  String get profileEditName;
+
+  /// No description provided for @profileNotifications.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂચનાઓ'**
+  String get profileNotifications;
+
+  /// No description provided for @profileSettings.
+  ///
+  /// In gu, this message translates to:
+  /// **'સેટિંગ્સ'**
+  String get profileSettings;
+
+  /// No description provided for @profilePrivacy.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગોપનીયતા'**
+  String get profilePrivacy;
+
+  /// No description provided for @profileAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફર વિશે'**
+  String get profileAbout;
+
+  /// No description provided for @profileContact.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંપર્ક'**
+  String get profileContact;
+
+  /// No description provided for @profileContactSoon.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંપર્ક માહિતી ટૂંક સમયમાં ઉમેરાશે'**
+  String get profileContactSoon;
+
+  /// No description provided for @profileComingSoon.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટૂંક સમયમાં'**
+  String get profileComingSoon;
+
+  /// No description provided for @settingsLanguage.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભાષા'**
+  String get settingsLanguage;
+
+  /// No description provided for @languageGujarati.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતી'**
+  String get languageGujarati;
+
+  /// No description provided for @languageEnglish.
+  ///
+  /// In gu, this message translates to:
+  /// **'English'**
+  String get languageEnglish;
+
+  /// No description provided for @settingsReplayOnboarding.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરિચય ફરી જુઓ'**
+  String get settingsReplayOnboarding;
+
+  /// No description provided for @aboutVersion.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંસ્કરણ {version}'**
+  String aboutVersion(String version);
+
+  /// No description provided for @aboutPurpose.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફર ગુજરાતના દરેક ભાગની સંસ્કૃતિને શોધવા, નોંધવા, સાચવવા, જોડવા અને ફેલાવવા માટેની એપ છે.'**
+  String get aboutPurpose;
+
+  /// No description provided for @aboutMission.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતના દરેક ખૂણાની ઓળખ, ગુજરાતના દરેક ઘર સુધી.'**
+  String get aboutMission;
+
+  /// No description provided for @privacyIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ એપ તમારું નામ, સંગ્રહ અને સફર ફક્ત આ ફોનમાં રાખે છે. તે કોઈ સર્વર પર મોકલાતાં નથી.'**
+  String get privacyIntro;
+
+  /// No description provided for @privacyNetwork.
+  ///
+  /// In gu, this message translates to:
+  /// **'સામગ્રી, ફોટા અને વિડિઓ ઇન્ટરનેટ પરથી Google Firebase દ્વારા લોડ થાય છે. તેથી તમારું ઇન્ટરનેટ સરનામું (IP) અને ફોનની મૂળભૂત તકનીકી માહિતી તે સેવા સુધી પહોંચે છે.'**
+  String get privacyNetwork;
+
+  /// No description provided for @privacyStoredTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોનમાં શું સંગ્રહાય છે'**
+  String get privacyStoredTitle;
+
+  /// No description provided for @privacyItemName.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું નામ, જો તમે ઉમેર્યું હોય'**
+  String get privacyItemName;
+
+  /// No description provided for @privacyItemSaved.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે સાચવેલી વસ્તુઓ'**
+  String get privacyItemSaved;
+
+  /// No description provided for @privacyItemJourney.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે ખોલેલાં પાનાંનો સફર ઇતિહાસ'**
+  String get privacyItemJourney;
+
+  /// No description provided for @privacyItemSettings.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભાષાની પસંદગી, પરિચય જોયાની નોંધ અને રિપોર્ટ અંગેની તમારી પસંદગી'**
+  String get privacyItemSettings;
+
+  /// No description provided for @privacyControlTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું નિયંત્રણ'**
+  String get privacyControlTitle;
+
+  /// No description provided for @privacyControlBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ ખાલી કરીને કાઢી શકાય છે. સફર સેટિંગ્સમાંથી સાફ થાય છે. સાચવેલું દરેક વસ્તુમાંથી કાઢી શકાય છે. એપ કાઢી નાખવાથી બધું જતું રહે છે.'**
+  String get privacyControlBody;
+
+  /// No description provided for @analyticsPromptTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપ સુધારવામાં મદદ કરશો?'**
+  String get analyticsPromptTitle;
+
+  /// No description provided for @analyticsPromptBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉપયોગના આંકડા અને ક્રેશ રિપોર્ટ ભેગા કરવાની મંજૂરી આપશો? તે રેન્ડમ એપ ID સાથે જોડાય છે, તમારા નામ સાથે નહીં, અને તમારા સંગ્રહ કે સફરની માહિતી તેમાં હોતી નથી. સેટિંગ્સમાંથી ગમે ત્યારે બદલી શકાય છે.'**
+  String get analyticsPromptBody;
+
+  /// No description provided for @analyticsAllow.
+  ///
+  /// In gu, this message translates to:
+  /// **'હા, મંજૂરી છે'**
+  String get analyticsAllow;
+
+  /// No description provided for @analyticsDeny.
+  ///
+  /// In gu, this message translates to:
+  /// **'ના, આભાર'**
+  String get analyticsDeny;
+
+  /// No description provided for @settingsAnalytics.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉપયોગના આંકડા અને ક્રેશ રિપોર્ટ'**
+  String get settingsAnalytics;
+
+  /// No description provided for @settingsAnalyticsHelp.
+  ///
+  /// In gu, this message translates to:
+  /// **'રેન્ડમ એપ ID સાથે જોડાય છે, તમારા નામ સાથે નહીં.'**
+  String get settingsAnalyticsHelp;
+
+  /// No description provided for @privacyItemCache.
+  ///
+  /// In gu, this message translates to:
+  /// **'સર્વરથી લીધેલી સામગ્રીની કામચલાઉ નકલ, ઑફલાઇન માટે'**
+  String get privacyItemCache;
+
+  /// No description provided for @privacyOptionalTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વૈકલ્પિક: ઉપયોગના આંકડા અને ક્રેશ રિપોર્ટ'**
+  String get privacyOptionalTitle;
+
+  /// No description provided for @privacyOptionalBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફક્ત તમારી મંજૂરી હોય તો જ મોકલાય છે. તેમાં ફોનનું મોડેલ, એપનું સંસ્કરણ, ક્રેશની વિગતો અને રેન્ડમ એપ ID હોય છે. સેટિંગ્સમાંથી ગમે ત્યારે બંધ કરી શકાય છે.'**
+  String get privacyOptionalBody;
+
+  /// No description provided for @authLoginTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાදර આવકાર'**
+  String get authLoginTitle;
+
+  /// No description provided for @authLoginSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતની સાંસ્કૃતિક સફર માટે સાઇન ઇન કરો'**
+  String get authLoginSubtitle;
+
+  /// No description provided for @authRegisterTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાતું બનાવો'**
+  String get authRegisterTitle;
+
+  /// No description provided for @authRegisterSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફરમાં જોડાઓ અને તમારી શોધ સાચવો'**
+  String get authRegisterSubtitle;
+
+  /// No description provided for @authForgotPasswordTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ ફરી સેટ કરો'**
+  String get authForgotPasswordTitle;
+
+  /// No description provided for @authForgotPasswordSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ સેટ કરવા માટે લિંક મેળવવા ઈમેઇલ નાખો'**
+  String get authForgotPasswordSubtitle;
+
+  /// No description provided for @authEmailLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈમેઇલ સરનામું'**
+  String get authEmailLabel;
+
+  /// No description provided for @authEmailHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું ઈમેઇલ સરનામું લખો'**
+  String get authEmailHint;
+
+  /// No description provided for @authPasswordLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ'**
+  String get authPasswordLabel;
+
+  /// No description provided for @authPasswordHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારો પાસવર્ડ લખો'**
+  String get authPasswordHint;
+
+  /// No description provided for @authConfirmPasswordLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડની ખાતરી કરો'**
+  String get authConfirmPasswordLabel;
+
+  /// No description provided for @authConfirmPasswordHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ ફરીથી લખો'**
+  String get authConfirmPasswordHint;
+
+  /// No description provided for @authFullNameLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂરું નામ'**
+  String get authFullNameLabel;
+
+  /// No description provided for @authFullNameHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું પૂરું નામ લખો'**
+  String get authFullNameHint;
+
+  /// No description provided for @authLoginButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાઇન ઇન કરો'**
+  String get authLoginButton;
+
+  /// No description provided for @authRegisterButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાતું બનાવો'**
+  String get authRegisterButton;
+
+  /// No description provided for @authSendResetLinkButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'લિંક મોકલો'**
+  String get authSendResetLinkButton;
+
+  /// No description provided for @authForgotPasswordLink.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ ભૂલી ગયા?'**
+  String get authForgotPasswordLink;
+
+  /// No description provided for @authNoAccountPrompt.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાતું નથી?'**
+  String get authNoAccountPrompt;
+
+  /// No description provided for @authAlreadyHaveAccountPrompt.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેલેથી ખાતું છે?'**
+  String get authAlreadyHaveAccountPrompt;
+
+  /// No description provided for @authRegisterLink.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાઇન અપ કરો'**
+  String get authRegisterLink;
+
+  /// No description provided for @authLoginLink.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાઇન ઇન કરો'**
+  String get authLoginLink;
+
+  /// No description provided for @authBackToLogin.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાઇન ઇન તરફ પાછા જાઓ'**
+  String get authBackToLogin;
+
+  /// No description provided for @authResetEmailSent.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ રીસેટ લિંક ઈમેઇલ પર મોકલી છે.'**
+  String get authResetEmailSent;
+
+  /// No description provided for @authSignOut.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાઇન આઉટ'**
+  String get authSignOut;
+
+  /// No description provided for @authSignOutConfirmTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાઇન આઉટ કરવું છે?'**
+  String get authSignOutConfirmTitle;
+
+  /// No description provided for @authSignOutConfirmBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું તમે ગુજરાત સફરમાંથી સાઇન આઉટ કરવા માગો છો?'**
+  String get authSignOutConfirmBody;
+
+  /// No description provided for @authValEmailRequired.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃપા કરીને ઈમેઇલ લખો'**
+  String get authValEmailRequired;
+
+  /// No description provided for @authValEmailInvalid.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃપા કરીને સાચું ઈમેઇલ સરનામું લખો'**
+  String get authValEmailInvalid;
+
+  /// No description provided for @authValPasswordRequired.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃપા કરીને પાસવર્ડ લખો'**
+  String get authValPasswordRequired;
+
+  /// No description provided for @authValPasswordLength.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ ઓછામાં ઓછો 6 અક્ષરનો હોવો જોઈએ'**
+  String get authValPasswordLength;
+
+  /// No description provided for @authValNameRequired.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃપા કરીને તમારું નામ લખો'**
+  String get authValNameRequired;
+
+  /// No description provided for @authValPasswordMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ સરખા નથી'**
+  String get authValPasswordMatch;
+
+  /// No description provided for @authErrorUserNotFound.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ઈમેઇલવાળું ખાતું મળ્યું નથી'**
+  String get authErrorUserNotFound;
+
+  /// No description provided for @authErrorWrongPassword.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ ખોટો છે. ફરી પ્રયત્ન કરો.'**
+  String get authErrorWrongPassword;
+
+  /// No description provided for @authErrorEmailInUse.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ઈમેઇલથી ખાતું પહેલેથી જ નોંધાયેલું છે'**
+  String get authErrorEmailInUse;
+
+  /// No description provided for @authErrorWeakPassword.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પાસવર્ડ ખૂબ નબળો છે'**
+  String get authErrorWeakPassword;
+
+  /// No description provided for @authErrorInvalidEmail.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈમેઇલનું ફોર્મેટ સાચું નથી'**
+  String get authErrorInvalidEmail;
+
+  /// No description provided for @authErrorDefault.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રમાણીકરણ નિષ્ફળ ગયું. માહિતી ચકાસી ફરી પ્રયાસ કરો.'**
+  String get authErrorDefault;
+}
+
+class _AppLocalizationsDelegate
+    extends LocalizationsDelegate<AppLocalizations> {
+  const _AppLocalizationsDelegate();
+
+  @override
+  Future<AppLocalizations> load(Locale locale) {
+    return SynchronousFuture<AppLocalizations>(lookupAppLocalizations(locale));
+  }
+
+  @override
+  bool isSupported(Locale locale) =>
+      <String>['en', 'gu'].contains(locale.languageCode);
+
+  @override
+  bool shouldReload(_AppLocalizationsDelegate old) => false;
+}
+
+AppLocalizations lookupAppLocalizations(Locale locale) {
+  // Lookup logic when only language code is specified.
+  switch (locale.languageCode) {
+    case 'en':
+      return AppLocalizationsEn();
+    case 'gu':
+      return AppLocalizationsGu();
+  }
+
+  throw FlutterError(
+    'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
+    'an issue with the localizations generation tool. Please file an issue '
+    'on GitHub with a reproducible sample app and the gen-l10n configuration '
+    'that was used.',
+  );
+}

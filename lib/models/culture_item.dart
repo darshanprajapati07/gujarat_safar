@@ -1,0 +1,60 @@
+import 'featured_item.dart';
+import 'localized_text.dart';
+import 'verification_status.dart';
+
+/// One piece of cultural content: a craft, dance, food, festival and so on
+/// (spec section 21). Everything except [id] and [title] is optional, and the
+/// UI hides whatever is missing.
+///
+/// Never invent values: anything uncertain stays `null` or
+/// [VerificationStatus.unverified] (spec section 35).
+class CultureItem {
+  const CultureItem({
+    required this.id,
+    required this.title,
+    this.status = VerificationStatus.unverified,
+    this.imageUrl,
+    this.imageDescription,
+    this.location,
+    this.tags = const <LocalizedText>[],
+    this.about,
+    this.history,
+    this.howItsMade,
+    this.significance,
+    this.videoUrl,
+    this.makers = const <FeaturedItem>[],
+    this.products = const <FeaturedItem>[],
+    this.places = const <FeaturedItem>[],
+    this.stories = const <FeaturedItem>[],
+    this.references = const <String>[],
+  });
+
+  final String id;
+  final LocalizedText title;
+  final VerificationStatus status;
+
+  /// Hero image. Large, but still an optimised rendition, not the original.
+  final String? imageUrl;
+
+  /// Describes the hero image for screen readers.
+  final LocalizedText? imageDescription;
+
+  final LocalizedText? location;
+  final List<LocalizedText> tags;
+
+  final LocalizedText? about;
+  final LocalizedText? history;
+  final LocalizedText? howItsMade;
+  final LocalizedText? significance;
+
+  /// Rendered in Phase 10 ("Watch the process").
+  final String? videoUrl;
+
+  final List<FeaturedItem> makers;
+  final List<FeaturedItem> products;
+  final List<FeaturedItem> places;
+  final List<FeaturedItem> stories;
+
+  /// Where the information came from (spec sections 35 and 36).
+  final List<String> references;
+}

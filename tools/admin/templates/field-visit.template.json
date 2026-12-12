@@ -1,0 +1,65 @@
+{
+  "_note": "Copy this file per visit. Replace every FILL IN. Keys starting with _ are ignored. Text is {gu (required), en (optional)}.",
+  "culture": [
+    {
+      "id": "fill-in-lowercase-id",
+      "_hint_id": "Lowercase letters, digits and hyphens. Becomes the page address.",
+      "category": "crafts",
+      "_hint_category": "crafts | folkMusic | folkDance | food | literature | festivals | heritage | places | people | localProducts",
+      "title": { "gu": "FILL IN", "en": "FILL IN" },
+      "location": { "gu": "FILL IN" },
+      "tags": [{ "gu": "FILL IN" }],
+      "about": { "gu": "FILL IN" },
+      "history": { "gu": "FILL IN" },
+      "howItsMade": { "gu": "FILL IN" },
+      "significance": { "gu": "FILL IN" },
+      "imageUrl": "https://FILL-IN.invalid/images/FILL-IN.jpg",
+      "imageDescription": { "gu": "FILL IN" },
+      "videoUrl": "https://FILL-IN.invalid/videos/FILL-IN.mp4",
+      "makers": ["fill-in-artisan-id"],
+      "products": ["fill-in-product-id"],
+      "references": ["FILL IN: who/what/when (interview, museum, book...)"]
+    }
+  ],
+  "artisans": [
+    {
+      "id": "fill-in-artisan-id",
+      "name": { "gu": "FILL IN" },
+      "craft": { "gu": "FILL IN" },
+      "location": { "gu": "FILL IN" },
+      "yearsActive": 1,
+      "generations": 1,
+      "about": { "gu": "FILL IN" },
+      "story": { "gu": "FILL IN" },
+      "familyTradition": { "gu": "FILL IN" },
+      "howTheyLearned": { "gu": "FILL IN" },
+      "photoUrl": "https://FILL-IN.invalid/images/FILL-IN.jpg",
+      "photoDescription": { "gu": "FILL IN" },
+      "gallery": [
+        { "url": "https://FILL-IN.invalid/images/FILL-IN.jpg", "description": { "gu": "FILL IN" } }
+      ],
+      "crafts": ["fill-in-lowercase-id"],
+      "references": ["FILL IN: e.g. interview on 2025-01-31 by <name>"],
+      "_contact": "Contact details are NOT part of this file. Use contact.template.json."
+    }
+  ],
+  "products": [
+    {
+      "id": "fill-in-product-id",
+      "name": { "gu": "FILL IN" },
+      "craftCategory": { "gu": "FILL IN" },
+      "description": { "gu": "FILL IN" },
+      "materials": [{ "gu": "FILL IN" }],
+      "makingProcess": { "gu": "FILL IN" },
+      "culturalBackground": { "gu": "FILL IN" },
+      "price": { "gu": "FILL IN, exactly as the artisan states it, or delete this line" },
+      "availability": "unknown",
+      "images": [
+        { "url": "https://FILL-IN.invalid/images/FILL-IN.jpg", "description": { "gu": "FILL IN" } }
+      ],
+      "artisan": "fill-in-artisan-id",
+      "craft": "fill-in-lowercase-id",
+      "references": ["FILL IN"]
+    }
+  ]
+}

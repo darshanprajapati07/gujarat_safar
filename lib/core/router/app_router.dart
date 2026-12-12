@@ -1,0 +1,257 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
+
+import '../../dev/artisan_detail_preview.dart';
+import '../../dev/culture_detail_preview.dart';
+import '../../dev/design_system_preview.dart';
+import '../../dev/product_detail_preview.dart';
+import '../../dev/story_detail_preview.dart';
+import '../../dev/video_detail_preview.dart';
+import '../../features/artisans/presentation/artisan_detail_screen.dart';
+import '../../features/auth/presentation/forgot_password_screen.dart';
+import '../../features/auth/presentation/login_screen.dart';
+import '../../features/auth/presentation/register_screen.dart';
+import '../../features/culture/presentation/culture_detail_screen.dart';
+import '../../features/explore/presentation/category_screen.dart';
+import '../../features/explore/presentation/explore_screen.dart';
+import '../../features/explore/presentation/search_screen.dart';
+import '../../features/home/presentation/home_screen.dart';
+import '../../features/journey/presentation/journey_screen.dart';
+import '../../features/onboarding/presentation/onboarding_screen.dart';
+import '../../features/products/presentation/product_detail_screen.dart';
+import '../../features/profile/presentation/about_screen.dart';
+import '../../features/profile/presentation/privacy_screen.dart';
+import '../../features/profile/presentation/profile_screen.dart';
+import '../../features/profile/presentation/settings_screen.dart';
+import '../../features/regions/presentation/region_screen.dart';
+import '../../features/saved/presentation/saved_screen.dart';
+import '../../features/shell/presentation/app_shell.dart';
+import '../../features/splash/presentation/splash_screen.dart';
+import '../../features/stories/presentation/story_detail_screen.dart';
+import '../../features/videos/presentation/video_detail_screen.dart';
+import '../../models/culture_category.dart';
+import '../../models/region.dart';
+import '../theme/app_motion.dart';
+import 'app_routes.dart';
+
+final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
+  final GoRouter router = GoRouter(
+    initialLocation: AppRoutes.splash,
+    routes: <RouteBase>[
+      GoRoute(
+        path: AppRoutes.splash,
+        builder: (BuildContext context, GoRouterState state) =>
+            const SplashScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.onboarding,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const OnboardingScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.login,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const LoginScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.register,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const RegisterScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.forgotPassword,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const ForgotPasswordScreen()),
+      ),
+      StatefulShellRoute.indexedStack(
+        pageBuilder: (
+          BuildContext context,
+          GoRouterState state,
+          StatefulNavigationShell shell,
+        ) =>
+            _fadePage(state, AppShell(navigationShell: shell)),
+        branches: <StatefulShellBranch>[
+          _branch(AppRoutes.home, (_) => const HomeScreen()),
+          _branch(
+            AppRoutes.explore,
+            (_) => const ExploreScreen(),
+            routes: <RouteBase>[
+              GoRoute(
+                path: AppRoutes.searchSegment,
+                pageBuilder: (BuildContext context, GoRouterState state) =>
+                    _fadePage(state, const SearchScreen()),
+              ),
+              GoRoute(
+                path: AppRoutes.categorySegment,
+                redirect: (BuildContext context, GoRouterState state) =>
+                    CultureCategory.values
+                            .asNameMap()
+                            .containsKey(state.pathParameters['category'])
+                        ? null
+                        : AppRoutes.explore,
+                pageBuilder: (BuildContext context, GoRouterState state) =>
+                    _fadePage(
+                  state,
+                  CategoryScreen(
+                    category: CultureCategory.values
+                        .byName(state.pathParameters['category']!),
+                  ),
+                ),
+              ),
+              GoRoute(
+                path: AppRoutes.regionSegment,
+                redirect: (BuildContext context, GoRouterState state) =>
+                    Region.values
+                            .asNameMap()
+                            .containsKey(state.pathParameters['region'])
+                        ? null
+                        : AppRoutes.explore,
+                pageBuilder: (BuildContext context, GoRouterState state) =>
+                    _fadePage(
+                  state,
+                  RegionScreen(
+                    region: Region.values
+                        .byName(state.pathParameters['region']!),
+                  ),
+                ),
+              ),
+            ],
+          ),
+          _branch(AppRoutes.journey, (_) => const JourneyScreen()),
+          _branch(AppRoutes.saved, (_) => const SavedScreen()),
+          _branch(
+            AppRoutes.profile,
+            (_) => const ProfileScreen(),
+            routes: <RouteBase>[
+              GoRoute(
+                path: AppRoutes.settingsSegment,
+                pageBuilder: (BuildContext context, GoRouterState state) =>
+                    _fadePage(state, const SettingsScreen()),
+              ),
+              GoRoute(
+                path: AppRoutes.aboutSegment,
+                pageBuilder: (BuildContext context, GoRouterState state) =>
+                    _fadePage(state, const AboutScreen()),
+              ),
+              GoRoute(
+                path: AppRoutes.privacySegment,
+                pageBuilder: (BuildContext context, GoRouterState state) =>
+                    _fadePage(state, const PrivacyScreen()),
+              ),
+            ],
+          ),
+        ],
+      ),
+
+      // Top-level detail routes
+      GoRoute(
+        path: AppRoutes.cultureRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+          state,
+          CultureDetailScreen(id: state.pathParameters['id']!),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.artisanRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+          state,
+          ArtisanDetailScreen(id: state.pathParameters['id']!),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.productRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+          state,
+          ProductDetailScreen(id: state.pathParameters['id']!),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.storyRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+          state,
+          StoryDetailScreen(id: state.pathParameters['id']!),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.videoRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _fadePage(
+          state,
+          VideoDetailScreen(id: state.pathParameters['id']!),
+        ),
+      ),
+
+      // Dev & preview routes
+      GoRoute(
+        path: AppRoutes.devArtisanPreview,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const ArtisanDetailPreview()),
+      ),
+      GoRoute(
+        path: AppRoutes.devProductPreview,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const ProductDetailPreview()),
+      ),
+      GoRoute(
+        path: AppRoutes.devStoryPreview,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const StoryDetailPreview()),
+      ),
+      GoRoute(
+        path: AppRoutes.devVideoPreview,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const VideoDetailPreview()),
+      ),
+      GoRoute(
+        path: AppRoutes.devCulturePreview,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const CultureDetailPreview()),
+      ),
+      GoRoute(
+        path: AppRoutes.designPreview,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _fadePage(state, const DesignSystemPreview()),
+      ),
+    ],
+  );
+  ref.onDispose(router.dispose);
+  return router;
+});
+
+/// One tab. Tabs switch instantly; the shell provides the transition.
+StatefulShellBranch _branch(
+  String path,
+  WidgetBuilder builder, {
+  List<RouteBase> routes = const <RouteBase>[],
+}) {
+  return StatefulShellBranch(
+    routes: <RouteBase>[
+      GoRoute(
+        path: path,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            NoTransitionPage<void>(key: state.pageKey, child: builder(context)),
+        routes: routes,
+      ),
+    ],
+  );
+}
+
+/// Cross-fade transition.
+CustomTransitionPage<void> _fadePage(GoRouterState state, Widget child) {
+  return CustomTransitionPage<void>(
+    key: state.pageKey,
+    child: child,
+    transitionDuration: AppMotion.page,
+    transitionsBuilder: (
+      BuildContext context,
+      Animation<double> animation,
+      Animation<double> secondaryAnimation,
+      Widget child,
+    ) {
+      return FadeTransition(
+        opacity: CurvedAnimation(parent: animation, curve: AppMotion.curve),
+        child: child,
+      );
+    },
+  );
+}

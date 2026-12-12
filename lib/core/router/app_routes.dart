@@ -1,0 +1,83 @@
+import '../../models/culture_category.dart';
+import '../../models/featured_item.dart';
+import '../../models/featured_kind.dart';
+import '../../models/region.dart';
+
+/// Route paths. Add new screens here, never as string literals in widgets.
+abstract final class AppRoutes {
+  static const String splash = '/splash';
+  static const String onboarding = '/onboarding';
+
+  // Auth pages
+  static const String login = '/login';
+  static const String register = '/register';
+  static const String forgotPassword = '/forgot-password';
+
+  // Shell tabs
+  static const String home = '/home';
+  static const String explore = '/explore';
+  static const String journey = '/journey';
+  static const String saved = '/saved';
+  static const String profile = '/profile';
+
+  // Explore sub-pages
+  static const String searchSegment = 'search';
+  static const String categorySegment = 'category/:category';
+  static const String regionSegment = 'region/:region';
+
+  static const String exploreSearch = '$explore/$searchSegment';
+  static String exploreCategory(CultureCategory category) =>
+      '$explore/category/${category.name}';
+  static String exploreRegion(Region region) =>
+      '$explore/region/${region.name}';
+
+  // Culture detail
+  static const String cultureRoute = '/culture/:id';
+  static String cultureItem(String id) =>
+      '/culture/${Uri.encodeComponent(id)}';
+
+  // Artisan detail
+  static const String artisanRoute = '/artisan/:id';
+  static String artisanItem(String id) =>
+      '/artisan/${Uri.encodeComponent(id)}';
+
+  // Product detail
+  static const String productRoute = '/product/:id';
+  static String productItem(String id) =>
+      '/product/${Uri.encodeComponent(id)}';
+
+  // Story detail
+  static const String storyRoute = '/story/:id';
+  static String storyItem(String id) =>
+      '/story/${Uri.encodeComponent(id)}';
+
+  // Video detail
+  static const String videoRoute = '/video/:id';
+  static String videoItem(String id) =>
+      '/video/${Uri.encodeComponent(id)}';
+
+  static String? featuredItem(FeaturedItem item) => switch (item.kind) {
+        FeaturedKind.culture => cultureItem(item.id),
+        FeaturedKind.artisan => artisanItem(item.id),
+        FeaturedKind.product => productItem(item.id),
+        FeaturedKind.story => storyItem(item.id),
+        FeaturedKind.video => videoItem(item.id),
+        _ => null,
+      };
+
+  // Profile sub-pages (declared relative to `profile`).
+  static const String settingsSegment = 'settings';
+  static const String aboutSegment = 'about';
+  static const String privacySegment = 'privacy';
+  static const String profileSettings = '$profile/$settingsSegment';
+  static const String profileAbout = '$profile/$aboutSegment';
+  static const String profilePrivacy = '$profile/$privacySegment';
+
+  // Dev & Preview routes
+  static const String designPreview = '/design-preview';
+  static const String devCulturePreview = '/dev/culture-preview';
+  static const String devArtisanPreview = '/dev/artisan-preview';
+  static const String devProductPreview = '/dev/product-preview';
+  static const String devStoryPreview = '/dev/story-preview';
+  static const String devVideoPreview = '/dev/video-preview';
+}

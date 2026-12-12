@@ -1,0 +1,56 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "gujarat-safar",
+          "appId": "1:292890525637:android:d8dc9127e610077f3315ac",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "gujarat-safar",
+          "configurations": {
+            "android": "1:292890525637:android:d8dc9127e610077f3315ac",
+            "ios": "1:292890525637:ios:a11d41e9c8c808ec3315ac"
+          }
+        }
+      }
+    }
+  },
+"firestore": {
+  "rules": "firebase/firestore.rules",
+  "indexes": "firebase/firestore.indexes.json"
+},
+"storage": {
+  "rules": "firebase/storage.rules"
+},
+
+"hosting": {
+  "public": "tools/admin-panel/public",
+  "ignore": ["**/.*", "**/node_modules/**"],
+  "headers": [
+    {
+      "source": "**",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+},
+
+  "emulators": {
+    "firestore": {
+      "port": 8080
+    },
+    "ui": {
+      "enabled": true,
+      "port": 4000
+    },
+    "singleProjectMode": true
+  }
+}

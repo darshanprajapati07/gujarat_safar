@@ -1,0 +1,43 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:gujarat_safar/features/explore/presentation/explore_screen.dart';
+import 'package:gujarat_safar/features/explore/presentation/search_screen.dart';
+import 'package:gujarat_safar/features/home/presentation/home_screen.dart';
+import 'package:gujarat_safar/features/journey/presentation/journey_screen.dart';
+import 'package:gujarat_safar/features/profile/presentation/privacy_screen.dart';
+import 'package:gujarat_safar/features/profile/presentation/profile_screen.dart';
+import 'package:gujarat_safar/features/profile/presentation/settings_screen.dart';
+import 'package:gujarat_safar/features/regions/presentation/region_screen.dart';
+import 'package:gujarat_safar/features/saved/presentation/saved_screen.dart';
+import 'package:gujarat_safar/models/region.dart';
+
+import '../support/test_app.dart';
+
+void main() {
+  final Map<String, Widget> screens = <String, Widget>{
+    'Home': const HomeScreen(),
+    'Explore': const ExploreScreen(),
+    'Search': const SearchScreen(),
+    'Journey': const JourneyScreen(),
+    'Saved': const SavedScreen(),
+    'Profile': const ProfileScreen(),
+    'Settings': const SettingsScreen(),
+    'Privacy': const PrivacyScreen(),
+    // The longest region name, which is the likeliest to overflow.
+    'Region (East Gujarat)': const RegionScreen(region: Region.eastGujarat),
+  };
+
+  for (final MapEntry<String, Widget> e in screens.entries) {
+    testWidgets('${e.key}: no overflow at 2x text on a 320x568 screen',
+            (WidgetTester tester) async {
+          await pumpScreen(
+            tester,
+            e.value,
+            size: const Size(320, 568),
+            textScale: 2.0,
+          );
+          // Layout overflows are reported as exceptions.
+          expect(tester.takeException(), isNull);
+        });
+  }
+}

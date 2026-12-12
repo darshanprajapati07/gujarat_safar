@@ -1,0 +1,319 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../../core/widgets/gs_network_image.dart';
+import '../../../core/theme/app_colors.dart';
+import '../../../core/theme/app_spacing.dart';
+import '../../../core/theme/app_text_styles.dart';
+import '../../../core/utils/content_policy.dart';
+import '../../../core/widgets/gs_cultural_divider.dart';
+import '../../../core/widgets/gs_draft_badge.dart';
+import '../../../core/widgets/gs_featured_section.dart';
+import '../../../core/widgets/gs_medallion.dart';
+import '../../../l10n/app_localizations.dart';
+import '../../../models/culture_item.dart';
+import '../../../models/featured_item.dart';
+import '../../../models/localized_text.dart';
+import '../../saved/application/saved_culture_controller.dart';
+import '../culture_constants.dart';
+import '../../../core/widgets/gs_references.dart';
+import '../../../core/widgets/gs_text_section.dart';
+import '../../../core/widgets/video/gs_video_section.dart';
+import '../../../core/widgets/gs_detail_scaffold.dart';
+// import '../../../models/saved_item.dart';
+// import '../../saved/presentation/saved_backfill.dart';
+/// The detail page for one [CultureItem]. It does no loading or publishing
+/// checks itself (see CultureDetailScreen), so it can also render the debug
+/// preview. The caller supplies the textile background.
+class CultureDetailView extends ConsumerWidget {
+  const CultureDetailView({super.key, required this.item, this.banner});
+
+  final CultureItem item;
+
+  /// Shown above the title. Used by the debug preview's TEST DATA banner.
+  final Widget? banner;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final bool saved = ref.watch(
+      savedCultureIdsProvider.select((Set<String> ids) => ids.contains(item.id)),
+    );
+    final double heroHeight =
+    (MediaQuery.sizeOf(context).width * CultureConstants.heroAspect).clamp(
+      CultureConstants.heroMinHeight,
+      CultureConstants.heroMaxHeight,
+    );
+
+    return GSDetailScaffold(
+      hero: _Hero(item: item),
+      heroHeight: heroHeight,
+      saved: saved,
+      onToggleSave: () => ref
+          .read(savedCultureIdsProvider.notifier)
+          .toggle(item.id, title: item.title),
+      body: _Body(item: item, banner: banner),
+    );
+  }
+}
+
+/// Round button with a light backing so it stays visible over any photo.
+// /// The 48 px size is also the tap target.
+// class _RoundButton extends StatelessWidget {
+//   const _RoundButton({
+//     required this.tooltip,
+//     required this.icon,
+//     required this.onPressed,
+//   });
+//
+//   final String tooltip;
+//   final Widget icon;
+//   final VoidCallback onPressed;
+//
+//   @override
+//   Widget build(BuildContext context) {
+//     return IconButton(
+//       tooltip: tooltip,
+//       icon: icon,
+//       onPressed: onPressed,
+//       style: IconButton.styleFrom(
+//         backgroundColor: AppColors.warmWhite.withValues(alpha: 0.92),
+//         foregroundColor: AppColors.deepBrown,
+//       ),
+//     );
+//   }
+// }
+
+class _Hero extends StatelessWidget {
+  const _Hero({required this.item});
+
+  final CultureItem item;
+
+  @override
+  Widget build(BuildContext context) {
+    final String? url = item.imageUrl;
+    final String? description =
+    item.imageDescription?.resolve(Localizations.localeOf(context));
+
+    final Widget image = url == null
+        ? const _HeroPlaceholder()
+        : GSNetworkImage(
+            url: url,
+            fit: BoxFit.cover,
+            width: double.infinity,
+            decodeWidth: CultureConstants.heroDecodeWidth,
+            placeholder: const _HeroPlaceholder(),
+          );
+
+    if (description == null) return image;
+    return Semantics(image: true, label: description, child: image);
+  }
+}
+
+class _HeroPlaceholder extends StatelessWidget {
+  const _HeroPlaceholder();
+
+  @override
+  Widget build(BuildContext context) {
+    return const ColoredBox(
+      color: AppColors.lightMaroon,
+      child: Center(
+        child: GSMedallion(icon: Icons.image_outlined, size: 96),
+      ),
+    );
+  }
+}
+
+class _Body extends StatelessWidget {
+  const _Body({required this.item, required this.banner});
+
+  final CultureItem item;
+  final Widget? banner;
+
+  static List<Widget> _spaced(List<Widget> widgets) => <Widget>[
+    for (int i = 0; i < widgets.length; i++) ...<Widget>[
+      if (i > 0) const SizedBox(height: AppSpacing.xxl),
+      widgets[i],
+    ],
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final Locale locale = Localizations.localeOf(context);
+    final Widget? topBanner = banner;
+
+    String? text(LocalizedText? value) {
+      final String? resolved = value?.resolve(locale);
+      return (resolved == null || resolved.trim().isEmpty) ? null : resolved;
+    }
+
+    final String? alternateTitle = item.title.alternate(locale);
+    final String? location = text(item.location);
+    final bool isDraft = !ContentPolicy.isPublishable(item.status);
+
+    final List<(String, String?)> texts = <(String, String?)>[
+      (l10n.cultureSectionAbout, text(item.about)),
+      (l10n.cultureSectionHistory, text(item.history)),
+      (l10n.cultureSectionHowMade, text(item.howItsMade)),
+      (l10n.cultureSectionSignificance, text(item.significance)),
+    ];
+    final List<(String, List<FeaturedItem>)> related =
+    <(String, List<FeaturedItem>)>[
+      (l10n.cultureSectionMaker, item.makers),
+      (l10n.cultureSectionProducts, item.products),
+      (l10n.cultureSectionPlaces, item.places),
+      (l10n.cultureSectionStories, item.stories),
+    ];
+
+    final List<Widget> textSections = <Widget>[
+      for (final (String title, String? body) in texts)
+        if (body != null) GSTextSection(title: title, body: body),
+    ];
+    final List<Widget> relatedSections = <Widget>[
+      for (final (String title, List<FeaturedItem> items) in related)
+        if (items.isNotEmpty) GSFeaturedSection(title: title, items: items),
+    ];
+
+    final List<Widget> blocks = <Widget>[...textSections];
+    final String? videoUrl = item.videoUrl;
+    if (videoUrl != null && videoUrl.trim().isNotEmpty) {
+      blocks.add(
+        GSVideoSection(
+          title: l10n.videoWatchProcess,
+          videoUrl: videoUrl,
+          label: item.title.resolve(locale),
+        ),
+      );
+    }
+    if (textSections.isNotEmpty && relatedSections.isNotEmpty) {
+      blocks.add(const GSCulturalDivider());
+    }
+    blocks.addAll(relatedSections);
+    if (item.references.isNotEmpty) {
+      blocks.add(GSReferences(references: item.references));
+    }
+
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.screenHorizontal,
+        AppSpacing.xl,
+        AppSpacing.screenHorizontal,
+        AppSpacing.xxl,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          if (topBanner != null) topBanner,
+          if (isDraft) ...<Widget>[
+            const GSDraftBadge(),
+            const SizedBox(height: AppSpacing.sm),
+          ],
+          Semantics(
+            header: true,
+            child: Text(
+              item.title.resolve(locale),
+              style: AppTextStyles.heritageDisplay,
+            ),
+          ),
+          if (alternateTitle != null) ...<Widget>[
+            const SizedBox(height: AppSpacing.xxs),
+            Text(
+              alternateTitle,
+              style: AppTextStyles.title.copyWith(color: AppColors.mutedBrown),
+            ),
+          ],
+          if (location != null) ...<Widget>[
+            const SizedBox(height: AppSpacing.sm),
+            Row(
+              children: <Widget>[
+                const Icon(
+                  Icons.place_outlined,
+                  size: 20,
+                  color: AppColors.maroon,
+                ),
+                const SizedBox(width: AppSpacing.xxs),
+                Expanded(
+                  child: Text(
+                    location,
+                    style: AppTextStyles.body
+                        .copyWith(color: AppColors.mutedBrown),
+                  ),
+                ),
+              ],
+            ),
+          ],
+          if (item.tags.isNotEmpty) ...<Widget>[
+            const SizedBox(height: AppSpacing.md),
+            Wrap(
+              spacing: AppSpacing.xs,
+              runSpacing: AppSpacing.xs,
+              children: <Widget>[
+                for (final LocalizedText tag in item.tags)
+                  Chip(label: Text(tag.resolve(locale))),
+              ],
+            ),
+          ],
+          if (blocks.isNotEmpty) ...<Widget>[
+            const SizedBox(height: AppSpacing.xl),
+            const GSCulturalDivider(),
+            const SizedBox(height: AppSpacing.xl),
+            ..._spaced(blocks),
+          ],
+        ],
+      ),
+    );
+  }
+}
+//
+// class _TextSection extends StatelessWidget {
+//   const _TextSection({required this.title, required this.body});
+//
+//   final String title;
+//   final String body;
+//
+//   @override
+//   Widget build(BuildContext context) {
+//     return Column(
+//       crossAxisAlignment: CrossAxisAlignment.stretch,
+//       children: <Widget>[
+//         Semantics(
+//           header: true,
+//           child: Text(title, style: AppTextStyles.heritageH3),
+//         ),
+//         const SizedBox(height: AppSpacing.xs),
+//         Text(body, style: AppTextStyles.bodyLarge),
+//       ],
+//     );
+//   }
+// }
+
+// class _References extends StatelessWidget {
+//   const _References({required this.references});
+//
+//   final List<String> references;
+//
+//   @override
+//   Widget build(BuildContext context) {
+//     return Column(
+//       crossAxisAlignment: CrossAxisAlignment.stretch,
+//       children: <Widget>[
+//         Semantics(
+//           header: true,
+//           child: Text(
+//             AppLocalizations.of(context).cultureSectionReferences,
+//             style: AppTextStyles.title,
+//           ),
+//         ),
+//         const SizedBox(height: AppSpacing.xs),
+//         for (final String reference in references)
+//           Padding(
+//             padding: const EdgeInsets.only(bottom: AppSpacing.xxs),
+//             child: Text(
+//               reference,
+//               style:
+//               AppTextStyles.bodySmall.copyWith(color: AppColors.mutedBrown),
+//             ),
+//           ),
+//       ],
+//     );
+//   }
+// }

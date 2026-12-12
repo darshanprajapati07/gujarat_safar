@@ -1,0 +1,759 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for English (`en`).
+class AppLocalizationsEn extends AppLocalizations {
+  AppLocalizationsEn([String locale = 'en']) : super(locale);
+
+  @override
+  String get appName => 'Gujarat Safar';
+
+  @override
+  String get onboardingSkip => 'Skip';
+
+  @override
+  String get onboardingNext => 'Next';
+
+  @override
+  String get onboardingStart => 'Get started';
+
+  @override
+  String onboardingPageOf(int current, int total) {
+    return 'Page $current of $total';
+  }
+
+  @override
+  String get onboarding1Title => 'Rediscover Gujarat';
+
+  @override
+  String get onboarding1Body =>
+      'The traditions, crafts and stories of every corner, in one place.';
+
+  @override
+  String get onboarding2Title => 'Meet the people behind the craft';
+
+  @override
+  String get onboarding2Body =>
+      'Behind every tradition is an artisan and a family. Hear their stories.';
+
+  @override
+  String get onboarding3Title => 'Begin your Gujarat journey';
+
+  @override
+  String get onboarding3Body =>
+      'Save places, watch stories and build a map of your own journey.';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navExplore => 'Explore';
+
+  @override
+  String get navJourney => 'Journey';
+
+  @override
+  String get navSaved => 'Saved';
+
+  @override
+  String get navProfile => 'Profile';
+
+  @override
+  String get comingSoonBody => 'This section is coming soon.';
+
+  @override
+  String get commonLoading => 'Loading';
+
+  @override
+  String get homeGreeting => 'Hello';
+
+  @override
+  String get homeHeadline => 'Rediscover Gujarat';
+
+  @override
+  String get homeSearchHint => 'Search crafts, artisans or places';
+
+  @override
+  String get homeExploreTitle => 'Explore Gujarat';
+
+  @override
+  String get homeSeeAll => 'See all';
+
+  @override
+  String get homeSectionStories => 'Featured story';
+
+  @override
+  String get homeSectionCrafts => 'Featured craft';
+
+  @override
+  String get homeSectionArtisans => 'Featured artisan';
+
+  @override
+  String get homeSectionPlaces => 'Featured place';
+
+  @override
+  String get homeEmptyTitle => 'Stories are being gathered';
+
+  @override
+  String get homeEmptyBody =>
+      'Crafts, artisans and stories from every corner of Gujarat are being added. Please check back soon.';
+
+  @override
+  String get homeJourneyTitle => 'Your Gujarat journey';
+
+  @override
+  String get homeJourneyBody =>
+      'Your journey hasn\'t started yet. What you discover and save will appear here on your map.';
+
+  @override
+  String get homeJourneyOpen => 'Open journey';
+
+  @override
+  String get homeLoadError => 'Couldn\'t load content';
+
+  @override
+  String get homeRetry => 'Try again';
+
+  @override
+  String get catCrafts => 'Handicrafts';
+
+  @override
+  String get catFolkMusic => 'Folk music';
+
+  @override
+  String get catFolkDance => 'Folk dance';
+
+  @override
+  String get catFood => 'Food';
+
+  @override
+  String get catLiterature => 'Folk literature';
+
+  @override
+  String get catFestivals => 'Festivals';
+
+  @override
+  String get catHeritage => 'Heritage';
+
+  @override
+  String get catPlaces => 'Places';
+
+  @override
+  String get catPeople => 'People & stories';
+
+  @override
+  String get catLocalProducts => 'Local products';
+
+  @override
+  String get exploreTitle => 'Explore';
+
+  @override
+  String get exploreSubtitle =>
+      'Discover Gujarat\'s traditions, crafts and people.';
+
+  @override
+  String get exploreCategoriesTitle => 'Categories';
+
+  @override
+  String get exploreRegionsTitle => 'By region';
+
+  @override
+  String get regionKutch => 'Kutch';
+
+  @override
+  String get regionNorthGujarat => 'North Gujarat';
+
+  @override
+  String get regionCentralGujarat => 'Central Gujarat';
+
+  @override
+  String get regionEastGujarat => 'East Gujarat (Panchmahal)';
+
+  @override
+  String get regionSaurashtra => 'Saurashtra';
+
+  @override
+  String get regionSouthGujarat => 'South Gujarat';
+
+  @override
+  String get exploreEmptyTitle => 'Content is being gathered';
+
+  @override
+  String get categoryEmptyBody =>
+      'Verified information for this section is being added. Please check back soon.';
+
+  @override
+  String get regionEmptyBody =>
+      'Verified crafts, people and stories from this region are being added. Please check back soon.';
+
+  @override
+  String get searchFieldHint => 'Search';
+
+  @override
+  String get searchClear => 'Clear';
+
+  @override
+  String get searchPromptTitle => 'What are you looking for?';
+
+  @override
+  String get searchPromptBody =>
+      'Type the name of a craft, artisan or place, or pick a category below.';
+
+  @override
+  String get searchNoResultsTitle => 'Nothing found';
+
+  @override
+  String searchNoResultsBody(String query) {
+    return 'No results for “$query”. Try another word or browse the categories. Content is still being added.';
+  }
+
+  @override
+  String get searchError => 'Search failed';
+
+  @override
+  String get regionOverline => 'A region of Gujarat';
+
+  @override
+  String get regionDraftBadge => 'Draft · pending verification';
+
+  @override
+  String get regionSectionArtisans => 'Artisans';
+
+  @override
+  String get regionSectionStories => 'Stories';
+
+  @override
+  String get regionOtherRegions => 'Discover other regions';
+
+  @override
+  String get cultureSectionAbout => 'About';
+
+  @override
+  String get cultureSectionHistory => 'History';
+
+  @override
+  String get cultureSectionHowMade => 'How it is made';
+
+  @override
+  String get cultureSectionSignificance => 'Cultural significance';
+
+  @override
+  String get cultureSectionMaker => 'Meet the maker';
+
+  @override
+  String get cultureSectionProducts => 'Related products';
+
+  @override
+  String get cultureSectionPlaces => 'Related places';
+
+  @override
+  String get cultureSectionStories => 'Related stories';
+
+  @override
+  String get cultureSectionReferences => 'Sources';
+
+  @override
+  String get cultureSave => 'Save';
+
+  @override
+  String get cultureUnsave => 'Remove from saved';
+
+  @override
+  String get cultureNotFoundTitle => 'This page wasn\'t found';
+
+  @override
+  String get cultureNotFoundBody =>
+      'This content isn\'t available yet, or it has been removed.';
+
+  @override
+  String get artisanOverline => 'Artisan';
+
+  @override
+  String get artisanSectionStory => 'Their story';
+
+  @override
+  String get artisanSectionFamily => 'Family tradition';
+
+  @override
+  String get artisanSectionLearned => 'How they learned the craft';
+
+  @override
+  String get artisanSectionGallery => 'Their work';
+
+  @override
+  String get artisanSectionCrafts => 'Their craft';
+
+  @override
+  String get artisanSectionProducts => 'Their creations';
+
+  @override
+  String get artisanSectionContact => 'Get in touch';
+
+  @override
+  String get artisanContactNote =>
+      'Contact details are shown with the artisan\'s consent.';
+
+  @override
+  String get artisanCall => 'Call';
+
+  @override
+  String get artisanWhatsApp => 'WhatsApp';
+
+  @override
+  String get artisanEmail => 'Email';
+
+  @override
+  String get artisanWebsite => 'Website';
+
+  @override
+  String get artisanContactFailed => 'Couldn\'t open this';
+
+  @override
+  String artisanGenerations(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count generations',
+      one: '1 generation',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String artisanYears(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count years of practice',
+      one: '1 year of practice',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get productOverline => 'Creation';
+
+  @override
+  String get productSectionMaterials => 'Materials';
+
+  @override
+  String get productSectionMaking => 'How it is made';
+
+  @override
+  String get productSectionBackground => 'Cultural background';
+
+  @override
+  String get productSectionPhotos => 'More photos';
+
+  @override
+  String get productSectionMaker => 'Made by';
+
+  @override
+  String get productSectionCraft => 'Related craft';
+
+  @override
+  String get productAvailable => 'Available';
+
+  @override
+  String get productMadeToOrder => 'Made to order';
+
+  @override
+  String get productUnavailable => 'Currently unavailable';
+
+  @override
+  String get productContactHint =>
+      'To buy or ask a question, contact the artisan directly.';
+
+  @override
+  String get videoOverline => 'Video';
+
+  @override
+  String get storyOverline => 'Story';
+
+  @override
+  String get videoWatchProcess => 'Watch the process';
+
+  @override
+  String get videoWatchArtisan => 'Watch';
+
+  @override
+  String get videoPlay => 'Play';
+
+  @override
+  String get videoPause => 'Pause';
+
+  @override
+  String get videoFullscreen => 'Full screen';
+
+  @override
+  String get videoCloseFullscreen => 'Exit full screen';
+
+  @override
+  String get videoLoadFailed => 'The video couldn\'t be played';
+
+  @override
+  String get videoNoSource => 'This video isn\'t available yet';
+
+  @override
+  String get videoTranscript => 'Transcript';
+
+  @override
+  String get videoRelatedTo => 'Related';
+
+  @override
+  String get storySectionVideos => 'Videos';
+
+  @override
+  String get journeySubtitle =>
+      'What you discover is stitched into your travel diary here.';
+
+  @override
+  String journeyProgress(int explored, int total) {
+    return '$explored of $total regions explored';
+  }
+
+  @override
+  String get journeyRegionsTitle => 'Thread through the regions';
+
+  @override
+  String get journeyThreadNote =>
+      'This thread is decorative, not a map of Gujarat.';
+
+  @override
+  String get journeyRegionExplored => 'Explored';
+
+  @override
+  String get journeyRegionPending => 'Not yet';
+
+  @override
+  String get journeyContinueTitle => 'Continue your journey';
+
+  @override
+  String get journeyCultureArtisans => 'Culture and artisans discovered';
+
+  @override
+  String get journeyStoriesVideos => 'Stories and videos opened';
+
+  @override
+  String get journeyEmptySection => 'Nothing here yet.';
+
+  @override
+  String get journeyKindCulture => 'Culture';
+
+  @override
+  String get journeyClear => 'Clear my journey';
+
+  @override
+  String get journeyClearTitle => 'Clear your journey?';
+
+  @override
+  String get journeyClearBody =>
+      'This removes your journey history from this phone only. Saved items stay.';
+
+  @override
+  String get journeyClearConfirm => 'Clear';
+
+  @override
+  String get journeyPrivacyNote => 'Your journey is stored on this phone only.';
+
+  @override
+  String get savedTitle => 'My Gujarat Collection';
+
+  @override
+  String savedCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items saved',
+      one: '1 item saved',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get savedEmptyTitle => 'Nothing saved yet';
+
+  @override
+  String get savedEmptyBody =>
+      'Tap the bookmark on a craft, artisan, story or creation and it will join your collection here.';
+
+  @override
+  String get savedSectionCrafts => 'Saved crafts';
+
+  @override
+  String get savedSectionArtisans => 'Saved artisans';
+
+  @override
+  String get savedSectionStories => 'Saved stories and videos';
+
+  @override
+  String get savedSectionProducts => 'Saved creations';
+
+  @override
+  String get savedDetailsUnavailable => 'Details not stored, tap to open';
+
+  @override
+  String get savedRemoved => 'Removed from saved';
+
+  @override
+  String get savedUndo => 'Undo';
+
+  @override
+  String homeGreetingNamed(String name) {
+    return 'Hello, $name';
+  }
+
+  @override
+  String get profileTitle => 'My Profile';
+
+  @override
+  String get profileNameLabel => 'Your name';
+
+  @override
+  String get profileNameAdd => 'Add your name';
+
+  @override
+  String get profileNameFieldHint => 'Your name (optional)';
+
+  @override
+  String get profileNameHelp =>
+      'This name stays on this phone and appears in the greeting on Home.';
+
+  @override
+  String get profileEditName => 'Edit name';
+
+  @override
+  String get profileNotifications => 'Notifications';
+
+  @override
+  String get profileSettings => 'Settings';
+
+  @override
+  String get profilePrivacy => 'Privacy';
+
+  @override
+  String get profileAbout => 'About Gujarat Safar';
+
+  @override
+  String get profileContact => 'Contact';
+
+  @override
+  String get profileContactSoon => 'Contact details will be added soon';
+
+  @override
+  String get profileComingSoon => 'Coming soon';
+
+  @override
+  String get settingsLanguage => 'Language';
+
+  @override
+  String get languageGujarati => 'ગુજરાતી';
+
+  @override
+  String get languageEnglish => 'English';
+
+  @override
+  String get settingsReplayOnboarding => 'Replay the introduction';
+
+  @override
+  String aboutVersion(String version) {
+    return 'Version $version';
+  }
+
+  @override
+  String get aboutPurpose =>
+      'Gujarat Safar is an app to discover, document, preserve, connect, celebrate and spread the culture of every part of Gujarat.';
+
+  @override
+  String get aboutMission =>
+      'The identity of every corner of Gujarat, to every home in Gujarat.';
+
+  @override
+  String get privacyIntro =>
+      'This app keeps your name, collection and journey on this phone only. They are not sent to any server.';
+
+  @override
+  String get privacyNetwork =>
+      'Content, photos and videos load from the internet through Google Firebase. This means your internet address (IP) and basic technical details of your phone reach that service.';
+
+  @override
+  String get privacyStoredTitle => 'What is stored on this phone';
+
+  @override
+  String get privacyItemName => 'Your name, if you added one';
+
+  @override
+  String get privacyItemSaved => 'The items you saved';
+
+  @override
+  String get privacyItemJourney => 'Your journey history of opened pages';
+
+  @override
+  String get privacyItemSettings =>
+      'Your language choice, a note that you saw the introduction, and your choice about reports';
+
+  @override
+  String get privacyControlTitle => 'Your control';
+
+  @override
+  String get privacyControlBody =>
+      'Clear the name field to remove your name. Clear your journey from Settings. Unsave items one by one. Uninstalling the app removes everything.';
+
+  @override
+  String get analyticsPromptTitle => 'Help improve the app?';
+
+  @override
+  String get analyticsPromptBody =>
+      'May we collect usage statistics and crash reports? They are tied to a random app ID, not your name, and never include your collection or journey. You can change this anytime in Settings.';
+
+  @override
+  String get analyticsAllow => 'Yes, allow';
+
+  @override
+  String get analyticsDeny => 'No, thanks';
+
+  @override
+  String get settingsAnalytics => 'Usage statistics and crash reports';
+
+  @override
+  String get settingsAnalyticsHelp => 'Tied to a random app ID, not your name.';
+
+  @override
+  String get privacyItemCache =>
+      'A temporary copy of content fetched from the server, for offline use';
+
+  @override
+  String get privacyOptionalTitle =>
+      'Optional: usage statistics and crash reports';
+
+  @override
+  String get privacyOptionalBody =>
+      'Sent only if you allow it. They contain your phone model, app version, crash details and a random app ID. You can turn this off anytime in Settings.';
+
+  @override
+  String get authLoginTitle => 'Welcome Back';
+
+  @override
+  String get authLoginSubtitle =>
+      'Sign in to explore Gujarat\'s cultural journey';
+
+  @override
+  String get authRegisterTitle => 'Create Account';
+
+  @override
+  String get authRegisterSubtitle =>
+      'Join Gujarat Safar and save your cultural discoveries';
+
+  @override
+  String get authForgotPasswordTitle => 'Reset Password';
+
+  @override
+  String get authForgotPasswordSubtitle =>
+      'Enter your email to receive a password reset link';
+
+  @override
+  String get authEmailLabel => 'Email Address';
+
+  @override
+  String get authEmailHint => 'Enter your email address';
+
+  @override
+  String get authPasswordLabel => 'Password';
+
+  @override
+  String get authPasswordHint => 'Enter your password';
+
+  @override
+  String get authConfirmPasswordLabel => 'Confirm Password';
+
+  @override
+  String get authConfirmPasswordHint => 'Re-enter your password';
+
+  @override
+  String get authFullNameLabel => 'Full Name';
+
+  @override
+  String get authFullNameHint => 'Enter your full name';
+
+  @override
+  String get authLoginButton => 'Sign In';
+
+  @override
+  String get authRegisterButton => 'Create Account';
+
+  @override
+  String get authSendResetLinkButton => 'Send Reset Link';
+
+  @override
+  String get authForgotPasswordLink => 'Forgot Password?';
+
+  @override
+  String get authNoAccountPrompt => 'Don\'t have an account?';
+
+  @override
+  String get authAlreadyHaveAccountPrompt => 'Already have an account?';
+
+  @override
+  String get authRegisterLink => 'Sign Up';
+
+  @override
+  String get authLoginLink => 'Sign In';
+
+  @override
+  String get authBackToLogin => 'Back to Sign In';
+
+  @override
+  String get authResetEmailSent =>
+      'Password reset email sent. Please check your inbox.';
+
+  @override
+  String get authSignOut => 'Sign Out';
+
+  @override
+  String get authSignOutConfirmTitle => 'Sign Out?';
+
+  @override
+  String get authSignOutConfirmBody =>
+      'Are you sure you want to sign out of Gujarat Safar?';
+
+  @override
+  String get authValEmailRequired => 'Please enter your email';
+
+  @override
+  String get authValEmailInvalid => 'Please enter a valid email address';
+
+  @override
+  String get authValPasswordRequired => 'Please enter your password';
+
+  @override
+  String get authValPasswordLength => 'Password must be at least 6 characters';
+
+  @override
+  String get authValNameRequired => 'Please enter your full name';
+
+  @override
+  String get authValPasswordMatch => 'Passwords do not match';
+
+  @override
+  String get authErrorUserNotFound => 'No user found with this email';
+
+  @override
+  String get authErrorWrongPassword => 'Incorrect password. Please try again.';
+
+  @override
+  String get authErrorEmailInUse => 'An account already exists with this email';
+
+  @override
+  String get authErrorWeakPassword => 'The password provided is too weak';
+
+  @override
+  String get authErrorInvalidEmail => 'Invalid email format';
+
+  @override
+  String get authErrorDefault =>
+      'Authentication failed. Please check your credentials and network.';
+}

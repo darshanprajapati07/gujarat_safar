@@ -1,0 +1,181 @@
+'use strict';
+
+const CATEGORIES = [
+  'crafts', 'folkMusic', 'folkDance', 'food', 'literature',
+  'festivals', 'heritage', 'places', 'people', 'localProducts',
+];
+const AVAILABILITY = ['available', 'madeToOrder', 'unavailable', 'unknown'];
+const REGIONS = [
+  'kutch', 'northGujarat', 'centralGujarat', 'eastGujarat',
+  'saurashtra', 'southGujarat',
+];
+
+// The live collection for each kind. "place" has none: there is no place page.
+const KIND_COLLECTION = {
+  culture: 'culture',
+  artisan: 'artisans',
+  story: 'stories',
+  product: 'products',
+  video: 'videos',
+};
+
+const ref = (...kinds) => ({ ref: kinds });
+const refs = (...kinds) => ({ refs: kinds });
+const oneOf = (...values) => ({ oneOf: values });
+
+// Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
+// 'int', 'bool', 'images' ([{url, description}]), oneOf, ref, refs.
+// This is the contract with the Dart mappers (see the Phase 14 table).
+const SCHEMAS = {
+  regions: {
+    kind: null,
+    fields: {
+      intro: 'text',
+      places: refs('place'),
+      crafts: refs('culture'),
+      artisans: refs('artisan'),
+      stories: refs('story'),
+    },
+  },
+  culture: {
+    kind: 'culture',
+    titleField: 'title',
+    subtitleField: 'location',
+    required: ['title'],
+    needsReferences: true,
+    searchFields: ['title', 'location', 'tags'],
+    mainImage: (d) => d.imageUrl,
+    hero: (d) => ({ url: d.imageUrl, description: d.imageDescription }),
+    fields: {
+      category: oneOf(...CATEGORIES),
+      featured: 'bool',
+      title: 'text',
+      thumbUrl: 'url',
+      imageUrl: 'url',
+      imageDescription: 'text',
+      location: 'text',
+      tags: 'texts',
+      about: 'text',
+      history: 'text',
+      howItsMade: 'text',
+      significance: 'text',
+      videoUrl: 'url',
+      makers: refs('artisan'),
+      products: refs('product'),
+      places: refs('place'),
+      stories: refs('story'),
+      references: 'strs',
+    },
+  },
+  artisans: {
+    kind: 'artisan',
+    titleField: 'name',
+    subtitleField: 'craft',
+    required: ['name'],
+    needsReferences: true,
+    searchFields: ['name', 'location', 'craft'],
+    mainImage: (d) => d.photoUrl,
+    hero: (d) => ({ url: d.photoUrl, description: d.photoDescription }),
+    fields: {
+      featured: 'bool',
+      name: 'text',
+      thumbUrl: 'url',
+      photoUrl: 'url',
+      photoDescription: 'text',
+      location: 'text',
+      craft: 'text',
+      yearsActive: 'int',
+      generations: 'int',
+      about: 'text',
+      story: 'text',
+      familyTradition: 'text',
+      howTheyLearned: 'text',
+      gallery: 'images',
+      videoUrl: 'url',
+      crafts: refs('culture'),
+      products: refs('product'),
+      references: 'strs',
+    },
+  },
+  products: {
+    kind: 'product',
+    titleField: 'name',
+    subtitleField: 'craftCategory',
+    required: ['name'],
+    needsReferences: true,
+    searchFields: ['name', 'location', 'craftCategory'],
+    mainImage: (d) => (d.images && d.images[0] ? d.images[0].url : undefined),
+    hero: (d) => ({
+      url: d.images && d.images[0] ? d.images[0].url : undefined,
+      description: d.images && d.images[0] ? d.images[0].description : undefined,
+    }),
+    fields: {
+      name: 'text',
+      thumbUrl: 'url',
+      images: 'images',
+      craftCategory: 'text',
+      location: 'text',
+      description: 'text',
+      materials: 'texts',
+      makingProcess: 'text',
+      culturalBackground: 'text',
+      price: 'text',
+      availability: oneOf(...AVAILABILITY),
+      artisan: ref('artisan'),
+      craft: ref('culture'),
+      references: 'strs',
+    },
+  },
+  stories: {
+    kind: 'story',
+    titleField: 'title',
+    subtitleField: 'location',
+    required: ['title'],
+    needsReferences: true,
+    searchFields: ['title', 'location'],
+    mainImage: (d) => d.imageUrl,
+    hero: (d) => ({ url: d.imageUrl, description: d.imageDescription }),
+    fields: {
+      featured: 'bool',
+      title: 'text',
+      thumbUrl: 'url',
+      imageUrl: 'url',
+      imageDescription: 'text',
+      location: 'text',
+      summary: 'text',
+      body: 'texts',
+      photos: 'images',
+      videos: refs('video'),
+      crafts: refs('culture'),
+      artisans: refs('artisan'),
+      places: refs('place'),
+      references: 'strs',
+    },
+  },
+  videos: {
+    kind: 'video',
+    titleField: 'title',
+    subtitleField: null,
+    required: ['title'],
+    needsReferences: true,
+    mainImage: (d) => d.posterUrl,
+    fields: {
+      title: 'text',
+      videoUrl: 'url',
+      posterUrl: 'url',
+      durationSeconds: 'int',
+      description: 'text',
+      transcript: 'text',
+      related: refs('culture', 'artisan', 'story', 'product', 'place'),
+      references: 'strs',
+    },
+  },
+};
+
+function refFields(collection) {
+  return Object.entries(SCHEMAS[collection].fields)
+    .filter(([, t]) => typeof t === 'object' && (t.ref || t.refs))
+    .map(([name, t]) => ({ name, many: !!t.refs, kinds: t.refs || t.ref }));
+}
+
+module.exports = { SCHEMAS, REGIONS, CATEGORIES, KIND_COLLECTION, refFields };
