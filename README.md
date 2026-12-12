@@ -83,17 +83,19 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 |---|---|
 | 0 Foundation · 1 Design system | ✅ done (tokens, themes, textile background) |
 | 2 Splash · 3 Onboarding | ✅ done |
-| 4 Home · 5 Explore (search, categories) · 6 Regions | ✅ done (Home includes “Recently discovered”) |
+| 4 Home · 5 Explore (search, categories) · 6 Regions | ✅ done (Home includes “Recently discovered”); search runs on the phone: partial words, one typo, photos, filters, recent searches |
+| Place pages | ✅ “Plan your visit” card (best time, timings, entry, how to reach when filled in) + Open in Maps |
+| Festival calendar | ✅ `events` collection (one dated occurrence per year), calendar by month, event pages with Add to calendar + Maps, Home “This season in Gujarat” |
 | 7 Culture · 8 Artisan · 9 Product detail | ✅ done |
 | 10 Video / Stories | ✅ done |
 | 11 Journey (visual travel diary) | ✅ done: records discovered items; “I've been here” on place pages builds a dated diary of visited places |
-| 12 Saved / Collections | ✅ done (local, with snapshots) |
-| 13 Profile (settings, language, privacy, about) | ✅ done (Notifications & Contact marked “coming soon”) |
+| 12 Saved / Collections | ✅ done (local, with snapshots); backed up to the user's account (`users/{uid}`) and synced across phones |
+| 13 Profile (settings, language, privacy, about) | ✅ done, with backup status and Delete account (Notifications & Contact marked “coming soon”) |
 | Share | ✅ culture, artisan, product, story and video pages share title, place and excerpt |
 | 14 Firebase integration | ✅ done (Firestore repos, auth screens, consent-gated analytics) |
 | 15 Admin / content management | ✅ CLI + web panel, review workflow (unverified → inReview → published) |
 | 16 Performance | ✅ assets resized to display size (29 MB → 7.7 MB), cached + down-sampled network images, Firestore offline cache |
-| 17 Testing | ✅ 154 unit/widget tests + 20 admin tests passing, rules tests, integration test |
+| 17 Testing | ✅ 182 unit/widget tests + 21 admin tests + 19 rules tests passing, rules tests, integration test |
 | 18 Android release | 🔄 signing config, app name, intent queries done — see [docs/RELEASE_ANDROID.md](docs/RELEASE_ANDROID.md); upload key + Play Console listing pending |
 | 19 iOS release | ⏳ next (needs a Mac + Apple developer account) |
 
