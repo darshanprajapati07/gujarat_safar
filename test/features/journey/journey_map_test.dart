@@ -45,16 +45,20 @@ class _Regions implements RegionRepository {
 }
 
 void main() {
-  test('patches stay inside the map and never overlap', () {
-    final List<Rect> rects = JourneyMapLayout.patches.values
-        .map((RegionPatch p) => p.rect)
-        .toList();
-    expect(rects.length, Region.values.length);
-    for (int i = 0; i < rects.length; i++) {
-      expect(rects[i].left >= 0 && rects[i].right <= 1, isTrue);
-      expect(rects[i].top >= 0 && rects[i].bottom <= 1, isTrue);
-      for (int j = i + 1; j < rects.length; j++) {
-        expect(rects[i].overlaps(rects[j]), isFalse, reason: '$i/$j');
+  test('each region owns its pieces, name, knots and thread point', () {
+    for (final double w in <double>[280, 340, 600]) {
+      final Size size = Size(w, w * GujaratMapGeometry.aspect);
+      final GujaratMapShapes shapes = GujaratMapShapes.of(size);
+      expect(shapes.regions.keys.toSet(), Region.values.toSet());
+      for (final Region r in Region.values) {
+        final RegionMarks m = GujaratMapGeometry.marks[r]!;
+        for (final Offset p in <Offset>[m.label, m.knots, m.thread]) {
+          expect(shapes.regionAt(shapes.at(p)), r, reason: '$r at $p, w=$w');
+        }
+      }
+      // The sea is outside every region.
+      for (final Offset p in GujaratMapGeometry.waves) {
+        expect(shapes.regionAt(shapes.at(p)), isNull, reason: 'wave $p');
       }
     }
   });

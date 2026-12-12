@@ -168,7 +168,7 @@
     }
   },
   "journeyRegionsTitle": "મારી સફરનો નકશો",
-  "journeyThreadNote": "ગુજરાતના પ્રદેશોનું ચિત્ર છે, માપ મુજબનો નકશો નથી. પ્રદેશ જોવા તેના પર ટૅપ કરો.",
+  "journeyThreadNote": "ગુજરાતનો હાથે બનાવેલો કલાત્મક નકશો: આકાર અને સરહદો અંદાજિત છે, માપ મુજબ નથી. પ્રદેશ જોવા તેના પર ટૅપ કરો.",
   "journeyRegionExplored": "શોધ્યું",
   "journeyRegionPending": "હજી બાકી",
   "journeyContinueTitle": "સફર ચાલુ રાખો",
@@ -341,5 +341,6 @@
   "eventsDatesNote": "તારીખો આયોજકોએ જાહેર કર્યા મુજબ છે. પ્રવાસ પહેલાં ખાતરી કરી લો.",
   "homeEventsTitle": "આ મોસમમાં ગુજરાત",
 
-  "journeyMapNotYet": "હજી શોધવાનું બાકી"
+  "journeyMapNotYet": "હજી શોધવાનું બાકી",
+  "journeyMapSea": "અરબી સમુદ્ર"
 }

@@ -431,7 +431,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get journeyThreadNote =>
-      'An illustration of Gujarat\'s regions, not a map to scale. Tap a region to explore it.';
+      'An artistic, hand-made map of Gujarat: shapes and borders are approximate and not to scale. Tap a region to explore it.';
 
   @override
   String get journeyRegionExplored => 'Explored';
@@ -986,4 +986,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get journeyMapNotYet => 'not explored yet';
+
+  @override
+  String get journeyMapSea => 'Arabian Sea';
 }

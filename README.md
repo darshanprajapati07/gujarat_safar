@@ -88,7 +88,7 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | Festival calendar | ✅ `events` collection (one dated occurrence per year), calendar by month, event pages with Add to calendar + Maps, Home “This season in Gujarat” |
 | 7 Culture · 8 Artisan · 9 Product detail | ✅ done |
 | 10 Video / Stories | ✅ done |
-| 11 Journey (visual travel diary) | ✅ done: records discovered items; “I've been here” on place pages builds a dated diary of visited places; illustrated journey map (six cloth patches, not a geographic map) colours explored regions, stitches a thread in the order they were explored, and shows a knot per visited place |
+| 11 Journey (visual travel diary) | ✅ done: records discovered items; “I've been here” on place pages builds a dated diary of visited places; hand-stitched Gujarat journey map (outline hand-traced, approximate, not to scale; the six regions are cloth pieces) colours explored regions, stitches a thread in the order they were explored, and shows a knot per visited place |
 | 12 Saved / Collections | ✅ done (local, with snapshots); backed up to the user's account (`users/{uid}`) and synced across phones |
 | 13 Profile (settings, language, privacy, about) | ✅ done, with backup status and Delete account (Notifications & Contact marked “coming soon”) |
 | Share | ✅ culture, artisan, product, story and video pages share title, place and excerpt |

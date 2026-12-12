@@ -869,7 +869,7 @@ abstract class AppLocalizations {
   /// No description provided for @journeyThreadNote.
   ///
   /// In gu, this message translates to:
-  /// **'ગુજરાતના પ્રદેશોનું ચિત્ર છે, માપ મુજબનો નકશો નથી. પ્રદેશ જોવા તેના પર ટૅપ કરો.'**
+  /// **'ગુજરાતનો હાથે બનાવેલો કલાત્મક નકશો: આકાર અને સરહદો અંદાજિત છે, માપ મુજબ નથી. પ્રદેશ જોવા તેના પર ટૅપ કરો.'**
   String get journeyThreadNote;
 
   /// No description provided for @journeyRegionExplored.
@@ -1813,6 +1813,12 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'હજી શોધવાનું બાકી'**
   String get journeyMapNotYet;
+
+  /// No description provided for @journeyMapSea.
+  ///
+  /// In gu, this message translates to:
+  /// **'અરબી સમુદ્ર'**
+  String get journeyMapSea;
 }
 
 class _AppLocalizationsDelegate

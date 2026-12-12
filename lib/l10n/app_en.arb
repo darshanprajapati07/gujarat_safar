@@ -144,7 +144,7 @@
   "journeySubtitle": "What you discover is stitched into your travel diary here.",
   "journeyProgress": "{explored} of {total} regions explored",
   "journeyRegionsTitle": "My journey map",
-  "journeyThreadNote": "An illustration of Gujarat's regions, not a map to scale. Tap a region to explore it.",
+  "journeyThreadNote": "An artistic, hand-made map of Gujarat: shapes and borders are approximate and not to scale. Tap a region to explore it.",
   "journeyRegionExplored": "Explored",
   "journeyRegionPending": "Not yet",
   "journeyContinueTitle": "Continue your journey",
@@ -306,5 +306,6 @@
   "eventsDatesNote": "Dates as announced by the organisers. Please confirm before you travel.",
   "homeEventsTitle": "This season in Gujarat",
 
-  "journeyMapNotYet": "not explored yet"
+  "journeyMapNotYet": "not explored yet",
+  "journeyMapSea": "Arabian Sea"
 }

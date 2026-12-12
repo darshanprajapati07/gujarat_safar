@@ -427,7 +427,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get journeyThreadNote =>
-      'ગુજરાતના પ્રદેશોનું ચિત્ર છે, માપ મુજબનો નકશો નથી. પ્રદેશ જોવા તેના પર ટૅપ કરો.';
+      'ગુજરાતનો હાથે બનાવેલો કલાત્મક નકશો: આકાર અને સરહદો અંદાજિત છે, માપ મુજબ નથી. પ્રદેશ જોવા તેના પર ટૅપ કરો.';
 
   @override
   String get journeyRegionExplored => 'શોધ્યું';
@@ -976,4 +976,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get journeyMapNotYet => 'હજી શોધવાનું બાકી';
+
+  @override
+  String get journeyMapSea => 'અરબી સમુદ્ર';
 }
