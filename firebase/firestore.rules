@@ -52,7 +52,7 @@ service cloud.firestore {
       allow create: if isStaff() && request.resource.data.by == me();
     }
 
-    // Each user's backed-up library (saved items, journey, visited places).
+    // Each user's backed-up library (saved items, journey, visited places, trips).
     // Only that user can read, write or delete it; the shape and size are
     // fixed so the document cannot be used as general storage.
     match /users/{uid} {
@@ -65,7 +65,8 @@ service cloud.firestore {
           && d.library.keys().hasOnly([
                'saved_culture_ids', 'saved_artisan_ids', 'saved_product_ids',
                'saved_story_ids', 'saved_video_ids',
-               'saved_snapshots_v1', 'journey_log_v1', 'visited_places_v1'])
+               'saved_snapshots_v1', 'journey_log_v1', 'visited_places_v1',
+               'trips_v1'])
           && d.updatedAt == request.time;
       }
       allow read, delete: if owner();

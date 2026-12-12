@@ -21,6 +21,8 @@ import 'journey_navigation.dart';
 import 'journey_map.dart';
 import 'journey_actions.dart';
 import 'visited_button.dart';
+import '../../../models/trip.dart';
+import '../../trips/application/trips_controller.dart';
 
 class JourneyScreen extends ConsumerWidget {
   const JourneyScreen({super.key});
@@ -68,6 +70,8 @@ class JourneyScreen extends ConsumerWidget {
             l10n.journeyVisitedCount(visited.length),
             style: AppTextStyles.body.copyWith(color: AppColors.green),
           ),
+          const SizedBox(height: AppSpacing.lg),
+          const _TripsEntry(),
           if (entries.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.xl),
             GSSectionHeader(title: l10n.journeyContinueTitle),
@@ -361,6 +365,77 @@ class _VisitedStop extends StatelessWidget {
               ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+/// The way into the trip planner, with how many trips there are.
+class _TripsEntry extends ConsumerWidget {
+  const _TripsEntry();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final List<Trip> trips = ref.watch(tripsProvider);
+    final String sub = trips.isEmpty
+        ? l10n.tripsSubtitle
+        : <String>[
+            trips.first.title,
+            l10n.tripStops(trips.first.stopCount),
+          ].join(' · ');
+    return DecoratedBox(
+      decoration: AppDecorations.card(),
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          borderRadius: AppRadius.cardBorder,
+          onTap: () => context.push(AppRoutes.trips),
+          child: Padding(
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Row(
+              children: <Widget>[
+                Container(
+                  width: 48,
+                  height: 48,
+                  decoration: BoxDecoration(
+                    color: AppColors.lightGold,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: const Icon(
+                    Icons.luggage_outlined,
+                    color: AppColors.maroon,
+                  ),
+                ),
+                const SizedBox(width: AppSpacing.md),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(
+                        trips.isEmpty
+                            ? l10n.tripsTitle
+                            : '${l10n.tripsTitle} (${trips.length})',
+                        style: AppTextStyles.title,
+                      ),
+                      Text(
+                        sub,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTextStyles.caption
+                            .copyWith(color: AppColors.mutedBrown),
+                      ),
+                    ],
+                  ),
+                ),
+                const Icon(
+                  Icons.chevron_right_rounded,
+                  color: AppColors.mutedBrown,
+                ),
+              ],
+            ),
+          ),
         ),
       ),
     );

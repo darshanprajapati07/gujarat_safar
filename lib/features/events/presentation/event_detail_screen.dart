@@ -19,6 +19,8 @@ import '../../../models/festival_event.dart';
 import '../../../models/localized_text.dart';
 import '../application/events_providers.dart';
 import 'event_format.dart';
+import '../../trips/presentation/add_to_trip.dart';
+import '../../../models/trip.dart';
 
 class EventDetailScreen extends ConsumerWidget {
   const EventDetailScreen({super.key, required this.id});
@@ -93,6 +95,17 @@ class EventDetailView extends ConsumerWidget {
     return GSDetailScaffold(
       hero: hero,
       heroHeight: heroHeight,
+      onAddToTrip: () => showAddToTrip(
+        context,
+        ref,
+        TripStop(
+          kind: TripStopKind.event,
+          id: event.id,
+          title: event.title,
+          location: event.location,
+          mapQuery: event.mapQuery,
+        ),
+      ),
       shareText: buildShareText(
         context,
         title: event.title,

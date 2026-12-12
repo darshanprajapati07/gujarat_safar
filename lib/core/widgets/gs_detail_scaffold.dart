@@ -9,7 +9,8 @@ import '../utils/share_content.dart';
 import 'gs_round_button.dart';
 import 'gs_save_icon.dart';
 
-/// A collapsing hero app bar with Back, Share and Save buttons, then [body].
+/// A collapsing hero app bar with Back, Add to trip, Share and Save
+/// buttons, then [body].
 /// Share appears only when [shareText] is given.
 /// The caller supplies the textile background.
 class GSDetailScaffold extends StatelessWidget {
@@ -22,6 +23,7 @@ class GSDetailScaffold extends StatelessWidget {
     required this.body,
     this.shareText,
     this.shareSubject,
+    this.onAddToTrip,
   });
 
   final Widget hero;
@@ -32,6 +34,9 @@ class GSDetailScaffold extends StatelessWidget {
   final Widget body;
   final String? shareText;
   final String? shareSubject;
+
+  /// Shows an "Add to trip" button when given.
+  final VoidCallback? onAddToTrip;
 
   @override
   Widget build(BuildContext context) {
@@ -58,6 +63,14 @@ class GSDetailScaffold extends StatelessWidget {
               ),
             ),
             actions: <Widget>[
+              if (onAddToTrip != null) ...<Widget>[
+                GSRoundButton(
+                  tooltip: l10n.tripAdd,
+                  icon: const Icon(Icons.luggage_outlined),
+                  onPressed: onAddToTrip!,
+                ),
+                const SizedBox(width: AppSpacing.xs),
+              ],
               if (shareText != null) ...<Widget>[
                 Builder(
                   builder: (BuildContext anchor) => GSRoundButton(

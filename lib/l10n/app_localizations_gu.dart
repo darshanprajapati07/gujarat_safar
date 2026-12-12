@@ -979,4 +979,167 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get journeyMapSea => 'અરબી સમુદ્ર';
+
+  @override
+  String get tripAdd => 'યાત્રામાં ઉમેરો';
+
+  @override
+  String get tripAddTitle => 'કઈ યાત્રામાં ઉમેરવું?';
+
+  @override
+  String get tripNew => 'નવી યાત્રા';
+
+  @override
+  String get tripNameLabel => 'યાત્રાનું નામ';
+
+  @override
+  String get tripDefaultName => 'મારી ગુજરાત યાત્રા';
+
+  @override
+  String get tripCreate => 'બનાવો';
+
+  @override
+  String tripAdded(String trip) {
+    return '$tripમાં ઉમેર્યું';
+  }
+
+  @override
+  String tripAlready(String trip) {
+    return '$tripમાં પહેલેથી છે';
+  }
+
+  @override
+  String tripFull(int max) {
+    return 'આ યાત્રા ભરાઈ ગઈ છે ($max સ્થળ).';
+  }
+
+  @override
+  String get tripView => 'જુઓ';
+
+  @override
+  String get tripsTitle => 'મારી યાત્રાઓ';
+
+  @override
+  String get tripsSubtitle => 'ગુજરાતમાં તમારા દિવસોનું આયોજન';
+
+  @override
+  String get tripsEmptyTitle => 'હજી કોઈ યાત્રા નથી';
+
+  @override
+  String get tripsEmptyBody =>
+      'યાત્રા બનાવો, પછી કોઈ પણ સ્થળ, કળા, કારીગર કે ઉત્સવના પાના પર “યાત્રામાં ઉમેરો” ટૅપ કરો.';
+
+  @override
+  String tripStops(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count સ્થળ',
+      zero: 'હજી કોઈ સ્થળ નથી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String tripDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count દિવસ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String tripDay(int n) {
+    return 'દિવસ $n';
+  }
+
+  @override
+  String get tripAddDay => 'દિવસ ઉમેરો';
+
+  @override
+  String get tripRemoveDay => 'આ દિવસ દૂર કરો';
+
+  @override
+  String get tripRemoveDayConfirm => 'આ દિવસ અને તેનાં સ્થળો દૂર કરવાં?';
+
+  @override
+  String get tripRemove => 'દૂર કરો';
+
+  @override
+  String tripMoveTo(int n) {
+    return 'દિવસ $nમાં ખસેડો';
+  }
+
+  @override
+  String get tripMoveUp => 'ઉપર ખસેડો';
+
+  @override
+  String get tripMoveDown => 'નીચે ખસેડો';
+
+  @override
+  String get tripRoute => 'નકશામાં માર્ગ';
+
+  @override
+  String get tripOpenInMaps => 'નકશામાં ખોલો';
+
+  @override
+  String get tripDayEmpty => 'આ દિવસ માટે હજી કંઈ નક્કી નથી.';
+
+  @override
+  String get tripExplore => 'સ્થળો શોધો';
+
+  @override
+  String get tripSetDate => 'શરૂઆતની તારીખ નક્કી કરો';
+
+  @override
+  String get tripChangeDate => 'તારીખ બદલો';
+
+  @override
+  String get tripClearDate => 'તારીખ કાઢો';
+
+  @override
+  String get tripNoDate => 'તારીખ નક્કી નથી';
+
+  @override
+  String get tripRename => 'નામ બદલો';
+
+  @override
+  String get tripDelete => 'યાત્રા કાઢી નાખો';
+
+  @override
+  String tripDeleteConfirm(String trip) {
+    return '“$trip” કાઢી નાખવી? આ પાછું નહીં થાય.';
+  }
+
+  @override
+  String get tripDuring => 'તમારી યાત્રા દરમિયાનના ઉત્સવો';
+
+  @override
+  String get tripNotes => 'નોંધ';
+
+  @override
+  String get tripNotesHint => 'બુકિંગ, મળવાના લોકો, સાથે લેવાની વસ્તુઓ…';
+
+  @override
+  String get tripNotFound => 'આ યાત્રા કાઢી નાખવામાં આવી છે.';
+
+  @override
+  String get tripMore => 'વધુ વિકલ્પો';
+
+  @override
+  String get tripChooseDay => 'કયા દિવસે?';
+
+  @override
+  String get tripKindEvent => 'ઉત્સવ / મેળો';
+
+  @override
+  String tripLimitTrips(int max) {
+    return 'તમે વધુમાં વધુ $max યાત્રાઓ રાખી શકો.';
+  }
+
+  @override
+  String get tripRouteNote =>
+      'નકશો તમે જ્યાં છો ત્યાંથી માર્ગ બતાવે છે. જતાં પહેલાં સમય અને ખુલવાના કલાકો તપાસી લો.';
 }

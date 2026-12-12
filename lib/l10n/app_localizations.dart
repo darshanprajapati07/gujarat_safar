@@ -1819,6 +1819,270 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'અરબી સમુદ્ર'**
   String get journeyMapSea;
+
+  /// No description provided for @tripAdd.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રામાં ઉમેરો'**
+  String get tripAdd;
+
+  /// No description provided for @tripAddTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કઈ યાત્રામાં ઉમેરવું?'**
+  String get tripAddTitle;
+
+  /// No description provided for @tripNew.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવી યાત્રા'**
+  String get tripNew;
+
+  /// No description provided for @tripNameLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રાનું નામ'**
+  String get tripNameLabel;
+
+  /// No description provided for @tripDefaultName.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી ગુજરાત યાત્રા'**
+  String get tripDefaultName;
+
+  /// No description provided for @tripCreate.
+  ///
+  /// In gu, this message translates to:
+  /// **'બનાવો'**
+  String get tripCreate;
+
+  /// No description provided for @tripAdded.
+  ///
+  /// In gu, this message translates to:
+  /// **'{trip}માં ઉમેર્યું'**
+  String tripAdded(String trip);
+
+  /// No description provided for @tripAlready.
+  ///
+  /// In gu, this message translates to:
+  /// **'{trip}માં પહેલેથી છે'**
+  String tripAlready(String trip);
+
+  /// No description provided for @tripFull.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાત્રા ભરાઈ ગઈ છે ({max} સ્થળ).'**
+  String tripFull(int max);
+
+  /// No description provided for @tripView.
+  ///
+  /// In gu, this message translates to:
+  /// **'જુઓ'**
+  String get tripView;
+
+  /// No description provided for @tripsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી યાત્રાઓ'**
+  String get tripsTitle;
+
+  /// No description provided for @tripsSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતમાં તમારા દિવસોનું આયોજન'**
+  String get tripsSubtitle;
+
+  /// No description provided for @tripsEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી કોઈ યાત્રા નથી'**
+  String get tripsEmptyTitle;
+
+  /// No description provided for @tripsEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા બનાવો, પછી કોઈ પણ સ્થળ, કળા, કારીગર કે ઉત્સવના પાના પર “યાત્રામાં ઉમેરો” ટૅપ કરો.'**
+  String get tripsEmptyBody;
+
+  /// No description provided for @tripStops.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{હજી કોઈ સ્થળ નથી} other{{count} સ્થળ}}'**
+  String tripStops(int count);
+
+  /// No description provided for @tripDays.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} દિવસ}}'**
+  String tripDays(int count);
+
+  /// No description provided for @tripDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ {n}'**
+  String tripDay(int n);
+
+  /// No description provided for @tripAddDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ ઉમેરો'**
+  String get tripAddDay;
+
+  /// No description provided for @tripRemoveDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ દિવસ દૂર કરો'**
+  String get tripRemoveDay;
+
+  /// No description provided for @tripRemoveDayConfirm.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ દિવસ અને તેનાં સ્થળો દૂર કરવાં?'**
+  String get tripRemoveDayConfirm;
+
+  /// No description provided for @tripRemove.
+  ///
+  /// In gu, this message translates to:
+  /// **'દૂર કરો'**
+  String get tripRemove;
+
+  /// No description provided for @tripMoveTo.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ {n}માં ખસેડો'**
+  String tripMoveTo(int n);
+
+  /// No description provided for @tripMoveUp.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉપર ખસેડો'**
+  String get tripMoveUp;
+
+  /// No description provided for @tripMoveDown.
+  ///
+  /// In gu, this message translates to:
+  /// **'નીચે ખસેડો'**
+  String get tripMoveDown;
+
+  /// No description provided for @tripRoute.
+  ///
+  /// In gu, this message translates to:
+  /// **'નકશામાં માર્ગ'**
+  String get tripRoute;
+
+  /// No description provided for @tripOpenInMaps.
+  ///
+  /// In gu, this message translates to:
+  /// **'નકશામાં ખોલો'**
+  String get tripOpenInMaps;
+
+  /// No description provided for @tripDayEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ દિવસ માટે હજી કંઈ નક્કી નથી.'**
+  String get tripDayEmpty;
+
+  /// No description provided for @tripExplore.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળો શોધો'**
+  String get tripExplore;
+
+  /// No description provided for @tripSetDate.
+  ///
+  /// In gu, this message translates to:
+  /// **'શરૂઆતની તારીખ નક્કી કરો'**
+  String get tripSetDate;
+
+  /// No description provided for @tripChangeDate.
+  ///
+  /// In gu, this message translates to:
+  /// **'તારીખ બદલો'**
+  String get tripChangeDate;
+
+  /// No description provided for @tripClearDate.
+  ///
+  /// In gu, this message translates to:
+  /// **'તારીખ કાઢો'**
+  String get tripClearDate;
+
+  /// No description provided for @tripNoDate.
+  ///
+  /// In gu, this message translates to:
+  /// **'તારીખ નક્કી નથી'**
+  String get tripNoDate;
+
+  /// No description provided for @tripRename.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ બદલો'**
+  String get tripRename;
+
+  /// No description provided for @tripDelete.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા કાઢી નાખો'**
+  String get tripDelete;
+
+  /// No description provided for @tripDeleteConfirm.
+  ///
+  /// In gu, this message translates to:
+  /// **'“{trip}” કાઢી નાખવી? આ પાછું નહીં થાય.'**
+  String tripDeleteConfirm(String trip);
+
+  /// No description provided for @tripDuring.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી યાત્રા દરમિયાનના ઉત્સવો'**
+  String get tripDuring;
+
+  /// No description provided for @tripNotes.
+  ///
+  /// In gu, this message translates to:
+  /// **'નોંધ'**
+  String get tripNotes;
+
+  /// No description provided for @tripNotesHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'બુકિંગ, મળવાના લોકો, સાથે લેવાની વસ્તુઓ…'**
+  String get tripNotesHint;
+
+  /// No description provided for @tripNotFound.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાત્રા કાઢી નાખવામાં આવી છે.'**
+  String get tripNotFound;
+
+  /// No description provided for @tripMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'વધુ વિકલ્પો'**
+  String get tripMore;
+
+  /// No description provided for @tripChooseDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'કયા દિવસે?'**
+  String get tripChooseDay;
+
+  /// No description provided for @tripKindEvent.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉત્સવ / મેળો'**
+  String get tripKindEvent;
+
+  /// No description provided for @tripLimitTrips.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે વધુમાં વધુ {max} યાત્રાઓ રાખી શકો.'**
+  String tripLimitTrips(int max);
+
+  /// No description provided for @tripRouteNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'નકશો તમે જ્યાં છો ત્યાંથી માર્ગ બતાવે છે. જતાં પહેલાં સમય અને ખુલવાના કલાકો તપાસી લો.'**
+  String get tripRouteNote;
 }
 
 class _AppLocalizationsDelegate

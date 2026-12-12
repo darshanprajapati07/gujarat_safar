@@ -989,4 +989,169 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get journeyMapSea => 'Arabian Sea';
+
+  @override
+  String get tripAdd => 'Add to trip';
+
+  @override
+  String get tripAddTitle => 'Add to a trip';
+
+  @override
+  String get tripNew => 'New trip';
+
+  @override
+  String get tripNameLabel => 'Trip name';
+
+  @override
+  String get tripDefaultName => 'My Gujarat trip';
+
+  @override
+  String get tripCreate => 'Create';
+
+  @override
+  String tripAdded(String trip) {
+    return 'Added to $trip';
+  }
+
+  @override
+  String tripAlready(String trip) {
+    return 'Already in $trip';
+  }
+
+  @override
+  String tripFull(int max) {
+    return 'This trip is full ($max stops).';
+  }
+
+  @override
+  String get tripView => 'View';
+
+  @override
+  String get tripsTitle => 'My trips';
+
+  @override
+  String get tripsSubtitle => 'Plan your days in Gujarat';
+
+  @override
+  String get tripsEmptyTitle => 'No trips yet';
+
+  @override
+  String get tripsEmptyBody =>
+      'Make a trip, then tap “Add to trip” on any place, craft, artisan or festival page.';
+
+  @override
+  String tripStops(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count stops',
+      one: '1 stop',
+      zero: 'No stops yet',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String tripDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String tripDay(int n) {
+    return 'Day $n';
+  }
+
+  @override
+  String get tripAddDay => 'Add a day';
+
+  @override
+  String get tripRemoveDay => 'Remove this day';
+
+  @override
+  String get tripRemoveDayConfirm => 'Remove this day and its stops?';
+
+  @override
+  String get tripRemove => 'Remove';
+
+  @override
+  String tripMoveTo(int n) {
+    return 'Move to Day $n';
+  }
+
+  @override
+  String get tripMoveUp => 'Move up';
+
+  @override
+  String get tripMoveDown => 'Move down';
+
+  @override
+  String get tripRoute => 'Route in Maps';
+
+  @override
+  String get tripOpenInMaps => 'Open in Maps';
+
+  @override
+  String get tripDayEmpty => 'Nothing planned for this day yet.';
+
+  @override
+  String get tripExplore => 'Explore places';
+
+  @override
+  String get tripSetDate => 'Set start date';
+
+  @override
+  String get tripChangeDate => 'Change dates';
+
+  @override
+  String get tripClearDate => 'Remove dates';
+
+  @override
+  String get tripNoDate => 'Dates not set';
+
+  @override
+  String get tripRename => 'Rename';
+
+  @override
+  String get tripDelete => 'Delete trip';
+
+  @override
+  String tripDeleteConfirm(String trip) {
+    return 'Delete “$trip”? This can\'t be undone.';
+  }
+
+  @override
+  String get tripDuring => 'Festivals during your trip';
+
+  @override
+  String get tripNotes => 'Notes';
+
+  @override
+  String get tripNotesHint => 'Bookings, people to meet, things to carry…';
+
+  @override
+  String get tripNotFound => 'This trip was deleted.';
+
+  @override
+  String get tripMore => 'More options';
+
+  @override
+  String get tripChooseDay => 'Which day?';
+
+  @override
+  String get tripKindEvent => 'Festival / fair';
+
+  @override
+  String tripLimitTrips(int max) {
+    return 'You can keep up to $max trips.';
+  }
+
+  @override
+  String get tripRouteNote =>
+      'Maps plans the route from where you are. Check travel times and opening hours before you go.';
 }

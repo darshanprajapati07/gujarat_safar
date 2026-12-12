@@ -23,6 +23,8 @@ import '../../../core/widgets/video/gs_video_section.dart';
 import '../../../core/widgets/gs_photo_gallery.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
 import '../../../core/utils/share_content.dart';
+import '../../trips/presentation/add_to_trip.dart';
+import '../../../models/trip.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [ArtisanItem]. It does no loading or publishing
@@ -65,6 +67,16 @@ class ArtisanDetailView extends ConsumerWidget {
         excerpt: item.about,
       ),
       shareSubject: item.name.resolve(Localizations.localeOf(context)),
+      onAddToTrip: () => showAddToTrip(
+        context,
+        ref,
+        TripStop(
+          kind: TripStopKind.artisan,
+          id: item.id,
+          title: item.name,
+          location: item.location,
+        ),
+      ),
       hero: _Hero(item: item),
       heroHeight: heroHeight,
       saved: saved,

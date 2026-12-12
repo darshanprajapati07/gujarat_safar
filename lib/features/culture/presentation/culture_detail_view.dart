@@ -22,6 +22,8 @@ import '../../../core/widgets/gs_detail_scaffold.dart';
 import '../../../core/utils/share_content.dart';
 import '../../journey/presentation/visited_button.dart';
 import 'place_visit_card.dart';
+import '../../trips/presentation/add_to_trip.dart';
+import '../../../models/trip.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [CultureItem]. It does no loading or publishing
@@ -54,6 +56,18 @@ class CultureDetailView extends ConsumerWidget {
         excerpt: item.about,
       ),
       shareSubject: item.title.resolve(Localizations.localeOf(context)),
+      onAddToTrip: () => showAddToTrip(
+        context,
+        ref,
+        TripStop(
+          kind: TripStopKind.culture,
+          id: item.id,
+          title: item.title,
+          location: item.location,
+          mapQuery: item.mapQuery,
+          isPlace: item.isPlace,
+        ),
+      ),
       hero: _Hero(item: item),
       heroHeight: heroHeight,
       saved: saved,

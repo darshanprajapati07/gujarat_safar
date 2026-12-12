@@ -157,6 +157,8 @@ test('backup: shape is fixed', async () => {
   const db = asUser('alice');
   await assertFails(setDoc(doc(db, 'users/alice'), { ...backup(), extra: 1 }));
   await assertFails(setDoc(doc(db, 'users/alice'), backup({ notes: 'x' })));
+  await assertSucceeds(setDoc(doc(db, 'users/alice'),
+    backup({ trips_v1: '[]', visited_places_v1: '[]' })));
   await assertFails(setDoc(doc(db, 'users/alice'), { ...backup(), schema: 2 }));
   await assertFails(setDoc(doc(db, 'users/alice'),
     { schema: 1, library: {}, updatedAt: new Date(0) }));
