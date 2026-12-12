@@ -15,6 +15,9 @@ void main() {
     await tester.tap(tab('પ્રોફાઇલ'));
     await tester.pumpAndSettle();
 
+    // Further down the Profile list since "Offline regions" was added.
+    await tester.ensureVisible(find.text('સેટિંગ્સ'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('સેટિંગ્સ'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 150)); // mid-slide

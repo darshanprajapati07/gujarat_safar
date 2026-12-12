@@ -403,7 +403,7 @@
   "offlineUpdate": "Update",
   "offlineRemove": "Remove",
   "offlineFailed": "Couldn't save. Check your internet and try again.",
-  "offlinePhotosMissed": "{count} photos couldn't be saved. Update to try again.",
+  "offlinePhotosMissed": "{count, plural, =1{1 photo couldn't be saved} other{{count} photos couldn't be saved}}. Update to try again.",
   "offlineRemoved": "{region} removed from offline",
   "offlineNote": "Saved pages are the version from the day you downloaded them. Update a region to get anything new. Videos and recordings still need internet.",
   "offlineTotal": "Space used: {size}",

@@ -68,6 +68,9 @@ Future<void> walkTheApp(WidgetTester tester) async {
   expect(find.text('મારી પ્રોફાઇલ'), findsOneWidget);
 
   // Settings: switch language.
+  // Further down the Profile list since "Offline regions" was added.
+  await tester.ensureVisible(find.text('સેટિંગ્સ'));
+  await tester.pumpAndSettle();
   await tester.tap(find.text('સેટિંગ્સ'));
   await tester.pumpAndSettle();
   await tester.tap(find.text('English'));

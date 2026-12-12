@@ -1330,7 +1330,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String offlinePhotosMissed(int count) {
-    return '$count photos couldn\'t be saved. Update to try again.';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count photos couldn\'t be saved',
+      one: '1 photo couldn\'t be saved',
+    );
+    return '$_temp0. Update to try again.';
   }
 
   @override
