@@ -20,8 +20,8 @@ import '../../../core/widgets/gs_text_section.dart';
 import '../../../core/widgets/video/gs_video_section.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
 import '../../../core/utils/share_content.dart';
-import '../../../models/culture_category.dart';
 import '../../journey/presentation/visited_button.dart';
+import 'place_visit_card.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [CultureItem]. It does no loading or publishing
@@ -163,7 +163,10 @@ class _Body extends StatelessWidget {
     final List<(String, String?)> texts = <(String, String?)>[
       (l10n.cultureSectionAbout, text(item.about)),
       (l10n.cultureSectionHistory, text(item.history)),
-      (l10n.cultureSectionHowMade, text(item.howItsMade)),
+      (
+        item.isPlace ? l10n.placeSectionHighlights : l10n.cultureSectionHowMade,
+        text(item.howItsMade),
+      ),
       (l10n.cultureSectionSignificance, text(item.significance)),
     ];
     final List<(String, List<FeaturedItem>)> related =
@@ -188,7 +191,7 @@ class _Body extends StatelessWidget {
     if (videoUrl != null && videoUrl.trim().isNotEmpty) {
       blocks.add(
         GSVideoSection(
-          title: l10n.videoWatchProcess,
+          title: item.isPlace ? l10n.placeWatchVideo : l10n.videoWatchProcess,
           videoUrl: videoUrl,
           label: item.title.resolve(locale),
         ),
@@ -251,7 +254,7 @@ class _Body extends StatelessWidget {
               ],
             ),
           ],
-          if (item.category == CultureCategory.places) ...<Widget>[
+          if (item.isPlace) ...<Widget>[
             const SizedBox(height: AppSpacing.md),
             Align(
               alignment: AlignmentDirectional.centerStart,
@@ -272,6 +275,10 @@ class _Body extends StatelessWidget {
                   Chip(label: Text(tag.resolve(locale))),
               ],
             ),
+          ],
+          if (item.isPlace) ...<Widget>[
+            const SizedBox(height: AppSpacing.lg),
+            PlaceVisitCard(item: item),
           ],
           if (blocks.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.xl),

@@ -301,5 +301,25 @@
   "accountDeleteBody": "તમારું એકાઉન્ટ અને તેનો બેકઅપ કાઢી નખાશે. આ ફોનમાં સાચવેલું અહીં જ રહેશે. આ પાછું લાવી શકાશે નહીં.",
   "accountDeleteRelogin": "તમારી સુરક્ષા માટે, સાઇન આઉટ કરી ફરી સાઇન ઇન કરો, પછી કાઢી નાખો.",
   "accountDeleted": "તમારું એકાઉન્ટ કાઢી નખાયું",
-  "accountDeleteFailed": "એકાઉન્ટ કાઢી શકાયું નહીં. ફરી પ્રયાસ કરો."
+  "accountDeleteFailed": "એકાઉન્ટ કાઢી શકાયું નહીં. ફરી પ્રયાસ કરો.",
+
+  "placeVisitTitle": "મુલાકાતનું આયોજન",
+  "placeBestTime": "મુલાકાતનો શ્રેષ્ઠ સમય",
+  "placeTimings": "સમય",
+  "placeEntry": "પ્રવેશ",
+  "placeHowToReach": "કેવી રીતે પહોંચવું",
+  "placeOpenMaps": "નકશામાં ખોલો",
+  "placeMapsFailed": "નકશો ખોલી શકાયો નહીં",
+  "placeSectionHighlights": "વિશેષતા",
+  "placeWatchVideo": "વિડિઓ જુઓ",
+
+  "searchFilterAll": "બધું",
+  "searchFilterPlaces": "સ્થળો",
+  "searchFilterCulture": "સંસ્કૃતિ",
+  "searchFilterArtisans": "કારીગરો",
+  "searchFilterProducts": "વસ્તુઓ",
+  "searchFilterStories": "વાર્તાઓ અને વિડિઓ",
+  "searchRecentTitle": "તાજેતરની શોધ",
+  "searchRecentClear": "બધું સાફ કરો",
+  "searchResultCount": "{count, plural, =1{1 પરિણામ} other{{count} પરિણામ}}"
 }

@@ -1597,6 +1597,114 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'એકાઉન્ટ કાઢી શકાયું નહીં. ફરી પ્રયાસ કરો.'**
   String get accountDeleteFailed;
+
+  /// No description provided for @placeVisitTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાતનું આયોજન'**
+  String get placeVisitTitle;
+
+  /// No description provided for @placeBestTime.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાતનો શ્રેષ્ઠ સમય'**
+  String get placeBestTime;
+
+  /// No description provided for @placeTimings.
+  ///
+  /// In gu, this message translates to:
+  /// **'સમય'**
+  String get placeTimings;
+
+  /// No description provided for @placeEntry.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રવેશ'**
+  String get placeEntry;
+
+  /// No description provided for @placeHowToReach.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેવી રીતે પહોંચવું'**
+  String get placeHowToReach;
+
+  /// No description provided for @placeOpenMaps.
+  ///
+  /// In gu, this message translates to:
+  /// **'નકશામાં ખોલો'**
+  String get placeOpenMaps;
+
+  /// No description provided for @placeMapsFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'નકશો ખોલી શકાયો નહીં'**
+  String get placeMapsFailed;
+
+  /// No description provided for @placeSectionHighlights.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિશેષતા'**
+  String get placeSectionHighlights;
+
+  /// No description provided for @placeWatchVideo.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિડિઓ જુઓ'**
+  String get placeWatchVideo;
+
+  /// No description provided for @searchFilterAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું'**
+  String get searchFilterAll;
+
+  /// No description provided for @searchFilterPlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળો'**
+  String get searchFilterPlaces;
+
+  /// No description provided for @searchFilterCulture.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંસ્કૃતિ'**
+  String get searchFilterCulture;
+
+  /// No description provided for @searchFilterArtisans.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરો'**
+  String get searchFilterArtisans;
+
+  /// No description provided for @searchFilterProducts.
+  ///
+  /// In gu, this message translates to:
+  /// **'વસ્તુઓ'**
+  String get searchFilterProducts;
+
+  /// No description provided for @searchFilterStories.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાર્તાઓ અને વિડિઓ'**
+  String get searchFilterStories;
+
+  /// No description provided for @searchRecentTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાજેતરની શોધ'**
+  String get searchRecentTitle;
+
+  /// No description provided for @searchRecentClear.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું સાફ કરો'**
+  String get searchRecentClear;
+
+  /// No description provided for @searchResultCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =1{1 પરિણામ} other{{count} પરિણામ}}'**
+  String searchResultCount(num count);
 }
 
 class _AppLocalizationsDelegate

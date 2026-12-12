@@ -29,6 +29,11 @@ class CultureItem {
     this.places = const <FeaturedItem>[],
     this.stories = const <FeaturedItem>[],
     this.references = const <String>[],
+    this.bestTime,
+    this.timings,
+    this.entry,
+    this.howToReach,
+    this.mapQuery,
   });
 
   final String id;
@@ -62,4 +67,17 @@ class CultureItem {
 
   /// Where the information came from (spec sections 35 and 36).
   final List<String> references;
+
+  // Visit details, for places only. Shown only when the content team has
+  // filled them in.
+  final LocalizedText? bestTime;
+  final LocalizedText? timings;
+  final LocalizedText? entry;
+  final LocalizedText? howToReach;
+
+  /// What to search for in Maps, e.g. "Dholavira, Kutch, Gujarat". When
+  /// missing, the title and location are used.
+  final String? mapQuery;
+
+  bool get isPlace => category == CultureCategory.places;
 }

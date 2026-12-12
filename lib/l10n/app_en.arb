@@ -266,5 +266,25 @@
   "accountDeleteBody": "Your account and its backup will be deleted. What is saved on this phone stays here. This cannot be undone.",
   "accountDeleteRelogin": "For your safety, please sign out, sign in again, and then delete.",
   "accountDeleted": "Your account was deleted",
-  "accountDeleteFailed": "Couldn't delete the account. Please try again."
+  "accountDeleteFailed": "Couldn't delete the account. Please try again.",
+
+  "placeVisitTitle": "Plan your visit",
+  "placeBestTime": "Best time to visit",
+  "placeTimings": "Timings",
+  "placeEntry": "Entry",
+  "placeHowToReach": "How to reach",
+  "placeOpenMaps": "Open in Maps",
+  "placeMapsFailed": "Couldn't open Maps",
+  "placeSectionHighlights": "Highlights",
+  "placeWatchVideo": "Watch the video",
+
+  "searchFilterAll": "All",
+  "searchFilterPlaces": "Places",
+  "searchFilterCulture": "Culture",
+  "searchFilterArtisans": "Artisans",
+  "searchFilterProducts": "Products",
+  "searchFilterStories": "Stories & videos",
+  "searchRecentTitle": "Recent searches",
+  "searchRecentClear": "Clear all",
+  "searchResultCount": "{count, plural, =1{1 result} other{{count} results}}"
 }

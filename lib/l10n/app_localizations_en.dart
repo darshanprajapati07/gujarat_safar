@@ -842,4 +842,66 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get accountDeleteFailed =>
       'Couldn\'t delete the account. Please try again.';
+
+  @override
+  String get placeVisitTitle => 'Plan your visit';
+
+  @override
+  String get placeBestTime => 'Best time to visit';
+
+  @override
+  String get placeTimings => 'Timings';
+
+  @override
+  String get placeEntry => 'Entry';
+
+  @override
+  String get placeHowToReach => 'How to reach';
+
+  @override
+  String get placeOpenMaps => 'Open in Maps';
+
+  @override
+  String get placeMapsFailed => 'Couldn\'t open Maps';
+
+  @override
+  String get placeSectionHighlights => 'Highlights';
+
+  @override
+  String get placeWatchVideo => 'Watch the video';
+
+  @override
+  String get searchFilterAll => 'All';
+
+  @override
+  String get searchFilterPlaces => 'Places';
+
+  @override
+  String get searchFilterCulture => 'Culture';
+
+  @override
+  String get searchFilterArtisans => 'Artisans';
+
+  @override
+  String get searchFilterProducts => 'Products';
+
+  @override
+  String get searchFilterStories => 'Stories & videos';
+
+  @override
+  String get searchRecentTitle => 'Recent searches';
+
+  @override
+  String get searchRecentClear => 'Clear all';
+
+  @override
+  String searchResultCount(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count results',
+      one: '1 result',
+    );
+    return '$_temp0';
+  }
 }

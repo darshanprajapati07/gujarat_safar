@@ -110,6 +110,11 @@ abstract final class ContentMappers {
       stories: DocParsing.featuredList(d['stories'],
           fallbackKind: FeaturedKind.story),
       references: DocParsing.strings(d['references']),
+      bestTime: DocParsing.text(d['bestTime']),
+      timings: DocParsing.text(d['timings']),
+      entry: DocParsing.text(d['entry']),
+      howToReach: DocParsing.text(d['howToReach']),
+      mapQuery: DocParsing.str(d['mapQuery']),
     );
   }
 

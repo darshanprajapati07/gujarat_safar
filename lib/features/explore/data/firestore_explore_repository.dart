@@ -5,69 +5,95 @@ import '../../../models/featured_kind.dart';
 import '../../../services/firebase/content_mappers.dart';
 import '../../../services/firebase/firestore_collections.dart';
 import '../domain/explore_repository.dart';
+import '../domain/search_index.dart';
 
-/// Matches the first word typed against each document's `searchKeywords`
-/// array (lowercase words).
+/// Loads verified content once and searches it on the phone. With the
+/// offline cache this also works without a network after the first load.
+/// The cap keeps the download small; move to a search service before any
+/// collection grows past it.
 class FirestoreExploreRepository implements ExploreRepository {
   const FirestoreExploreRepository(this._db);
 
   final FirebaseFirestore _db;
-  static const int _perCollection = 10;
-  static const int _maxToken = 40;
+  static const int perCollection = 300;
 
-  Future<List<FeaturedItem>> _search(
-      String collection,
-      FeaturedKind kind,
-      String token, {
-        String titleField = 'title',
-        String subtitleField = 'location',
-      }) async {
+  static Iterable<String?> _texts(Object? v) sync* {
+    if (v is String) {
+      yield v;
+    } else if (v is Map) {
+      yield v['gu'] as String?;
+      yield v['en'] as String?;
+    } else if (v is List) {
+      for (final Object? x in v) {
+        yield* _texts(x);
+      }
+    }
+  }
+
+  Future<List<SearchEntry>> _load(
+    String collection,
+    FeaturedKind kind, {
+    String titleField = 'title',
+    String subtitleField = 'location',
+    List<String> extraFields = const <String>[],
+  }) async {
     final QuerySnapshot<Map<String, dynamic>> snap = await _db
         .collection(collection)
         .where('status', isEqualTo: 'verified')
-        .where('searchKeywords', arrayContains: token)
-        .limit(_perCollection)
+        .limit(perCollection)
         .get();
-    return snap.docs
-        .map(
-          (QueryDocumentSnapshot<Map<String, dynamic>> d) =>
-          ContentMappers.summary(
-            d.id,
-            d.data(),
-            kind,
-            titleField: titleField,
-            subtitleField: subtitleField,
-          ),
-    )
-        .whereType<FeaturedItem>()
-        .toList();
+    final List<SearchEntry> out = <SearchEntry>[];
+    for (final QueryDocumentSnapshot<Map<String, dynamic>> d in snap.docs) {
+      final Map<String, dynamic> data = d.data();
+      final FeaturedItem? item = ContentMappers.summary(
+        d.id,
+        data,
+        kind,
+        titleField: titleField,
+        subtitleField: subtitleField,
+      );
+      if (item == null) continue;
+      out.add(
+        SearchEntry(
+          item: item,
+          isPlace: data['category'] == 'places',
+          texts: <String?>[
+            for (final String f in <String>[
+              'location',
+              'tags',
+              'searchKeywords',
+              ...extraFields,
+            ])
+              ..._texts(data[f]),
+          ],
+        ),
+      );
+    }
+    return out;
   }
 
   @override
-  Future<List<FeaturedItem>> search(String query) async {
-    String token = query.trim().toLowerCase().split(RegExp(r'\s+')).first;
-    if (token.length > _maxToken) token = token.substring(0, _maxToken);
-    if (token.isEmpty) return const <FeaturedItem>[];
-
-    final List<List<FeaturedItem>> r =
-    await Future.wait(<Future<List<FeaturedItem>>>[
-      _search(FirestoreCollections.culture, FeaturedKind.culture, token),
-      _search(
+  Future<SearchIndex> loadSearchIndex() async {
+    final List<List<SearchEntry>> r =
+        await Future.wait(<Future<List<SearchEntry>>>[
+      _load(FirestoreCollections.culture, FeaturedKind.culture),
+      _load(
         FirestoreCollections.artisans,
         FeaturedKind.artisan,
-        token,
         titleField: 'name',
         subtitleField: 'craft',
+        extraFields: <String>['craft'],
       ),
-      _search(
+      _load(
         FirestoreCollections.products,
         FeaturedKind.product,
-        token,
         titleField: 'name',
         subtitleField: 'craftCategory',
+        extraFields: <String>['craftCategory', 'materials'],
       ),
-      _search(FirestoreCollections.stories, FeaturedKind.story, token),
+      _load(FirestoreCollections.stories, FeaturedKind.story),
+      _load(FirestoreCollections.videos, FeaturedKind.video),
     ]);
-    return <FeaturedItem>[...r[0], ...r[1], ...r[2], ...r[3]];
+    return SearchIndex(<SearchEntry>[for (final List<SearchEntry> l in r) ...l]);
   }
 }

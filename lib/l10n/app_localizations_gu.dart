@@ -831,4 +831,66 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get accountDeleteFailed => 'એકાઉન્ટ કાઢી શકાયું નહીં. ફરી પ્રયાસ કરો.';
+
+  @override
+  String get placeVisitTitle => 'મુલાકાતનું આયોજન';
+
+  @override
+  String get placeBestTime => 'મુલાકાતનો શ્રેષ્ઠ સમય';
+
+  @override
+  String get placeTimings => 'સમય';
+
+  @override
+  String get placeEntry => 'પ્રવેશ';
+
+  @override
+  String get placeHowToReach => 'કેવી રીતે પહોંચવું';
+
+  @override
+  String get placeOpenMaps => 'નકશામાં ખોલો';
+
+  @override
+  String get placeMapsFailed => 'નકશો ખોલી શકાયો નહીં';
+
+  @override
+  String get placeSectionHighlights => 'વિશેષતા';
+
+  @override
+  String get placeWatchVideo => 'વિડિઓ જુઓ';
+
+  @override
+  String get searchFilterAll => 'બધું';
+
+  @override
+  String get searchFilterPlaces => 'સ્થળો';
+
+  @override
+  String get searchFilterCulture => 'સંસ્કૃતિ';
+
+  @override
+  String get searchFilterArtisans => 'કારીગરો';
+
+  @override
+  String get searchFilterProducts => 'વસ્તુઓ';
+
+  @override
+  String get searchFilterStories => 'વાર્તાઓ અને વિડિઓ';
+
+  @override
+  String get searchRecentTitle => 'તાજેતરની શોધ';
+
+  @override
+  String get searchRecentClear => 'બધું સાફ કરો';
+
+  @override
+  String searchResultCount(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count પરિણામ',
+      one: '1 પરિણામ',
+    );
+    return '$_temp0';
+  }
 }

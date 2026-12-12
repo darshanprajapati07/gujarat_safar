@@ -65,6 +65,12 @@ const SCHEMAS = {
       places: refs('place'),
       stories: refs('story'),
       references: 'strs',
+      // Visit details, for places (category 'places'). Optional.
+      bestTime: 'text',
+      timings: 'text',
+      entry: 'text',
+      howToReach: 'text',
+      mapQuery: 'str',
     },
   },
   artisans: {

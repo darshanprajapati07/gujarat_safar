@@ -1,6 +1,6 @@
-import '../../../models/featured_item.dart';
+import 'search_index.dart';
 
 abstract interface class ExploreRepository {
-  /// [query] is already trimmed and never empty.
-  Future<List<FeaturedItem>> search(String query);
+  /// Every verified item that can be searched, with its words.
+  Future<SearchIndex> loadSearchIndex();
 }

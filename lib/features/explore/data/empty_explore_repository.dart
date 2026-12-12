@@ -1,12 +1,11 @@
-import '../../../models/featured_item.dart';
 import '../domain/explore_repository.dart';
+import '../domain/search_index.dart';
 
-/// Used until verified content exists. Replaced by a Firestore repository
-/// in Phase 14.
+/// Used when Firebase is unavailable (tests, or a failed start).
 class EmptyExploreRepository implements ExploreRepository {
   const EmptyExploreRepository();
 
   @override
-  Future<List<FeaturedItem>> search(String query) async =>
-      const <FeaturedItem>[];
+  Future<SearchIndex> loadSearchIndex() async =>
+      const SearchIndex(<SearchEntry>[]);
 }
