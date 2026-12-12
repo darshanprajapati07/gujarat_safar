@@ -33,6 +33,7 @@ import '../../features/videos/presentation/video_detail_screen.dart';
 import '../../models/culture_category.dart';
 import '../../models/region.dart';
 import '../theme/app_motion.dart';
+import '../widgets/gs_textile_background.dart';
 import 'app_routes.dart';
 
 final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
@@ -80,7 +81,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
               GoRoute(
                 path: AppRoutes.searchSegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _slidePage(state, const SearchScreen()),
+                    _tabSlidePage(state, const SearchScreen()),
               ),
               GoRoute(
                 path: AppRoutes.categorySegment,
@@ -91,7 +92,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                         ? null
                         : AppRoutes.explore,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _slidePage(
+                    _tabSlidePage(
                   state,
                   CategoryScreen(
                     category: CultureCategory.values
@@ -108,7 +109,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                         ? null
                         : AppRoutes.explore,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _slidePage(
+                    _tabSlidePage(
                   state,
                   RegionScreen(
                     region: Region.values
@@ -127,17 +128,17 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
               GoRoute(
                 path: AppRoutes.settingsSegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _slidePage(state, const SettingsScreen()),
+                    _tabSlidePage(state, const SettingsScreen()),
               ),
               GoRoute(
                 path: AppRoutes.aboutSegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _slidePage(state, const AboutScreen()),
+                    _tabSlidePage(state, const AboutScreen()),
               ),
               GoRoute(
                 path: AppRoutes.privacySegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _slidePage(state, const PrivacyScreen()),
+                    _tabSlidePage(state, const PrivacyScreen()),
               ),
             ],
           ),
@@ -269,6 +270,12 @@ CustomTransitionPage<void> _slidePage(GoRouterState state, Widget child) {
     },
   );
 }
+
+/// A page inside a tab (search, a category, a region, settings...). Those
+/// pages are see-through so the tab's cloth shows behind them; while one
+/// slides, it carries its own cloth so the page below doesn't show through.
+CustomTransitionPage<void> _tabSlidePage(GoRouterState state, Widget child) =>
+    _slidePage(state, GSTextileBackground(showPattern: true, child: child));
 
 /// Cross-fade, for one-way steps (onboarding, sign-in, entering the app).
 CustomTransitionPage<void> _fadePage(GoRouterState state, Widget child) {
