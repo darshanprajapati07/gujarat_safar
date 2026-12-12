@@ -1283,4 +1283,8 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get listenOpen => 'Open the page';
+
+  @override
+  String get listenVoiceFailed =>
+      'Your phone\'s voice couldn\'t read this. Its voice for this language may need the internet, or may not be downloaded yet: Settings → Text-to-speech → Google speech engine → Install voice data.';
 }

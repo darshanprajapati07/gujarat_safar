@@ -39,15 +39,18 @@ AudioTrack? cultureTrack(BuildContext context, CultureItem item) {
   final bool headings = en == (locale.languageCode == 'en');
   final List<String> parts = <String>[
     _pick(item.title, en)!,
-    for (final (String heading, LocalizedText? body) in <(String, LocalizedText?)>[
-      (l10n.cultureSectionAbout, item.about),
-      (l10n.cultureSectionHistory, item.history),
-      (
-        item.isPlace ? l10n.placeSectionHighlights : l10n.cultureSectionHowMade,
-        item.howItsMade,
-      ),
-      (l10n.cultureSectionSignificance, item.significance),
-    ])
+    for (final (String heading, LocalizedText? body)
+        in <(String, LocalizedText?)>[
+          (l10n.cultureSectionAbout, item.about),
+          (l10n.cultureSectionHistory, item.history),
+          (
+            item.isPlace
+                ? l10n.placeSectionHighlights
+                : l10n.cultureSectionHowMade,
+            item.howItsMade,
+          ),
+          (l10n.cultureSectionSignificance, item.significance),
+        ])
       if (_pick(body, en) != null) ...<String>[
         if (headings) heading,
         _pick(body, en)!,

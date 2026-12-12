@@ -35,20 +35,20 @@ class ListenCard extends ConsumerWidget {
     final AudioPhase phase = mine ? audio.phase : AudioPhase.idle;
     final bool playing = phase == AudioPhase.playing;
     final bool loading = phase == AudioPhase.loading;
-    final bool started = mine &&
-        (phase == AudioPhase.playing || phase == AudioPhase.paused);
+    final bool started =
+        mine && (phase == AudioPhase.playing || phase == AudioPhase.paused);
 
     final String source = track.isReadAloud
         ? l10n.listenReadAloud
         : (track.narrator != null && track.narrator!.trim().isNotEmpty
-            ? l10n.listenNarratedBy(track.narrator!)
-            : l10n.listenNarration);
+              ? l10n.listenNarratedBy(track.narrator!)
+              : l10n.listenNarration);
 
     String? problem;
     if (mine && phase == AudioPhase.error) {
       problem = audio.problem == AudioProblem.noVoice
           ? l10n.listenNoVoice
-          : l10n.listenFailed;
+          : (track.isReadAloud ? l10n.listenVoiceFailed : l10n.listenFailed);
     }
 
     return Container(
@@ -70,8 +70,8 @@ class ListenCard extends ConsumerWidget {
                         tooltip: playing
                             ? l10n.listenPause
                             : (phase == AudioPhase.ended
-                                ? l10n.listenAgain
-                                : l10n.listenPlay),
+                                  ? l10n.listenAgain
+                                  : l10n.listenPlay),
                         style: IconButton.styleFrom(
                           backgroundColor: AppColors.maroon,
                           foregroundColor: AppColors.cream,
@@ -81,8 +81,8 @@ class ListenCard extends ConsumerWidget {
                           playing
                               ? Icons.pause_rounded
                               : (phase == AudioPhase.ended
-                                  ? Icons.replay_rounded
-                                  : Icons.play_arrow_rounded),
+                                    ? Icons.replay_rounded
+                                    : Icons.play_arrow_rounded),
                         ),
                         onPressed: () => player.toggle(track),
                       ),
@@ -104,16 +104,18 @@ class ListenCard extends ConsumerWidget {
                           const SizedBox(width: AppSpacing.xxs),
                           Text(
                             l10n.listenTitle,
-                            style: AppTextStyles.title
-                                .copyWith(color: AppColors.maroon),
+                            style: AppTextStyles.title.copyWith(
+                              color: AppColors.maroon,
+                            ),
                           ),
                         ],
                       ),
                     ),
                     Text(
                       loading ? l10n.listenLoading : source,
-                      style: AppTextStyles.caption
-                          .copyWith(color: AppColors.mutedBrown),
+                      style: AppTextStyles.caption.copyWith(
+                        color: AppColors.mutedBrown,
+                      ),
                     ),
                   ],
                 ),
@@ -139,8 +141,9 @@ class ListenCard extends ConsumerWidget {
             const SizedBox(height: AppSpacing.xs),
             Text(
               l10n.listenReadAloudNote,
-              style:
-                  AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
+              style: AppTextStyles.caption.copyWith(
+                color: AppColors.mutedBrown,
+              ),
             ),
           ],
         ],
@@ -241,8 +244,9 @@ class MiniPlayer extends ConsumerWidget {
                         track.title,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTextStyles.body
-                            .copyWith(fontWeight: FontWeight.w600),
+                        style: AppTextStyles.body.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                     ),
                   ),

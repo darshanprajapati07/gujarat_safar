@@ -6,8 +6,9 @@ import '../domain/audio_track.dart';
 /// The engine that really plays sound; tests replace it.
 final audioEngineProvider = Provider<AudioEngine>((ref) => DeviceAudioEngine());
 
-final audioProvider =
-    NotifierProvider<AudioController, AudioState>(AudioController.new);
+final audioProvider = NotifierProvider<AudioController, AudioState>(
+  AudioController.new,
+);
 
 /// One thing plays at a time, app-wide: pages start it, the mini player
 /// and the page's listen card control it.

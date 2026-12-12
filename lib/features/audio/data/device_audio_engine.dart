@@ -74,7 +74,8 @@ class DeviceAudioEngine implements AudioEngine {
         return;
       }
       final Duration d = v.duration;
-      final bool finished = v.isInitialized &&
+      final bool finished =
+          v.isInitialized &&
           d > Duration.zero &&
           !v.isPlaying &&
           v.position >= d - const Duration(milliseconds: 300);
@@ -83,14 +84,16 @@ class DeviceAudioEngine implements AudioEngine {
         _onEvent?.call(AudioEngineEvent(position: d, duration: d, ended: true));
         return;
       }
-      _onEvent?.call(AudioEngineEvent(
-        position: v.position,
-        duration: d > Duration.zero ? d : null,
-        progress: d > Duration.zero
-            ? (v.position.inMilliseconds / d.inMilliseconds).clamp(0.0, 1.0)
-            : 0,
-        playing: v.isPlaying,
-      ));
+      _onEvent?.call(
+        AudioEngineEvent(
+          position: v.position,
+          duration: d > Duration.zero ? d : null,
+          progress: d > Duration.zero
+              ? (v.position.inMilliseconds / d.inMilliseconds).clamp(0.0, 1.0)
+              : 0,
+          playing: v.isPlaying,
+        ),
+      );
     }
 
     _playerListener = listen;
@@ -108,13 +111,23 @@ class DeviceAudioEngine implements AudioEngine {
     if (_ttsReady) return;
     _ttsReady = true;
     await _tts.awaitSpeakCompletion(true);
+    // A failed sentence never "completes", so speak() would wait forever:
+    // end the read-aloud here instead.
+    _tts.setErrorHandler((dynamic message) {
+      if (!_ttsActive) return;
+      _ttsActive = false;
+      _generation++;
+      _onEvent?.call(const AudioEngineEvent(failed: true));
+    });
     _tts.setProgressHandler((String text, int start, int end, String word) {
       if (!_ttsActive || _ttsPaused) return;
       _spoken = _pieceStart + start;
-      _onEvent?.call(AudioEngineEvent(
-        progress: ((_doneBefore + _spoken) / _total).clamp(0.0, 1.0),
-        playing: true,
-      ));
+      _onEvent?.call(
+        AudioEngineEvent(
+          progress: ((_doneBefore + _spoken) / _total).clamp(0.0, 1.0),
+          playing: true,
+        ),
+      );
     });
   }
 
@@ -123,7 +136,9 @@ class DeviceAudioEngine implements AudioEngine {
 
   Future<void> _startSpeech(AudioTrack track) async {
     await _ensureTts();
-    _chunks = speechChunks(track.text!);
+    // Short pieces: online voices reject long requests, and pausing
+    // resumes within the current piece.
+    _chunks = speechChunks(track.text!, max: 400);
     _total = _chunks.fold<int>(0, (int n, String c) => n + c.length);
     if (_total == 0) _total = 1;
     _chunk = 0;
@@ -134,6 +149,7 @@ class DeviceAudioEngine implements AudioEngine {
     _ttsActive = true;
     try {
       await _tts.setLanguage(track.languageTag!);
+      await _preferOfflineVoice(track.languageTag!);
       await _tts.setSpeechRate(_rate);
     } catch (_) {
       _ttsActive = false;
@@ -143,10 +159,36 @@ class DeviceAudioEngine implements AudioEngine {
     unawaited(_speakFromHere(++_generation));
   }
 
+  /// Google's default voice for some languages (Gujarati among them) is an
+  /// online one. Use a downloaded voice when the phone has one, so reading
+  /// works offline and doesn't fail on a weak connection.
+  Future<void> _preferOfflineVoice(String languageTag) async {
+    try {
+      final Object? raw = await _tts.getVoices;
+      if (raw is! List) return;
+      final String want = languageTag.toLowerCase();
+      for (final Object? v in raw) {
+        if (v is! Map) continue;
+        final String locale = '${v['locale']}'.toLowerCase();
+        final String features = '${v['features']}';
+        if (locale == want &&
+            v['network_required'] == '0' &&
+            !features.contains('notInstalled')) {
+          await _tts.setVoice(<String, String>{
+            'name': '${v['name']}',
+            'locale': '${v['locale']}',
+          });
+          return;
+        }
+      }
+    } catch (_) {
+      // Keep the engine's default voice.
+    }
+  }
+
   /// Speaks the rest of the current chunk, then the following chunks.
   Future<void> _speakFromHere(int generation) async {
-    bool current() =>
-        generation == _generation && _ttsActive && !_ttsPaused;
+    bool current() => generation == _generation && _ttsActive && !_ttsPaused;
     while (current() && _chunk < _chunks.length) {
       final String chunk = _chunks[_chunk];
       _onEvent?.call(const AudioEngineEvent(playing: true));

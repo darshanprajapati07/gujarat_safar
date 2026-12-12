@@ -389,5 +389,6 @@
   "listenFailed": "Couldn't play this. Check your connection and try again.",
   "listenLoading": "Getting ready…",
   "listenAgain": "Play again",
-  "listenOpen": "Open the page"
+  "listenOpen": "Open the page",
+  "listenVoiceFailed": "Your phone's voice couldn't read this. Its voice for this language may need the internet, or may not be downloaded yet: Settings → Text-to-speech → Google speech engine → Install voice data."
 }

@@ -1269,4 +1269,8 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get listenOpen => 'પાનું ખોલો';
+
+  @override
+  String get listenVoiceFailed =>
+      'તમારા ફોનનો અવાજ આ વાંચી શક્યો નહીં. આ ભાષાના અવાજને ઇન્ટરનેટ જોઈએ, અથવા તે હજી ડાઉનલોડ થયો નથી: સેટિંગ્સ → ટેક્સ્ટ-ટુ-સ્પીચ → Google સ્પીચ એન્જિન → વૉઇસ ડેટા ઇન્સ્ટૉલ કરો.';
 }

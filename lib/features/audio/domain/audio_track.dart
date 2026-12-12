@@ -7,8 +7,8 @@ class AudioTrack {
     required this.route,
     required String this.url,
     this.narrator,
-  })  : text = null,
-        languageTag = null;
+  }) : text = null,
+       languageTag = null;
 
   const AudioTrack.readAloud({
     required this.key,
@@ -16,8 +16,8 @@ class AudioTrack {
     required this.route,
     required String this.text,
     required String this.languageTag,
-  })  : url = null,
-        narrator = null;
+  }) : url = null,
+       narrator = null;
 
   /// Identifies the page, e.g. "story:abc", so a page knows it is playing.
   final String key;
@@ -81,16 +81,15 @@ class AudioState {
     double? progress,
     double? speed,
     AudioProblem? problem,
-  }) =>
-      AudioState(
-        track: track,
-        phase: phase ?? this.phase,
-        position: position ?? this.position,
-        duration: duration ?? this.duration,
-        progress: progress ?? this.progress,
-        speed: speed ?? this.speed,
-        problem: problem ?? this.problem,
-      );
+  }) => AudioState(
+    track: track,
+    phase: phase ?? this.phase,
+    position: position ?? this.position,
+    duration: duration ?? this.duration,
+    progress: progress ?? this.progress,
+    speed: speed ?? this.speed,
+    problem: problem ?? this.problem,
+  );
 }
 
 /// What the controller drives: one engine plays one track at a time.
