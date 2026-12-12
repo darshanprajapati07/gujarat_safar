@@ -374,5 +374,20 @@
   "artisansEmptyTitle": "Artisan profiles are being added",
   "artisansEmptyBody": "Each profile is added with the artisan's agreement and checked by our team.",
   "artisansNoMatch": "No artisans match these filters.",
-  "artisansCount": "{count, plural, =1{1 artisan} other{{count} artisans}}"
+  "artisansCount": "{count, plural, =1{1 artisan} other{{count} artisans}}",
+
+  "listenTitle": "Listen",
+  "listenNarratedBy": "Narrated by {name}",
+  "listenNarration": "Recorded narration",
+  "listenReadAloud": "Read aloud by your phone's voice",
+  "listenReadAloudNote": "This is a computer voice, so some names may sound different.",
+  "listenPlay": "Play",
+  "listenPause": "Pause",
+  "listenClose": "Stop listening",
+  "listenSpeed": "Speed {speed}×",
+  "listenNoVoice": "Your phone has no voice for this language. Add one in your phone's Settings → Text-to-speech, or switch the app's language.",
+  "listenFailed": "Couldn't play this. Check your connection and try again.",
+  "listenLoading": "Getting ready…",
+  "listenAgain": "Play again",
+  "listenOpen": "Open the page"
 }

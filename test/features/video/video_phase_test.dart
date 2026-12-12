@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
+import 'package:gujarat_safar/core/widgets/video/gs_video_section.dart';
 import 'package:gujarat_safar/core/theme/app_theme.dart';
 import 'package:gujarat_safar/core/utils/content_policy.dart';
 import 'package:gujarat_safar/core/utils/video_source.dart';
@@ -31,11 +32,11 @@ class _FakeStories implements StoryRepository {
 }
 
 Future<SharedPreferences> _pump(
-    WidgetTester tester,
-    Widget home, {
-      StoryItem? story,
-      bool showDrafts = false,
-    }) async {
+  WidgetTester tester,
+  Widget home, {
+  StoryItem? story,
+  bool showDrafts = false,
+}) async {
   SharedPreferences.setMockInitialValues(<String, Object>{});
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -76,38 +77,45 @@ void main() {
     });
   });
 
-  testWidgets('video page: poster state, no playback until tapped',
-          (tester) async {
-        await _pump(tester, const VideoDetailView(item: testVideoItem));
+  testWidgets('video page: poster state, no playback until tapped', (
+    tester,
+  ) async {
+    await _pump(tester, const VideoDetailView(item: testVideoItem));
 
-        expect(find.textContaining('TEST VIDEO'), findsWidgets);
-        expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
-        expect(find.byIcon(Icons.play_arrow_rounded), findsOneWidget);
-        await tester.scrollUntilVisible(
-          find.text('0:30'),
-          300,
-          scrollable: find.byType(Scrollable).first,
-        );
+    expect(find.textContaining('TEST VIDEO'), findsWidgets);
+    expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
+    expect(find.byIcon(Icons.play_arrow_rounded), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('0:30'),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
 
-        expect(find.text('0:30'), findsOneWidget);
-      });
+    expect(find.text('0:30'), findsOneWidget);
+  });
 
-  testWidgets('video page: missing source shows an honest message',
-          (tester) async {
-        await _pump(
-          tester,
-          const VideoDetailView(
-            item: VideoItem(id: 'x', title: LocalizedText(gu: 'TEST ONLY')),
-          ),
-        );
+  testWidgets('video page: missing source shows an honest message', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const VideoDetailView(
+        item: VideoItem(
+          id: 'x',
+          title: LocalizedText(gu: 'TEST ONLY'),
+        ),
+      ),
+    );
 
-        expect(find.text('આ વિડિઓ હજી ઉપલબ્ધ નથી'), findsOneWidget);
-        expect(find.byIcon(Icons.play_arrow_rounded), findsNothing);
-      });
+    expect(find.text('આ વિડિઓ હજી ઉપલબ્ધ નથી'), findsOneWidget);
+    expect(find.byIcon(Icons.play_arrow_rounded), findsNothing);
+  });
 
   testWidgets('video save toggles and is remembered', (tester) async {
-    final SharedPreferences prefs =
-    await _pump(tester, const VideoDetailView(item: testVideoItem));
+    final SharedPreferences prefs = await _pump(
+      tester,
+      const VideoDetailView(item: testVideoItem),
+    );
 
     await tester.tap(find.byTooltip('સાચવો'));
     await tester.pumpAndSettle();
@@ -119,32 +127,41 @@ void main() {
     await _pump(tester, const CultureDetailView(item: testCultureItem));
 
     expect(find.text('પ્રક્રિયા જુઓ'), findsOneWidget);
-    expect(find.byIcon(Icons.play_arrow_rounded), findsOneWidget);
+    // The video's own play button (the Listen card has another).
+    expect(
+      find.descendant(
+        of: find.byType(GSVideoSection),
+        matching: find.byIcon(Icons.play_arrow_rounded),
+      ),
+      findsOneWidget,
+    );
   });
 
-  testWidgets('story: unverified is hidden when drafts are off',
-          (tester) async {
-        await _pump(
-          tester,
-          const StoryDetailScreen(id: 'services-story'),
-          story: testStoryItem,
-        );
+  testWidgets('story: unverified is hidden when drafts are off', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const StoryDetailScreen(id: 'services-story'),
+      story: testStoryItem,
+    );
 
-        expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
-        expect(find.textContaining('TEST STORY'), findsNothing);
-      });
+    expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
+    expect(find.textContaining('TEST STORY'), findsNothing);
+  });
 
-  testWidgets('story: previewed with a draft badge when drafts are on',
-          (tester) async {
-        await _pump(
-          tester,
-          const StoryDetailScreen(id: 'services-story'),
-          story: testStoryItem,
-          showDrafts: true,
-        );
+  testWidgets('story: previewed with a draft badge when drafts are on', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const StoryDetailScreen(id: 'services-story'),
+      story: testStoryItem,
+      showDrafts: true,
+    );
 
-        expect(find.textContaining('TEST STORY'), findsWidgets);
-        expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
-        expect(testStoryItem.status, VerificationStatus.unverified);
-      });
+    expect(find.textContaining('TEST STORY'), findsWidgets);
+    expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
+    expect(testStoryItem.status, VerificationStatus.unverified);
+  });
 }

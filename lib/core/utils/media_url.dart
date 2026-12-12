@@ -8,6 +8,10 @@ abstract final class MediaUrl {
     'mp4', 'm4v', 'mov', 'webm', 'm3u8', 'mpd',
   };
 
+  static const Set<String> _audioExtensions = <String>{
+    'mp3', 'm4a', 'aac', 'ogg', 'oga', 'opus', 'wav', 'flac',
+  };
+
   static const Set<String> _pageExtensions = <String>{
     'html', 'htm', 'php', 'asp', 'aspx', 'jsp', 'pdf',
   };
@@ -43,6 +47,15 @@ abstract final class MediaUrl {
     return _videoExtensions.contains(_extension(uri)) ? uri : null;
   }
 
+  /// A playable audio file: https, and an audio extension or Firebase
+  /// Storage.
+  static Uri? audio(String? raw) {
+    final Uri? uri = _https(raw);
+    if (uri == null) return null;
+    if (_isStorageHost(uri.host)) return uri;
+    return _audioExtensions.contains(_extension(uri)) ? uri : null;
+  }
+
   /// An image: https and not obviously a web page or document. Many image
   /// CDNs have no extension, so only known page types and folder-style links
   /// (ending in "/") are rejected.
@@ -53,7 +66,8 @@ abstract final class MediaUrl {
     if (uri.path.isEmpty || uri.path.endsWith('/')) return null;
     final String? ext = _extension(uri);
     if (ext != null && (_pageExtensions.contains(ext) ||
-        _videoExtensions.contains(ext))) {
+        _videoExtensions.contains(ext) ||
+        _audioExtensions.contains(ext))) {
       return null;
     }
     return uri;

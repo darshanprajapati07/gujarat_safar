@@ -111,6 +111,8 @@ abstract final class ContentMappers {
       stories: DocParsing.featuredList(d['stories'],
           fallbackKind: FeaturedKind.story),
       references: DocParsing.strings(d['references']),
+      audioUrl: DocParsing.audioUrl(d['audioUrl']),
+      narrator: DocParsing.text(d['narrator']),
       bestTime: DocParsing.text(d['bestTime']),
       timings: DocParsing.text(d['timings']),
       entry: DocParsing.text(d['entry']),
@@ -201,6 +203,8 @@ abstract final class ContentMappers {
       places: DocParsing.featuredList(d['places'],
           fallbackKind: FeaturedKind.place),
       references: DocParsing.strings(d['references']),
+      audioUrl: DocParsing.audioUrl(d['audioUrl']),
+      narrator: DocParsing.text(d['narrator']),
     );
   }
 

@@ -27,6 +27,10 @@ abstract final class DocParsing {
   static String? videoUrl(Object? v) =>
       MediaUrl.video(str(v))?.toString();
 
+  /// An https link that is a playable audio file (see [MediaUrl]).
+  static String? audioUrl(Object? v) =>
+      MediaUrl.audio(str(v))?.toString();
+
   static LocalizedText? text(Object? v) {
     if (v is! Map) return null;
     final String? gu = str(v['gu']);

@@ -88,6 +88,7 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | Festival calendar | ✅ `events` collection (one dated occurrence per year), calendar by month, event pages with Add to calendar + Maps, Home “This season in Gujarat” |
 | Trip planner | ✅ trips with days and stops (places, crafts, artisans, festivals) via “Add to trip” on detail pages; reorder and move stops, each day's route in Google Maps, festivals within the trip's dates, notes, share as text; kept on the phone and in the account backup (`trips_v1`) |
 | Artisan support | ✅ “Meet the artisans” directory (region, open to visits, takes orders); “Ways to support” card on verified profiles (workshop visits, custom orders, shipping, languages, how to visit; recorded only with the artisan's agreement); WhatsApp/email open with a polite pre-written message; “buy directly” note: the app sells nothing and takes no commission |
+| Audio stories | ✅ “સાંભળો” (Listen) card on every culture, place and story page: plays the team's recorded narration (`audioUrl` + `narrator`, admin-checked to be a real audio file) or, when there is none, reads the page aloud with the phone's own voice (clearly labelled as a computer voice; Gujarati or English); pause/resume, speed 0.75–1.5×, seek for recordings; a mini player above the tab bar keeps playing while you browse |
 | 7 Culture · 8 Artisan · 9 Product detail | ✅ done |
 | 10 Video / Stories | ✅ done |
 | 11 Journey (visual travel diary) | ✅ done: records discovered items; “I've been here” on place pages builds a dated diary of visited places; hand-stitched Gujarat journey map (outline hand-traced, approximate, not to scale; the six regions are cloth pieces) colours explored regions, stitches a thread in the order they were explored, and shows a knot per visited place |
@@ -97,7 +98,7 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | 14 Firebase integration | ✅ done (Firestore repos, auth screens, consent-gated analytics) |
 | 15 Admin / content management | ✅ CLI + web panel, review workflow (unverified → inReview → published) |
 | 16 Performance | ✅ assets resized to display size (29 MB → 7.7 MB), cached + down-sampled network images, Firestore offline cache |
-| 17 Testing | ✅ 202 unit/widget tests + 21 admin tests + 19 rules tests passing, rules tests, integration test |
+| 17 Testing | ✅ 210 unit/widget tests + 22 admin tests + 19 rules tests passing, rules tests, integration test |
 | 18 Android release | 🔄 signing config, app name, intent queries done — see [docs/RELEASE_ANDROID.md](docs/RELEASE_ANDROID.md); upload key + Play Console listing pending |
 | 19 iOS release | ⏳ next (needs a Mac + Apple developer account) |
 

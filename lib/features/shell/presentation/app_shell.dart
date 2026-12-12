@@ -6,6 +6,7 @@ import '../../../core/router/app_routes.dart';
 import '../../../core/widgets/gs_bottom_navigation.dart';
 import '../../../core/widgets/gs_textile_background.dart';
 import '../../profile/presentation/consent_prompt_gate.dart';
+import '../../audio/presentation/listen_widgets.dart';
 
 // Hosts the five tabs. One textile background sits behind all of them, so
 // the cloth stays still while tabs change.
@@ -51,13 +52,20 @@ class AppShell extends StatelessWidget {
             child: Scaffold(
               backgroundColor: Colors.transparent,
               body: navigationShell,
-              bottomNavigationBar: GSBottomNavigation(
-                selectedIndex: navigationShell.currentIndex,
-                onSelected: (int index) => navigationShell.goBranch(
-                  index,
-                  // Tapping the active tab returns to that tab's root.
-                  initialLocation: index == navigationShell.currentIndex,
-                ),
+              bottomNavigationBar: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: <Widget>[
+                  // Shown only while something is playing or paused.
+                  const MiniPlayer(),
+                  GSBottomNavigation(
+                    selectedIndex: navigationShell.currentIndex,
+                    onSelected: (int index) => navigationShell.goBranch(
+                      index,
+                      // Tapping the active tab returns to that tab's root.
+                      initialLocation: index == navigationShell.currentIndex,
+                    ),
+                  ),
+                ],
               ),
             ),
           ),

@@ -211,7 +211,11 @@ class DeviceAudioEngine implements AudioEngine {
     if (_player != null) {
       await _player!.setPlaybackSpeed(speed);
     } else if (_ttsReady) {
+      // The new rate applies from the next speak(): restart at this word.
+      final bool speaking = _ttsActive && !_ttsPaused;
+      if (speaking) await pause();
       await _tts.setSpeechRate(_rate);
+      if (speaking) await resume();
     }
   }
 

@@ -422,5 +422,22 @@
   "artisansEmptyBody": "દરેક માહિતી કારીગરની સંમતિથી ઉમેરાય છે અને અમારી ટીમ ચકાસે છે.",
   "artisansNoMatch": "આ પસંદગી સાથે કોઈ કારીગર નથી.",
   "artisansCount": "{count, plural, other{{count} કારીગર}}",
-  "@artisansCount": {"placeholders": {"count": {"type": "int"}}}
+  "@artisansCount": {"placeholders": {"count": {"type": "int"}}},
+
+  "listenTitle": "સાંભળો",
+  "listenNarratedBy": "વાચન: {name}",
+  "@listenNarratedBy": {"placeholders": {"name": {"type": "String"}}},
+  "listenNarration": "રેકોર્ડ કરેલું વાચન",
+  "listenReadAloud": "તમારા ફોનના અવાજમાં વાંચન",
+  "listenReadAloudNote": "આ કમ્પ્યુટરનો અવાજ છે, એટલે કેટલાંક નામોના ઉચ્ચાર જુદા લાગી શકે.",
+  "listenPlay": "ચલાવો",
+  "listenPause": "થોભાવો",
+  "listenClose": "સાંભળવાનું બંધ કરો",
+  "listenSpeed": "ઝડપ {speed}×",
+  "@listenSpeed": {"placeholders": {"speed": {"type": "String"}}},
+  "listenNoVoice": "તમારા ફોનમાં આ ભાષાનો અવાજ નથી. ફોનના સેટિંગ્સ → ટેક્સ્ટ-ટુ-સ્પીચમાં ઉમેરો, અથવા એપની ભાષા બદલો.",
+  "listenFailed": "આ ચલાવી શકાયું નથી. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.",
+  "listenLoading": "તૈયાર થાય છે…",
+  "listenAgain": "ફરી સાંભળો",
+  "listenOpen": "પાનું ખોલો"
 }

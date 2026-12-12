@@ -1234,4 +1234,53 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get listenTitle => 'Listen';
+
+  @override
+  String listenNarratedBy(String name) {
+    return 'Narrated by $name';
+  }
+
+  @override
+  String get listenNarration => 'Recorded narration';
+
+  @override
+  String get listenReadAloud => 'Read aloud by your phone\'s voice';
+
+  @override
+  String get listenReadAloudNote =>
+      'This is a computer voice, so some names may sound different.';
+
+  @override
+  String get listenPlay => 'Play';
+
+  @override
+  String get listenPause => 'Pause';
+
+  @override
+  String get listenClose => 'Stop listening';
+
+  @override
+  String listenSpeed(String speed) {
+    return 'Speed $speed×';
+  }
+
+  @override
+  String get listenNoVoice =>
+      'Your phone has no voice for this language. Add one in your phone\'s Settings → Text-to-speech, or switch the app\'s language.';
+
+  @override
+  String get listenFailed =>
+      'Couldn\'t play this. Check your connection and try again.';
+
+  @override
+  String get listenLoading => 'Getting ready…';
+
+  @override
+  String get listenAgain => 'Play again';
+
+  @override
+  String get listenOpen => 'Open the page';
 }

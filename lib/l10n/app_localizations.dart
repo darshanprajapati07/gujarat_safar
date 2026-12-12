@@ -2209,6 +2209,90 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'{count, plural, other{{count} કારીગર}}'**
   String artisansCount(int count);
+
+  /// No description provided for @listenTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાંભળો'**
+  String get listenTitle;
+
+  /// No description provided for @listenNarratedBy.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાચન: {name}'**
+  String listenNarratedBy(String name);
+
+  /// No description provided for @listenNarration.
+  ///
+  /// In gu, this message translates to:
+  /// **'રેકોર્ડ કરેલું વાચન'**
+  String get listenNarration;
+
+  /// No description provided for @listenReadAloud.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ફોનના અવાજમાં વાંચન'**
+  String get listenReadAloud;
+
+  /// No description provided for @listenReadAloudNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ કમ્પ્યુટરનો અવાજ છે, એટલે કેટલાંક નામોના ઉચ્ચાર જુદા લાગી શકે.'**
+  String get listenReadAloudNote;
+
+  /// No description provided for @listenPlay.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચલાવો'**
+  String get listenPlay;
+
+  /// No description provided for @listenPause.
+  ///
+  /// In gu, this message translates to:
+  /// **'થોભાવો'**
+  String get listenPause;
+
+  /// No description provided for @listenClose.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાંભળવાનું બંધ કરો'**
+  String get listenClose;
+
+  /// No description provided for @listenSpeed.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઝડપ {speed}×'**
+  String listenSpeed(String speed);
+
+  /// No description provided for @listenNoVoice.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ફોનમાં આ ભાષાનો અવાજ નથી. ફોનના સેટિંગ્સ → ટેક્સ્ટ-ટુ-સ્પીચમાં ઉમેરો, અથવા એપની ભાષા બદલો.'**
+  String get listenNoVoice;
+
+  /// No description provided for @listenFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ચલાવી શકાયું નથી. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.'**
+  String get listenFailed;
+
+  /// No description provided for @listenLoading.
+  ///
+  /// In gu, this message translates to:
+  /// **'તૈયાર થાય છે…'**
+  String get listenLoading;
+
+  /// No description provided for @listenAgain.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી સાંભળો'**
+  String get listenAgain;
+
+  /// No description provided for @listenOpen.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાનું ખોલો'**
+  String get listenOpen;
 }
 
 class _AppLocalizationsDelegate

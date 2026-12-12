@@ -19,6 +19,9 @@ import '../../saved/application/saved_story_controller.dart';
 import '../story_constants.dart';
 import '../../../core/widgets/gs_photo_gallery.dart';
 import '../../../core/utils/share_content.dart';
+import '../../audio/presentation/audio_tracks.dart';
+import '../../audio/presentation/listen_widgets.dart';
+import '../../audio/domain/audio_track.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [StoryItem]. No loading or publishing checks here
@@ -121,7 +124,9 @@ class _Body extends StatelessWidget {
         if (text(p) != null) text(p)!,
     ];
 
+    final AudioTrack? listen = storyTrack(context, item);
     final List<Widget> blocks = <Widget>[
+      if (listen != null) ListenCard(track: listen),
       if (summary != null || paragraphs.isNotEmpty)
         Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,

@@ -140,8 +140,9 @@ List<String> speechChunks(String text, {int max = 3000}) {
   while (rest.length > max) {
     int cut = -1;
     for (final String mark in <String>['\n', '।', '. ', '? ', '! ']) {
-      final int i = rest.lastIndexOf(mark, max);
-      if (i > cut) cut = i + mark.length;
+      // The mark must end within the limit.
+      final int i = rest.lastIndexOf(mark, max - mark.length);
+      if (i >= 0 && i + mark.length > cut) cut = i + mark.length;
     }
     if (cut <= 0) cut = rest.lastIndexOf(' ', max) + 1;
     if (cut <= 0) cut = max;

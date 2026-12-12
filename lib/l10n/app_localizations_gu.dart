@@ -1220,4 +1220,53 @@ class AppLocalizationsGu extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get listenTitle => 'સાંભળો';
+
+  @override
+  String listenNarratedBy(String name) {
+    return 'વાચન: $name';
+  }
+
+  @override
+  String get listenNarration => 'રેકોર્ડ કરેલું વાચન';
+
+  @override
+  String get listenReadAloud => 'તમારા ફોનના અવાજમાં વાંચન';
+
+  @override
+  String get listenReadAloudNote =>
+      'આ કમ્પ્યુટરનો અવાજ છે, એટલે કેટલાંક નામોના ઉચ્ચાર જુદા લાગી શકે.';
+
+  @override
+  String get listenPlay => 'ચલાવો';
+
+  @override
+  String get listenPause => 'થોભાવો';
+
+  @override
+  String get listenClose => 'સાંભળવાનું બંધ કરો';
+
+  @override
+  String listenSpeed(String speed) {
+    return 'ઝડપ $speed×';
+  }
+
+  @override
+  String get listenNoVoice =>
+      'તમારા ફોનમાં આ ભાષાનો અવાજ નથી. ફોનના સેટિંગ્સ → ટેક્સ્ટ-ટુ-સ્પીચમાં ઉમેરો, અથવા એપની ભાષા બદલો.';
+
+  @override
+  String get listenFailed =>
+      'આ ચલાવી શકાયું નથી. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.';
+
+  @override
+  String get listenLoading => 'તૈયાર થાય છે…';
+
+  @override
+  String get listenAgain => 'ફરી સાંભળો';
+
+  @override
+  String get listenOpen => 'પાનું ખોલો';
 }

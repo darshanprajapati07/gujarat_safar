@@ -24,6 +24,9 @@ import '../../journey/presentation/visited_button.dart';
 import 'place_visit_card.dart';
 import '../../trips/presentation/add_to_trip.dart';
 import '../../../models/trip.dart';
+import '../../audio/presentation/audio_tracks.dart';
+import '../../audio/presentation/listen_widgets.dart';
+import '../../audio/domain/audio_track.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [CultureItem]. It does no loading or publishing
@@ -200,7 +203,11 @@ class _Body extends StatelessWidget {
         if (items.isNotEmpty) GSFeaturedSection(title: title, items: items),
     ];
 
-    final List<Widget> blocks = <Widget>[...textSections];
+    final AudioTrack? listen = cultureTrack(context, item);
+    final List<Widget> blocks = <Widget>[
+      if (listen != null) ListenCard(track: listen),
+      ...textSections,
+    ];
     final String? videoUrl = item.videoUrl;
     if (videoUrl != null && videoUrl.trim().isNotEmpty) {
       blocks.add(

@@ -29,6 +29,8 @@ class CultureItem {
     this.places = const <FeaturedItem>[],
     this.stories = const <FeaturedItem>[],
     this.references = const <String>[],
+    this.audioUrl,
+    this.narrator,
     this.bestTime,
     this.timings,
     this.entry,
@@ -67,6 +69,10 @@ class CultureItem {
 
   /// Where the information came from (spec sections 35 and 36).
   final List<String> references;
+
+  /// A recorded narration (https audio file), and who reads it.
+  final String? audioUrl;
+  final LocalizedText? narrator;
 
   // Visit details, for places only. Shown only when the content team has
   // filled them in.

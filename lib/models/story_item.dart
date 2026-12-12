@@ -21,6 +21,8 @@ class StoryItem {
     this.artisans = const <FeaturedItem>[],
     this.places = const <FeaturedItem>[],
     this.references = const <String>[],
+    this.audioUrl,
+    this.narrator,
   });
 
   final String id;
@@ -46,4 +48,8 @@ class StoryItem {
   final List<FeaturedItem> places;
 
   final List<String> references;
+
+  /// A recorded narration (https audio file), and who reads it.
+  final String? audioUrl;
+  final LocalizedText? narrator;
 }
