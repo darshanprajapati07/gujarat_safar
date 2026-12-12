@@ -5,7 +5,7 @@ import '../../../core/widgets/gs_detail_loader.dart';
 import '../../../models/artisan_item.dart';
 import '../../../models/journey_entry.dart';
 import '../../../models/saved_item.dart';
-import '../../journey/presentation/journey_recorder.dart';
+import '../../journey/application/journey_recorder.dart';
 import '../../saved/presentation/saved_backfill.dart';
 import '../application/artisan_providers.dart';
 import 'artisan_detail_view.dart';

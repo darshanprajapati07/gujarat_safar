@@ -9,6 +9,34 @@ const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
 const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 
+// Media links must be files, not web pages: reference pages pasted into
+// videoUrl / thumbUrl made the app spin forever (mirrors lib/core/utils/media_url.dart).
+const VIDEO_EXT = new Set(['mp4', 'm4v', 'mov', 'webm', 'm3u8', 'mpd']);
+const PAGE_EXT = new Set(['html', 'htm', 'php', 'asp', 'aspx', 'jsp', 'pdf']);
+const isStorageHost = (h) =>
+  h === 'firebasestorage.googleapis.com' || h === 'storage.googleapis.com' || h.endsWith('.firebasestorage.app');
+function extOf(u) {
+  let p;
+  try { p = decodeURIComponent(u.pathname).toLowerCase(); } catch { p = u.pathname.toLowerCase(); }
+  const last = p.slice(p.lastIndexOf('/') + 1);
+  const dot = last.lastIndexOf('.');
+  return dot < 0 ? null : last.slice(dot + 1);
+}
+function mediaProblem(s, kind) {
+  const u = new URL(s);
+  if (isStorageHost(u.hostname)) return null;
+  const ext = extOf(u);
+  if (kind === 'video') {
+    return VIDEO_EXT.has(ext)
+      ? null
+      : 'must link to a video file (.mp4 etc.) or a Firebase Storage upload, not a web page';
+  }
+  if (u.pathname === '' || u.pathname.endsWith('/') || PAGE_EXT.has(ext) || VIDEO_EXT.has(ext)) {
+    return 'must link to an image file, not a web page or document';
+  }
+  return null;
+}
+
 function httpsUrl(v) {
   if (typeof v !== 'string') return null;
   const s = v.trim();
@@ -140,6 +168,11 @@ function checkImage(v, path, errors) {
     errors.push(`${path}.url: must be an https link`);
     return undefined;
   }
+  const problem = mediaProblem(url, 'image');
+  if (problem) {
+    errors.push(`${path}.url: ${problem}`);
+    return undefined;
+  }
   const out = { url };
   if (v.description !== undefined) {
     const d = checkText(v.description, `${path}.description`, errors);
@@ -166,8 +199,16 @@ function checkField(type, v, path, errors) {
       }
       case 'url': {
         const u = httpsUrl(v);
-        if (!u) errors.push(`${path}: must be an https link`);
-        return u || undefined;
+        if (!u) {
+          errors.push(`${path}: must be an https link`);
+          return undefined;
+        }
+        const problem = mediaProblem(u, /videoUrl$/.test(path) ? 'video' : 'image');
+        if (problem) {
+          errors.push(`${path}: ${problem}`);
+          return undefined;
+        }
+        return u;
       }
       case 'int':
         if (Number.isInteger(v) && v > 0 && v < 1e7) return v;
@@ -259,5 +300,5 @@ function parseBundle(bundle) {
 }
 
 module.exports = {
-  ID_RE, httpsUrl, phoneOk, emailOk, isObj, validateDoc, parseBundle,
+  ID_RE, httpsUrl, mediaProblem, phoneOk, emailOk, isObj, validateDoc, parseBundle,
 };

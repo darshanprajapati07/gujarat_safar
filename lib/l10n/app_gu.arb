@@ -288,5 +288,7 @@
   "journeyVisitedTitle": "મેં મુલાકાત લીધેલાં સ્થળો",
   "journeyVisitedEmpty": "કોઈ સ્થળ ખોલો અને “મેં અહીં મુલાકાત લીધી છે” ટૅપ કરો — તે તમારી પ્રવાસ ડાયરીમાં ઉમેરાશે.",
   "journeyVisitedCount": "{count, plural, =0{હજી કોઈ સ્થળની મુલાકાત નથી} other{{count} સ્થળોની મુલાકાત}}",
-  "homeRecentTitle": "તાજેતરમાં શોધ્યું"
+  "homeRecentTitle": "તાજેતરમાં શોધ્યું",
+  "homeHeroTitle": "ગુજરાતના દરેક ખૂણાની ઓળખ",
+  "journeyKindPlace": "સ્થળ"
 }

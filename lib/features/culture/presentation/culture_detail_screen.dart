@@ -5,10 +5,11 @@ import '../../../core/widgets/gs_detail_loader.dart';
 import '../../../models/culture_item.dart';
 import '../../../models/journey_entry.dart';
 import '../../../models/saved_item.dart';
-import '../../journey/presentation/journey_recorder.dart';
+import '../../journey/application/journey_recorder.dart';
 import '../../saved/presentation/saved_backfill.dart';
 import '../application/culture_providers.dart';
 import 'culture_detail_view.dart';
+import '../../../models/culture_category.dart';
 
 class CultureDetailScreen extends ConsumerWidget {
   const CultureDetailScreen({super.key, required this.id});
@@ -26,6 +27,7 @@ class CultureDetailScreen extends ConsumerWidget {
         kind: JourneyKind.culture,
         id: c.id,
         title: c.title,
+        isPlace: c.category == CultureCategory.places,
         child: SavedBackfill(
           kind: SavedKind.culture,
           id: c.id,

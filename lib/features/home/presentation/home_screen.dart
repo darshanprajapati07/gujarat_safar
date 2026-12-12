@@ -161,7 +161,7 @@ class _HomeHeroBanner extends StatelessWidget {
                     mainAxisSize: MainAxisSize.min,
                     children: <Widget>[
                       Text(
-                        l10n.homeExploreTitle,
+                        l10n.homeHeroTitle,
                         style: AppTextStyles.heritageH2.copyWith(
                           color: AppColors.warmWhite,
                         ),
@@ -398,7 +398,8 @@ class _RecentSection extends ConsumerWidget {
                   const SizedBox(width: AppSpacing.sm),
               itemBuilder: (BuildContext context, int i) {
                 final JourneyEntry e = recent[i];
-                final String kind = journeyKindLabel(l10n, e.kind);
+                final String kind =
+                    journeyKindLabel(l10n, e.kind, isPlace: e.isPlace);
                 return SizedBox(
                   width: _cardWidth,
                   child: DecoratedBox(

@@ -51,11 +51,13 @@ class JourneyController extends Notifier<List<JourneyEntry>> {
       JourneyKind kind,
       String id, {
         LocalizedText? title,
+        bool isPlace = false,
       }) async {
     final JourneyEntry entry = JourneyEntry(
       kind: kind,
       id: id,
       title: title,
+      isPlace: isPlace,
       visitedAt: DateTime.now(),
     );
     final List<JourneyEntry> next = <JourneyEntry>[

@@ -15,11 +15,13 @@ class JourneyRecorder extends ConsumerStatefulWidget {
     required this.id,
     required this.child,
     this.title,
+    this.isPlace = false,
   });
 
   final JourneyKind kind;
   final String id;
   final LocalizedText? title;
+  final bool isPlace;
   final Widget child;
 
   @override
@@ -34,7 +36,12 @@ class _JourneyRecorderState extends ConsumerState<JourneyRecorder> {
       if (!mounted) return;
       ref
           .read(journeyProvider.notifier)
-          .record(widget.kind, widget.id, title: widget.title);
+          .record(
+            widget.kind,
+            widget.id,
+            title: widget.title,
+            isPlace: widget.isPlace,
+          );
     });
   }
 

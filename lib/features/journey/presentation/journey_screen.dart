@@ -132,8 +132,8 @@ class JourneyScreen extends ConsumerWidget {
   }
 }
 
-String _kindLabel(AppLocalizations l10n, JourneyKind kind) =>
-    journeyKindLabel(l10n, kind);
+String _kindLabel(AppLocalizations l10n, JourneyEntry entry) =>
+    journeyKindLabel(l10n, entry.kind, isPlace: entry.isPlace);
 
 String _titleOf(BuildContext context, JourneyEntry entry) {
   final AppLocalizations l10n = AppLocalizations.of(context);
@@ -142,7 +142,7 @@ String _titleOf(BuildContext context, JourneyEntry entry) {
     if (region != null) return region.label(l10n);
   }
   return entry.title?.resolve(Localizations.localeOf(context)) ??
-      _kindLabel(l10n, entry.kind);
+      _kindLabel(l10n, entry);
 }
 
 class _EntrySection extends StatelessWidget {
@@ -205,7 +205,7 @@ class _EntryTile extends StatelessWidget {
                       ),
                       const SizedBox(height: AppSpacing.xxs),
                       Text(
-                        _kindLabel(l10n, entry.kind),
+                        _kindLabel(l10n, entry),
                         style: AppTextStyles.caption
                             .copyWith(color: AppColors.mutedBrown),
                       ),

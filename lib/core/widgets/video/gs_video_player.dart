@@ -39,6 +39,9 @@ class _GSVideoPlayerState extends State<GSVideoPlayer>
   static const double _fallbackRatio = 16 / 9;
   static const int _posterDecodeWidth = 800;
 
+  /// A link that never answers must not spin forever.
+  static const Duration _loadTimeout = Duration(seconds: 20);
+
   VideoPlayerController? _controller;
   _Phase _phase = _Phase.idle;
 
@@ -71,7 +74,7 @@ class _GSVideoPlayerState extends State<GSVideoPlayer>
     VideoPlayerController.networkUrl(uri);
     _controller = controller;
     try {
-      await controller.initialize();
+      await controller.initialize().timeout(_loadTimeout);
       // If we were disposed meanwhile, dispose() already released it.
       if (!mounted) return;
       setState(() => _phase = _Phase.ready);

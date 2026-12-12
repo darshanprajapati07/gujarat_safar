@@ -1525,6 +1525,18 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'તાજેતરમાં શોધ્યું'**
   String get homeRecentTitle;
+
+  /// No description provided for @homeHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતના દરેક ખૂણાની ઓળખ'**
+  String get homeHeroTitle;
+
+  /// No description provided for @journeyKindPlace.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળ'**
+  String get journeyKindPlace;
 }
 
 class _AppLocalizationsDelegate

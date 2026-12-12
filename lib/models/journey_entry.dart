@@ -14,12 +14,16 @@ class JourneyEntry {
     required this.id,
     required this.visitedAt,
     this.title,
+    this.isPlace = false,
   });
 
   final JourneyKind kind;
   final String id;
   final DateTime visitedAt;
   final LocalizedText? title;
+
+  /// A culture entry that is a place (category `places`), labelled as such.
+  final bool isPlace;
 
   Map<String, Object?> toJson() {
     final LocalizedText? t = title;
@@ -29,6 +33,7 @@ class JourneyEntry {
       'at': visitedAt.millisecondsSinceEpoch,
       if (t != null) 'gu': t.gu,
       if (t?.en != null) 'en': t!.en,
+      if (isPlace) 'place': true,
     };
   }
 
@@ -52,6 +57,7 @@ class JourneyEntry {
       title: gu is String
           ? LocalizedText(gu: gu, en: en is String ? en : null)
           : null,
+      isPlace: json['place'] == true,
     );
   }
 }

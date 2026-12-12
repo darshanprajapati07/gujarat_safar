@@ -19,9 +19,12 @@ abstract final class AppChipTheme {
     checkmarkColor: AppColors.cream,
     side: BorderSide.none,
     shape: const StadiumBorder(),
-    labelStyle: WidgetStateTextStyle.resolveWith(
-      (Set<WidgetState> states) => _label.copyWith(
-        color: states.contains(WidgetState.selected)
+    // The colour (not the whole style) is state-dependent: RawChip resolves
+    // `labelStyle.color` as a WidgetStateColor, but drops a
+    // WidgetStateTextStyle's per-state colour, which left labels pale.
+    labelStyle: _label.copyWith(
+      color: WidgetStateColor.resolveWith(
+        (Set<WidgetState> states) => states.contains(WidgetState.selected)
             ? AppColors.cream
             : AppColors.maroon,
       ),

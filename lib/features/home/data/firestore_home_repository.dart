@@ -71,12 +71,53 @@ class FirestoreHomeRepository implements HomeRepository {
         .toList();
   }
 
+  FeaturedItem? _cultureSummary(QueryDocumentSnapshot<Map<String, dynamic>> d) =>
+      ContentMappers.summary(d.id, d.data(), FeaturedKind.culture);
+
+  /// Places: featured ones first, topped up with other published places so
+  /// Home is never missing them just because nobody ticked "featured".
+  Future<List<FeaturedItem>> _places() async {
+    final QuerySnapshot<Map<String, dynamic>> snap = await _db
+        .collection(FirestoreCollections.culture)
+        .where('status', isEqualTo: 'verified')
+        .where('category', isEqualTo: 'places')
+        .limit(_limit * 2)
+        .get();
+    final List<QueryDocumentSnapshot<Map<String, dynamic>>> docs = snap.docs
+      ..sort((a, b) {
+        final bool fa = a.data()['featured'] == true;
+        final bool fb = b.data()['featured'] == true;
+        return fa == fb ? 0 : (fa ? -1 : 1);
+      });
+    return docs
+        .map(_cultureSummary)
+        .whereType<FeaturedItem>()
+        .take(_limit)
+        .toList();
+  }
+
+  /// Featured culture except places, which get their own section.
+  Future<List<FeaturedItem>> _featuredCrafts() async {
+    final QuerySnapshot<Map<String, dynamic>> snap = await _db
+        .collection(FirestoreCollections.culture)
+        .where('status', isEqualTo: 'verified')
+        .where('featured', isEqualTo: true)
+        .limit(_limit * 2)
+        .get();
+    return snap.docs
+        .where((d) => d.data()['category'] != 'places')
+        .map(_cultureSummary)
+        .whereType<FeaturedItem>()
+        .take(_limit)
+        .toList();
+  }
+
   @override
   Future<HomeContent> load() async {
     final List<List<FeaturedItem>> r =
         await Future.wait(<Future<List<FeaturedItem>>>[
       _featured(FirestoreCollections.stories, FeaturedKind.story),
-      _featured(FirestoreCollections.culture, FeaturedKind.culture),
+      _featuredCrafts(),
       _featured(
         FirestoreCollections.artisans,
         FeaturedKind.artisan,
@@ -84,12 +125,14 @@ class FirestoreHomeRepository implements HomeRepository {
         subtitleField: 'craft',
       ),
       _featuredProducts(),
+      _places(),
     ]);
     return HomeContent(
       stories: r[0],
       crafts: r[1],
       artisans: r[2],
       products: r[3],
+      places: r[4],
     );
   }
 }

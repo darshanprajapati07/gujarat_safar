@@ -36,8 +36,13 @@ void openJourneyEntry(BuildContext context, JourneyEntry entry) {
 }
 
 /// Short label for the kind of page an entry points to.
-String journeyKindLabel(AppLocalizations l10n, JourneyKind kind) =>
+String journeyKindLabel(
+  AppLocalizations l10n,
+  JourneyKind kind, {
+  bool isPlace = false,
+}) =>
     switch (kind) {
+      JourneyKind.culture when isPlace => l10n.journeyKindPlace,
       JourneyKind.region => l10n.regionOverline,
       JourneyKind.culture => l10n.journeyKindCulture,
       JourneyKind.artisan => l10n.artisanOverline,

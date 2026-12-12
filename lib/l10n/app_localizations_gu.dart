@@ -792,4 +792,10 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get homeRecentTitle => 'તાજેતરમાં શોધ્યું';
+
+  @override
+  String get homeHeroTitle => 'ગુજરાતના દરેક ખૂણાની ઓળખ';
+
+  @override
+  String get journeyKindPlace => 'સ્થળ';
 }

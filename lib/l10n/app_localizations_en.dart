@@ -802,4 +802,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeRecentTitle => 'Recently discovered';
+
+  @override
+  String get homeHeroTitle => 'Every corner of Gujarat';
+
+  @override
+  String get journeyKindPlace => 'Place';
 }

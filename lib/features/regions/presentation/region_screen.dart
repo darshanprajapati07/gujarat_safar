@@ -35,10 +35,7 @@ class RegionScreen extends ConsumerWidget {
     final AsyncValue<RegionInfo> info = ref.watch(regionInfoProvider(region));
     final bool showDrafts = ref.watch(showDraftContentProvider);
 
-    return JourneyRecorder(
-      kind: JourneyKind.region,
-      id: region.name,
-      child: Scaffold(
+    return Scaffold(
         backgroundColor: Colors.transparent,
         appBar: AppBar(),
         body: ListView(
@@ -61,14 +58,19 @@ class RegionScreen extends ConsumerWidget {
                   child: Text(l10n.homeRetry),
                 ),
               ),
-              data: (RegionInfo data) =>
-                  _RegionBody(info: data, showDrafts: showDrafts),
+              // Only a region with something to see counts as explored.
+              data: (RegionInfo data) => data.hasContent
+                  ? JourneyRecorder(
+                      kind: JourneyKind.region,
+                      id: region.name,
+                      child: _RegionBody(info: data, showDrafts: showDrafts),
+                    )
+                  : _RegionBody(info: data, showDrafts: showDrafts),
             ),
             const SizedBox(height: AppSpacing.xxl),
             _OtherRegions(current: region),
           ],
         ),
-      ),
     );
   }
 }

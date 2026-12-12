@@ -3,6 +3,7 @@ import '../../models/featured_kind.dart';
 import '../../models/gallery_image.dart';
 import '../../models/localized_text.dart';
 import '../../models/verification_status.dart';
+import '../../core/utils/media_url.dart';
 
 abstract final class DocParsing {
   static String? str(Object? v) =>
@@ -17,6 +18,14 @@ abstract final class DocParsing {
         ? value.trim()
         : null;
   }
+
+  /// An https link that is an image, not a web page (see [MediaUrl]).
+  static String? imageUrl(Object? v) =>
+      MediaUrl.image(str(v))?.toString();
+
+  /// An https link that is a playable video file (see [MediaUrl]).
+  static String? videoUrl(Object? v) =>
+      MediaUrl.video(str(v))?.toString();
 
   static LocalizedText? text(Object? v) {
     if (v is! Map) return null;
@@ -52,9 +61,9 @@ abstract final class DocParsing {
       id: id,
       title: title,
       subtitle: text(v['subtitle']) ?? text(v['location']) ?? text(v['craft']),
-      imageUrl: httpsUrl(v['imageUrl']) ??
-          httpsUrl(v['thumbUrl']) ??
-          httpsUrl(v['photoUrl']),
+      imageUrl: imageUrl(v['imageUrl']) ??
+          imageUrl(v['thumbUrl']) ??
+          imageUrl(v['photoUrl']),
       kind: (kindName == null
               ? null
               : FeaturedKind.values.asNameMap()[kindName]) ??
@@ -75,7 +84,7 @@ abstract final class DocParsing {
 
   static GalleryImage? image(Object? v) {
     if (v is! Map) return null;
-    final String? url = httpsUrl(v['url']);
+    final String? url = imageUrl(v['url']);
     return url == null
         ? null
         : GalleryImage(url: url, description: text(v['description']));

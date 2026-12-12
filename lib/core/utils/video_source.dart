@@ -1,13 +1,10 @@
+import 'media_url.dart';
+
 /// Validates video links before any player is created.
 abstract final class VideoSource {
-  /// Only https links with a host. Anything else yields `null`.
-  static Uri? parse(String? raw) {
-    final String? value = raw?.trim();
-    if (value == null || value.isEmpty) return null;
-    final Uri? uri = Uri.tryParse(value);
-    if (uri == null || uri.host.isEmpty || uri.scheme != 'https') return null;
-    return uri;
-  }
+  /// Only https links to a video file (or Firebase Storage). Web pages and
+  /// anything else yield `null`.
+  static Uri? parse(String? raw) => MediaUrl.video(raw);
 }
 
 /// "3:07" style time, used by the player and the duration chip.

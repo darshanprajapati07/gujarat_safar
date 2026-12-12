@@ -28,12 +28,12 @@ abstract final class ContentMappers {
   static String? _extractImage(Doc d) {
     String? check(Object? v) {
       if (v == null) return null;
-      if (v is String) return DocParsing.httpsUrl(v);
+      if (v is String) return DocParsing.imageUrl(v);
       if (v is Map) {
-        return DocParsing.httpsUrl(v['url']) ??
-            DocParsing.httpsUrl(v['imageUrl']) ??
-            DocParsing.httpsUrl(v['photoUrl']) ??
-            DocParsing.httpsUrl(v['src']);
+        return DocParsing.imageUrl(v['url']) ??
+            DocParsing.imageUrl(v['imageUrl']) ??
+            DocParsing.imageUrl(v['photoUrl']) ??
+            DocParsing.imageUrl(v['src']);
       }
       return null;
     }
@@ -92,7 +92,7 @@ abstract final class ContentMappers {
       title: title,
       status: DocParsing.status(d['status']),
       category: CultureCategory.values.asNameMap()[d['category']],
-      imageUrl: DocParsing.httpsUrl(d['imageUrl']),
+      imageUrl: DocParsing.imageUrl(d['imageUrl']),
       imageDescription: DocParsing.text(d['imageDescription']),
       location: DocParsing.text(d['location']),
       tags: DocParsing.texts(d['tags']),
@@ -100,7 +100,7 @@ abstract final class ContentMappers {
       history: DocParsing.text(d['history']),
       howItsMade: DocParsing.text(d['howItsMade']),
       significance: DocParsing.text(d['significance']),
-      videoUrl: DocParsing.httpsUrl(d['videoUrl']),
+      videoUrl: DocParsing.videoUrl(d['videoUrl']),
       makers: DocParsing.featuredList(d['makers'],
           fallbackKind: FeaturedKind.artisan),
       products: DocParsing.featuredList(d['products'],
@@ -120,7 +120,7 @@ abstract final class ContentMappers {
       id: id,
       name: name,
       status: DocParsing.status(d['status']),
-      photoUrl: _extractImage(d) ?? DocParsing.httpsUrl(d['photoUrl']),
+      photoUrl: _extractImage(d) ?? DocParsing.imageUrl(d['photoUrl']),
       photoDescription: _text(d['photoDescription']),
       location: _text(d['location']),
       craft: _text(d['craft']),
@@ -131,7 +131,7 @@ abstract final class ContentMappers {
       familyTradition: _text(d['familyTradition']),
       howTheyLearned: _text(d['howTheyLearned']),
       gallery: DocParsing.images(d['gallery']),
-      videoUrl: DocParsing.httpsUrl(d['videoUrl']),
+      videoUrl: DocParsing.videoUrl(d['videoUrl']),
       crafts: DocParsing.featuredList(d['crafts'], fallbackKind: _culture),
       products: DocParsing.featuredList(d['products'],
           fallbackKind: FeaturedKind.product),
@@ -175,7 +175,7 @@ abstract final class ContentMappers {
       id: id,
       title: title,
       status: DocParsing.status(d['status']),
-      imageUrl: _extractImage(d) ?? DocParsing.httpsUrl(d['imageUrl']),
+      imageUrl: _extractImage(d) ?? DocParsing.imageUrl(d['imageUrl']),
       imageDescription: _text(d['imageDescription']),
       location: _text(d['location']),
       summary: _text(d['summary']),
@@ -199,8 +199,8 @@ abstract final class ContentMappers {
       id: id,
       title: title,
       status: DocParsing.status(d['status']),
-      videoUrl: DocParsing.httpsUrl(d['videoUrl']),
-      posterUrl: DocParsing.httpsUrl(d['posterUrl']),
+      videoUrl: DocParsing.videoUrl(d['videoUrl']),
+      posterUrl: DocParsing.imageUrl(d['posterUrl']),
       duration: DocParsing.seconds(d['durationSeconds']),
       description: _text(d['description']),
       transcript: _text(d['transcript']),
