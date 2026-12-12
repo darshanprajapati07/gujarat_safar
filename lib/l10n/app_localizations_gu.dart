@@ -262,6 +262,15 @@ class AppLocalizationsGu extends AppLocalizations {
   String get cultureUnsave => 'સાચવેલું કાઢો';
 
   @override
+  String get share => 'શેર કરો';
+
+  @override
+  String get shareInvite => 'ગુજરાતની જીવંત સંસ્કૃતિ ગુજરાત સફર પર શોધો.';
+
+  @override
+  String get shareFailed => 'શેર કરી શકાયું નહીં';
+
+  @override
   String get cultureNotFoundTitle => 'આ પાનું મળ્યું નથી';
 
   @override

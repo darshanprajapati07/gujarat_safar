@@ -19,6 +19,7 @@ import '../../../core/widgets/gs_references.dart';
 import '../../../core/widgets/gs_text_section.dart';
 import '../../../core/widgets/video/gs_video_section.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
+import '../../../core/utils/share_content.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [CultureItem]. It does no loading or publishing
@@ -44,6 +45,13 @@ class CultureDetailView extends ConsumerWidget {
     );
 
     return GSDetailScaffold(
+      shareText: buildShareText(
+        context,
+        title: item.title,
+        subtitle: item.location,
+        excerpt: item.about,
+      ),
+      shareSubject: item.title.resolve(Localizations.localeOf(context)),
       hero: _Hero(item: item),
       heroHeight: heroHeight,
       saved: saved,

@@ -22,6 +22,7 @@ import '../../../core/widgets/gs_icon_line.dart';
 import '../../../core/widgets/video/gs_video_section.dart';
 import '../../../core/widgets/gs_photo_gallery.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
+import '../../../core/utils/share_content.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [ArtisanItem]. It does no loading or publishing
@@ -57,6 +58,13 @@ class ArtisanDetailView extends ConsumerWidget {
     );
 
     return GSDetailScaffold(
+      shareText: buildShareText(
+        context,
+        title: item.name,
+        subtitle: item.craft,
+        excerpt: item.about,
+      ),
+      shareSubject: item.name.resolve(Localizations.localeOf(context)),
       hero: _Hero(item: item),
       heroHeight: heroHeight,
       saved: saved,

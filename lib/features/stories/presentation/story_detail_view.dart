@@ -18,6 +18,7 @@ import '../../../models/story_item.dart';
 import '../../saved/application/saved_story_controller.dart';
 import '../story_constants.dart';
 import '../../../core/widgets/gs_photo_gallery.dart';
+import '../../../core/utils/share_content.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [StoryItem]. No loading or publishing checks here
@@ -41,6 +42,13 @@ class StoryDetailView extends ConsumerWidget {
     );
 
     return GSDetailScaffold(
+      shareText: buildShareText(
+        context,
+        title: item.title,
+        subtitle: item.location,
+        excerpt: item.summary,
+      ),
+      shareSubject: item.title.resolve(Localizations.localeOf(context)),
       hero: _Hero(item: item),
       heroHeight: heroHeight,
       saved: saved,

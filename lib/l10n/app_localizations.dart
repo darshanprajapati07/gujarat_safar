@@ -578,6 +578,24 @@ abstract class AppLocalizations {
   /// **'સાચવેલું કાઢો'**
   String get cultureUnsave;
 
+  /// No description provided for @share.
+  ///
+  /// In gu, this message translates to:
+  /// **'શેર કરો'**
+  String get share;
+
+  /// No description provided for @shareInvite.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતની જીવંત સંસ્કૃતિ ગુજરાત સફર પર શોધો.'**
+  String get shareInvite;
+
+  /// No description provided for @shareFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'શેર કરી શકાયું નહીં'**
+  String get shareFailed;
+
   /// No description provided for @cultureNotFoundTitle.
   ///
   /// In gu, this message translates to:

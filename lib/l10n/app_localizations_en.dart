@@ -263,6 +263,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cultureUnsave => 'Remove from saved';
 
   @override
+  String get share => 'Share';
+
+  @override
+  String get shareInvite =>
+      'Discover Gujarat\'s living culture on Gujarat Safar.';
+
+  @override
+  String get shareFailed => 'Couldn\'t open sharing';
+
+  @override
   String get cultureNotFoundTitle => 'This page wasn\'t found';
 
   @override

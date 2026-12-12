@@ -26,6 +26,7 @@ import '../product_constants.dart';
 import '../../../models/featured_item.dart';
 import '../../../core/widgets/gs_photo_gallery.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
+import '../../../core/utils/share_content.dart';
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 // /// The detail page for one [ProductItem]. It does no loading or publishing
@@ -66,6 +67,13 @@ class ProductDetailView extends ConsumerWidget {
     );
 
     return GSDetailScaffold(
+      shareText: buildShareText(
+        context,
+        title: item.name,
+        subtitle: item.location,
+        excerpt: item.description,
+      ),
+      shareSubject: item.name.resolve(Localizations.localeOf(context)),
       hero: _Hero(image: item.images.firstOrNull),
       heroHeight: heroHeight,
       saved: saved,

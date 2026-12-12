@@ -5,9 +5,12 @@ import '../../l10n/app_localizations.dart';
 import '../router/app_routes.dart';
 import '../theme/app_colors.dart';
 import '../theme/app_spacing.dart';
+import '../utils/share_content.dart';
 import 'gs_round_button.dart';
 import 'gs_save_icon.dart';
-/// A collapsing hero app bar with Back and Save buttons, then [body].
+
+/// A collapsing hero app bar with Back, Share and Save buttons, then [body].
+/// Share appears only when [shareText] is given.
 /// The caller supplies the textile background.
 class GSDetailScaffold extends StatelessWidget {
   const GSDetailScaffold({
@@ -17,6 +20,8 @@ class GSDetailScaffold extends StatelessWidget {
     required this.saved,
     required this.onToggleSave,
     required this.body,
+    this.shareText,
+    this.shareSubject,
   });
 
   final Widget hero;
@@ -24,6 +29,8 @@ class GSDetailScaffold extends StatelessWidget {
   final bool saved;
   final VoidCallback onToggleSave;
   final Widget body;
+  final String? shareText;
+  final String? shareSubject;
 
   @override
   Widget build(BuildContext context) {
@@ -50,6 +57,20 @@ class GSDetailScaffold extends StatelessWidget {
               ),
             ),
             actions: <Widget>[
+              if (shareText != null) ...<Widget>[
+                Builder(
+                  builder: (BuildContext anchor) => GSRoundButton(
+                    tooltip: l10n.share,
+                    icon: const Icon(Icons.share_outlined),
+                    onPressed: () => shareContent(
+                      anchor,
+                      text: shareText!,
+                      subject: shareSubject ?? l10n.appName,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: AppSpacing.xs),
+              ],
               GSRoundButton(
                 tooltip: saved ? l10n.cultureUnsave : l10n.cultureSave,
                 icon: GSSaveIcon(saved: saved),
