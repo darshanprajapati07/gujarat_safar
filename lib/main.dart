@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
 import 'core/storage/shared_preferences_provider.dart';
+import 'core/utils/frame_log.dart';
 import 'core/utils/startup_trace.dart';
 import 'services/analytics/analytics_consent_controller.dart';
 import 'services/analytics/reporting_setup.dart';
@@ -15,6 +16,7 @@ Future<void> main() async {
   StartupTrace.start();
   WidgetsFlutterBinding.ensureInitialized();
   StartupTrace.mark('binding ready');
+  FrameLog.start();
   await SystemChrome.setPreferredOrientations(
     <DeviceOrientation>[DeviceOrientation.portraitUp],
   );
