@@ -144,6 +144,12 @@ abstract final class ContentMappers {
       contact: contact,
       contactConsent: contact != null,
       references: DocParsing.strings(d['references']),
+      region: Region.values.asNameMap()[d['region']],
+      offersVisits: d['offersVisits'] == true,
+      takesOrders: d['takesOrders'] == true,
+      shipsIndia: d['shipsIndia'] == true,
+      languages: _text(d['languages']),
+      visitNote: _text(d['visitNote']),
     );
   }
 

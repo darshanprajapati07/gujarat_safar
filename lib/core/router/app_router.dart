@@ -14,6 +14,7 @@ import '../../features/auth/presentation/login_screen.dart';
 import '../../features/auth/presentation/register_screen.dart';
 import '../../features/culture/presentation/culture_detail_screen.dart';
 import '../../features/events/presentation/event_detail_screen.dart';
+import '../../features/artisans/presentation/artisans_screen.dart';
 import '../../features/events/presentation/events_screen.dart';
 import '../../features/trips/presentation/trip_screen.dart';
 import '../../features/trips/presentation/trips_screen.dart';
@@ -150,6 +151,11 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
       ),
 
       // Top-level detail routes
+      GoRoute(
+        path: AppRoutes.artisans,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const ArtisansScreen()),
+      ),
       GoRoute(
         path: AppRoutes.trips,
         pageBuilder: (BuildContext context, GoRouterState state) =>

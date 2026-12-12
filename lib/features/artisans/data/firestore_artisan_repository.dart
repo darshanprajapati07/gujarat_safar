@@ -26,6 +26,24 @@ class FirestoreArtisanRepository implements ArtisanRepository {
     );
   });
 
+  static const int maxDirectory = 300;
+
+  /// Verified artisans only (the rules refuse anything else), without their
+  /// contact details: those load one artisan at a time, on their page.
+  @override
+  Future<List<ArtisanItem>> loadAll() async {
+    final QuerySnapshot<Map<String, dynamic>> snap = await _db
+        .collection(FirestoreCollections.artisans)
+        .where('status', isEqualTo: 'verified')
+        .limit(maxDirectory)
+        .get();
+    return snap.docs
+        .map((QueryDocumentSnapshot<Map<String, dynamic>> d) =>
+            ContentMappers.artisan(d.id, d.data()))
+        .whereType<ArtisanItem>()
+        .toList();
+  }
+
   /// The server refuses this read without consent and verification. Any
   /// failure simply means "no contact section", never a broken page.
   Future<ArtisanContact?> _loadContact(String id) async {

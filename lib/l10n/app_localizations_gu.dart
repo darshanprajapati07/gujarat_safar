@@ -1142,4 +1142,82 @@ class AppLocalizationsGu extends AppLocalizations {
   @override
   String get tripRouteNote =>
       'નકશો તમે જ્યાં છો ત્યાંથી માર્ગ બતાવે છે. જતાં પહેલાં સમય અને ખુલવાના કલાકો તપાસી લો.';
+
+  @override
+  String get supportBuyDirect =>
+      'ગુજરાત સફર કંઈ વેચતું નથી કે કમિશન લેતું નથી. તમે સીધો કારીગર સાથે વ્યવહાર કરો છો, એટલે ચૂકવણી પહેલાં કિંમત, ડિલિવરી અને પરત આપવા વિશે નક્કી કરી લો.';
+
+  @override
+  String supportMessageArtisan(String name) {
+    return 'નમસ્તે $name, મેં ગુજરાત સફર એપમાં તમારું કામ જોયું અને વધુ જાણવા માગું છું.';
+  }
+
+  @override
+  String supportMessageProduct(String name, String product) {
+    return 'નમસ્તે $name, મેં ગુજરાત સફર એપમાં તમારું “$product” જોયું. શું તે ઉપલબ્ધ છે? કિંમત અને ડિલિવરી વિશે જણાવશો?';
+  }
+
+  @override
+  String get supportTitle => 'સહયોગ કરવાની રીતો';
+
+  @override
+  String get supportVisits => 'કાર્યશાળાની મુલાકાત આવકાર્ય';
+
+  @override
+  String get supportOrders => 'ઓર્ડર પર બનાવી આપે છે';
+
+  @override
+  String get supportShips => 'આખા ભારતમાં મોકલે છે';
+
+  @override
+  String supportLanguages(String languages) {
+    return 'બોલે છે: $languages';
+  }
+
+  @override
+  String get supportVisitNote => 'મુલાકાત કેવી રીતે';
+
+  @override
+  String get supportAgreed => 'કારીગરની સંમતિથી દર્શાવેલ.';
+
+  @override
+  String get supportShare => 'તેમની વાર્તા શેર કરો';
+
+  @override
+  String get supportPlanVisit => 'મુલાકાતનું આયોજન';
+
+  @override
+  String get artisansTitle => 'કારીગરોને મળો';
+
+  @override
+  String get artisansSubtitle => 'ગુજરાતની કળા પાછળના લોકો અને પરિવારો';
+
+  @override
+  String get artisansFilterAll => 'બધા';
+
+  @override
+  String get artisansFilterVisits => 'મુલાકાત આવકાર્ય';
+
+  @override
+  String get artisansFilterOrders => 'ઓર્ડર લે છે';
+
+  @override
+  String get artisansEmptyTitle => 'કારીગરોની માહિતી ઉમેરાઈ રહી છે';
+
+  @override
+  String get artisansEmptyBody =>
+      'દરેક માહિતી કારીગરની સંમતિથી ઉમેરાય છે અને અમારી ટીમ ચકાસે છે.';
+
+  @override
+  String get artisansNoMatch => 'આ પસંદગી સાથે કોઈ કારીગર નથી.';
+
+  @override
+  String artisansCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count કારીગર',
+    );
+    return '$_temp0';
+  }
 }

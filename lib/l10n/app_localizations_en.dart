@@ -1154,4 +1154,84 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get tripRouteNote =>
       'Maps plans the route from where you are. Check travel times and opening hours before you go.';
+
+  @override
+  String get supportBuyDirect =>
+      'Gujarat Safar doesn\'t sell anything or take a commission. You deal directly with the artisan, so agree on price, delivery and returns before you pay.';
+
+  @override
+  String supportMessageArtisan(String name) {
+    return 'Hello $name, I found your work on the Gujarat Safar app and would like to know more.';
+  }
+
+  @override
+  String supportMessageProduct(String name, String product) {
+    return 'Hello $name, I saw your “$product” on the Gujarat Safar app. Is it available? Could you tell me the price and delivery details?';
+  }
+
+  @override
+  String get supportTitle => 'Ways to support';
+
+  @override
+  String get supportVisits => 'Welcomes workshop visits';
+
+  @override
+  String get supportOrders => 'Takes custom orders';
+
+  @override
+  String get supportShips => 'Ships across India';
+
+  @override
+  String supportLanguages(String languages) {
+    return 'Speaks: $languages';
+  }
+
+  @override
+  String get supportVisitNote => 'How to visit';
+
+  @override
+  String get supportAgreed => 'Shared with the artisan\'s agreement.';
+
+  @override
+  String get supportShare => 'Share their story';
+
+  @override
+  String get supportPlanVisit => 'Plan a visit';
+
+  @override
+  String get artisansTitle => 'Meet the artisans';
+
+  @override
+  String get artisansSubtitle =>
+      'The people and families behind Gujarat\'s crafts';
+
+  @override
+  String get artisansFilterAll => 'All';
+
+  @override
+  String get artisansFilterVisits => 'Open to visits';
+
+  @override
+  String get artisansFilterOrders => 'Takes orders';
+
+  @override
+  String get artisansEmptyTitle => 'Artisan profiles are being added';
+
+  @override
+  String get artisansEmptyBody =>
+      'Each profile is added with the artisan\'s agreement and checked by our team.';
+
+  @override
+  String get artisansNoMatch => 'No artisans match these filters.';
+
+  @override
+  String artisansCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count artisans',
+      one: '1 artisan',
+    );
+    return '$_temp0';
+  }
 }

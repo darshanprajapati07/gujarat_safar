@@ -15,6 +15,7 @@ import '../../../models/region.dart';
 import 'region_presentation.dart';
 import 'widgets/explore_category_card.dart';
 import '../../events/presentation/home_events_section.dart';
+import '../../../core/widgets/gs_entry_card.dart';
 
 class ExploreScreen extends StatelessWidget {
   const ExploreScreen({super.key});
@@ -51,6 +52,14 @@ class ExploreScreen extends StatelessWidget {
             ),
             const SizedBox(height: AppSpacing.lg),
             const EventsEntryCard(),
+            const SizedBox(height: AppSpacing.sm),
+            GSEntryCard(
+              icon: Icons.handyman_outlined,
+              title: l10n.artisansTitle,
+              subtitle: l10n.artisansSubtitle,
+              tint: AppColors.lightGold,
+              onTap: () => context.push(AppRoutes.artisans),
+            ),
             const SizedBox(height: AppSpacing.xxl),
             GSSectionHeader(title: l10n.exploreCategoriesTitle),
             const SizedBox(height: AppSpacing.sm),

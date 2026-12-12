@@ -27,16 +27,35 @@ abstract final class ContactLinks {
     return Uri(scheme: 'tel', path: plus ? '+$digits' : digits);
   }
 
-  /// WhatsApp links need the country code and digits only.
-  static Uri? whatsApp(String? raw) {
+  /// WhatsApp links need the country code and digits only. [message]
+  /// pre-fills the chat; the user can change it before sending.
+  static Uri? whatsApp(String? raw, {String? message}) {
     final String? digits = _digits(raw);
-    return digits == null ? null : Uri.https('wa.me', '/$digits');
+    if (digits == null) return null;
+    return Uri.https(
+      'wa.me',
+      '/$digits',
+      message == null || message.isEmpty
+          ? null
+          : <String, String>{'text': message},
+    );
   }
 
-  static Uri? email(String? raw) {
+  /// [subject] and [body] pre-fill the email (spaces stay spaces: mail
+  /// apps don't all read '+' as a space).
+  static Uri? email(String? raw, {String? subject, String? body}) {
     final String? value = raw?.trim();
     if (value == null || !_email.hasMatch(value)) return null;
-    return Uri(scheme: 'mailto', path: value);
+    final String query = <String>[
+      if (subject != null && subject.isNotEmpty)
+        'subject=${Uri.encodeComponent(subject)}',
+      if (body != null && body.isNotEmpty) 'body=${Uri.encodeComponent(body)}',
+    ].join('&');
+    return Uri(
+      scheme: 'mailto',
+      path: value,
+      query: query.isEmpty ? null : query,
+    );
   }
 
   /// Only http and https links with a host.
@@ -48,10 +67,16 @@ abstract final class ContactLinks {
     return (uri.scheme == 'https' || uri.scheme == 'http') ? uri : null;
   }
 
-  static List<ContactAction> actionsFor(ArtisanContact contact) {
+  /// [message] pre-fills WhatsApp and the email body; [subject] the email.
+  static List<ContactAction> actionsFor(
+    ArtisanContact contact, {
+    String? message,
+    String? subject,
+  }) {
     final Uri? call = phone(contact.phone);
-    final Uri? whatsApp = ContactLinks.whatsApp(contact.whatsapp);
-    final Uri? mail = email(contact.email);
+    final Uri? whatsApp =
+        ContactLinks.whatsApp(contact.whatsapp, message: message);
+    final Uri? mail = email(contact.email, subject: subject, body: message);
     final Uri? site = website(contact.website);
     return <ContactAction>[
       if (call != null) ContactAction(ContactKind.call, call),

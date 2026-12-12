@@ -184,7 +184,14 @@ class _Body extends StatelessWidget {
         );
     final List<ContactAction> actions =
     (contact != null && (consented || previewCommerce))
-        ? ContactLinks.actionsFor(contact)
+        ? ContactLinks.actionsFor(
+            contact,
+            message: l10n.supportMessageProduct(
+              maker!.name.resolve(locale),
+              item.name.resolve(locale),
+            ),
+            subject: item.name.resolve(locale),
+          )
         : const <ContactAction>[];
 
     final List<(String, String?)> texts = <(String, String?)>[

@@ -87,6 +87,7 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | Place pages | ✅ “Plan your visit” card (best time, timings, entry, how to reach when filled in) + Open in Maps |
 | Festival calendar | ✅ `events` collection (one dated occurrence per year), calendar by month, event pages with Add to calendar + Maps, Home “This season in Gujarat” |
 | Trip planner | ✅ trips with days and stops (places, crafts, artisans, festivals) via “Add to trip” on detail pages; reorder and move stops, each day's route in Google Maps, festivals within the trip's dates, notes, share as text; kept on the phone and in the account backup (`trips_v1`) |
+| Artisan support | ✅ “Meet the artisans” directory (region, open to visits, takes orders); “Ways to support” card on verified profiles (workshop visits, custom orders, shipping, languages, how to visit; recorded only with the artisan's agreement); WhatsApp/email open with a polite pre-written message; “buy directly” note: the app sells nothing and takes no commission |
 | 7 Culture · 8 Artisan · 9 Product detail | ✅ done |
 | 10 Video / Stories | ✅ done |
 | 11 Journey (visual travel diary) | ✅ done: records discovered items; “I've been here” on place pages builds a dated diary of visited places; hand-stitched Gujarat journey map (outline hand-traced, approximate, not to scale; the six regions are cloth pieces) colours explored regions, stitches a thread in the order they were explored, and shows a knot per visited place |

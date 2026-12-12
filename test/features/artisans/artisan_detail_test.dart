@@ -25,6 +25,10 @@ class _FakeRepository implements ArtisanRepository {
 
   @override
   Future<ArtisanItem?> load(String id) async => item;
+
+  @override
+  Future<List<ArtisanItem>> loadAll() async =>
+      item == null ? const <ArtisanItem>[] : <ArtisanItem>[item!];
 }
 
 const ArtisanContact _contact = ArtisanContact(

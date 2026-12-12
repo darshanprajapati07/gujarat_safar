@@ -8,4 +8,7 @@ class EmptyArtisanRepository implements ArtisanRepository {
 
   @override
   Future<ArtisanItem?> load(String id) async => null;
+
+  @override
+  Future<List<ArtisanItem>> loadAll() async => const <ArtisanItem>[];
 }

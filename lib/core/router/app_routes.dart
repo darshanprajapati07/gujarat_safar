@@ -41,6 +41,9 @@ abstract final class AppRoutes {
   static const String eventRoute = '/events/:id';
   static String eventItem(String id) => '/events/${Uri.encodeComponent(id)}';
 
+  // Artisan directory.
+  static const String artisans = '/artisans';
+
   // Trip planner.
   static const String trips = '/trips';
   static const String tripRoute = '/trips/:id';

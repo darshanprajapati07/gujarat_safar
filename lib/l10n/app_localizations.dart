@@ -2083,6 +2083,132 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'નકશો તમે જ્યાં છો ત્યાંથી માર્ગ બતાવે છે. જતાં પહેલાં સમય અને ખુલવાના કલાકો તપાસી લો.'**
   String get tripRouteNote;
+
+  /// No description provided for @supportBuyDirect.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફર કંઈ વેચતું નથી કે કમિશન લેતું નથી. તમે સીધો કારીગર સાથે વ્યવહાર કરો છો, એટલે ચૂકવણી પહેલાં કિંમત, ડિલિવરી અને પરત આપવા વિશે નક્કી કરી લો.'**
+  String get supportBuyDirect;
+
+  /// No description provided for @supportMessageArtisan.
+  ///
+  /// In gu, this message translates to:
+  /// **'નમસ્તે {name}, મેં ગુજરાત સફર એપમાં તમારું કામ જોયું અને વધુ જાણવા માગું છું.'**
+  String supportMessageArtisan(String name);
+
+  /// No description provided for @supportMessageProduct.
+  ///
+  /// In gu, this message translates to:
+  /// **'નમસ્તે {name}, મેં ગુજરાત સફર એપમાં તમારું “{product}” જોયું. શું તે ઉપલબ્ધ છે? કિંમત અને ડિલિવરી વિશે જણાવશો?'**
+  String supportMessageProduct(String name, String product);
+
+  /// No description provided for @supportTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સહયોગ કરવાની રીતો'**
+  String get supportTitle;
+
+  /// No description provided for @supportVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાર્યશાળાની મુલાકાત આવકાર્ય'**
+  String get supportVisits;
+
+  /// No description provided for @supportOrders.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર પર બનાવી આપે છે'**
+  String get supportOrders;
+
+  /// No description provided for @supportShips.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખા ભારતમાં મોકલે છે'**
+  String get supportShips;
+
+  /// No description provided for @supportLanguages.
+  ///
+  /// In gu, this message translates to:
+  /// **'બોલે છે: {languages}'**
+  String supportLanguages(String languages);
+
+  /// No description provided for @supportVisitNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાત કેવી રીતે'**
+  String get supportVisitNote;
+
+  /// No description provided for @supportAgreed.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરની સંમતિથી દર્શાવેલ.'**
+  String get supportAgreed;
+
+  /// No description provided for @supportShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'તેમની વાર્તા શેર કરો'**
+  String get supportShare;
+
+  /// No description provided for @supportPlanVisit.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાતનું આયોજન'**
+  String get supportPlanVisit;
+
+  /// No description provided for @artisansTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરોને મળો'**
+  String get artisansTitle;
+
+  /// No description provided for @artisansSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતની કળા પાછળના લોકો અને પરિવારો'**
+  String get artisansSubtitle;
+
+  /// No description provided for @artisansFilterAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા'**
+  String get artisansFilterAll;
+
+  /// No description provided for @artisansFilterVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાત આવકાર્ય'**
+  String get artisansFilterVisits;
+
+  /// No description provided for @artisansFilterOrders.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર લે છે'**
+  String get artisansFilterOrders;
+
+  /// No description provided for @artisansEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરોની માહિતી ઉમેરાઈ રહી છે'**
+  String get artisansEmptyTitle;
+
+  /// No description provided for @artisansEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક માહિતી કારીગરની સંમતિથી ઉમેરાય છે અને અમારી ટીમ ચકાસે છે.'**
+  String get artisansEmptyBody;
+
+  /// No description provided for @artisansNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગી સાથે કોઈ કારીગર નથી.'**
+  String get artisansNoMatch;
+
+  /// No description provided for @artisansCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} કારીગર}}'**
+  String artisansCount(int count);
 }
 
 class _AppLocalizationsDelegate

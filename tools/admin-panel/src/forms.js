@@ -1,7 +1,7 @@
 import { REGIONS, SCHEMAS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 
-const SHORT = new Set(['title', 'name', 'location', 'craft', 'craftCategory', 'price']);
+const SHORT = new Set(['title', 'name', 'location', 'craft', 'craftCategory', 'price', 'languages']);
 const HINTS = {
   featured: "Tick to show this on the app's Home screen.",
   category: 'Decides which Explore category lists it.',
@@ -13,6 +13,11 @@ const HINTS = {
   startDate: 'From an official source for this year; lunar festivals move every year.',
   endDate: 'Leave empty for a one-day event.',
   mapQuery: 'What to search in Maps, e.g. "Dhordo, Kutch, Gujarat". Optional.',
+  offersVisits: 'Tick only if the artisan agreed to visitors at their workshop.',
+  takesOrders: 'Tick only if the artisan agreed to take custom orders.',
+  shipsIndia: 'Tick only if the artisan sends pieces across India.',
+  languages: 'Languages the artisan speaks, e.g. "ગુજરાતી, હિન્દી".',
+  visitNote: 'How to visit, in the artisan\'s words, e.g. "Call a day ahead; mornings only".',
 };
 const label = (n) => n.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
 const lines = (s) => s.split('\n').map((x) => x.trim()).filter(Boolean);

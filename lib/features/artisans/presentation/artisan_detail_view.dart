@@ -18,6 +18,7 @@ import '../../saved/application/saved_artisan_controller.dart';
 import '../artisan_constants.dart';
 import '../domain/contact_links.dart';
 import 'widgets/artisan_contact_section.dart';
+import 'widgets/artisan_support_card.dart';
 import '../../../core/widgets/gs_icon_line.dart';
 import '../../../core/widgets/video/gs_video_section.dart';
 import '../../../core/widgets/gs_photo_gallery.dart';
@@ -184,7 +185,11 @@ class _Body extends StatelessWidget {
     );
     final List<ContactAction> actions =
     (item.contact != null && (consented || previewContact))
-        ? ContactLinks.actionsFor(item.contact!)
+        ? ContactLinks.actionsFor(
+            item.contact!,
+            message: l10n.supportMessageArtisan(item.name.resolve(locale)),
+            subject: l10n.appName,
+          )
         : const <ContactAction>[];
 
     final List<Widget> blocks = <Widget>[
@@ -211,6 +216,8 @@ class _Body extends StatelessWidget {
           title: l10n.artisanSectionProducts,
           items: item.products,
         ),
+      // Like contact details, shown only on a verified profile.
+      if (item.hasSupportInfo && !isDraft) ArtisanSupportCard(item: item),
       if (actions.isNotEmpty)
         ArtisanContactSection(actions: actions, enabled: consented),
       if (item.references.isNotEmpty)

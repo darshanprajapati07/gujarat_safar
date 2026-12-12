@@ -2,6 +2,7 @@ import 'artisan_contact.dart';
 import 'featured_item.dart';
 import 'gallery_image.dart';
 import 'localized_text.dart';
+import 'region.dart';
 import 'verification_status.dart';
 
 /// One artisan or family of practitioners (spec section 22). Everything
@@ -31,6 +32,12 @@ class ArtisanItem {
     this.contact,
     this.contactConsent = false,
     this.references = const <String>[],
+    this.region,
+    this.offersVisits = false,
+    this.takesOrders = false,
+    this.shipsIndia = false,
+    this.languages,
+    this.visitNote,
   });
 
   final String id;
@@ -73,4 +80,25 @@ class ArtisanItem {
 
   /// Where the information came from, e.g. an interview (spec section 36).
   final List<String> references;
+
+  /// For browsing artisans by region.
+  final Region? region;
+
+  // Ways to support. Recorded only with the artisan's agreement.
+  final bool offersVisits;
+  final bool takesOrders;
+  final bool shipsIndia;
+
+  /// Languages the artisan speaks, as the team wrote them.
+  final LocalizedText? languages;
+
+  /// How to visit, in the artisan's words.
+  final LocalizedText? visitNote;
+
+  bool get hasSupportInfo =>
+      offersVisits ||
+      takesOrders ||
+      shipsIndia ||
+      languages != null ||
+      visitNote != null;
 }

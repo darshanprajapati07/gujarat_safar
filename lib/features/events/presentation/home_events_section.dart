@@ -8,6 +8,7 @@ import '../../../core/theme/app_decorations.dart';
 import '../../../core/theme/app_radius.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
+import '../../../core/widgets/gs_entry_card.dart';
 import '../../../core/widgets/gs_section_header.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/festival_event.dart';
@@ -118,52 +119,11 @@ class EventsEntryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context);
-    return DecoratedBox(
-      decoration: AppDecorations.card(),
-      child: Material(
-        type: MaterialType.transparency,
-        child: InkWell(
-          borderRadius: AppRadius.cardBorder,
-          onTap: () => context.push(AppRoutes.events),
-          child: Padding(
-            padding: const EdgeInsets.all(AppSpacing.md),
-            child: Row(
-              children: <Widget>[
-                Container(
-                  width: 48,
-                  height: 48,
-                  decoration: BoxDecoration(
-                    color: AppColors.lightMaroon,
-                    borderRadius: BorderRadius.circular(12),
-                  ),
-                  child: const Icon(
-                    Icons.celebration_outlined,
-                    color: AppColors.maroon,
-                  ),
-                ),
-                const SizedBox(width: AppSpacing.md),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: <Widget>[
-                      Text(l10n.eventsTitle, style: AppTextStyles.title),
-                      Text(
-                        l10n.eventsSubtitle,
-                        style: AppTextStyles.caption
-                            .copyWith(color: AppColors.mutedBrown),
-                      ),
-                    ],
-                  ),
-                ),
-                const Icon(
-                  Icons.chevron_right_rounded,
-                  color: AppColors.mutedBrown,
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
+    return GSEntryCard(
+      icon: Icons.celebration_outlined,
+      title: l10n.eventsTitle,
+      subtitle: l10n.eventsSubtitle,
+      onTap: () => context.push(AppRoutes.events),
     );
   }
 }

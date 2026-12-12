@@ -84,6 +84,26 @@ class ArtisanContactSection extends StatelessWidget {
                 ),
             ],
           ),
+          const SizedBox(height: AppSpacing.sm),
+          // The app sells nothing: say so where people are about to buy.
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              const Icon(
+                Icons.handshake_outlined,
+                size: 18,
+                color: AppColors.green,
+              ),
+              const SizedBox(width: AppSpacing.xs),
+              Expanded(
+                child: Text(
+                  l10n.supportBuyDirect,
+                  style: AppTextStyles.caption
+                      .copyWith(color: AppColors.mutedBrown),
+                ),
+              ),
+            ],
+          ),
         ],
       ),
     );

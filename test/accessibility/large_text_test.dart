@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:gujarat_safar/features/artisans/presentation/artisans_screen.dart';
 import 'package:gujarat_safar/features/events/presentation/events_screen.dart';
 import 'package:gujarat_safar/features/explore/presentation/explore_screen.dart';
 import 'package:gujarat_safar/features/trips/presentation/trips_screen.dart';
@@ -22,6 +23,7 @@ void main() {
     'Search': const SearchScreen(),
     'Festival calendar': const EventsScreen(),
     'My trips': const TripsScreen(),
+    'Meet the artisans': const ArtisansScreen(),
     'Journey': const JourneyScreen(),
     'Saved': const SavedScreen(),
     'Profile': const ProfileScreen(),

@@ -352,5 +352,27 @@
   "tripChooseDay": "Which day?",
   "tripKindEvent": "Festival / fair",
   "tripLimitTrips": "You can keep up to {max} trips.",
-  "tripRouteNote": "Maps plans the route from where you are. Check travel times and opening hours before you go."
+  "tripRouteNote": "Maps plans the route from where you are. Check travel times and opening hours before you go.",
+
+  "supportBuyDirect": "Gujarat Safar doesn't sell anything or take a commission. You deal directly with the artisan, so agree on price, delivery and returns before you pay.",
+  "supportMessageArtisan": "Hello {name}, I found your work on the Gujarat Safar app and would like to know more.",
+  "supportMessageProduct": "Hello {name}, I saw your “{product}” on the Gujarat Safar app. Is it available? Could you tell me the price and delivery details?",
+  "supportTitle": "Ways to support",
+  "supportVisits": "Welcomes workshop visits",
+  "supportOrders": "Takes custom orders",
+  "supportShips": "Ships across India",
+  "supportLanguages": "Speaks: {languages}",
+  "supportVisitNote": "How to visit",
+  "supportAgreed": "Shared with the artisan's agreement.",
+  "supportShare": "Share their story",
+  "supportPlanVisit": "Plan a visit",
+  "artisansTitle": "Meet the artisans",
+  "artisansSubtitle": "The people and families behind Gujarat's crafts",
+  "artisansFilterAll": "All",
+  "artisansFilterVisits": "Open to visits",
+  "artisansFilterOrders": "Takes orders",
+  "artisansEmptyTitle": "Artisan profiles are being added",
+  "artisansEmptyBody": "Each profile is added with the artisan's agreement and checked by our team.",
+  "artisansNoMatch": "No artisans match these filters.",
+  "artisansCount": "{count, plural, =1{1 artisan} other{{count} artisans}}"
 }
