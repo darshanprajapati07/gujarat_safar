@@ -904,4 +904,83 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get eventsTitle => 'Festival calendar';
+
+  @override
+  String get eventsSubtitle => 'Fairs and festivals across Gujarat';
+
+  @override
+  String get eventsNow => 'Happening now';
+
+  @override
+  String get eventsUpcoming => 'Coming up';
+
+  @override
+  String get eventsEmptyTitle => 'Festival dates are being added';
+
+  @override
+  String get eventsEmptyBody =>
+      'Only dates confirmed from official sources are shown. Please check back soon.';
+
+  @override
+  String get eventsTypeFestival => 'Festival';
+
+  @override
+  String get eventsTypeFair => 'Fair';
+
+  @override
+  String get eventsTypeUtsav => 'Utsav';
+
+  @override
+  String get eventsAddToCalendar => 'Add to calendar';
+
+  @override
+  String get eventsOpenFailed => 'Couldn\'t open it';
+
+  @override
+  String eventsDays(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String eventsStartsIn(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'In $count days',
+      one: 'Starts tomorrow',
+      zero: 'Starts today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String eventsEndsIn(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Ends in $count days',
+      one: 'Ends tomorrow',
+      zero: 'Ends today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get eventsRelated => 'Related culture';
+
+  @override
+  String get eventsDatesNote =>
+      'Dates as announced by the organisers. Please confirm before you travel.';
+
+  @override
+  String get homeEventsTitle => 'This season in Gujarat';
 }

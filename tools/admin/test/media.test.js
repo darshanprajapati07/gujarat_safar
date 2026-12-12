@@ -41,3 +41,13 @@ test('gallery image urls are checked too', () => {
   });
   assert.ok(doc.errors.some((e) => /images\[0\]\.url: must link to an image file/.test(e)));
 });
+
+test('events: dates must be real and in order', () => {
+  const base = { title: t('T'), references: ['S'] };
+  assert.deepEqual(validateDoc('events', 'e', { ...base, startDate: '2026-12-01', endDate: '2027-02-20' }).errors, []);
+  assert.ok(validateDoc('events', 'e', { ...base, startDate: '2026-02-30' }).errors.some((e) => /real date/.test(e)));
+  assert.ok(validateDoc('events', 'e', { ...base, startDate: '01/12/2026' }).errors.some((e) => /YYYY-MM-DD/.test(e)));
+  assert.ok(validateDoc('events', 'e', { ...base, startDate: '2026-12-05', endDate: '2026-12-01' }).errors.some((e) => /before startDate/.test(e)));
+  assert.ok(validateDoc('events', 'e', { title: t('T') }).errors.some((e) => /startDate: required/.test(e)));
+  assert.ok(validateDoc('events', 'e', { ...base, startDate: '2026-12-01', eventType: 'party' }).errors.length > 0);
+});

@@ -13,6 +13,8 @@ import '../../features/auth/presentation/forgot_password_screen.dart';
 import '../../features/auth/presentation/login_screen.dart';
 import '../../features/auth/presentation/register_screen.dart';
 import '../../features/culture/presentation/culture_detail_screen.dart';
+import '../../features/events/presentation/event_detail_screen.dart';
+import '../../features/events/presentation/events_screen.dart';
 import '../../features/explore/presentation/category_screen.dart';
 import '../../features/explore/presentation/explore_screen.dart';
 import '../../features/explore/presentation/search_screen.dart';
@@ -146,6 +148,18 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
       ),
 
       // Top-level detail routes
+      GoRoute(
+        path: AppRoutes.events,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const EventsScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.eventRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          EventDetailScreen(id: state.pathParameters['id']!),
+        ),
+      ),
       GoRoute(
         path: AppRoutes.cultureRoute,
         pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(

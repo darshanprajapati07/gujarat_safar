@@ -6,6 +6,7 @@ import '../../models/featured_kind.dart';
 import '../../models/localized_text.dart';
 import '../../models/product_availability.dart';
 import '../../models/product_item.dart';
+import '../../models/festival_event.dart';
 import '../../models/region.dart';
 import '../../models/region_info.dart';
 import '../../models/story_item.dart';
@@ -210,6 +211,32 @@ abstract final class ContentMappers {
       description: _text(d['description']),
       transcript: _text(d['transcript']),
       related: DocParsing.featuredList(d['related']),
+      references: DocParsing.strings(d['references']),
+    );
+  }
+
+  static FestivalEvent? event(String id, Doc d) {
+    final LocalizedText? title = DocParsing.text(d['title']);
+    final DateTime? start = FestivalEvent.parseDate(d['startDate']);
+    if (title == null || start == null) return null;
+    final DateTime? end = FestivalEvent.parseDate(d['endDate']);
+    return FestivalEvent(
+      id: id,
+      title: title,
+      startDate: start,
+      endDate: (end == null || end.isBefore(start)) ? null : end,
+      status: DocParsing.status(d['status']),
+      type: EventType.values.asNameMap()[d['eventType']],
+      region: Region.values.asNameMap()[d['region']],
+      location: DocParsing.text(d['location']),
+      about: DocParsing.text(d['about']),
+      imageUrl: DocParsing.imageUrl(d['imageUrl']),
+      thumbUrl: DocParsing.imageUrl(d['thumbUrl']),
+      imageDescription: DocParsing.text(d['imageDescription']),
+      mapQuery: DocParsing.str(d['mapQuery']),
+      featured: d['featured'] == true,
+      culture: DocParsing.featuredList(d['culture'],
+          fallbackKind: FeaturedKind.culture),
       references: DocParsing.strings(d['references']),
     );
   }

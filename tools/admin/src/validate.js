@@ -218,6 +218,14 @@ function checkField(type, v, path, errors) {
         if (typeof v === 'boolean') return v;
         errors.push(`${path}: must be true or false`);
         return undefined;
+      case 'date': {
+        const m = typeof v === 'string' && /^(\d{4})-(\d{2})-(\d{2})$/.exec(v);
+        const d = m && new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+        if (d && d.getUTCMonth() === +m[2] - 1 && d.getUTCDate() === +m[3]
+            && +m[1] >= 2000 && +m[1] <= 2100) return v;
+        errors.push(`${path}: must be a real date written YYYY-MM-DD`);
+        return undefined;
+      }
       case 'images':
         return checkList(v, path, errors, (x, p) => checkImage(x, p, errors));
       default:
@@ -259,6 +267,9 @@ function validateDoc(collection, id, raw) {
   }
   for (const r of schema.required || []) {
     if (!(r in clean)) errors.push(`${at}.${r}: required`);
+  }
+  if (clean.startDate && clean.endDate && clean.endDate < clean.startDate) {
+    errors.push(`${at}.endDate: must not be before startDate`);
   }
   return { errors, clean };
 }

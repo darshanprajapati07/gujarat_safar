@@ -17,8 +17,8 @@ class GSDetailScaffold extends StatelessWidget {
     super.key,
     required this.hero,
     required this.heroHeight,
-    required this.saved,
-    required this.onToggleSave,
+    this.saved = false,
+    this.onToggleSave,
     required this.body,
     this.shareText,
     this.shareSubject,
@@ -27,7 +27,8 @@ class GSDetailScaffold extends StatelessWidget {
   final Widget hero;
   final double heroHeight;
   final bool saved;
-  final VoidCallback onToggleSave;
+  /// Null hides the save button (for pages that can't be saved).
+  final VoidCallback? onToggleSave;
   final Widget body;
   final String? shareText;
   final String? shareSubject;
@@ -71,12 +72,14 @@ class GSDetailScaffold extends StatelessWidget {
                 ),
                 const SizedBox(width: AppSpacing.xs),
               ],
-              GSRoundButton(
-                tooltip: saved ? l10n.cultureUnsave : l10n.cultureSave,
-                icon: GSSaveIcon(saved: saved),
-                onPressed: onToggleSave,
-              ),
-              const SizedBox(width: AppSpacing.xs),
+              if (onToggleSave != null) ...<Widget>[
+                GSRoundButton(
+                  tooltip: saved ? l10n.cultureUnsave : l10n.cultureSave,
+                  icon: GSSaveIcon(saved: saved),
+                  onPressed: onToggleSave!,
+                ),
+                const SizedBox(width: AppSpacing.xs),
+              ],
             ],
             flexibleSpace: FlexibleSpaceBar(
               collapseMode: CollapseMode.parallax,

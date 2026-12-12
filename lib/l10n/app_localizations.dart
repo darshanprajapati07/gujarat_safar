@@ -1705,6 +1705,108 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'{count, plural, =1{1 પરિણામ} other{{count} પરિણામ}}'**
   String searchResultCount(num count);
+
+  /// No description provided for @eventsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉત્સવ કેલેન્ડર'**
+  String get eventsTitle;
+
+  /// No description provided for @eventsSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતભરના મેળા અને ઉત્સવો'**
+  String get eventsSubtitle;
+
+  /// No description provided for @eventsNow.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાલ ચાલુ છે'**
+  String get eventsNow;
+
+  /// No description provided for @eventsUpcoming.
+  ///
+  /// In gu, this message translates to:
+  /// **'આવનારા'**
+  String get eventsUpcoming;
+
+  /// No description provided for @eventsEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉત્સવોની તારીખો ઉમેરાઈ રહી છે'**
+  String get eventsEmptyTitle;
+
+  /// No description provided for @eventsEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફક્ત સત્તાવાર સ્રોતમાંથી પુષ્ટિ થયેલી તારીખો જ બતાવાય છે. થોડા સમય પછી ફરી જુઓ.'**
+  String get eventsEmptyBody;
+
+  /// No description provided for @eventsTypeFestival.
+  ///
+  /// In gu, this message translates to:
+  /// **'તહેવાર'**
+  String get eventsTypeFestival;
+
+  /// No description provided for @eventsTypeFair.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેળો'**
+  String get eventsTypeFair;
+
+  /// No description provided for @eventsTypeUtsav.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉત્સવ'**
+  String get eventsTypeUtsav;
+
+  /// No description provided for @eventsAddToCalendar.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેલેન્ડરમાં ઉમેરો'**
+  String get eventsAddToCalendar;
+
+  /// No description provided for @eventsOpenFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખોલી શકાયું નહીં'**
+  String get eventsOpenFailed;
+
+  /// No description provided for @eventsDays.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =1{1 દિવસ} other{{count} દિવસ}}'**
+  String eventsDays(num count);
+
+  /// No description provided for @eventsStartsIn.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{આજથી શરૂ} =1{આવતીકાલથી શરૂ} other{{count} દિવસ પછી}}'**
+  String eventsStartsIn(num count);
+
+  /// No description provided for @eventsEndsIn.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{આજે પૂરો} =1{આવતીકાલે પૂરો} other{{count} દિવસમાં પૂરો}}'**
+  String eventsEndsIn(num count);
+
+  /// No description provided for @eventsRelated.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંબંધિત સંસ્કૃતિ'**
+  String get eventsRelated;
+
+  /// No description provided for @eventsDatesNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'તારીખો આયોજકોએ જાહેર કર્યા મુજબ છે. પ્રવાસ પહેલાં ખાતરી કરી લો.'**
+  String get eventsDatesNote;
+
+  /// No description provided for @homeEventsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મોસમમાં ગુજરાત'**
+  String get homeEventsTitle;
 }
 
 class _AppLocalizationsDelegate

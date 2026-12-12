@@ -25,6 +25,7 @@ import '../domain/home_content.dart';
 import 'widgets/category_tile.dart';
 import '../../journey/presentation/journey_navigation.dart';
 import '../../../models/journey_entry.dart';
+import '../../events/presentation/home_events_section.dart';
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
@@ -222,6 +223,7 @@ class _HomeSections extends StatelessWidget {
             ),
           ),
         const _Spaced(child: _CategoriesSection()),
+        const HomeEventsSection(),
         if (content.crafts.isNotEmpty)
           _Spaced(
             child: GSFeaturedSection(

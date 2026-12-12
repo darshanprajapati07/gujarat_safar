@@ -17,14 +17,17 @@ const KIND_COLLECTION = {
   story: 'stories',
   product: 'products',
   video: 'videos',
+  event: 'events',
 };
+
+const EVENT_TYPES = ['festival', 'fair', 'utsav'];
 
 const ref = (...kinds) => ({ ref: kinds });
 const refs = (...kinds) => ({ refs: kinds });
 const oneOf = (...values) => ({ oneOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
-// 'int', 'bool', 'images' ([{url, description}]), oneOf, ref, refs.
+// 'int', 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]), oneOf, ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
   regions: {
@@ -176,6 +179,35 @@ const SCHEMAS = {
       references: 'strs',
     },
   },
+  // One dated occurrence of a festival or fair (e.g. Rann Utsav 2026-27).
+  // Lunar festivals move every year: add a new event per year, with the
+  // dates from an official source in references.
+  events: {
+    kind: 'event',
+    titleField: 'title',
+    subtitleField: 'location',
+    required: ['title', 'startDate'],
+    needsReferences: true,
+    searchFields: ['title', 'location'],
+    mainImage: (d) => d.imageUrl,
+    hero: (d) => ({ url: d.imageUrl, description: d.imageDescription }),
+    fields: {
+      featured: 'bool',
+      title: 'text',
+      eventType: oneOf(...EVENT_TYPES),
+      startDate: 'date',
+      endDate: 'date',
+      region: oneOf(...REGIONS),
+      location: 'text',
+      about: 'text',
+      thumbUrl: 'url',
+      imageUrl: 'url',
+      imageDescription: 'text',
+      mapQuery: 'str',
+      culture: refs('culture'),
+      references: 'strs',
+    },
+  },
 };
 
 function refFields(collection) {
@@ -184,4 +216,4 @@ function refFields(collection) {
     .map(([name, t]) => ({ name, many: !!t.refs, kinds: t.refs || t.ref }));
 }
 
-module.exports = { SCHEMAS, REGIONS, CATEGORIES, KIND_COLLECTION, refFields };
+module.exports = { SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, KIND_COLLECTION, refFields };

@@ -36,6 +36,11 @@ abstract final class AppRoutes {
   static String cultureItem(String id) =>
       '/culture/${Uri.encodeComponent(id)}';
 
+  // Festival calendar and one event
+  static const String events = '/events';
+  static const String eventRoute = '/events/:id';
+  static String eventItem(String id) => '/events/${Uri.encodeComponent(id)}';
+
   // Artisan detail
   static const String artisanRoute = '/artisan/:id';
   static String artisanItem(String id) =>

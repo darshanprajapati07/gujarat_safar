@@ -321,5 +321,23 @@
   "searchFilterStories": "વાર્તાઓ અને વિડિઓ",
   "searchRecentTitle": "તાજેતરની શોધ",
   "searchRecentClear": "બધું સાફ કરો",
-  "searchResultCount": "{count, plural, =1{1 પરિણામ} other{{count} પરિણામ}}"
+  "searchResultCount": "{count, plural, =1{1 પરિણામ} other{{count} પરિણામ}}",
+
+  "eventsTitle": "ઉત્સવ કેલેન્ડર",
+  "eventsSubtitle": "ગુજરાતભરના મેળા અને ઉત્સવો",
+  "eventsNow": "હાલ ચાલુ છે",
+  "eventsUpcoming": "આવનારા",
+  "eventsEmptyTitle": "ઉત્સવોની તારીખો ઉમેરાઈ રહી છે",
+  "eventsEmptyBody": "ફક્ત સત્તાવાર સ્રોતમાંથી પુષ્ટિ થયેલી તારીખો જ બતાવાય છે. થોડા સમય પછી ફરી જુઓ.",
+  "eventsTypeFestival": "તહેવાર",
+  "eventsTypeFair": "મેળો",
+  "eventsTypeUtsav": "ઉત્સવ",
+  "eventsAddToCalendar": "કેલેન્ડરમાં ઉમેરો",
+  "eventsOpenFailed": "ખોલી શકાયું નહીં",
+  "eventsDays": "{count, plural, =1{1 દિવસ} other{{count} દિવસ}}",
+  "eventsStartsIn": "{count, plural, =0{આજથી શરૂ} =1{આવતીકાલથી શરૂ} other{{count} દિવસ પછી}}",
+  "eventsEndsIn": "{count, plural, =0{આજે પૂરો} =1{આવતીકાલે પૂરો} other{{count} દિવસમાં પૂરો}}",
+  "eventsRelated": "સંબંધિત સંસ્કૃતિ",
+  "eventsDatesNote": "તારીખો આયોજકોએ જાહેર કર્યા મુજબ છે. પ્રવાસ પહેલાં ખાતરી કરી લો.",
+  "homeEventsTitle": "આ મોસમમાં ગુજરાત"
 }

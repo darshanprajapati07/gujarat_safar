@@ -14,6 +14,7 @@ import '../../../models/culture_category.dart';
 import '../../../models/region.dart';
 import 'region_presentation.dart';
 import 'widgets/explore_category_card.dart';
+import '../../events/presentation/home_events_section.dart';
 
 class ExploreScreen extends StatelessWidget {
   const ExploreScreen({super.key});
@@ -48,6 +49,8 @@ class ExploreScreen extends StatelessWidget {
               hint: l10n.homeSearchHint,
               onTap: () => context.go(AppRoutes.exploreSearch),
             ),
+            const SizedBox(height: AppSpacing.lg),
+            const EventsEntryCard(),
             const SizedBox(height: AppSpacing.xxl),
             GSSectionHeader(title: l10n.exploreCategoriesTitle),
             const SizedBox(height: AppSpacing.sm),

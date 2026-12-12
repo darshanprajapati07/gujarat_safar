@@ -31,6 +31,8 @@ beforeEach(async () => {
     const db = ctx.firestore();
     await setDoc(doc(db, 'culture/v'), { status: 'verified' });
     await setDoc(doc(db, 'culture/u'), { status: 'unverified' });
+    await setDoc(doc(db, 'events/v'), { status: 'verified' });
+    await setDoc(doc(db, 'events/u'), { status: 'unverified' });
     await setDoc(doc(db, 'artisans/av'), { status: 'verified' });   // consent
     await setDoc(doc(db, 'artisans/avn'), { status: 'verified' });  // no consent
     await setDoc(doc(db, 'artisans/au'), { status: 'unverified' }); // unverified
@@ -159,4 +161,13 @@ test('backup: shape is fixed', async () => {
   await assertFails(setDoc(doc(db, 'users/alice'),
     { schema: 1, library: {}, updatedAt: new Date(0) }));
   await assertFails(getDocs(collection(db, 'users')));
+});
+
+test('events: public reads verified only; list must filter; only verifiers write', async () => {
+  await assertSucceeds(getDoc(doc(anon(), 'events/v')));
+  await assertFails(getDoc(doc(anon(), 'events/u')));
+  await assertSucceeds(getDocs(query(collection(anon(), 'events'), where('status', '==', 'verified'))));
+  await assertFails(getDocs(collection(anon(), 'events')));
+  await assertFails(setDoc(doc(asUser('alice'), 'events/x'), { status: 'verified' }));
+  await assertSucceeds(setDoc(doc(asRole('verifier'), 'events/x'), { status: 'verified' }));
 });

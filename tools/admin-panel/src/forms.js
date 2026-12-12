@@ -10,6 +10,9 @@ const HINTS = {
   photoDescription: 'Required when there is a photo (read aloud by screen readers).',
   price: 'Exactly as the artisan states it, or leave empty.',
   tags: 'One per line: ગુજરાતી | English (English optional).',
+  startDate: 'From an official source for this year; lunar festivals move every year.',
+  endDate: 'Leave empty for a one-day event.',
+  mapQuery: 'What to search in Maps, e.g. "Dhordo, Kutch, Gujarat". Optional.',
 };
 const label = (n) => n.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
 const lines = (s) => s.split('\n').map((x) => x.trim()).filter(Boolean);
@@ -152,6 +155,15 @@ function intW() {
   };
 }
 
+function dateW() {
+  const input = h('input', { type: 'date', min: '2000-01-01', max: '2100-12-31' });
+  return {
+    el: input,
+    get: () => input.value || undefined,
+    set: (v) => { input.value = v || ''; },
+  };
+}
+
 function boolW() {
   const box = h('input', { type: 'checkbox' });
   return { el: box, get: () => (box.checked ? true : undefined), set: (v) => { box.checked = !!v; } };
@@ -202,6 +214,7 @@ function make(name, type, ctx) {
     if (type === 'url') return urlW(name, ctx);
     if (type === 'int') return intW();
     if (type === 'bool') return boolW();
+    if (type === 'date') return dateW();
     if (type === 'images') return imagesW(ctx);
   }
   if (type.oneOf) return selectW(type.oneOf);

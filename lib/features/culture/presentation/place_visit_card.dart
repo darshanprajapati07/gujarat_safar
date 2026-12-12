@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/theme/app_colors.dart';
+import '../../../core/utils/external_links.dart';
 import '../../../core/theme/app_decorations.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
@@ -21,10 +21,7 @@ Uri placeMapsUri(CultureItem item) {
           pick(item.title),
           if (item.location != null) pick(item.location!),
         ].join(', ');
-  return Uri.https('www.google.com', '/maps/search/', <String, String>{
-    'api': '1',
-    'query': query,
-  });
+  return mapsSearchUri(query);
 }
 
 /// "Plan your visit": best time, timings, entry and how to reach (each only
@@ -34,18 +31,11 @@ class PlaceVisitCard extends StatelessWidget {
 
   final CultureItem item;
 
-  Future<void> _openMaps(BuildContext context) async {
-    final ScaffoldMessengerState messenger = ScaffoldMessenger.of(context);
-    final String failed = AppLocalizations.of(context).placeMapsFailed;
-    bool ok = false;
-    try {
-      ok = await launchUrl(
+  Future<void> _openMaps(BuildContext context) => openExternal(
+        context,
         placeMapsUri(item),
-        mode: LaunchMode.externalApplication,
+        failedMessage: AppLocalizations.of(context).placeMapsFailed,
       );
-    } catch (_) {}
-    if (!ok) messenger.showSnackBar(SnackBar(content: Text(failed)));
-  }
 
   @override
   Widget build(BuildContext context) {

@@ -286,5 +286,23 @@
   "searchFilterStories": "Stories & videos",
   "searchRecentTitle": "Recent searches",
   "searchRecentClear": "Clear all",
-  "searchResultCount": "{count, plural, =1{1 result} other{{count} results}}"
+  "searchResultCount": "{count, plural, =1{1 result} other{{count} results}}",
+
+  "eventsTitle": "Festival calendar",
+  "eventsSubtitle": "Fairs and festivals across Gujarat",
+  "eventsNow": "Happening now",
+  "eventsUpcoming": "Coming up",
+  "eventsEmptyTitle": "Festival dates are being added",
+  "eventsEmptyBody": "Only dates confirmed from official sources are shown. Please check back soon.",
+  "eventsTypeFestival": "Festival",
+  "eventsTypeFair": "Fair",
+  "eventsTypeUtsav": "Utsav",
+  "eventsAddToCalendar": "Add to calendar",
+  "eventsOpenFailed": "Couldn't open it",
+  "eventsDays": "{count, plural, =1{1 day} other{{count} days}}",
+  "eventsStartsIn": "{count, plural, =0{Starts today} =1{Starts tomorrow} other{In {count} days}}",
+  "eventsEndsIn": "{count, plural, =0{Ends today} =1{Ends tomorrow} other{Ends in {count} days}}",
+  "eventsRelated": "Related culture",
+  "eventsDatesNote": "Dates as announced by the organisers. Please confirm before you travel.",
+  "homeEventsTitle": "This season in Gujarat"
 }

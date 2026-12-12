@@ -13,6 +13,7 @@ const COLLECTIONS = Object.keys(SCHEMAS);
 const LABELS = {
   regions: 'Region', culture: 'Culture / craft', artisans: 'Artisan',
   products: 'Product', stories: 'Story', videos: 'Video',
+  events: 'Festival / event',
 };
 const STAGE = { unverified: 'Draft', inReview: 'In review', verified: 'Verified' };
 const LIVE = { verified: 'Live in app', unverified: 'Offline' };

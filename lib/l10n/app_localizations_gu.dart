@@ -893,4 +893,83 @@ class AppLocalizationsGu extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get eventsTitle => 'ઉત્સવ કેલેન્ડર';
+
+  @override
+  String get eventsSubtitle => 'ગુજરાતભરના મેળા અને ઉત્સવો';
+
+  @override
+  String get eventsNow => 'હાલ ચાલુ છે';
+
+  @override
+  String get eventsUpcoming => 'આવનારા';
+
+  @override
+  String get eventsEmptyTitle => 'ઉત્સવોની તારીખો ઉમેરાઈ રહી છે';
+
+  @override
+  String get eventsEmptyBody =>
+      'ફક્ત સત્તાવાર સ્રોતમાંથી પુષ્ટિ થયેલી તારીખો જ બતાવાય છે. થોડા સમય પછી ફરી જુઓ.';
+
+  @override
+  String get eventsTypeFestival => 'તહેવાર';
+
+  @override
+  String get eventsTypeFair => 'મેળો';
+
+  @override
+  String get eventsTypeUtsav => 'ઉત્સવ';
+
+  @override
+  String get eventsAddToCalendar => 'કેલેન્ડરમાં ઉમેરો';
+
+  @override
+  String get eventsOpenFailed => 'ખોલી શકાયું નહીં';
+
+  @override
+  String eventsDays(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count દિવસ',
+      one: '1 દિવસ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String eventsStartsIn(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count દિવસ પછી',
+      one: 'આવતીકાલથી શરૂ',
+      zero: 'આજથી શરૂ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String eventsEndsIn(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count દિવસમાં પૂરો',
+      one: 'આવતીકાલે પૂરો',
+      zero: 'આજે પૂરો',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get eventsRelated => 'સંબંધિત સંસ્કૃતિ';
+
+  @override
+  String get eventsDatesNote =>
+      'તારીખો આયોજકોએ જાહેર કર્યા મુજબ છે. પ્રવાસ પહેલાં ખાતરી કરી લો.';
+
+  @override
+  String get homeEventsTitle => 'આ મોસમમાં ગુજરાત';
 }
