@@ -15,3 +15,5 @@ key.properties
 tools/admin/node_modules/
 *-adminsdk-*.json
 *serviceAccount*.json
+# Kotlin compiler session files
+.kotlin/
