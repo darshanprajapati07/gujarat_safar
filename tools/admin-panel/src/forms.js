@@ -1,7 +1,7 @@
 import { REGIONS, SCHEMAS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 
-const SHORT = new Set(['title', 'name', 'location', 'craft', 'craftCategory', 'price', 'languages']);
+const SHORT = new Set(['title', 'name', 'location', 'craft', 'craftCategory', 'price', 'languages', 'narrator']);
 const HINTS = {
   featured: "Tick to show this on the app's Home screen.",
   category: 'Decides which Explore category lists it.',
@@ -13,6 +13,8 @@ const HINTS = {
   startDate: 'From an official source for this year; lunar festivals move every year.',
   endDate: 'Leave empty for a one-day event.',
   mapQuery: 'What to search in Maps, e.g. "Dhordo, Kutch, Gujarat". Optional.',
+  audioUrl: 'A recorded narration (.mp3 / .m4a, or a Firebase Storage upload). Use recordings you have the rights to.',
+  narrator: 'Who reads it, e.g. the artisan, or a team member.',
   offersVisits: 'Tick only if the artisan agreed to visitors at their workshop.',
   takesOrders: 'Tick only if the artisan agreed to take custom orders.',
   shipsIndia: 'Tick only if the artisan sends pieces across India.',

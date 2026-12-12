@@ -12,6 +12,7 @@ const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 // Media links must be files, not web pages: reference pages pasted into
 // videoUrl / thumbUrl made the app spin forever (mirrors lib/core/utils/media_url.dart).
 const VIDEO_EXT = new Set(['mp4', 'm4v', 'mov', 'webm', 'm3u8', 'mpd']);
+const AUDIO_EXT = new Set(['mp3', 'm4a', 'aac', 'ogg', 'oga', 'opus', 'wav', 'flac']);
 const PAGE_EXT = new Set(['html', 'htm', 'php', 'asp', 'aspx', 'jsp', 'pdf']);
 const isStorageHost = (h) =>
   h === 'firebasestorage.googleapis.com' || h === 'storage.googleapis.com' || h.endsWith('.firebasestorage.app');
@@ -26,12 +27,17 @@ function mediaProblem(s, kind) {
   const u = new URL(s);
   if (isStorageHost(u.hostname)) return null;
   const ext = extOf(u);
+  if (kind === 'audio') {
+    return AUDIO_EXT.has(ext)
+      ? null
+      : 'must link to an audio file (.mp3, .m4a etc.) or a Firebase Storage upload, not a web page';
+  }
   if (kind === 'video') {
     return VIDEO_EXT.has(ext)
       ? null
       : 'must link to a video file (.mp4 etc.) or a Firebase Storage upload, not a web page';
   }
-  if (u.pathname === '' || u.pathname.endsWith('/') || PAGE_EXT.has(ext) || VIDEO_EXT.has(ext)) {
+  if (u.pathname === '' || u.pathname.endsWith('/') || PAGE_EXT.has(ext) || VIDEO_EXT.has(ext) || AUDIO_EXT.has(ext)) {
     return 'must link to an image file, not a web page or document';
   }
   return null;
@@ -203,7 +209,8 @@ function checkField(type, v, path, errors) {
           errors.push(`${path}: must be an https link`);
           return undefined;
         }
-        const problem = mediaProblem(u, /videoUrl$/.test(path) ? 'video' : 'image');
+        const kind = /videoUrl$/.test(path) ? 'video' : /audioUrl$/.test(path) ? 'audio' : 'image';
+        const problem = mediaProblem(u, kind);
         if (problem) {
           errors.push(`${path}: ${problem}`);
           return undefined;

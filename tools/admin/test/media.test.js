@@ -51,3 +51,23 @@ test('events: dates must be real and in order', () => {
   assert.ok(validateDoc('events', 'e', { title: t('T') }).errors.some((e) => /startDate: required/.test(e)));
   assert.ok(validateDoc('events', 'e', { ...base, startDate: '2026-12-01', eventType: 'party' }).errors.length > 0);
 });
+
+test('audioUrl must be an audio file, not a web page', () => {
+  const page = validateDoc('stories', 's', {
+    title: t('T'), audioUrl: 'https://example.org/podcast/episode-1/',
+  });
+  assert.ok(page.errors.some((e) => /audioUrl: must link to an audio file/.test(e)));
+  assert.deepEqual(
+    validateDoc('stories', 's', { title: t('T'), audioUrl: 'https://example.org/a.mp3', narrator: t('N') }).errors,
+    [],
+  );
+  assert.deepEqual(
+    validateDoc('culture', 'c', {
+      title: t('T'),
+      audioUrl: 'https://firebasestorage.googleapis.com/v0/b/x/o/audio%2Fa.m4a?alt=media',
+    }).errors,
+    [],
+  );
+  // An audio file is not an image.
+  assert.match(mediaProblem('https://example.org/a.mp3', 'image'), /image file/);
+});

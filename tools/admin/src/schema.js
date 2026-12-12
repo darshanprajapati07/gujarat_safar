@@ -63,6 +63,9 @@ const SCHEMAS = {
       howItsMade: 'text',
       significance: 'text',
       videoUrl: 'url',
+      // A recorded audio guide, and who narrates it.
+      audioUrl: 'url',
+      narrator: 'text',
       makers: refs('artisan'),
       products: refs('product'),
       places: refs('place'),
@@ -161,6 +164,9 @@ const SCHEMAS = {
       summary: 'text',
       body: 'texts',
       photos: 'images',
+      // A recorded narration of the story, and who reads it.
+      audioUrl: 'url',
+      narrator: 'text',
       videos: refs('video'),
       crafts: refs('culture'),
       artisans: refs('artisan'),
