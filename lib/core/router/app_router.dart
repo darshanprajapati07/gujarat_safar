@@ -40,6 +40,7 @@ import '../../models/region.dart';
 import '../theme/app_motion.dart';
 import '../widgets/gs_textile_background.dart';
 import 'app_routes.dart';
+import '../../features/offline/presentation/offline_packs_screen.dart';
 
 final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
   final GoRouter router = GoRouter(
@@ -139,6 +140,11 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                 path: AppRoutes.aboutSegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
                     _tabSlidePage(state, const AboutScreen()),
+              ),
+              GoRoute(
+                path: AppRoutes.offlineSegment,
+                pageBuilder: (BuildContext context, GoRouterState state) =>
+                    _tabSlidePage(state, const OfflinePacksScreen()),
               ),
               GoRoute(
                 path: AppRoutes.privacySegment,

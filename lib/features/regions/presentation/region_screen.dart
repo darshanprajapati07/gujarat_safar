@@ -23,6 +23,7 @@ import '../../../models/region_info.dart';
 import '../../explore/presentation/region_presentation.dart';
 import '../../journey/application/journey_recorder.dart';
 import '../application/region_providers.dart';
+import '../../offline/presentation/offline_widgets.dart';
 
 class RegionScreen extends ConsumerWidget {
   const RegionScreen({super.key, required this.region});
@@ -67,6 +68,11 @@ class RegionScreen extends ConsumerWidget {
                     )
                   : _RegionBody(info: data, showDrafts: showDrafts),
             ),
+            // Offer a pack once there is something to save (or one exists).
+            if (info.value?.hasContent ?? false) ...<Widget>[
+              const SizedBox(height: AppSpacing.xxl),
+              OfflinePackCard(region: region),
+            ],
             const SizedBox(height: AppSpacing.xxl),
             _OtherRegions(current: region),
           ],

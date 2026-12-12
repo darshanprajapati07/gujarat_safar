@@ -2299,6 +2299,114 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'તમારા ફોનનો અવાજ આ વાંચી શક્યો નહીં. આ ભાષાના અવાજને ઇન્ટરનેટ જોઈએ, અથવા તે હજી ડાઉનલોડ થયો નથી: સેટિંગ્સ → ટેક્સ્ટ-ટુ-સ્પીચ → Google સ્પીચ એન્જિન → વૉઇસ ડેટા ઇન્સ્ટૉલ કરો.'**
   String get listenVoiceFailed;
+
+  /// No description provided for @offlineTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઑફલાઇન પ્રદેશો'**
+  String get offlineTitle;
+
+  /// No description provided for @offlineSaveTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઑફલાઇન માટે સાચવો'**
+  String get offlineSaveTitle;
+
+  /// No description provided for @offlineSaveBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'{region}નાં સ્થળો, કલા અને કારીગરો ફોટા સાથે સાચવો, જેથી ઇન્ટરનેટ વગર પણ વાંચી શકાય.'**
+  String offlineSaveBody(String region);
+
+  /// No description provided for @offlineDownload.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાઉનલોડ કરો'**
+  String get offlineDownload;
+
+  /// No description provided for @offlineSaving.
+  ///
+  /// In gu, this message translates to:
+  /// **'સચવાય છે…'**
+  String get offlineSaving;
+
+  /// No description provided for @offlineSavingPhotos.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોટા સચવાય છે: {total}માંથી {done}'**
+  String offlineSavingPhotos(int done, int total);
+
+  /// No description provided for @offlineSaved.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઑફલાઇન માટે સાચવેલું'**
+  String get offlineSaved;
+
+  /// No description provided for @offlineSavedInfo.
+  ///
+  /// In gu, this message translates to:
+  /// **'{date}એ સાચવ્યું · {items} પાનાં · {size}'**
+  String offlineSavedInfo(String date, int items, String size);
+
+  /// No description provided for @offlineUpdate.
+  ///
+  /// In gu, this message translates to:
+  /// **'અપડેટ કરો'**
+  String get offlineUpdate;
+
+  /// No description provided for @offlineRemove.
+  ///
+  /// In gu, this message translates to:
+  /// **'દૂર કરો'**
+  String get offlineRemove;
+
+  /// No description provided for @offlineFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવી શકાયું નહીં. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.'**
+  String get offlineFailed;
+
+  /// No description provided for @offlinePhotosMissed.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count} ફોટા સાચવી શકાયા નહીં. ફરી પ્રયાસ કરવા અપડેટ કરો.'**
+  String offlinePhotosMissed(int count);
+
+  /// No description provided for @offlineRemoved.
+  ///
+  /// In gu, this message translates to:
+  /// **'{region} ઑફલાઇનમાંથી દૂર કર્યું'**
+  String offlineRemoved(String region);
+
+  /// No description provided for @offlineNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલાં પાનાં ડાઉનલોડ કર્યા તે દિવસનાં છે. નવું જોવા પ્રદેશ અપડેટ કરો. વિડિઓ અને રેકોર્ડિંગ માટે હજી ઇન્ટરનેટ જોઈએ.'**
+  String get offlineNote;
+
+  /// No description provided for @offlineTotal.
+  ///
+  /// In gu, this message translates to:
+  /// **'વપરાયેલી જગ્યા: {size}'**
+  String offlineTotal(String size);
+
+  /// No description provided for @offlineNow.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે ઑફલાઇન છો. સાચવેલા પ્રદેશો હજી ખૂલશે.'**
+  String get offlineNow;
+
+  /// No description provided for @offlineNeedsNetwork.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાઉનલોડ કરવા ઇન્ટરનેટ ચાલુ કરો.'**
+  String get offlineNeedsNetwork;
+
+  /// No description provided for @offlineRowSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઇન્ટરનેટ વગર પ્રદેશો વાંચો'**
+  String get offlineRowSubtitle;
 }
 
 class _AppLocalizationsDelegate

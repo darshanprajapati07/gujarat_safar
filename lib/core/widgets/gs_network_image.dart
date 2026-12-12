@@ -2,6 +2,7 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/app_colors.dart';
+import '../utils/gs_image_cache.dart';
 import '../theme/app_motion.dart';
 
 /// A network image that is cached on disk, decoded at [decodeWidth] pixels
@@ -38,6 +39,8 @@ class GSNetworkImage extends StatelessWidget {
     return ExcludeSemantics(
       child: CachedNetworkImage(
         imageUrl: url,
+        // The app's own long-lived cache, shared with offline region packs.
+        cacheManager: GSImageCache.instance,
         fit: fit,
         alignment: alignment,
         width: width,

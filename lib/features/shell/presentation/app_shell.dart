@@ -7,6 +7,7 @@ import '../../../core/widgets/gs_bottom_navigation.dart';
 import '../../../core/widgets/gs_textile_background.dart';
 import '../../profile/presentation/consent_prompt_gate.dart';
 import '../../audio/presentation/listen_widgets.dart';
+import '../../offline/presentation/offline_widgets.dart';
 
 // Hosts the five tabs. One textile background sits behind all of them, so
 // the cloth stays still while tabs change.
@@ -55,7 +56,8 @@ class AppShell extends StatelessWidget {
               bottomNavigationBar: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: <Widget>[
-                  // Shown only while something is playing or paused.
+                  // Each shows only when needed.
+                  const OfflineBanner(),
                   const MiniPlayer(),
                   GSBottomNavigation(
                     selectedIndex: navigationShell.currentIndex,

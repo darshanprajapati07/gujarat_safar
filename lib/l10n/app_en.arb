@@ -390,5 +390,24 @@
   "listenLoading": "Getting ready…",
   "listenAgain": "Play again",
   "listenOpen": "Open the page",
-  "listenVoiceFailed": "Your phone's voice couldn't read this. Its voice for this language may need the internet, or may not be downloaded yet: Settings → Text-to-speech → Google speech engine → Install voice data."
+  "listenVoiceFailed": "Your phone's voice couldn't read this. Its voice for this language may need the internet, or may not be downloaded yet: Settings → Text-to-speech → Google speech engine → Install voice data.",
+
+  "offlineTitle": "Offline regions",
+  "offlineSaveTitle": "Save for offline",
+  "offlineSaveBody": "Keep the places, crafts and artisans of {region}, with their photos, to read without internet.",
+  "offlineDownload": "Download",
+  "offlineSaving": "Saving…",
+  "offlineSavingPhotos": "Saving photos: {done} of {total}",
+  "offlineSaved": "Saved for offline",
+  "offlineSavedInfo": "Saved {date} · {items} pages · {size}",
+  "offlineUpdate": "Update",
+  "offlineRemove": "Remove",
+  "offlineFailed": "Couldn't save. Check your internet and try again.",
+  "offlinePhotosMissed": "{count} photos couldn't be saved. Update to try again.",
+  "offlineRemoved": "{region} removed from offline",
+  "offlineNote": "Saved pages are the version from the day you downloaded them. Update a region to get anything new. Videos and recordings still need internet.",
+  "offlineTotal": "Space used: {size}",
+  "offlineNow": "You're offline. Saved regions still open.",
+  "offlineNeedsNetwork": "Connect to the internet to download.",
+  "offlineRowSubtitle": "Read regions without internet"
 }

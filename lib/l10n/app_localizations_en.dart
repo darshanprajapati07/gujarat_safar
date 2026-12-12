@@ -1287,4 +1287,72 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get listenVoiceFailed =>
       'Your phone\'s voice couldn\'t read this. Its voice for this language may need the internet, or may not be downloaded yet: Settings → Text-to-speech → Google speech engine → Install voice data.';
+
+  @override
+  String get offlineTitle => 'Offline regions';
+
+  @override
+  String get offlineSaveTitle => 'Save for offline';
+
+  @override
+  String offlineSaveBody(String region) {
+    return 'Keep the places, crafts and artisans of $region, with their photos, to read without internet.';
+  }
+
+  @override
+  String get offlineDownload => 'Download';
+
+  @override
+  String get offlineSaving => 'Saving…';
+
+  @override
+  String offlineSavingPhotos(int done, int total) {
+    return 'Saving photos: $done of $total';
+  }
+
+  @override
+  String get offlineSaved => 'Saved for offline';
+
+  @override
+  String offlineSavedInfo(String date, int items, String size) {
+    return 'Saved $date · $items pages · $size';
+  }
+
+  @override
+  String get offlineUpdate => 'Update';
+
+  @override
+  String get offlineRemove => 'Remove';
+
+  @override
+  String get offlineFailed =>
+      'Couldn\'t save. Check your internet and try again.';
+
+  @override
+  String offlinePhotosMissed(int count) {
+    return '$count photos couldn\'t be saved. Update to try again.';
+  }
+
+  @override
+  String offlineRemoved(String region) {
+    return '$region removed from offline';
+  }
+
+  @override
+  String get offlineNote =>
+      'Saved pages are the version from the day you downloaded them. Update a region to get anything new. Videos and recordings still need internet.';
+
+  @override
+  String offlineTotal(String size) {
+    return 'Space used: $size';
+  }
+
+  @override
+  String get offlineNow => 'You\'re offline. Saved regions still open.';
+
+  @override
+  String get offlineNeedsNetwork => 'Connect to the internet to download.';
+
+  @override
+  String get offlineRowSubtitle => 'Read regions without internet';
 }

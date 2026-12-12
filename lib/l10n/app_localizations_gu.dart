@@ -1273,4 +1273,72 @@ class AppLocalizationsGu extends AppLocalizations {
   @override
   String get listenVoiceFailed =>
       'તમારા ફોનનો અવાજ આ વાંચી શક્યો નહીં. આ ભાષાના અવાજને ઇન્ટરનેટ જોઈએ, અથવા તે હજી ડાઉનલોડ થયો નથી: સેટિંગ્સ → ટેક્સ્ટ-ટુ-સ્પીચ → Google સ્પીચ એન્જિન → વૉઇસ ડેટા ઇન્સ્ટૉલ કરો.';
+
+  @override
+  String get offlineTitle => 'ઑફલાઇન પ્રદેશો';
+
+  @override
+  String get offlineSaveTitle => 'ઑફલાઇન માટે સાચવો';
+
+  @override
+  String offlineSaveBody(String region) {
+    return '$regionનાં સ્થળો, કલા અને કારીગરો ફોટા સાથે સાચવો, જેથી ઇન્ટરનેટ વગર પણ વાંચી શકાય.';
+  }
+
+  @override
+  String get offlineDownload => 'ડાઉનલોડ કરો';
+
+  @override
+  String get offlineSaving => 'સચવાય છે…';
+
+  @override
+  String offlineSavingPhotos(int done, int total) {
+    return 'ફોટા સચવાય છે: $totalમાંથી $done';
+  }
+
+  @override
+  String get offlineSaved => 'ઑફલાઇન માટે સાચવેલું';
+
+  @override
+  String offlineSavedInfo(String date, int items, String size) {
+    return '$dateએ સાચવ્યું · $items પાનાં · $size';
+  }
+
+  @override
+  String get offlineUpdate => 'અપડેટ કરો';
+
+  @override
+  String get offlineRemove => 'દૂર કરો';
+
+  @override
+  String get offlineFailed =>
+      'સાચવી શકાયું નહીં. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.';
+
+  @override
+  String offlinePhotosMissed(int count) {
+    return '$count ફોટા સાચવી શકાયા નહીં. ફરી પ્રયાસ કરવા અપડેટ કરો.';
+  }
+
+  @override
+  String offlineRemoved(String region) {
+    return '$region ઑફલાઇનમાંથી દૂર કર્યું';
+  }
+
+  @override
+  String get offlineNote =>
+      'સાચવેલાં પાનાં ડાઉનલોડ કર્યા તે દિવસનાં છે. નવું જોવા પ્રદેશ અપડેટ કરો. વિડિઓ અને રેકોર્ડિંગ માટે હજી ઇન્ટરનેટ જોઈએ.';
+
+  @override
+  String offlineTotal(String size) {
+    return 'વપરાયેલી જગ્યા: $size';
+  }
+
+  @override
+  String get offlineNow => 'તમે ઑફલાઇન છો. સાચવેલા પ્રદેશો હજી ખૂલશે.';
+
+  @override
+  String get offlineNeedsNetwork => 'ડાઉનલોડ કરવા ઇન્ટરનેટ ચાલુ કરો.';
+
+  @override
+  String get offlineRowSubtitle => 'ઇન્ટરનેટ વગર પ્રદેશો વાંચો';
 }

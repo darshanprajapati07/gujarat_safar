@@ -4,6 +4,7 @@ import 'package:gujarat_safar/features/artisans/presentation/artisans_screen.dar
 import 'package:gujarat_safar/features/events/presentation/events_screen.dart';
 import 'package:gujarat_safar/features/explore/presentation/explore_screen.dart';
 import 'package:gujarat_safar/features/trips/presentation/trips_screen.dart';
+import 'package:gujarat_safar/features/offline/presentation/offline_packs_screen.dart';
 import 'package:gujarat_safar/features/explore/presentation/search_screen.dart';
 import 'package:gujarat_safar/features/home/presentation/home_screen.dart';
 import 'package:gujarat_safar/features/journey/presentation/journey_screen.dart';
@@ -28,6 +29,7 @@ void main() {
     'Saved': const SavedScreen(),
     'Profile': const ProfileScreen(),
     'Settings': const SettingsScreen(),
+    'Offline regions': const OfflinePacksScreen(),
     'Privacy': const PrivacyScreen(),
     // The longest region name, which is the likeliest to overflow.
     'Region (East Gujarat)': const RegionScreen(region: Region.eastGujarat),

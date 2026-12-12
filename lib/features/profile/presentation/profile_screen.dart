@@ -242,6 +242,12 @@ class ProfileScreen extends ConsumerWidget {
                 title: l10n.profileNotifications,
               ),
               ProfileRow(
+                icon: Icons.download_for_offline_outlined,
+                title: l10n.offlineTitle,
+                subtitle: l10n.offlineRowSubtitle,
+                onTap: () => context.go(AppRoutes.profileOffline),
+              ),
+              ProfileRow(
                 icon: Icons.settings_outlined,
                 title: l10n.profileSettings,
                 onTap: () => context.go(AppRoutes.profileSettings),
