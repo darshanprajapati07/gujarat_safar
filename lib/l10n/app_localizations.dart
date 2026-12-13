@@ -2407,6 +2407,174 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'ઇન્ટરનેટ વગર પ્રદેશો વાંચો'**
   String get offlineRowSubtitle;
+
+  /// No description provided for @passportTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારો ગુજરાત પાસપોર્ટ'**
+  String get passportTitle;
+
+  /// No description provided for @passportBrand.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફર · પાસપોર્ટ'**
+  String get passportBrand;
+
+  /// No description provided for @passportHolder.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રવાસી'**
+  String get passportHolder;
+
+  /// No description provided for @passportStamps.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count} સિક્કા'**
+  String passportStamps(int count);
+
+  /// No description provided for @passportEntrySubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે શોધેલી પરંપરાઓ અને સ્થળોના સિક્કા'**
+  String get passportEntrySubtitle;
+
+  /// No description provided for @passportRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ વિઝા'**
+  String get passportRegions;
+
+  /// No description provided for @passportEntry.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રવેશ'**
+  String get passportEntry;
+
+  /// No description provided for @passportTraditions.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરંપરાઓ'**
+  String get passportTraditions;
+
+  /// No description provided for @passportOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'અન્ય પરંપરાઓ'**
+  String get passportOther;
+
+  /// No description provided for @passportDiscover.
+  ///
+  /// In gu, this message translates to:
+  /// **'{category} શોધો'**
+  String passportDiscover(String category);
+
+  /// No description provided for @passportVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેં મુલાકાત લીધેલાં સ્થળો'**
+  String get passportVisits;
+
+  /// No description provided for @passportVisitsEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુસાફરી દરમિયાન સ્થળ પર “મેં મુલાકાત લીધી” દબાવો અને ટપાલ-સિક્કો મેળવો.'**
+  String get passportVisitsEmpty;
+
+  /// No description provided for @passportArtisans.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધેલા કારીગરો'**
+  String get passportArtisans;
+
+  /// No description provided for @passportMilestones.
+  ///
+  /// In gu, this message translates to:
+  /// **'સિદ્ધિઓ'**
+  String get passportMilestones;
+
+  /// No description provided for @passportEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારો પાસપોર્ટ ખાલી છે. પહેલો સિક્કો મેળવવા કોઈ કલા, ગીત, નૃત્ય કે પ્રદેશ ખોલો.'**
+  String get passportEmpty;
+
+  /// No description provided for @passportNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'સિક્કા તમે એપમાં ખોલેલાં પાનાં અને મુલાકાત લીધેલાં સ્થળો પરથી બને છે, એટલે સફર સાફ કરવાથી તે પણ સાફ થાય છે.'**
+  String get passportNote;
+
+  /// No description provided for @passportShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારો ગુજરાત સફર પાસપોર્ટ: {stamps} સિક્કા · 6માંથી {regions} પ્રદેશ · {traditions} પરંપરાઓ · {visits} સ્થળોની મુલાકાત.'**
+  String passportShare(int stamps, int regions, int traditions, int visits);
+
+  /// No description provided for @msFirstStamp.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેલો સિક્કો'**
+  String get msFirstStamp;
+
+  /// No description provided for @msThreeRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'3 પ્રદેશ શોધ્યા'**
+  String get msThreeRegions;
+
+  /// No description provided for @msAllRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખું ગુજરાત: 6 પ્રદેશ'**
+  String get msAllRegions;
+
+  /// No description provided for @msFiveTraditions.
+  ///
+  /// In gu, this message translates to:
+  /// **'5 પરંપરાઓ'**
+  String get msFiveTraditions;
+
+  /// No description provided for @msTenTraditions.
+  ///
+  /// In gu, this message translates to:
+  /// **'10 પરંપરાઓ'**
+  String get msTenTraditions;
+
+  /// No description provided for @msEveryCategory.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક શ્રેણીની એક પરંપરા'**
+  String get msEveryCategory;
+
+  /// No description provided for @msFirstVisit.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેલી સાચી મુલાકાત'**
+  String get msFirstVisit;
+
+  /// No description provided for @msFiveVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'5 સ્થળોની મુલાકાત'**
+  String get msFiveVisits;
+
+  /// No description provided for @passportProgress.
+  ///
+  /// In gu, this message translates to:
+  /// **'{goal}માંથી {done}'**
+  String passportProgress(int done, int goal);
+
+  /// No description provided for @passportEarned.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેળવ્યું'**
+  String get passportEarned;
+
+  /// No description provided for @passportStillToFind.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી શોધવાનું'**
+  String get passportStillToFind;
 }
 
 class _AppLocalizationsDelegate

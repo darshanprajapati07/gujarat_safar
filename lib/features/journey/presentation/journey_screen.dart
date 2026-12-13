@@ -23,10 +23,10 @@ import 'journey_actions.dart';
 import 'visited_button.dart';
 import '../../../models/trip.dart';
 import '../../trips/application/trips_controller.dart';
+import '../../passport/application/passport_provider.dart';
 
 class JourneyScreen extends ConsumerWidget {
   const JourneyScreen({super.key});
-
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -57,8 +57,9 @@ class JourneyScreen extends ConsumerWidget {
           const SizedBox(height: AppSpacing.xxs),
           Text(
             l10n.journeySubtitle,
-            style:
-            AppTextStyles.bodyLarge.copyWith(color: AppColors.mutedBrown),
+            style: AppTextStyles.bodyLarge.copyWith(
+              color: AppColors.mutedBrown,
+            ),
           ),
           const SizedBox(height: AppSpacing.sm),
           Text(
@@ -72,6 +73,8 @@ class JourneyScreen extends ConsumerWidget {
           ),
           const SizedBox(height: AppSpacing.lg),
           const _TripsEntry(),
+          const SizedBox(height: AppSpacing.sm),
+          const _PassportEntry(),
           if (entries.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.xl),
             GSSectionHeader(title: l10n.journeyContinueTitle),
@@ -108,10 +111,7 @@ class JourneyScreen extends ConsumerWidget {
           const SizedBox(height: AppSpacing.xxl),
           _EntrySection(
             title: l10n.journeyStoriesVideos,
-            entries: only(<JourneyKind>{
-              JourneyKind.story,
-              JourneyKind.video,
-            }),
+            entries: only(<JourneyKind>{JourneyKind.story, JourneyKind.video}),
           ),
           const SizedBox(height: AppSpacing.xxl),
           Text(
@@ -202,14 +202,16 @@ class _EntryTile extends StatelessWidget {
                     children: <Widget>[
                       Text(
                         _titleOf(context, entry),
-                        style: AppTextStyles.body
-                            .copyWith(fontWeight: FontWeight.w600),
+                        style: AppTextStyles.body.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       const SizedBox(height: AppSpacing.xxs),
                       Text(
                         _kindLabel(l10n, entry),
-                        style: AppTextStyles.caption
-                            .copyWith(color: AppColors.mutedBrown),
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
                       ),
                     ],
                   ),
@@ -341,8 +343,9 @@ class _VisitedStop extends StatelessWidget {
                   children: <Widget>[
                     Text(
                       place.title.resolve(locale),
-                      style: AppTextStyles.body
-                          .copyWith(fontWeight: FontWeight.w600),
+                      style: AppTextStyles.body.copyWith(
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                     const SizedBox(height: AppSpacing.xxs),
                     Text(
@@ -350,8 +353,9 @@ class _VisitedStop extends StatelessWidget {
                         if (location != null && location.isNotEmpty) location,
                         formatVisitDate(context, place.visitedOn),
                       ].join(' · '),
-                      style: AppTextStyles.caption
-                          .copyWith(color: AppColors.mutedBrown),
+                      style: AppTextStyles.caption.copyWith(
+                        color: AppColors.mutedBrown,
+                      ),
                     ),
                   ],
                 ),
@@ -423,8 +427,73 @@ class _TripsEntry extends ConsumerWidget {
                         sub,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTextStyles.caption
-                            .copyWith(color: AppColors.mutedBrown),
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const Icon(
+                  Icons.chevron_right_rounded,
+                  color: AppColors.mutedBrown,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The way into the craft passport, with the number of stamps.
+class _PassportEntry extends ConsumerWidget {
+  const _PassportEntry();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final int stamps = ref.watch(passportProvider).stampCount;
+    final String sub = stamps == 0
+        ? l10n.passportEntrySubtitle
+        : l10n.passportStamps(stamps);
+    return DecoratedBox(
+      decoration: AppDecorations.card(),
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          borderRadius: AppRadius.cardBorder,
+          onTap: () => context.push(AppRoutes.passport),
+          child: Padding(
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Row(
+              children: <Widget>[
+                Container(
+                  width: 48,
+                  height: 48,
+                  decoration: BoxDecoration(
+                    color: AppColors.lightGold,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: const Icon(
+                    Icons.auto_awesome_outlined,
+                    color: AppColors.maroon,
+                  ),
+                ),
+                const SizedBox(width: AppSpacing.md),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(l10n.passportTitle, style: AppTextStyles.title),
+                      Text(
+                        sub,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
                       ),
                     ],
                   ),

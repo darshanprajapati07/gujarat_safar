@@ -40,12 +40,11 @@ String journeyKindLabel(
   AppLocalizations l10n,
   JourneyKind kind, {
   bool isPlace = false,
-}) =>
-    switch (kind) {
-      JourneyKind.culture when isPlace => l10n.journeyKindPlace,
-      JourneyKind.region => l10n.regionOverline,
-      JourneyKind.culture => l10n.journeyKindCulture,
-      JourneyKind.artisan => l10n.artisanOverline,
-      JourneyKind.story => l10n.storyOverline,
-      JourneyKind.video => l10n.videoOverline,
-    };
+}) => switch (kind) {
+  JourneyKind.culture when isPlace => l10n.journeyKindPlace,
+  JourneyKind.region => l10n.regionOverline,
+  JourneyKind.culture => l10n.journeyKindCulture,
+  JourneyKind.artisan => l10n.artisanOverline,
+  JourneyKind.story => l10n.storyOverline,
+  JourneyKind.video => l10n.videoOverline,
+};

@@ -9,8 +9,7 @@ import '../../../models/region.dart';
 
 /// The journey log, most recent first. Stored on the device only; nothing
 /// leaves the phone before Phase 14.
-final journeyProvider =
-NotifierProvider<JourneyController, List<JourneyEntry>>(
+final journeyProvider = NotifierProvider<JourneyController, List<JourneyEntry>>(
   JourneyController.new,
 );
 
@@ -41,7 +40,9 @@ class JourneyController extends Notifier<List<JourneyEntry>> {
 
   @override
   List<JourneyEntry> build() {
-    final String? raw = ref.watch(sharedPreferencesProvider).getString(storageKey);
+    final String? raw = ref
+        .watch(sharedPreferencesProvider)
+        .getString(storageKey);
     if (raw == null) return const <JourneyEntry>[];
     try {
       final Object? decoded = jsonDecode(raw);
@@ -58,17 +59,26 @@ class JourneyController extends Notifier<List<JourneyEntry>> {
   /// Records that [id] was opened. One entry per item: reopening moves it to
   /// the top and refreshes its time.
   Future<void> record(
-      JourneyKind kind,
-      String id, {
-        LocalizedText? title,
-        bool isPlace = false,
-      }) async {
+    JourneyKind kind,
+    String id, {
+    LocalizedText? title,
+    bool isPlace = false,
+    String? category,
+  }) async {
+    JourneyEntry? before;
+    for (final JourneyEntry e in state) {
+      if (e.kind == kind && e.id == id) before = e;
+    }
+    final DateTime now = DateTime.now();
     final JourneyEntry entry = JourneyEntry(
       kind: kind,
       id: id,
       title: title,
       isPlace: isPlace,
-      visitedAt: DateTime.now(),
+      category: category ?? before?.category,
+      visitedAt: now,
+      // A passport stamp keeps the day it was first earned.
+      firstAt: before?.firstAt ?? now,
     );
     final List<JourneyEntry> next = <JourneyEntry>[
       entry,
@@ -85,9 +95,13 @@ class JourneyController extends Notifier<List<JourneyEntry>> {
   }
 
   Future<void> _save(List<JourneyEntry> entries) {
-    return ref.read(sharedPreferencesProvider).setString(
-      storageKey,
-      jsonEncode(<Object?>[for (final JourneyEntry e in entries) e.toJson()]),
-    );
+    return ref
+        .read(sharedPreferencesProvider)
+        .setString(
+          storageKey,
+          jsonEncode(<Object?>[
+            for (final JourneyEntry e in entries) e.toJson(),
+          ]),
+        );
   }
 }

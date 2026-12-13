@@ -28,6 +28,7 @@ class CultureDetailScreen extends ConsumerWidget {
         id: c.id,
         title: c.title,
         isPlace: c.category == CultureCategory.places,
+        category: c.category?.name,
         child: SavedBackfill(
           kind: SavedKind.culture,
           id: c.id,

@@ -1341,4 +1341,99 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get offlineRowSubtitle => 'ઇન્ટરનેટ વગર પ્રદેશો વાંચો';
+
+  @override
+  String get passportTitle => 'મારો ગુજરાત પાસપોર્ટ';
+
+  @override
+  String get passportBrand => 'ગુજરાત સફર · પાસપોર્ટ';
+
+  @override
+  String get passportHolder => 'પ્રવાસી';
+
+  @override
+  String passportStamps(int count) {
+    return '$count સિક્કા';
+  }
+
+  @override
+  String get passportEntrySubtitle => 'તમે શોધેલી પરંપરાઓ અને સ્થળોના સિક્કા';
+
+  @override
+  String get passportRegions => 'પ્રદેશ વિઝા';
+
+  @override
+  String get passportEntry => 'પ્રવેશ';
+
+  @override
+  String get passportTraditions => 'પરંપરાઓ';
+
+  @override
+  String get passportOther => 'અન્ય પરંપરાઓ';
+
+  @override
+  String passportDiscover(String category) {
+    return '$category શોધો';
+  }
+
+  @override
+  String get passportVisits => 'મેં મુલાકાત લીધેલાં સ્થળો';
+
+  @override
+  String get passportVisitsEmpty =>
+      'મુસાફરી દરમિયાન સ્થળ પર “મેં મુલાકાત લીધી” દબાવો અને ટપાલ-સિક્કો મેળવો.';
+
+  @override
+  String get passportArtisans => 'શોધેલા કારીગરો';
+
+  @override
+  String get passportMilestones => 'સિદ્ધિઓ';
+
+  @override
+  String get passportEmpty =>
+      'તમારો પાસપોર્ટ ખાલી છે. પહેલો સિક્કો મેળવવા કોઈ કલા, ગીત, નૃત્ય કે પ્રદેશ ખોલો.';
+
+  @override
+  String get passportNote =>
+      'સિક્કા તમે એપમાં ખોલેલાં પાનાં અને મુલાકાત લીધેલાં સ્થળો પરથી બને છે, એટલે સફર સાફ કરવાથી તે પણ સાફ થાય છે.';
+
+  @override
+  String passportShare(int stamps, int regions, int traditions, int visits) {
+    return 'મારો ગુજરાત સફર પાસપોર્ટ: $stamps સિક્કા · 6માંથી $regions પ્રદેશ · $traditions પરંપરાઓ · $visits સ્થળોની મુલાકાત.';
+  }
+
+  @override
+  String get msFirstStamp => 'પહેલો સિક્કો';
+
+  @override
+  String get msThreeRegions => '3 પ્રદેશ શોધ્યા';
+
+  @override
+  String get msAllRegions => 'આખું ગુજરાત: 6 પ્રદેશ';
+
+  @override
+  String get msFiveTraditions => '5 પરંપરાઓ';
+
+  @override
+  String get msTenTraditions => '10 પરંપરાઓ';
+
+  @override
+  String get msEveryCategory => 'દરેક શ્રેણીની એક પરંપરા';
+
+  @override
+  String get msFirstVisit => 'પહેલી સાચી મુલાકાત';
+
+  @override
+  String get msFiveVisits => '5 સ્થળોની મુલાકાત';
+
+  @override
+  String passportProgress(int done, int goal) {
+    return '$goalમાંથી $done';
+  }
+
+  @override
+  String get passportEarned => 'મેળવ્યું';
+
+  @override
+  String get passportStillToFind => 'હજી શોધવાનું';
 }

@@ -1361,4 +1361,106 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get offlineRowSubtitle => 'Read regions without internet';
+
+  @override
+  String get passportTitle => 'My Gujarat passport';
+
+  @override
+  String get passportBrand => 'GUJARAT SAFAR · PASSPORT';
+
+  @override
+  String get passportHolder => 'Traveller';
+
+  @override
+  String passportStamps(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count stamps',
+      one: '1 stamp',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get passportEntrySubtitle =>
+      'Stamps for the traditions and places you discover';
+
+  @override
+  String get passportRegions => 'Region visas';
+
+  @override
+  String get passportEntry => 'ENTRY';
+
+  @override
+  String get passportTraditions => 'Traditions';
+
+  @override
+  String get passportOther => 'Other traditions';
+
+  @override
+  String passportDiscover(String category) {
+    return 'Discover $category';
+  }
+
+  @override
+  String get passportVisits => 'Places I\'ve been';
+
+  @override
+  String get passportVisitsEmpty =>
+      'Mark a place with “I\'ve been here” on your travels to get a postmark.';
+
+  @override
+  String get passportArtisans => 'Artisans discovered';
+
+  @override
+  String get passportMilestones => 'Milestones';
+
+  @override
+  String get passportEmpty =>
+      'Your passport is empty. Open a craft, song, dance or region to get your first stamp.';
+
+  @override
+  String get passportNote =>
+      'Stamps come from what you open in the app and the places you mark as visited, so clearing your journey clears them too.';
+
+  @override
+  String passportShare(int stamps, int regions, int traditions, int visits) {
+    return 'My Gujarat Safar passport: $stamps stamps · $regions of 6 regions · $traditions traditions · $visits places visited.';
+  }
+
+  @override
+  String get msFirstStamp => 'First stamp';
+
+  @override
+  String get msThreeRegions => '3 regions explored';
+
+  @override
+  String get msAllRegions => 'All of Gujarat: 6 regions';
+
+  @override
+  String get msFiveTraditions => '5 traditions';
+
+  @override
+  String get msTenTraditions => '10 traditions';
+
+  @override
+  String get msEveryCategory => 'A tradition from every category';
+
+  @override
+  String get msFirstVisit => 'First real visit';
+
+  @override
+  String get msFiveVisits => '5 places visited';
+
+  @override
+  String passportProgress(int done, int goal) {
+    return '$done of $goal';
+  }
+
+  @override
+  String get passportEarned => 'Earned';
+
+  @override
+  String get passportStillToFind => 'Still to discover';
 }

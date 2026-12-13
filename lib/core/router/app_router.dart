@@ -41,6 +41,7 @@ import '../theme/app_motion.dart';
 import '../widgets/gs_textile_background.dart';
 import 'app_routes.dart';
 import '../../features/offline/presentation/offline_packs_screen.dart';
+import '../../features/passport/presentation/passport_screen.dart';
 
 final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
   final GoRouter router = GoRouter(
@@ -161,6 +162,11 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
         path: AppRoutes.artisans,
         pageBuilder: (BuildContext context, GoRouterState state) =>
             _slidePage(state, const ArtisansScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.passport,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const PassportScreen()),
       ),
       GoRoute(
         path: AppRoutes.trips,

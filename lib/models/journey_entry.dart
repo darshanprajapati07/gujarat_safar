@@ -15,7 +15,9 @@ class JourneyEntry {
     required this.visitedAt,
     this.title,
     this.isPlace = false,
-  });
+    this.category,
+    DateTime? firstAt,
+  }) : firstAt = firstAt ?? visitedAt;
 
   final JourneyKind kind;
   final String id;
@@ -24,6 +26,13 @@ class JourneyEntry {
 
   /// A culture entry that is a place (category `places`), labelled as such.
   final bool isPlace;
+
+  /// Culture entries: the Explore category's name (e.g. "crafts"), for the
+  /// passport. Missing on entries recorded before it was kept.
+  final String? category;
+
+  /// When it was first opened (reopening only moves [visitedAt]).
+  final DateTime firstAt;
 
   Map<String, Object?> toJson() {
     final LocalizedText? t = title;
@@ -34,6 +43,8 @@ class JourneyEntry {
       if (t != null) 'gu': t.gu,
       if (t?.en != null) 'en': t!.en,
       if (isPlace) 'place': true,
+      if (category != null) 'cat': category,
+      if (firstAt != visitedAt) 'first': firstAt.millisecondsSinceEpoch,
     };
   }
 
@@ -58,6 +69,10 @@ class JourneyEntry {
           ? LocalizedText(gu: gu, en: en is String ? en : null)
           : null,
       isPlace: json['place'] == true,
+      category: json['cat'] is String ? json['cat'] as String : null,
+      firstAt: json['first'] is int
+          ? DateTime.fromMillisecondsSinceEpoch(json['first'] as int)
+          : null,
     );
   }
 }

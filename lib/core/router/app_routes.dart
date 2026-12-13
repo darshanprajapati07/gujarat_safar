@@ -45,6 +45,7 @@ abstract final class AppRoutes {
   static const String artisans = '/artisans';
 
   // Trip planner.
+  static const String passport = '/passport';
   static const String trips = '/trips';
   static const String tripRoute = '/trips/:id';
   static String tripItem(String id) => '/trips/${Uri.encodeComponent(id)}';

@@ -14,14 +14,13 @@ import '../../../models/visited_place.dart';
 /// Stored on the device only.
 final visitedPlacesProvider =
     NotifierProvider<VisitedPlacesController, List<VisitedPlace>>(
-  VisitedPlacesController.new,
-);
+      VisitedPlacesController.new,
+    );
 
 /// Whether the place [id] is marked as visited.
 final isPlaceVisitedProvider = Provider.family<bool, String>(
-  (ref, String id) => ref
-      .watch(visitedPlacesProvider)
-      .any((VisitedPlace p) => p.id == id),
+  (ref, String id) =>
+      ref.watch(visitedPlacesProvider).any((VisitedPlace p) => p.id == id),
 );
 
 /// Visited places per region, matched against each region's place list.
@@ -35,8 +34,9 @@ final visitedByRegionProvider = Provider.autoDispose<Map<Region, int>>((ref) {
   for (final Region region in Region.values) {
     final RegionInfo? info = ref.watch(regionInfoProvider(region)).value;
     if (info == null) continue;
-    final int n =
-        info.places.where((FeaturedItem p) => ids.contains(p.id)).length;
+    final int n = info.places
+        .where((FeaturedItem p) => ids.contains(p.id))
+        .length;
     if (n > 0) out[region] = n;
   }
   return out;
@@ -47,8 +47,9 @@ class VisitedPlacesController extends Notifier<List<VisitedPlace>> {
 
   @override
   List<VisitedPlace> build() {
-    final String? raw =
-        ref.watch(sharedPreferencesProvider).getString(storageKey);
+    final String? raw = ref
+        .watch(sharedPreferencesProvider)
+        .getString(storageKey);
     if (raw == null) return const <VisitedPlace>[];
     try {
       final Object? decoded = jsonDecode(raw);
@@ -90,11 +91,13 @@ class VisitedPlacesController extends Notifier<List<VisitedPlace>> {
   }
 
   Future<void> _save(List<VisitedPlace> places) {
-    return ref.read(sharedPreferencesProvider).setString(
+    return ref
+        .read(sharedPreferencesProvider)
+        .setString(
           storageKey,
-          jsonEncode(
-            <Object?>[for (final VisitedPlace p in places) p.toJson()],
-          ),
+          jsonEncode(<Object?>[
+            for (final VisitedPlace p in places) p.toJson(),
+          ]),
         );
   }
 }
