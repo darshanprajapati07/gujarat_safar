@@ -214,9 +214,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                         TextButton(
                           onPressed: isLoading
                               ? null
-                              : () => context.pushReplacement(
-                                  AppRoutes.register,
-                                ),
+                              : () =>
+                                    context.pushReplacement(AppRoutes.register),
                           child: Text(
                             l10n.authRegisterLink,
                             style: AppTextStyles.body.copyWith(

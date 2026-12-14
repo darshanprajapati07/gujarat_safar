@@ -35,7 +35,9 @@ class AboutScreen extends ConsumerWidget {
             const SizedBox(height: AppSpacing.xxs),
             Text(
               l10n.aboutVersion(version),
-              style: AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
+              style: AppTextStyles.caption.copyWith(
+                color: AppColors.mutedBrown,
+              ),
             ),
           ],
           const SizedBox(height: AppSpacing.lg),

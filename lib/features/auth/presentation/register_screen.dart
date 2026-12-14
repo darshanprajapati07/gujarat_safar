@@ -427,7 +427,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
           child: TextButton.icon(
             onPressed: () => Navigator.of(context).push(
               MaterialPageRoute<void>(
-                builder: (_) => const PrivacyScreen(),
+                builder: (_) =>
+                    const GSTextileBackground(child: PrivacyScreen()),
                 fullscreenDialog: true,
               ),
             ),
@@ -561,7 +562,11 @@ class SignupStepper extends StatelessWidget {
 enum _DotState { done, current, todo }
 
 class _StepDot extends StatelessWidget {
-  const _StepDot({required this.index, required this.title, required this.state});
+  const _StepDot({
+    required this.index,
+    required this.title,
+    required this.state,
+  });
 
   final int index;
   final String title;

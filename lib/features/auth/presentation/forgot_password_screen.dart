@@ -56,8 +56,7 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
       final errorState = ref.read(authControllerProvider);
       if (errorState.hasError) {
         setState(() {
-          _errorMessage =
-              AuthController.parseAuthError(errorState.error, l10n);
+          _errorMessage = AuthController.parseAuthError(errorState.error, l10n);
         });
       }
     }
@@ -103,8 +102,9 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
                     const SizedBox(height: AppSpacing.xxs),
                     Text(
                       l10n.authForgotPasswordSubtitle,
-                      style: AppTextStyles.body
-                          .copyWith(color: AppColors.mutedBrown),
+                      style: AppTextStyles.body.copyWith(
+                        color: AppColors.mutedBrown,
+                      ),
                       textAlign: TextAlign.center,
                     ),
                     const SizedBox(height: AppSpacing.lg),
@@ -120,9 +120,7 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
                               decoration: BoxDecoration(
                                 color: AppColors.gold.withValues(alpha: 0.15),
                                 borderRadius: AppRadius.cardBorder,
-                                border: Border.all(
-                                  color: AppColors.gold,
-                                ),
+                                border: Border.all(color: AppColors.gold),
                               ),
                               child: Row(
                                 children: <Widget>[
@@ -188,7 +186,8 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
                               if (value == null || value.trim().isEmpty) {
                                 return l10n.authValEmailRequired;
                               }
-                              if (!value.contains('@') || !value.contains('.')) {
+                              if (!value.contains('@') ||
+                                  !value.contains('.')) {
                                 return l10n.authValEmailInvalid;
                               }
                               return null;

@@ -4,7 +4,14 @@ import '../../../models/culture_category.dart';
 enum HomeArea { gujarat, india, abroad }
 
 /// Optional, in bands: the app never asks for a date of birth.
-enum AgeGroup { age13to17, age18to24, age25to34, age35to49, age50to64, age65plus }
+enum AgeGroup {
+  age13to17,
+  age18to24,
+  age25to34,
+  age35to49,
+  age50to64,
+  age65plus,
+}
 
 /// A Gujarat district, with its Gujarati and English names.
 class GujaratDistrict {
@@ -144,10 +151,12 @@ class UserProfile {
     final String? phoneValue = clean(phone) == null
         ? null
         : ProfileLimits.normalizePhone(phone!);
-    final String? districtValue =
-        homeArea == HomeArea.gujarat ? clean(district) : null;
-    final String? placeValue =
-        homeArea == HomeArea.gujarat ? null : clean(place);
+    final String? districtValue = homeArea == HomeArea.gujarat
+        ? clean(district)
+        : null;
+    final String? placeValue = homeArea == HomeArea.gujarat
+        ? null
+        : clean(place);
     return <String, Object>{
       'schema': schema,
       'fullName': fullName.trim(),
@@ -158,7 +167,9 @@ class UserProfile {
       'city': ?clean(city),
       'ageGroup': ?ageGroup?.name,
       'interests': <String>[
-        for (final CultureCategory c in interests.take(ProfileLimits.interestsMax))
+        for (final CultureCategory c in interests.take(
+          ProfileLimits.interestsMax,
+        ))
           c.name,
       ],
       'language': language == 'en' ? 'en' : 'gu',

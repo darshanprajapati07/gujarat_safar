@@ -33,10 +33,7 @@ class SettingsScreen extends ConsumerWidget {
         children: <Widget>[
           Semantics(
             header: true,
-            child: Text(
-              l10n.settingsLanguage,
-              style: AppTextStyles.heritageH3,
-            ),
+            child: Text(l10n.settingsLanguage, style: AppTextStyles.heritageH3),
           ),
           const SizedBox(height: AppSpacing.sm),
           SegmentedButton<String>(
@@ -51,9 +48,8 @@ class SettingsScreen extends ConsumerWidget {
               ),
             ],
             selected: <String>{code},
-            onSelectionChanged: (Set<String> selection) => ref
-                .read(localeProvider.notifier)
-                .set(Locale(selection.first)),
+            onSelectionChanged: (Set<String> selection) =>
+                ref.read(localeProvider.notifier).set(Locale(selection.first)),
           ),
           const SizedBox(height: AppSpacing.xxl),
           ProfileGroup(
@@ -84,7 +80,6 @@ class SettingsScreen extends ConsumerWidget {
           ],
         ],
       ),
-
     );
   }
 }

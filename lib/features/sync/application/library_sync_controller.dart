@@ -1,3 +1,5 @@
+import '../../profile/domain/user_profile.dart';
+import '../../profile/application/user_profile_providers.dart';
 import 'dart:async';
 
 import 'package:firebase_auth/firebase_auth.dart';
@@ -229,14 +231,36 @@ class LibrarySyncController extends Notifier<SyncStatus> {
   /// Deletes the backup and then the account. The library stays on this
   /// phone. Firebase asks for a recent sign-in before deleting an account;
   /// in that case the backup is restored and nothing is lost.
+  /// How recent a sign-in Firebase accepts for deleting an account.
+  static const Duration recentSignIn = Duration(minutes: 4);
+
   Future<AccountDeleteResult> deleteAccount() async {
     final User? user = ref.read(firebaseAuthProvider).currentUser;
     if (user == null) return AccountDeleteResult.failed;
     final String uid = user.uid;
     final LibraryRemote remote = ref.read(libraryRemoteProvider);
+    // Firebase only deletes an account signed into recently. Check first, so
+    // nothing is removed from the account when the delete would be refused.
+    final DateTime? lastSignIn = user.metadata.lastSignInTime;
+    if (lastSignIn != null &&
+        DateTime.now().difference(lastSignIn) > recentSignIn) {
+      return AccountDeleteResult.needsRecentLogin;
+    }
+    final UserProfile? profile = ref.read(userProfileProvider).value;
+    Future<void> restoreProfile() async {
+      if (profile == null) return;
+      try {
+        await ref.read(profileRepositoryProvider)?.create(uid, profile);
+      } catch (e) {
+        debugPrint('Profile not restored: $e');
+      }
+    }
+
     _stop();
     try {
       await remote.delete(uid);
+      // The sign-up profile holds personal details: it must go too.
+      await ref.read(profileRepositoryProvider)?.delete(uid);
       // Suggestions carry the user's id: remove them too. Best effort, so a
       // failure here never blocks deleting the account.
       try {
@@ -251,12 +275,14 @@ class LibrarySyncController extends Notifier<SyncStatus> {
     } on FirebaseAuthException catch (e) {
       debugPrint('Account delete: ${e.code}');
       await _link(uid); // put the backup back
+      await restoreProfile();
       return e.code == 'requires-recent-login'
           ? AccountDeleteResult.needsRecentLogin
           : AccountDeleteResult.failed;
     } catch (e) {
       debugPrint('Account delete failed: $e');
       await _link(uid);
+      await restoreProfile();
       return AccountDeleteResult.failed;
     }
   }

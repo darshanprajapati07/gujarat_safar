@@ -8,11 +8,14 @@ import '../../profile/data/profile_repository.dart';
 import '../../profile/domain/user_profile.dart';
 
 /// Provides the [FirebaseAuth] instance.
-final Provider<FirebaseAuth> firebaseAuthProvider =
-    Provider<FirebaseAuth>((Ref ref) => FirebaseAuth.instance);
+final Provider<FirebaseAuth> firebaseAuthProvider = Provider<FirebaseAuth>(
+  (Ref ref) => FirebaseAuth.instance,
+);
 
 /// Listens to auth state changes.
-final StreamProvider<User?> authStateProvider = StreamProvider<User?>((Ref ref) {
+final StreamProvider<User?> authStateProvider = StreamProvider<User?>((
+  Ref ref,
+) {
   return ref.watch(firebaseAuthProvider).authStateChanges();
 });
 
@@ -214,5 +217,6 @@ class AuthController extends Notifier<AsyncValue<void>> {
 
 /// Provider for [AuthController].
 final NotifierProvider<AuthController, AsyncValue<void>>
-    authControllerProvider =
-    NotifierProvider<AuthController, AsyncValue<void>>(AuthController.new);
+authControllerProvider = NotifierProvider<AuthController, AsyncValue<void>>(
+  AuthController.new,
+);

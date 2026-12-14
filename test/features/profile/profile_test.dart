@@ -100,7 +100,7 @@ void main() {
       'saved_culture_ids': <String>['a'],
     });
 
-    expect(find.text('નામ ઉમેરો'), findsOneWidget);
+    expect(find.text('ગુજરાત સફરમાં જોડાઓ'), findsOneWidget);
     expect(find.text('0 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
     expect(find.text('1 વસ્તુ સાચવી'), findsOneWidget);
     // Notifications and Contact are disabled and say so.

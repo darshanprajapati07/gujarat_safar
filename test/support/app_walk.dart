@@ -6,16 +6,14 @@ import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// A bottom-navigation label, found only inside the navigation bar.
-Finder tab(String label) => find.descendant(
-  of: find.byType(NavigationBar),
-  matching: find.text(label),
-);
+Finder tab(String label) =>
+    find.descendant(of: find.byType(NavigationBar), matching: find.text(label));
 
 /// Starts the real app (no Firebase) and waits past the splash.
 Future<ProviderContainer> pumpRealApp(
-    WidgetTester tester, {
-      Map<String, Object> stored = const <String, Object>{},
-    }) async {
+  WidgetTester tester, {
+  Map<String, Object> stored = const <String, Object>{},
+}) async {
   SharedPreferences.setMockInitialValues(stored);
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -27,7 +25,9 @@ Future<ProviderContainer> pumpRealApp(
   await tester.pump();
   await tester.pump(const Duration(seconds: 5));
   await tester.pumpAndSettle();
-  return ProviderScope.containerOf(tester.element(find.byType(GujaratSafarApp)));
+  return ProviderScope.containerOf(
+    tester.element(find.byType(GujaratSafarApp)),
+  );
 }
 
 /// A first-time user's tour of the whole app. Used by a normal widget test
@@ -71,7 +71,16 @@ Future<void> walkTheApp(WidgetTester tester) async {
 
   // Settings: switch language.
   // Further down the Profile list since "Offline regions" was added.
-  await tester.ensureVisible(find.text('સેટિંગ્સ'));
+  await tester.scrollUntilVisible(
+    find.text('સેટિંગ્સ'),
+    300,
+    scrollable: find
+        .ancestor(
+          of: find.text('મારી પ્રોફાઇલ'),
+          matching: find.byType(Scrollable),
+        )
+        .first,
+  );
   await tester.pumpAndSettle();
   await tester.tap(find.text('સેટિંગ્સ'));
   await tester.pumpAndSettle();

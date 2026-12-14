@@ -3,8 +3,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/storage/shared_preferences_provider.dart';
 
 /// The optional display name, kept on the device only. `null` means no name.
-final profileNameProvider =
-NotifierProvider<ProfileNameController, String?>(ProfileNameController.new);
+final profileNameProvider = NotifierProvider<ProfileNameController, String?>(
+  ProfileNameController.new,
+);
 
 class ProfileNameController extends Notifier<String?> {
   static const String storageKey = 'profile_name';
@@ -12,8 +13,10 @@ class ProfileNameController extends Notifier<String?> {
 
   @override
   String? build() {
-    final String? raw =
-    ref.watch(sharedPreferencesProvider).getString(storageKey)?.trim();
+    final String? raw = ref
+        .watch(sharedPreferencesProvider)
+        .getString(storageKey)
+        ?.trim();
     return (raw == null || raw.isEmpty) ? null : raw;
   }
 

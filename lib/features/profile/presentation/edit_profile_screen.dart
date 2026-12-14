@@ -57,7 +57,8 @@ class EditProfileScreen extends ConsumerWidget {
                   key: ValueKey<bool>(p == null),
                   uid: user.uid,
                   existing: p,
-                  initialName: p?.fullName ??
+                  initialName:
+                      p?.fullName ??
                       user.displayName ??
                       ref.read(profileNameProvider) ??
                       '',
@@ -233,7 +234,10 @@ class _EditFormState extends ConsumerState<_EditForm> {
                             }),
                       controlAffinity: ListTileControlAffinity.leading,
                       activeColor: AppColors.maroon,
-                      title: Text(l10n.signupConsent, style: AppTextStyles.body),
+                      title: Text(
+                        l10n.signupConsent,
+                        style: AppTextStyles.body,
+                      ),
                       subtitle: _consentError
                           ? Text(
                               l10n.signupConsentRequired,
@@ -249,7 +253,8 @@ class _EditFormState extends ConsumerState<_EditForm> {
                     child: TextButton.icon(
                       onPressed: () => Navigator.of(context).push(
                         MaterialPageRoute<void>(
-                          builder: (_) => const PrivacyScreen(),
+                          builder: (_) =>
+                              const GSTextileBackground(child: PrivacyScreen()),
                           fullscreenDialog: true,
                         ),
                       ),

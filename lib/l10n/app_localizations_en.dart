@@ -830,7 +830,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get accountDeleteBody =>
-      'Your account and its backup will be deleted. What is saved on this phone stays here. This cannot be undone.';
+      'Your account, profile and backup will be deleted. What is saved on this phone stays here. This cannot be undone.';
 
   @override
   String get accountDeleteRelogin =>
@@ -1588,7 +1588,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyAccountBody =>
-      'Your saved items, journey, visited places and trips are backed up to your account in Google Firebase, so they come back on a new phone. Only you can read them. Suggestions you send are stored there too, with your account ID, for the Gujarat Safar team to review. Deleting your account (Profile → Delete account) removes the backup and your suggestions.';
+      'The profile you fill in at sign-up (your name, where you\'re from, and if you give them your city, mobile number, age group, interests and “About me”) is stored in Google Firebase; only you can read or change it, not even the team. Your mobile number is never used to call or text you. Your saved items, journey, visited places and trips are also backed up to your account, so they come back on a new phone. Suggestions you send are stored with your account ID for the Gujarat Safar team to review. Deleting your account (Profile → Delete account) removes your profile, backup and suggestions.';
 
   @override
   String signupStepOf(int step, int total) {

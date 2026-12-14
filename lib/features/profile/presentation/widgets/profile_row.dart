@@ -61,8 +61,9 @@ class ProfileRow extends StatelessWidget {
                     if (sub != null)
                       Text(
                         sub,
-                        style: AppTextStyles.caption
-                            .copyWith(color: AppColors.mutedBrown),
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
                       ),
                   ],
                 ),
@@ -75,8 +76,9 @@ class ProfileRow extends StatelessWidget {
               else
                 Text(
                   AppLocalizations.of(context).profileComingSoon,
-                  style: AppTextStyles.caption
-                      .copyWith(color: AppColors.mutedBrown),
+                  style: AppTextStyles.caption.copyWith(
+                    color: AppColors.mutedBrown,
+                  ),
                 ),
             ],
           ),

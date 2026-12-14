@@ -21,7 +21,7 @@ import '../../../l10n/app_localizations.dart';
 import '../../../models/culture_category.dart';
 import '../../../models/region.dart';
 import '../../journey/application/journey_controller.dart';
-import '../../profile/application/profile_name_controller.dart';
+import '../../profile/application/user_profile_providers.dart';
 import '../application/home_providers.dart';
 import '../domain/home_content.dart';
 import 'widgets/category_tile.dart';
@@ -85,7 +85,7 @@ class _HomeHeader extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context);
-    final String? name = ref.watch(profileNameProvider);
+    final String? name = ref.watch(greetingNameProvider);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[

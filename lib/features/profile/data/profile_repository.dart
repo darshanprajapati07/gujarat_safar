@@ -34,17 +34,16 @@ class FirestoreProfileRepository implements ProfileRepository {
       _db.collection(collection).doc(uid);
 
   @override
-  Stream<UserProfile?> watch(String uid) => _doc(uid).snapshots().map((
-    DocumentSnapshot<Map<String, dynamic>> s,
-  ) {
-    final Map<String, dynamic>? data = s.data();
-    if (data == null) return null;
-    final Object? created = data['createdAt'];
-    return UserProfile.tryFrom(<String, dynamic>{
-      ...data,
-      'createdAt': created is Timestamp ? created.toDate() : null,
-    });
-  });
+  Stream<UserProfile?> watch(String uid) =>
+      _doc(uid).snapshots().map((DocumentSnapshot<Map<String, dynamic>> s) {
+        final Map<String, dynamic>? data = s.data();
+        if (data == null) return null;
+        final Object? created = data['createdAt'];
+        return UserProfile.tryFrom(<String, dynamic>{
+          ...data,
+          'createdAt': created is Timestamp ? created.toDate() : null,
+        });
+      });
 
   @override
   Future<void> create(String uid, UserProfile profile) => _wait(

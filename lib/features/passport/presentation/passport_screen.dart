@@ -19,6 +19,7 @@ import '../../auth/application/auth_controller.dart';
 import '../../explore/presentation/region_presentation.dart';
 import '../../journey/presentation/journey_map_layout.dart';
 import '../../profile/application/profile_name_controller.dart';
+import '../../profile/application/user_profile_providers.dart';
 import '../application/passport_provider.dart';
 import '../domain/passport.dart';
 import 'stamp_painters.dart';
@@ -233,9 +234,12 @@ class _Cover extends ConsumerWidget {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final User? user = ref.watch(currentUserProvider);
     final String? local = ref.watch(profileNameProvider);
-    final String name = user?.displayName?.isNotEmpty == true
-        ? user!.displayName!
-        : (local?.isNotEmpty == true ? local! : l10n.passportHolder);
+    final String? profileName = ref.watch(userProfileProvider).value?.fullName;
+    final String name =
+        profileName ??
+        (user?.displayName?.isNotEmpty == true
+            ? user!.displayName!
+            : (local?.isNotEmpty == true ? local! : l10n.passportHolder));
     return Container(
       padding: const EdgeInsets.all(6),
       decoration: const BoxDecoration(

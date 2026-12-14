@@ -1,3 +1,4 @@
+import 'package:flutter/widgets.dart' show Scrollable;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gujarat_safar/core/widgets/gs_textile_background.dart';
 import 'package:gujarat_safar/features/profile/presentation/settings_screen.dart';
@@ -7,8 +8,9 @@ import 'support/app_walk.dart';
 void main() {
   testWidgets('a first-time user can walk through the whole app', walkTheApp);
 
-  testWidgets('a page inside a tab is opaque while it slides in',
-      (tester) async {
+  testWidgets('a page inside a tab is opaque while it slides in', (
+    tester,
+  ) async {
     await pumpRealApp(tester);
     await tester.tap(find.text('છોડો'));
     await tester.pumpAndSettle();
@@ -16,7 +18,16 @@ void main() {
     await tester.pumpAndSettle();
 
     // Further down the Profile list since "Offline regions" was added.
-    await tester.ensureVisible(find.text('સેટિંગ્સ'));
+    await tester.scrollUntilVisible(
+      find.text('સેટિંગ્સ'),
+      300,
+      scrollable: find
+          .ancestor(
+            of: find.text('મારી પ્રોફાઇલ'),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
     await tester.pumpAndSettle();
     await tester.tap(find.text('સેટિંગ્સ'));
     await tester.pump();

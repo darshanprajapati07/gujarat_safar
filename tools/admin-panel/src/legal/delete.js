@@ -1,7 +1,8 @@
 // Account deletion page (public/legal/delete-account.html). Google Play
 // requires a web page where users can delete their account without the app.
 // It removes the same things as Profile → Delete account in the app:
-// the library backup (users/{uid}), the user's suggestions, then the account.
+// the library backup (users/{uid}), the profile (profiles/{uid}), the user's
+// suggestions, then the account.
 import { initializeApp } from 'firebase/app';
 import { getAuth, signInWithEmailAndPassword, signOut } from 'firebase/auth';
 import {
@@ -40,6 +41,7 @@ function friendly(code) {
 async function deleteEverything(user) {
   const uid = user.uid;
   await deleteDoc(doc(db, 'users', uid));
+  await deleteDoc(doc(db, 'profiles', uid));
   try {
     const snap = await getDocs(
       query(collection(db, 'suggestions'), where('uid', '==', uid)),
@@ -67,8 +69,8 @@ $('form').addEventListener('submit', async (ev) => {
     await deleteEverything(cred.user);
     $('form').classList.add('hidden');
     show('ok',
-      'તમારું એકાઉન્ટ, બેકઅપ અને સૂચનો કાઢી નાખ્યાં છે. ફોનમાંની માહિતી એપ કાઢી નાખવાથી જશે. / '
-      + 'Your account, backup and suggestions have been deleted. Data on your phone is removed when you uninstall the app.');
+      'તમારું એકાઉન્ટ, પ્રોફાઇલ, બેકઅપ અને સૂચનો કાઢી નાખ્યાં છે. ફોનમાંની માહિતી એપ કાઢી નાખવાથી જશે. / '
+      + 'Your account, profile, backup and suggestions have been deleted. Data on your phone is removed when you uninstall the app.');
   } catch (e) {
     show('err', friendly(e.code || 'unknown'));
     try { await signOut(auth); } catch (_) { /* ignore */ }
