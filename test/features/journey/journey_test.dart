@@ -273,10 +273,13 @@ void main() {
       ]),
     });
     expect(find.text('તમારી સફર શરૂ કરો'), findsNothing);
+    await tester.scrollUntilVisible(find.text('સફર ચાલુ રાખો'), 200);
+    await tester.pumpAndSettle();
+    expect(find.text('પાનું 0'), findsOneWidget); // "continue"
     // Kutch is explored, so the next suggestion is the next region.
-    await tester.scrollUntilVisible(find.text('હવે સૌરાષ્ટ્ર શોધો'), 200);
+    await tester.scrollUntilVisible(find.text('હવે ઉત્તર ગુજરાત શોધો'), 200);
     await tester.scrollUntilVisible(find.text('બધું બતાવો (7)'), 200);
-    expect(find.text('પાનું 0'), findsOneWidget); // only in "continue"
+    expect(find.text('પાનું 0'), findsNothing); // not repeated in the list
     expect(find.text('પાનું 1'), findsOneWidget);
     expect(find.text('પાનું 6'), findsNothing); // folded away
     expect(find.text('સંસ્કૃતિ · ગઈકાલે'), findsOneWidget);
