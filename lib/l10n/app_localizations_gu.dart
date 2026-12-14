@@ -578,7 +578,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get privacyIntro =>
-      'આ એપ તમારું નામ, સંગ્રહ અને સફર ફક્ત આ ફોનમાં રાખે છે. તે કોઈ સર્વર પર મોકલાતાં નથી.';
+      'એકાઉન્ટ વગર, એપ તમારું નામ, સંગ્રહ અને સફર ફક્ત આ ફોનમાં રાખે છે.';
 
   @override
   String get privacyNetwork =>
@@ -1436,4 +1436,129 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get passportStillToFind => 'હજી શોધવાનું';
+
+  @override
+  String get suggestTitle => 'સૂચન મોકલો';
+
+  @override
+  String get suggestCorrectionTitle => 'સુધારો સૂચવો';
+
+  @override
+  String get suggestFixLink => 'આ પાનામાં સુધારો સૂચવો';
+
+  @override
+  String suggestAbout(String title) {
+    return 'વિષય: $title';
+  }
+
+  @override
+  String get suggestKindQuestion => 'તમે શું સૂચવવા માંગો છો?';
+
+  @override
+  String get suggestKindPlace => 'કોઈ સ્થળ';
+
+  @override
+  String get suggestKindTradition => 'કોઈ કલા કે પરંપરા';
+
+  @override
+  String get suggestKindArtisan => 'કોઈ કારીગર';
+
+  @override
+  String get suggestKindOther => 'બીજું કંઈ';
+
+  @override
+  String get suggestTextLabel => 'તમારું સૂચન';
+
+  @override
+  String get suggestTextHintCorrection =>
+      'શું ખોટું કે અધૂરું છે, અને સાચું શું હોવું જોઈએ?';
+
+  @override
+  String get suggestTextHint =>
+      'નામ, ક્યાં છે, અને ગુજરાતની સંસ્કૃતિમાં તેનું મહત્વ.';
+
+  @override
+  String get suggestTextShort => 'ઓછામાં ઓછા 10 અક્ષર લખો.';
+
+  @override
+  String get suggestSourceLabel => 'સ્રોતની લિંક (વૈકલ્પિક)';
+
+  @override
+  String get suggestSourceHint => 'https://… તેની પુષ્ટિ કરતું પાનું';
+
+  @override
+  String get suggestSourceInvalid => 'https:// થી શરૂ થતી લિંક લખો';
+
+  @override
+  String get suggestPrivacy =>
+      'તમારું સૂચન ગુજરાત સફરની ટીમ પાસે જાય છે, જે એપમાં કંઈ બદલતાં પહેલાં તેને તપાસે છે. કૃપા કરીને બીજા લોકોના ફોન નંબર કે સરનામાં ન લખો.';
+
+  @override
+  String get suggestSend => 'મોકલો';
+
+  @override
+  String get suggestSending => 'મોકલાય છે…';
+
+  @override
+  String get suggestThanks => 'આભાર! અમારી ટીમ તમારું સૂચન તપાસશે.';
+
+  @override
+  String get suggestFailed =>
+      'મોકલી શકાયું નહીં. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.';
+
+  @override
+  String get suggestSignIn =>
+      'સૂચન મોકલવા સાઇન ઇન કરો, જેથી ટીમ તમને જણાવી શકે કે તેનું શું થયું.';
+
+  @override
+  String get suggestSignInButton => 'સાઇન ઇન';
+
+  @override
+  String get suggestEntryTitle => 'સ્થળ કે પરંપરા સૂચવો';
+
+  @override
+  String get suggestEntrySubtitle => 'જે ખૂટે છે તે ઉમેરવામાં મદદ કરો';
+
+  @override
+  String get mySuggestionsTitle => 'મારાં સૂચનો';
+
+  @override
+  String get mySuggestionsEmpty => 'તમે હજી કોઈ સૂચન મોકલ્યું નથી.';
+
+  @override
+  String get mySuggestionsLoadError => 'તમારાં સૂચનો લાવી શકાયાં નહીં.';
+
+  @override
+  String get suggestStatusNew => 'તપાસની રાહ';
+
+  @override
+  String get suggestStatusAccepted => 'સ્વીકાર્યું: તપાસ ચાલુ';
+
+  @override
+  String get suggestStatusDeclined => 'ઉમેર્યું નથી';
+
+  @override
+  String get suggestStatusDone => 'એપમાં ઉમેર્યું';
+
+  @override
+  String suggestTeamNote(String note) {
+    return 'ટીમ તરફથી: $note';
+  }
+
+  @override
+  String get suggestDelete => 'કાઢી નાખો';
+
+  @override
+  String get suggestDeleted => 'સૂચન કાઢી નાખ્યું';
+
+  @override
+  String get privacyItemOffline =>
+      'ઑફલાઇન માટે સાચવેલા પ્રદેશો, તેમના ફોટા સાથે';
+
+  @override
+  String get privacyAccountTitle => 'જો તમે સાઇન ઇન કરો';
+
+  @override
+  String get privacyAccountBody =>
+      'તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ Google Firebaseમાં તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તે ફક્ત તમે જ વાંચી શકો. તમે મોકલેલાં સૂચનો પણ તમારા એકાઉન્ટ ID સાથે ત્યાં રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) બેકઅપ અને સૂચનો દૂર થાય છે.';
 }

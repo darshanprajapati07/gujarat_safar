@@ -21,6 +21,7 @@ import '../application/events_providers.dart';
 import 'event_format.dart';
 import '../../trips/presentation/add_to_trip.dart';
 import '../../../models/trip.dart';
+import '../../suggestions/domain/suggestion.dart';
 
 class EventDetailScreen extends ConsumerWidget {
   const EventDetailScreen({super.key, required this.id});
@@ -64,8 +65,10 @@ class EventDetailView extends ConsumerWidget {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final Locale locale = Localizations.localeOf(context);
     final DateTime now = ref.watch(todayProvider);
-    final double heroHeight =
-        (MediaQuery.sizeOf(context).width * 0.62).clamp(200.0, 340.0);
+    final double heroHeight = (MediaQuery.sizeOf(context).width * 0.62).clamp(
+      200.0,
+      340.0,
+    );
     final String title = event.title.resolve(locale);
     final String? location = event.location?.resolve(locale);
     final String? about = event.about?.resolve(locale);
@@ -93,6 +96,11 @@ class EventDetailView extends ConsumerWidget {
     }
 
     return GSDetailScaffold(
+      suggestTarget: SuggestionTarget(
+        collection: 'events',
+        id: event.id,
+        title: event.title.resolve(Localizations.localeOf(context)),
+      ),
       hero: hero,
       heroHeight: heroHeight,
       onAddToTrip: () => showAddToTrip(
@@ -109,9 +117,7 @@ class EventDetailView extends ConsumerWidget {
       shareText: buildShareText(
         context,
         title: event.title,
-        subtitle: LocalizedText(
-          gu: <String>[dates, ?location].join(' · '),
-        ),
+        subtitle: LocalizedText(gu: <String>[dates, ?location].join(' · ')),
         excerpt: event.about,
       ),
       shareSubject: title,
@@ -128,8 +134,7 @@ class EventDetailView extends ConsumerWidget {
             if (type != null)
               Text(
                 eventTypeLabel(l10n, type).toUpperCase(),
-                style:
-                    AppTextStyles.overline.copyWith(color: AppColors.maroon),
+                style: AppTextStyles.overline.copyWith(color: AppColors.maroon),
               ),
             Semantics(
               header: true,
@@ -138,8 +143,9 @@ class EventDetailView extends ConsumerWidget {
             if (alternate != null)
               Text(
                 alternate,
-                style:
-                    AppTextStyles.title.copyWith(color: AppColors.mutedBrown),
+                style: AppTextStyles.title.copyWith(
+                  color: AppColors.mutedBrown,
+                ),
               ),
             const SizedBox(height: AppSpacing.md),
             _InfoRow(
@@ -198,8 +204,9 @@ class EventDetailView extends ConsumerWidget {
             const SizedBox(height: AppSpacing.sm),
             Text(
               l10n.eventsDatesNote,
-              style:
-                  AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
+              style: AppTextStyles.caption.copyWith(
+                color: AppColors.mutedBrown,
+              ),
             ),
             if (about != null && about.trim().isNotEmpty) ...<Widget>[
               const SizedBox(height: AppSpacing.xl),

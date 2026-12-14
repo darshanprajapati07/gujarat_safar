@@ -17,6 +17,7 @@ class PrivacyScreen extends StatelessWidget {
       l10n.privacyItemSaved,
       l10n.privacyItemJourney,
       l10n.privacyItemSettings,
+      l10n.privacyItemOffline,
       l10n.privacyItemCache,
     ];
 
@@ -45,17 +46,6 @@ class PrivacyScreen extends StatelessWidget {
               style: AppTextStyles.heritageH3,
             ),
           ),
-          const SizedBox(height: AppSpacing.xl),
-          Semantics(
-            header: true,
-            child: Text(
-              l10n.privacyOptionalTitle,
-              style: AppTextStyles.heritageH3,
-            ),
-          ),
-          const SizedBox(height: AppSpacing.xs),
-          Text(l10n.privacyOptionalBody, style: AppTextStyles.body),
-
           const SizedBox(height: AppSpacing.xs),
           for (final String item in stored)
             Padding(
@@ -73,6 +63,26 @@ class PrivacyScreen extends StatelessWidget {
                 ],
               ),
             ),
+          const SizedBox(height: AppSpacing.xl),
+          Semantics(
+            header: true,
+            child: Text(
+              l10n.privacyAccountTitle,
+              style: AppTextStyles.heritageH3,
+            ),
+          ),
+          const SizedBox(height: AppSpacing.xs),
+          Text(l10n.privacyAccountBody, style: AppTextStyles.body),
+          const SizedBox(height: AppSpacing.xl),
+          Semantics(
+            header: true,
+            child: Text(
+              l10n.privacyOptionalTitle,
+              style: AppTextStyles.heritageH3,
+            ),
+          ),
+          const SizedBox(height: AppSpacing.xs),
+          Text(l10n.privacyOptionalBody, style: AppTextStyles.body),
           const SizedBox(height: AppSpacing.xl),
           Semantics(
             header: true,

@@ -1,5 +1,7 @@
 import { onAuthStateChanged, signInWithEmailAndPassword, signOut } from 'firebase/auth';
-import { collection, getDocs, limit, orderBy, query } from 'firebase/firestore';
+import {
+  collection, doc, getDocs, limit, orderBy, query, serverTimestamp, updateDoc,
+} from 'firebase/firestore';
 import { auth, db } from './fb.js';
 import { clientStore } from './clientStore.js';
 import { h } from './dom.js';
@@ -21,6 +23,7 @@ const ctx = { store: clientStore, now: () => new Date().toISOString() };
 const state = {
   user: null, role: null, selfVerify: false, view: 'items',
   rows: [], selected: new Set(), edit: null, activity: [], msg: null,
+  suggestions: [], suggestFilter: 'new',
 };
 
 const by = () => state.user.email;
@@ -165,6 +168,14 @@ async function go(view) {
       state.msg = { type: 'err', lines: [friendly(e)] };
     }
   }
+  if (view === 'suggestions') {
+    try {
+      const snap = await getDocs(query(collection(db, 'suggestions'), orderBy('createdAt', 'desc'), limit(300)));
+      state.suggestions = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    } catch (e) {
+      state.msg = { type: 'err', lines: [friendly(e)] };
+    }
+  }
   if (view === 'items') return refresh();
   return render();
 }
@@ -190,7 +201,9 @@ function renderLogin() {
 }
 
 function renderShell(content) {
-  const tabs = [['items', 'Content'], ...(state.role === 'verifier' ? [['contacts', 'Contacts']] : []), ['activity', 'Activity']];
+  const waiting = state.suggestions.filter((x) => (x.status || 'new') === 'new').length;
+  const tabs = [['items', 'Content'], ['suggestions', `Suggestions${waiting ? ` (${waiting})` : ''}`],
+    ...(state.role === 'verifier' ? [['contacts', 'Contacts']] : []), ['activity', 'Activity']];
   const active = state.view === 'edit' ? 'items' : state.view;
   root.replaceChildren(
     h('header', {},
@@ -307,6 +320,65 @@ function renderContacts() {
       }, 'Remove contact')));
 }
 
+/* ---------- suggestions from app users ---------- */
+const SUGGEST_KIND = {
+  correction: 'Correction', place: 'New place', tradition: 'New craft / tradition',
+  artisan: 'New artisan', other: 'Other',
+};
+const SUGGEST_STATUS = {
+  new: 'New', accepted: 'Accepted (checking)', declined: 'Declined', done: 'Done (in the app)',
+};
+const COL_OF_TARGET = new Set(COLLECTIONS);
+
+async function reviewSuggestion(s, status, note) {
+  setMsg('info', ['Saving…']);
+  try {
+    await updateDoc(doc(db, 'suggestions', s.id), {
+      status, reviewNote: note.trim(), reviewedBy: by(), reviewedAt: serverTimestamp(),
+    });
+    await cmd.audit(ctx, 'suggestion-review', `suggestions/${s.id}`, by(), { note: `${status}${note.trim() ? `: ${note.trim()}` : ''}` });
+    Object.assign(s, { status, reviewNote: note.trim(), reviewedBy: by() });
+    state.msg = { type: 'ok', lines: ['Saved. The person who sent it sees the new status in the app.'] };
+  } catch (e) {
+    state.msg = { type: 'err', lines: [friendly(e)] };
+  }
+  render();
+}
+
+function renderSuggestions() {
+  const f = state.suggestFilter;
+  const list = state.suggestions.filter((x) => f === 'all' || (x.status || 'new') === f);
+  const filter = h('select', {
+    onchange: (e) => { state.suggestFilter = e.target.value; render(); },
+  }, ...[['new', 'New'], ['accepted', 'Accepted'], ['declined', 'Declined'], ['done', 'Done'], ['all', 'All']]
+    .map(([v, t]) => h('option', { value: v, selected: v === f }, t)));
+  const when = (t) => (t && t.toDate ? t.toDate().toISOString().replace('T', ' ').slice(0, 16) : '');
+
+  const card = (s) => {
+    const status = h('select', {}, ...Object.entries(SUGGEST_STATUS)
+      .map(([v, t]) => h('option', { value: v, selected: v === (s.status || 'new') }, t)));
+    const note = h('input', { type: 'text', placeholder: 'Note for the sender (optional, shown in the app)', value: s.reviewNote || '', maxlength: 1000 });
+    const t = s.target;
+    const canEdit = t && COL_OF_TARGET.has(t.col);
+    return h('div', { class: 'card' },
+      h('div', { class: 'hint' }, `${when(s.createdAt)} · ${SUGGEST_KIND[s.kind] || s.kind} · ${s.lang || ''} ${s.app ? `· app ${s.app}` : ''}`),
+      t && h('p', {}, 'About: ', h('strong', {}, t.title || t.id), ' ', h('span', { class: 'mono' }, `(${t.col}/${t.id})`), ' ',
+        canEdit && h('button', { class: 'btn small ghost', onclick: () => openEditor(t.col, t.id) }, 'Open draft')),
+      h('p', { style: 'white-space: pre-wrap' }, s.text || ''),
+      s.source && h('p', {}, 'Source: ', h('a', { href: s.source, target: '_blank', rel: 'noopener noreferrer' }, s.source)),
+      h('p', { class: 'hint' }, 'Check it against a reliable source before changing any content. Accepting does not publish anything.'),
+      h('div', { class: 'toolbar' }, status, note,
+        h('button', { class: 'btn', onclick: () => reviewSuggestion(s, status.value, note.value) }, 'Save')),
+      s.reviewedBy && h('p', { class: 'hint' }, `Last reviewed by ${s.reviewedBy}`));
+  };
+
+  return h('div', {},
+    h('div', { class: 'toolbar' }, h('label', {}, 'Show '), filter, h('span', { class: 'grow' }),
+      h('button', { class: 'btn ghost', onclick: () => go('suggestions') }, 'Refresh')),
+    h('p', { class: 'hint' }, 'Suggestions from app users. They are never published automatically: add or fix content through a draft, then verify it as usual.'),
+    list.length ? list.map(card) : h('p', { class: 'hint' }, 'Nothing here.'));
+}
+
 function renderActivity() {
   return h('div', { class: 'scroll' }, h('table', {},
     h('thead', {}, h('tr', {}, ...['When', 'Who', 'What', 'Target', 'Note'].map((t) => h('th', {}, t)))),
@@ -324,7 +396,10 @@ function render() {
     return renderShell(h('div', { class: 'card' }, h('h2', {}, 'No role yet'),
       h('p', {}, 'You are signed in, but this account has no role. Ask the project owner to give your email a role, then sign out and in again.')));
   }
-  const views = { items: renderItems, edit: renderEditor, contacts: renderContacts, activity: renderActivity };
+  const views = {
+    items: renderItems, edit: renderEditor, suggestions: renderSuggestions,
+    contacts: renderContacts, activity: renderActivity,
+  };
   return renderShell((views[state.view] || renderItems)());
 }
 

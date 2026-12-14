@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
 import '../../../core/widgets/gs_network_image.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_spacing.dart';
@@ -26,6 +27,8 @@ import '../../../core/widgets/gs_detail_scaffold.dart';
 import '../../../core/utils/share_content.dart';
 import '../../trips/presentation/add_to_trip.dart';
 import '../../../models/trip.dart';
+import '../../suggestions/domain/suggestion.dart';
+
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [ArtisanItem]. It does no loading or publishing
@@ -51,16 +54,22 @@ class ArtisanDetailView extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final bool saved = ref.watch(
-      savedArtisanIdsProvider
-          .select((Set<String> ids) => ids.contains(item.id)),
+      savedArtisanIdsProvider.select(
+        (Set<String> ids) => ids.contains(item.id),
+      ),
     );
     final double heroHeight =
-    (MediaQuery.sizeOf(context).width * ArtisanConstants.heroAspect).clamp(
-      ArtisanConstants.heroMinHeight,
-      ArtisanConstants.heroMaxHeight,
-    );
+        (MediaQuery.sizeOf(context).width * ArtisanConstants.heroAspect).clamp(
+          ArtisanConstants.heroMinHeight,
+          ArtisanConstants.heroMaxHeight,
+        );
 
     return GSDetailScaffold(
+      suggestTarget: SuggestionTarget(
+        collection: 'artisans',
+        id: item.id,
+        title: item.name.resolve(Localizations.localeOf(context)),
+      ),
       shareText: buildShareText(
         context,
         title: item.name,
@@ -84,11 +93,7 @@ class ArtisanDetailView extends ConsumerWidget {
       onToggleSave: () => ref
           .read(savedArtisanIdsProvider.notifier)
           .toggle(item.id, title: item.name),
-      body: _Body(
-        item: item,
-        banner: banner,
-        previewContact: previewContact,
-      ),
+      body: _Body(item: item, banner: banner, previewContact: previewContact),
     );
   }
 }
@@ -101,18 +106,19 @@ class _Hero extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final String? url = item.photoUrl;
-    final String? description =
-    item.photoDescription?.resolve(Localizations.localeOf(context));
+    final String? description = item.photoDescription?.resolve(
+      Localizations.localeOf(context),
+    );
 
     final Widget image = url == null
         ? const _HeroPlaceholder()
         : GSNetworkImage(
-      url: url,
-      decodeWidth: ArtisanConstants.heroDecodeWidth,
-      width: double.infinity,
-      alignment: Alignment.topCenter,
-      placeholder: const _HeroPlaceholder(),
-    );
+            url: url,
+            decodeWidth: ArtisanConstants.heroDecodeWidth,
+            width: double.infinity,
+            alignment: Alignment.topCenter,
+            placeholder: const _HeroPlaceholder(),
+          );
     if (description == null) return image;
     return Semantics(image: true, label: description, child: image);
   }
@@ -165,10 +171,10 @@ class _Body extends StatelessWidget {
     final String? craft = text(item.craft);
     final String? location = text(item.location);
     final bool isDraft = !ContentPolicy.isPublishable(item.status);
-    final int? years =
-    (item.yearsActive ?? 0) > 0 ? item.yearsActive : null;
-    final int? generations =
-    (item.generations ?? 0) > 0 ? item.generations : null;
+    final int? years = (item.yearsActive ?? 0) > 0 ? item.yearsActive : null;
+    final int? generations = (item.generations ?? 0) > 0
+        ? item.generations
+        : null;
 
     final List<(String, String?)> texts = <(String, String?)>[
       (l10n.cultureSectionAbout, text(item.about)),
@@ -184,7 +190,7 @@ class _Body extends StatelessWidget {
       consent: item.contactConsent,
     );
     final List<ContactAction> actions =
-    (item.contact != null && (consented || previewContact))
+        (item.contact != null && (consented || previewContact))
         ? ContactLinks.actionsFor(
             item.contact!,
             message: l10n.supportMessageArtisan(item.name.resolve(locale)),
@@ -196,10 +202,7 @@ class _Body extends StatelessWidget {
       for (final (String title, String? body) in texts)
         if (body != null) GSTextSection(title: title, body: body),
       if (item.gallery.isNotEmpty)
-        GSPhotoGallery(
-          title: l10n.artisanSectionGallery,
-          images: item.gallery,
-        ),
+        GSPhotoGallery(title: l10n.artisanSectionGallery, images: item.gallery),
       if ((item.videoUrl ?? '').trim().isNotEmpty)
         GSVideoSection(
           title: l10n.videoWatchArtisan,
@@ -207,10 +210,7 @@ class _Body extends StatelessWidget {
           label: item.name.resolve(locale),
         ),
       if (item.crafts.isNotEmpty)
-        GSFeaturedSection(
-          title: l10n.artisanSectionCrafts,
-          items: item.crafts,
-        ),
+        GSFeaturedSection(title: l10n.artisanSectionCrafts, items: item.crafts),
       if (item.products.isNotEmpty)
         GSFeaturedSection(
           title: l10n.artisanSectionProducts,
@@ -220,8 +220,7 @@ class _Body extends StatelessWidget {
       if (item.hasSupportInfo && !isDraft) ArtisanSupportCard(item: item),
       if (actions.isNotEmpty)
         ArtisanContactSection(actions: actions, enabled: consented),
-      if (item.references.isNotEmpty)
-        GSReferences(references: item.references),
+      if (item.references.isNotEmpty) GSReferences(references: item.references),
     ];
 
     return Padding(
@@ -272,8 +271,7 @@ class _Body extends StatelessWidget {
               spacing: AppSpacing.xs,
               runSpacing: AppSpacing.xs,
               children: <Widget>[
-                if (years != null)
-                  Chip(label: Text(l10n.artisanYears(years))),
+                if (years != null) Chip(label: Text(l10n.artisanYears(years))),
                 if (generations != null)
                   Chip(label: Text(l10n.artisanGenerations(generations))),
               ],
@@ -290,4 +288,3 @@ class _Body extends StatelessWidget {
     );
   }
 }
-

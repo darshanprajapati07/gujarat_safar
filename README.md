@@ -91,6 +91,7 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | Audio stories | ✅ “સાંભળો” (Listen) card on every culture, place and story page: plays the team's recorded narration (`audioUrl` + `narrator`, admin-checked to be a real audio file) or, when there is none, reads the page aloud with the phone's own voice (clearly labelled as a computer voice; Gujarati or English); pause/resume, speed 0.75–1.5×, seek for recordings; a mini player above the tab bar keeps playing while you browse |
 | Offline region packs | ✅ “Save for offline” on each region page, plus Profile → Offline regions: downloads the region's published places, crafts, artisans, events and what they link to (one step: a craft's makers, an artisan's products) into Firestore's offline cache, and their photos into the app's long-lived image cache (180 days, 3000 files); update, remove (keeps photos another pack uses), space used; an offline notice above the tabs. Videos and audio recordings still need internet |
 | Craft passport | ✅ “મારો ગુજરાત પાસપોર્ટ” from the Journey tab: region entry visas, hand-inked round stamps for each tradition opened (grouped by category, dated the day first opened), scalloped postmarks for places marked “I've been here”, artisan stamps, a “still to discover” row linking to empty categories, 8 milestones with progress, and sharing as text. Built from the journey and visited places (already backed up), so nothing new is stored |
+| Suggestions | ✅ Signed-in users suggest a correction (link at the bottom of every place, craft, artisan, product, story and event page) or a place, tradition or artisan to add (Explore card). Stored in `suggestions/` (rules: own only, fixed shape, 10–2000 chars, https source); reviewed in the admin panel's Suggestions tab (status + note shown back to the sender in Profile → My suggestions). Never published automatically; deleted with the account |
 | 7 Culture · 8 Artisan · 9 Product detail | ✅ done |
 | 10 Video / Stories | ✅ done |
 | 11 Journey (visual travel diary) | ✅ done: records discovered items; “I've been here” on place pages builds a dated diary of visited places; hand-stitched Gujarat journey map (outline hand-traced, approximate, not to scale; the six regions are cloth pieces) colours explored regions, stitches a thread in the order they were explored, and shows a knot per visited place |
@@ -100,7 +101,7 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | 14 Firebase integration | ✅ done (Firestore repos, auth screens, consent-gated analytics) |
 | 15 Admin / content management | ✅ CLI + web panel, review workflow (unverified → inReview → published) |
 | 16 Performance | ✅ assets resized to display size (29 MB → 7.7 MB), cached + down-sampled network images, Firestore offline cache |
-| 17 Testing | ✅ 221 unit/widget tests + 22 admin tests + 19 rules tests passing, rules tests, integration test |
+| 17 Testing | ✅ 228 unit/widget tests + 22 admin tests + 21 rules tests passing, rules tests, integration test |
 | 18 Android release | 🔄 signing config, app name, intent queries done — see [docs/RELEASE_ANDROID.md](docs/RELEASE_ANDROID.md); upload key + Play Console listing pending |
 | 19 iOS release | ⏳ next (needs a Mac + Apple developer account) |
 

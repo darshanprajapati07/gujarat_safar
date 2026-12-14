@@ -72,7 +72,10 @@ class ProfileScreen extends ConsumerWidget {
     }
   }
 
-  Future<void> _confirmDeleteAccount(BuildContext context, WidgetRef ref) async {
+  Future<void> _confirmDeleteAccount(
+    BuildContext context,
+    WidgetRef ref,
+  ) async {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final ScaffoldMessengerState messenger = ScaffoldMessenger.of(context);
     final bool? confirm = await showDialog<bool>(
@@ -96,8 +99,9 @@ class ProfileScreen extends ConsumerWidget {
       ),
     );
     if (confirm != true) return;
-    final AccountDeleteResult result =
-        await ref.read(librarySyncProvider.notifier).deleteAccount();
+    final AccountDeleteResult result = await ref
+        .read(librarySyncProvider.notifier)
+        .deleteAccount();
     messenger.showSnackBar(
       SnackBar(
         content: Text(switch (result) {
@@ -114,8 +118,9 @@ class ProfileScreen extends ConsumerWidget {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final User? user = ref.watch(currentUserProvider);
     final String? localName = ref.watch(profileNameProvider);
-    final String? displayName =
-        user?.displayName?.isNotEmpty == true ? user!.displayName : localName;
+    final String? displayName = user?.displayName?.isNotEmpty == true
+        ? user!.displayName
+        : localName;
 
     final int explored = ref.watch(exploredRegionsProvider).length;
     final int saved = ref.watch(savedItemsProvider).length;
@@ -155,9 +160,12 @@ class ProfileScreen extends ConsumerWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: <Widget>[
                           Text(
-                            user != null ? (user.email ?? '') : l10n.profileNameLabel,
-                            style: AppTextStyles.caption
-                                .copyWith(color: AppColors.mutedBrown),
+                            user != null
+                                ? (user.email ?? '')
+                                : l10n.profileNameLabel,
+                            style: AppTextStyles.caption.copyWith(
+                              color: AppColors.mutedBrown,
+                            ),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                           ),
@@ -175,7 +183,8 @@ class ProfileScreen extends ConsumerWidget {
                     IconButton(
                       tooltip: l10n.profileEditName,
                       icon: const Icon(Icons.edit_outlined),
-                      onPressed: () => _editName(context, ref, displayName, user),
+                      onPressed: () =>
+                          _editName(context, ref, displayName, user),
                     ),
                   ],
                 ),
@@ -192,8 +201,9 @@ class ProfileScreen extends ConsumerWidget {
                     children: <Widget>[
                       Text(
                         l10n.authLoginSubtitle,
-                        style: AppTextStyles.caption
-                            .copyWith(color: AppColors.mutedBrown),
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
                       ),
                       const SizedBox(height: AppSpacing.xs),
                       Align(
@@ -240,6 +250,11 @@ class ProfileScreen extends ConsumerWidget {
               ProfileRow(
                 icon: Icons.notifications_none_rounded,
                 title: l10n.profileNotifications,
+              ),
+              ProfileRow(
+                icon: Icons.forum_outlined,
+                title: l10n.mySuggestionsTitle,
+                onTap: () => context.push(AppRoutes.mySuggestions),
               ),
               ProfileRow(
                 icon: Icons.download_for_offline_outlined,
@@ -297,8 +312,9 @@ class _NameDialog extends StatefulWidget {
 }
 
 class _NameDialogState extends State<_NameDialog> {
-  late final TextEditingController _controller =
-      TextEditingController(text: widget.initial);
+  late final TextEditingController _controller = TextEditingController(
+    text: widget.initial,
+  );
 
   @override
   void dispose() {

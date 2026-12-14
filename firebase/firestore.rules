@@ -73,6 +73,50 @@ service cloud.firestore {
       allow create, update: if owner() && validLibrary();
     }
 
+    // Suggestions from app users (a correction, or a place, tradition or
+    // artisan to add). Signed-in users send them and see their own; staff
+    // review them. Nothing here is ever published: the team adds content
+    // through the normal draft and verify steps.
+    match /suggestions/{id} {
+      function mine() {
+        return request.auth != null && resource.data.uid == request.auth.uid;
+      }
+      function validNew() {
+        let d = request.resource.data;
+        return request.auth != null
+          && d.keys().hasAll(['uid', 'kind', 'text', 'status', 'createdAt'])
+          && d.keys().hasOnly(['uid', 'kind', 'text', 'source', 'target',
+                               'lang', 'app', 'status', 'createdAt'])
+          && d.uid == request.auth.uid
+          && d.kind in ['correction', 'place', 'tradition', 'artisan', 'other']
+          && d.text is string && d.text.size() >= 10 && d.text.size() <= 2000
+          && (!('source' in d) || (d.source is string && d.source.size() <= 500
+                                   && d.source.matches('https://.+')))
+          && (!('target' in d) || (d.target is map
+                && d.target.keys().hasOnly(['col', 'id', 'title'])
+                && d.target.col in ['culture', 'artisans', 'products', 'stories',
+                                    'videos', 'events', 'regions']
+                && d.target.id is string && d.target.id.size() <= 100
+                && (!('title' in d.target)
+                    || (d.target.title is string && d.target.title.size() <= 200))))
+          && (!('lang' in d) || d.lang in ['gu', 'en'])
+          && (!('app' in d) || (d.app is string && d.app.size() <= 20))
+          && d.status == 'new'
+          && d.createdAt == request.time;
+      }
+      allow create: if validNew();
+      // Lists must filter by uid == the user (or be staff).
+      allow read: if mine() || isStaff();
+      allow delete: if mine() || isVerifier();
+      allow update: if isStaff()
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['status', 'reviewNote', 'reviewedBy', 'reviewedAt'])
+        && request.resource.data.status in ['new', 'accepted', 'declined', 'done']
+        && request.resource.data.reviewedBy == me()
+        && request.resource.data.reviewedAt == request.time
+        && request.resource.data.get('reviewNote', '').size() <= 1000;
+    }
+
     match /{document=**} { allow read, write: if false; }
   }
 }

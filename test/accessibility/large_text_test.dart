@@ -4,6 +4,8 @@ import 'package:gujarat_safar/features/artisans/presentation/artisans_screen.dar
 import 'package:gujarat_safar/features/events/presentation/events_screen.dart';
 import 'package:gujarat_safar/features/explore/presentation/explore_screen.dart';
 import 'package:gujarat_safar/features/trips/presentation/trips_screen.dart';
+import 'package:gujarat_safar/features/suggestions/presentation/my_suggestions_screen.dart';
+import 'package:gujarat_safar/features/suggestions/presentation/suggest_screen.dart';
 import 'package:gujarat_safar/features/passport/presentation/passport_screen.dart';
 import 'package:gujarat_safar/features/offline/presentation/offline_packs_screen.dart';
 import 'package:gujarat_safar/features/explore/presentation/search_screen.dart';
@@ -26,6 +28,8 @@ void main() {
     'Festival calendar': const EventsScreen(),
     'My trips': const TripsScreen(),
     'Passport': const PassportScreen(),
+    'Send a suggestion': const SuggestScreen(),
+    'My suggestions': const MySuggestionsScreen(),
     'Meet the artisans': const ArtisansScreen(),
     'Journey': const JourneyScreen(),
     'Saved': const SavedScreen(),

@@ -8,7 +8,7 @@ const {
 } = require('@firebase/rules-unit-testing');
 const {
   doc, getDoc, setDoc, getDocs, collection, query, where,
-  deleteDoc, serverTimestamp,
+  deleteDoc, serverTimestamp, updateDoc,
 } = require('firebase/firestore');
 
 let env;
@@ -172,4 +172,56 @@ test('events: public reads verified only; list must filter; only verifiers write
   await assertFails(getDocs(collection(anon(), 'events')));
   await assertFails(setDoc(doc(asUser('alice'), 'events/x'), { status: 'verified' }));
   await assertSucceeds(setDoc(doc(asRole('verifier'), 'events/x'), { status: 'verified' }));
+});
+
+// Test data only.
+const suggestion = (uid, extra = {}) => ({
+  uid, kind: 'correction', text: 'The opening hours on this page look wrong.',
+  status: 'new', createdAt: serverTimestamp(), ...extra,
+});
+
+test('suggestions: signed-in users send well-formed ones, as themselves', async () => {
+  const alice = asUser('alice');
+  await assertSucceeds(setDoc(doc(alice, 'suggestions/s1'), suggestion('alice', {
+    source: 'https://example.org/page', lang: 'gu', app: '1.0.0',
+    target: { col: 'culture', id: 'v', title: 'T' },
+  })));
+  await assertFails(setDoc(doc(anon(), 'suggestions/s2'), suggestion('anon')));
+  await assertFails(setDoc(doc(alice, 'suggestions/s3'), suggestion('bob')));
+  await assertFails(setDoc(doc(alice, 'suggestions/s4'), suggestion('alice', { status: 'accepted' })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s5'), suggestion('alice', { text: 'short' })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s6'), suggestion('alice', { text: 'x'.repeat(2001) })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s7'), suggestion('alice', { source: 'http://example.org' })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s8'), suggestion('alice', { kind: 'publish' })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s9'), suggestion('alice', { extra: 1 })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s10'), suggestion('alice', { createdAt: new Date(0) })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s11'), suggestion('alice', {
+    target: { col: 'users', id: 'bob' },
+  })));
+});
+
+test('suggestions: own ones are private; staff review; users cannot change status', async () => {
+  const alice = asUser('alice');
+  await assertSucceeds(setDoc(doc(alice, 'suggestions/s1'), suggestion('alice')));
+  await assertSucceeds(getDoc(doc(alice, 'suggestions/s1')));
+  await assertSucceeds(getDocs(query(collection(alice, 'suggestions'), where('uid', '==', 'alice'))));
+  await assertFails(getDocs(collection(alice, 'suggestions')));
+  await assertFails(getDoc(doc(asUser('bob'), 'suggestions/s1')));
+  await assertFails(getDoc(doc(anon(), 'suggestions/s1')));
+  await assertFails(updateDoc(doc(alice, 'suggestions/s1'), { status: 'done' }));
+
+  const ed = asRole('editor');
+  await assertSucceeds(getDocs(collection(ed, 'suggestions')));
+  await assertSucceeds(updateDoc(doc(ed, 'suggestions/s1'), {
+    status: 'accepted', reviewNote: 'Checking with the site office.',
+    reviewedBy: EDITOR, reviewedAt: serverTimestamp(),
+  }));
+  await assertFails(updateDoc(doc(ed, 'suggestions/s1'), {
+    status: 'done', reviewedBy: VERIFIER, reviewedAt: serverTimestamp(),
+  }));
+  await assertFails(updateDoc(doc(ed, 'suggestions/s1'), {
+    text: 'changed', reviewedBy: EDITOR, reviewedAt: serverTimestamp(),
+  }));
+  await assertFails(deleteDoc(doc(ed, 'suggestions/s1')));
+  await assertSucceeds(deleteDoc(doc(alice, 'suggestions/s1')));
 });

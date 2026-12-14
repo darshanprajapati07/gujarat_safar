@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
 import '../../../core/widgets/gs_network_image.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_spacing.dart';
@@ -27,6 +28,8 @@ import '../../../models/trip.dart';
 import '../../audio/presentation/audio_tracks.dart';
 import '../../audio/presentation/listen_widgets.dart';
 import '../../audio/domain/audio_track.dart';
+import '../../suggestions/domain/suggestion.dart';
+
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [CultureItem]. It does no loading or publishing
@@ -43,15 +46,22 @@ class CultureDetailView extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final bool saved = ref.watch(
-      savedCultureIdsProvider.select((Set<String> ids) => ids.contains(item.id)),
+      savedCultureIdsProvider.select(
+        (Set<String> ids) => ids.contains(item.id),
+      ),
     );
     final double heroHeight =
-    (MediaQuery.sizeOf(context).width * CultureConstants.heroAspect).clamp(
-      CultureConstants.heroMinHeight,
-      CultureConstants.heroMaxHeight,
-    );
+        (MediaQuery.sizeOf(context).width * CultureConstants.heroAspect).clamp(
+          CultureConstants.heroMinHeight,
+          CultureConstants.heroMaxHeight,
+        );
 
     return GSDetailScaffold(
+      suggestTarget: SuggestionTarget(
+        collection: 'culture',
+        id: item.id,
+        title: item.title.resolve(Localizations.localeOf(context)),
+      ),
       shareText: buildShareText(
         context,
         title: item.title,
@@ -117,8 +127,9 @@ class _Hero extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final String? url = item.imageUrl;
-    final String? description =
-    item.imageDescription?.resolve(Localizations.localeOf(context));
+    final String? description = item.imageDescription?.resolve(
+      Localizations.localeOf(context),
+    );
 
     final Widget image = url == null
         ? const _HeroPlaceholder()
@@ -142,9 +153,7 @@ class _HeroPlaceholder extends StatelessWidget {
   Widget build(BuildContext context) {
     return const ColoredBox(
       color: AppColors.lightMaroon,
-      child: Center(
-        child: GSMedallion(icon: Icons.image_outlined, size: 96),
-      ),
+      child: Center(child: GSMedallion(icon: Icons.image_outlined, size: 96)),
     );
   }
 }
@@ -187,12 +196,12 @@ class _Body extends StatelessWidget {
       (l10n.cultureSectionSignificance, text(item.significance)),
     ];
     final List<(String, List<FeaturedItem>)> related =
-    <(String, List<FeaturedItem>)>[
-      (l10n.cultureSectionMaker, item.makers),
-      (l10n.cultureSectionProducts, item.products),
-      (l10n.cultureSectionPlaces, item.places),
-      (l10n.cultureSectionStories, item.stories),
-    ];
+        <(String, List<FeaturedItem>)>[
+          (l10n.cultureSectionMaker, item.makers),
+          (l10n.cultureSectionProducts, item.products),
+          (l10n.cultureSectionPlaces, item.places),
+          (l10n.cultureSectionStories, item.stories),
+        ];
 
     final List<Widget> textSections = <Widget>[
       for (final (String title, String? body) in texts)
@@ -268,8 +277,9 @@ class _Body extends StatelessWidget {
                 Expanded(
                   child: Text(
                     location,
-                    style: AppTextStyles.body
-                        .copyWith(color: AppColors.mutedBrown),
+                    style: AppTextStyles.body.copyWith(
+                      color: AppColors.mutedBrown,
+                    ),
                   ),
                 ),
               ],

@@ -584,7 +584,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyIntro =>
-      'This app keeps your name, collection and journey on this phone only. They are not sent to any server.';
+      'Without an account, the app keeps your name, collection and journey on this phone only.';
 
   @override
   String get privacyNetwork =>
@@ -1463,4 +1463,130 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get passportStillToFind => 'Still to discover';
+
+  @override
+  String get suggestTitle => 'Send a suggestion';
+
+  @override
+  String get suggestCorrectionTitle => 'Suggest a correction';
+
+  @override
+  String get suggestFixLink => 'Suggest a correction to this page';
+
+  @override
+  String suggestAbout(String title) {
+    return 'About: $title';
+  }
+
+  @override
+  String get suggestKindQuestion => 'What would you like to suggest?';
+
+  @override
+  String get suggestKindPlace => 'A place';
+
+  @override
+  String get suggestKindTradition => 'A craft or tradition';
+
+  @override
+  String get suggestKindArtisan => 'An artisan';
+
+  @override
+  String get suggestKindOther => 'Something else';
+
+  @override
+  String get suggestTextLabel => 'Your suggestion';
+
+  @override
+  String get suggestTextHintCorrection =>
+      'What is wrong or missing, and what should it say?';
+
+  @override
+  String get suggestTextHint =>
+      'Name, where it is, and why it matters to Gujarat\'s culture.';
+
+  @override
+  String get suggestTextShort => 'Please write at least 10 characters.';
+
+  @override
+  String get suggestSourceLabel => 'Source link (optional)';
+
+  @override
+  String get suggestSourceHint => 'https://… a page that confirms it';
+
+  @override
+  String get suggestSourceInvalid => 'Enter a link that starts with https://';
+
+  @override
+  String get suggestPrivacy =>
+      'Your suggestion goes to the Gujarat Safar team, who check it before anything in the app changes. Please don\'t include other people\'s phone numbers or addresses.';
+
+  @override
+  String get suggestSend => 'Send';
+
+  @override
+  String get suggestSending => 'Sending…';
+
+  @override
+  String get suggestThanks =>
+      'Thank you! Our team will review your suggestion.';
+
+  @override
+  String get suggestFailed =>
+      'Couldn\'t send. Check your internet and try again.';
+
+  @override
+  String get suggestSignIn =>
+      'Sign in to send a suggestion, so the team can tell you what happened to it.';
+
+  @override
+  String get suggestSignInButton => 'Sign in';
+
+  @override
+  String get suggestEntryTitle => 'Suggest a place or tradition';
+
+  @override
+  String get suggestEntrySubtitle => 'Help us add what\'s missing';
+
+  @override
+  String get mySuggestionsTitle => 'My suggestions';
+
+  @override
+  String get mySuggestionsEmpty => 'You haven\'t sent any suggestions yet.';
+
+  @override
+  String get mySuggestionsLoadError => 'Couldn\'t load your suggestions.';
+
+  @override
+  String get suggestStatusNew => 'Waiting for review';
+
+  @override
+  String get suggestStatusAccepted => 'Accepted: being checked';
+
+  @override
+  String get suggestStatusDeclined => 'Not added';
+
+  @override
+  String get suggestStatusDone => 'Added to the app';
+
+  @override
+  String suggestTeamNote(String note) {
+    return 'From the team: $note';
+  }
+
+  @override
+  String get suggestDelete => 'Delete';
+
+  @override
+  String get suggestDeleted => 'Suggestion deleted';
+
+  @override
+  String get privacyItemOffline =>
+      'Regions you saved for offline, with their photos';
+
+  @override
+  String get privacyAccountTitle => 'If you sign in';
+
+  @override
+  String get privacyAccountBody =>
+      'Your saved items, journey, visited places and trips are backed up to your account in Google Firebase, so they come back on a new phone. Only you can read them. Suggestions you send are stored there too, with your account ID, for the Gujarat Safar team to review. Deleting your account (Profile → Delete account) removes the backup and your suggestions.';
 }

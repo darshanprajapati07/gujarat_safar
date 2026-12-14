@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
 import '../../../core/widgets/gs_network_image.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_spacing.dart';
@@ -22,6 +23,8 @@ import '../../../core/utils/share_content.dart';
 import '../../audio/presentation/audio_tracks.dart';
 import '../../audio/presentation/listen_widgets.dart';
 import '../../audio/domain/audio_track.dart';
+import '../../suggestions/domain/suggestion.dart';
+
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 /// The detail page for one [StoryItem]. No loading or publishing checks here
@@ -39,12 +42,17 @@ class StoryDetailView extends ConsumerWidget {
       savedStoryIdsProvider.select((Set<String> ids) => ids.contains(item.id)),
     );
     final double heroHeight =
-    (MediaQuery.sizeOf(context).width * StoryConstants.heroAspect).clamp(
-      StoryConstants.heroMinHeight,
-      StoryConstants.heroMaxHeight,
-    );
+        (MediaQuery.sizeOf(context).width * StoryConstants.heroAspect).clamp(
+          StoryConstants.heroMinHeight,
+          StoryConstants.heroMaxHeight,
+        );
 
     return GSDetailScaffold(
+      suggestTarget: SuggestionTarget(
+        collection: 'stories',
+        id: item.id,
+        title: item.title.resolve(Localizations.localeOf(context)),
+      ),
       shareText: buildShareText(
         context,
         title: item.title,
@@ -55,8 +63,9 @@ class StoryDetailView extends ConsumerWidget {
       hero: _Hero(item: item),
       heroHeight: heroHeight,
       saved: saved,
-      onToggleSave: () =>
-          ref.read(savedStoryIdsProvider.notifier).toggle(item.id, title: item.title),
+      onToggleSave: () => ref
+          .read(savedStoryIdsProvider.notifier)
+          .toggle(item.id, title: item.title),
       body: _Body(item: item, banner: banner),
     );
   }
@@ -70,21 +79,22 @@ class _Hero extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final String? url = item.imageUrl;
-    final String? description =
-    item.imageDescription?.resolve(Localizations.localeOf(context));
+    final String? description = item.imageDescription?.resolve(
+      Localizations.localeOf(context),
+    );
 
     final Widget image = url == null
         ? const ColoredBox(
-      color: AppColors.lightMaroon,
-      child: Center(
-        child: GSMedallion(icon: Icons.auto_stories_outlined, size: 96),
-      ),
-    )
+            color: AppColors.lightMaroon,
+            child: Center(
+              child: GSMedallion(icon: Icons.auto_stories_outlined, size: 96),
+            ),
+          )
         : GSNetworkImage(
-      url: url,
-      decodeWidth: StoryConstants.heroDecodeWidth,
-      width: double.infinity,
-    );
+            url: url,
+            decodeWidth: StoryConstants.heroDecodeWidth,
+            width: double.infinity,
+          );
 
     if (description == null) return image;
     return Semantics(image: true, label: description, child: image);
@@ -134,7 +144,9 @@ class _Body extends StatelessWidget {
             if (summary != null)
               Text(
                 summary,
-                style: AppTextStyles.title.copyWith(fontWeight: FontWeight.w500),
+                style: AppTextStyles.title.copyWith(
+                  fontWeight: FontWeight.w500,
+                ),
               ),
             for (final String p in paragraphs) ...<Widget>[
               const SizedBox(height: AppSpacing.md),
@@ -154,12 +166,8 @@ class _Body extends StatelessWidget {
           items: item.artisans,
         ),
       if (item.places.isNotEmpty)
-        GSFeaturedSection(
-          title: l10n.cultureSectionPlaces,
-          items: item.places,
-        ),
-      if (item.references.isNotEmpty)
-        GSReferences(references: item.references),
+        GSFeaturedSection(title: l10n.cultureSectionPlaces, items: item.places),
+      if (item.references.isNotEmpty) GSReferences(references: item.references),
     ];
 
     return Padding(

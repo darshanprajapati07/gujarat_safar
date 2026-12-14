@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
 import '../../../core/widgets/gs_network_image.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_spacing.dart';
@@ -27,6 +28,8 @@ import '../../../models/featured_item.dart';
 import '../../../core/widgets/gs_photo_gallery.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
 import '../../../core/utils/share_content.dart';
+import '../../suggestions/domain/suggestion.dart';
+
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 // /// The detail page for one [ProductItem]. It does no loading or publishing
@@ -57,16 +60,22 @@ class ProductDetailView extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final bool saved = ref.watch(
-      savedProductIdsProvider
-          .select((Set<String> ids) => ids.contains(item.id)),
+      savedProductIdsProvider.select(
+        (Set<String> ids) => ids.contains(item.id),
+      ),
     );
     final double heroHeight =
-    (MediaQuery.sizeOf(context).width * ProductConstants.heroAspect).clamp(
-      ProductConstants.heroMinHeight,
-      ProductConstants.heroMaxHeight,
-    );
+        (MediaQuery.sizeOf(context).width * ProductConstants.heroAspect).clamp(
+          ProductConstants.heroMinHeight,
+          ProductConstants.heroMaxHeight,
+        );
 
     return GSDetailScaffold(
+      suggestTarget: SuggestionTarget(
+        collection: 'products',
+        id: item.id,
+        title: item.name.resolve(Localizations.localeOf(context)),
+      ),
       shareText: buildShareText(
         context,
         title: item.name,
@@ -98,17 +107,18 @@ class _Hero extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final String? url = image?.url;
-    final String? description =
-    image?.description?.resolve(Localizations.localeOf(context));
+    final String? description = image?.description?.resolve(
+      Localizations.localeOf(context),
+    );
 
     final Widget picture = url == null
         ? const _HeroPlaceholder()
         : GSNetworkImage(
-      url: url,
-      decodeWidth: ProductConstants.heroDecodeWidth,
-      width: double.infinity,
-      placeholder: const _HeroPlaceholder(),
-    );
+            url: url,
+            decodeWidth: ProductConstants.heroDecodeWidth,
+            width: double.infinity,
+            placeholder: const _HeroPlaceholder(),
+          );
 
     if (description == null) return picture;
     return Semantics(image: true, label: description, child: picture);
@@ -170,20 +180,21 @@ class _Body extends StatelessWidget {
         ContentPolicy.canShowPrice(item.status) || previewCommerce;
     final String? price = commerceVisible ? text(item.price) : null;
     final ProductAvailability? availability =
-    (commerceVisible && item.availability != ProductAvailability.unknown)
+        (commerceVisible && item.availability != ProductAvailability.unknown)
         ? item.availability
         : null;
 
     // Contact comes from the maker's record: consent AND verification.
     final ArtisanItem? maker = contactArtisan;
     final ArtisanContact? contact = maker?.contact;
-    final bool consented = maker != null &&
+    final bool consented =
+        maker != null &&
         ContentPolicy.canShowContact(
           maker.status,
           consent: maker.contactConsent,
         );
     final List<ContactAction> actions =
-    (contact != null && (consented || previewCommerce))
+        (contact != null && (consented || previewCommerce))
         ? ContactLinks.actionsFor(
             contact,
             message: l10n.supportMessageProduct(
@@ -214,10 +225,7 @@ class _Body extends StatelessWidget {
       for (final (String title, String? body) in laterTexts)
         if (body != null) GSTextSection(title: title, body: body),
       if (morePhotos.isNotEmpty)
-        GSPhotoGallery(
-          title: l10n.productSectionPhotos,
-          images: morePhotos,
-        ),
+        GSPhotoGallery(title: l10n.productSectionPhotos, images: morePhotos),
       if (item.artisan != null)
         GSFeaturedSection(
           title: l10n.productSectionMaker,
@@ -240,8 +248,7 @@ class _Body extends StatelessWidget {
             ArtisanContactSection(actions: actions, enabled: consented),
           ],
         ),
-      if (item.references.isNotEmpty)
-        GSReferences(references: item.references),
+      if (item.references.isNotEmpty) GSReferences(references: item.references),
     ];
 
     return Padding(
@@ -296,8 +303,7 @@ class _Body extends StatelessWidget {
                 if (price != null)
                   Text(
                     price,
-                    style:
-                    AppTextStyles.h3.copyWith(color: AppColors.maroon),
+                    style: AppTextStyles.h3.copyWith(color: AppColors.maroon),
                   ),
                 if (availability != null)
                   _AvailabilityChip(availability: availability),
@@ -327,18 +333,18 @@ class _AvailabilityChip extends StatelessWidget {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final (IconData icon, String label) = switch (availability) {
       ProductAvailability.available => (
-      Icons.check_circle_outline_rounded,
-      l10n.productAvailable,
+        Icons.check_circle_outline_rounded,
+        l10n.productAvailable,
       ),
       ProductAvailability.madeToOrder => (
-      Icons.handyman_outlined,
-      l10n.productMadeToOrder,
+        Icons.handyman_outlined,
+        l10n.productMadeToOrder,
       ),
       ProductAvailability.unavailable => (
-      Icons.block_rounded,
-      l10n.productUnavailable,
+        Icons.block_rounded,
+        l10n.productUnavailable,
       ),
-    // Never displayed; the caller filters it out.
+      // Never displayed; the caller filters it out.
       ProductAvailability.unknown => (Icons.help_outline_rounded, ''),
     };
     return Chip(

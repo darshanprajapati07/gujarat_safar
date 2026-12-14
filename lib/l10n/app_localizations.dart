@@ -1139,7 +1139,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyIntro.
   ///
   /// In gu, this message translates to:
-  /// **'આ એપ તમારું નામ, સંગ્રહ અને સફર ફક્ત આ ફોનમાં રાખે છે. તે કોઈ સર્વર પર મોકલાતાં નથી.'**
+  /// **'એકાઉન્ટ વગર, એપ તમારું નામ, સંગ્રહ અને સફર ફક્ત આ ફોનમાં રાખે છે.'**
   String get privacyIntro;
 
   /// No description provided for @privacyNetwork.
@@ -2575,6 +2575,234 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'હજી શોધવાનું'**
   String get passportStillToFind;
+
+  /// No description provided for @suggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂચન મોકલો'**
+  String get suggestTitle;
+
+  /// No description provided for @suggestCorrectionTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સુધારો સૂચવો'**
+  String get suggestCorrectionTitle;
+
+  /// No description provided for @suggestFixLink.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પાનામાં સુધારો સૂચવો'**
+  String get suggestFixLink;
+
+  /// No description provided for @suggestAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિષય: {title}'**
+  String suggestAbout(String title);
+
+  /// No description provided for @suggestKindQuestion.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે શું સૂચવવા માંગો છો?'**
+  String get suggestKindQuestion;
+
+  /// No description provided for @suggestKindPlace.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ સ્થળ'**
+  String get suggestKindPlace;
+
+  /// No description provided for @suggestKindTradition.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ કલા કે પરંપરા'**
+  String get suggestKindTradition;
+
+  /// No description provided for @suggestKindArtisan.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ કારીગર'**
+  String get suggestKindArtisan;
+
+  /// No description provided for @suggestKindOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજું કંઈ'**
+  String get suggestKindOther;
+
+  /// No description provided for @suggestTextLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું સૂચન'**
+  String get suggestTextLabel;
+
+  /// No description provided for @suggestTextHintCorrection.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું ખોટું કે અધૂરું છે, અને સાચું શું હોવું જોઈએ?'**
+  String get suggestTextHintCorrection;
+
+  /// No description provided for @suggestTextHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ, ક્યાં છે, અને ગુજરાતની સંસ્કૃતિમાં તેનું મહત્વ.'**
+  String get suggestTextHint;
+
+  /// No description provided for @suggestTextShort.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓછામાં ઓછા 10 અક્ષર લખો.'**
+  String get suggestTextShort;
+
+  /// No description provided for @suggestSourceLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્રોતની લિંક (વૈકલ્પિક)'**
+  String get suggestSourceLabel;
+
+  /// No description provided for @suggestSourceHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'https://… તેની પુષ્ટિ કરતું પાનું'**
+  String get suggestSourceHint;
+
+  /// No description provided for @suggestSourceInvalid.
+  ///
+  /// In gu, this message translates to:
+  /// **'https:// થી શરૂ થતી લિંક લખો'**
+  String get suggestSourceInvalid;
+
+  /// No description provided for @suggestPrivacy.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું સૂચન ગુજરાત સફરની ટીમ પાસે જાય છે, જે એપમાં કંઈ બદલતાં પહેલાં તેને તપાસે છે. કૃપા કરીને બીજા લોકોના ફોન નંબર કે સરનામાં ન લખો.'**
+  String get suggestPrivacy;
+
+  /// No description provided for @suggestSend.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોકલો'**
+  String get suggestSend;
+
+  /// No description provided for @suggestSending.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોકલાય છે…'**
+  String get suggestSending;
+
+  /// No description provided for @suggestThanks.
+  ///
+  /// In gu, this message translates to:
+  /// **'આભાર! અમારી ટીમ તમારું સૂચન તપાસશે.'**
+  String get suggestThanks;
+
+  /// No description provided for @suggestFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોકલી શકાયું નહીં. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.'**
+  String get suggestFailed;
+
+  /// No description provided for @suggestSignIn.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂચન મોકલવા સાઇન ઇન કરો, જેથી ટીમ તમને જણાવી શકે કે તેનું શું થયું.'**
+  String get suggestSignIn;
+
+  /// No description provided for @suggestSignInButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાઇન ઇન'**
+  String get suggestSignInButton;
+
+  /// No description provided for @suggestEntryTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળ કે પરંપરા સૂચવો'**
+  String get suggestEntryTitle;
+
+  /// No description provided for @suggestEntrySubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'જે ખૂટે છે તે ઉમેરવામાં મદદ કરો'**
+  String get suggestEntrySubtitle;
+
+  /// No description provided for @mySuggestionsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારાં સૂચનો'**
+  String get mySuggestionsTitle;
+
+  /// No description provided for @mySuggestionsEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે હજી કોઈ સૂચન મોકલ્યું નથી.'**
+  String get mySuggestionsEmpty;
+
+  /// No description provided for @mySuggestionsLoadError.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારાં સૂચનો લાવી શકાયાં નહીં.'**
+  String get mySuggestionsLoadError;
+
+  /// No description provided for @suggestStatusNew.
+  ///
+  /// In gu, this message translates to:
+  /// **'તપાસની રાહ'**
+  String get suggestStatusNew;
+
+  /// No description provided for @suggestStatusAccepted.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્વીકાર્યું: તપાસ ચાલુ'**
+  String get suggestStatusAccepted;
+
+  /// No description provided for @suggestStatusDeclined.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉમેર્યું નથી'**
+  String get suggestStatusDeclined;
+
+  /// No description provided for @suggestStatusDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપમાં ઉમેર્યું'**
+  String get suggestStatusDone;
+
+  /// No description provided for @suggestTeamNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટીમ તરફથી: {note}'**
+  String suggestTeamNote(String note);
+
+  /// No description provided for @suggestDelete.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાઢી નાખો'**
+  String get suggestDelete;
+
+  /// No description provided for @suggestDeleted.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂચન કાઢી નાખ્યું'**
+  String get suggestDeleted;
+
+  /// No description provided for @privacyItemOffline.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઑફલાઇન માટે સાચવેલા પ્રદેશો, તેમના ફોટા સાથે'**
+  String get privacyItemOffline;
+
+  /// No description provided for @privacyAccountTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'જો તમે સાઇન ઇન કરો'**
+  String get privacyAccountTitle;
+
+  /// No description provided for @privacyAccountBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ Google Firebaseમાં તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તે ફક્ત તમે જ વાંચી શકો. તમે મોકલેલાં સૂચનો પણ તમારા એકાઉન્ટ ID સાથે ત્યાં રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) બેકઅપ અને સૂચનો દૂર થાય છે.'**
+  String get privacyAccountBody;
 }
 
 class _AppLocalizationsDelegate

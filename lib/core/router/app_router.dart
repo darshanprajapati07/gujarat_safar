@@ -42,6 +42,9 @@ import '../widgets/gs_textile_background.dart';
 import 'app_routes.dart';
 import '../../features/offline/presentation/offline_packs_screen.dart';
 import '../../features/passport/presentation/passport_screen.dart';
+import '../../features/suggestions/domain/suggestion.dart';
+import '../../features/suggestions/presentation/suggest_screen.dart';
+import '../../features/suggestions/presentation/my_suggestions_screen.dart';
 
 final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
   final GoRouter router = GoRouter(
@@ -77,8 +80,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
           BuildContext context,
           GoRouterState state,
           StatefulNavigationShell shell,
-        ) =>
-            _fadePage(state, AppShell(navigationShell: shell)),
+        ) => _fadePage(state, AppShell(navigationShell: shell)),
         branches: <StatefulShellBranch>[
           _branch(AppRoutes.home, (_) => const HomeScreen()),
           _branch(
@@ -93,36 +95,38 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
               GoRoute(
                 path: AppRoutes.categorySegment,
                 redirect: (BuildContext context, GoRouterState state) =>
-                    CultureCategory.values
-                            .asNameMap()
-                            .containsKey(state.pathParameters['category'])
-                        ? null
-                        : AppRoutes.explore,
+                    CultureCategory.values.asNameMap().containsKey(
+                      state.pathParameters['category'],
+                    )
+                    ? null
+                    : AppRoutes.explore,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
                     _tabSlidePage(
-                  state,
-                  CategoryScreen(
-                    category: CultureCategory.values
-                        .byName(state.pathParameters['category']!),
-                  ),
-                ),
+                      state,
+                      CategoryScreen(
+                        category: CultureCategory.values.byName(
+                          state.pathParameters['category']!,
+                        ),
+                      ),
+                    ),
               ),
               GoRoute(
                 path: AppRoutes.regionSegment,
                 redirect: (BuildContext context, GoRouterState state) =>
-                    Region.values
-                            .asNameMap()
-                            .containsKey(state.pathParameters['region'])
-                        ? null
-                        : AppRoutes.explore,
+                    Region.values.asNameMap().containsKey(
+                      state.pathParameters['region'],
+                    )
+                    ? null
+                    : AppRoutes.explore,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
                     _tabSlidePage(
-                  state,
-                  RegionScreen(
-                    region: Region.values
-                        .byName(state.pathParameters['region']!),
-                  ),
-                ),
+                      state,
+                      RegionScreen(
+                        region: Region.values.byName(
+                          state.pathParameters['region']!,
+                        ),
+                      ),
+                    ),
               ),
             ],
           ),
@@ -164,6 +168,31 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
             _slidePage(state, const ArtisansScreen()),
       ),
       GoRoute(
+        path: AppRoutes.suggest,
+        pageBuilder: (BuildContext context, GoRouterState state) {
+          final Map<String, String> q = state.uri.queryParameters;
+          final String? col = q['col'];
+          final String? id = q['id'];
+          return _slidePage(
+            state,
+            SuggestScreen(
+              target: col == null || id == null
+                  ? null
+                  : SuggestionTarget(
+                      collection: col,
+                      id: id,
+                      title: q['title'],
+                    ),
+            ),
+          );
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.mySuggestions,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const MySuggestionsScreen()),
+      ),
+      GoRoute(
         path: AppRoutes.passport,
         pageBuilder: (BuildContext context, GoRouterState state) =>
             _slidePage(state, const PassportScreen()),
@@ -175,10 +204,8 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
       ),
       GoRoute(
         path: AppRoutes.tripRoute,
-        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
-          state,
-          TripScreen(tripId: state.pathParameters['id']!),
-        ),
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, TripScreen(tripId: state.pathParameters['id']!)),
       ),
       GoRoute(
         path: AppRoutes.events,
@@ -294,26 +321,25 @@ CustomTransitionPage<void> _slidePage(GoRouterState state, Widget child) {
     child: child,
     transitionDuration: AppMotion.page,
     reverseTransitionDuration: AppMotion.page,
-    transitionsBuilder: (
-      BuildContext context,
-      Animation<double> animation,
-      Animation<double> secondaryAnimation,
-      Widget child,
-    ) {
-      return SlideTransition(
-        position: Tween<Offset>(
-          begin: const Offset(1, 0),
-          end: Offset.zero,
-        ).animate(
-          CurvedAnimation(
-            parent: animation,
-            curve: AppMotion.curve,
-            reverseCurve: AppMotion.curveIn,
-          ),
-        ),
-        child: child,
-      );
-    },
+    transitionsBuilder:
+        (
+          BuildContext context,
+          Animation<double> animation,
+          Animation<double> secondaryAnimation,
+          Widget child,
+        ) {
+          return SlideTransition(
+            position: Tween<Offset>(begin: const Offset(1, 0), end: Offset.zero)
+                .animate(
+                  CurvedAnimation(
+                    parent: animation,
+                    curve: AppMotion.curve,
+                    reverseCurve: AppMotion.curveIn,
+                  ),
+                ),
+            child: child,
+          );
+        },
   );
 }
 
@@ -329,16 +355,17 @@ CustomTransitionPage<void> _fadePage(GoRouterState state, Widget child) {
     key: state.pageKey,
     child: child,
     transitionDuration: AppMotion.page,
-    transitionsBuilder: (
-      BuildContext context,
-      Animation<double> animation,
-      Animation<double> secondaryAnimation,
-      Widget child,
-    ) {
-      return FadeTransition(
-        opacity: CurvedAnimation(parent: animation, curve: AppMotion.curve),
-        child: child,
-      );
-    },
+    transitionsBuilder:
+        (
+          BuildContext context,
+          Animation<double> animation,
+          Animation<double> secondaryAnimation,
+          Widget child,
+        ) {
+          return FadeTransition(
+            opacity: CurvedAnimation(parent: animation, curve: AppMotion.curve),
+            child: child,
+          );
+        },
   );
 }

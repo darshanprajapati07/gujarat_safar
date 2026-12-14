@@ -42,8 +42,9 @@ class ExploreScreen extends StatelessWidget {
             const SizedBox(height: AppSpacing.xxs),
             Text(
               l10n.exploreSubtitle,
-              style:
-                  AppTextStyles.bodyLarge.copyWith(color: AppColors.mutedBrown),
+              style: AppTextStyles.bodyLarge.copyWith(
+                color: AppColors.mutedBrown,
+              ),
             ),
             const SizedBox(height: AppSpacing.lg),
             GSSearchBar(
@@ -59,6 +60,14 @@ class ExploreScreen extends StatelessWidget {
               subtitle: l10n.artisansSubtitle,
               tint: AppColors.lightGold,
               onTap: () => context.push(AppRoutes.artisans),
+            ),
+            const SizedBox(height: AppSpacing.md),
+            GSEntryCard(
+              icon: Icons.add_comment_outlined,
+              title: l10n.suggestEntryTitle,
+              subtitle: l10n.suggestEntrySubtitle,
+              tint: AppColors.lightMaroon,
+              onTap: () => context.push(AppRoutes.suggest),
             ),
             const SizedBox(height: AppSpacing.xxl),
             GSSectionHeader(title: l10n.exploreCategoriesTitle),
@@ -85,12 +94,12 @@ class _CategoryGrid extends StatelessWidget {
     const List<CultureCategory> all = CultureCategory.values;
 
     Widget card(CultureCategory c) => ExploreCategoryCard(
-          icon: c.icon,
-          label: c.label(l10n),
-          accent: c.accent,
-          imageAssetPath: c.imageAssetPath,
-          onTap: () => context.go(AppRoutes.exploreCategory(c)),
-        );
+      icon: c.icon,
+      label: c.label(l10n),
+      accent: c.accent,
+      imageAssetPath: c.imageAssetPath,
+      onTap: () => context.go(AppRoutes.exploreCategory(c)),
+    );
 
     return Column(
       children: <Widget>[
@@ -158,9 +167,8 @@ class _RegionCard extends StatelessWidget {
                 Image.asset(
                   region.imageAssetPath,
                   fit: BoxFit.cover,
-                  errorBuilder: (_, __, ___) => const ColoredBox(
-                    color: AppColors.lightMaroon,
-                  ),
+                  errorBuilder: (_, __, ___) =>
+                      const ColoredBox(color: AppColors.lightMaroon),
                 ),
                 DecoratedBox(
                   decoration: BoxDecoration(

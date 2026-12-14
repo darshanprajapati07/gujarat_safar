@@ -2,6 +2,7 @@ import '../../models/culture_category.dart';
 import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
 import '../../models/region.dart';
+import '../../features/suggestions/domain/suggestion.dart';
 
 /// Route paths. Add new screens here, never as string literals in widgets.
 abstract final class AppRoutes {
@@ -33,8 +34,7 @@ abstract final class AppRoutes {
 
   // Culture detail
   static const String cultureRoute = '/culture/:id';
-  static String cultureItem(String id) =>
-      '/culture/${Uri.encodeComponent(id)}';
+  static String cultureItem(String id) => '/culture/${Uri.encodeComponent(id)}';
 
   // Festival calendar and one event
   static const String events = '/events';
@@ -46,38 +46,47 @@ abstract final class AppRoutes {
 
   // Trip planner.
   static const String passport = '/passport';
+  static const String suggest = '/suggest';
+  static const String mySuggestions = '/suggestions';
+
+  /// A correction to one page: the target travels in the query, so it
+  /// survives the app being restored.
+  static String suggestFor(SuggestionTarget t) => Uri(
+    path: suggest,
+    queryParameters: <String, String>{
+      'col': t.collection,
+      'id': t.id,
+      if (t.title != null) 'title': t.title!,
+    },
+  ).toString();
   static const String trips = '/trips';
   static const String tripRoute = '/trips/:id';
   static String tripItem(String id) => '/trips/${Uri.encodeComponent(id)}';
 
   // Artisan detail
   static const String artisanRoute = '/artisan/:id';
-  static String artisanItem(String id) =>
-      '/artisan/${Uri.encodeComponent(id)}';
+  static String artisanItem(String id) => '/artisan/${Uri.encodeComponent(id)}';
 
   // Product detail
   static const String productRoute = '/product/:id';
-  static String productItem(String id) =>
-      '/product/${Uri.encodeComponent(id)}';
+  static String productItem(String id) => '/product/${Uri.encodeComponent(id)}';
 
   // Story detail
   static const String storyRoute = '/story/:id';
-  static String storyItem(String id) =>
-      '/story/${Uri.encodeComponent(id)}';
+  static String storyItem(String id) => '/story/${Uri.encodeComponent(id)}';
 
   // Video detail
   static const String videoRoute = '/video/:id';
-  static String videoItem(String id) =>
-      '/video/${Uri.encodeComponent(id)}';
+  static String videoItem(String id) => '/video/${Uri.encodeComponent(id)}';
 
   static String? featuredItem(FeaturedItem item) => switch (item.kind) {
-        FeaturedKind.culture => cultureItem(item.id),
-        FeaturedKind.artisan => artisanItem(item.id),
-        FeaturedKind.product => productItem(item.id),
-        FeaturedKind.story => storyItem(item.id),
-        FeaturedKind.video => videoItem(item.id),
-        _ => null,
-      };
+    FeaturedKind.culture => cultureItem(item.id),
+    FeaturedKind.artisan => artisanItem(item.id),
+    FeaturedKind.product => productItem(item.id),
+    FeaturedKind.story => storyItem(item.id),
+    FeaturedKind.video => videoItem(item.id),
+    _ => null,
+  };
 
   // Profile sub-pages (declared relative to `profile`).
   static const String settingsSegment = 'settings';

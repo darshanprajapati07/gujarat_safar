@@ -47,6 +47,8 @@ Future<void> walkTheApp(WidgetTester tester) async {
   await tester.tap(tab('શોધો'));
   await tester.pumpAndSettle();
   expect(find.text('શ્રેણીઓ'), findsOneWidget);
+  await tester.ensureVisible(find.text('હસ્તકલા'));
+  await tester.pumpAndSettle();
   await tester.tap(find.text('હસ્તકલા'));
   await tester.pumpAndSettle();
   expect(find.text('સામગ્રી ભેગી થઈ રહી છે'), findsOneWidget);

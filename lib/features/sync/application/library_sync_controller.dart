@@ -20,6 +20,7 @@ import '../../saved/application/saved_video_controller.dart';
 import '../../trips/application/trips_controller.dart';
 import '../data/library_remote.dart';
 import '../domain/library_snapshot.dart';
+import '../../suggestions/application/suggestions_providers.dart';
 
 /// The signed-in user's id, or null. Null whenever Firebase is unavailable
 /// (tests, or a failed start), so nothing touches the network then.
@@ -45,8 +46,7 @@ class SyncStatus {
   final DateTime? at;
 }
 
-final librarySyncProvider =
-    NotifierProvider<LibrarySyncController, SyncStatus>(
+final librarySyncProvider = NotifierProvider<LibrarySyncController, SyncStatus>(
   LibrarySyncController.new,
 );
 
@@ -73,16 +73,16 @@ class LibrarySyncController extends Notifier<SyncStatus> {
 
   static final List<ProviderListenable<Object?>> _libraryProviders =
       <ProviderListenable<Object?>>[
-    savedCultureIdsProvider,
-    savedArtisanIdsProvider,
-    savedProductIdsProvider,
-    savedStoryIdsProvider,
-    savedVideoIdsProvider,
-    savedSnapshotsProvider,
-    journeyProvider,
-    visitedPlacesProvider,
-    tripsProvider,
-  ];
+        savedCultureIdsProvider,
+        savedArtisanIdsProvider,
+        savedProductIdsProvider,
+        savedStoryIdsProvider,
+        savedVideoIdsProvider,
+        savedSnapshotsProvider,
+        journeyProvider,
+        visitedPlacesProvider,
+        tripsProvider,
+      ];
 
   @override
   SyncStatus build() {
@@ -145,7 +145,9 @@ class LibrarySyncController extends Notifier<SyncStatus> {
       _lastFingerprint = LibrarySnapshot.read(_prefs).fingerprint;
       state = SyncStatus(SyncPhase.synced, DateTime.now());
 
-      _remoteSub = remote.watch(uid).listen(
+      _remoteSub = remote
+          .watch(uid)
+          .listen(
             _onRemote,
             onError: (Object e) => debugPrint('Library sync watch: $e'),
           );
@@ -181,9 +183,10 @@ class LibrarySyncController extends Notifier<SyncStatus> {
       // Offline, Firestore keeps the write and completes it later; don't
       // wait for the server.
       unawaited(
-        ref.read(libraryRemoteProvider).push(uid, library).catchError(
-              (Object e) => debugPrint('Library backup failed: $e'),
-            ),
+        ref
+            .read(libraryRemoteProvider)
+            .push(uid, library)
+            .catchError((Object e) => debugPrint('Library backup failed: $e')),
       );
       await _prefs.setBool(dirtyKey, false);
       state = SyncStatus(SyncPhase.synced, DateTime.now());
@@ -234,6 +237,13 @@ class LibrarySyncController extends Notifier<SyncStatus> {
     _stop();
     try {
       await remote.delete(uid);
+      // Suggestions carry the user's id: remove them too. Best effort, so a
+      // failure here never blocks deleting the account.
+      try {
+        await ref.read(suggestionsRepositoryProvider)?.deleteAllMine(uid);
+      } catch (e) {
+        debugPrint('Deleting suggestions failed: $e');
+      }
       await user.delete();
       await _prefs.remove(linkedUidKey);
       await _prefs.remove(dirtyKey);

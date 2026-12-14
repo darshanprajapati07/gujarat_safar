@@ -8,6 +8,8 @@ import '../theme/app_spacing.dart';
 import '../utils/share_content.dart';
 import 'gs_round_button.dart';
 import 'gs_save_icon.dart';
+import '../../features/suggestions/domain/suggestion.dart';
+import '../../features/suggestions/presentation/suggest_screen.dart';
 
 /// A collapsing hero app bar with Back, Add to trip, Share and Save
 /// buttons, then [body].
@@ -24,11 +26,13 @@ class GSDetailScaffold extends StatelessWidget {
     this.shareText,
     this.shareSubject,
     this.onAddToTrip,
+    this.suggestTarget,
   });
 
   final Widget hero;
   final double heroHeight;
   final bool saved;
+
   /// Null hides the save button (for pages that can't be saved).
   final VoidCallback? onToggleSave;
   final Widget body;
@@ -37,6 +41,9 @@ class GSDetailScaffold extends StatelessWidget {
 
   /// Shows an "Add to trip" button when given.
   final VoidCallback? onAddToTrip;
+
+  /// Adds "Suggest a correction to this page" at the bottom when given.
+  final SuggestionTarget? suggestTarget;
 
   @override
   Widget build(BuildContext context) {
@@ -100,6 +107,10 @@ class GSDetailScaffold extends StatelessWidget {
             ),
           ),
           SliverToBoxAdapter(child: body),
+          if (suggestTarget != null)
+            SliverToBoxAdapter(
+              child: SuggestCorrectionLink(target: suggestTarget!),
+            ),
         ],
       ),
     );
