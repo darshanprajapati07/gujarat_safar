@@ -53,8 +53,10 @@ class FirestoreLibraryRemote implements LibraryRemote {
   Stream<LibrarySnapshot?> watch(String uid) => _doc(uid)
       .snapshots()
       // Our own pending writes echo back first; skip them.
-      .where((DocumentSnapshot<Map<String, Object?>> s) =>
-          !s.metadata.hasPendingWrites)
+      .where(
+        (DocumentSnapshot<Map<String, Object?>> s) =>
+            !s.metadata.hasPendingWrites,
+      )
       .map(_parse);
 
   @override

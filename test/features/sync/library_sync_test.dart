@@ -9,6 +9,7 @@ import 'package:gujarat_safar/features/saved/application/saved_culture_controlle
 import 'package:gujarat_safar/features/sync/application/library_sync_controller.dart';
 import 'package:gujarat_safar/features/sync/data/library_remote.dart';
 import 'package:gujarat_safar/features/sync/domain/library_snapshot.dart';
+import 'package:gujarat_safar/features/trips/application/trips_controller.dart';
 import 'package:gujarat_safar/models/journey_entry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -31,6 +32,15 @@ class FakeRemote implements LibraryRemote {
   Stream<LibrarySnapshot?> watch(String uid) => changes.stream;
   @override
   Future<void> delete(String uid) async => docs.remove(uid);
+}
+
+class RefusingRemote extends FakeRemote {
+  bool refuse = false;
+  @override
+  Future<void> push(String uid, LibrarySnapshot library) async {
+    if (refuse) throw StateError('permission-denied');
+    return super.push(uid, library);
+  }
 }
 
 class Uid extends Notifier<String?> {
@@ -159,6 +169,57 @@ void main() {
         remote.docs['u1']!.values['saved_culture_ids'],
         unorderedEquals(<String>['c1', 'c2']),
       );
+    });
+
+    test('a single change of any kind is backed up', () async {
+      final FakeRemote remote = FakeRemote();
+      final ProviderContainer c = await makeContainer(remote);
+      c.read(uidProvider.notifier).set('u1');
+      await settle();
+
+      // One trip, nothing else: must reach the backup.
+      await c.read(tripsProvider.notifier).create('Only trip');
+      await Future<void>.delayed(LibrarySyncController.pushDelay * 1.5);
+      expect(
+        remote.docs['u1']?.values['trips_v1'] as String?,
+        contains('Only trip'),
+      );
+
+      // Then one saved item on its own.
+      await c.read(savedCultureIdsProvider.notifier).toggle('c9');
+      await Future<void>.delayed(LibrarySyncController.pushDelay * 1.5);
+      expect(remote.docs['u1']!.values['saved_culture_ids'], <String>['c9']);
+    });
+
+    test(
+      'after clearing the phone, signing in brings everything back',
+      () async {
+        final FakeRemote remote = FakeRemote();
+        final ProviderContainer c = await makeContainer(remote);
+        c.read(uidProvider.notifier).set('u1');
+        await settle();
+        await c.read(tripsProvider.notifier).create('Kept trip');
+        await Future<void>.delayed(LibrarySyncController.pushDelay * 1.5);
+
+        // "Clear storage": a fresh phone, same account.
+        final ProviderContainer fresh = await makeContainer(remote);
+        fresh.read(uidProvider.notifier).set('u1');
+        await settle();
+        expect(fresh.read(tripsProvider).single.title, 'Kept trip');
+      },
+    );
+
+    test('a refused backup says so and stays marked unsent', () async {
+      final RefusingRemote remote = RefusingRemote();
+      final ProviderContainer c = await makeContainer(remote);
+      c.read(uidProvider.notifier).set('u1');
+      await settle();
+      remote.refuse = true;
+      await c.read(tripsProvider.notifier).create('Unsent');
+      await Future<void>.delayed(LibrarySyncController.pushDelay * 1.5);
+      expect(c.read(librarySyncProvider).phase, SyncPhase.failed);
+      final SharedPreferences prefs = c.read(sharedPreferencesProvider);
+      expect(prefs.getBool(LibrarySyncController.dirtyKey), isTrue);
     });
 
     test('a removal on another phone is applied here', () async {

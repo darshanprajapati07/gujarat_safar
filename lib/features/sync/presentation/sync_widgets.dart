@@ -20,12 +20,21 @@ class SyncStatusLine extends ConsumerWidget {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final SyncStatus status = ref.watch(librarySyncProvider);
     final (IconData icon, String text, Color color) = switch (status.phase) {
-      SyncPhase.synced =>
-        (Icons.cloud_done_outlined, l10n.syncBackedUp, AppColors.green),
-      SyncPhase.failed =>
-        (Icons.cloud_off_outlined, l10n.syncFailed, AppColors.maroon),
-      SyncPhase.syncing || SyncPhase.off =>
-        (Icons.cloud_upload_outlined, l10n.syncSyncing, AppColors.mutedBrown),
+      SyncPhase.synced => (
+        Icons.cloud_done_outlined,
+        l10n.syncBackedUp,
+        AppColors.green,
+      ),
+      SyncPhase.failed => (
+        Icons.cloud_off_outlined,
+        l10n.syncFailed,
+        AppColors.maroon,
+      ),
+      SyncPhase.syncing || SyncPhase.off => (
+        Icons.cloud_upload_outlined,
+        l10n.syncSyncing,
+        AppColors.mutedBrown,
+      ),
     };
     final Widget line = Padding(
       padding: const EdgeInsets.symmetric(vertical: AppSpacing.xs),

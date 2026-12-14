@@ -27,16 +27,18 @@ class LibrarySnapshot {
 
   static const int journeyMax = 500;
 
-  static Iterable<String> get allKeys =>
-      <String>[...idListKeys, ...recordKeys.keys];
+  static Iterable<String> get allKeys => <String>[
+    ...idListKeys,
+    ...recordKeys.keys,
+  ];
 
   /// key -> `List<String>` (id lists) or `String` (JSON records).
   final Map<String, Object> values;
 
   bool get isEmpty => values.values.every((Object v) {
-        if (v is List) return v.isEmpty;
-        return _records(v as String).isEmpty;
-      });
+    if (v is List) return v.isEmpty;
+    return _records(v as String).isEmpty;
+  });
 
   static LibrarySnapshot read(SharedPreferences prefs) {
     final Map<String, Object> values = <String, Object>{};
@@ -79,7 +81,8 @@ class LibrarySnapshot {
     for (final String key in idListKeys) {
       final List<String> ids = <String>[
         ..._ids(a.values[key]),
-        ..._ids(b.values[key]).where((String id) => !_ids(a.values[key]).contains(id)),
+        ..._ids(b.values[key])
+            .where((String id) => !_ids(a.values[key]).contains(id)),
       ];
       if (ids.isNotEmpty) out[key] = ids;
     }
@@ -95,8 +98,10 @@ class LibrarySnapshot {
         if (existing == null || _time(r) > _time(existing)) byId[id] = r;
       }
       final List<Map<String, Object?>> merged = byId.values.toList()
-        ..sort((Map<String, Object?> x, Map<String, Object?> y) =>
-            _time(y).compareTo(_time(x)));
+        ..sort(
+          (Map<String, Object?> x, Map<String, Object?> y) =>
+              _time(y).compareTo(_time(x)),
+        );
       if (key == 'journey_log_v1' && merged.length > journeyMax) {
         merged.removeRange(journeyMax, merged.length);
       }
@@ -126,9 +131,9 @@ class LibrarySnapshot {
 
   /// A stable text form, to tell whether two libraries differ.
   String get fingerprint => jsonEncode(<String, Object?>{
-        for (final String key in allKeys)
-          if (values[key] != null) key: values[key],
-      });
+    for (final String key in allKeys)
+      if (values[key] != null) key: values[key],
+  });
 
   static List<String> _ids(Object? v) =>
       v is List ? v.whereType<String>().toList() : const <String>[];

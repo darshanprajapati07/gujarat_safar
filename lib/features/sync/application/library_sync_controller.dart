@@ -1,5 +1,6 @@
 import '../../profile/domain/user_profile.dart';
 import '../../profile/application/user_profile_providers.dart';
+
 import 'dart:async';
 
 import 'package:firebase_auth/firebase_auth.dart';
@@ -143,9 +144,11 @@ class LibrarySyncController extends Notifier<SyncStatus> {
         await _apply(backup);
       }
       await _prefs.setString(linkedUidKey, uid);
-      await _prefs.setBool(dirtyKey, false);
-      _lastFingerprint = LibrarySnapshot.read(_prefs).fingerprint;
-      state = SyncStatus(SyncPhase.synced, DateTime.now());
+      if (state.phase != SyncPhase.failed) {
+        await _prefs.setBool(dirtyKey, false);
+        _lastFingerprint = LibrarySnapshot.read(_prefs).fingerprint;
+        state = SyncStatus(SyncPhase.synced, DateTime.now());
+      }
 
       _remoteSub = remote
           .watch(uid)
@@ -170,30 +173,50 @@ class LibrarySyncController extends Notifier<SyncStatus> {
 
   void _onLocalChange() {
     if (_applying || _uid == null) return;
+    // Each feature updates its state first and writes to storage right
+    // after, so look at storage once that write has happened. Reading it
+    // here would see the old library and miss the change.
+    scheduleMicrotask(_checkLocal);
+  }
+
+  void _checkLocal() {
+    if (_applying || _uid == null) return;
     if (LibrarySnapshot.read(_prefs).fingerprint == _lastFingerprint) return;
     _prefs.setBool(dirtyKey, true);
     _pushTimer?.cancel();
     _pushTimer = Timer(pushDelay, () {
       final String? uid = _uid;
-      if (uid != null) _push(uid, LibrarySnapshot.read(_prefs));
+      if (uid == null) return;
+      final LibrarySnapshot now = LibrarySnapshot.read(_prefs);
+      if (now.fingerprint != _lastFingerprint) _push(uid, now);
     });
   }
 
   Future<void> _push(String uid, LibrarySnapshot library) async {
     _lastFingerprint = library.fingerprint;
+    // Marked sent first; a failure reported later turns this back.
+    await _prefs.setBool(dirtyKey, false);
+    state = SyncStatus(SyncPhase.synced, DateTime.now());
     try {
       // Offline, Firestore keeps the write and completes it later; don't
       // wait for the server.
       unawaited(
-        ref
-            .read(libraryRemoteProvider)
-            .push(uid, library)
-            .catchError((Object e) => debugPrint('Library backup failed: $e')),
+        ref.read(libraryRemoteProvider).push(uid, library).catchError((
+          Object e,
+        ) {
+          // Refused or failed: keep the change marked as unsent so the
+          // next start sends it, and say so instead of "backed up".
+          debugPrint('Library backup failed: $e');
+          _prefs.setBool(dirtyKey, true);
+          if (_lastFingerprint == library.fingerprint) {
+            _lastFingerprint = null;
+          }
+          if (_uid == uid) state = const SyncStatus(SyncPhase.failed);
+        }),
       );
-      await _prefs.setBool(dirtyKey, false);
-      state = SyncStatus(SyncPhase.synced, DateTime.now());
     } catch (e) {
       debugPrint('Library backup failed: $e');
+      await _prefs.setBool(dirtyKey, true);
       state = const SyncStatus(SyncPhase.failed);
     }
   }
