@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ગુજરાત સફર · એકાઉન્ટ કાઢી નાખો / Delete account</title>
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>ગુજરાત સફર · એકાઉન્ટ કાઢી નાખો</h1>
+  <div class="muted">Gujarat Safar · Delete your account</div>
+</header>
+
+<p><b>એપમાંથી:</b> પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો.<br>
+<b>In the app:</b> Profile → Delete account.</p>
+
+<p>એપ ન હોય તો અહીં સાઇન ઇન કરીને કાઢી શકો. / Without the app, sign in here to delete it.</p>
+
+<div class="card">
+  <p><b>શું કાઢી નખાશે / What is deleted</b></p>
+  <ul>
+    <li>તમારું ગુજરાત સફર એકાઉન્ટ (ઇમેઇલ અને નામ) / Your Gujarat Safar account (email and name)</li>
+    <li>સાચવેલું, સફર, મુલાકાતો અને યાત્રાઓનો બેકઅપ / The backup of your saved items, journey, visits and trips</li>
+    <li>તમે મોકલેલાં સૂચનો / Suggestions you sent</li>
+  </ul>
+  <p class="muted">આ તરત અને કાયમ માટે થાય છે; પાછું લાવી શકાતું નથી. અમે કોઈ નકલ રાખતા નથી. ફોનમાં રહેલી માહિતી એપ કાઢી નાખવાથી જાય છે.<br>
+  This happens immediately and permanently; it cannot be undone. We keep no copy. Data stored on your phone is removed when you uninstall the app.</p>
+
+  <form id="form" autocomplete="on">
+    <label for="email">ઇમેઇલ / Email</label>
+    <input id="email" type="email" autocomplete="email" required>
+    <label for="password">પાસવર્ડ / Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <p><label style="font-weight:400"><input id="confirm" type="checkbox" style="width:auto;margin:0 6px 0 0">
+      હું સમજું છું કે આ પાછું લાવી શકાતું નથી. / I understand this cannot be undone.</label></p>
+    <button id="go" class="btn danger" type="submit">એકાઉન્ટ કાઢી નાખો / Delete account</button>
+  </form>
+  <div id="msg" class="hidden"></div>
+</div>
+
+<p class="muted">પાસવર્ડ ભૂલી ગયા? એપમાં સાઇન ઇન → “પાસવર્ડ ભૂલી ગયા” વાપરો. / Forgot your password? Use “Forgot password” on the app's sign-in screen.
+<br><a href="privacy.html">ગોપનીયતા નીતિ / Privacy policy</a></p>
+</main>
+<script src="delete.js"></script>
+</body>
+</html>

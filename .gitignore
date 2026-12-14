@@ -53,6 +53,7 @@ tools/admin/node_modules/
 
 tools/admin-panel/node_modules/
 tools/admin-panel/public/app.js
+tools/admin-panel/public/legal/delete.js
 # Stray / scratch files
 *.bak
 /gs_video_player.dart

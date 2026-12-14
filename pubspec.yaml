@@ -1,7 +1,7 @@
 name: gujarat_safar
 description: "ગુજરાત સફર - Discover, document and celebrate the living culture of Gujarat."
 publish_to: 'none'
-version: 0.1.0+1
+version: 1.0.0+1
 
 environment:
   sdk: ^3.13.4

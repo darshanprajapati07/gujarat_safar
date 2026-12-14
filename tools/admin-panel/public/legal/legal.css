@@ -1,0 +1,22 @@
+:root { --maroon:#8B1E2D; --cream:#FFF8E8; --white:#FFFDF7; --brown:#3B2922; --muted:#806B61; --border:#E8D8C4; --err:#B3261E; --ok:#236B55; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--cream); color:var(--brown); font:16px/1.6 system-ui, "Noto Sans Gujarati", sans-serif; }
+main { max-width:760px; margin:0 auto; padding:24px 18px 64px; }
+header { border-bottom:2px solid var(--maroon); padding-bottom:12px; margin-bottom:20px; }
+h1, h2 { font-family:"Noto Serif Gujarati", Georgia, serif; color:var(--maroon); line-height:1.3; }
+h1 { margin:0; font-size:28px; }
+h2 { font-size:20px; margin:28px 0 8px; }
+.lang { display:flex; gap:8px; margin-top:10px; }
+.lang a { color:var(--maroon); font-weight:600; }
+.card { background:var(--white); border:1px solid var(--border); border-radius:16px; padding:20px; margin:16px 0; }
+.muted { color:var(--muted); font-size:14px; }
+input { width:100%; padding:10px 12px; border:1px solid var(--muted); border-radius:10px; font:inherit; margin:6px 0 12px; background:var(--white); }
+label { font-weight:600; }
+.btn { background:var(--maroon); color:var(--cream); border:0; border-radius:12px; padding:11px 18px; font:inherit; font-weight:600; cursor:pointer; }
+.btn.danger { background:var(--err); }
+.btn:disabled { opacity:.5; cursor:default; }
+.msg { border-radius:12px; padding:10px 14px; margin-top:12px; }
+.msg.err { background:#FBE9E7; color:var(--err); }
+.msg.ok { background:#E6F2EE; color:var(--ok); }
+.hidden { display:none; }
+ul { padding-left:22px; }

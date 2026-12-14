@@ -26,7 +26,7 @@ rejected by Play Store.
 
 ## 3. Version
 
-Bump `version:` in `pubspec.yaml` for every upload, e.g. `0.1.0+1` → `0.1.1+2`
+The first release is `1.0.0+1`. Bump `version:` in `pubspec.yaml` for every upload, e.g. `1.0.0+1` → `1.0.1+2`
 (the number after `+` is the Play Store version code and must always increase).
 
 ## 4. Build
@@ -36,12 +36,20 @@ flutter build appbundle --release      # for Play Store  → build/app/outputs/b
 flutter build apk --release            # to install on a phone directly
 ```
 
-## 5. Play Console checklist
+## 5. Play Console
 
-- App name: ગુજરાત સફર / Gujarat Safar · package `com.gujaratsafar.gujarat_safar`
-- Privacy policy URL (the in-app Privacy screen text can be hosted on Firebase Hosting)
-- Data safety form: analytics & crash reports are **off until the user agrees**;
-  saved items and journey are stored only on the device; sign-in uses Firebase Auth (email).
-- Screenshots (phone), 512×512 icon, 1024×500 feature graphic
-- Content rating questionnaire, target audience
-- Start with **Internal testing**, then Closed testing, then Production.
+Listing text (Gujarati and English), the Data safety answers, the privacy
+policy and account-deletion URLs and the other App content forms are all in
+[PLAY_STORE.md](PLAY_STORE.md).
+
+Already handled in the build:
+- Android's own cloud backup is off (`allowBackup="false"` and
+  `data_extraction_rules.xml`); signed-in users restore from their account.
+- No advertising-ID permissions (the app has no ads).
+- Analytics and crash reports stay off until the user agrees.
+- The name under the icon is "ગુજરાત સફર" on Gujarati phones and
+  "Gujarat Safar" elsewhere.
+
+Start with **Internal testing**, then Closed testing, then Production. New
+personal developer accounts must run a closed test before Production; check
+the current rule in Play Console.

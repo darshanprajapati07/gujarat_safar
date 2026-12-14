@@ -10,9 +10,14 @@ const options = {
   logLevel: 'info',
 };
 
+// Public account-deletion page (Play Store requirement), kept separate so it
+// does not load the admin panel.
+const deletePage = { ...options, entryPoints: ['src/legal/delete.js'], outfile: 'public/legal/delete.js' };
+
 if (process.argv.includes('--watch')) {
   const ctx = await context(options);
   await ctx.watch();
 } else {
   await build(options);
+  await build(deletePage);
 }
