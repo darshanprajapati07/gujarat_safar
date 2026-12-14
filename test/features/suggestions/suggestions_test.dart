@@ -1,5 +1,6 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -36,9 +37,11 @@ class _Repo implements SuggestionsRepository {
     required String text,
     String? source,
     SuggestionTarget? target,
+    SuggestionDetails details = const SuggestionDetails(),
     required String lang,
     String? appVersion,
   }) async => sent.add(<String, Object?>{
+    'details': details.toJson(),
     'uid': uid,
     'kind': kind,
     'text': text,
@@ -85,6 +88,10 @@ Future<void> _pump(
         ),
       ),
       GoRoute(path: AppRoutes.login, builder: (_, __) => const Text('LOGIN')),
+      GoRoute(
+        path: AppRoutes.mySuggestions,
+        builder: (_, __) => const MySuggestionsScreen(),
+      ),
     ],
   );
   await tester.pumpWidget(
@@ -103,6 +110,16 @@ Future<void> _pump(
         routerConfig: router,
       ),
     ),
+  );
+  await tester.pumpAndSettle();
+}
+
+/// The phone's back button.
+Future<void> _systemBack(WidgetTester tester) async {
+  await tester.binding.defaultBinaryMessenger.handlePlatformMessage(
+    'flutter/navigation',
+    const JSONMethodCodec().encodeMethodCall(const MethodCall('popRoute')),
+    (_) {},
   );
   await tester.pumpAndSettle();
 }
@@ -172,25 +189,31 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('સુધારો સૂચવો'), findsOneWidget);
     expect(find.text('વિષય: ટેસ્ટ'), findsOneWidget);
+    // A correction has no kind tiles or name field.
+    expect(find.byKey(const ValueKey<String>('suggest-name')), findsNothing);
+
+    final Finder text = find.byKey(const ValueKey<String>('suggest-text'));
+    final Finder link = find.byKey(const ValueKey<String>('suggest-source'));
+    final Finder send = find.text('મોકલો');
 
     // Too short, then a bad link: nothing is sent.
-    await tester.enterText(find.byType(TextFormField).first, 'ખોટું');
-    await tester.enterText(find.byType(TextFormField).last, 'http://x.org');
-    await tester.tap(find.text('મોકલો'));
+    await tester.enterText(text, 'ખોટું');
+    await tester.enterText(link, 'http://x.org');
+    await tester.ensureVisible(send);
+    await tester.tap(send);
     await tester.pumpAndSettle();
     expect(find.text('ઓછામાં ઓછા 10 અક્ષર લખો.'), findsOneWidget);
     expect(find.text('https:// થી શરૂ થતી લિંક લખો'), findsOneWidget);
     expect(repo.sent, isEmpty);
 
-    await tester.enterText(
-      find.byType(TextFormField).first,
-      'ખુલવાનો સમય ખોટો લખેલો છે.',
-    );
-    await tester.enterText(
-      find.byType(TextFormField).last,
-      'https://example.org/hours',
-    );
-    await tester.tap(find.text('મોકલો'));
+    await tester.ensureVisible(find.text('સમય કે વિગત બદલાઈ'));
+    await tester.tap(find.text('સમય કે વિગત બદલાઈ'));
+    await tester.enterText(text, 'ખુલવાનો સમય ખોટો લખેલો છે.');
+    await tester.enterText(link, 'https://example.org/hours');
+    await tester.ensureVisible(find.text('ઓનલાઈન સ્રોત'));
+    await tester.tap(find.text('ઓનલાઈન સ્રોત'));
+    await tester.ensureVisible(send);
+    await tester.tap(send);
     await tester.pumpAndSettle();
     expect(repo.sent.single['uid'], 'u1');
     expect(repo.sent.single['kind'], SuggestionKind.correction);
@@ -199,26 +222,116 @@ void main() {
       'id': 'c1',
       'title': 'ટેસ્ટ',
     });
+    expect(repo.sent.single['details'], <String, Object?>{
+      'issue': 'changed',
+      'basis': 'online',
+    });
     expect(repo.sent.single['lang'], 'gu');
     expect(repo.sent.single['app'], '9.9.9');
-    expect(find.text('આભાર! અમારી ટીમ તમારું સૂચન તપાસશે.'), findsOneWidget);
-    expect(find.text('સુધારો સૂચવો'), findsNothing); // back on the page
+
+    // A thank-you, with a way to the list and back to the page.
+    expect(find.text('આભાર!'), findsOneWidget);
+    expect(find.text('બીજું સૂચન મોકલો'), findsNothing);
+    await tester.tap(find.text('પાછા જાઓ'));
+    await tester.pumpAndSettle();
+    expect(find.text('આ પાનામાં સુધારો સૂચવો'), findsOneWidget);
   });
 
-  testWidgets('new suggestion: pick a kind; guests are asked to sign in', (
+  testWidgets('leaving with unsent text asks first', (tester) async {
+    final _Repo repo = _Repo();
+    await _pump(
+      tester,
+      Builder(
+        builder: (BuildContext c) => TextButton(
+          onPressed: () => c.push(AppRoutes.suggest),
+          child: const Text('OPEN'),
+        ),
+      ),
+      repo: repo,
+    );
+    await tester.tap(find.text('OPEN'));
+    await tester.pumpAndSettle();
+    await tester.enterText(
+      find.byKey(const ValueKey<String>('suggest-name')),
+      'ટેસ્ટ વાવ',
+    );
+    await tester.pump();
+    await _systemBack(tester);
+    expect(find.text('સૂચન છોડી દેવું?'), findsOneWidget);
+    await tester.tap(find.text('લખતા રહો'));
+    await tester.pumpAndSettle();
+    expect(find.text('ટેસ્ટ વાવ'), findsOneWidget);
+    await _systemBack(tester);
+    await tester.tap(find.text('છોડી દો'));
+    await tester.pumpAndSettle();
+    expect(find.text('OPEN'), findsOneWidget);
+  });
+
+  testWidgets('new suggestion: kind, name, region, place, then thanks', (
     tester,
   ) async {
     final _Repo repo = _Repo();
     await _pump(tester, const SuggestScreen(), repo: repo);
+    expect(find.text('તમારું ગુજરાત, અમારી સાથે વહેંચો'), findsOneWidget);
     await tester.tap(find.text('કોઈ કારીગર'));
+    await tester.pumpAndSettle();
+    // The tips follow the kind.
+    expect(find.textContaining('તેમનો ફોન નંબર ન લખો'), findsOneWidget);
+
+    final Finder send = find.text('મોકલો');
     await tester.enterText(
-      find.byType(TextFormField).first,
-      'ભુજ પાસેના એક બાંધણી કારીગર.',
+      find.byKey(const ValueKey<String>('suggest-text')),
+      'બાંધણીનું કામ કરતા એક કારીગર.',
     );
-    await tester.tap(find.text('મોકલો'));
+    await tester.ensureVisible(send);
+    await tester.tap(send);
+    await tester.pumpAndSettle();
+    expect(find.text('નામ લખો'), findsOneWidget); // the name is needed
+    expect(repo.sent, isEmpty);
+
+    final Finder name = find.byKey(const ValueKey<String>('suggest-name'));
+    await tester.ensureVisible(name);
+    await tester.enterText(name, 'ટેસ્ટ કારીગર');
+    await tester.ensureVisible(find.text('કચ્છ'));
+    await tester.tap(find.text('કચ્છ'));
+    await tester.enterText(
+      find.byKey(const ValueKey<String>('suggest-place')),
+      'ટેસ્ટ ગામ',
+    );
+    await tester.ensureVisible(send);
+    await tester.tap(send);
     await tester.pumpAndSettle();
     expect(repo.sent.single['kind'], SuggestionKind.artisan);
     expect(repo.sent.single['target'], isNull);
+    expect(repo.sent.single['details'], <String, Object?>{
+      'name': 'ટેસ્ટ કારીગર',
+      'region': 'kutch',
+      'place': 'ટેસ્ટ ગામ',
+    });
+
+    // Thanks; "send another" starts a fresh form.
+    expect(find.text('આભાર!'), findsOneWidget);
+    await tester.tap(find.text('બીજું સૂચન મોકલો'));
+    await tester.pumpAndSettle();
+    expect(find.text('ટેસ્ટ કારીગર'), findsNothing);
+    expect(find.byKey(const ValueKey<String>('suggest-name')), findsOneWidget);
+  });
+
+  testWidgets('"other" ideas need no name or region', (tester) async {
+    final _Repo repo = _Repo();
+    await _pump(tester, const SuggestScreen(), repo: repo);
+    await tester.tap(find.text('બીજું કંઈ'));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey<String>('suggest-name')), findsNothing);
+    await tester.enterText(
+      find.byKey(const ValueKey<String>('suggest-text')),
+      'એપમાં ઑડિયો નકશો હોય તો સારું.',
+    );
+    await tester.ensureVisible(find.text('મોકલો'));
+    await tester.tap(find.text('મોકલો'));
+    await tester.pumpAndSettle();
+    expect(repo.sent.single['kind'], SuggestionKind.other);
+    expect(repo.sent.single['details'], isEmpty);
   });
 
   testWidgets('signed out: no form, a sign-in button', (tester) async {
@@ -250,16 +363,34 @@ void main() {
           kind: SuggestionKind.place,
           text: 'એક સ્થળ.',
           status: SuggestionStatus.newOne,
+          details: SuggestionDetails(name: 'ટેસ્ટ વાવ', region: 'kutch'),
         ),
       ];
     await _pump(tester, const MySuggestionsScreen(), repo: repo);
     expect(find.text('એપમાં ઉમેર્યું'), findsOneWidget);
     expect(find.text('તપાસની રાહ'), findsOneWidget);
-    expect(find.text('ટીમ તરફથી: સુધાર્યું'), findsOneWidget);
-    expect(find.textContaining('ટેસ્ટ'), findsOneWidget);
+    expect(find.text('ટીમ તરફથી'), findsOneWidget);
+    expect(find.text('સુધાર્યું'), findsOneWidget);
+    expect(find.text('ટેસ્ટ'), findsOneWidget); // the page a fix was for
+    expect(find.text('ટેસ્ટ વાવ'), findsOneWidget); // the suggested name
+    expect(find.textContaining('કચ્છ'), findsOneWidget);
+    expect(find.text('2 સૂચન · 1 એપમાં ઉમેર્યાં'), findsOneWidget);
 
+    // Deleting asks first; cancel keeps it.
     await tester.tap(find.byTooltip('કાઢી નાખો').first);
     await tester.pumpAndSettle();
+    await tester.tap(find.text('રદ કરો'));
+    await tester.pumpAndSettle();
+    expect(repo.deleted, isEmpty);
+    await tester.tap(find.byTooltip('કાઢી નાખો').first);
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(TextButton, 'કાઢી નાખો'));
+    await tester.pumpAndSettle();
     expect(repo.deleted, <String>['s1']);
+  });
+
+  testWidgets('my suggestions: empty list invites a first one', (tester) async {
+    await _pump(tester, const MySuggestionsScreen(), repo: _Repo());
+    expect(find.text('પહેલું સૂચન મોકલો'), findsOneWidget);
   });
 }

@@ -126,7 +126,8 @@ service cloud.firestore {
         return request.auth != null
           && d.keys().hasAll(['uid', 'kind', 'text', 'status', 'createdAt'])
           && d.keys().hasOnly(['uid', 'kind', 'text', 'source', 'target',
-                               'lang', 'app', 'status', 'createdAt'])
+                               'lang', 'app', 'status', 'createdAt',
+                               'name', 'region', 'place', 'issue', 'basis'])
           && d.uid == request.auth.uid
           && d.kind in ['correction', 'place', 'tradition', 'artisan', 'other']
           && d.text is string && d.text.size() >= 10 && d.text.size() <= 2000
@@ -139,6 +140,15 @@ service cloud.firestore {
                 && d.target.id is string && d.target.id.size() <= 100
                 && (!('title' in d.target)
                     || (d.target.title is string && d.target.title.size() <= 200))))
+          && (!('name' in d) || (d.name is string && d.name.size() > 0
+                                 && d.name.size() <= 120))
+          && (!('place' in d) || (d.place is string && d.place.size() > 0
+                                  && d.place.size() <= 120))
+          && (!('region' in d) || d.region in ['kutch', 'northGujarat',
+                'centralGujarat', 'eastGujarat', 'saurashtra', 'southGujarat'])
+          && (!('issue' in d) || d.issue in ['wrongInfo', 'spelling', 'photo',
+                                             'missing', 'changed', 'other'])
+          && (!('basis' in d) || d.basis in ['seen', 'local', 'online'])
           && (!('lang' in d) || d.lang in ['gu', 'en'])
           && (!('app' in d) || (d.app is string && d.app.size() <= 20))
           && d.status == 'new'

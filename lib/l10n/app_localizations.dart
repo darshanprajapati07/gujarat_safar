@@ -3703,6 +3703,342 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'આ મહિનાના બીજા ઉત્સવો'**
   String get eventsMoreThisMonth;
+
+  /// No description provided for @suggestHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું ગુજરાત, અમારી સાથે વહેંચો'**
+  String get suggestHeroTitle;
+
+  /// No description provided for @suggestHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'જે સ્થળ, કલા કે કારીગર એપમાં નથી, તે અમને જણાવો. અમારી ટીમ ખાતરી કરીને ઉમેરશે.'**
+  String get suggestHeroBody;
+
+  /// No description provided for @suggestFixHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પાનું વધુ સાચું બનાવો'**
+  String get suggestFixHeroTitle;
+
+  /// No description provided for @suggestFixHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કંઈ ખોટું, જૂનું કે અધૂરું લાગે તો જણાવો. ટીમ સ્રોત સાથે તપાસીને સુધારશે.'**
+  String get suggestFixHeroBody;
+
+  /// No description provided for @suggestStepSend.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે મોકલો'**
+  String get suggestStepSend;
+
+  /// No description provided for @suggestStepCheck.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટીમ તપાસે'**
+  String get suggestStepCheck;
+
+  /// No description provided for @suggestStepAdded.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપમાં ઉમેરાય'**
+  String get suggestStepAdded;
+
+  /// No description provided for @suggestSectionKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે શું સૂચવવા માંગો છો?'**
+  String get suggestSectionKind;
+
+  /// No description provided for @suggestSectionIssue.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું ખોટું છે?'**
+  String get suggestSectionIssue;
+
+  /// No description provided for @suggestSectionDetails.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિગતો'**
+  String get suggestSectionDetails;
+
+  /// No description provided for @suggestSectionText.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી વાત'**
+  String get suggestSectionText;
+
+  /// No description provided for @suggestSectionBasis.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમને કેવી રીતે ખબર?'**
+  String get suggestSectionBasis;
+
+  /// No description provided for @suggestKindPlaceHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'મંદિર, વાવ, કિલ્લો, ગામ'**
+  String get suggestKindPlaceHint;
+
+  /// No description provided for @suggestKindTraditionHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'કલા, નૃત્ય, ગીત, વાનગી'**
+  String get suggestKindTraditionHint;
+
+  /// No description provided for @suggestKindArtisanHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'હુન્નર સાચવતા લોકો'**
+  String get suggestKindArtisanHint;
+
+  /// No description provided for @suggestKindOtherHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપ માટે કોઈ વિચાર'**
+  String get suggestKindOtherHint;
+
+  /// No description provided for @suggestIssueWrongInfo.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખોટી માહિતી'**
+  String get suggestIssueWrongInfo;
+
+  /// No description provided for @suggestIssueSpelling.
+  ///
+  /// In gu, this message translates to:
+  /// **'જોડણી કે ભાષા'**
+  String get suggestIssueSpelling;
+
+  /// No description provided for @suggestIssuePhoto.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોટો'**
+  String get suggestIssuePhoto;
+
+  /// No description provided for @suggestIssueMissing.
+  ///
+  /// In gu, this message translates to:
+  /// **'માહિતી ખૂટે છે'**
+  String get suggestIssueMissing;
+
+  /// No description provided for @suggestIssueChanged.
+  ///
+  /// In gu, this message translates to:
+  /// **'સમય કે વિગત બદલાઈ'**
+  String get suggestIssueChanged;
+
+  /// No description provided for @suggestIssueOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજું'**
+  String get suggestIssueOther;
+
+  /// No description provided for @suggestNamePlace.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળનું નામ'**
+  String get suggestNamePlace;
+
+  /// No description provided for @suggestNameTradition.
+  ///
+  /// In gu, this message translates to:
+  /// **'કલા કે પરંપરાનું નામ'**
+  String get suggestNameTradition;
+
+  /// No description provided for @suggestNameArtisan.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરનું નામ કે તેમની કલા'**
+  String get suggestNameArtisan;
+
+  /// No description provided for @suggestNameNeeded.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ લખો'**
+  String get suggestNameNeeded;
+
+  /// No description provided for @suggestRegionLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'કયા પ્રદેશમાં? (વૈકલ્પિક)'**
+  String get suggestRegionLabel;
+
+  /// No description provided for @suggestPlaceLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગામ, શહેર કે જિલ્લો (વૈકલ્પિક)'**
+  String get suggestPlaceLabel;
+
+  /// No description provided for @suggestTipsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ લખશો તો ટીમને મદદ મળશે'**
+  String get suggestTipsTitle;
+
+  /// No description provided for @suggestTipsPlace.
+  ///
+  /// In gu, this message translates to:
+  /// **'તે શા માટે ખાસ છે\nનજીકનું ગામ કે કેવી રીતે પહોંચવું\nક્યારે જવું સારું'**
+  String get suggestTipsPlace;
+
+  /// No description provided for @suggestTipsTradition.
+  ///
+  /// In gu, this message translates to:
+  /// **'તે શું છે અને કેવી રીતે થાય છે\nક્યાં અને ક્યારે જોવા મળે\nકોણ તેને સાચવે છે'**
+  String get suggestTipsTradition;
+
+  /// No description provided for @suggestTipsArtisan.
+  ///
+  /// In gu, this message translates to:
+  /// **'તેઓ કઈ કલા કરે છે\nકયા ગામ કે શહેરમાં\nતેમનો ફોન નંબર ન લખો: ટીમ જાતે ખાતરી કરશે'**
+  String get suggestTipsArtisan;
+
+  /// No description provided for @suggestTipsCorrection.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું ખોટું કે અધૂરું છે\nસાચું શું હોવું જોઈએ\nતમને ક્યાંથી ખબર પડી'**
+  String get suggestTipsCorrection;
+
+  /// No description provided for @suggestTipsOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારો વિચાર\nતે કોને ઉપયોગી થશે'**
+  String get suggestTipsOther;
+
+  /// No description provided for @suggestBasisSeen.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેં જાતે જોયું છે'**
+  String get suggestBasisSeen;
+
+  /// No description provided for @suggestBasisLocal.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થાનિક જાણકારી'**
+  String get suggestBasisLocal;
+
+  /// No description provided for @suggestBasisOnline.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓનલાઈન સ્રોત'**
+  String get suggestBasisOnline;
+
+  /// No description provided for @suggestPrivacyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું સૂચન સુરક્ષિત છે'**
+  String get suggestPrivacyTitle;
+
+  /// No description provided for @suggestLeaveTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂચન છોડી દેવું?'**
+  String get suggestLeaveTitle;
+
+  /// No description provided for @suggestLeaveBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે લખેલું હજી મોકલાયું નથી અને ગુમાવાશે.'**
+  String get suggestLeaveBody;
+
+  /// No description provided for @suggestLeaveStay.
+  ///
+  /// In gu, this message translates to:
+  /// **'લખતા રહો'**
+  String get suggestLeaveStay;
+
+  /// No description provided for @suggestLeaveGo.
+  ///
+  /// In gu, this message translates to:
+  /// **'છોડી દો'**
+  String get suggestLeaveGo;
+
+  /// No description provided for @suggestThanksTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આભાર!'**
+  String get suggestThanksTitle;
+
+  /// No description provided for @suggestThanksBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું સૂચન ટીમ પાસે પહોંચી ગયું છે. તપાસ પછી જવાબ \"મારાં સૂચનો\"માં દેખાશે.'**
+  String get suggestThanksBody;
+
+  /// No description provided for @suggestThanksMine.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારાં સૂચનો જુઓ'**
+  String get suggestThanksMine;
+
+  /// No description provided for @suggestThanksAnother.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજું સૂચન મોકલો'**
+  String get suggestThanksAnother;
+
+  /// No description provided for @suggestThanksBack.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાછા જાઓ'**
+  String get suggestThanksBack;
+
+  /// No description provided for @suggestSignInTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂચન મોકલવા સાઇન ઇન કરો'**
+  String get suggestSignInTitle;
+
+  /// No description provided for @suggestRegister.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવું એકાઉન્ટ બનાવો'**
+  String get suggestRegister;
+
+  /// No description provided for @mySuggestionsCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count} સૂચન · {added} એપમાં ઉમેર્યાં'**
+  String mySuggestionsCount(int count, int added);
+
+  /// No description provided for @mySuggestionsFirst.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેલું સૂચન મોકલો'**
+  String get mySuggestionsFirst;
+
+  /// No description provided for @mySuggestionsEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે જાણતા હો એવું સ્થળ, કલા કે કારીગર એપમાં ઉમેરવામાં મદદ કરો.'**
+  String get mySuggestionsEmptyBody;
+
+  /// No description provided for @suggestDeleteConfirm.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ સૂચન કાઢી નાખવું?'**
+  String get suggestDeleteConfirm;
+
+  /// No description provided for @suggestDeleteBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટીમ તેને હવે જોઈ શકશે નહીં.'**
+  String get suggestDeleteBody;
+
+  /// No description provided for @suggestCancel.
+  ///
+  /// In gu, this message translates to:
+  /// **'રદ કરો'**
+  String get suggestCancel;
+
+  /// No description provided for @suggestTeamFrom.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટીમ તરફથી'**
+  String get suggestTeamFrom;
 }
 
 class _AppLocalizationsDelegate

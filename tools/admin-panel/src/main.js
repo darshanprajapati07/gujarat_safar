@@ -329,6 +329,11 @@ const SUGGEST_STATUS = {
   new: 'New', accepted: 'Accepted (checking)', declined: 'Declined', done: 'Done (in the app)',
 };
 const COL_OF_TARGET = new Set(COLLECTIONS);
+const SUGGEST_ISSUE = {
+  wrongInfo: 'Wrong information', spelling: 'Spelling or language', photo: 'Photo',
+  missing: 'Something missing', changed: 'Timings or details changed', other: 'Something else',
+};
+const SUGGEST_BASIS = { seen: 'Has seen it themselves', local: 'Local knowledge', online: 'An online source' };
 
 async function reviewSuggestion(s, status, note) {
   setMsg('info', ['Saving…']);
@@ -364,6 +369,14 @@ function renderSuggestions() {
       h('div', { class: 'hint' }, `${when(s.createdAt)} · ${SUGGEST_KIND[s.kind] || s.kind} · ${s.lang || ''} ${s.app ? `· app ${s.app}` : ''}`),
       t && h('p', {}, 'About: ', h('strong', {}, t.title || t.id), ' ', h('span', { class: 'mono' }, `(${t.col}/${t.id})`), ' ',
         canEdit && h('button', { class: 'btn small ghost', onclick: () => openEditor(t.col, t.id) }, 'Open draft')),
+      (s.name || s.region || s.place || s.issue || s.basis) && h('p', {},
+        ...[
+          s.name && ['Name', s.name],
+          s.issue && ['Problem', SUGGEST_ISSUE[s.issue] || s.issue],
+          s.place && ['Place', s.place],
+          s.region && ['Region', s.region],
+          s.basis && ['They know from', SUGGEST_BASIS[s.basis] || s.basis],
+        ].filter(Boolean).flatMap(([k, v], i) => [i ? ' · ' : '', `${k}: `, h('strong', {}, v)])),
       h('p', { style: 'white-space: pre-wrap' }, s.text || ''),
       s.source && h('p', {}, 'Source: ', h('a', { href: s.source, target: '_blank', rel: 'noopener noreferrer' }, s.source)),
       h('p', { class: 'hint' }, 'Check it against a reliable source before changing any content. Accepting does not publish anything.'),

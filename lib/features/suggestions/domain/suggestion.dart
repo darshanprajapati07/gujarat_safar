@@ -1,6 +1,59 @@
 /// What a suggestion is about.
 enum SuggestionKind { correction, place, tradition, artisan, other }
 
+/// For a correction: what kind of problem it is.
+enum CorrectionIssue { wrongInfo, spelling, photo, missing, changed, other }
+
+/// How the sender knows: helps the team decide how to check it.
+enum SuggestionBasis { seen, local, online }
+
+/// The structured part of a suggestion. Every field is optional.
+class SuggestionDetails {
+  const SuggestionDetails({
+    this.name,
+    this.region,
+    this.place,
+    this.issue,
+    this.basis,
+  });
+
+  static const int maxName = 120;
+
+  /// The place, tradition or artisan's name.
+  final String? name;
+
+  /// A region id, e.g. "kutch".
+  final String? region;
+
+  /// Village, town or city.
+  final String? place;
+  final CorrectionIssue? issue;
+  final SuggestionBasis? basis;
+
+  static String? _clean(String? v) {
+    final String t = (v ?? '').trim();
+    if (t.isEmpty) return null;
+    return t.length > maxName ? t.substring(0, maxName) : t;
+  }
+
+  Map<String, Object?> toJson() => <String, Object?>{
+    if (_clean(name) != null) 'name': _clean(name),
+    if (region != null) 'region': region,
+    if (_clean(place) != null) 'place': _clean(place),
+    if (issue != null) 'issue': issue!.name,
+    if (basis != null) 'basis': basis!.name,
+  };
+
+  static SuggestionDetails fromJson(Map<String, dynamic> d) =>
+      SuggestionDetails(
+        name: d['name'] is String ? d['name'] as String : null,
+        region: d['region'] is String ? d['region'] as String : null,
+        place: d['place'] is String ? d['place'] as String : null,
+        issue: CorrectionIssue.values.asNameMap()[d['issue']],
+        basis: SuggestionBasis.values.asNameMap()[d['basis']],
+      );
+}
+
 /// The team's answer so far.
 enum SuggestionStatus { newOne, accepted, declined, done }
 
@@ -44,6 +97,7 @@ class Suggestion {
     this.source,
     this.target,
     this.reviewNote,
+    this.details = const SuggestionDetails(),
   });
 
   static const int minText = 10;
@@ -59,6 +113,7 @@ class Suggestion {
 
   /// What the team wrote back, if anything.
   final String? reviewNote;
+  final SuggestionDetails details;
 
   static SuggestionStatus statusOf(Object? v) => switch (v) {
     'accepted' => SuggestionStatus.accepted,
@@ -85,6 +140,7 @@ class Suggestion {
           d['reviewNote'] is String && (d['reviewNote'] as String).isNotEmpty
           ? d['reviewNote'] as String
           : null,
+      details: SuggestionDetails.fromJson(d),
     );
   }
 }
@@ -107,6 +163,7 @@ abstract interface class SuggestionsRepository {
     required String text,
     String? source,
     SuggestionTarget? target,
+    SuggestionDetails details = const SuggestionDetails(),
     required String lang,
     String? appVersion,
   });

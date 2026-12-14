@@ -193,6 +193,18 @@ test('suggestions: signed-in users send well-formed ones, as themselves', async 
   await assertFails(setDoc(doc(alice, 'suggestions/s6'), suggestion('alice', { text: 'x'.repeat(2001) })));
   await assertFails(setDoc(doc(alice, 'suggestions/s7'), suggestion('alice', { source: 'http://example.org' })));
   await assertFails(setDoc(doc(alice, 'suggestions/s8'), suggestion('alice', { kind: 'publish' })));
+  // Structured details: allowed when well-formed, refused otherwise.
+  await assertSucceeds(setDoc(doc(alice, 'suggestions/s9'), suggestion('alice', {
+    name: 'Test place', region: 'kutch', place: 'Test village', basis: 'seen',
+  })));
+  await assertSucceeds(setDoc(doc(alice, 'suggestions/s10'), suggestion('alice', {
+    kind: 'correction', issue: 'wrongInfo',
+  })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s11'), suggestion('alice', { region: 'mumbai' })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s12'), suggestion('alice', { issue: 'spam' })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s13'), suggestion('alice', { name: 'x'.repeat(121) })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s14'), suggestion('alice', { basis: 'guess' })));
+  await assertFails(setDoc(doc(alice, 'suggestions/s15'), suggestion('alice', { phone: '123' })));
   await assertFails(setDoc(doc(alice, 'suggestions/s9'), suggestion('alice', { extra: 1 })));
   await assertFails(setDoc(doc(alice, 'suggestions/s10'), suggestion('alice', { createdAt: new Date(0) })));
   await assertFails(setDoc(doc(alice, 'suggestions/s11'), suggestion('alice', {

@@ -2135,4 +2135,189 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get eventsMoreThisMonth => 'More this month';
+
+  @override
+  String get suggestHeroTitle => 'Share your Gujarat with us';
+
+  @override
+  String get suggestHeroBody =>
+      'Tell us about a place, craft or artisan the app is missing. Our team checks it before adding it.';
+
+  @override
+  String get suggestFixHeroTitle => 'Help make this page right';
+
+  @override
+  String get suggestFixHeroBody =>
+      'Tell us if something is wrong, out of date or missing. The team checks it against a source before changing it.';
+
+  @override
+  String get suggestStepSend => 'You send it';
+
+  @override
+  String get suggestStepCheck => 'Team checks';
+
+  @override
+  String get suggestStepAdded => 'Added to app';
+
+  @override
+  String get suggestSectionKind => 'What would you like to suggest?';
+
+  @override
+  String get suggestSectionIssue => 'What\'s wrong?';
+
+  @override
+  String get suggestSectionDetails => 'Details';
+
+  @override
+  String get suggestSectionText => 'In your words';
+
+  @override
+  String get suggestSectionBasis => 'How do you know?';
+
+  @override
+  String get suggestKindPlaceHint => 'Temple, stepwell, fort, village';
+
+  @override
+  String get suggestKindTraditionHint => 'Craft, dance, song, food';
+
+  @override
+  String get suggestKindArtisanHint => 'People keeping a craft alive';
+
+  @override
+  String get suggestKindOtherHint => 'An idea for the app';
+
+  @override
+  String get suggestIssueWrongInfo => 'Wrong information';
+
+  @override
+  String get suggestIssueSpelling => 'Spelling or language';
+
+  @override
+  String get suggestIssuePhoto => 'Photo';
+
+  @override
+  String get suggestIssueMissing => 'Something missing';
+
+  @override
+  String get suggestIssueChanged => 'Timings or details changed';
+
+  @override
+  String get suggestIssueOther => 'Something else';
+
+  @override
+  String get suggestNamePlace => 'Name of the place';
+
+  @override
+  String get suggestNameTradition => 'Name of the craft or tradition';
+
+  @override
+  String get suggestNameArtisan => 'Artisan\'s name or craft';
+
+  @override
+  String get suggestNameNeeded => 'Write the name';
+
+  @override
+  String get suggestRegionLabel => 'Which region? (optional)';
+
+  @override
+  String get suggestPlaceLabel => 'Village, town or district (optional)';
+
+  @override
+  String get suggestTipsTitle => 'These help the team';
+
+  @override
+  String get suggestTipsPlace =>
+      'Why it\'s special\nThe nearest village or how to get there\nThe best time to go';
+
+  @override
+  String get suggestTipsTradition =>
+      'What it is and how it\'s done\nWhere and when you can see it\nWho keeps it alive';
+
+  @override
+  String get suggestTipsArtisan =>
+      'What craft they practise\nWhich village or town\nDon\'t write their phone number: the team checks for itself';
+
+  @override
+  String get suggestTipsCorrection =>
+      'What is wrong or missing\nWhat it should say\nWhere you learned it';
+
+  @override
+  String get suggestTipsOther => 'Your idea\nWho it would help';
+
+  @override
+  String get suggestBasisSeen => 'I\'ve seen it myself';
+
+  @override
+  String get suggestBasisLocal => 'Local knowledge';
+
+  @override
+  String get suggestBasisOnline => 'An online source';
+
+  @override
+  String get suggestPrivacyTitle => 'Your suggestion is safe';
+
+  @override
+  String get suggestLeaveTitle => 'Leave your suggestion?';
+
+  @override
+  String get suggestLeaveBody =>
+      'What you wrote hasn\'t been sent and will be lost.';
+
+  @override
+  String get suggestLeaveStay => 'Keep writing';
+
+  @override
+  String get suggestLeaveGo => 'Leave';
+
+  @override
+  String get suggestThanksTitle => 'Thank you!';
+
+  @override
+  String get suggestThanksBody =>
+      'Your suggestion has reached the team. Once it\'s checked, you\'ll see the answer in \"My suggestions\".';
+
+  @override
+  String get suggestThanksMine => 'See my suggestions';
+
+  @override
+  String get suggestThanksAnother => 'Send another';
+
+  @override
+  String get suggestThanksBack => 'Go back';
+
+  @override
+  String get suggestSignInTitle => 'Sign in to send a suggestion';
+
+  @override
+  String get suggestRegister => 'Create an account';
+
+  @override
+  String mySuggestionsCount(int count, int added) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count suggestions',
+      one: '1 suggestion',
+    );
+    return '$_temp0 · $added added to the app';
+  }
+
+  @override
+  String get mySuggestionsFirst => 'Send your first suggestion';
+
+  @override
+  String get mySuggestionsEmptyBody =>
+      'Help add a place, craft or artisan you know.';
+
+  @override
+  String get suggestDeleteConfirm => 'Delete this suggestion?';
+
+  @override
+  String get suggestDeleteBody => 'The team will no longer see it.';
+
+  @override
+  String get suggestCancel => 'Cancel';
+
+  @override
+  String get suggestTeamFrom => 'From the team';
 }

@@ -19,6 +19,7 @@ class FirestoreSuggestionsRepository implements SuggestionsRepository {
     required String text,
     String? source,
     SuggestionTarget? target,
+    SuggestionDetails details = const SuggestionDetails(),
     required String lang,
     String? appVersion,
   }) => _col.add(<String, Object?>{
@@ -27,6 +28,7 @@ class FirestoreSuggestionsRepository implements SuggestionsRepository {
     'text': text.trim(),
     if (source != null && source.trim().isNotEmpty) 'source': source.trim(),
     if (target != null) 'target': target.toJson(),
+    ...details.toJson(),
     'lang': lang == 'en' ? 'en' : 'gu',
     if (appVersion != null && appVersion.length <= 20) 'app': appVersion,
     'status': 'new',

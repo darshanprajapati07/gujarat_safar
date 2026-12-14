@@ -2067,4 +2067,182 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get eventsMoreThisMonth => 'આ મહિનાના બીજા ઉત્સવો';
+
+  @override
+  String get suggestHeroTitle => 'તમારું ગુજરાત, અમારી સાથે વહેંચો';
+
+  @override
+  String get suggestHeroBody =>
+      'જે સ્થળ, કલા કે કારીગર એપમાં નથી, તે અમને જણાવો. અમારી ટીમ ખાતરી કરીને ઉમેરશે.';
+
+  @override
+  String get suggestFixHeroTitle => 'આ પાનું વધુ સાચું બનાવો';
+
+  @override
+  String get suggestFixHeroBody =>
+      'કંઈ ખોટું, જૂનું કે અધૂરું લાગે તો જણાવો. ટીમ સ્રોત સાથે તપાસીને સુધારશે.';
+
+  @override
+  String get suggestStepSend => 'તમે મોકલો';
+
+  @override
+  String get suggestStepCheck => 'ટીમ તપાસે';
+
+  @override
+  String get suggestStepAdded => 'એપમાં ઉમેરાય';
+
+  @override
+  String get suggestSectionKind => 'તમે શું સૂચવવા માંગો છો?';
+
+  @override
+  String get suggestSectionIssue => 'શું ખોટું છે?';
+
+  @override
+  String get suggestSectionDetails => 'વિગતો';
+
+  @override
+  String get suggestSectionText => 'તમારી વાત';
+
+  @override
+  String get suggestSectionBasis => 'તમને કેવી રીતે ખબર?';
+
+  @override
+  String get suggestKindPlaceHint => 'મંદિર, વાવ, કિલ્લો, ગામ';
+
+  @override
+  String get suggestKindTraditionHint => 'કલા, નૃત્ય, ગીત, વાનગી';
+
+  @override
+  String get suggestKindArtisanHint => 'હુન્નર સાચવતા લોકો';
+
+  @override
+  String get suggestKindOtherHint => 'એપ માટે કોઈ વિચાર';
+
+  @override
+  String get suggestIssueWrongInfo => 'ખોટી માહિતી';
+
+  @override
+  String get suggestIssueSpelling => 'જોડણી કે ભાષા';
+
+  @override
+  String get suggestIssuePhoto => 'ફોટો';
+
+  @override
+  String get suggestIssueMissing => 'માહિતી ખૂટે છે';
+
+  @override
+  String get suggestIssueChanged => 'સમય કે વિગત બદલાઈ';
+
+  @override
+  String get suggestIssueOther => 'બીજું';
+
+  @override
+  String get suggestNamePlace => 'સ્થળનું નામ';
+
+  @override
+  String get suggestNameTradition => 'કલા કે પરંપરાનું નામ';
+
+  @override
+  String get suggestNameArtisan => 'કારીગરનું નામ કે તેમની કલા';
+
+  @override
+  String get suggestNameNeeded => 'નામ લખો';
+
+  @override
+  String get suggestRegionLabel => 'કયા પ્રદેશમાં? (વૈકલ્પિક)';
+
+  @override
+  String get suggestPlaceLabel => 'ગામ, શહેર કે જિલ્લો (વૈકલ્પિક)';
+
+  @override
+  String get suggestTipsTitle => 'આ લખશો તો ટીમને મદદ મળશે';
+
+  @override
+  String get suggestTipsPlace =>
+      'તે શા માટે ખાસ છે\nનજીકનું ગામ કે કેવી રીતે પહોંચવું\nક્યારે જવું સારું';
+
+  @override
+  String get suggestTipsTradition =>
+      'તે શું છે અને કેવી રીતે થાય છે\nક્યાં અને ક્યારે જોવા મળે\nકોણ તેને સાચવે છે';
+
+  @override
+  String get suggestTipsArtisan =>
+      'તેઓ કઈ કલા કરે છે\nકયા ગામ કે શહેરમાં\nતેમનો ફોન નંબર ન લખો: ટીમ જાતે ખાતરી કરશે';
+
+  @override
+  String get suggestTipsCorrection =>
+      'શું ખોટું કે અધૂરું છે\nસાચું શું હોવું જોઈએ\nતમને ક્યાંથી ખબર પડી';
+
+  @override
+  String get suggestTipsOther => 'તમારો વિચાર\nતે કોને ઉપયોગી થશે';
+
+  @override
+  String get suggestBasisSeen => 'મેં જાતે જોયું છે';
+
+  @override
+  String get suggestBasisLocal => 'સ્થાનિક જાણકારી';
+
+  @override
+  String get suggestBasisOnline => 'ઓનલાઈન સ્રોત';
+
+  @override
+  String get suggestPrivacyTitle => 'તમારું સૂચન સુરક્ષિત છે';
+
+  @override
+  String get suggestLeaveTitle => 'સૂચન છોડી દેવું?';
+
+  @override
+  String get suggestLeaveBody => 'તમે લખેલું હજી મોકલાયું નથી અને ગુમાવાશે.';
+
+  @override
+  String get suggestLeaveStay => 'લખતા રહો';
+
+  @override
+  String get suggestLeaveGo => 'છોડી દો';
+
+  @override
+  String get suggestThanksTitle => 'આભાર!';
+
+  @override
+  String get suggestThanksBody =>
+      'તમારું સૂચન ટીમ પાસે પહોંચી ગયું છે. તપાસ પછી જવાબ \"મારાં સૂચનો\"માં દેખાશે.';
+
+  @override
+  String get suggestThanksMine => 'મારાં સૂચનો જુઓ';
+
+  @override
+  String get suggestThanksAnother => 'બીજું સૂચન મોકલો';
+
+  @override
+  String get suggestThanksBack => 'પાછા જાઓ';
+
+  @override
+  String get suggestSignInTitle => 'સૂચન મોકલવા સાઇન ઇન કરો';
+
+  @override
+  String get suggestRegister => 'નવું એકાઉન્ટ બનાવો';
+
+  @override
+  String mySuggestionsCount(int count, int added) {
+    return '$count સૂચન · $added એપમાં ઉમેર્યાં';
+  }
+
+  @override
+  String get mySuggestionsFirst => 'પહેલું સૂચન મોકલો';
+
+  @override
+  String get mySuggestionsEmptyBody =>
+      'તમે જાણતા હો એવું સ્થળ, કલા કે કારીગર એપમાં ઉમેરવામાં મદદ કરો.';
+
+  @override
+  String get suggestDeleteConfirm => 'આ સૂચન કાઢી નાખવું?';
+
+  @override
+  String get suggestDeleteBody => 'ટીમ તેને હવે જોઈ શકશે નહીં.';
+
+  @override
+  String get suggestCancel => 'રદ કરો';
+
+  @override
+  String get suggestTeamFrom => 'ટીમ તરફથી';
 }
