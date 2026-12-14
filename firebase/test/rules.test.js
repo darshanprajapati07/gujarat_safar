@@ -225,3 +225,52 @@ test('suggestions: own ones are private; staff review; users cannot change statu
   await assertFails(deleteDoc(doc(ed, 'suggestions/s1')));
   await assertSucceeds(deleteDoc(doc(alice, 'suggestions/s1')));
 });
+
+// User profiles: profiles/{uid}. Test data only.
+const profile = (extra = {}) => ({
+  schema: 1, fullName: 'Test User', homeArea: 'gujarat', district: 'kutch',
+  interests: ['crafts'], language: 'gu',
+  acceptedTermsAt: serverTimestamp(), createdAt: serverTimestamp(),
+  updatedAt: serverTimestamp(), ...extra,
+});
+
+test('profiles: only the owner reads, writes or deletes', async () => {
+  await assertSucceeds(setDoc(doc(asUser('alice'), 'profiles/alice'), profile()));
+  await assertSucceeds(getDoc(doc(asUser('alice'), 'profiles/alice')));
+  await assertFails(getDoc(doc(asUser('bob'), 'profiles/alice')));
+  await assertFails(getDoc(doc(anon(), 'profiles/alice')));
+  await assertFails(getDoc(doc(asRole('verifier'), 'profiles/alice')));
+  await assertFails(setDoc(doc(asUser('bob'), 'profiles/alice'), profile()));
+  await assertFails(getDocs(collection(asUser('alice'), 'profiles')));
+  await assertFails(deleteDoc(doc(asUser('bob'), 'profiles/alice')));
+  await assertSucceeds(deleteDoc(doc(asUser('alice'), 'profiles/alice')));
+});
+
+test('profiles: shape and values are checked', async () => {
+  const db = asUser('alice');
+  const ref = doc(db, 'profiles/alice');
+  await assertFails(setDoc(ref, profile({ extra: 1 })));
+  await assertFails(setDoc(ref, profile({ fullName: 'A' })));
+  await assertFails(setDoc(ref, profile({ phone: 'call me' })));
+  await assertFails(setDoc(ref, profile({ homeArea: 'moon' })));
+  await assertFails(setDoc(ref, profile({ ageGroup: 'age5' })));
+  await assertFails(setDoc(ref, profile({ language: 'fr' })));
+  await assertFails(setDoc(ref, profile({ about: 'x'.repeat(201) })));
+  await assertFails(setDoc(ref, profile({ createdAt: new Date(0) })));
+  const noTerms = profile();
+  delete noTerms.acceptedTermsAt;
+  await assertFails(setDoc(ref, noTerms));
+  await assertSucceeds(setDoc(ref, profile({
+    phone: '+919800000000', city: 'Bhuj', ageGroup: 'age25to34', about: 'Hi',
+  })));
+});
+
+test('profiles: updates keep the sign-up dates', async () => {
+  const db = asUser('alice');
+  const ref = doc(db, 'profiles/alice');
+  await assertSucceeds(setDoc(ref, profile()));
+  await assertSucceeds(updateDoc(ref, { city: 'Bhuj', updatedAt: serverTimestamp() }));
+  await assertFails(updateDoc(ref, { city: 'Bhuj' })); // updatedAt not set
+  await assertFails(updateDoc(ref, { createdAt: serverTimestamp(), updatedAt: serverTimestamp() }));
+  await assertFails(updateDoc(ref, { acceptedTermsAt: new Date(0), updatedAt: serverTimestamp() }));
+});

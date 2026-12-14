@@ -640,7 +640,7 @@ class AppLocalizationsGu extends AppLocalizations {
       'ફક્ત તમારી મંજૂરી હોય તો જ મોકલાય છે. તેમાં ફોનનું મોડેલ, એપનું સંસ્કરણ, ક્રેશની વિગતો અને રેન્ડમ એપ ID હોય છે. સેટિંગ્સમાંથી ગમે ત્યારે બંધ કરી શકાય છે.';
 
   @override
-  String get authLoginTitle => 'સાදර આવકાર';
+  String get authLoginTitle => 'સાદર આવકાર';
 
   @override
   String get authLoginSubtitle => 'ગુજરાતની સાંસ્કૃતિક સફર માટે સાઇન ઇન કરો';
@@ -1561,4 +1561,250 @@ class AppLocalizationsGu extends AppLocalizations {
   @override
   String get privacyAccountBody =>
       'તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ Google Firebaseમાં તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તે ફક્ત તમે જ વાંચી શકો. તમે મોકલેલાં સૂચનો પણ તમારા એકાઉન્ટ ID સાથે ત્યાં રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) બેકઅપ અને સૂચનો દૂર થાય છે.';
+
+  @override
+  String signupStepOf(int step, int total) {
+    return 'પગલું $step / $total';
+  }
+
+  @override
+  String get signupStepAccount => 'ખાતું';
+
+  @override
+  String get signupStepAbout => 'તમારા વિશે';
+
+  @override
+  String get signupStepInterests => 'રસના વિષયો';
+
+  @override
+  String get signupAccountIntro =>
+      'તમારું નામ, ઈમેઇલ અને પાસવર્ડ લખો. ઈમેઇલ અને પાસવર્ડથી તમે ગમે ત્યારે સાઇન ઇન કરી શકશો.';
+
+  @override
+  String get signupAboutIntro =>
+      'આ માહિતીથી ગુજરાત સફર તમારા માટે વધુ ઉપયોગી બને છે. તે ફક્ત તમે જ જોઈ શકો છો.';
+
+  @override
+  String get signupInterestsIntro =>
+      'ગુજરાતની કઈ બાબતોમાં તમને રસ છે? જેટલા ગમે તેટલા પસંદ કરો.';
+
+  @override
+  String get signupNext => 'આગળ';
+
+  @override
+  String get signupBack => 'પાછળ';
+
+  @override
+  String signupWelcome(String name) {
+    return 'સ્વાગત છે, $name!';
+  }
+
+  @override
+  String get signupVerifySent => 'તમારા ઈમેઇલ પર ખાતરી માટેની લિંક મોકલી છે.';
+
+  @override
+  String get signupProfileSaveFailed =>
+      'ખાતું બન્યું, પણ માહિતી સાચવી શકાઈ નહીં. પ્રોફાઇલમાંથી ફરી પ્રયાસ કરો.';
+
+  @override
+  String get signupEditEmail => 'ઈમેઇલ બદલો';
+
+  @override
+  String get signupConsent =>
+      'હું 13 વર્ષ કે તેથી વધુ ઉંમરનો/ની છું અને ગોપનીયતા નીતિ સાથે સહમત છું.';
+
+  @override
+  String get signupConsentRequired => 'આગળ વધવા માટે આ સ્વીકારવું જરૂરી છે';
+
+  @override
+  String get signupReadPrivacy => 'ગોપનીયતા નીતિ વાંચો';
+
+  @override
+  String get authValPasswordRule =>
+      'ઓછામાં ઓછા 8 અક્ષર રાખો, જેમાં અક્ષર અને અંક બંને હોય';
+
+  @override
+  String get authPasswordHelp => 'ઓછામાં ઓછા 8 અક્ષર, અક્ષર અને અંક બંને સાથે';
+
+  @override
+  String get authPasswordWeak => 'નબળો પાસવર્ડ';
+
+  @override
+  String get authPasswordFair => 'ઠીક પાસવર્ડ';
+
+  @override
+  String get authPasswordStrong => 'મજબૂત પાસવર્ડ';
+
+  @override
+  String get authErrorTooMany =>
+      'ઘણા પ્રયાસો થયા. થોડી વાર પછી ફરી પ્રયાસ કરો.';
+
+  @override
+  String get authErrorNetwork => 'ઇન્ટરનેટ કનેક્શન નથી. ફરી પ્રયાસ કરો.';
+
+  @override
+  String get authErrorDisabled => 'આ ખાતું બંધ કરાયું છે';
+
+  @override
+  String get profileFieldPhone => 'મોબાઇલ નંબર';
+
+  @override
+  String get profilePhoneHint => '+91 98XXXXXXXX';
+
+  @override
+  String get profilePhoneHelp =>
+      'વૈકલ્પિક. ફક્ત તમારી પ્રોફાઇલમાં રહે છે; અમે કૉલ કે SMS કરતા નથી.';
+
+  @override
+  String get profileValPhone => 'સાચો મોબાઇલ નંબર લખો (7 થી 15 અંક)';
+
+  @override
+  String get profileFieldFrom => 'તમે ક્યાંથી છો?';
+
+  @override
+  String get homeAreaGujarat => 'ગુજરાત';
+
+  @override
+  String get homeAreaIndia => 'ભારતનું બીજું રાજ્ય';
+
+  @override
+  String get homeAreaAbroad => 'વિદેશ';
+
+  @override
+  String get profileFieldDistrict => 'જિલ્લો';
+
+  @override
+  String get profileDistrictHint => 'તમારો જિલ્લો પસંદ કરો';
+
+  @override
+  String get profileFieldState => 'રાજ્ય';
+
+  @override
+  String get profileFieldCountry => 'દેશ';
+
+  @override
+  String get profileFieldCity => 'શહેર કે ગામ';
+
+  @override
+  String get profileFieldAge => 'ઉંમર';
+
+  @override
+  String get profileFieldLanguage => 'એપની ભાષા';
+
+  @override
+  String get profileFieldAbout => 'મારા વિશે';
+
+  @override
+  String get profileAboutHint => 'ગુજરાત સાથે તમારો નાતો, એક-બે વાક્યમાં';
+
+  @override
+  String get profileFieldInterests => 'રસના વિષયો';
+
+  @override
+  String get profileOptional => 'વૈકલ્પિક';
+
+  @override
+  String get profileJoinTitle => 'ગુજરાત સફરમાં જોડાઓ';
+
+  @override
+  String get profileJoinBenefitBackup =>
+      'તમારો સંગ્રહ, સફર અને યાત્રાઓ દરેક ફોન પર સુરક્ષિત';
+
+  @override
+  String get profileJoinBenefitInterests => 'તમારા રસ મુજબ ગુજરાત શોધો';
+
+  @override
+  String get profileJoinBenefitSuggest => 'સુધારા અને નવાં સ્થળો સૂચવો';
+
+  @override
+  String profileMemberSince(String date) {
+    return '$dateથી સભ્ય';
+  }
+
+  @override
+  String get profileEmailVerified => 'ખાતરી થયેલ';
+
+  @override
+  String get profileEmailNotVerified => 'ઈમેઇલની ખાતરી બાકી છે';
+
+  @override
+  String get profileVerifyResend => 'લિંક ફરી મોકલો';
+
+  @override
+  String get profileVerifyCheck => 'મેં ખાતરી કરી';
+
+  @override
+  String get profileVerifyStill => 'હજી ખાતરી થઈ નથી. ઈમેઇલમાંની લિંક ખોલો.';
+
+  @override
+  String get profileVerifyDone => 'ઈમેઇલની ખાતરી થઈ ગઈ';
+
+  @override
+  String get profileEdit => 'પ્રોફાઇલ બદલો';
+
+  @override
+  String get profileDetails => 'મારી માહિતી';
+
+  @override
+  String get profileNotAdded => 'ઉમેર્યું નથી';
+
+  @override
+  String get profileStatRegions => 'પ્રદેશ';
+
+  @override
+  String get profileStatSaved => 'સાચવેલું';
+
+  @override
+  String get profileStatVisited => 'મુલાકાત';
+
+  @override
+  String get profileCompleteTitle => 'તમારી પ્રોફાઇલ પૂરી કરો';
+
+  @override
+  String get profileCompleteBody =>
+      'થોડી માહિતી ઉમેરો જેથી ગુજરાત સફર તમારા માટે વધુ ઉપયોગી બને.';
+
+  @override
+  String get profileCompleteButton => 'પ્રોફાઇલ પૂરી કરો';
+
+  @override
+  String get profileSectionActivity => 'મારી પ્રવૃત્તિ';
+
+  @override
+  String get profileSectionApp => 'એપ';
+
+  @override
+  String get profileSectionAccount => 'ખાતું';
+
+  @override
+  String get profileChangePassword => 'પાસવર્ડ બદલો';
+
+  @override
+  String profileChangePasswordBody(String email) {
+    return '$email પર પાસવર્ડ બદલવાની લિંક મોકલીએ?';
+  }
+
+  @override
+  String get profileSend => 'મોકલો';
+
+  @override
+  String get profileSave => 'સાચવો';
+
+  @override
+  String get profileSaved => 'પ્રોફાઇલ સાચવી';
+
+  @override
+  String get profileSaveFailed => 'પ્રોફાઇલ સાચવી શકાઈ નહીં. ફરી પ્રયાસ કરો.';
+
+  @override
+  String get profileSignedOut => 'તમે સાઇન આઉટ થયા';
+
+  @override
+  String get profileLoadFailed => 'પ્રોફાઇલ લોડ થઈ નહીં';
+
+  @override
+  String get authShowPassword => 'પાસવર્ડ બતાવો';
+
+  @override
+  String get authHidePassword => 'પાસવર્ડ છુપાવો';
 }

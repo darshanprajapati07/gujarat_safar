@@ -26,6 +26,7 @@ import '../../features/journey/presentation/journey_screen.dart';
 import '../../features/onboarding/presentation/onboarding_screen.dart';
 import '../../features/products/presentation/product_detail_screen.dart';
 import '../../features/profile/presentation/about_screen.dart';
+import '../../features/profile/presentation/edit_profile_screen.dart';
 import '../../features/profile/presentation/privacy_screen.dart';
 import '../../features/profile/presentation/profile_screen.dart';
 import '../../features/profile/presentation/settings_screen.dart';
@@ -150,6 +151,11 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                 path: AppRoutes.offlineSegment,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
                     _tabSlidePage(state, const OfflinePacksScreen()),
+              ),
+              GoRoute(
+                path: AppRoutes.editSegment,
+                pageBuilder: (BuildContext context, GoRouterState state) =>
+                    _tabSlidePage(state, const EditProfileScreen()),
               ),
               GoRoute(
                 path: AppRoutes.privacySegment,

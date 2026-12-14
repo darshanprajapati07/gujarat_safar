@@ -1247,7 +1247,7 @@ abstract class AppLocalizations {
   /// No description provided for @authLoginTitle.
   ///
   /// In gu, this message translates to:
-  /// **'સાදර આવકાર'**
+  /// **'સાદર આવકાર'**
   String get authLoginTitle;
 
   /// No description provided for @authLoginSubtitle.
@@ -2803,6 +2803,462 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ Google Firebaseમાં તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તે ફક્ત તમે જ વાંચી શકો. તમે મોકલેલાં સૂચનો પણ તમારા એકાઉન્ટ ID સાથે ત્યાં રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) બેકઅપ અને સૂચનો દૂર થાય છે.'**
   String get privacyAccountBody;
+
+  /// No description provided for @signupStepOf.
+  ///
+  /// In gu, this message translates to:
+  /// **'પગલું {step} / {total}'**
+  String signupStepOf(int step, int total);
+
+  /// No description provided for @signupStepAccount.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાતું'**
+  String get signupStepAccount;
+
+  /// No description provided for @signupStepAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા વિશે'**
+  String get signupStepAbout;
+
+  /// No description provided for @signupStepInterests.
+  ///
+  /// In gu, this message translates to:
+  /// **'રસના વિષયો'**
+  String get signupStepInterests;
+
+  /// No description provided for @signupAccountIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું નામ, ઈમેઇલ અને પાસવર્ડ લખો. ઈમેઇલ અને પાસવર્ડથી તમે ગમે ત્યારે સાઇન ઇન કરી શકશો.'**
+  String get signupAccountIntro;
+
+  /// No description provided for @signupAboutIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ માહિતીથી ગુજરાત સફર તમારા માટે વધુ ઉપયોગી બને છે. તે ફક્ત તમે જ જોઈ શકો છો.'**
+  String get signupAboutIntro;
+
+  /// No description provided for @signupInterestsIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતની કઈ બાબતોમાં તમને રસ છે? જેટલા ગમે તેટલા પસંદ કરો.'**
+  String get signupInterestsIntro;
+
+  /// No description provided for @signupNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ'**
+  String get signupNext;
+
+  /// No description provided for @signupBack.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાછળ'**
+  String get signupBack;
+
+  /// No description provided for @signupWelcome.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્વાગત છે, {name}!'**
+  String signupWelcome(String name);
+
+  /// No description provided for @signupVerifySent.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ઈમેઇલ પર ખાતરી માટેની લિંક મોકલી છે.'**
+  String get signupVerifySent;
+
+  /// No description provided for @signupProfileSaveFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાતું બન્યું, પણ માહિતી સાચવી શકાઈ નહીં. પ્રોફાઇલમાંથી ફરી પ્રયાસ કરો.'**
+  String get signupProfileSaveFailed;
+
+  /// No description provided for @signupEditEmail.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈમેઇલ બદલો'**
+  String get signupEditEmail;
+
+  /// No description provided for @signupConsent.
+  ///
+  /// In gu, this message translates to:
+  /// **'હું 13 વર્ષ કે તેથી વધુ ઉંમરનો/ની છું અને ગોપનીયતા નીતિ સાથે સહમત છું.'**
+  String get signupConsent;
+
+  /// No description provided for @signupConsentRequired.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ વધવા માટે આ સ્વીકારવું જરૂરી છે'**
+  String get signupConsentRequired;
+
+  /// No description provided for @signupReadPrivacy.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગોપનીયતા નીતિ વાંચો'**
+  String get signupReadPrivacy;
+
+  /// No description provided for @authValPasswordRule.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓછામાં ઓછા 8 અક્ષર રાખો, જેમાં અક્ષર અને અંક બંને હોય'**
+  String get authValPasswordRule;
+
+  /// No description provided for @authPasswordHelp.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓછામાં ઓછા 8 અક્ષર, અક્ષર અને અંક બંને સાથે'**
+  String get authPasswordHelp;
+
+  /// No description provided for @authPasswordWeak.
+  ///
+  /// In gu, this message translates to:
+  /// **'નબળો પાસવર્ડ'**
+  String get authPasswordWeak;
+
+  /// No description provided for @authPasswordFair.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઠીક પાસવર્ડ'**
+  String get authPasswordFair;
+
+  /// No description provided for @authPasswordStrong.
+  ///
+  /// In gu, this message translates to:
+  /// **'મજબૂત પાસવર્ડ'**
+  String get authPasswordStrong;
+
+  /// No description provided for @authErrorTooMany.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઘણા પ્રયાસો થયા. થોડી વાર પછી ફરી પ્રયાસ કરો.'**
+  String get authErrorTooMany;
+
+  /// No description provided for @authErrorNetwork.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઇન્ટરનેટ કનેક્શન નથી. ફરી પ્રયાસ કરો.'**
+  String get authErrorNetwork;
+
+  /// No description provided for @authErrorDisabled.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ખાતું બંધ કરાયું છે'**
+  String get authErrorDisabled;
+
+  /// No description provided for @profileFieldPhone.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોબાઇલ નંબર'**
+  String get profileFieldPhone;
+
+  /// No description provided for @profilePhoneHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'+91 98XXXXXXXX'**
+  String get profilePhoneHint;
+
+  /// No description provided for @profilePhoneHelp.
+  ///
+  /// In gu, this message translates to:
+  /// **'વૈકલ્પિક. ફક્ત તમારી પ્રોફાઇલમાં રહે છે; અમે કૉલ કે SMS કરતા નથી.'**
+  String get profilePhoneHelp;
+
+  /// No description provided for @profileValPhone.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચો મોબાઇલ નંબર લખો (7 થી 15 અંક)'**
+  String get profileValPhone;
+
+  /// No description provided for @profileFieldFrom.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે ક્યાંથી છો?'**
+  String get profileFieldFrom;
+
+  /// No description provided for @homeAreaGujarat.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત'**
+  String get homeAreaGujarat;
+
+  /// No description provided for @homeAreaIndia.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભારતનું બીજું રાજ્ય'**
+  String get homeAreaIndia;
+
+  /// No description provided for @homeAreaAbroad.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિદેશ'**
+  String get homeAreaAbroad;
+
+  /// No description provided for @profileFieldDistrict.
+  ///
+  /// In gu, this message translates to:
+  /// **'જિલ્લો'**
+  String get profileFieldDistrict;
+
+  /// No description provided for @profileDistrictHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારો જિલ્લો પસંદ કરો'**
+  String get profileDistrictHint;
+
+  /// No description provided for @profileFieldState.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાજ્ય'**
+  String get profileFieldState;
+
+  /// No description provided for @profileFieldCountry.
+  ///
+  /// In gu, this message translates to:
+  /// **'દેશ'**
+  String get profileFieldCountry;
+
+  /// No description provided for @profileFieldCity.
+  ///
+  /// In gu, this message translates to:
+  /// **'શહેર કે ગામ'**
+  String get profileFieldCity;
+
+  /// No description provided for @profileFieldAge.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉંમર'**
+  String get profileFieldAge;
+
+  /// No description provided for @profileFieldLanguage.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપની ભાષા'**
+  String get profileFieldLanguage;
+
+  /// No description provided for @profileFieldAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારા વિશે'**
+  String get profileFieldAbout;
+
+  /// No description provided for @profileAboutHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સાથે તમારો નાતો, એક-બે વાક્યમાં'**
+  String get profileAboutHint;
+
+  /// No description provided for @profileFieldInterests.
+  ///
+  /// In gu, this message translates to:
+  /// **'રસના વિષયો'**
+  String get profileFieldInterests;
+
+  /// No description provided for @profileOptional.
+  ///
+  /// In gu, this message translates to:
+  /// **'વૈકલ્પિક'**
+  String get profileOptional;
+
+  /// No description provided for @profileJoinTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફરમાં જોડાઓ'**
+  String get profileJoinTitle;
+
+  /// No description provided for @profileJoinBenefitBackup.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારો સંગ્રહ, સફર અને યાત્રાઓ દરેક ફોન પર સુરક્ષિત'**
+  String get profileJoinBenefitBackup;
+
+  /// No description provided for @profileJoinBenefitInterests.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા રસ મુજબ ગુજરાત શોધો'**
+  String get profileJoinBenefitInterests;
+
+  /// No description provided for @profileJoinBenefitSuggest.
+  ///
+  /// In gu, this message translates to:
+  /// **'સુધારા અને નવાં સ્થળો સૂચવો'**
+  String get profileJoinBenefitSuggest;
+
+  /// No description provided for @profileMemberSince.
+  ///
+  /// In gu, this message translates to:
+  /// **'{date}થી સભ્ય'**
+  String profileMemberSince(String date);
+
+  /// No description provided for @profileEmailVerified.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાતરી થયેલ'**
+  String get profileEmailVerified;
+
+  /// No description provided for @profileEmailNotVerified.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈમેઇલની ખાતરી બાકી છે'**
+  String get profileEmailNotVerified;
+
+  /// No description provided for @profileVerifyResend.
+  ///
+  /// In gu, this message translates to:
+  /// **'લિંક ફરી મોકલો'**
+  String get profileVerifyResend;
+
+  /// No description provided for @profileVerifyCheck.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેં ખાતરી કરી'**
+  String get profileVerifyCheck;
+
+  /// No description provided for @profileVerifyStill.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી ખાતરી થઈ નથી. ઈમેઇલમાંની લિંક ખોલો.'**
+  String get profileVerifyStill;
+
+  /// No description provided for @profileVerifyDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈમેઇલની ખાતરી થઈ ગઈ'**
+  String get profileVerifyDone;
+
+  /// No description provided for @profileEdit.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રોફાઇલ બદલો'**
+  String get profileEdit;
+
+  /// No description provided for @profileDetails.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી માહિતી'**
+  String get profileDetails;
+
+  /// No description provided for @profileNotAdded.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉમેર્યું નથી'**
+  String get profileNotAdded;
+
+  /// No description provided for @profileStatRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get profileStatRegions;
+
+  /// No description provided for @profileStatSaved.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલું'**
+  String get profileStatSaved;
+
+  /// No description provided for @profileStatVisited.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાત'**
+  String get profileStatVisited;
+
+  /// No description provided for @profileCompleteTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી પ્રોફાઇલ પૂરી કરો'**
+  String get profileCompleteTitle;
+
+  /// No description provided for @profileCompleteBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'થોડી માહિતી ઉમેરો જેથી ગુજરાત સફર તમારા માટે વધુ ઉપયોગી બને.'**
+  String get profileCompleteBody;
+
+  /// No description provided for @profileCompleteButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રોફાઇલ પૂરી કરો'**
+  String get profileCompleteButton;
+
+  /// No description provided for @profileSectionActivity.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી પ્રવૃત્તિ'**
+  String get profileSectionActivity;
+
+  /// No description provided for @profileSectionApp.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપ'**
+  String get profileSectionApp;
+
+  /// No description provided for @profileSectionAccount.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાતું'**
+  String get profileSectionAccount;
+
+  /// No description provided for @profileChangePassword.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ બદલો'**
+  String get profileChangePassword;
+
+  /// No description provided for @profileChangePasswordBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'{email} પર પાસવર્ડ બદલવાની લિંક મોકલીએ?'**
+  String profileChangePasswordBody(String email);
+
+  /// No description provided for @profileSend.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોકલો'**
+  String get profileSend;
+
+  /// No description provided for @profileSave.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવો'**
+  String get profileSave;
+
+  /// No description provided for @profileSaved.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રોફાઇલ સાચવી'**
+  String get profileSaved;
+
+  /// No description provided for @profileSaveFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રોફાઇલ સાચવી શકાઈ નહીં. ફરી પ્રયાસ કરો.'**
+  String get profileSaveFailed;
+
+  /// No description provided for @profileSignedOut.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે સાઇન આઉટ થયા'**
+  String get profileSignedOut;
+
+  /// No description provided for @profileLoadFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રોફાઇલ લોડ થઈ નહીં'**
+  String get profileLoadFailed;
+
+  /// No description provided for @authShowPassword.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ બતાવો'**
+  String get authShowPassword;
+
+  /// No description provided for @authHidePassword.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસવર્ડ છુપાવો'**
+  String get authHidePassword;
 }
 
 class _AppLocalizationsDelegate

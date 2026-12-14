@@ -73,6 +73,46 @@ service cloud.firestore {
       allow create, update: if owner() && validLibrary();
     }
 
+    // Each user's own profile, filled in at sign-up. Only that user can
+    // read or change it; staff have no access. Nothing here is public.
+    match /profiles/{uid} {
+      function owner() { return request.auth != null && request.auth.uid == uid; }
+      function optStr(d, k, max) {
+        return !(k in d) || (d[k] is string && d[k].size() >= 1 && d[k].size() <= max);
+      }
+      function validProfile() {
+        let d = request.resource.data;
+        return d.keys().hasAll(['schema', 'fullName', 'homeArea', 'interests',
+                                'language', 'acceptedTermsAt', 'createdAt',
+                                'updatedAt'])
+          && d.keys().hasOnly(['schema', 'fullName', 'phone', 'homeArea',
+                               'district', 'place', 'city', 'ageGroup',
+                               'interests', 'language', 'about',
+                               'acceptedTermsAt', 'createdAt', 'updatedAt'])
+          && d.schema == 1
+          && d.fullName is string && d.fullName.size() >= 2 && d.fullName.size() <= 60
+          && (!('phone' in d) || (d.phone is string && d.phone.matches('[+]?[0-9]{7,15}')))
+          && d.homeArea in ['gujarat', 'india', 'abroad']
+          && (!('district' in d) || (d.district is string
+                                    && d.district.matches('[a-z_]{2,30}')))
+          && optStr(d, 'place', 60)
+          && optStr(d, 'city', 60)
+          && (!('ageGroup' in d) || d.ageGroup in ['age13to17', 'age18to24',
+                'age25to34', 'age35to49', 'age50to64', 'age65plus'])
+          && d.interests is list && d.interests.size() <= 10
+          && d.language in ['gu', 'en']
+          && optStr(d, 'about', 200)
+          && d.updatedAt == request.time;
+      }
+      allow read, delete: if owner();
+      allow create: if owner() && validProfile()
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.acceptedTermsAt == request.time;
+      allow update: if owner() && validProfile()
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.acceptedTermsAt == resource.data.acceptedTermsAt;
+    }
+
     // Suggestions from app users (a correction, or a place, tradition or
     // artisan to add). Signed-in users send them and see their own; staff
     // review them. Nothing here is ever published: the team adds content

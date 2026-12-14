@@ -96,6 +96,8 @@ abstract final class AppRoutes {
   static const String profileAbout = '$profile/$aboutSegment';
   static const String profilePrivacy = '$profile/$privacySegment';
   static const String offlineSegment = 'offline';
+  static const String editSegment = 'edit';
+  static const String profileEdit = '$profile/$editSegment';
   static const String profileOffline = '$profile/$offlineSegment';
 
   // Dev & Preview routes

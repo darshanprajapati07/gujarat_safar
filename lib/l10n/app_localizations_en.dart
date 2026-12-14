@@ -1589,4 +1589,253 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get privacyAccountBody =>
       'Your saved items, journey, visited places and trips are backed up to your account in Google Firebase, so they come back on a new phone. Only you can read them. Suggestions you send are stored there too, with your account ID, for the Gujarat Safar team to review. Deleting your account (Profile → Delete account) removes the backup and your suggestions.';
+
+  @override
+  String signupStepOf(int step, int total) {
+    return 'Step $step of $total';
+  }
+
+  @override
+  String get signupStepAccount => 'Account';
+
+  @override
+  String get signupStepAbout => 'About you';
+
+  @override
+  String get signupStepInterests => 'Interests';
+
+  @override
+  String get signupAccountIntro =>
+      'Enter your name, email and a password. You\'ll use your email and password to sign in.';
+
+  @override
+  String get signupAboutIntro =>
+      'This helps Gujarat Safar suit you better. Only you can see it.';
+
+  @override
+  String get signupInterestsIntro =>
+      'What about Gujarat interests you? Pick as many as you like.';
+
+  @override
+  String get signupNext => 'Next';
+
+  @override
+  String get signupBack => 'Back';
+
+  @override
+  String signupWelcome(String name) {
+    return 'Welcome, $name!';
+  }
+
+  @override
+  String get signupVerifySent =>
+      'We\'ve sent a verification link to your email.';
+
+  @override
+  String get signupProfileSaveFailed =>
+      'Your account was created, but your details couldn\'t be saved. Try again from Profile.';
+
+  @override
+  String get signupEditEmail => 'Change email';
+
+  @override
+  String get signupConsent =>
+      'I\'m 13 or older and I agree to the privacy policy.';
+
+  @override
+  String get signupConsentRequired => 'Please accept this to continue';
+
+  @override
+  String get signupReadPrivacy => 'Read the privacy policy';
+
+  @override
+  String get authValPasswordRule =>
+      'Use at least 8 characters, with letters and numbers';
+
+  @override
+  String get authPasswordHelp =>
+      'At least 8 characters, with letters and numbers';
+
+  @override
+  String get authPasswordWeak => 'Weak password';
+
+  @override
+  String get authPasswordFair => 'Fair password';
+
+  @override
+  String get authPasswordStrong => 'Strong password';
+
+  @override
+  String get authErrorTooMany =>
+      'Too many attempts. Please wait a little and try again.';
+
+  @override
+  String get authErrorNetwork => 'No internet connection. Please try again.';
+
+  @override
+  String get authErrorDisabled => 'This account has been disabled';
+
+  @override
+  String get profileFieldPhone => 'Mobile number';
+
+  @override
+  String get profilePhoneHint => '+91 98XXXXXXXX';
+
+  @override
+  String get profilePhoneHelp =>
+      'Optional. Kept on your profile only; we never call or text.';
+
+  @override
+  String get profileValPhone => 'Enter a valid mobile number (7 to 15 digits)';
+
+  @override
+  String get profileFieldFrom => 'Where are you from?';
+
+  @override
+  String get homeAreaGujarat => 'Gujarat';
+
+  @override
+  String get homeAreaIndia => 'Elsewhere in India';
+
+  @override
+  String get homeAreaAbroad => 'Abroad';
+
+  @override
+  String get profileFieldDistrict => 'District';
+
+  @override
+  String get profileDistrictHint => 'Choose your district';
+
+  @override
+  String get profileFieldState => 'State';
+
+  @override
+  String get profileFieldCountry => 'Country';
+
+  @override
+  String get profileFieldCity => 'City or village';
+
+  @override
+  String get profileFieldAge => 'Age group';
+
+  @override
+  String get profileFieldLanguage => 'App language';
+
+  @override
+  String get profileFieldAbout => 'About me';
+
+  @override
+  String get profileAboutHint => 'Your connection to Gujarat, in a line or two';
+
+  @override
+  String get profileFieldInterests => 'Interests';
+
+  @override
+  String get profileOptional => 'Optional';
+
+  @override
+  String get profileJoinTitle => 'Join Gujarat Safar';
+
+  @override
+  String get profileJoinBenefitBackup =>
+      'Your collection, journey and trips, safe on every phone';
+
+  @override
+  String get profileJoinBenefitInterests => 'Discover Gujarat by what you love';
+
+  @override
+  String get profileJoinBenefitSuggest => 'Suggest corrections and new places';
+
+  @override
+  String profileMemberSince(String date) {
+    return 'Member since $date';
+  }
+
+  @override
+  String get profileEmailVerified => 'Verified';
+
+  @override
+  String get profileEmailNotVerified => 'Email not verified';
+
+  @override
+  String get profileVerifyResend => 'Resend link';
+
+  @override
+  String get profileVerifyCheck => 'I\'ve verified';
+
+  @override
+  String get profileVerifyStill =>
+      'Not verified yet. Open the link in your email.';
+
+  @override
+  String get profileVerifyDone => 'Your email is verified';
+
+  @override
+  String get profileEdit => 'Edit profile';
+
+  @override
+  String get profileDetails => 'My details';
+
+  @override
+  String get profileNotAdded => 'Not added';
+
+  @override
+  String get profileStatRegions => 'Regions';
+
+  @override
+  String get profileStatSaved => 'Saved';
+
+  @override
+  String get profileStatVisited => 'Visited';
+
+  @override
+  String get profileCompleteTitle => 'Complete your profile';
+
+  @override
+  String get profileCompleteBody =>
+      'Add a few details so Gujarat Safar can suit you better.';
+
+  @override
+  String get profileCompleteButton => 'Complete profile';
+
+  @override
+  String get profileSectionActivity => 'My activity';
+
+  @override
+  String get profileSectionApp => 'App';
+
+  @override
+  String get profileSectionAccount => 'Account';
+
+  @override
+  String get profileChangePassword => 'Change password';
+
+  @override
+  String profileChangePasswordBody(String email) {
+    return 'Send a link to change your password to $email?';
+  }
+
+  @override
+  String get profileSend => 'Send';
+
+  @override
+  String get profileSave => 'Save';
+
+  @override
+  String get profileSaved => 'Profile saved';
+
+  @override
+  String get profileSaveFailed => 'Couldn\'t save your profile. Try again.';
+
+  @override
+  String get profileSignedOut => 'You\'re signed out';
+
+  @override
+  String get profileLoadFailed => 'Couldn\'t load your profile';
+
+  @override
+  String get authShowPassword => 'Show password';
+
+  @override
+  String get authHidePassword => 'Hide password';
 }

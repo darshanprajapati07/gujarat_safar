@@ -3,6 +3,9 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../l10n/app_localizations.dart';
+import '../../profile/application/user_profile_providers.dart';
+import '../../profile/data/profile_repository.dart';
+import '../../profile/domain/user_profile.dart';
 
 /// Provides the [FirebaseAuth] instance.
 final Provider<FirebaseAuth> firebaseAuthProvider =
@@ -49,27 +52,27 @@ class AuthController extends Notifier<AsyncValue<void>> {
     }
   }
 
-  /// Registers a new user with full name, email, and password.
-  Future<bool> registerWithEmailAndPassword({
-    required String fullName,
+  /// Creates the account, then the user's profile, then sends the email
+  /// verification link. Returns false only when the account itself could
+  /// not be created; a profile that failed to save is reported through
+  /// [lastProfileSaveFailed] so the user can finish it from Profile.
+  Future<bool> register({
     required String email,
     required String password,
+    required UserProfile profile,
   }) async {
     state = const AsyncValue<void>.loading();
+    lastProfileSaveFailed = false;
+    final User? user;
     try {
-      final UserCredential credential =
-          await _auth.createUserWithEmailAndPassword(
-        email: email.trim(),
-        password: password,
-      );
-      if (credential.user != null) {
-        await credential.user!.updateDisplayName(fullName.trim());
-        await credential.user!.reload();
-      }
-      state = const AsyncValue<void>.data(null);
-      return true;
+      final UserCredential credential = await _auth
+          .createUserWithEmailAndPassword(
+            email: email.trim(),
+            password: password,
+          );
+      user = credential.user;
     } on FirebaseAuthException catch (e, st) {
-      debugPrint('Auth register error: ${e.code} - ${e.message}');
+      debugPrint('Auth register error: ${e.code}');
       state = AsyncValue<void>.error(e, st);
       return false;
     } catch (e, st) {
@@ -77,6 +80,73 @@ class AuthController extends Notifier<AsyncValue<void>> {
       state = AsyncValue<void>.error(e, st);
       return false;
     }
+    if (user != null) {
+      try {
+        await user.updateDisplayName(profile.fullName.trim());
+      } catch (e) {
+        debugPrint('Display name not set: $e');
+      }
+      try {
+        final ProfileRepository? repo = ref.read(profileRepositoryProvider);
+        if (repo == null) throw StateError('No database');
+        await repo.create(user.uid, profile);
+      } catch (e) {
+        debugPrint('Profile not saved: $e');
+        lastProfileSaveFailed = true;
+      }
+      try {
+        await user.sendEmailVerification();
+      } catch (e) {
+        debugPrint('Verification email not sent: $e');
+      }
+    }
+    state = const AsyncValue<void>.data(null);
+    return true;
+  }
+
+  /// Set by [register] when the account was made but its profile wasn't.
+  bool lastProfileSaveFailed = false;
+
+  /// Sends the email verification link again.
+  Future<bool> resendVerification() async {
+    try {
+      await _auth.currentUser?.sendEmailVerification();
+      return true;
+    } catch (e) {
+      debugPrint('Verification email not sent: $e');
+      return false;
+    }
+  }
+
+  /// Reloads the user and says whether their email is now verified.
+  Future<bool> refreshEmailVerified() async {
+    final User? user = _auth.currentUser;
+    if (user == null) return false;
+    try {
+      await user.reload();
+    } catch (e) {
+      debugPrint('Reload failed: $e');
+    }
+    return _auth.currentUser?.emailVerified ?? false;
+  }
+
+  /// Sign-up passwords: at least 8 characters with a letter and a digit.
+  static bool isStrongEnough(String password) =>
+      password.length >= 8 &&
+      RegExp(r'[A-Za-z]').hasMatch(password) &&
+      RegExp(r'[0-9]').hasMatch(password);
+
+  /// 0 weak, 1 fair, 2 strong: a rough guide shown while typing.
+  static int strength(String password) {
+    if (!isStrongEnough(password)) return 0;
+    int score = 0;
+    if (password.length >= 12) score++;
+    if (RegExp(r'[^A-Za-z0-9]').hasMatch(password)) score++;
+    if (RegExp(r'[A-Z]').hasMatch(password) &&
+        RegExp(r'[a-z]').hasMatch(password)) {
+      score++;
+    }
+    return score >= 2 ? 2 : 1;
   }
 
   /// Sends a password reset email.
@@ -109,6 +179,10 @@ class AuthController extends Notifier<AsyncValue<void>> {
     }
   }
 
+  /// The Firebase error code, or '' for anything else.
+  static String errorCode(Object? error) =>
+      error is FirebaseAuthException ? error.code : '';
+
   /// Helper method to resolve [FirebaseAuthException] to localized strings.
   static String parseAuthError(Object? error, AppLocalizations l10n) {
     if (error is FirebaseAuthException) {
@@ -124,8 +198,14 @@ class AuthController extends Notifier<AsyncValue<void>> {
           return l10n.authErrorWeakPassword;
         case 'invalid-email':
           return l10n.authErrorInvalidEmail;
+        case 'too-many-requests':
+          return l10n.authErrorTooMany;
+        case 'network-request-failed':
+          return l10n.authErrorNetwork;
+        case 'user-disabled':
+          return l10n.authErrorDisabled;
         default:
-          return error.message ?? l10n.authErrorDefault;
+          return l10n.authErrorDefault;
       }
     }
     return l10n.authErrorDefault;
