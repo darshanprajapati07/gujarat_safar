@@ -16,6 +16,9 @@ class GSKiteRefresh extends StatefulWidget {
     this.semanticsLabel,
   });
 
+  /// Shortest time the kite stays up, so a fast refresh is still visible.
+  static const Duration minFlight = Duration(milliseconds: 900);
+
   final Future<void> Function() onRefresh;
   final Widget child;
   final String? semanticsLabel;
@@ -45,8 +48,14 @@ class _GSKiteRefreshState extends State<GSKiteRefresh>
   Future<void> _refresh() async {
     setState(() => _refreshing = true);
     if (!MediaQuery.disableAnimationsOf(context)) _fly.repeat();
+    final bool animate = !MediaQuery.disableAnimationsOf(context);
     try {
-      await widget.onRefresh();
+      // Cached content can refresh in a few milliseconds; keep the kite in
+      // the air long enough to be seen as feedback.
+      await Future.wait<void>(<Future<void>>[
+        widget.onRefresh(),
+        if (animate) Future<void>.delayed(GSKiteRefresh.minFlight),
+      ]);
     } finally {
       if (mounted) {
         _fly.stop();
