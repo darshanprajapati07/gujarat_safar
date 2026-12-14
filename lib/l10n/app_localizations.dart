@@ -4039,6 +4039,96 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'ટીમ તરફથી'**
   String get suggestTeamFrom;
+
+  /// No description provided for @routesTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તૈયાર યાત્રા માર્ગ'**
+  String get routesTitle;
+
+  /// No description provided for @routesSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફરની ટીમે તપાસીને બનાવેલા'**
+  String get routesSubtitle;
+
+  /// No description provided for @routesForRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'{region}ના તૈયાર માર્ગ'**
+  String routesForRegion(String region);
+
+  /// No description provided for @routeMeta.
+  ///
+  /// In gu, this message translates to:
+  /// **'{days} દિવસ · {stops} સ્થળ'**
+  String routeMeta(int days, int stops);
+
+  /// No description provided for @routeByTeam.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટીમે તપાસેલો માર્ગ'**
+  String get routeByTeam;
+
+  /// No description provided for @routeBestTime.
+  ///
+  /// In gu, this message translates to:
+  /// **'જવાનો સારો સમય'**
+  String get routeBestTime;
+
+  /// No description provided for @routeTips.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટીમની સલાહ'**
+  String get routeTips;
+
+  /// No description provided for @routeDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ {n}'**
+  String routeDay(int n);
+
+  /// No description provided for @routeCopy.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી યાત્રામાં ઉમેરો'**
+  String get routeCopy;
+
+  /// No description provided for @routeCopied.
+  ///
+  /// In gu, this message translates to:
+  /// **'\"{title}\" તમારી યાત્રાઓમાં ઉમેર્યો'**
+  String routeCopied(String title);
+
+  /// No description provided for @routeCopyFull.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રાઓની મર્યાદા પૂરી થઈ. કોઈ જૂની યાત્રા કાઢી નાખો.'**
+  String get routeCopyFull;
+
+  /// No description provided for @routeCopyNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી નકલમાં સ્થળો ઉમેરી, કાઢી કે ફેરવી શકો છો.'**
+  String get routeCopyNote;
+
+  /// No description provided for @routeView.
+  ///
+  /// In gu, this message translates to:
+  /// **'જુઓ'**
+  String get routeView;
+
+  /// No description provided for @routeNotFound.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ માર્ગ હવે ઉપલબ્ધ નથી.'**
+  String get routeNotFound;
+
+  /// No description provided for @routeCheckTimes.
+  ///
+  /// In gu, this message translates to:
+  /// **'જતાં પહેલાં સમય અને ખુલવાના દિવસો તપાસી લો.'**
+  String get routeCheckTimes;
 }
 
 class _AppLocalizationsDelegate

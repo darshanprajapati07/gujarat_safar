@@ -13,7 +13,7 @@ final productRepositoryProvider = Provider<ProductRepository>((ref) {
   return FirestoreProductRepository(ref.watch(firestoreProvider));
 });
 
-final productItemProvider =
-FutureProvider.autoDispose.family<ProductItem?, String>(
+final productItemProvider = FutureProvider.autoDispose
+    .family<ProductItem?, String>(
       (ref, id) => ref.watch(productRepositoryProvider).load(id),
-);
+    );

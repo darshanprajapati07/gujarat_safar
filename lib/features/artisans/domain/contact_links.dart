@@ -74,8 +74,10 @@ abstract final class ContactLinks {
     String? subject,
   }) {
     final Uri? call = phone(contact.phone);
-    final Uri? whatsApp =
-        ContactLinks.whatsApp(contact.whatsapp, message: message);
+    final Uri? whatsApp = ContactLinks.whatsApp(
+      contact.whatsapp,
+      message: message,
+    );
     final Uri? mail = email(contact.email, subject: subject, body: message);
     final Uri? site = website(contact.website);
     return <ContactAction>[

@@ -26,6 +26,7 @@ import '../../explore/presentation/region_presentation.dart';
 import '../../journey/application/journey_recorder.dart';
 import '../application/region_providers.dart';
 import '../../offline/presentation/offline_widgets.dart';
+import '../../routes/presentation/route_card.dart';
 
 class RegionScreen extends ConsumerWidget {
   const RegionScreen({super.key, required this.region});
@@ -80,6 +81,10 @@ class RegionScreen extends ConsumerWidget {
             const SizedBox(height: AppSpacing.xxl),
             RegionTripCard(region: region, places: info.value!.places),
           ],
+          RoutesShelf(
+            region: region,
+            padding: const EdgeInsets.only(top: AppSpacing.xxl),
+          ),
           // Offer a pack once there is something to save (or one exists).
           if (info.value?.hasContent ?? false) ...<Widget>[
             const SizedBox(height: AppSpacing.xxl),

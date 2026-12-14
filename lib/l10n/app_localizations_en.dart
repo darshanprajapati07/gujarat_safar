@@ -2320,4 +2320,71 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get suggestTeamFrom => 'From the team';
+
+  @override
+  String get routesTitle => 'Ready-made routes';
+
+  @override
+  String get routesSubtitle => 'Planned and checked by the Gujarat Safar team';
+
+  @override
+  String routesForRegion(String region) {
+    return 'Ready-made routes in $region';
+  }
+
+  @override
+  String routeMeta(int days, int stops) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: '$days days',
+      one: '1 day',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      stops,
+      locale: localeName,
+      other: '$stops stops',
+      one: '1 stop',
+    );
+    return '$_temp0 · $_temp1';
+  }
+
+  @override
+  String get routeByTeam => 'Checked by the team';
+
+  @override
+  String get routeBestTime => 'Best time to go';
+
+  @override
+  String get routeTips => 'Tips from the team';
+
+  @override
+  String routeDay(int n) {
+    return 'Day $n';
+  }
+
+  @override
+  String get routeCopy => 'Copy to my trips';
+
+  @override
+  String routeCopied(String title) {
+    return '\"$title\" added to your trips';
+  }
+
+  @override
+  String get routeCopyFull =>
+      'You\'ve reached the trip limit. Delete an old trip first.';
+
+  @override
+  String get routeCopyNote =>
+      'You can add, remove or reorder stops in your copy.';
+
+  @override
+  String get routeView => 'View';
+
+  @override
+  String get routeNotFound => 'This route is no longer available.';
+
+  @override
+  String get routeCheckTimes => 'Check timings and opening days before you go.';
 }

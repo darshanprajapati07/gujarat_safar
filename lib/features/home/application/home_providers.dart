@@ -14,5 +14,5 @@ final homeRepositoryProvider = Provider<HomeRepository>((ref) {
 });
 
 final homeContentProvider = FutureProvider.autoDispose<HomeContent>(
-      (ref) => ref.watch(homeRepositoryProvider).load(),
+  (ref) => ref.watch(homeRepositoryProvider).load(),
 );

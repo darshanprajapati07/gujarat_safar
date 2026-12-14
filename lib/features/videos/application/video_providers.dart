@@ -14,5 +14,5 @@ final videoRepositoryProvider = Provider<VideoRepository>((ref) {
 });
 
 final videoItemProvider = FutureProvider.autoDispose.family<VideoItem?, String>(
-      (ref, id) => ref.watch(videoRepositoryProvider).load(id),
+  (ref, id) => ref.watch(videoRepositoryProvider).load(id),
 );

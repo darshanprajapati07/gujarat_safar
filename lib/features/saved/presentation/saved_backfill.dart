@@ -32,12 +32,12 @@ class _SavedBackfillState extends ConsumerState<SavedBackfill> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
-      final bool needsTitle = ref.read(savedItemsProvider).any(
+      final bool needsTitle = ref
+          .read(savedItemsProvider)
+          .any(
             (SavedItem i) =>
-        i.kind == widget.kind &&
-            i.id == widget.id &&
-            i.savedAt == null,
-      );
+                i.kind == widget.kind && i.id == widget.id && i.savedAt == null,
+          );
       if (needsTitle) {
         ref
             .read(savedSnapshotsProvider.notifier)

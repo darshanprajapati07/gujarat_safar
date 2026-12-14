@@ -16,9 +16,9 @@ class FirestoreCategoryRepository implements CategoryRepository {
 
   @override
   Future<PagedResult<FeaturedItem>> load(
-      CultureCategory category, {
-        Object? after,
-      }) async {
+    CultureCategory category, {
+    Object? after,
+  }) async {
     if (category == CultureCategory.localProducts) {
       Query<Map<String, dynamic>> productQuery = _db
           .collection(FirestoreCollections.products)
@@ -27,17 +27,19 @@ class FirestoreCategoryRepository implements CategoryRepository {
       if (after is DocumentSnapshot<Map<String, dynamic>>) {
         productQuery = productQuery.startAfterDocument(after);
       }
-      final QuerySnapshot<Map<String, dynamic>> productSnap =
-          await productQuery.get();
+      final QuerySnapshot<Map<String, dynamic>> productSnap = await productQuery
+          .get();
       final List<FeaturedItem> productItems = productSnap.docs
-          .map((QueryDocumentSnapshot<Map<String, dynamic>> d) =>
-              ContentMappers.summary(
-                d.id,
-                d.data(),
-                FeaturedKind.product,
-                titleField: 'name',
-                subtitleField: 'craftCategory',
-              ))
+          .map(
+            (QueryDocumentSnapshot<Map<String, dynamic>> d) =>
+                ContentMappers.summary(
+                  d.id,
+                  d.data(),
+                  FeaturedKind.product,
+                  titleField: 'name',
+                  subtitleField: 'craftCategory',
+                ),
+          )
           .whereType<FeaturedItem>()
           .toList();
 
@@ -49,11 +51,13 @@ class FirestoreCategoryRepository implements CategoryRepository {
       if (after is DocumentSnapshot<Map<String, dynamic>>) {
         cultureQuery = cultureQuery.startAfterDocument(after);
       }
-      final QuerySnapshot<Map<String, dynamic>> cultureSnap =
-          await cultureQuery.get();
+      final QuerySnapshot<Map<String, dynamic>> cultureSnap = await cultureQuery
+          .get();
       final List<FeaturedItem> cultureItems = cultureSnap.docs
-          .map((QueryDocumentSnapshot<Map<String, dynamic>> d) =>
-              ContentMappers.summary(d.id, d.data(), FeaturedKind.culture))
+          .map(
+            (QueryDocumentSnapshot<Map<String, dynamic>> d) =>
+                ContentMappers.summary(d.id, d.data(), FeaturedKind.culture),
+          )
           .whereType<FeaturedItem>()
           .toList();
 
@@ -82,8 +86,8 @@ class FirestoreCategoryRepository implements CategoryRepository {
       items: snap.docs
           .map(
             (QueryDocumentSnapshot<Map<String, dynamic>> d) =>
-            ContentMappers.summary(d.id, d.data(), FeaturedKind.culture),
-      )
+                ContentMappers.summary(d.id, d.data(), FeaturedKind.culture),
+          )
           .whereType<FeaturedItem>()
           .toList(),
       cursor: snap.docs.isEmpty ? after : snap.docs.last,

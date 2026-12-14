@@ -14,17 +14,20 @@ class FirestoreArtisanRepository implements ArtisanRepository {
   final FirebaseFirestore _db;
 
   @override
-  Future<ArtisanItem?> load(String id) => notFoundIfDenied<ArtisanItem>(() async {
-    final DocumentSnapshot<Map<String, dynamic>> doc =
-    await _db.collection(FirestoreCollections.artisans).doc(id).get();
-    final Map<String, dynamic>? data = doc.data();
-    if (data == null) return null;
-    return ContentMappers.artisan(
-      doc.id,
-      data,
-      contact: await _loadContact(id),
-    );
-  });
+  Future<ArtisanItem?> load(String id) =>
+      notFoundIfDenied<ArtisanItem>(() async {
+        final DocumentSnapshot<Map<String, dynamic>> doc = await _db
+            .collection(FirestoreCollections.artisans)
+            .doc(id)
+            .get();
+        final Map<String, dynamic>? data = doc.data();
+        if (data == null) return null;
+        return ContentMappers.artisan(
+          doc.id,
+          data,
+          contact: await _loadContact(id),
+        );
+      });
 
   static const int maxDirectory = 300;
 
@@ -38,8 +41,10 @@ class FirestoreArtisanRepository implements ArtisanRepository {
         .limit(maxDirectory)
         .get();
     return snap.docs
-        .map((QueryDocumentSnapshot<Map<String, dynamic>> d) =>
-            ContentMappers.artisan(d.id, d.data()))
+        .map(
+          (QueryDocumentSnapshot<Map<String, dynamic>> d) =>
+              ContentMappers.artisan(d.id, d.data()),
+        )
         .whereType<ArtisanItem>()
         .toList();
   }

@@ -32,10 +32,10 @@ class PlaceVisitCard extends StatelessWidget {
   final CultureItem item;
 
   Future<void> _openMaps(BuildContext context) => openExternal(
-        context,
-        placeMapsUri(item),
-        failedMessage: AppLocalizations.of(context).placeMapsFailed,
-      );
+    context,
+    placeMapsUri(item),
+    failedMessage: AppLocalizations.of(context).placeMapsFailed,
+  );
 
   @override
   Widget build(BuildContext context) {
@@ -43,11 +43,11 @@ class PlaceVisitCard extends StatelessWidget {
     final Locale locale = Localizations.localeOf(context);
     final List<(IconData, String, LocalizedText?)> rows =
         <(IconData, String, LocalizedText?)>[
-      (Icons.wb_sunny_outlined, l10n.placeBestTime, item.bestTime),
-      (Icons.schedule_rounded, l10n.placeTimings, item.timings),
-      (Icons.confirmation_number_outlined, l10n.placeEntry, item.entry),
-      (Icons.directions_outlined, l10n.placeHowToReach, item.howToReach),
-    ];
+          (Icons.wb_sunny_outlined, l10n.placeBestTime, item.bestTime),
+          (Icons.schedule_rounded, l10n.placeTimings, item.timings),
+          (Icons.confirmation_number_outlined, l10n.placeEntry, item.entry),
+          (Icons.directions_outlined, l10n.placeHowToReach, item.howToReach),
+        ];
 
     return Container(
       padding: const EdgeInsets.all(AppSpacing.md),
@@ -75,13 +75,15 @@ class PlaceVisitCard extends StatelessWidget {
                         children: <Widget>[
                           Text(
                             label,
-                            style: AppTextStyles.caption
-                                .copyWith(color: AppColors.mutedBrown),
+                            style: AppTextStyles.caption.copyWith(
+                              color: AppColors.mutedBrown,
+                            ),
                           ),
                           Text(
                             value.resolve(locale),
-                            style: AppTextStyles.body
-                                .copyWith(color: AppColors.deepBrown),
+                            style: AppTextStyles.body.copyWith(
+                              color: AppColors.deepBrown,
+                            ),
                           ),
                         ],
                       ),

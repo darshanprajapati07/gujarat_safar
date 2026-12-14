@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../routes/presentation/route_card.dart';
+
 import '../../../core/router/app_routes.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_decorations.dart';
@@ -54,30 +56,43 @@ class TripsScreen extends ConsumerWidget {
             ? Center(
                 child: SingleChildScrollView(
                   padding: const EdgeInsets.all(AppSpacing.xl),
-                  child: GSEmptyState(
-                    icon: Icons.luggage_outlined,
-                    title: l10n.tripsEmptyTitle,
-                    message: l10n.tripsEmptyBody,
-                    action: FilledButton.icon(
-                      onPressed: () => createTrip(context, ref),
-                      icon: const Icon(Icons.add_rounded),
-                      label: Text(l10n.tripNew),
-                    ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: <Widget>[
+                      GSEmptyState(
+                        icon: Icons.luggage_outlined,
+                        title: l10n.tripsEmptyTitle,
+                        message: l10n.tripsEmptyBody,
+                        action: FilledButton.icon(
+                          onPressed: () => createTrip(context, ref),
+                          icon: const Icon(Icons.add_rounded),
+                          label: Text(l10n.tripNew),
+                        ),
+                      ),
+                      // Or start from one the team has planned.
+                      const RoutesShelf(
+                        padding: EdgeInsets.only(top: AppSpacing.xl),
+                      ),
+                    ],
                   ),
                 ),
               )
-            : ListView.separated(
+            : ListView(
                 padding: const EdgeInsets.fromLTRB(
                   AppSpacing.screenHorizontal,
                   AppSpacing.sm,
                   AppSpacing.screenHorizontal,
                   96,
                 ),
-                itemCount: trips.length,
-                separatorBuilder: (_, _) =>
+                children: <Widget>[
+                  for (final Trip t in trips) ...<Widget>[
+                    TripCard(trip: t),
                     const SizedBox(height: AppSpacing.sm),
-                itemBuilder: (BuildContext context, int i) =>
-                    TripCard(trip: trips[i]),
+                  ],
+                  const RoutesShelf(
+                    padding: EdgeInsets.only(top: AppSpacing.lg),
+                  ),
+                ],
               ),
       ),
     );

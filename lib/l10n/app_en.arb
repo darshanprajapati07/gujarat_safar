@@ -683,5 +683,20 @@
   "suggestDeleteConfirm": "Delete this suggestion?",
   "suggestDeleteBody": "The team will no longer see it.",
   "suggestCancel": "Cancel",
-  "suggestTeamFrom": "From the team"
+  "suggestTeamFrom": "From the team",
+  "routesTitle": "Ready-made routes",
+  "routesSubtitle": "Planned and checked by the Gujarat Safar team",
+  "routesForRegion": "Ready-made routes in {region}",
+  "routeMeta": "{days, plural, =1{1 day} other{{days} days}} · {stops, plural, =1{1 stop} other{{stops} stops}}",
+  "routeByTeam": "Checked by the team",
+  "routeBestTime": "Best time to go",
+  "routeTips": "Tips from the team",
+  "routeDay": "Day {n}",
+  "routeCopy": "Copy to my trips",
+  "routeCopied": "\"{title}\" added to your trips",
+  "routeCopyFull": "You've reached the trip limit. Delete an old trip first.",
+  "routeCopyNote": "You can add, remove or reorder stops in your copy.",
+  "routeView": "View",
+  "routeNotFound": "This route is no longer available.",
+  "routeCheckTimes": "Check timings and opening days before you go."
 }

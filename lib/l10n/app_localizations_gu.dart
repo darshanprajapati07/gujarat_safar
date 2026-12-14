@@ -2245,4 +2245,58 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get suggestTeamFrom => 'ટીમ તરફથી';
+
+  @override
+  String get routesTitle => 'તૈયાર યાત્રા માર્ગ';
+
+  @override
+  String get routesSubtitle => 'ગુજરાત સફરની ટીમે તપાસીને બનાવેલા';
+
+  @override
+  String routesForRegion(String region) {
+    return '$regionના તૈયાર માર્ગ';
+  }
+
+  @override
+  String routeMeta(int days, int stops) {
+    return '$days દિવસ · $stops સ્થળ';
+  }
+
+  @override
+  String get routeByTeam => 'ટીમે તપાસેલો માર્ગ';
+
+  @override
+  String get routeBestTime => 'જવાનો સારો સમય';
+
+  @override
+  String get routeTips => 'ટીમની સલાહ';
+
+  @override
+  String routeDay(int n) {
+    return 'દિવસ $n';
+  }
+
+  @override
+  String get routeCopy => 'મારી યાત્રામાં ઉમેરો';
+
+  @override
+  String routeCopied(String title) {
+    return '\"$title\" તમારી યાત્રાઓમાં ઉમેર્યો';
+  }
+
+  @override
+  String get routeCopyFull =>
+      'યાત્રાઓની મર્યાદા પૂરી થઈ. કોઈ જૂની યાત્રા કાઢી નાખો.';
+
+  @override
+  String get routeCopyNote => 'તમારી નકલમાં સ્થળો ઉમેરી, કાઢી કે ફેરવી શકો છો.';
+
+  @override
+  String get routeView => 'જુઓ';
+
+  @override
+  String get routeNotFound => 'આ માર્ગ હવે ઉપલબ્ધ નથી.';
+
+  @override
+  String get routeCheckTimes => 'જતાં પહેલાં સમય અને ખુલવાના દિવસો તપાસી લો.';
 }

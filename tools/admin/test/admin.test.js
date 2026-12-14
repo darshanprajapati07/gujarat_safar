@@ -214,3 +214,33 @@ test('media paths', () => {
   assert.ok(checkMediaPath('drafts/images/../a.jpg'));  // no path tricks
   assert.ok(publicUrl('b', 'images/a.jpg').endsWith('images%2Fa.jpg?alt=media'));
 });
+test('a route publishes only once its stops are published, with stop summaries', async () => {
+  const ctx = ctxOf();
+  const route = {
+    routes: [{
+      id: 'route-one',
+      title: t('Route One'),
+      region: 'kutch',
+      day1: [{ id: 'craft-one', kind: 'culture' }, { id: 'maker-one', kind: 'artisan' }],
+      day2: [{ id: 'craft-one', kind: 'culture' }],
+    }],
+  };
+  // A route needs a region and a first day.
+  const bad = validateDoc('routes', 'route-x', { id: 'route-x', title: t('X') });
+  assert.ok(bad.errors.some((e) => e.includes('region')));
+  assert.ok(bad.errors.some((e) => e.includes('day1')));
+
+  assert.deepEqual((await cmd.importBundle(ctx, route, { apply: true, by: 'A' })).errors, []);
+  assert.deepEqual((await cmd.submit(ctx, ['routes/route-one'], { apply: true, by: 'A' })).errors, []);
+  let r = await cmd.verify(ctx, ['routes/route-one'], { apply: true, by: 'B', note: 'n' });
+  assert.ok(r.errors.length > 0); // the stops are not published yet
+
+  const keys = await toInReview(ctx);
+  r = await cmd.verify(ctx, [...keys, 'routes/route-one'], { apply: true, by: 'B', note: 'checked' });
+  assert.deepEqual(r.errors, []);
+  const live = await ctx.store.get('routes', 'route-one');
+  assert.equal(live.day1.length, 2);
+  assert.equal(live.day1[1].kind, 'artisan');
+  assert.equal(live.day1[1].title.gu, 'Maker One');
+  assert.equal(live.day2[0].title.gu, 'Craft One');
+});

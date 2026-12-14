@@ -17,6 +17,7 @@ import '../../../models/video_item.dart';
 import '../../saved/application/saved_video_controller.dart';
 import '../../../core/widgets/gs_save_icon.dart';
 import '../../../core/utils/share_content.dart';
+
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
 //
@@ -72,8 +73,9 @@ class VideoDetailView extends ConsumerWidget {
           IconButton(
             tooltip: saved ? l10n.cultureUnsave : l10n.cultureSave,
             icon: GSSaveIcon(saved: saved),
-            onPressed: () =>
-                ref.read(savedVideoIdsProvider.notifier).toggle(item.id, title: item.title),
+            onPressed: () => ref
+                .read(savedVideoIdsProvider.notifier)
+                .toggle(item.id, title: item.title),
           ),
           const SizedBox(width: AppSpacing.xs),
         ],
@@ -130,7 +132,8 @@ class VideoDetailView extends ConsumerWidget {
           if (transcript != null) ...<Widget>[
             const SizedBox(height: AppSpacing.lg),
             Theme(
-              data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+              data: Theme.of(context)
+                  .copyWith(dividerColor: Colors.transparent),
               child: ExpansionTile(
                 tilePadding: EdgeInsets.zero,
                 childrenPadding: EdgeInsets.zero,
@@ -149,10 +152,7 @@ class VideoDetailView extends ConsumerWidget {
           ],
           if (item.related.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.xxl),
-            GSFeaturedSection(
-              title: l10n.videoRelatedTo,
-              items: item.related,
-            ),
+            GSFeaturedSection(title: l10n.videoRelatedTo, items: item.related),
           ],
           if (item.references.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.xxl),

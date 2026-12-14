@@ -53,6 +53,7 @@ function makeSummary(collection, id, doc) {
   if (sub) out.subtitle = sub;
   const img = imageOf(collection, doc);
   if (img) out.imageUrl = img;
+  if (collection === 'culture' && doc.category === 'places') out.isPlace = true;
   return out;
 }
 

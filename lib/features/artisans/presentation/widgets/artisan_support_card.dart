@@ -27,7 +27,8 @@ class ArtisanSupportCard extends ConsumerWidget {
 
     final List<(IconData, String)> offers = <(IconData, String)>[
       if (item.offersVisits) (Icons.storefront_outlined, l10n.supportVisits),
-      if (item.takesOrders) (Icons.design_services_outlined, l10n.supportOrders),
+      if (item.takesOrders)
+        (Icons.design_services_outlined, l10n.supportOrders),
       if (item.shipsIndia) (Icons.local_shipping_outlined, l10n.supportShips),
       if (languages != null && languages.trim().isNotEmpty)
         (Icons.translate_rounded, l10n.supportLanguages(languages)),

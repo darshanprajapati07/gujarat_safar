@@ -29,12 +29,12 @@ class FirestoreHomeRepository implements HomeRepository {
         .map(
           (QueryDocumentSnapshot<Map<String, dynamic>> d) =>
               ContentMappers.summary(
-            d.id,
-            d.data(),
-            kind,
-            titleField: titleField,
-            subtitleField: subtitleField,
-          ),
+                d.id,
+                d.data(),
+                kind,
+                titleField: titleField,
+                subtitleField: subtitleField,
+              ),
         )
         .whereType<FeaturedItem>()
         .toList();
@@ -60,19 +60,20 @@ class FirestoreHomeRepository implements HomeRepository {
         .map(
           (QueryDocumentSnapshot<Map<String, dynamic>> d) =>
               ContentMappers.summary(
-            d.id,
-            d.data(),
-            FeaturedKind.product,
-            titleField: 'name',
-            subtitleField: 'craftCategory',
-          ),
+                d.id,
+                d.data(),
+                FeaturedKind.product,
+                titleField: 'name',
+                subtitleField: 'craftCategory',
+              ),
         )
         .whereType<FeaturedItem>()
         .toList();
   }
 
-  FeaturedItem? _cultureSummary(QueryDocumentSnapshot<Map<String, dynamic>> d) =>
-      ContentMappers.summary(d.id, d.data(), FeaturedKind.culture);
+  FeaturedItem? _cultureSummary(
+    QueryDocumentSnapshot<Map<String, dynamic>> d,
+  ) => ContentMappers.summary(d.id, d.data(), FeaturedKind.culture);
 
   /// Places: featured ones first, topped up with other published places so
   /// Home is never missing them just because nobody ticked "featured".
@@ -114,19 +115,20 @@ class FirestoreHomeRepository implements HomeRepository {
 
   @override
   Future<HomeContent> load() async {
-    final List<List<FeaturedItem>> r =
-        await Future.wait(<Future<List<FeaturedItem>>>[
-      _featured(FirestoreCollections.stories, FeaturedKind.story),
-      _featuredCrafts(),
-      _featured(
-        FirestoreCollections.artisans,
-        FeaturedKind.artisan,
-        titleField: 'name',
-        subtitleField: 'craft',
-      ),
-      _featuredProducts(),
-      _places(),
-    ]);
+    final List<List<FeaturedItem>> r = await Future.wait(
+      <Future<List<FeaturedItem>>>[
+        _featured(FirestoreCollections.stories, FeaturedKind.story),
+        _featuredCrafts(),
+        _featured(
+          FirestoreCollections.artisans,
+          FeaturedKind.artisan,
+          titleField: 'name',
+          subtitleField: 'craft',
+        ),
+        _featuredProducts(),
+        _places(),
+      ],
+    );
     return HomeContent(
       stories: r[0],
       crafts: r[1],

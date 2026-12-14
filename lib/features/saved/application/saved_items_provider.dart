@@ -29,12 +29,12 @@ final savedItemsProvider = Provider<List<SavedItem>>((ref) {
   add(SavedKind.story, ref.watch(savedStoryIdsProvider));
   add(SavedKind.video, ref.watch(savedVideoIdsProvider));
 
-  final List<SavedItem> dated = all
-      .where((SavedItem i) => i.savedAt != null)
-      .toList()
-    ..sort((SavedItem a, SavedItem b) => b.savedAt!.compareTo(a.savedAt!));
-  final List<SavedItem> undated =
-  all.where((SavedItem i) => i.savedAt == null).toList();
+  final List<SavedItem> dated =
+      all.where((SavedItem i) => i.savedAt != null).toList()
+        ..sort((SavedItem a, SavedItem b) => b.savedAt!.compareTo(a.savedAt!));
+  final List<SavedItem> undated = all
+      .where((SavedItem i) => i.savedAt == null)
+      .toList();
   return <SavedItem>[...dated, ...undated];
 });
 

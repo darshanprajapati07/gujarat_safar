@@ -13,8 +13,10 @@ class FirestoreStoryRepository implements StoryRepository {
 
   @override
   Future<StoryItem?> load(String id) => notFoundIfDenied<StoryItem>(() async {
-    final DocumentSnapshot<Map<String, dynamic>> doc =
-    await _db.collection(FirestoreCollections.stories).doc(id).get();
+    final DocumentSnapshot<Map<String, dynamic>> doc = await _db
+        .collection(FirestoreCollections.stories)
+        .doc(id)
+        .get();
     final Map<String, dynamic>? data = doc.data();
     return data == null ? null : ContentMappers.story(doc.id, data);
   });

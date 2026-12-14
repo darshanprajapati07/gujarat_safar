@@ -10,6 +10,7 @@ import '../../../core/widgets/gs_textile_background.dart';
 import '../../../core/widgets/textile/textile_tile.dart';
 import '../splash_constants.dart';
 import '../../../core/utils/startup_trace.dart';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../onboarding/application/onboarding_controller.dart';
@@ -82,7 +83,9 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
 
     await Future.wait<void>(<Future<void>>[
       warmUp,
-      Future<void>.delayed(AppMotion.resolve(context, SplashConstants.logoDelay)),
+      Future<void>.delayed(
+        AppMotion.resolve(context, SplashConstants.logoDelay),
+      ),
     ]);
 
     if (!mounted) {
@@ -99,7 +102,8 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
 
     final bool onboardingSeen = ref.read(onboardingCompleteProvider);
     StartupTrace.mark('splash finished');
-    context.go(onboardingSeen ? AppRoutes.home : AppRoutes.onboarding);  }
+    context.go(onboardingSeen ? AppRoutes.home : AppRoutes.onboarding);
+  }
 
   @override
   void dispose() {

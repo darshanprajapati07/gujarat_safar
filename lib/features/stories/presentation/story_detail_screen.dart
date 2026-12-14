@@ -9,6 +9,7 @@ import '../../journey/application/journey_recorder.dart';
 import '../../../models/journey_entry.dart';
 import '../../../models/saved_item.dart';
 import '../../saved/presentation/saved_backfill.dart';
+
 class StoryDetailScreen extends ConsumerWidget {
   const StoryDetailScreen({super.key, required this.id});
 

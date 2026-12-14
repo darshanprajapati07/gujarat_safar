@@ -12,10 +12,13 @@ class FirestoreCultureRepository implements CultureRepository {
   final FirebaseFirestore _db;
 
   @override
-  Future<CultureItem?> load(String id) => notFoundIfDenied<CultureItem>(() async {
-    final DocumentSnapshot<Map<String, dynamic>> doc =
-    await _db.collection(FirestoreCollections.culture).doc(id).get();
-    final Map<String, dynamic>? data = doc.data();
-    return data == null ? null : ContentMappers.culture(doc.id, data);
-  });
+  Future<CultureItem?> load(String id) =>
+      notFoundIfDenied<CultureItem>(() async {
+        final DocumentSnapshot<Map<String, dynamic>> doc = await _db
+            .collection(FirestoreCollections.culture)
+            .doc(id)
+            .get();
+        final Map<String, dynamic>? data = doc.data();
+        return data == null ? null : ContentMappers.culture(doc.id, data);
+      });
 }

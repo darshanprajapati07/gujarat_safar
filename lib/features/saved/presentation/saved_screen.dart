@@ -49,17 +49,15 @@ class SavedScreen extends ConsumerWidget {
     final List<(String, Set<SavedKind>)> groups = <(String, Set<SavedKind>)>[
       (l10n.savedSectionCrafts, <SavedKind>{SavedKind.culture}),
       (l10n.savedSectionArtisans, <SavedKind>{SavedKind.artisan}),
-      (
-      l10n.savedSectionStories,
-      <SavedKind>{SavedKind.story, SavedKind.video},
-      ),
+      (l10n.savedSectionStories, <SavedKind>{SavedKind.story, SavedKind.video}),
       (l10n.savedSectionProducts, <SavedKind>{SavedKind.product}),
     ];
 
     final List<Widget> sections = <Widget>[];
     for (final (String title, Set<SavedKind> kinds) in groups) {
-      final List<SavedItem> inGroup =
-      items.where((SavedItem i) => kinds.contains(i.kind)).toList();
+      final List<SavedItem> inGroup = items
+          .where((SavedItem i) => kinds.contains(i.kind))
+          .toList();
       if (inGroup.isEmpty) continue;
       sections
         ..add(const SizedBox(height: AppSpacing.xxl))
@@ -192,14 +190,16 @@ class _SavedTile extends StatelessWidget {
                     children: <Widget>[
                       Text(
                         title ?? kind,
-                        style: AppTextStyles.body
-                            .copyWith(fontWeight: FontWeight.w600),
+                        style: AppTextStyles.body.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       const SizedBox(height: AppSpacing.xxs),
                       Text(
                         title == null ? l10n.savedDetailsUnavailable : kind,
-                        style: AppTextStyles.caption
-                            .copyWith(color: AppColors.mutedBrown),
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
                       ),
                     ],
                   ),

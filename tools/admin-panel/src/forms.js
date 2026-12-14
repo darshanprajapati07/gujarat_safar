@@ -2,36 +2,92 @@ import { REGIONS, SCHEMAS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 
 const SHORT = new Set(['title', 'name', 'location', 'craft', 'craftCategory', 'price', 'languages', 'narrator']);
+
+/** Friendly names for every field. */
+const NAMES = {
+  category: 'Explore category', featured: 'Feature on Home', title: 'Title', name: 'Name',
+  thumbUrl: 'Thumbnail', imageUrl: 'Main photo', imageDescription: 'Main photo description',
+  photoUrl: 'Photo', photoDescription: 'Photo description', posterUrl: 'Poster image',
+  location: 'Location', tags: 'Tags', about: 'About', history: 'History', howItsMade: "How it's made",
+  significance: 'Cultural significance', videoUrl: 'Video file', audioUrl: 'Audio narration',
+  narrator: 'Narrator', makers: 'Artisans who make it', products: 'Products', places: 'Places',
+  stories: 'Stories', references: 'Sources', bestTime: 'Best time to go', timings: 'Opening times',
+  entry: 'Entry / tickets', howToReach: 'How to reach', mapQuery: 'Maps search text',
+  craft: 'Craft', region: 'Region', yearsActive: 'Years practising', generations: 'Generations in the family',
+  story: 'Their story', familyTradition: 'Family tradition', howTheyLearned: 'How they learned',
+  gallery: 'Photo gallery', crafts: 'Crafts / traditions', offersVisits: 'Welcomes workshop visits',
+  takesOrders: 'Takes custom orders', shipsIndia: 'Ships across India', languages: 'Languages spoken',
+  visitNote: 'How to visit', images: 'Photos', craftCategory: 'Craft category', description: 'Description',
+  materials: 'Materials', makingProcess: 'Making process', culturalBackground: 'Cultural background',
+  price: 'Price', availability: 'Availability', artisan: 'Artisan', summary: 'Summary', body: 'Paragraphs',
+  photos: 'Photos', videos: 'Videos', artisans: 'Artisans', durationSeconds: 'Length (seconds)',
+  transcript: 'Transcript', related: 'Related items', eventType: 'Type', startDate: 'Starts',
+  endDate: 'Ends', culture: 'Related traditions', intro: 'Introduction', tips: 'Tips from the team',
+  day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
+};
+
 const HINTS = {
   featured: "Tick to show this on the app's Home screen.",
-  category: 'Decides which Explore category lists it.',
+  category: 'Decides which Explore category lists it. Places get a "Plan your visit" card.',
   references: 'One per line. Required to publish: where this information came from.',
-  imageDescription: 'Required when there is a main image (read aloud by screen readers).',
+  imageDescription: 'Required when there is a main photo (read aloud by screen readers).',
   photoDescription: 'Required when there is a photo (read aloud by screen readers).',
   price: 'Exactly as the artisan states it, or leave empty.',
   tags: 'One per line: ગુજરાતી | English (English optional).',
   startDate: 'From an official source for this year; lunar festivals move every year.',
   endDate: 'Leave empty for a one-day event.',
   mapQuery: 'What to search in Maps, e.g. "Dhordo, Kutch, Gujarat". Optional.',
-  audioUrl: 'A recorded narration (.mp3 / .m4a, or a Firebase Storage upload). Use recordings you have the rights to.',
+  audioUrl: 'A recorded narration (.mp3 / .m4a, or an upload). Use recordings you have the rights to.',
   narrator: 'Who reads it, e.g. the artisan, or a team member.',
   offersVisits: 'Tick only if the artisan agreed to visitors at their workshop.',
   takesOrders: 'Tick only if the artisan agreed to take custom orders.',
   shipsIndia: 'Tick only if the artisan sends pieces across India.',
   languages: 'Languages the artisan speaks, e.g. "ગુજરાતી, હિન્દી".',
   visitNote: 'How to visit, in the artisan\'s words, e.g. "Call a day ahead; mornings only".',
+  videoUrl: 'A video file (.mp4) or an upload. Web pages are refused.',
+  summary: 'One or two sentences shown on cards.',
+  tips: 'Practical advice for the whole route. Optional.',
+  day1: 'Stops in visiting order. Only published items (or items verified together with this route).',
 };
-const label = (n) => n.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
+
+/** Which part of the form each field sits in. */
+const GROUPS = [
+  ['Basics', ['category', 'eventType', 'featured', 'title', 'name', 'region', 'startDate', 'endDate',
+    'location', 'craft', 'craftCategory', 'availability', 'price', 'summary', 'yearsActive', 'generations']],
+  ['Route', ['day1', 'day2', 'day3', 'day4', 'day5', 'tips']],
+  ['Writing', ['intro', 'about', 'description', 'history', 'howItsMade', 'significance', 'story',
+    'familyTradition', 'howTheyLearned', 'body', 'materials', 'makingProcess', 'culturalBackground',
+    'transcript', 'tags']],
+  ['Photos, video and audio', ['imageUrl', 'imageDescription', 'photoUrl', 'photoDescription', 'posterUrl',
+    'images', 'gallery', 'photos', 'videoUrl', 'durationSeconds', 'audioUrl', 'narrator']],
+  ['Visiting', ['bestTime', 'timings', 'entry', 'howToReach', 'mapQuery', 'offersVisits', 'takesOrders',
+    'shipsIndia', 'languages', 'visitNote']],
+  ['Linked items', ['makers', 'artisan', 'craft', 'crafts', 'products', 'places', 'stories', 'videos',
+    'artisans', 'culture', 'related']],
+  ['Sources', ['references']],
+];
+
+const KIND_NAME = {
+  culture: 'tradition / place', artisan: 'artisan', product: 'product', story: 'story',
+  video: 'video', place: 'place', event: 'festival', route: 'route',
+};
+
+export const fieldLabel = (n) => NAMES[n] || n.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
 const lines = (s) => s.split('\n').map((x) => x.trim()).filter(Boolean);
 
 function textW(name) {
-  const mk = (ph) => (SHORT.has(name)
-    ? h('input', { type: 'text', placeholder: ph })
-    : h('textarea', { rows: 4, placeholder: ph }));
-  const gu = mk('ગુજરાતી (required)');
-  const en = mk('English (optional)');
+  const mk = (ph, lang) => {
+    const el = SHORT.has(name)
+      ? h('input', { type: 'text', placeholder: ph, lang })
+      : h('textarea', { rows: 4, placeholder: ph, lang });
+    return el;
+  };
+  const gu = mk('ગુજરાતીમાં લખો (required)', 'gu');
+  const en = mk('English (optional)', 'en');
   return {
-    el: h('div', { class: 'pair' }, gu, en),
+    el: h('div', { class: 'pair' },
+      h('div', { class: 'langbox' }, h('span', { class: 'lang' }, 'ગુજરાતી'), gu),
+      h('div', { class: 'langbox' }, h('span', { class: 'lang' }, 'English'), en)),
     get() {
       const g = gu.value.trim();
       const e = en.value.trim();
@@ -75,7 +131,7 @@ function linesW(isTexts) {
 function uploadButton(kind, ctx, onUrl, status) {
   return h('button', {
     type: 'button',
-    class: 'btn small',
+    class: 'btn small ghost',
     onclick: async () => {
       status.className = 'hint';
       try {
@@ -92,17 +148,38 @@ function uploadButton(kind, ctx, onUrl, status) {
         status.textContent = e.message;
       }
     },
-  }, kind === 'video' ? 'Upload MP4' : 'Upload image');
+  }, kind === 'video' ? '⬆ Upload MP4' : kind === 'audio' ? '⬆ Upload audio' : '⬆ Upload image');
+}
+
+const isImageField = (name) => !['videoUrl', 'audioUrl'].includes(name);
+
+/** A photo preview that follows the link typed above it. */
+function preview() {
+  const img = h('img', { class: 'preview hidden', alt: '' });
+  img.onerror = () => img.classList.add('hidden');
+  img.onload = () => img.classList.remove('hidden');
+  return {
+    el: img,
+    show(url) {
+      if (/^https:\/\//.test(url || '')) img.src = url;
+      else { img.removeAttribute('src'); img.classList.add('hidden'); }
+    },
+  };
 }
 
 function urlW(name, ctx) {
-  const input = h('input', { type: 'url', placeholder: 'https://… or use Upload' });
+  const input = h('input', { type: 'url', placeholder: 'https://… or upload a file' });
   const status = h('span', { class: 'hint' });
-  const kind = name === 'videoUrl' ? 'video' : 'image';
+  const kind = name === 'videoUrl' ? 'video' : name === 'audioUrl' ? 'audio' : 'image';
+  const pv = isImageField(name) ? preview() : null;
+  const setUrl = (u) => { input.value = u; if (pv) pv.show(u); };
+  input.addEventListener('change', () => pv && pv.show(input.value.trim()));
   return {
-    el: h('div', { class: 'row' }, input, uploadButton(kind, ctx, (u) => { input.value = u; }, status), status),
+    el: h('div', {},
+      h('div', { class: 'row' }, input, kind !== 'audio' && uploadButton(kind, ctx, setUrl, status)),
+      status, pv && pv.el),
     get: () => input.value.trim() || undefined,
-    set: (v) => { input.value = v || ''; },
+    set: (v) => setUrl(v || ''),
   };
 }
 
@@ -110,30 +187,35 @@ function imagesW(ctx) {
   const box = h('div', { class: 'images' });
   const rows = [];
   const add = (v = {}) => {
-    const url = h('input', { type: 'url', placeholder: 'https://… or use Upload' });
-    const dg = h('input', { type: 'text', placeholder: 'Description ગુજરાતી' });
-    const de = h('input', { type: 'text', placeholder: 'Description English' });
+    const url = h('input', { type: 'url', placeholder: 'https://… or upload' });
+    const dg = h('input', { type: 'text', placeholder: 'વર્ણન ગુજરાતીમાં' });
+    const de = h('input', { type: 'text', placeholder: 'Description in English' });
     const status = h('span', { class: 'hint' });
+    const pv = preview();
+    url.addEventListener('change', () => pv.show(url.value.trim()));
     const row = { url, dg, de };
     const el = h('div', { class: 'imgrow' },
-      url,
-      h('div', { class: 'row' }, dg, de),
-      h('div', { class: 'row' },
-        uploadButton('image', ctx, (u) => { url.value = u; }, status),
-        h('button', {
-          type: 'button',
-          class: 'btn small ghost',
-          onclick: () => { rows.splice(rows.indexOf(row), 1); el.remove(); },
-        }, 'Remove'),
-        status));
+      pv.el,
+      h('div', {},
+        url,
+        h('div', { class: 'row' }, dg, de),
+        h('div', { class: 'row' },
+          uploadButton('image', ctx, (u) => { url.value = u; pv.show(u); }, status),
+          h('button', {
+            type: 'button',
+            class: 'btn small ghost danger',
+            onclick: () => { rows.splice(rows.indexOf(row), 1); el.remove(); },
+          }, 'Remove'),
+          status)));
     url.value = v.url || '';
+    pv.show(url.value);
     dg.value = (v.description && v.description.gu) || '';
     de.value = (v.description && v.description.en) || '';
     rows.push(row);
     box.append(el);
   };
   return {
-    el: h('div', {}, box, h('button', { type: 'button', class: 'btn small', onclick: () => add() }, '+ Add photo')),
+    el: h('div', {}, box, h('button', { type: 'button', class: 'btn small ghost', onclick: () => add() }, '+ Add photo')),
     get() {
       const out = rows.map((r) => {
         const u = r.url.value.trim();
@@ -171,44 +253,112 @@ function dateW() {
   };
 }
 
-function boolW() {
+function boolW(name) {
   const box = h('input', { type: 'checkbox' });
-  return { el: box, get: () => (box.checked ? true : undefined), set: (v) => { box.checked = !!v; } };
+  return {
+    el: h('label', { class: 'switch' }, box, h('span', {}, fieldLabel(name))),
+    inlineLabel: true,
+    get: () => (box.checked ? true : undefined),
+    set: (v) => { box.checked = !!v; },
+  };
 }
 
+const OPTION_NAMES = {
+  kutch: 'Kutch · કચ્છ', northGujarat: 'North Gujarat · ઉત્તર ગુજરાત',
+  centralGujarat: 'Central Gujarat · મધ્ય ગુજરાત', eastGujarat: 'East Gujarat · પૂર્વ ગુજરાત',
+  saurashtra: 'Saurashtra · સૌરાષ્ટ્ર', southGujarat: 'South Gujarat · દક્ષિણ ગુજરાત',
+  festival: 'Festival · તહેવાર', fair: 'Fair · મેળો', utsav: 'Utsav · ઉત્સવ',
+  crafts: 'Crafts', folkMusic: 'Folk music', folkDance: 'Folk dance', food: 'Food',
+  literature: 'Literature', festivals: 'Festivals', heritage: 'Heritage', places: 'Places',
+  people: 'People', localProducts: 'Local products',
+  available: 'Available', madeToOrder: 'Made to order', unavailable: 'Not available', unknown: 'Unknown',
+};
+
 function selectW(values) {
-  const sel = h('select', {}, h('option', { value: '' }, '—'), ...values.map((v) => h('option', { value: v }, v)));
+  const sel = h('select', {}, h('option', { value: '' }, '— choose —'),
+    ...values.map((v) => h('option', { value: v }, OPTION_NAMES[v] || v)));
   return { el: sel, get: () => sel.value || undefined, set: (v) => { sel.value = v || ''; } };
 }
 
-function refW(type) {
+let listSeq = 0;
+
+/**
+ * Links to other items as removable chips, in order. Typing searches the
+ * items the team has (published and drafts) by name or id.
+ */
+function refW(type, ctx) {
   const kinds = type.ref || type.refs;
   const many = !!type.refs;
-  const input = h('input', { type: 'text', placeholder: many ? 'id-one, id-two' : 'id' });
+  const options = (ctx.options ? ctx.options(kinds) : []);
+  const byId = new Map(options.map((o) => [`${o.kind}:${o.id}`, o]));
+  const listId = `refs-${++listSeq}`;
+  let items = []; // { id, kind, raw? }
+
+  const chips = h('div', { class: 'chips' });
+  const input = h('input', {
+    type: 'text', list: listId, placeholder: many ? 'Type a name or id, then Enter' : 'Type a name or id',
+  });
+  const datalist = h('datalist', { id: listId },
+    ...options.map((o) => h('option', { value: `${o.kind}:${o.id}` }, `${o.title} · ${KIND_NAME[o.kind] || o.kind}${o.live ? '' : ' (draft)'}`)));
+
+  const resolve = (raw) => {
+    const t = raw.trim();
+    if (!t) return null;
+    const m = /^([a-z]+):(.+)$/.exec(t);
+    if (m && kinds.includes(m[1])) return { kind: m[1], id: m[2].trim() };
+    const hit = options.find((o) => o.id === t);
+    return { kind: hit ? hit.kind : kinds[0], id: t };
+  };
+  const paint = () => {
+    chips.replaceChildren(...items.map((it, i) => {
+      const o = byId.get(`${it.kind}:${it.id}`);
+      return h('span', { class: `chip${o ? '' : ' unknown'}`, title: o ? '' : 'Not found among your items' },
+        many && h('b', {}, `${i + 1}`),
+        o ? o.title : it.id,
+        kinds.length > 1 && h('small', {}, KIND_NAME[it.kind] || it.kind),
+        many && i > 0 && h('button', {
+          type: 'button', title: 'Move earlier',
+          onclick: () => { [items[i - 1], items[i]] = [items[i], items[i - 1]]; paint(); },
+        }, '↑'),
+        h('button', {
+          type: 'button', title: 'Remove',
+          onclick: () => { items.splice(i, 1); paint(); },
+        }, '×'));
+    }));
+  };
+  const addFromInput = () => {
+    for (const part of input.value.split(',')) {
+      const it = resolve(part);
+      if (!it) continue;
+      if (!many) items = [];
+      if (!items.some((x) => x.id === it.id && x.kind === it.kind)) items.push(it);
+    }
+    input.value = '';
+    paint();
+  };
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { e.preventDefault(); addFromInput(); }
+  });
+  input.addEventListener('change', addFromInput);
+
   return {
-    el: input,
-    hint: `${many ? 'IDs' : 'ID'} of ${kinds.join(' / ')} items (comma-separated, e.g. kheri_vav, sun_temple_modhera).`,
+    el: h('div', { class: 'refbox' }, chips, input, datalist),
+    hint: `Link ${many ? 'items' : 'an item'}: ${kinds.map((k) => KIND_NAME[k] || k).join(' / ')}.`,
     get() {
-      const raw = input.value.trim();
-      if (!raw) return undefined;
-      if (raw.startsWith('[') || raw.startsWith('{')) {
-        try {
-          return JSON.parse(raw);
-        } catch (_) {}
-      }
-      const ids = raw.split(',').map((s) => s.trim()).filter(Boolean);
-      if (!ids.length) return undefined;
-      return many ? ids.map((id) => ({ id, kind: kinds[0] || 'place' })) : ids[0];
+      addFromInput();
+      if (!items.length) return undefined;
+      const out = items.map((it) => it.raw || { id: it.id, kind: it.kind });
+      return many ? out : out[0].id;
     },
     set(v) {
-      if (!v) { input.value = ''; return; }
-      if (Array.isArray(v)) {
-        input.value = v.map((r) => (typeof r === 'string' ? r : (r.id || JSON.stringify(r)))).join(', ');
-      } else if (typeof v === 'object') {
-        input.value = v.id || JSON.stringify(v);
-      } else {
-        input.value = String(v);
-      }
+      const list = Array.isArray(v) ? v : v ? [v] : [];
+      items = list.map((r) => {
+        if (typeof r === 'string') return { id: r, kind: kinds[0] };
+        const kind = r.kind || kinds[0];
+        // Place links carry their own title: keep them whole.
+        return { id: r.id, kind, raw: kind === 'place' ? r : undefined };
+      }).filter((x) => x.id);
+      paint();
     },
   };
 }
@@ -218,48 +368,72 @@ function make(name, type, ctx) {
     if (type === 'text') return textW(name);
     if (type === 'texts') return linesW(true);
     if (type === 'strs') return linesW(false);
+    if (type === 'str') {
+      const input = h('input', { type: 'text' });
+      return { el: input, get: () => input.value.trim() || undefined, set: (v) => { input.value = v || ''; } };
+    }
     if (type === 'url') return urlW(name, ctx);
     if (type === 'int') return intW();
-    if (type === 'bool') return boolW();
+    if (type === 'bool') return boolW(name);
     if (type === 'date') return dateW();
     if (type === 'images') return imagesW(ctx);
   }
   if (type.oneOf) return selectW(type.oneOf);
-  return refW(type);
+  return refW(type, ctx);
 }
 
-/** ctx.upload(kind, itemId, onProgress) is supplied by the page. */
+/**
+ * ctx.upload(kind, itemId, onProgress) uploads a file; ctx.options(kinds)
+ * lists the items that links can point at.
+ */
 export function buildEditor(col, data, id, ctx) {
   const schema = SCHEMAS[col];
   const idEl = col === 'regions'
-    ? h('select', {}, ...REGIONS.map((r) => h('option', { value: r }, r)))
-    : h('input', { type: 'text', placeholder: 'lowercase-letters-digits-hyphens' });
+    ? h('select', {}, ...REGIONS.map((r) => h('option', { value: r }, OPTION_NAMES[r] || r)))
+    : h('input', { type: 'text', placeholder: 'e.g. rani-ki-vav', pattern: '[a-z0-9][a-z0-9-]*' });
   if (id) {
     idEl.value = id;
     idEl.disabled = true;
   }
-  const widgetCtx = { upload: (kind, progress) => ctx.upload(kind, idEl.value || 'item', progress) };
+  const widgetCtx = {
+    upload: (kind, progress) => ctx.upload(kind, idEl.value || 'item', progress),
+    options: ctx.options,
+  };
 
-  const el = h('div', { class: 'form' },
-    h('div', { class: 'field' },
-      h('label', {}, 'ID *'),
-      h('div', { class: 'hint' }, 'Becomes the page address. Lowercase letters, digits and hyphens. Cannot be changed later.'),
-      idEl));
   const fields = [];
-  for (const [name, type] of Object.entries(schema.fields)) {
-    if (name === 'thumbUrl') continue; // made automatically from the main image
+  const placed = new Set();
+  const fieldEl = (name, type) => {
     const w = make(name, type, widgetCtx);
     if (data && data[name] !== undefined) w.set(data[name]);
     fields.push([name, w]);
-    const required = (schema.required || []).includes(name);
-    el.append(h('div', { class: 'field' },
-      h('label', {}, label(name) + (required ? ' *' : '')),
+    placed.add(name);
+    const required = (schema.required || []).includes(name)
+      || (name === 'references' && schema.needsReferences);
+    return h('div', { class: 'field' },
+      !w.inlineLabel && h('label', {}, fieldLabel(name), required && h('span', { class: 'req' }, ' *')),
       (HINTS[name] || w.hint) && h('div', { class: 'hint' }, HINTS[name] || w.hint),
-      w.el));
+      w.el);
+  };
+
+  const sections = [];
+  sections.push(h('section', { class: 'fsec' }, h('h3', {}, 'Address'),
+    h('div', { class: 'field' },
+      h('label', {}, 'ID', h('span', { class: 'req' }, ' *')),
+      h('div', { class: 'hint' }, 'Becomes the page address. Lowercase letters, digits and hyphens. Cannot be changed later.'),
+      idEl)));
+  const entries = Object.entries(schema.fields).filter(([n]) => n !== 'thumbUrl');
+  for (const [title, names] of GROUPS) {
+    const here = entries.filter(([n]) => names.includes(n));
+    if (!here.length) continue;
+    sections.push(h('section', { class: 'fsec' }, h('h3', {}, title), ...here.map(([n, t]) => fieldEl(n, t))));
+  }
+  const rest = entries.filter(([n]) => !placed.has(n));
+  if (rest.length) {
+    sections.push(h('section', { class: 'fsec' }, h('h3', {}, 'Other'), ...rest.map(([n, t]) => fieldEl(n, t))));
   }
 
   return {
-    el,
+    el: h('div', { class: 'form' }, ...sections),
     read() {
       const raw = { id: idEl.value.trim() };
       const errors = [];
@@ -268,7 +442,7 @@ export function buildEditor(col, data, id, ctx) {
           const v = w.get();
           if (v !== undefined) raw[name] = v;
         } catch (e) {
-          errors.push(`${label(name)}: ${e.message}`);
+          errors.push(`${fieldLabel(name)}: ${e.message}`);
         }
       }
       return { raw, errors };

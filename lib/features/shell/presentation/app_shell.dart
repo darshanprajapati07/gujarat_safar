@@ -26,8 +26,11 @@ class AppShell extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final String location =
-        GoRouter.of(context).routerDelegate.currentConfiguration.uri.path;
+    final String location = GoRouter.of(context)
+        .routerDelegate
+        .currentConfiguration
+        .uri
+        .path;
     final bool atTabRoot = _tabRoots.contains(location);
 
     return ConsentPromptGate(

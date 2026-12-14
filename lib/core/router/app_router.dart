@@ -43,6 +43,7 @@ import '../widgets/gs_textile_background.dart';
 import 'app_routes.dart';
 import '../../features/offline/presentation/offline_packs_screen.dart';
 import '../../features/passport/presentation/passport_screen.dart';
+import '../../features/routes/presentation/route_screen.dart';
 import '../../features/suggestions/domain/suggestion.dart';
 import '../../features/suggestions/presentation/suggest_screen.dart';
 import '../../features/suggestions/presentation/my_suggestions_screen.dart';
@@ -212,6 +213,11 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
         path: AppRoutes.tripRoute,
         pageBuilder: (BuildContext context, GoRouterState state) =>
             _slidePage(state, TripScreen(tripId: state.pathParameters['id']!)),
+      ),
+      GoRoute(
+        path: AppRoutes.routeRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, RouteScreen(id: state.pathParameters['id']!)),
       ),
       GoRoute(
         path: AppRoutes.events,

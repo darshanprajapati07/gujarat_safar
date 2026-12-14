@@ -30,17 +30,10 @@ class CategoryTile extends StatelessWidget {
             width: 42,
             height: 42,
             fit: BoxFit.contain,
-            errorBuilder: (_, __, ___) => Icon(
-              icon,
-              size: AppIconSizes.large,
-              color: AppColors.maroon,
-            ),
+            errorBuilder: (_, __, ___) =>
+                Icon(icon, size: AppIconSizes.large, color: AppColors.maroon),
           )
-        : Icon(
-            icon,
-            size: AppIconSizes.large,
-            color: AppColors.maroon,
-          );
+        : Icon(icon, size: AppIconSizes.large, color: AppColors.maroon);
 
     return InkWell(
       borderRadius: AppRadius.buttonBorder,

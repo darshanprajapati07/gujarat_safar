@@ -101,10 +101,10 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
             suffixIcon: _text.isEmpty
                 ? null
                 : IconButton(
-              tooltip: l10n.searchClear,
-              icon: const Icon(Icons.close_rounded),
-              onPressed: _clear,
-            ),
+                    tooltip: l10n.searchClear,
+                    icon: const Icon(Icons.close_rounded),
+                    onPressed: _clear,
+                  ),
           ),
         ),
         actions: const <Widget>[SizedBox(width: AppSpacing.screenHorizontal)],
@@ -147,8 +147,9 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
       ),
       data: (SearchIndex index) {
         final List<SearchEntry> all = index.search(_query);
-        final List<SearchEntry> shown =
-            all.where((SearchEntry e) => e.passes(_filter)).toList();
+        final List<SearchEntry> shown = all
+            .where((SearchEntry e) => e.passes(_filter))
+            .toList();
         final Locale locale = Localizations.localeOf(context);
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -189,8 +190,9 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                               liveRegion: true,
                               child: Text(
                                 l10n.searchResultCount(shown.length),
-                                style: AppTextStyles.caption
-                                    .copyWith(color: AppColors.mutedBrown),
+                                style: AppTextStyles.caption.copyWith(
+                                  color: AppColors.mutedBrown,
+                                ),
                               ),
                             )
                           : _ResultTile(
@@ -208,13 +210,13 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
 }
 
 String searchFilterLabel(AppLocalizations l10n, SearchFilter f) => switch (f) {
-      SearchFilter.all => l10n.searchFilterAll,
-      SearchFilter.places => l10n.searchFilterPlaces,
-      SearchFilter.culture => l10n.searchFilterCulture,
-      SearchFilter.artisans => l10n.searchFilterArtisans,
-      SearchFilter.products => l10n.searchFilterProducts,
-      SearchFilter.stories => l10n.searchFilterStories,
-    };
+  SearchFilter.all => l10n.searchFilterAll,
+  SearchFilter.places => l10n.searchFilterPlaces,
+  SearchFilter.culture => l10n.searchFilterCulture,
+  SearchFilter.artisans => l10n.searchFilterArtisans,
+  SearchFilter.products => l10n.searchFilterProducts,
+  SearchFilter.stories => l10n.searchFilterStories,
+};
 
 /// Kind label on a result ("Place", "Artisan", ...).
 String searchKindLabel(AppLocalizations l10n, SearchEntry e) =>
@@ -417,16 +419,18 @@ class _ResultTile extends StatelessWidget {
                     children: <Widget>[
                       Text(
                         searchKindLabel(l10n, entry).toUpperCase(),
-                        style: AppTextStyles.overline
-                            .copyWith(color: AppColors.maroon),
+                        style: AppTextStyles.overline.copyWith(
+                          color: AppColors.maroon,
+                        ),
                       ),
                       const SizedBox(height: 2),
                       Text(
                         item.title.resolve(locale),
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTextStyles.body
-                            .copyWith(fontWeight: FontWeight.w600),
+                        style: AppTextStyles.body.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       if (subtitle != null) ...<Widget>[
                         const SizedBox(height: 2),
@@ -434,8 +438,9 @@ class _ResultTile extends StatelessWidget {
                           subtitle,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: AppTextStyles.caption
-                              .copyWith(color: AppColors.mutedBrown),
+                          style: AppTextStyles.caption.copyWith(
+                            color: AppColors.mutedBrown,
+                          ),
                         ),
                       ],
                     ],

@@ -4,9 +4,9 @@ import '../../../models/saved_item.dart';
 import 'saved_ids_controller.dart';
 
 final savedStoryIdsProvider =
-NotifierProvider<SavedStoryController, Set<String>>(
-  SavedStoryController.new,
-);
+    NotifierProvider<SavedStoryController, Set<String>>(
+      SavedStoryController.new,
+    );
 
 class SavedStoryController extends SavedIdsController {
   @override

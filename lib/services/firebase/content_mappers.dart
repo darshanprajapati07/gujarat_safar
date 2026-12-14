@@ -10,6 +10,7 @@ import '../../models/festival_event.dart';
 import '../../models/region.dart';
 import '../../models/region_info.dart';
 import '../../models/story_item.dart';
+import '../../models/trip_route.dart';
 import '../../models/video_item.dart';
 import 'doc_parsing.dart';
 import '../../models/culture_category.dart';
@@ -40,7 +41,8 @@ abstract final class ContentMappers {
     }
 
     // Direct image fields
-    String? url = check(d['thumbUrl']) ??
+    String? url =
+        check(d['thumbUrl']) ??
         check(d['imageUrl']) ??
         check(d['photoUrl']) ??
         check(d['coverUrl']) ??
@@ -102,14 +104,22 @@ abstract final class ContentMappers {
       howItsMade: DocParsing.text(d['howItsMade']),
       significance: DocParsing.text(d['significance']),
       videoUrl: DocParsing.videoUrl(d['videoUrl']),
-      makers: DocParsing.featuredList(d['makers'],
-          fallbackKind: FeaturedKind.artisan),
-      products: DocParsing.featuredList(d['products'],
-          fallbackKind: FeaturedKind.product),
-      places: DocParsing.featuredList(d['places'],
-          fallbackKind: FeaturedKind.place),
-      stories: DocParsing.featuredList(d['stories'],
-          fallbackKind: FeaturedKind.story),
+      makers: DocParsing.featuredList(
+        d['makers'],
+        fallbackKind: FeaturedKind.artisan,
+      ),
+      products: DocParsing.featuredList(
+        d['products'],
+        fallbackKind: FeaturedKind.product,
+      ),
+      places: DocParsing.featuredList(
+        d['places'],
+        fallbackKind: FeaturedKind.place,
+      ),
+      stories: DocParsing.featuredList(
+        d['stories'],
+        fallbackKind: FeaturedKind.story,
+      ),
       references: DocParsing.strings(d['references']),
       audioUrl: DocParsing.audioUrl(d['audioUrl']),
       narrator: DocParsing.text(d['narrator']),
@@ -141,8 +151,10 @@ abstract final class ContentMappers {
       gallery: DocParsing.images(d['gallery']),
       videoUrl: DocParsing.videoUrl(d['videoUrl']),
       crafts: DocParsing.featuredList(d['crafts'], fallbackKind: _culture),
-      products: DocParsing.featuredList(d['products'],
-          fallbackKind: FeaturedKind.product),
+      products: DocParsing.featuredList(
+        d['products'],
+        fallbackKind: FeaturedKind.product,
+      ),
       contact: contact,
       contactConsent: contact != null,
       references: DocParsing.strings(d['references']),
@@ -171,12 +183,15 @@ abstract final class ContentMappers {
       makingProcess: _text(d['makingProcess']),
       culturalBackground: _text(d['culturalBackground']),
       price: _text(d['price']),
-      availability: (availability is String
+      availability:
+          (availability is String
               ? ProductAvailability.values.asNameMap()[availability]
               : null) ??
           ProductAvailability.unknown,
-      artisan: DocParsing.featured(d['artisan'],
-          fallbackKind: FeaturedKind.artisan),
+      artisan: DocParsing.featured(
+        d['artisan'],
+        fallbackKind: FeaturedKind.artisan,
+      ),
       craft: DocParsing.featured(d['craft'], fallbackKind: _culture),
       references: DocParsing.strings(d['references']),
     );
@@ -195,13 +210,19 @@ abstract final class ContentMappers {
       summary: _text(d['summary']),
       body: DocParsing.texts(d['body']),
       photos: DocParsing.images(d['photos']),
-      videos: DocParsing.featuredList(d['videos'],
-          fallbackKind: FeaturedKind.video),
+      videos: DocParsing.featuredList(
+        d['videos'],
+        fallbackKind: FeaturedKind.video,
+      ),
       crafts: DocParsing.featuredList(d['crafts'], fallbackKind: _culture),
-      artisans: DocParsing.featuredList(d['artisans'],
-          fallbackKind: FeaturedKind.artisan),
-      places: DocParsing.featuredList(d['places'],
-          fallbackKind: FeaturedKind.place),
+      artisans: DocParsing.featuredList(
+        d['artisans'],
+        fallbackKind: FeaturedKind.artisan,
+      ),
+      places: DocParsing.featuredList(
+        d['places'],
+        fallbackKind: FeaturedKind.place,
+      ),
       references: DocParsing.strings(d['references']),
       audioUrl: DocParsing.audioUrl(d['audioUrl']),
       narrator: DocParsing.text(d['narrator']),
@@ -245,9 +266,45 @@ abstract final class ContentMappers {
       imageDescription: DocParsing.text(d['imageDescription']),
       mapQuery: DocParsing.str(d['mapQuery']),
       featured: d['featured'] == true,
-      culture: DocParsing.featuredList(d['culture'],
-          fallbackKind: FeaturedKind.culture),
+      culture: DocParsing.featuredList(
+        d['culture'],
+        fallbackKind: FeaturedKind.culture,
+      ),
       references: DocParsing.strings(d['references']),
+    );
+  }
+
+  static TripRoute? route(String id, Doc d) {
+    final LocalizedText? title = DocParsing.text(d['title']);
+    final Region? region = Region.values.asNameMap()[d['region']];
+    if (title == null || region == null) return null;
+    final List<List<RouteStop>> days = <List<RouteStop>>[];
+    for (int i = 1; i <= TripRoute.maxDays; i++) {
+      final Object? raw = d['day$i'];
+      if (raw is! List) continue;
+      final List<RouteStop> stops = <RouteStop>[
+        for (final Object? s in raw)
+          if (DocParsing.featured(s, fallbackKind: FeaturedKind.culture)
+              case final FeaturedItem item
+              when item.kind == FeaturedKind.culture ||
+                  item.kind == FeaturedKind.artisan)
+            RouteStop(item: item, isPlace: s is Map && s['isPlace'] == true),
+      ];
+      if (stops.isNotEmpty) days.add(stops);
+    }
+    if (days.isEmpty) return null;
+    return TripRoute(
+      id: id,
+      title: title,
+      region: region,
+      days: days,
+      summary: DocParsing.text(d['summary']),
+      bestTime: DocParsing.text(d['bestTime']),
+      tips: DocParsing.text(d['tips']),
+      imageUrl: DocParsing.imageUrl(d['imageUrl']),
+      thumbUrl: DocParsing.imageUrl(d['thumbUrl']),
+      imageDescription: DocParsing.text(d['imageDescription']),
+      featured: d['featured'] == true,
     );
   }
 
@@ -256,13 +313,19 @@ abstract final class ContentMappers {
       region: region,
       status: DocParsing.status(d['status']),
       intro: _text(d['intro']),
-      places: DocParsing.featuredList(d['places'],
-          fallbackKind: FeaturedKind.place),
+      places: DocParsing.featuredList(
+        d['places'],
+        fallbackKind: FeaturedKind.place,
+      ),
       crafts: DocParsing.featuredList(d['crafts'], fallbackKind: _culture),
-      artisans: DocParsing.featuredList(d['artisans'],
-          fallbackKind: FeaturedKind.artisan),
-      stories: DocParsing.featuredList(d['stories'],
-          fallbackKind: FeaturedKind.story),
+      artisans: DocParsing.featuredList(
+        d['artisans'],
+        fallbackKind: FeaturedKind.artisan,
+      ),
+      stories: DocParsing.featuredList(
+        d['stories'],
+        fallbackKind: FeaturedKind.story,
+      ),
     );
   }
 }

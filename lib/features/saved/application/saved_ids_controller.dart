@@ -16,7 +16,7 @@ abstract class SavedIdsController extends Notifier<Set<String>> {
   Set<String> build() {
     final List<String> stored =
         ref.watch(sharedPreferencesProvider).getStringList(storageKey) ??
-            const <String>[];
+        const <String>[];
     return stored.toSet();
   }
 
@@ -35,8 +35,9 @@ abstract class SavedIdsController extends Notifier<Set<String>> {
         .read(sharedPreferencesProvider)
         .setStringList(storageKey, next.toList());
 
-    final SavedSnapshotsController snapshots =
-    ref.read(savedSnapshotsProvider.notifier);
+    final SavedSnapshotsController snapshots = ref.read(
+      savedSnapshotsProvider.notifier,
+    );
     if (!saved) {
       await snapshots.remove(kind, id);
     } else if (title != null) {

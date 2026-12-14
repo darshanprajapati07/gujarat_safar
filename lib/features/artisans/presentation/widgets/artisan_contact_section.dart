@@ -77,8 +77,7 @@ class ArtisanContactSection extends StatelessWidget {
             children: <Widget>[
               for (final ContactAction action in actions)
                 OutlinedButton.icon(
-                  onPressed:
-                  enabled ? () => _open(context, action.uri) : null,
+                  onPressed: enabled ? () => _open(context, action.uri) : null,
                   icon: Icon(_icon(action.kind)),
                   label: Text(_label(l10n, action.kind)),
                 ),
@@ -98,8 +97,9 @@ class ArtisanContactSection extends StatelessWidget {
               Expanded(
                 child: Text(
                   l10n.supportBuyDirect,
-                  style: AppTextStyles.caption
-                      .copyWith(color: AppColors.mutedBrown),
+                  style: AppTextStyles.caption.copyWith(
+                    color: AppColors.mutedBrown,
+                  ),
                 ),
               ),
             ],

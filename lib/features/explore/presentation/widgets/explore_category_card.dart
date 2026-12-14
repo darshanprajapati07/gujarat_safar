@@ -33,17 +33,10 @@ class ExploreCategoryCard extends StatelessWidget {
             width: 42,
             height: 42,
             fit: BoxFit.contain,
-            errorBuilder: (_, __, ___) => Icon(
-              icon,
-              size: AppIconSizes.large,
-              color: accent,
-            ),
+            errorBuilder: (_, __, ___) =>
+                Icon(icon, size: AppIconSizes.large, color: accent),
           )
-        : Icon(
-            icon,
-            size: AppIconSizes.large,
-            color: accent,
-          );
+        : Icon(icon, size: AppIconSizes.large, color: accent);
 
     return Semantics(
       button: true,

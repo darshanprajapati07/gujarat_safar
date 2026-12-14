@@ -12,10 +12,13 @@ class FirestoreProductRepository implements ProductRepository {
   final FirebaseFirestore _db;
 
   @override
-  Future<ProductItem?> load(String id) => notFoundIfDenied<ProductItem>(() async {
-    final DocumentSnapshot<Map<String, dynamic>> doc =
-    await _db.collection(FirestoreCollections.products).doc(id).get();
-    final Map<String, dynamic>? data = doc.data();
-    return data == null ? null : ContentMappers.product(doc.id, data);
-  });
+  Future<ProductItem?> load(String id) =>
+      notFoundIfDenied<ProductItem>(() async {
+        final DocumentSnapshot<Map<String, dynamic>> doc = await _db
+            .collection(FirestoreCollections.products)
+            .doc(id)
+            .get();
+        final Map<String, dynamic>? data = doc.data();
+        return data == null ? null : ContentMappers.product(doc.id, data);
+      });
 }

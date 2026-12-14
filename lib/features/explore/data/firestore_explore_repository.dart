@@ -74,26 +74,29 @@ class FirestoreExploreRepository implements ExploreRepository {
 
   @override
   Future<SearchIndex> loadSearchIndex() async {
-    final List<List<SearchEntry>> r =
-        await Future.wait(<Future<List<SearchEntry>>>[
-      _load(FirestoreCollections.culture, FeaturedKind.culture),
-      _load(
-        FirestoreCollections.artisans,
-        FeaturedKind.artisan,
-        titleField: 'name',
-        subtitleField: 'craft',
-        extraFields: <String>['craft'],
-      ),
-      _load(
-        FirestoreCollections.products,
-        FeaturedKind.product,
-        titleField: 'name',
-        subtitleField: 'craftCategory',
-        extraFields: <String>['craftCategory', 'materials'],
-      ),
-      _load(FirestoreCollections.stories, FeaturedKind.story),
-      _load(FirestoreCollections.videos, FeaturedKind.video),
+    final List<List<SearchEntry>> r = await Future.wait(
+      <Future<List<SearchEntry>>>[
+        _load(FirestoreCollections.culture, FeaturedKind.culture),
+        _load(
+          FirestoreCollections.artisans,
+          FeaturedKind.artisan,
+          titleField: 'name',
+          subtitleField: 'craft',
+          extraFields: <String>['craft'],
+        ),
+        _load(
+          FirestoreCollections.products,
+          FeaturedKind.product,
+          titleField: 'name',
+          subtitleField: 'craftCategory',
+          extraFields: <String>['craftCategory', 'materials'],
+        ),
+        _load(FirestoreCollections.stories, FeaturedKind.story),
+        _load(FirestoreCollections.videos, FeaturedKind.video),
+      ],
+    );
+    return SearchIndex(<SearchEntry>[
+      for (final List<SearchEntry> l in r) ...l,
     ]);
-    return SearchIndex(<SearchEntry>[for (final List<SearchEntry> l in r) ...l]);
   }
 }

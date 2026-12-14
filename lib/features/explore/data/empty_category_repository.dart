@@ -8,8 +8,7 @@ class EmptyCategoryRepository implements CategoryRepository {
 
   @override
   Future<PagedResult<FeaturedItem>> load(
-      CultureCategory category, {
-        Object? after,
-      }) async =>
-      const PagedResult<FeaturedItem>(items: <FeaturedItem>[]);
+    CultureCategory category, {
+    Object? after,
+  }) async => const PagedResult<FeaturedItem>(items: <FeaturedItem>[]);
 }

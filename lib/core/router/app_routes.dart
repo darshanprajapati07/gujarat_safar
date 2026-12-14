@@ -60,6 +60,8 @@ abstract final class AppRoutes {
     },
   ).toString();
   static const String trips = '/trips';
+  static const String routeRoute = '/routes/:id';
+  static String routeItem(String id) => '/routes/${Uri.encodeComponent(id)}';
   static const String tripRoute = '/trips/:id';
   static String tripItem(String id) => '/trips/${Uri.encodeComponent(id)}';
 

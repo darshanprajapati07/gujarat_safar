@@ -18,6 +18,7 @@ const KIND_COLLECTION = {
   product: 'products',
   video: 'videos',
   event: 'events',
+  route: 'routes',
 };
 
 const EVENT_TYPES = ['festival', 'fair', 'utsav'];
@@ -219,6 +220,34 @@ const SCHEMAS = {
       mapQuery: 'str',
       culture: refs('culture'),
       references: 'strs',
+    },
+  },
+  // A ready-made trip route written by the team from published items.
+  // Up to five days; each day lists its stops in order.
+  routes: {
+    kind: 'route',
+    titleField: 'title',
+    subtitleField: 'summary',
+    required: ['title', 'region', 'day1'],
+    needsReferences: false,
+    searchFields: ['title', 'summary'],
+    mainImage: (d) => d.imageUrl,
+    hero: (d) => ({ url: d.imageUrl, description: d.imageDescription }),
+    fields: {
+      featured: 'bool',
+      title: 'text',
+      region: oneOf(...REGIONS),
+      summary: 'text',
+      bestTime: 'text',
+      thumbUrl: 'url',
+      imageUrl: 'url',
+      imageDescription: 'text',
+      day1: refs('culture', 'artisan'),
+      day2: refs('culture', 'artisan'),
+      day3: refs('culture', 'artisan'),
+      day4: refs('culture', 'artisan'),
+      day5: refs('culture', 'artisan'),
+      tips: 'text',
     },
   },
 };

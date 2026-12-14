@@ -13,7 +13,7 @@ final cultureRepositoryProvider = Provider<CultureRepository>((ref) {
   return FirestoreCultureRepository(ref.watch(firestoreProvider));
 });
 
-final cultureItemProvider =
-FutureProvider.autoDispose.family<CultureItem?, String>(
+final cultureItemProvider = FutureProvider.autoDispose
+    .family<CultureItem?, String>(
       (ref, id) => ref.watch(cultureRepositoryProvider).load(id),
-);
+    );

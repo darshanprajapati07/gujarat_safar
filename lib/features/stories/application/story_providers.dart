@@ -13,5 +13,5 @@ final storyRepositoryProvider = Provider<StoryRepository>((ref) {
   return FirestoreStoryRepository(ref.watch(firestoreProvider));
 });
 final storyItemProvider = FutureProvider.autoDispose.family<StoryItem?, String>(
-      (ref, id) => ref.watch(storyRepositoryProvider).load(id),
+  (ref, id) => ref.watch(storyRepositoryProvider).load(id),
 );

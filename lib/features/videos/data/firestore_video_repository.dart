@@ -13,8 +13,10 @@ class FirestoreVideoRepository implements VideoRepository {
 
   @override
   Future<VideoItem?> load(String id) => notFoundIfDenied<VideoItem>(() async {
-    final DocumentSnapshot<Map<String, dynamic>> doc =
-    await _db.collection(FirestoreCollections.videos).doc(id).get();
+    final DocumentSnapshot<Map<String, dynamic>> doc = await _db
+        .collection(FirestoreCollections.videos)
+        .doc(id)
+        .get();
     final Map<String, dynamic>? data = doc.data();
     return data == null ? null : ContentMappers.video(doc.id, data);
   });

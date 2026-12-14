@@ -39,8 +39,8 @@ final searchIndexProvider = FutureProvider.autoDispose<SearchIndex>((ref) {
 /// Recent searches, newest first. Kept on this phone only.
 final recentSearchesProvider =
     NotifierProvider<RecentSearchesController, List<String>>(
-  RecentSearchesController.new,
-);
+      RecentSearchesController.new,
+    );
 
 class RecentSearchesController extends Notifier<List<String>> {
   static const String storageKey = 'recent_searches_v1';
