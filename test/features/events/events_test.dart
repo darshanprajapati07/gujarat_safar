@@ -12,6 +12,7 @@ import 'package:gujarat_safar/features/events/presentation/home_events_section.d
 import 'package:gujarat_safar/l10n/app_localizations.dart';
 import 'package:gujarat_safar/models/festival_event.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
+import 'package:gujarat_safar/models/region.dart';
 import 'package:gujarat_safar/services/firebase/content_mappers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -126,14 +127,15 @@ void main() {
     tester,
   ) async {
     await _pump(tester, const EventsScreen());
-    expect(find.text('હાલ ચાલુ છે'), findsOneWidget);
-    expect(find.text('ટેસ્ટ now'), findsOneWidget);
+    // The summary card leads with what's on now; the list repeats it.
+    expect(find.text('હાલ ચાલુ છે'), findsNWidgets(2));
+    expect(find.text('ટેસ્ટ now'), findsNWidgets(2));
     expect(find.text('ટેસ્ટ soon'), findsOneWidget);
     expect(find.text('ટેસ્ટ jan'), findsOneWidget);
     expect(find.text('ટેસ્ટ past'), findsNothing);
-    expect(find.text('2 દિવસમાં પૂરો'), findsOneWidget);
+    expect(find.text('2 દિવસમાં પૂરો'), findsNWidgets(2));
     expect(find.text('10 દિવસ પછી'), findsOneWidget);
-    final double now = tester.getTopLeft(find.text('ટેસ્ટ now')).dy;
+    final double now = tester.getTopLeft(find.text('ટેસ્ટ now').last).dy;
     final double soon = tester.getTopLeft(find.text('ટેસ્ટ soon')).dy;
     final double jan = tester.getTopLeft(find.text('ટેસ્ટ jan')).dy;
     expect(now < soon && soon < jan, isTrue);
@@ -144,6 +146,7 @@ void main() {
   ) async {
     await _pump(tester, const EventsScreen(), events: <FestivalEvent>[]);
     expect(find.text('ઉત્સવોની તારીખો ઉમેરાઈ રહી છે'), findsOneWidget);
+    expect(find.text('ઉત્સવ કે મેળો સૂચવો'), findsOneWidget);
   });
 
   testWidgets('Home shows only the next 60 days, and hides when none', (
@@ -167,9 +170,73 @@ void main() {
   ) async {
     await _pump(tester, EventDetailView(event: _events[1]));
     expect(find.text('ટેસ્ટ now'), findsOneWidget);
-    expect(find.text('મેળો'.toUpperCase()), findsOneWidget);
+    expect(find.text('મેળો'.toUpperCase()), findsWidgets);
+    // Other events still to come this month.
+    await tester.scrollUntilVisible(find.text('આ મહિનાના બીજા ઉત્સવો'), 200);
+    expect(find.text('ટેસ્ટ soon'), findsOneWidget);
     expect(find.textContaining('5 દિવસ'), findsOneWidget);
     expect(find.text('કેલેન્ડરમાં ઉમેરો'), findsOneWidget);
     expect(find.text('નકશામાં ખોલો'), findsOneWidget);
+  });
+
+  testWidgets('month view: dots on event days, tap a day, change month', (
+    tester,
+  ) async {
+    await _pump(tester, const EventsScreen());
+    await tester.tap(find.text('મહિનો'));
+    await tester.pumpAndSettle();
+    // December: "now" (8-12) and "soon" (20) are listed for the month.
+    expect(find.text('ટેસ્ટ now'), findsWidgets);
+    expect(find.text('ટેસ્ટ soon'), findsOneWidget);
+    expect(find.text('ટેસ્ટ jan'), findsNothing);
+
+    // Tap the 20th: only that day's event.
+    await tester.tap(find.bySemanticsLabel(RegExp('^20 ')));
+    await tester.pumpAndSettle();
+    expect(find.text('ટેસ્ટ soon'), findsOneWidget);
+    expect(find.text('આ દિવસે કોઈ ઉત્સવ નથી.'), findsNothing);
+    // A day with nothing on.
+    await tester.tap(find.bySemanticsLabel(RegExp('^2 ')));
+    await tester.pumpAndSettle();
+    expect(find.text('આ દિવસે કોઈ ઉત્સવ નથી.'), findsOneWidget);
+
+    await tester.tap(find.byTooltip('આગલો મહિનો'));
+    await tester.pumpAndSettle();
+    expect(find.text('ટેસ્ટ jan'), findsOneWidget);
+    expect(find.text('આ મહિને પાછા જાઓ'), findsOneWidget);
+  });
+
+  testWidgets('filters: by type and region, with a way back', (tester) async {
+    await _pump(
+      tester,
+      const EventsScreen(),
+      events: <FestivalEvent>[
+        FestivalEvent(
+          id: 'a',
+          title: const LocalizedText(gu: 'ટેસ્ટ મેળો'),
+          startDate: DateTime(2026, 12, 20),
+          type: EventType.fair,
+          region: Region.kutch,
+        ),
+        FestivalEvent(
+          id: 'b',
+          title: const LocalizedText(gu: 'ટેસ્ટ તહેવાર'),
+          startDate: DateTime(2026, 12, 22),
+          type: EventType.festival,
+          region: Region.saurashtra,
+        ),
+      ],
+    );
+    await tester.tap(find.widgetWithText(FilterChip, 'તહેવાર'));
+    await tester.pumpAndSettle();
+    expect(find.text('ટેસ્ટ તહેવાર'), findsWidgets);
+    // Left only in the summary card's "coming up next".
+    expect(find.text('ટેસ્ટ મેળો'), findsOneWidget);
+    await tester.tap(find.widgetWithText(FilterChip, 'કચ્છ'));
+    await tester.pumpAndSettle();
+    expect(find.text('આ પસંદગી માટે કોઈ ઉત્સવ નથી.'), findsOneWidget);
+    await tester.tap(find.text('પસંદગી દૂર કરો'));
+    await tester.pumpAndSettle();
+    expect(find.text('ટેસ્ટ મેળો'), findsNWidgets(2));
   });
 }

@@ -19,6 +19,15 @@ import '../../../models/festival_event.dart';
 import '../../../models/localized_text.dart';
 import '../application/events_providers.dart';
 import 'event_format.dart';
+
+import 'package:go_router/go_router.dart';
+
+import '../../../core/router/app_routes.dart';
+import 'event_tile.dart';
+import 'event_month_grid.dart';
+import '../../../core/widgets/gs_section_header.dart';
+import '../../explore/presentation/region_presentation.dart';
+import '../../../models/region.dart';
 import '../../trips/presentation/add_to_trip.dart';
 import '../../../models/trip.dart';
 import '../../suggestions/domain/suggestion.dart';
@@ -135,7 +144,9 @@ class EventDetailView extends ConsumerWidget {
             if (type != null)
               Text(
                 eventTypeLabel(l10n, type).toUpperCase(),
-                style: AppTextStyles.overline.copyWith(color: AppColors.maroon),
+                style: AppTextStyles.overline.copyWith(
+                  color: eventTypeColor(type),
+                ),
               ),
             Semantics(
               header: true,
@@ -157,6 +168,19 @@ class EventDetailView extends ConsumerWidget {
             ),
             if (location != null)
               _InfoRow(icon: Icons.place_outlined, text: location),
+            if (event.region case final Region region)
+              Padding(
+                padding: const EdgeInsets.only(top: AppSpacing.xxs),
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: ActionChip(
+                    avatar: const Icon(Icons.map_outlined, size: 18),
+                    label: Text(region.label(l10n)),
+                    onPressed: () =>
+                        context.go(AppRoutes.exploreRegion(region)),
+                  ),
+                ),
+              ),
             if (!past)
               Padding(
                 padding: const EdgeInsets.only(top: AppSpacing.xs),
@@ -222,6 +246,7 @@ class EventDetailView extends ConsumerWidget {
                 items: event.culture,
               ),
             ],
+            _MoreThisMonth(event: event),
             if (event.references.isNotEmpty) ...<Widget>[
               const SizedBox(height: AppSpacing.xxl),
               GSReferences(references: event.references),
@@ -254,6 +279,43 @@ class _InfoRow extends StatelessWidget {
               style: AppTextStyles.body.copyWith(color: AppColors.deepBrown),
             ),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Other events in the same month, so one festival leads to the next.
+class _MoreThisMonth extends ConsumerWidget {
+  const _MoreThisMonth({required this.event});
+
+  final FestivalEvent event;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final DateTime now = ref.watch(todayProvider);
+    final List<FestivalEvent> others =
+        eventsInMonth(
+              ref.watch(allEventsProvider).value ?? const <FestivalEvent>[],
+              event.startDate,
+            )
+            .where((FestivalEvent e) => e.id != event.id && !e.isPast(now))
+            .take(4)
+            .toList();
+    if (others.isEmpty) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.only(top: AppSpacing.xxl),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          GSSectionHeader(title: l10n.eventsMoreThisMonth),
+          const SizedBox(height: AppSpacing.sm),
+          for (final FestivalEvent e in others)
+            Padding(
+              padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+              child: EventTile(event: e, now: now),
+            ),
         ],
       ),
     );

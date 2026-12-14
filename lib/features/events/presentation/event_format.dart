@@ -38,6 +38,10 @@ String formatEventDates(BuildContext context, FestivalEvent e) {
   return '${_fmt('d MMM y', l, a)} – ${_fmt('d MMM y', l, b)}';
 }
 
+/// "Monday, 14 December", for a chosen day.
+String formatEventDay(BuildContext context, DateTime d) =>
+    _fmt('EEEE, d MMMM', _tag(context), d);
+
 /// "December 2026", for month headings.
 String formatEventMonth(BuildContext context, DateTime d) =>
     _fmt('MMMM y', _tag(context), d);

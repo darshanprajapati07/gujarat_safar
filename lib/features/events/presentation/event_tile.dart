@@ -9,7 +9,9 @@ import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/festival_event.dart';
+import '../../../core/widgets/gs_network_image.dart';
 import 'event_format.dart';
+import 'event_month_grid.dart';
 
 /// An event in a list: date block, title, place, and how soon.
 class EventTile extends StatelessWidget {
@@ -25,6 +27,7 @@ class EventTile extends StatelessWidget {
     final String? location = event.location?.resolve(locale);
     final EventType? type = event.type;
     final bool ongoing = event.isOngoing(now);
+    final String? thumb = event.thumbUrl ?? event.imageUrl;
     return DecoratedBox(
       decoration: AppDecorations.card(),
       child: Material(
@@ -45,15 +48,17 @@ class EventTile extends StatelessWidget {
                       if (type != null)
                         Text(
                           eventTypeLabel(l10n, type).toUpperCase(),
-                          style: AppTextStyles.overline
-                              .copyWith(color: AppColors.maroon),
+                          style: AppTextStyles.overline.copyWith(
+                            color: eventTypeColor(type),
+                          ),
                         ),
                       Text(
                         event.title.resolve(locale),
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTextStyles.body
-                            .copyWith(fontWeight: FontWeight.w600),
+                        style: AppTextStyles.body.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       const SizedBox(height: 2),
                       Text(
@@ -63,8 +68,9 @@ class EventTile extends StatelessWidget {
                         ].join(' · '),
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTextStyles.caption
-                            .copyWith(color: AppColors.mutedBrown),
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
                       ),
                       const SizedBox(height: 2),
                       Text(
@@ -77,10 +83,21 @@ class EventTile extends StatelessWidget {
                     ],
                   ),
                 ),
-                const Icon(
-                  Icons.chevron_right_rounded,
-                  color: AppColors.mutedBrown,
-                ),
+                if (thumb != null) ...<Widget>[
+                  const SizedBox(width: AppSpacing.sm),
+                  ClipRRect(
+                    borderRadius: AppRadius.smallBorder,
+                    child: SizedBox(
+                      width: 64,
+                      height: 64,
+                      child: GSNetworkImage(url: thumb, decodeWidth: 200),
+                    ),
+                  ),
+                ] else
+                  const Icon(
+                    Icons.chevron_right_rounded,
+                    color: AppColors.mutedBrown,
+                  ),
               ],
             ),
           ),

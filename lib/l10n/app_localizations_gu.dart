@@ -2007,4 +2007,64 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get journeyStartButton => 'શોધવાનું શરૂ કરો';
+
+  @override
+  String get eventsViewList => 'યાદી';
+
+  @override
+  String get eventsViewMonth => 'મહિનો';
+
+  @override
+  String get eventsFilterAll => 'બધા';
+
+  @override
+  String get eventsAllRegions => 'બધા પ્રદેશ';
+
+  @override
+  String get eventsToday => 'આજે';
+
+  @override
+  String eventsThisMonth(int count) {
+    return 'આ મહિને $count ઉત્સવ-મેળા';
+  }
+
+  @override
+  String get eventsNextUp => 'આગળ આવી રહ્યું છે';
+
+  @override
+  String get eventsPrevMonth => 'પાછલો મહિનો';
+
+  @override
+  String get eventsNextMonth => 'આગલો મહિનો';
+
+  @override
+  String get eventsBackToToday => 'આ મહિને પાછા જાઓ';
+
+  @override
+  String eventsInMonth(String month) {
+    return '$monthમાં';
+  }
+
+  @override
+  String get eventsNoneInMonth => 'આ મહિના માટે હજી કોઈ ઉત્સવ ઉમેરાયો નથી.';
+
+  @override
+  String get eventsNoneOnDay => 'આ દિવસે કોઈ ઉત્સવ નથી.';
+
+  @override
+  String eventsOnDayCount(int count) {
+    return '$count ઉત્સવ';
+  }
+
+  @override
+  String get eventsSuggest => 'ઉત્સવ કે મેળો સૂચવો';
+
+  @override
+  String get eventsNoMatch => 'આ પસંદગી માટે કોઈ ઉત્સવ નથી.';
+
+  @override
+  String get eventsClearFilters => 'પસંદગી દૂર કરો';
+
+  @override
+  String get eventsMoreThisMonth => 'આ મહિનાના બીજા ઉત્સવો';
 }

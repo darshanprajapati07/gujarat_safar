@@ -2063,4 +2063,76 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get journeyStartButton => 'Start exploring';
+
+  @override
+  String get eventsViewList => 'List';
+
+  @override
+  String get eventsViewMonth => 'Month';
+
+  @override
+  String get eventsFilterAll => 'All';
+
+  @override
+  String get eventsAllRegions => 'All regions';
+
+  @override
+  String get eventsToday => 'Today';
+
+  @override
+  String eventsThisMonth(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count festivals this month',
+      one: '1 festival this month',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get eventsNextUp => 'Coming up next';
+
+  @override
+  String get eventsPrevMonth => 'Previous month';
+
+  @override
+  String get eventsNextMonth => 'Next month';
+
+  @override
+  String get eventsBackToToday => 'Back to this month';
+
+  @override
+  String eventsInMonth(String month) {
+    return 'In $month';
+  }
+
+  @override
+  String get eventsNoneInMonth => 'No festivals added for this month yet.';
+
+  @override
+  String get eventsNoneOnDay => 'No festivals on this day.';
+
+  @override
+  String eventsOnDayCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count festivals',
+      one: '1 festival',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get eventsSuggest => 'Suggest a festival or fair';
+
+  @override
+  String get eventsNoMatch => 'No festivals match these filters.';
+
+  @override
+  String get eventsClearFilters => 'Clear filters';
+
+  @override
+  String get eventsMoreThisMonth => 'More this month';
 }

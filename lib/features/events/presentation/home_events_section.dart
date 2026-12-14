@@ -30,11 +30,11 @@ class HomeEventsSection extends ConsumerWidget {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final Locale locale = Localizations.localeOf(context);
     final DateTime now = ref.watch(todayProvider);
-    final List<FestivalEvent> soon = (ref.watch(upcomingEventsProvider).value ??
-            const <FestivalEvent>[])
-        .where((FestivalEvent e) => e.daysUntilStart(now) <= horizonDays)
-        .take(maxShown)
-        .toList();
+    final List<FestivalEvent> soon =
+        (ref.watch(upcomingEventsProvider).value ?? const <FestivalEvent>[])
+            .where((FestivalEvent e) => e.daysUntilStart(now) <= horizonDays)
+            .take(maxShown)
+            .toList();
     if (soon.isEmpty) return const SizedBox.shrink();
 
     return Padding(

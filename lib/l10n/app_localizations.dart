@@ -3595,6 +3595,114 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'શોધવાનું શરૂ કરો'**
   String get journeyStartButton;
+
+  /// No description provided for @eventsViewList.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદી'**
+  String get eventsViewList;
+
+  /// No description provided for @eventsViewMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'મહિનો'**
+  String get eventsViewMonth;
+
+  /// No description provided for @eventsFilterAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા'**
+  String get eventsFilterAll;
+
+  /// No description provided for @eventsAllRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા પ્રદેશ'**
+  String get eventsAllRegions;
+
+  /// No description provided for @eventsToday.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજે'**
+  String get eventsToday;
+
+  /// No description provided for @eventsThisMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મહિને {count} ઉત્સવ-મેળા'**
+  String eventsThisMonth(int count);
+
+  /// No description provided for @eventsNextUp.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ આવી રહ્યું છે'**
+  String get eventsNextUp;
+
+  /// No description provided for @eventsPrevMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાછલો મહિનો'**
+  String get eventsPrevMonth;
+
+  /// No description provided for @eventsNextMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગલો મહિનો'**
+  String get eventsNextMonth;
+
+  /// No description provided for @eventsBackToToday.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મહિને પાછા જાઓ'**
+  String get eventsBackToToday;
+
+  /// No description provided for @eventsInMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'{month}માં'**
+  String eventsInMonth(String month);
+
+  /// No description provided for @eventsNoneInMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મહિના માટે હજી કોઈ ઉત્સવ ઉમેરાયો નથી.'**
+  String get eventsNoneInMonth;
+
+  /// No description provided for @eventsNoneOnDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ દિવસે કોઈ ઉત્સવ નથી.'**
+  String get eventsNoneOnDay;
+
+  /// No description provided for @eventsOnDayCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count} ઉત્સવ'**
+  String eventsOnDayCount(int count);
+
+  /// No description provided for @eventsSuggest.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉત્સવ કે મેળો સૂચવો'**
+  String get eventsSuggest;
+
+  /// No description provided for @eventsNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગી માટે કોઈ ઉત્સવ નથી.'**
+  String get eventsNoMatch;
+
+  /// No description provided for @eventsClearFilters.
+  ///
+  /// In gu, this message translates to:
+  /// **'પસંદગી દૂર કરો'**
+  String get eventsClearFilters;
+
+  /// No description provided for @eventsMoreThisMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મહિનાના બીજા ઉત્સવો'**
+  String get eventsMoreThisMonth;
 }
 
 class _AppLocalizationsDelegate

@@ -22,16 +22,20 @@ class FirestoreEventsRepository implements EventsRepository {
         .limit(max)
         .get();
     return snap.docs
-        .map((QueryDocumentSnapshot<Map<String, dynamic>> d) =>
-            ContentMappers.event(d.id, d.data()))
+        .map(
+          (QueryDocumentSnapshot<Map<String, dynamic>> d) =>
+              ContentMappers.event(d.id, d.data()),
+        )
         .whereType<FestivalEvent>()
         .toList();
   }
 
   @override
   Future<FestivalEvent?> load(String id) async {
-    final DocumentSnapshot<Map<String, dynamic>> d =
-        await _db.collection(collection).doc(id).get();
+    final DocumentSnapshot<Map<String, dynamic>> d = await _db
+        .collection(collection)
+        .doc(id)
+        .get();
     final Map<String, dynamic>? data = d.data();
     return data == null ? null : ContentMappers.event(d.id, data);
   }
