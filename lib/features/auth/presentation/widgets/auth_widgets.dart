@@ -172,7 +172,12 @@ class AuthPrimaryButton extends StatelessWidget {
                 color: AppColors.warmWhite,
               ),
             )
-          : Text(label, style: AppTextStyles.button),
+          : Text(
+              label,
+              // The shared button style carries a text colour; on maroon it
+              // must be light.
+              style: AppTextStyles.button.copyWith(color: AppColors.warmWhite),
+            ),
     );
   }
 }

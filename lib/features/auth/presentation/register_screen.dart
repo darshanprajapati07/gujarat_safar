@@ -356,6 +356,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
             decoration: InputDecoration(
               labelText: l10n.authPasswordLabel,
               helperText: l10n.authPasswordHelp,
+              helperMaxLines: 2,
               prefixIcon: const Icon(Icons.lock_outline_rounded),
               suffixIcon: ShowPasswordButton(
                 obscured: _obscure,

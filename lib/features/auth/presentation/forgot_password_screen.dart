@@ -221,7 +221,9 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
                                     )
                                   : Text(
                                       l10n.authSendResetLinkButton,
-                                      style: AppTextStyles.button,
+                                      style: AppTextStyles.button.copyWith(
+                                        color: AppColors.warmWhite,
+                                      ),
                                     ),
                             ),
                           ),
