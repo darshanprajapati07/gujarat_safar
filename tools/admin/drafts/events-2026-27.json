@@ -1,0 +1,104 @@
+{
+  "_about": "Festival dates for Dec 2026 - Dec 2027, researched 14 Dec 2026. Drafts only: a verifier must check each date against its source before publishing. Lunar-calendar festivals (Navratri, Rath Yatra) come from panchang listings and must be checked against the Gujarat GAD holiday notification or the organisers.",
+  "events": [
+    {
+      "id": "rann-utsav-2026-27",
+      "title": { "gu": "રણ ઉત્સવ 2026-27", "en": "Rann Utsav 2026-27" },
+      "eventType": "utsav",
+      "startDate": "2026-11-01",
+      "endDate": "2027-03-07",
+      "region": "kutch",
+      "location": { "gu": "ધોરડો, કચ્છ", "en": "Dhordo, Kutch" },
+      "mapQuery": "Dhordo Tent City, Kutch, Gujarat",
+      "references": ["https://gujarattourism.com/fair-and-festival/rann-utsav.html"]
+    },
+    {
+      "id": "international-kite-festival-2027",
+      "title": { "gu": "આંતરરાષ્ટ્રીય પતંગ મહોત્સવ 2027", "en": "International Kite Festival 2027" },
+      "eventType": "festival",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-14",
+      "region": "centralGujarat",
+      "location": { "gu": "સાબરમતી રિવરફ્રન્ટ, અમદાવાદ", "en": "Sabarmati Riverfront, Ahmedabad" },
+      "mapQuery": "Sabarmati Riverfront, Ahmedabad",
+      "references": ["https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/International-Kite-Festival"]
+    },
+    {
+      "id": "uttarardh-mahotsav-modhera-2027",
+      "title": { "gu": "ઉત્તરાર્ધ મહોત્સવ, મોઢેરા 2027", "en": "Uttarardh Mahotsav, Modhera 2027" },
+      "eventType": "utsav",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "region": "northGujarat",
+      "location": { "gu": "સૂર્ય મંદિર, મોઢેરા", "en": "Sun Temple, Modhera" },
+      "mapQuery": "Modhera Sun Temple, Gujarat",
+      "references": [
+        "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/uttarardh-mahotsav",
+        "https://gujarattourism.com/fair-and-festival/modhera-dance-festival.html"
+      ]
+    },
+    {
+      "id": "bhavnath-shivratri-mela-2027",
+      "title": { "gu": "ભવનાથ મહાશિવરાત્રી મેળો 2027", "en": "Bhavnath Mahashivratri Fair 2027" },
+      "eventType": "fair",
+      "startDate": "2027-03-03",
+      "endDate": "2027-03-08",
+      "region": "saurashtra",
+      "location": { "gu": "ભવનાથ, જૂનાગઢ", "en": "Bhavnath, Junagadh" },
+      "mapQuery": "Bhavnath Mahadev Temple, Junagadh",
+      "references": [
+        "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/shivratri-bhavnath-fair",
+        "https://gujarattourism.com/fair-and-festival/mahashivratri-mela.html"
+      ]
+    },
+    {
+      "id": "somnath-mahotsav-2027",
+      "title": { "gu": "સોમનાથ મહોત્સવ 2027", "en": "Somnath Mahotsav 2027" },
+      "eventType": "utsav",
+      "startDate": "2027-03-05",
+      "endDate": "2027-03-06",
+      "region": "saurashtra",
+      "location": { "gu": "સોમનાથ", "en": "Somnath" },
+      "mapQuery": "Somnath Temple, Gujarat",
+      "references": ["https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/somnath-mahotsav-2027"]
+    },
+    {
+      "id": "dang-darbar-2027",
+      "title": { "gu": "ડાંગ દરબાર 2027", "en": "Dang Darbar 2027" },
+      "eventType": "fair",
+      "startDate": "2027-03-18",
+      "region": "southGujarat",
+      "location": { "gu": "આહવા, ડાંગ", "en": "Ahwa, Dang" },
+      "mapQuery": "Ahwa, Dang, Gujarat",
+      "references": [
+        "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/dang-darbar",
+        "https://gujarattourism.com/fair-and-festival/dang-darbar.html"
+      ]
+    },
+    {
+      "id": "rath-yatra-ahmedabad-2027",
+      "title": { "gu": "રથયાત્રા, અમદાવાદ 2027", "en": "Rath Yatra, Ahmedabad 2027" },
+      "eventType": "festival",
+      "startDate": "2027-07-05",
+      "region": "centralGujarat",
+      "location": { "gu": "જગન્નાથ મંદિર, જમાલપુર, અમદાવાદ", "en": "Jagannath Temple, Jamalpur, Ahmedabad" },
+      "mapQuery": "Jagannath Temple, Jamalpur, Ahmedabad",
+      "references": [
+        "https://www.drikpanchang.com/festivals/ratha-yatra/jagannatha-rathayatra-date-time.html?year=2027",
+        "https://harekrishnamandir.org/ratha-yatra"
+      ]
+    },
+    {
+      "id": "navratri-2027",
+      "title": { "gu": "નવરાત્રી 2027", "en": "Navratri 2027" },
+      "eventType": "festival",
+      "startDate": "2027-09-30",
+      "endDate": "2027-10-08",
+      "location": { "gu": "સમગ્ર ગુજરાત", "en": "All over Gujarat" },
+      "references": [
+        "https://www.drikpanchang.com/navratri/ashwin-shardiya-navratri-dates.html?lang=gu&year=2027",
+        "https://hindupad.com/navratri-a"
+      ]
+    }
+  ]
+}
