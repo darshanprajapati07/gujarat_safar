@@ -24,6 +24,7 @@ import 'visited_button.dart';
 import '../../../models/trip.dart';
 import '../../trips/application/trips_controller.dart';
 import '../../passport/application/passport_provider.dart';
+import '../../../core/widgets/motifs/craft_bands.dart';
 
 class JourneyScreen extends ConsumerWidget {
   const JourneyScreen({super.key});
@@ -50,6 +51,9 @@ class JourneyScreen extends ConsumerWidget {
           AppSpacing.xxl,
         ),
         children: <Widget>[
+          // Each tab wears a different Gujarati craft border.
+          const GSCraftBand(pattern: CraftPattern.lippan, height: 12),
+          const SizedBox(height: AppSpacing.md),
           Semantics(
             header: true,
             child: Text(l10n.homeJourneyTitle, style: AppTextStyles.heritageH1),

@@ -9,6 +9,7 @@ import 'gs_empty_state.dart';
 import 'gs_loading.dart';
 import 'gs_status_page.dart';
 import 'gs_textile_background.dart';
+import 'motifs/garba_loader.dart';
 
 /// Loading, error and not-found handling for a full-screen detail page,
 /// including the publishing rule (release builds show verified content only).
@@ -42,7 +43,13 @@ class GSDetailLoader<T> extends ConsumerWidget {
             label: l10n.commonLoading,
             child: Column(
               children: <Widget>[
-                GSLoading(height: skeletonHeight),
+                Stack(
+                  alignment: Alignment.center,
+                  children: <Widget>[
+                    GSLoading(height: skeletonHeight),
+                    const GSGarbaLoader(size: 80),
+                  ],
+                ),
                 const SizedBox(height: AppSpacing.lg),
                 const GSLoading(height: 28, width: 200),
                 const SizedBox(height: AppSpacing.sm),
@@ -63,7 +70,10 @@ class GSDetailLoader<T> extends ConsumerWidget {
         ),
         data: (T? data) {
           if (data == null ||
-              !ContentPolicy.isVisible(statusOf(data), showDrafts: showDrafts)) {
+              !ContentPolicy.isVisible(
+                statusOf(data),
+                showDrafts: showDrafts,
+              )) {
             return GSStatusPage(
               child: GSEmptyState(
                 icon: Icons.search_off_rounded,

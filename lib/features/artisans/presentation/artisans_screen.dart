@@ -17,6 +17,7 @@ import '../../../models/artisan_item.dart';
 import '../../../models/region.dart';
 import '../../explore/presentation/region_presentation.dart';
 import '../application/artisan_providers.dart';
+import '../../../core/widgets/motifs/kite_refresh.dart';
 
 /// "Meet the artisans": every published artisan, filtered by region and by
 /// who welcomes visits or takes orders.
@@ -35,8 +36,9 @@ class _ArtisansScreenState extends ConsumerState<ArtisansScreen> {
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context);
-    final AsyncValue<List<ArtisanItem>> all =
-        ref.watch(artisanDirectoryProvider);
+    final AsyncValue<List<ArtisanItem>> all = ref.watch(
+      artisanDirectoryProvider,
+    );
 
     return GSTextileBackground(
       child: Scaffold(
@@ -85,12 +87,15 @@ class _ArtisansScreenState extends ConsumerState<ArtisansScreen> {
                 if (a.region != null) a.region!,
             };
             final List<ArtisanItem> shown = artisans
-                .where((ArtisanItem a) =>
-                    (_region == null || a.region == _region) &&
-                    (!_visits || a.offersVisits) &&
-                    (!_orders || a.takesOrders))
+                .where(
+                  (ArtisanItem a) =>
+                      (_region == null || a.region == _region) &&
+                      (!_visits || a.offersVisits) &&
+                      (!_orders || a.takesOrders),
+                )
                 .toList();
-            return RefreshIndicator(
+            return GSKiteRefresh(
+              semanticsLabel: l10n.commonLoading,
               onRefresh: () => ref.refresh(artisanDirectoryProvider.future),
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(
@@ -102,20 +107,27 @@ class _ArtisansScreenState extends ConsumerState<ArtisansScreen> {
                 children: <Widget>[
                   Text(
                     l10n.artisansSubtitle,
-                    style: AppTextStyles.body
-                        .copyWith(color: AppColors.mutedBrown),
+                    style: AppTextStyles.body.copyWith(
+                      color: AppColors.mutedBrown,
+                    ),
                   ),
                   const SizedBox(height: AppSpacing.sm),
                   SingleChildScrollView(
                     scrollDirection: Axis.horizontal,
                     child: Row(
                       children: <Widget>[
-                        _chip(l10n.artisansFilterAll, _region == null,
-                            () => setState(() => _region = null)),
+                        _chip(
+                          l10n.artisansFilterAll,
+                          _region == null,
+                          () => setState(() => _region = null),
+                        ),
                         for (final Region r in Region.values)
                           if (regions.contains(r))
-                            _chip(r.label(l10n), _region == r,
-                                () => setState(() => _region = r)),
+                            _chip(
+                              r.label(l10n),
+                              _region == r,
+                              () => setState(() => _region = r),
+                            ),
                       ],
                     ),
                   ),
@@ -143,8 +155,9 @@ class _ArtisansScreenState extends ConsumerState<ArtisansScreen> {
                   const SizedBox(height: AppSpacing.sm),
                   Text(
                     l10n.artisansCount(shown.length),
-                    style: AppTextStyles.caption
-                        .copyWith(color: AppColors.maroon),
+                    style: AppTextStyles.caption.copyWith(
+                      color: AppColors.maroon,
+                    ),
                   ),
                   const SizedBox(height: AppSpacing.xs),
                   if (shown.isEmpty)
@@ -155,8 +168,9 @@ class _ArtisansScreenState extends ConsumerState<ArtisansScreen> {
                       child: Text(
                         l10n.artisansNoMatch,
                         textAlign: TextAlign.center,
-                        style: AppTextStyles.body
-                            .copyWith(color: AppColors.mutedBrown),
+                        style: AppTextStyles.body.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
                       ),
                     ),
                   for (final ArtisanItem a in shown) ...<Widget>[
@@ -173,13 +187,13 @@ class _ArtisansScreenState extends ConsumerState<ArtisansScreen> {
   }
 
   Widget _chip(String label, bool selected, VoidCallback onTap) => Padding(
-        padding: const EdgeInsetsDirectional.only(end: AppSpacing.xs),
-        child: ChoiceChip(
-          label: Text(label),
-          selected: selected,
-          onSelected: (_) => onTap(),
-        ),
-      );
+    padding: const EdgeInsetsDirectional.only(end: AppSpacing.xs),
+    child: ChoiceChip(
+      label: Text(label),
+      selected: selected,
+      onSelected: (_) => onTap(),
+    ),
+  );
 }
 
 /// An artisan in a list: photo, name, craft, place and what they offer.
@@ -241,19 +255,23 @@ class ArtisanCard extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: <Widget>[
-                      Text(item.name.resolve(locale),
-                          style: AppTextStyles.title),
+                      Text(
+                        item.name.resolve(locale),
+                        style: AppTextStyles.title,
+                      ),
                       if (craft != null)
                         Text(
                           craft,
-                          style: AppTextStyles.body
-                              .copyWith(color: AppColors.maroon),
+                          style: AppTextStyles.body.copyWith(
+                            color: AppColors.maroon,
+                          ),
                         ),
                       if (place != null)
                         Text(
                           place,
-                          style: AppTextStyles.caption
-                              .copyWith(color: AppColors.mutedBrown),
+                          style: AppTextStyles.caption.copyWith(
+                            color: AppColors.mutedBrown,
+                          ),
                         ),
                       if (offers.isNotEmpty) ...<Widget>[
                         const SizedBox(height: AppSpacing.xxs),
@@ -269,8 +287,9 @@ class ArtisanCard extends StatelessWidget {
                                   const SizedBox(width: 4),
                                   Text(
                                     label,
-                                    style: AppTextStyles.caption
-                                        .copyWith(color: AppColors.green),
+                                    style: AppTextStyles.caption.copyWith(
+                                      color: AppColors.green,
+                                    ),
                                   ),
                                 ],
                               ),

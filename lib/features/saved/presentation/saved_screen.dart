@@ -15,6 +15,7 @@ import '../../../l10n/app_localizations.dart';
 import '../../../models/saved_item.dart';
 import '../application/saved_ids_controller.dart';
 import '../application/saved_items_provider.dart';
+import '../../../core/widgets/motifs/craft_bands.dart';
 
 class SavedScreen extends ConsumerWidget {
   const SavedScreen({super.key});
@@ -81,6 +82,9 @@ class SavedScreen extends ConsumerWidget {
           AppSpacing.xxl,
         ),
         children: <Widget>[
+          // Each tab wears a different Gujarati craft border.
+          const GSCraftBand(pattern: CraftPattern.ajrakh, height: 12),
+          const SizedBox(height: AppSpacing.md),
           Semantics(
             header: true,
             child: Text(l10n.savedTitle, style: AppTextStyles.heritageH1),

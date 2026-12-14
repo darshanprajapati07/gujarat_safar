@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../theme/app_text_styles.dart';
+import 'motifs/craft_bands.dart';
 
 class GSSectionHeader extends StatelessWidget {
   const GSSectionHeader({
@@ -20,6 +21,9 @@ class GSSectionHeader extends StatelessWidget {
     final VoidCallback? action = onAction;
     return Row(
       children: <Widget>[
+        // A kairi (mango) bud marks every section, like a motif on a border.
+        const GSKairi(size: 18),
+        const SizedBox(width: 8),
         Expanded(
           child: Semantics(
             header: true,

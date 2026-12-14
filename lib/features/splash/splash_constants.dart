@@ -5,6 +5,9 @@ abstract final class SplashConstants {
   /// Warm-up is abandoned after this so a failure can't trap the user here.
   static const Duration maxWarmUp = Duration(seconds: 4);
 
+  /// The logo appears once most of the toran has dropped in.
+  static const Duration logoDelay = Duration(milliseconds: 700);
+
   /// Logo fade + scale-in.
   static const Duration logoReveal = Duration(milliseconds: 500);
   static const double logoStartScale = 0.96;

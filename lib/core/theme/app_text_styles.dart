@@ -7,8 +7,12 @@ abstract final class AppFontFamilies {
   /// Default UI font.
   static const String sansGujarati = 'NotoSansGujarati';
 
-  /// Cultural / heritage headings.
+  /// Cultural / heritage body serif (kept for long quotes).
   static const String serifGujarati = 'NotoSerifGujarati';
+
+  /// Display headings: Baloo Bhai 2, rounded like hand-painted Gujarati
+  /// shop signs. Has Gujarati and Latin.
+  static const String display = 'BalooBhai2';
 
   /// English text.
   static const String sansLatin = 'NotoSans';
@@ -56,18 +60,27 @@ abstract final class AppTextStyles {
   static final TextStyle button = _style(14, FontWeight.w600, 1.3);
   static final TextStyle overline = _style(11, FontWeight.w700, 1.3);
 
-  // Heritage headings: Noto Serif Gujarati, for important cultural titles.
+  // Heritage headings: Baloo Bhai 2 for titles that carry the Gujarati
+  // voice of the app. Its tall vowel signs need a little more line height.
   static final TextStyle heritageDisplay = display.copyWith(
-    fontFamily: AppFontFamilies.serifGujarati,
+    fontFamily: AppFontFamilies.display,
+    fontWeight: FontWeight.w800,
+    height: 1.3,
   );
   static final TextStyle heritageH1 = h1.copyWith(
-    fontFamily: AppFontFamilies.serifGujarati,
+    fontFamily: AppFontFamilies.display,
+    fontWeight: FontWeight.w800,
+    height: 1.3,
   );
   static final TextStyle heritageH2 = h2.copyWith(
-    fontFamily: AppFontFamilies.serifGujarati,
+    fontFamily: AppFontFamilies.display,
+    fontWeight: FontWeight.w700,
+    height: 1.35,
   );
   static final TextStyle heritageH3 = h3.copyWith(
-    fontFamily: AppFontFamilies.serifGujarati,
+    fontFamily: AppFontFamilies.display,
+    fontWeight: FontWeight.w700,
+    height: 1.4,
   );
 
   /// Material text slots. Slots the spec scale doesn't define alias the

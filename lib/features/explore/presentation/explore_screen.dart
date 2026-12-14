@@ -16,6 +16,7 @@ import 'region_presentation.dart';
 import 'widgets/explore_category_card.dart';
 import '../../events/presentation/home_events_section.dart';
 import '../../../core/widgets/gs_entry_card.dart';
+import '../../../core/widgets/motifs/craft_bands.dart';
 
 class ExploreScreen extends StatelessWidget {
   const ExploreScreen({super.key});
@@ -35,6 +36,9 @@ class ExploreScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
+            // Each tab wears a different Gujarati craft border.
+            const GSCraftBand(pattern: CraftPattern.patola, height: 12),
+            const SizedBox(height: AppSpacing.md),
             Semantics(
               header: true,
               child: Text(l10n.exploreTitle, style: AppTextStyles.heritageH1),

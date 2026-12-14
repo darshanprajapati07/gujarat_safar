@@ -19,6 +19,7 @@ import '../../journey/application/journey_controller.dart';
 import '../../saved/application/saved_items_provider.dart';
 import '../application/profile_name_controller.dart';
 import 'widgets/profile_row.dart';
+import '../../../core/widgets/motifs/craft_bands.dart';
 
 class ProfileScreen extends ConsumerWidget {
   const ProfileScreen({super.key});
@@ -135,6 +136,9 @@ class ProfileScreen extends ConsumerWidget {
           AppSpacing.xxl,
         ),
         children: <Widget>[
+          // Each tab wears a different Gujarati craft border.
+          const GSCraftBand(pattern: CraftPattern.sankheda, height: 12),
+          const SizedBox(height: AppSpacing.md),
           Semantics(
             header: true,
             child: Text(l10n.profileTitle, style: AppTextStyles.heritageH1),

@@ -13,6 +13,7 @@ import '../../../models/festival_event.dart';
 import '../application/events_providers.dart';
 import 'event_format.dart';
 import 'event_tile.dart';
+import '../../../core/widgets/motifs/kite_refresh.dart';
 
 /// The festival calendar: what's on now, then everything coming up,
 /// grouped by month.
@@ -22,8 +23,9 @@ class EventsScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context);
-    final AsyncValue<List<FestivalEvent>> events =
-        ref.watch(upcomingEventsProvider);
+    final AsyncValue<List<FestivalEvent>> events = ref.watch(
+      upcomingEventsProvider,
+    );
     final DateTime now = ref.watch(todayProvider);
 
     return GSTextileBackground(
@@ -57,7 +59,8 @@ class EventsScreen extends ConsumerWidget {
               ),
             ),
           ),
-          data: (List<FestivalEvent> list) => RefreshIndicator(
+          data: (List<FestivalEvent> list) => GSKiteRefresh(
+            semanticsLabel: l10n.commonLoading,
             onRefresh: () => ref.refresh(upcomingEventsProvider.future),
             child: ListView(
               padding: const EdgeInsets.fromLTRB(
@@ -69,8 +72,9 @@ class EventsScreen extends ConsumerWidget {
               children: <Widget>[
                 Text(
                   l10n.eventsSubtitle,
-                  style: AppTextStyles.bodyLarge
-                      .copyWith(color: AppColors.mutedBrown),
+                  style: AppTextStyles.bodyLarge.copyWith(
+                    color: AppColors.mutedBrown,
+                  ),
                 ),
                 if (list.isEmpty)
                   Padding(
@@ -97,10 +101,12 @@ class EventsScreen extends ConsumerWidget {
     List<FestivalEvent> list,
     DateTime now,
   ) {
-    final List<FestivalEvent> ongoing =
-        list.where((FestivalEvent e) => e.isOngoing(now)).toList();
-    final List<FestivalEvent> later =
-        list.where((FestivalEvent e) => !e.isOngoing(now)).toList();
+    final List<FestivalEvent> ongoing = list
+        .where((FestivalEvent e) => e.isOngoing(now))
+        .toList();
+    final List<FestivalEvent> later = list
+        .where((FestivalEvent e) => !e.isOngoing(now))
+        .toList();
     final List<Widget> out = <Widget>[];
 
     void group(String title, List<FestivalEvent> events) {

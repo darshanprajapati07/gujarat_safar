@@ -9,7 +9,9 @@ import '../../../core/theme/app_decorations.dart';
 import '../../../core/theme/app_radius.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
-import '../../../core/widgets/gs_cultural_header_banner.dart';
+import '../../../core/widgets/motifs/abhla.dart';
+import '../../../core/widgets/motifs/craft_bands.dart';
+import '../../../core/widgets/motifs/toran.dart';
 import '../../../core/widgets/gs_empty_state.dart';
 import '../../../core/widgets/gs_featured_section.dart';
 import '../../../core/widgets/gs_loading.dart';
@@ -26,6 +28,7 @@ import 'widgets/category_tile.dart';
 import '../../journey/presentation/journey_navigation.dart';
 import '../../../models/journey_entry.dart';
 import '../../events/presentation/home_events_section.dart';
+import '../../../core/widgets/motifs/kite_refresh.dart';
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
@@ -45,7 +48,8 @@ class HomeScreen extends ConsumerWidget {
 
     return SafeArea(
       bottom: false,
-      child: RefreshIndicator(
+      child: GSKiteRefresh(
+        semanticsLabel: AppLocalizations.of(context).commonLoading,
         onRefresh: () => _refresh(ref),
         child: ListView(
           physics: const AlwaysScrollableScrollPhysics(),
@@ -85,7 +89,7 @@ class _HomeHeader extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        const GSCulturalHeaderBanner(height: 14),
+        const GSToran(height: 38),
         const SizedBox(height: AppSpacing.sm),
         Text(
           name == null ? l10n.homeGreeting : l10n.homeGreetingNamed(name),
@@ -137,9 +141,8 @@ class _HomeHeroBanner extends StatelessWidget {
                 Image.asset(
                   'assets/images/home_hero_banner.jpg',
                   fit: BoxFit.cover,
-                  errorBuilder: (_, __, ___) => const ColoredBox(
-                    color: AppColors.lightMaroon,
-                  ),
+                  errorBuilder: (_, __, ___) =>
+                      const ColoredBox(color: AppColors.lightMaroon),
                 ),
                 DecoratedBox(
                   decoration: BoxDecoration(
@@ -152,6 +155,21 @@ class _HomeHeroBanner extends StatelessWidget {
                       ],
                     ),
                   ),
+                ),
+                // Hand-stitched edge, like a framed embroidery.
+                const IgnorePointer(
+                  child: CustomPaint(
+                    painter: StitchedBorderPainter(
+                      color: AppColors.lightGold,
+                      radius: AppRadius.large,
+                      inset: 7,
+                    ),
+                  ),
+                ),
+                const Positioned(
+                  top: AppSpacing.md,
+                  right: AppSpacing.md,
+                  child: GSAbhla(size: 22, ring: AppColors.gold),
                 ),
                 Positioned(
                   left: AppSpacing.md,
@@ -300,8 +318,8 @@ class _CategoriesSection extends StatelessWidget {
         const SizedBox(height: AppSpacing.sm),
         LayoutBuilder(
           builder: (BuildContext context, BoxConstraints constraints) {
-            final double itemWidth = (constraints.maxWidth -
-                    AppSpacing.xs * (_columns - 1)) /
+            final double itemWidth =
+                (constraints.maxWidth - AppSpacing.xs * (_columns - 1)) /
                 _columns;
             return Wrap(
               spacing: AppSpacing.xs,
@@ -339,16 +357,14 @@ class _JourneyCard extends ConsumerWidget {
         : l10n.journeyProgress(explored, Region.values.length);
     return Container(
       padding: const EdgeInsets.all(AppSpacing.lg),
+      foregroundDecoration: const _StitchDecoration(),
       decoration: AppDecorations.card(color: AppColors.lightGold),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
           Semantics(
             header: true,
-            child: Text(
-              l10n.homeJourneyTitle,
-              style: AppTextStyles.heritageH3,
-            ),
+            child: Text(l10n.homeJourneyTitle, style: AppTextStyles.heritageH3),
           ),
           const SizedBox(height: AppSpacing.xs),
           Text(
@@ -396,12 +412,14 @@ class _RecentSection extends ConsumerWidget {
             child: ListView.separated(
               scrollDirection: Axis.horizontal,
               itemCount: recent.length,
-              separatorBuilder: (_, __) =>
-                  const SizedBox(width: AppSpacing.sm),
+              separatorBuilder: (_, __) => const SizedBox(width: AppSpacing.sm),
               itemBuilder: (BuildContext context, int i) {
                 final JourneyEntry e = recent[i];
-                final String kind =
-                    journeyKindLabel(l10n, e.kind, isPlace: e.isPlace);
+                final String kind = journeyKindLabel(
+                  l10n,
+                  e.kind,
+                  isPlace: e.isPlace,
+                );
                 return SizedBox(
                   width: _cardWidth,
                   child: DecoratedBox(
@@ -418,8 +436,9 @@ class _RecentSection extends ConsumerWidget {
                             children: <Widget>[
                               Text(
                                 kind.toUpperCase(),
-                                style: AppTextStyles.overline
-                                    .copyWith(color: AppColors.maroon),
+                                style: AppTextStyles.overline.copyWith(
+                                  color: AppColors.maroon,
+                                ),
                               ),
                               const SizedBox(height: AppSpacing.xxs),
                               Expanded(
@@ -427,8 +446,9 @@ class _RecentSection extends ConsumerWidget {
                                   e.title?.resolve(locale) ?? kind,
                                   maxLines: 2,
                                   overflow: TextOverflow.ellipsis,
-                                  style: AppTextStyles.body
-                                      .copyWith(fontWeight: FontWeight.w600),
+                                  style: AppTextStyles.body.copyWith(
+                                    fontWeight: FontWeight.w600,
+                                  ),
                                 ),
                               ),
                             ],
@@ -486,10 +506,33 @@ class _HomeError extends StatelessWidget {
     return GSEmptyState(
       icon: Icons.cloud_off_outlined,
       title: l10n.homeLoadError,
-      action: OutlinedButton(
-        onPressed: onRetry,
-        child: Text(l10n.homeRetry),
-      ),
+      action: OutlinedButton(onPressed: onRetry, child: Text(l10n.homeRetry)),
     );
+  }
+}
+
+/// A running stitch inside a card's edge, as a [Decoration] so it can be a
+/// container's foreground.
+class _StitchDecoration extends Decoration {
+  const _StitchDecoration();
+
+  @override
+  BoxPainter createBoxPainter([VoidCallback? onChanged]) => _StitchBoxPainter();
+}
+
+class _StitchBoxPainter extends BoxPainter {
+  static const StitchedBorderPainter _p = StitchedBorderPainter(
+    color: AppColors.gold,
+    radius: AppRadius.large,
+  );
+
+  @override
+  void paint(Canvas canvas, Offset offset, ImageConfiguration configuration) {
+    final Size? size = configuration.size;
+    if (size == null) return;
+    canvas.save();
+    canvas.translate(offset.dx, offset.dy);
+    _p.paint(canvas, size);
+    canvas.restore();
   }
 }

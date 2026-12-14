@@ -1,17 +1,16 @@
-import 'dart:math' as math;
-
 import 'package:flutter/material.dart';
 
 import '../theme/app_colors.dart';
 import '../theme/app_spacing.dart';
+import 'motifs/abhla.dart';
+import 'motifs/craft_bands.dart';
+import 'motifs/motif_colors.dart';
 
-/// A hairline with a small gold diamond in the centre. Decorative, so it is
-/// hidden from screen readers. Use it to close a heading, not between every
-/// section.
+/// A hairline with two kairi buds and a mirror in the centre, like the
+/// centre of an embroidered border. Decorative, so hidden from screen
+/// readers. Use it to close a heading, not between every section.
 class GSCulturalDivider extends StatelessWidget {
   const GSCulturalDivider({super.key});
-
-  static const double _diamond = 7;
 
   @override
   Widget build(BuildContext context) {
@@ -25,17 +24,16 @@ class GSCulturalDivider extends StatelessWidget {
       child: Row(
         children: <Widget>[
           line,
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: AppSpacing.sm),
-            child: Transform.rotate(
-              angle: math.pi / 4,
-              child: const SizedBox(
-                width: _diamond,
-                height: _diamond,
-                child: ColoredBox(color: AppColors.gold),
-              ),
-            ),
+          const SizedBox(width: AppSpacing.sm),
+          Transform.flip(
+            flipX: true,
+            child: const GSKairi(size: 12, color: MotifColors.marigold),
           ),
+          const SizedBox(width: 4),
+          const GSAbhla(size: 16, ring: AppColors.maroon),
+          const SizedBox(width: 4),
+          const GSKairi(size: 12, color: MotifColors.marigold),
+          const SizedBox(width: AppSpacing.sm),
           line,
         ],
       ),

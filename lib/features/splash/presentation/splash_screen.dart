@@ -4,6 +4,8 @@ import 'package:go_router/go_router.dart';
 import '../../../core/router/app_routes.dart';
 import '../../../core/theme/app_motion.dart';
 import '../../../core/widgets/gs_logo.dart';
+import '../../../core/widgets/motifs/craft_bands.dart';
+import '../../../core/widgets/motifs/toran.dart';
 import '../../../core/widgets/gs_textile_background.dart';
 import '../../../core/widgets/textile/textile_tile.dart';
 import '../splash_constants.dart';
@@ -78,7 +80,10 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
       ),
     ]).timeout(SplashConstants.maxWarmUp, onTimeout: () => <void>[]);
 
-    await warmUp;
+    await Future.wait<void>(<Future<void>>[
+      warmUp,
+      Future<void>.delayed(AppMotion.resolve(context, SplashConstants.logoDelay)),
+    ]);
 
     if (!mounted) {
       return;
@@ -112,14 +117,32 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
       showPattern: true,
       child: Scaffold(
         backgroundColor: Colors.transparent,
-        body: Center(
-          child: FadeTransition(
-            opacity: _fade,
-            child: ScaleTransition(
-              scale: _scale,
-              child: GSLogo(width: width),
+        body: Column(
+          children: <Widget>[
+            // The toran is hung first, the way a home welcomes a guest.
+            const SafeArea(
+              bottom: false,
+              child: GSToran(height: 76, animate: true),
             ),
-          ),
+            Expanded(
+              child: Center(
+                child: FadeTransition(
+                  opacity: _fade,
+                  child: ScaleTransition(
+                    scale: _scale,
+                    child: GSLogo(width: width),
+                  ),
+                ),
+              ),
+            ),
+            const SafeArea(
+              top: false,
+              child: Padding(
+                padding: EdgeInsets.only(bottom: 24),
+                child: GSCraftBand(pattern: CraftPattern.kairi, height: 16),
+              ),
+            ),
+          ],
         ),
       ),
     );

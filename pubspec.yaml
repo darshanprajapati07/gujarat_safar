@@ -73,6 +73,18 @@ flutter:
         - asset: assets/fonts/NotoSerifGujarati-Bold.ttf
           weight: 700
 
+    # Display headings. Baloo Bhai 2 (Ek Type), SIL Open Font License:
+    # assets/fonts/BalooBhai2-OFL.txt. Static weights cut from the variable
+    # font in github.com/google/fonts.
+    - family: BalooBhai2
+      fonts:
+        - asset: assets/fonts/BalooBhai2-600.ttf
+          weight: 600
+        - asset: assets/fonts/BalooBhai2-700.ttf
+          weight: 700
+        - asset: assets/fonts/BalooBhai2-800.ttf
+          weight: 800
+
     - family: NotoSans
       fonts:
         - asset: assets/fonts/NotoSans-Regular.ttf

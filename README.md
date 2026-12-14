@@ -165,8 +165,15 @@ Admin credentials (`*-adminsdk-*.json`, service-account files) are git-ignored �
   Gold `#D4A72C`, Peacock Green `#236B55`, Heritage Blue `#24527A`, Cream `#FFF8E8`,
   Warm White `#FFFDF7`, Deep Brown `#3B2922`.
 - Spacing on a 4-pt scale; screen padding 16. Radius 8/12/16/20/pill.
-- Fonts: Noto Sans Gujarati (UI), Noto Serif Gujarati (heritage headings), Noto Sans (English).
+- Fonts: Noto Sans Gujarati (UI), **Baloo Bhai 2** (headings; OFL, `assets/fonts/BalooBhai2-OFL.txt`), Noto Serif Gujarati (long quotes), Noto Sans (English).
 - Subtle woven-textile cream background (`GSTextileBackground`).
+- Gujarati motifs, all drawn in code (`lib/core/widgets/motifs/`):
+  - `GSToran`: mango-leaf toran with mirrors; drops in on the splash and hangs on Home.
+  - `GSCraftBand`: Bandhani, Patola, Ajrakh, Lippan, Sankheda and kairi borders. Each tab wears a different one (Explore Patola, Journey Lippan, Saved Ajrakh, Profile Sankheda, nav bar Bandhani). They are decoration only and never link a craft to a region.
+  - `GSAbhla` / `GSMirrorShine`: mirror work; the save icon glints with mirror sparkles.
+  - `GSKairi` before section titles, kairi-and-mirror divider, `StitchedBorderPainter` running stitch on cards.
+  - `GSGarbaLoader` (dancers in a garba circle) for loading; `GSKiteRefresh` (Uttarayan kite) for pull to refresh.
+  - Every animation stops when the phone's reduce-motion setting is on.
 - Reusable widgets are prefixed **`GS`**. Use the tokens in `lib/core/theme/` — no magic numbers.
 - 70 % modern UI · 20 % Gujarati heritage · 10 % folk-art decoration.
 

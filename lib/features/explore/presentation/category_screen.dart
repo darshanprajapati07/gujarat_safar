@@ -18,6 +18,7 @@ import '../../../models/featured_item.dart';
 import '../../../models/paged_result.dart';
 import '../application/explore_providers.dart';
 import 'widgets/explore_empty_page.dart';
+import '../../../core/widgets/motifs/garba_loader.dart';
 
 /// Lists the verified items of one category, 20 at a time. More load as the
 /// user nears the end of the list.
@@ -153,20 +154,25 @@ class _CategoryScreenState extends ConsumerState<CategoryScreen> {
         padding: const EdgeInsets.all(AppSpacing.screenHorizontal),
         itemCount: _items.length + (showFooter ? 1 : 0),
         separatorBuilder: (BuildContext context, int index) =>
-        const SizedBox(height: AppSpacing.sm),
+            const SizedBox(height: AppSpacing.sm),
         itemBuilder: (BuildContext context, int index) {
           if (index >= _items.length) {
             return _failed
                 ? Center(
-              child: OutlinedButton(
-                onPressed: _load,
-                child: Text(l10n.homeRetry),
-              ),
-            )
+                    child: OutlinedButton(
+                      onPressed: _load,
+                      child: Text(l10n.homeRetry),
+                    ),
+                  )
                 : Semantics(
-              label: l10n.commonLoading,
-              child: const Center(child: CircularProgressIndicator()),
-            );
+                    label: l10n.commonLoading,
+                    child: const Center(
+                      child: Padding(
+                        padding: EdgeInsets.all(AppSpacing.sm),
+                        child: GSGarbaLoader(size: 52),
+                      ),
+                    ),
+                  );
           }
           return _ItemRow(item: _items[index], locale: locale);
         },
@@ -215,10 +221,10 @@ class _ItemRow extends StatelessWidget {
                     child: image == null
                         ? placeholder
                         : GSNetworkImage(
-                      url: image,
-                      decodeWidth: _thumbDecodeWidth,
-                      placeholder: placeholder,
-                    ),
+                            url: image,
+                            decodeWidth: _thumbDecodeWidth,
+                            placeholder: placeholder,
+                          ),
                   ),
                 ),
                 const SizedBox(width: AppSpacing.sm),
@@ -228,14 +234,16 @@ class _ItemRow extends StatelessWidget {
                     children: <Widget>[
                       Text(
                         item.title.resolve(locale),
-                        style: AppTextStyles.body
-                            .copyWith(fontWeight: FontWeight.w600),
+                        style: AppTextStyles.body.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       if (subtitle != null)
                         Text(
                           subtitle,
-                          style: AppTextStyles.caption
-                              .copyWith(color: AppColors.mutedBrown),
+                          style: AppTextStyles.caption.copyWith(
+                            color: AppColors.mutedBrown,
+                          ),
                         ),
                     ],
                   ),

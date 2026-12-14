@@ -12,6 +12,8 @@ import '../../../core/widgets/gs_empty_state.dart';
 import '../../../l10n/app_localizations.dart';
 import '../application/suggestions_providers.dart';
 import '../domain/suggestion.dart';
+import '../../../core/widgets/motifs/kite_refresh.dart';
+import '../../../core/widgets/motifs/garba_loader.dart';
 
 class MySuggestionsScreen extends ConsumerWidget {
   const MySuggestionsScreen({super.key});
@@ -28,10 +30,12 @@ class MySuggestionsScreen extends ConsumerWidget {
         icon: const Icon(Icons.add_comment_outlined),
         label: Text(l10n.suggestTitle),
       ),
-      body: RefreshIndicator(
+      body: GSKiteRefresh(
+        semanticsLabel: l10n.commonLoading,
         onRefresh: () => ref.refresh(mySuggestionsProvider.future),
         child: list.when(
-          loading: () => const Center(child: CircularProgressIndicator()),
+          loading: () =>
+              Center(child: GSGarbaLoader(semanticsLabel: l10n.commonLoading)),
           error: (Object e, StackTrace s) => ListView(
             children: <Widget>[
               GSEmptyState(
