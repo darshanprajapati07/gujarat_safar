@@ -21,6 +21,7 @@ import 'journey_navigation.dart';
 import 'journey_map.dart';
 import 'journey_actions.dart';
 import 'visited_button.dart';
+import 'traveller_card.dart';
 import '../../../models/trip.dart';
 import '../../trips/application/trips_controller.dart';
 import '../../passport/application/passport_provider.dart';
@@ -61,34 +62,34 @@ class JourneyScreen extends ConsumerWidget {
           const SizedBox(height: AppSpacing.xxs),
           Text(
             l10n.journeySubtitle,
-            style: AppTextStyles.bodyLarge.copyWith(
-              color: AppColors.mutedBrown,
+            style: AppTextStyles.body.copyWith(color: AppColors.mutedBrown),
+          ),
+          const SizedBox(height: AppSpacing.md),
+          const TravellerCard(),
+          const SizedBox(height: AppSpacing.md),
+          const IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: <Widget>[
+                Expanded(child: _TripsEntry()),
+                SizedBox(width: AppSpacing.sm),
+                Expanded(child: _PassportEntry()),
+              ],
             ),
           ),
-          const SizedBox(height: AppSpacing.sm),
-          Text(
-            l10n.journeyProgress(explored.length, Region.values.length),
-            style: AppTextStyles.title.copyWith(color: AppColors.maroon),
-          ),
-          const SizedBox(height: AppSpacing.xxs),
-          Text(
-            l10n.journeyVisitedCount(visited.length),
-            style: AppTextStyles.body.copyWith(color: AppColors.green),
-          ),
-          const SizedBox(height: AppSpacing.lg),
-          const _TripsEntry(),
-          const SizedBox(height: AppSpacing.sm),
-          const _PassportEntry(),
           if (entries.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.xl),
             GSSectionHeader(title: l10n.journeyContinueTitle),
             const SizedBox(height: AppSpacing.sm),
-            _EntryTile(entry: entries.first, color: AppColors.lightGold),
+            _EntryTile(entry: entries.first, highlight: true),
           ],
-          const SizedBox(height: AppSpacing.xxl),
-          _VisitedSection(places: visited),
-          const SizedBox(height: AppSpacing.xxl),
+          const SizedBox(height: AppSpacing.xl),
           GSSectionHeader(title: l10n.journeyRegionsTitle),
+          const SizedBox(height: AppSpacing.xxs),
+          Text(
+            l10n.journeyProgress(explored.length, Region.values.length),
+            style: AppTextStyles.body.copyWith(color: AppColors.maroon),
+          ),
           const SizedBox(height: AppSpacing.sm),
           Container(
             padding: const EdgeInsets.all(AppSpacing.md),
@@ -104,34 +105,49 @@ class JourneyScreen extends ConsumerWidget {
             l10n.journeyThreadNote,
             style: AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
           ),
-          const SizedBox(height: AppSpacing.xxl),
+          const SizedBox(height: AppSpacing.xl),
+          _VisitedSection(places: visited),
+          const SizedBox(height: AppSpacing.xl),
           _EntrySection(
-            title: l10n.journeyCultureArtisans,
+            title: l10n.journeyRecentTitle,
             entries: only(<JourneyKind>{
               JourneyKind.culture,
               JourneyKind.artisan,
+              JourneyKind.story,
+              JourneyKind.video,
             }),
           ),
-          const SizedBox(height: AppSpacing.xxl),
-          _EntrySection(
-            title: l10n.journeyStoriesVideos,
-            entries: only(<JourneyKind>{JourneyKind.story, JourneyKind.video}),
-          ),
-          const SizedBox(height: AppSpacing.xxl),
-          Text(
-            l10n.journeyPrivacyNote,
-            style: AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
-          ),
-          if (entries.isNotEmpty) ...<Widget>[
-            const SizedBox(height: AppSpacing.sm),
-            Align(
-              alignment: AlignmentDirectional.centerStart,
-              child: OutlinedButton(
-                onPressed: () => confirmClearJourney(context, ref),
-                child: Text(l10n.journeyClear),
-              ),
+          const SizedBox(height: AppSpacing.xl),
+          Container(
+            padding: const EdgeInsets.all(AppSpacing.md),
+            decoration: BoxDecoration(
+              color: AppColors.lightGold.withValues(alpha: 0.5),
+              borderRadius: AppRadius.cardBorder,
             ),
-          ],
+            child: Row(
+              children: <Widget>[
+                const Icon(
+                  Icons.lock_outline_rounded,
+                  size: 18,
+                  color: AppColors.mutedBrown,
+                ),
+                const SizedBox(width: AppSpacing.xs),
+                Expanded(
+                  child: Text(
+                    l10n.journeyPrivacyNote,
+                    style: AppTextStyles.caption.copyWith(
+                      color: AppColors.mutedBrown,
+                    ),
+                  ),
+                ),
+                if (entries.isNotEmpty)
+                  TextButton(
+                    onPressed: () => confirmClearJourney(context, ref),
+                    child: Text(l10n.journeyClear),
+                  ),
+              ],
+            ),
+          ),
         ],
       ),
     );
@@ -180,11 +196,21 @@ class _EntrySection extends StatelessWidget {
   }
 }
 
+IconData _kindIcon(JourneyEntry e) => switch (e.kind) {
+  JourneyKind.region => Icons.map_outlined,
+  JourneyKind.artisan => Icons.handyman_outlined,
+  JourneyKind.story => Icons.menu_book_outlined,
+  JourneyKind.video => Icons.play_circle_outline_rounded,
+  _ => e.isPlace ? Icons.place_outlined : Icons.palette_outlined,
+};
+
 class _EntryTile extends StatelessWidget {
-  const _EntryTile({required this.entry, this.color = AppColors.warmWhite});
+  const _EntryTile({required this.entry, this.highlight = false});
 
   final JourneyEntry entry;
-  final Color color;
+  final bool highlight;
+
+  Color get color => highlight ? AppColors.lightGold : AppColors.warmWhite;
 
   @override
   Widget build(BuildContext context) {
@@ -200,6 +226,22 @@ class _EntryTile extends StatelessWidget {
             padding: const EdgeInsets.all(AppSpacing.md),
             child: Row(
               children: <Widget>[
+                Container(
+                  width: 40,
+                  height: 40,
+                  decoration: BoxDecoration(
+                    color: highlight
+                        ? AppColors.warmWhite
+                        : AppColors.lightMaroon,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Icon(
+                    highlight ? Icons.play_arrow_rounded : _kindIcon(entry),
+                    size: 20,
+                    color: AppColors.maroon,
+                  ),
+                ),
+                const SizedBox(width: AppSpacing.sm),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -222,9 +264,7 @@ class _EntryTile extends StatelessWidget {
                 ),
                 Icon(
                   Icons.chevron_right_rounded,
-                  color: color == AppColors.lightGold
-                      ? AppColors.deepBrown
-                      : AppColors.mutedBrown,
+                  color: highlight ? AppColors.deepBrown : AppColors.mutedBrown,
                 ),
               ],
             ),
@@ -379,7 +419,76 @@ class _VisitedStop extends StatelessWidget {
   }
 }
 
-/// The way into the trip planner, with how many trips there are.
+/// A square tile: icon, title, one line under it.
+class _QuickTile extends StatelessWidget {
+  const _QuickTile({
+    required this.icon,
+    required this.title,
+    required this.subtitle,
+    required this.onTap,
+    this.accent = AppColors.maroon,
+  });
+
+  final IconData icon;
+  final String title;
+  final String subtitle;
+  final VoidCallback onTap;
+  final Color accent;
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: AppDecorations.card(),
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          borderRadius: AppRadius.cardBorder,
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                Row(
+                  children: <Widget>[
+                    Container(
+                      width: 44,
+                      height: 44,
+                      decoration: BoxDecoration(
+                        color: AppColors.lightGold,
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Icon(icon, color: accent),
+                    ),
+                    const Spacer(),
+                    const Icon(
+                      Icons.arrow_forward_rounded,
+                      size: 18,
+                      color: AppColors.mutedBrown,
+                    ),
+                  ],
+                ),
+                const SizedBox(height: AppSpacing.sm),
+                Text(title, style: AppTextStyles.title),
+                const SizedBox(height: 2),
+                Text(
+                  subtitle,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppTextStyles.caption.copyWith(
+                    color: AppColors.mutedBrown,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The way into the trip planner, with the latest trip.
 class _TripsEntry extends ConsumerWidget {
   const _TripsEntry();
 
@@ -387,66 +496,15 @@ class _TripsEntry extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final List<Trip> trips = ref.watch(tripsProvider);
-    final String sub = trips.isEmpty
-        ? l10n.tripsSubtitle
-        : <String>[
-            trips.first.title,
-            l10n.tripStops(trips.first.stopCount),
-          ].join(' · ');
-    return DecoratedBox(
-      decoration: AppDecorations.card(),
-      child: Material(
-        type: MaterialType.transparency,
-        child: InkWell(
-          borderRadius: AppRadius.cardBorder,
-          onTap: () => context.push(AppRoutes.trips),
-          child: Padding(
-            padding: const EdgeInsets.all(AppSpacing.md),
-            child: Row(
-              children: <Widget>[
-                Container(
-                  width: 48,
-                  height: 48,
-                  decoration: BoxDecoration(
-                    color: AppColors.lightGold,
-                    borderRadius: BorderRadius.circular(12),
-                  ),
-                  child: const Icon(
-                    Icons.luggage_outlined,
-                    color: AppColors.maroon,
-                  ),
-                ),
-                const SizedBox(width: AppSpacing.md),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: <Widget>[
-                      Text(
-                        trips.isEmpty
-                            ? l10n.tripsTitle
-                            : '${l10n.tripsTitle} (${trips.length})',
-                        style: AppTextStyles.title,
-                      ),
-                      Text(
-                        sub,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: AppTextStyles.caption.copyWith(
-                          color: AppColors.mutedBrown,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                const Icon(
-                  Icons.chevron_right_rounded,
-                  color: AppColors.mutedBrown,
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
+    return _QuickTile(
+      icon: Icons.luggage_outlined,
+      title: trips.isEmpty
+          ? l10n.tripsTitle
+          : '${l10n.tripsTitle} (${trips.length})',
+      subtitle: trips.isEmpty
+          ? l10n.tripsSubtitle
+          : '${trips.first.title} · ${l10n.tripStops(trips.first.stopCount)}',
+      onTap: () => context.push(AppRoutes.trips),
     );
   }
 }
@@ -459,58 +517,14 @@ class _PassportEntry extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final int stamps = ref.watch(passportProvider).stampCount;
-    final String sub = stamps == 0
-        ? l10n.passportEntrySubtitle
-        : l10n.passportStamps(stamps);
-    return DecoratedBox(
-      decoration: AppDecorations.card(),
-      child: Material(
-        type: MaterialType.transparency,
-        child: InkWell(
-          borderRadius: AppRadius.cardBorder,
-          onTap: () => context.push(AppRoutes.passport),
-          child: Padding(
-            padding: const EdgeInsets.all(AppSpacing.md),
-            child: Row(
-              children: <Widget>[
-                Container(
-                  width: 48,
-                  height: 48,
-                  decoration: BoxDecoration(
-                    color: AppColors.lightGold,
-                    borderRadius: BorderRadius.circular(12),
-                  ),
-                  child: const Icon(
-                    Icons.auto_awesome_outlined,
-                    color: AppColors.maroon,
-                  ),
-                ),
-                const SizedBox(width: AppSpacing.md),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: <Widget>[
-                      Text(l10n.passportTitle, style: AppTextStyles.title),
-                      Text(
-                        sub,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: AppTextStyles.caption.copyWith(
-                          color: AppColors.mutedBrown,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                const Icon(
-                  Icons.chevron_right_rounded,
-                  color: AppColors.mutedBrown,
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
+    return _QuickTile(
+      icon: Icons.auto_awesome_outlined,
+      accent: AppColors.terracotta,
+      title: l10n.passportTitle,
+      subtitle: stamps == 0
+          ? l10n.passportEntrySubtitle
+          : l10n.passportStamps(stamps),
+      onTap: () => context.push(AppRoutes.passport),
     );
   }
 }

@@ -6,6 +6,10 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/router/app_routes.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/motifs/craft_bands.dart';
+import '../../../core/widgets/motifs/toran.dart';
+import '../../../core/widgets/gs_network_image.dart';
+import '../../../core/theme/app_radius.dart';
 import '../../../core/theme/app_decorations.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
@@ -161,15 +165,16 @@ class _TripScreenState extends ConsumerState<TripScreen> {
     final List<FestivalEvent> during = first == null || last == null
         ? const <FestivalEvent>[]
         : (ref.watch(upcomingEventsProvider).value ?? const <FestivalEvent>[])
-            .where((FestivalEvent e) =>
-                !e.startDate.isAfter(last) && !e.lastDay.isBefore(first))
-            .toList();
+              .where(
+                (FestivalEvent e) =>
+                    !e.startDate.isAfter(last) && !e.lastDay.isBefore(first),
+              )
+              .toList();
 
     return GSTextileBackground(
       child: Scaffold(
         backgroundColor: Colors.transparent,
         appBar: AppBar(
-          title: Text(trip.title),
           actions: <Widget>[
             Builder(
               builder: (BuildContext anchor) => IconButton(
@@ -187,31 +192,31 @@ class _TripScreenState extends ConsumerState<TripScreen> {
               onSelected: (_TripAction a) => _onAction(a, trip),
               itemBuilder: (BuildContext context) =>
                   <PopupMenuEntry<_TripAction>>[
-                PopupMenuItem<_TripAction>(
-                  value: _TripAction.rename,
-                  child: Text(l10n.tripRename),
-                ),
-                PopupMenuItem<_TripAction>(
-                  value: _TripAction.date,
-                  child: Text(
-                    trip.startDate == null
-                        ? l10n.tripSetDate
-                        : l10n.tripChangeDate,
-                  ),
-                ),
-                if (trip.startDate != null)
-                  PopupMenuItem<_TripAction>(
-                    value: _TripAction.clearDate,
-                    child: Text(l10n.tripClearDate),
-                  ),
-                PopupMenuItem<_TripAction>(
-                  value: _TripAction.delete,
-                  child: Text(
-                    l10n.tripDelete,
-                    style: const TextStyle(color: AppColors.error),
-                  ),
-                ),
-              ],
+                    PopupMenuItem<_TripAction>(
+                      value: _TripAction.rename,
+                      child: Text(l10n.tripRename),
+                    ),
+                    PopupMenuItem<_TripAction>(
+                      value: _TripAction.date,
+                      child: Text(
+                        trip.startDate == null
+                            ? l10n.tripSetDate
+                            : l10n.tripChangeDate,
+                      ),
+                    ),
+                    if (trip.startDate != null)
+                      PopupMenuItem<_TripAction>(
+                        value: _TripAction.clearDate,
+                        child: Text(l10n.tripClearDate),
+                      ),
+                    PopupMenuItem<_TripAction>(
+                      value: _TripAction.delete,
+                      child: Text(
+                        l10n.tripDelete,
+                        style: const TextStyle(color: AppColors.error),
+                      ),
+                    ),
+                  ],
             ),
           ],
         ),
@@ -223,14 +228,20 @@ class _TripScreenState extends ConsumerState<TripScreen> {
             AppSpacing.x4l,
           ),
           children: <Widget>[
-            _DatesRow(trip: trip, onPick: () => _pickDate(trip)),
+            _TripHero(
+              trip: trip,
+              today: now,
+              onPickDate: () => _pickDate(trip),
+            ),
             for (int d = 0; d < trip.days.length; d++) ...<Widget>[
               const SizedBox(height: AppSpacing.lg),
               _DaySection(
                 trip: trip,
                 day: d,
-                onRemoveDay:
-                    trip.days.length > 1 ? () => _removeDay(trip, d) : null,
+                isToday: tripPhase(trip, now) == (TripPhase.ongoing, d),
+                onRemoveDay: trip.days.length > 1
+                    ? () => _removeDay(trip, d)
+                    : null,
               ),
             ],
             if (trip.days.length < Trip.maxDays) ...<Widget>[
@@ -248,8 +259,9 @@ class _TripScreenState extends ConsumerState<TripScreen> {
               const SizedBox(height: AppSpacing.sm),
               Text(
                 l10n.tripRouteNote,
-                style:
-                    AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
+                style: AppTextStyles.caption.copyWith(
+                  color: AppColors.mutedBrown,
+                ),
               ),
             ],
             if (during.isNotEmpty) ...<Widget>[
@@ -284,37 +296,203 @@ class _TripScreenState extends ConsumerState<TripScreen> {
   }
 }
 
-class _DatesRow extends StatelessWidget {
-  const _DatesRow({required this.trip, required this.onPick});
+/// Cover photo from the first stop with a photo, the trip's name, dates,
+/// a countdown, and how many days and stops.
+class _TripHero extends StatelessWidget {
+  const _TripHero({
+    required this.trip,
+    required this.today,
+    required this.onPickDate,
+  });
 
   final Trip trip;
-  final VoidCallback onPick;
+  final DateTime today;
+  final VoidCallback onPickDate;
 
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context);
-    return Row(
-      children: <Widget>[
-        const Icon(Icons.event_outlined, size: 20, color: AppColors.maroon),
-        const SizedBox(width: AppSpacing.xs),
-        Expanded(
-          child: Text(
-            <String>[
-              formatTripDates(context, trip),
-              l10n.tripDays(trip.days.length),
-            ].join(' · '),
-            style: AppTextStyles.body.copyWith(color: AppColors.deepBrown),
+    final String? cover = trip.coverImage;
+    final String? phase = tripPhaseLabel(l10n, trip, today);
+    final (TripPhase kind, _) = tripPhase(trip, today);
+    return ClipRRect(
+      borderRadius: const BorderRadius.all(Radius.circular(AppRadius.xl)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          SizedBox(
+            height: 190,
+            child: Stack(
+              fit: StackFit.expand,
+              children: <Widget>[
+                if (cover != null)
+                  GSNetworkImage(url: cover, decodeWidth: 900)
+                else
+                  const DecoratedBox(
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        begin: Alignment.topLeft,
+                        end: Alignment.bottomRight,
+                        colors: <Color>[AppColors.terracotta, AppColors.maroon],
+                      ),
+                    ),
+                    child: Align(
+                      alignment: Alignment(0.8, -0.4),
+                      child: Icon(
+                        Icons.luggage_outlined,
+                        size: 72,
+                        color: Color(0x33FFFFFF),
+                      ),
+                    ),
+                  ),
+                const DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: <Color>[Color(0x00000000), Color(0xCC1E120E)],
+                      stops: <double>[0.35, 1],
+                    ),
+                  ),
+                ),
+                const Positioned(
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  child: GSToran(height: 24),
+                ),
+                if (phase != null)
+                  Positioned(
+                    top: 34,
+                    left: AppSpacing.md,
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: AppSpacing.sm,
+                        vertical: 4,
+                      ),
+                      decoration: BoxDecoration(
+                        color: kind == TripPhase.finished
+                            ? AppColors.green
+                            : AppColors.gold,
+                        borderRadius: AppRadius.pillBorder,
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: <Widget>[
+                          Icon(
+                            kind == TripPhase.finished
+                                ? Icons.check_circle_outline_rounded
+                                : Icons.schedule_rounded,
+                            size: 15,
+                            color: kind == TripPhase.finished
+                                ? AppColors.warmWhite
+                                : AppColors.deepBrown,
+                          ),
+                          const SizedBox(width: 4),
+                          Text(
+                            phase,
+                            style: AppTextStyles.caption.copyWith(
+                              fontWeight: FontWeight.w700,
+                              color: kind == TripPhase.finished
+                                  ? AppColors.warmWhite
+                                  : AppColors.deepBrown,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                Positioned(
+                  left: AppSpacing.md,
+                  right: AppSpacing.md,
+                  bottom: AppSpacing.md,
+                  child: Semantics(
+                    header: true,
+                    child: Text(
+                      trip.title,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: AppTextStyles.heritageH1.copyWith(
+                        color: AppColors.warmWhite,
+                        height: 1.2,
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+            ),
           ),
-        ),
-        TextButton(
-          onPressed: onPick,
+          Container(
+            color: AppColors.warmWhite,
+            padding: const EdgeInsets.fromLTRB(
+              AppSpacing.md,
+              AppSpacing.sm,
+              AppSpacing.xs,
+              AppSpacing.sm,
+            ),
+            child: Row(
+              children: <Widget>[
+                _HeroStat(
+                  icon: Icons.event_outlined,
+                  text: formatTripDates(context, trip),
+                ),
+                const SizedBox(width: AppSpacing.md),
+                _HeroStat(
+                  icon: Icons.wb_sunny_outlined,
+                  text: l10n.tripDays(trip.days.length),
+                ),
+                const SizedBox(width: AppSpacing.md),
+                _HeroStat(
+                  icon: Icons.place_outlined,
+                  text: l10n.tripStops(trip.stopCount),
+                ),
+                const Spacer(),
+                IconButton(
+                  tooltip: trip.startDate == null
+                      ? l10n.tripSetDate
+                      : l10n.tripChangeDate,
+                  icon: const Icon(
+                    Icons.edit_calendar_outlined,
+                    color: AppColors.maroon,
+                  ),
+                  onPressed: onPickDate,
+                ),
+              ],
+            ),
+          ),
+          const GSCraftBand(pattern: CraftPattern.bandhani, height: 6),
+        ],
+      ),
+    );
+  }
+}
+
+class _HeroStat extends StatelessWidget {
+  const _HeroStat({required this.icon, required this.text});
+
+  final IconData icon;
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Flexible(
+    child: Row(
+      mainAxisSize: MainAxisSize.min,
+      children: <Widget>[
+        Icon(icon, size: 16, color: AppColors.terracotta),
+        const SizedBox(width: 4),
+        Flexible(
           child: Text(
-            trip.startDate == null ? l10n.tripSetDate : l10n.tripChangeDate,
+            text,
+            maxLines: 2,
+            style: AppTextStyles.caption.copyWith(
+              color: AppColors.deepBrown,
+              fontWeight: FontWeight.w600,
+            ),
           ),
         ),
       ],
-    );
-  }
+    ),
+  );
 }
 
 enum _StopAction { maps, up, down, remove }
@@ -324,10 +502,12 @@ class _DaySection extends ConsumerWidget {
     required this.trip,
     required this.day,
     required this.onRemoveDay,
+    this.isToday = false,
   });
 
   final Trip trip;
   final int day;
+  final bool isToday;
   final VoidCallback? onRemoveDay;
 
   @override
@@ -342,22 +522,68 @@ class _DaySection extends ConsumerWidget {
       children: <Widget>[
         Row(
           children: <Widget>[
+            Container(
+              width: 40,
+              height: 40,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: isToday ? AppColors.gold : AppColors.maroon,
+                border: Border.all(color: AppColors.gold, width: 2),
+              ),
+              child: Text(
+                '${day + 1}',
+                style: AppTextStyles.title.copyWith(
+                  color: isToday ? AppColors.deepBrown : AppColors.warmWhite,
+                  height: 1.1,
+                ),
+              ),
+            ),
+            const SizedBox(width: AppSpacing.sm),
             Expanded(
               child: Semantics(
                 header: true,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: <Widget>[
-                    Text(
-                      l10n.tripDay(day + 1),
-                      style: AppTextStyles.heritageH3
-                          .copyWith(color: AppColors.maroon),
+                    Row(
+                      children: <Widget>[
+                        Flexible(
+                          child: Text(
+                            l10n.tripDay(day + 1),
+                            style: AppTextStyles.heritageH3.copyWith(
+                              color: AppColors.maroon,
+                            ),
+                          ),
+                        ),
+                        if (isToday) ...<Widget>[
+                          const SizedBox(width: AppSpacing.xs),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 8,
+                              vertical: 2,
+                            ),
+                            decoration: const BoxDecoration(
+                              color: AppColors.gold,
+                              borderRadius: AppRadius.pillBorder,
+                            ),
+                            child: Text(
+                              l10n.tripToday,
+                              style: AppTextStyles.caption.copyWith(
+                                color: AppColors.deepBrown,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ],
                     ),
                     if (date != null)
                       Text(
                         formatTripDay(context, date),
-                        style: AppTextStyles.caption
-                            .copyWith(color: AppColors.mutedBrown),
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
                       ),
                   ],
                 ),
@@ -388,8 +614,9 @@ class _DaySection extends ConsumerWidget {
                 Expanded(
                   child: Text(
                     l10n.tripDayEmpty,
-                    style: AppTextStyles.body
-                        .copyWith(color: AppColors.mutedBrown),
+                    style: AppTextStyles.body.copyWith(
+                      color: AppColors.mutedBrown,
+                    ),
                   ),
                 ),
                 TextButton(
@@ -401,7 +628,11 @@ class _DaySection extends ConsumerWidget {
           )
         else
           DecoratedBox(
-            decoration: AppDecorations.card(),
+            decoration: isToday
+                ? AppDecorations.card().copyWith(
+                    border: Border.all(color: AppColors.gold, width: 2),
+                  )
+                : AppDecorations.card(),
             child: ReorderableListView.builder(
               shrinkWrap: true,
               physics: const NeverScrollableScrollPhysics(),
@@ -450,26 +681,19 @@ class _StopTile extends ConsumerWidget {
     final String? where = stop.location?.resolve(locale);
 
     void move(int toDay, int toIndex) => trips.moveStop(
-          trip.id,
-          fromDay: day,
-          fromIndex: index,
-          toDay: toDay,
-          toIndex: toIndex,
-        );
+      trip.id,
+      fromDay: day,
+      fromIndex: index,
+      toDay: toDay,
+      toIndex: toIndex,
+    );
 
     return Material(
       type: MaterialType.transparency,
       child: ListTile(
         contentPadding: const EdgeInsetsDirectional.only(start: 12, end: 0),
         onTap: () => context.push(tripStopRoute(stop)),
-        leading: CircleAvatar(
-          radius: 16,
-          backgroundColor: AppColors.lightMaroon,
-          child: Text(
-            '${index + 1}',
-            style: AppTextStyles.button.copyWith(color: AppColors.maroon),
-          ),
-        ),
+        leading: _StopThumb(stop: stop, number: index + 1),
         title: Text(stop.title.resolve(locale), style: AppTextStyles.body),
         subtitle: Text(
           <String>[tripStopKindLabel(l10n, stop), ?where].join(' · '),
@@ -542,6 +766,60 @@ class _StopTile extends ConsumerWidget {
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// The stop's photo with its number on a small badge, or just the number.
+class _StopThumb extends StatelessWidget {
+  const _StopThumb({required this.stop, required this.number});
+
+  final TripStop stop;
+  final int number;
+
+  @override
+  Widget build(BuildContext context) {
+    final Widget badge = Container(
+      width: 22,
+      height: 22,
+      alignment: Alignment.center,
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: AppColors.maroon,
+        border: Border.all(color: AppColors.warmWhite, width: 1.5),
+      ),
+      child: Text(
+        '$number',
+        style: AppTextStyles.caption.copyWith(
+          color: AppColors.warmWhite,
+          fontWeight: FontWeight.w700,
+          height: 1.1,
+        ),
+      ),
+    );
+    final String? image = stop.image;
+    return SizedBox(
+      width: 56,
+      height: 56,
+      child: Stack(
+        clipBehavior: Clip.none,
+        children: <Widget>[
+          ClipRRect(
+            borderRadius: AppRadius.smallBorder,
+            child: SizedBox(
+              width: 52,
+              height: 52,
+              child: image != null
+                  ? GSNetworkImage(url: image, decodeWidth: 160)
+                  : ColoredBox(
+                      color: AppColors.lightMaroon,
+                      child: Icon(tripStopIcon(stop), color: AppColors.maroon),
+                    ),
+            ),
+          ),
+          Positioned(right: 0, bottom: 0, child: badge),
+        ],
       ),
     );
   }

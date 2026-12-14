@@ -79,6 +79,7 @@ class CultureDetailView extends ConsumerWidget {
           location: item.location,
           mapQuery: item.mapQuery,
           isPlace: item.isPlace,
+          image: item.imageUrl,
         ),
       ),
       hero: _Hero(item: item),

@@ -1807,4 +1807,114 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get authHidePassword => 'પાસવર્ડ છુપાવો';
+
+  @override
+  String get travellerLevel0 => 'નવો મુસાફર';
+
+  @override
+  String get travellerLevel1 => 'મુસાફર';
+
+  @override
+  String get travellerLevel2 => 'યાત્રી';
+
+  @override
+  String get travellerLevel3 => 'પ્રવાસી';
+
+  @override
+  String get travellerLevel4 => 'ગુજરાતના જાણકાર';
+
+  @override
+  String get travellerLevel5 => 'ગુજરાતના મિત્ર';
+
+  @override
+  String travellerLevelLabel(int level) {
+    return 'સ્તર $level';
+  }
+
+  @override
+  String travellerPoints(int points) {
+    return '$points પોઇન્ટ';
+  }
+
+  @override
+  String travellerNext(int points, String name) {
+    return '“$name” બનવા માટે હજી $points પોઇન્ટ';
+  }
+
+  @override
+  String get travellerMax => 'તમે સૌથી ઊંચા સ્તરે પહોંચ્યા છો!';
+
+  @override
+  String get travellerHowTitle => 'પોઇન્ટ કેવી રીતે મળે?';
+
+  @override
+  String get travellerHowRegion => 'નવો પ્રદેશ શોધો';
+
+  @override
+  String get travellerHowVisit => 'કોઈ સ્થળે જઈને “હું અહીં ગયો/ગઈ” દબાવો';
+
+  @override
+  String get travellerHowCategory => 'નવી શ્રેણીની પહેલી પરંપરા ખોલો';
+
+  @override
+  String get travellerHowPage => 'કોઈ પરંપરા કે કારીગરનું પાનું ખોલો';
+
+  @override
+  String get travellerHowNote =>
+      'પોઇન્ટ તમારી સફર અને મુલાકાતોમાંથી ગણાય છે, તેથી સફર સાફ કરવાથી તે પણ ઘટે.';
+
+  @override
+  String get ringRegions => 'પ્રદેશ';
+
+  @override
+  String get ringCategories => 'શ્રેણીઓ';
+
+  @override
+  String get ringVisits => 'મુલાકાતો';
+
+  @override
+  String get journeyRecentTitle => 'તાજેતરમાં જોયેલું';
+
+  @override
+  String regionTripTitle(String region) {
+    return '$regionની યાત્રાનું આયોજન';
+  }
+
+  @override
+  String regionTripBody(int places, int days) {
+    return 'અહીંનાં $places સ્થળો $days દિવસમાં ગોઠવીને તમારી યાત્રા બનાવીએ. પછી દિવસ, ક્રમ અને સ્થળો ગમે તેમ બદલી શકો.';
+  }
+
+  @override
+  String get regionTripButton => 'મારી યાત્રા બનાવો';
+
+  @override
+  String regionTripName(String region) {
+    return '$region યાત્રા';
+  }
+
+  @override
+  String get regionTripCreated => 'તમારી યાત્રા તૈયાર છે';
+
+  @override
+  String tripStartsIn(int days) {
+    return '$days દિવસ પછી શરૂ';
+  }
+
+  @override
+  String get tripStartsTomorrow => 'કાલે શરૂ';
+
+  @override
+  String get tripStartsToday => 'આજે શરૂ';
+
+  @override
+  String tripOnDay(int day, int total) {
+    return 'આજે દિવસ $day / $total';
+  }
+
+  @override
+  String get tripFinished => 'યાત્રા પૂરી થઈ';
+
+  @override
+  String get tripToday => 'આજે';
 }

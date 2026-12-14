@@ -134,16 +134,18 @@ class TripCard extends StatelessWidget {
                           l10n.tripDays(trip.days.length),
                           l10n.tripStops(trip.stopCount),
                         ].join(' · '),
-                        style: AppTextStyles.caption
-                            .copyWith(color: AppColors.maroon),
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.maroon,
+                        ),
                       ),
                       if (firstStops.isNotEmpty)
                         Text(
                           firstStops.take(3).join(' → '),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: AppTextStyles.bodySmall
-                              .copyWith(color: AppColors.mutedBrown),
+                          style: AppTextStyles.bodySmall.copyWith(
+                            color: AppColors.mutedBrown,
+                          ),
                         ),
                     ],
                   ),

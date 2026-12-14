@@ -60,7 +60,7 @@ Future<void> walkTheApp(WidgetTester tester) async {
   // Journey, Saved, Profile.
   await tester.tap(tab('સફર'));
   await tester.pumpAndSettle();
-  expect(find.text('0 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
+  expect(find.bySemanticsLabel('પ્રદેશ: 0/6'), findsOneWidget);
 
   await tester.tap(tab('સાચવેલું'));
   await tester.pumpAndSettle();

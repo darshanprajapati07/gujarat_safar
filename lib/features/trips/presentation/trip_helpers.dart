@@ -9,8 +9,10 @@ import '../../../models/trip.dart';
 /// Maps directions through a day's stops, from wherever the user is.
 /// Google Maps accepts up to 9 waypoints, so the first 10 stops are used.
 Uri dayRouteUri(List<TripStop> stops) {
-  final List<String> q =
-      stops.take(10).map((TripStop s) => s.mapsText).toList();
+  final List<String> q = stops
+      .take(10)
+      .map((TripStop s) => s.mapsText)
+      .toList();
   if (q.length == 1) return mapsSearchUri(q.single);
   return Uri.https('www.google.com', '/maps/dir/', <String, String>{
     'api': '1',
@@ -21,24 +23,24 @@ Uri dayRouteUri(List<TripStop> stops) {
 }
 
 String tripStopRoute(TripStop s) => switch (s.kind) {
-      TripStopKind.culture => AppRoutes.cultureItem(s.id),
-      TripStopKind.artisan => AppRoutes.artisanItem(s.id),
-      TripStopKind.event => AppRoutes.eventItem(s.id),
-    };
+  TripStopKind.culture => AppRoutes.cultureItem(s.id),
+  TripStopKind.artisan => AppRoutes.artisanItem(s.id),
+  TripStopKind.event => AppRoutes.eventItem(s.id),
+};
 
 String tripStopKindLabel(AppLocalizations l10n, TripStop s) => switch (s.kind) {
-      TripStopKind.culture when s.isPlace => l10n.journeyKindPlace,
-      TripStopKind.culture => l10n.journeyKindCulture,
-      TripStopKind.artisan => l10n.artisanOverline,
-      TripStopKind.event => l10n.tripKindEvent,
-    };
+  TripStopKind.culture when s.isPlace => l10n.journeyKindPlace,
+  TripStopKind.culture => l10n.journeyKindCulture,
+  TripStopKind.artisan => l10n.artisanOverline,
+  TripStopKind.event => l10n.tripKindEvent,
+};
 
 IconData tripStopIcon(TripStop s) => switch (s.kind) {
-      TripStopKind.culture when s.isPlace => Icons.place_outlined,
-      TripStopKind.culture => Icons.palette_outlined,
-      TripStopKind.artisan => Icons.handyman_outlined,
-      TripStopKind.event => Icons.celebration_outlined,
-    };
+  TripStopKind.culture when s.isPlace => Icons.place_outlined,
+  TripStopKind.culture => Icons.palette_outlined,
+  TripStopKind.artisan => Icons.handyman_outlined,
+  TripStopKind.event => Icons.celebration_outlined,
+};
 
 String _fmt(BuildContext context, String pattern, DateTime d) {
   final String l = Localizations.localeOf(context).toLanguageTag();
@@ -79,13 +81,17 @@ String tripShareText(BuildContext context, Trip t) {
     if (t.days[i].isEmpty) continue;
     b
       ..writeln()
-      ..writeln(<String>[
-        l10n.tripDay(i + 1),
-        if (t.dateOfDay(i) != null) formatTripDay(context, t.dateOfDay(i)!),
-      ].join(' · '));
+      ..writeln(
+        <String>[
+          l10n.tripDay(i + 1),
+          if (t.dateOfDay(i) != null) formatTripDay(context, t.dateOfDay(i)!),
+        ].join(' · '),
+      );
     for (final TripStop s in t.days[i]) {
       final String? where = s.location?.resolve(locale);
-      b.writeln('• ${s.title.resolve(locale)}${where == null ? '' : ' – $where'}');
+      b.writeln(
+        '• ${s.title.resolve(locale)}${where == null ? '' : ' – $where'}',
+      );
     }
   }
   b
@@ -169,3 +175,37 @@ Future<void> openDayRoute(BuildContext context, List<TripStop> stops) =>
       dayRouteUri(stops),
       failedMessage: AppLocalizations.of(context).placeMapsFailed,
     );
+
+/// Where a dated trip stands relative to [today].
+enum TripPhase { undated, upcoming, ongoing, finished }
+
+/// The phase, and the days until it starts (upcoming) or which day it is
+/// (ongoing, from 0).
+(TripPhase, int) tripPhase(Trip trip, DateTime today) {
+  final DateTime? start = trip.startDate;
+  if (start == null) return (TripPhase.undated, 0);
+  // Whole calendar days, counted in UTC so clock changes don't matter.
+  final int offset = DateTime.utc(
+    start.year,
+    start.month,
+    start.day,
+  ).difference(DateTime.utc(today.year, today.month, today.day)).inDays;
+  if (offset > 0) return (TripPhase.upcoming, offset);
+  final int day = -offset;
+  if (day >= trip.days.length) return (TripPhase.finished, 0);
+  return (TripPhase.ongoing, day);
+}
+
+/// "Starts in 12 days", "Today is day 2 of 4", "Trip completed", or null.
+String? tripPhaseLabel(AppLocalizations l10n, Trip trip, DateTime today) {
+  final (TripPhase phase, int n) = tripPhase(trip, today);
+  return switch (phase) {
+    TripPhase.undated => null,
+    TripPhase.upcoming =>
+      n <= 0
+          ? l10n.tripStartsToday
+          : (n == 1 ? l10n.tripStartsTomorrow : l10n.tripStartsIn(n)),
+    TripPhase.ongoing => l10n.tripOnDay(n + 1, trip.days.length),
+    TripPhase.finished => l10n.tripFinished,
+  };
+}

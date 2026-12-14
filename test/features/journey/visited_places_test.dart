@@ -163,7 +163,7 @@ void main() {
     });
     expect(find.text('મેં મુલાકાત લીધેલાં સ્થળો'), findsOneWidget);
     expect(find.text('ટેસ્ટ સ્થળ'), findsOneWidget);
-    expect(find.text('1 સ્થળોની મુલાકાત'), findsOneWidget);
+    expect(find.bySemanticsLabel('મુલાકાતો: 1'), findsOneWidget);
   });
 
   testWidgets('tapping a visited place again removes it', (tester) async {

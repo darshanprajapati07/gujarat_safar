@@ -85,6 +85,7 @@ class ArtisanDetailView extends ConsumerWidget {
           id: item.id,
           title: item.name,
           location: item.location,
+          image: item.photoUrl,
         ),
       ),
       hero: _Hero(item: item),

@@ -43,8 +43,11 @@ Future<void> showAddToTrip(
       return;
     }
   }
-  final AddStopResult result =
-      await trips.addStop(tripId, stop, day: choice.day);
+  final AddStopResult result = await trips.addStop(
+    tripId,
+    stop,
+    day: choice.day,
+  );
   final Trip? trip = ref.read(tripProvider(tripId));
   if (trip == null) return;
   final String message = switch (result) {
@@ -102,11 +105,13 @@ class _AddSheetState extends ConsumerState<_AddSheet> {
               ListTile(
                 leading: const Icon(Icons.today_outlined),
                 title: Text(l10n.tripDay(d + 1)),
-                subtitle: Text(<String>[
-                  if (picking.dateOfDay(d) != null)
-                    formatTripDay(context, picking.dateOfDay(d)!),
-                  l10n.tripStops(picking.days[d].length),
-                ].join(' · ')),
+                subtitle: Text(
+                  <String>[
+                    if (picking.dateOfDay(d) != null)
+                      formatTripDay(context, picking.dateOfDay(d)!),
+                    l10n.tripStops(picking.days[d].length),
+                  ].join(' · '),
+                ),
                 onTap: () => Navigator.of(context).pop(_Choice(picking.id, d)),
               ),
           ]
@@ -122,10 +127,12 @@ class _AddSheetState extends ConsumerState<_AddSheet> {
                       : AppColors.maroon,
                 ),
                 title: Text(t.title),
-                subtitle: Text(<String>[
-                  l10n.tripDays(t.days.length),
-                  l10n.tripStops(t.stopCount),
-                ].join(' · ')),
+                subtitle: Text(
+                  <String>[
+                    l10n.tripDays(t.days.length),
+                    l10n.tripStops(t.stopCount),
+                  ].join(' · '),
+                ),
                 trailing: t.days.length > 1 && !t.contains(widget.stop)
                     ? const Icon(Icons.chevron_right_rounded)
                     : null,
@@ -170,8 +177,8 @@ class _AddSheetState extends ConsumerState<_AddSheet> {
                 children: <Widget>[
                   if (picking != null)
                     IconButton(
-                      tooltip:
-                          MaterialLocalizations.of(context).backButtonTooltip,
+                      tooltip: MaterialLocalizations.of(context)
+                          .backButtonTooltip,
                       icon: const Icon(Icons.arrow_back_rounded),
                       onPressed: () => setState(() => _pickingDay = null),
                     ),
@@ -184,9 +191,7 @@ class _AddSheetState extends ConsumerState<_AddSheet> {
                 ],
               ),
             ),
-            Flexible(
-              child: ListView(shrinkWrap: true, children: rows),
-            ),
+            Flexible(child: ListView(shrinkWrap: true, children: rows)),
             const SizedBox(height: AppSpacing.sm),
           ],
         ),

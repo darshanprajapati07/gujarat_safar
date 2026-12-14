@@ -179,11 +179,11 @@ void main() {
   ) async {
     await _pumpScreen(tester, <String, Object>{});
 
-    expect(find.text('0 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
-    await tester.scrollUntilVisible(
-      find.text('શોધેલી સંસ્કૃતિ અને કારીગરો'),
-      200,
-    );
+    // The traveller card: level 1, rings at zero.
+    expect(find.text('નવો મુસાફર'), findsOneWidget);
+    expect(find.bySemanticsLabel('પ્રદેશ: 0/6'), findsOneWidget);
+    expect(find.bySemanticsLabel('મુલાકાતો: 0'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('તાજેતરમાં જોયેલું'), 200);
     expect(find.text('હજી કંઈ નથી.'), findsWidgets);
     expect(find.text('મારી સફર સાફ કરો'), findsNothing);
   });
@@ -204,7 +204,11 @@ void main() {
       ]),
     });
 
-    expect(find.text('1 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
+    expect(find.bySemanticsLabel('પ્રદેશ: 1/6'), findsOneWidget);
+    // One region (3) + one page (1) = 4 points, 1 short of level 2.
+    expect(find.text('4 પોઇન્ટ'), findsOneWidget);
+    // Continue where you left off, below the card and tiles.
+    await tester.scrollUntilVisible(find.text('સફર ચાલુ રાખો'), 200);
     expect(find.text('TEST ITEM'), findsWidgets);
 
     final Finder kutch = find.bySemanticsLabel(RegExp('^કચ્છ, શોધ્યું'));
@@ -225,11 +229,11 @@ void main() {
     expect(find.text('મારી સફર સાફ કરો'), findsNothing);
 
     await tester.scrollUntilVisible(
-      find.text('0 / 6 પ્રદેશ શોધ્યા'),
+      find.bySemanticsLabel('પ્રદેશ: 0/6'),
       -300,
       scrollable: find.byType(Scrollable).first,
     );
 
-    expect(find.text('0 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
+    expect(find.bySemanticsLabel('પ્રદેશ: 0/6'), findsOneWidget);
   });
 }

@@ -1,3 +1,5 @@
+import '../../trips/presentation/region_trip_card.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -37,46 +39,56 @@ class RegionScreen extends ConsumerWidget {
     final bool showDrafts = ref.watch(showDraftContentProvider);
 
     return Scaffold(
-        backgroundColor: Colors.transparent,
-        appBar: AppBar(),
-        body: ListView(
-          padding: const EdgeInsets.fromLTRB(
-            AppSpacing.screenHorizontal,
-            AppSpacing.xs,
-            AppSpacing.screenHorizontal,
-            AppSpacing.xxl,
-          ),
-          children: <Widget>[
-            _RegionHeader(region: region),
-            const SizedBox(height: AppSpacing.xl),
-            info.when(
-              loading: () => const _RegionSkeleton(),
-              error: (Object error, StackTrace stackTrace) => GSEmptyState(
-                icon: Icons.cloud_off_outlined,
-                title: l10n.homeLoadError,
-                action: OutlinedButton(
-                  onPressed: () => ref.invalidate(regionInfoProvider(region)),
-                  child: Text(l10n.homeRetry),
-                ),
-              ),
-              // Only a region with something to see counts as explored.
-              data: (RegionInfo data) => data.hasContent
-                  ? JourneyRecorder(
-                      kind: JourneyKind.region,
-                      id: region.name,
-                      child: _RegionBody(info: data, showDrafts: showDrafts),
-                    )
-                  : _RegionBody(info: data, showDrafts: showDrafts),
-            ),
-            // Offer a pack once there is something to save (or one exists).
-            if (info.value?.hasContent ?? false) ...<Widget>[
-              const SizedBox(height: AppSpacing.xxl),
-              OfflinePackCard(region: region),
-            ],
-            const SizedBox(height: AppSpacing.xxl),
-            _OtherRegions(current: region),
-          ],
+      backgroundColor: Colors.transparent,
+      appBar: AppBar(),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.screenHorizontal,
+          AppSpacing.xs,
+          AppSpacing.screenHorizontal,
+          AppSpacing.xxl,
         ),
+        children: <Widget>[
+          _RegionHeader(region: region),
+          const SizedBox(height: AppSpacing.xl),
+          info.when(
+            loading: () => const _RegionSkeleton(),
+            error: (Object error, StackTrace stackTrace) => GSEmptyState(
+              icon: Icons.cloud_off_outlined,
+              title: l10n.homeLoadError,
+              action: OutlinedButton(
+                onPressed: () => ref.invalidate(regionInfoProvider(region)),
+                child: Text(l10n.homeRetry),
+              ),
+            ),
+            // Only a region with something to see counts as explored.
+            data: (RegionInfo data) => data.hasContent
+                ? JourneyRecorder(
+                    kind: JourneyKind.region,
+                    id: region.name,
+                    child: _RegionBody(info: data, showDrafts: showDrafts),
+                  )
+                : _RegionBody(info: data, showDrafts: showDrafts),
+          ),
+          // A ready-made trip from the region's places.
+          if ((info.value?.hasContent ?? false) &&
+              info.value!.places.isNotEmpty &&
+              ContentPolicy.isVisible(
+                info.value!.status,
+                showDrafts: showDrafts,
+              )) ...<Widget>[
+            const SizedBox(height: AppSpacing.xxl),
+            RegionTripCard(region: region, places: info.value!.places),
+          ],
+          // Offer a pack once there is something to save (or one exists).
+          if (info.value?.hasContent ?? false) ...<Widget>[
+            const SizedBox(height: AppSpacing.xxl),
+            OfflinePackCard(region: region),
+          ],
+          const SizedBox(height: AppSpacing.xxl),
+          _OtherRegions(current: region),
+        ],
+      ),
     );
   }
 }
@@ -107,8 +119,11 @@ class _RegionHeader extends StatelessWidget {
                   errorBuilder: (_, __, ___) => const ColoredBox(
                     color: AppColors.lightMaroon,
                     child: Center(
-                      child: Icon(Icons.landscape_rounded,
-                          size: 48, color: AppColors.mutedBrown),
+                      child: Icon(
+                        Icons.landscape_rounded,
+                        size: 48,
+                        color: AppColors.mutedBrown,
+                      ),
                     ),
                   ),
                 ),
@@ -171,19 +186,20 @@ class _RegionBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final bool visible =
-        ContentPolicy.isVisible(info.status, showDrafts: showDrafts);
+    final bool visible = ContentPolicy.isVisible(
+      info.status,
+      showDrafts: showDrafts,
+    );
     if (!visible || !info.hasContent) return const _PendingCard();
 
     final AppLocalizations l10n = AppLocalizations.of(context);
-    final String? intro =
-        info.intro?.resolve(Localizations.localeOf(context));
+    final String? intro = info.intro?.resolve(Localizations.localeOf(context));
     final bool isDraft = !ContentPolicy.isPublishable(info.status);
 
     Widget section(String title, List<FeaturedItem> items) => Padding(
-          padding: const EdgeInsets.only(top: AppSpacing.xxl),
-          child: GSFeaturedSection(title: title, items: items),
-        );
+      padding: const EdgeInsets.only(top: AppSpacing.xxl),
+      child: GSFeaturedSection(title: title, items: items),
+    );
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -256,10 +272,7 @@ class _OtherRegions extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
-        Text(
-          l10n.regionOtherRegions,
-          style: AppTextStyles.heritageH3,
-        ),
+        Text(l10n.regionOtherRegions, style: AppTextStyles.heritageH3),
         const SizedBox(height: AppSpacing.sm),
         Wrap(
           spacing: AppSpacing.xs,

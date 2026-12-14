@@ -13,7 +13,7 @@ final regionRepositoryProvider = Provider<RegionRepository>((ref) {
   }
   return FirestoreRegionRepository(ref.watch(firestoreProvider));
 });
-final regionInfoProvider =
-FutureProvider.autoDispose.family<RegionInfo, Region>(
+final regionInfoProvider = FutureProvider.autoDispose
+    .family<RegionInfo, Region>(
       (ref, region) => ref.watch(regionRepositoryProvider).load(region),
-);
+    );

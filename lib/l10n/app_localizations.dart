@@ -3259,6 +3259,192 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'પાસવર્ડ છુપાવો'**
   String get authHidePassword;
+
+  /// No description provided for @travellerLevel0.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવો મુસાફર'**
+  String get travellerLevel0;
+
+  /// No description provided for @travellerLevel1.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુસાફર'**
+  String get travellerLevel1;
+
+  /// No description provided for @travellerLevel2.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રી'**
+  String get travellerLevel2;
+
+  /// No description provided for @travellerLevel3.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રવાસી'**
+  String get travellerLevel3;
+
+  /// No description provided for @travellerLevel4.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતના જાણકાર'**
+  String get travellerLevel4;
+
+  /// No description provided for @travellerLevel5.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતના મિત્ર'**
+  String get travellerLevel5;
+
+  /// No description provided for @travellerLevelLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્તર {level}'**
+  String travellerLevelLabel(int level);
+
+  /// No description provided for @travellerPoints.
+  ///
+  /// In gu, this message translates to:
+  /// **'{points} પોઇન્ટ'**
+  String travellerPoints(int points);
+
+  /// No description provided for @travellerNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'“{name}” બનવા માટે હજી {points} પોઇન્ટ'**
+  String travellerNext(int points, String name);
+
+  /// No description provided for @travellerMax.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે સૌથી ઊંચા સ્તરે પહોંચ્યા છો!'**
+  String get travellerMax;
+
+  /// No description provided for @travellerHowTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પોઇન્ટ કેવી રીતે મળે?'**
+  String get travellerHowTitle;
+
+  /// No description provided for @travellerHowRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવો પ્રદેશ શોધો'**
+  String get travellerHowRegion;
+
+  /// No description provided for @travellerHowVisit.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ સ્થળે જઈને “હું અહીં ગયો/ગઈ” દબાવો'**
+  String get travellerHowVisit;
+
+  /// No description provided for @travellerHowCategory.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવી શ્રેણીની પહેલી પરંપરા ખોલો'**
+  String get travellerHowCategory;
+
+  /// No description provided for @travellerHowPage.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ પરંપરા કે કારીગરનું પાનું ખોલો'**
+  String get travellerHowPage;
+
+  /// No description provided for @travellerHowNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'પોઇન્ટ તમારી સફર અને મુલાકાતોમાંથી ગણાય છે, તેથી સફર સાફ કરવાથી તે પણ ઘટે.'**
+  String get travellerHowNote;
+
+  /// No description provided for @ringRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get ringRegions;
+
+  /// No description provided for @ringCategories.
+  ///
+  /// In gu, this message translates to:
+  /// **'શ્રેણીઓ'**
+  String get ringCategories;
+
+  /// No description provided for @ringVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાતો'**
+  String get ringVisits;
+
+  /// No description provided for @journeyRecentTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાજેતરમાં જોયેલું'**
+  String get journeyRecentTitle;
+
+  /// No description provided for @regionTripTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'{region}ની યાત્રાનું આયોજન'**
+  String regionTripTitle(String region);
+
+  /// No description provided for @regionTripBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીંનાં {places} સ્થળો {days} દિવસમાં ગોઠવીને તમારી યાત્રા બનાવીએ. પછી દિવસ, ક્રમ અને સ્થળો ગમે તેમ બદલી શકો.'**
+  String regionTripBody(int places, int days);
+
+  /// No description provided for @regionTripButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી યાત્રા બનાવો'**
+  String get regionTripButton;
+
+  /// No description provided for @regionTripName.
+  ///
+  /// In gu, this message translates to:
+  /// **'{region} યાત્રા'**
+  String regionTripName(String region);
+
+  /// No description provided for @regionTripCreated.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી યાત્રા તૈયાર છે'**
+  String get regionTripCreated;
+
+  /// No description provided for @tripStartsIn.
+  ///
+  /// In gu, this message translates to:
+  /// **'{days} દિવસ પછી શરૂ'**
+  String tripStartsIn(int days);
+
+  /// No description provided for @tripStartsTomorrow.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાલે શરૂ'**
+  String get tripStartsTomorrow;
+
+  /// No description provided for @tripStartsToday.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજે શરૂ'**
+  String get tripStartsToday;
+
+  /// No description provided for @tripOnDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજે દિવસ {day} / {total}'**
+  String tripOnDay(int day, int total);
+
+  /// No description provided for @tripFinished.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા પૂરી થઈ'**
+  String get tripFinished;
+
+  /// No description provided for @tripToday.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજે'**
+  String get tripToday;
 }
 
 class _AppLocalizationsDelegate

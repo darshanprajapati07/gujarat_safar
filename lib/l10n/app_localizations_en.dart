@@ -1838,4 +1838,139 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get authHidePassword => 'Hide password';
+
+  @override
+  String get travellerLevel0 => 'New traveller';
+
+  @override
+  String get travellerLevel1 => 'Wanderer';
+
+  @override
+  String get travellerLevel2 => 'Traveller';
+
+  @override
+  String get travellerLevel3 => 'Explorer';
+
+  @override
+  String get travellerLevel4 => 'Gujarat expert';
+
+  @override
+  String get travellerLevel5 => 'Friend of Gujarat';
+
+  @override
+  String travellerLevelLabel(int level) {
+    return 'Level $level';
+  }
+
+  @override
+  String travellerPoints(int points) {
+    String _temp0 = intl.Intl.pluralLogic(
+      points,
+      locale: localeName,
+      other: '$points points',
+      one: '1 point',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String travellerNext(int points, String name) {
+    String _temp0 = intl.Intl.pluralLogic(
+      points,
+      locale: localeName,
+      other: '$points more points',
+      one: '1 more point',
+    );
+    return '$_temp0 to become “$name”';
+  }
+
+  @override
+  String get travellerMax => 'You\'ve reached the top level!';
+
+  @override
+  String get travellerHowTitle => 'How do I earn points?';
+
+  @override
+  String get travellerHowRegion => 'Explore a new region';
+
+  @override
+  String get travellerHowVisit => 'Visit a place and tap “I\'ve been here”';
+
+  @override
+  String get travellerHowCategory =>
+      'Open your first tradition in a new category';
+
+  @override
+  String get travellerHowPage => 'Open a tradition or artisan page';
+
+  @override
+  String get travellerHowNote =>
+      'Points come from your journey and visits, so clearing your journey lowers them too.';
+
+  @override
+  String get ringRegions => 'Regions';
+
+  @override
+  String get ringCategories => 'Categories';
+
+  @override
+  String get ringVisits => 'Visits';
+
+  @override
+  String get journeyRecentTitle => 'Recently explored';
+
+  @override
+  String regionTripTitle(String region) {
+    return 'Plan a trip to $region';
+  }
+
+  @override
+  String regionTripBody(int places, int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      places,
+      locale: localeName,
+      other: '$places places',
+      one: '1 place',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: '$days days',
+      one: '1 day',
+    );
+    return 'We\'ll arrange this region\'s $_temp0 over $_temp1. You can change the days, order and stops after.';
+  }
+
+  @override
+  String get regionTripButton => 'Make my trip';
+
+  @override
+  String regionTripName(String region) {
+    return '$region trip';
+  }
+
+  @override
+  String get regionTripCreated => 'Your trip is ready';
+
+  @override
+  String tripStartsIn(int days) {
+    return 'Starts in $days days';
+  }
+
+  @override
+  String get tripStartsTomorrow => 'Starts tomorrow';
+
+  @override
+  String get tripStartsToday => 'Starts today';
+
+  @override
+  String tripOnDay(int day, int total) {
+    return 'Today is day $day of $total';
+  }
+
+  @override
+  String get tripFinished => 'Trip completed';
+
+  @override
+  String get tripToday => 'Today';
 }

@@ -112,6 +112,7 @@ class EventDetailView extends ConsumerWidget {
           title: event.title,
           location: event.location,
           mapQuery: event.mapQuery,
+          image: event.imageUrl,
         ),
       ),
       shareText: buildShareText(

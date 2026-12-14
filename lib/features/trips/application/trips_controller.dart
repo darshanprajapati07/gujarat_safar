@@ -5,8 +5,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/storage/shared_preferences_provider.dart';
 import '../../../models/trip.dart';
 
-final tripsProvider =
-    NotifierProvider<TripsController, List<Trip>>(TripsController.new);
+final tripsProvider = NotifierProvider<TripsController, List<Trip>>(
+  TripsController.new,
+);
 
 /// One trip by id, or null once deleted.
 final tripProvider = Provider.family<Trip?, String>((ref, id) {
@@ -30,8 +31,9 @@ class TripsController extends Notifier<List<Trip>> {
 
   @override
   List<Trip> build() {
-    final String? raw =
-        ref.watch(sharedPreferencesProvider).getString(storageKey);
+    final String? raw = ref
+        .watch(sharedPreferencesProvider)
+        .getString(storageKey);
     if (raw == null) return const <Trip>[];
     try {
       final Object? decoded = jsonDecode(raw);
@@ -58,6 +60,28 @@ class TripsController extends Notifier<List<Trip>> {
     return trip.id;
   }
 
+  /// Creates a trip already filled with [days] of stops (for example from a
+  /// region's places) and returns its id, or null when the limit is reached.
+  Future<String?> createWithDays(
+    String title,
+    List<List<TripStop>> days,
+  ) async {
+    if (state.length >= maxTrips) return null;
+    final DateTime now = clock();
+    final List<List<TripStop>> kept = <List<TripStop>>[
+      for (final List<TripStop> d in days.take(Trip.maxDays))
+        List<TripStop>.unmodifiable(d),
+    ];
+    final Trip trip = Trip(
+      id: 't${now.microsecondsSinceEpoch.toRadixString(36)}',
+      title: title.trim(),
+      days: kept.isEmpty ? const <List<TripStop>>[<TripStop>[]] : kept,
+      updatedAt: now,
+    );
+    await _save(<Trip>[trip, ...state]);
+    return trip.id;
+  }
+
   Future<void> delete(String id) =>
       _save(state.where((Trip t) => t.id != id).toList());
 
@@ -65,11 +89,11 @@ class TripsController extends Notifier<List<Trip>> {
       _update(id, (Trip t) => t.copyWith(title: title.trim()));
 
   Future<void> setStartDate(String id, DateTime? date) => _update(
-        id,
-        (Trip t) => date == null
-            ? t.copyWith(clearStartDate: true)
-            : t.copyWith(startDate: DateTime(date.year, date.month, date.day)),
-      );
+    id,
+    (Trip t) => date == null
+        ? t.copyWith(clearStartDate: true)
+        : t.copyWith(startDate: DateTime(date.year, date.month, date.day)),
+  );
 
   Future<void> setNotes(String id, String notes) =>
       _update(id, (Trip t) => t.copyWith(notes: notes));
@@ -104,29 +128,28 @@ class TripsController extends Notifier<List<Trip>> {
     required int fromIndex,
     required int toDay,
     required int toIndex,
-  }) =>
-      _update(id, (Trip t) {
-        final List<List<TripStop>> days = _copyDays(t);
-        if (fromDay >= days.length ||
-            toDay >= days.length ||
-            fromIndex >= days[fromDay].length) {
-          return t;
-        }
-        final TripStop s = days[fromDay].removeAt(fromIndex);
-        days[toDay].insert(toIndex.clamp(0, days[toDay].length), s);
-        return t.copyWith(days: days);
-      });
+  }) => _update(id, (Trip t) {
+    final List<List<TripStop>> days = _copyDays(t);
+    if (fromDay >= days.length ||
+        toDay >= days.length ||
+        fromIndex >= days[fromDay].length) {
+      return t;
+    }
+    final TripStop s = days[fromDay].removeAt(fromIndex);
+    days[toDay].insert(toIndex.clamp(0, days[toDay].length), s);
+    return t.copyWith(days: days);
+  });
 
   Future<void> addDay(String id) => _update(id, (Trip t) {
-        if (t.days.length >= Trip.maxDays) return t;
-        return t.copyWith(days: <List<TripStop>>[..._copyDays(t), <TripStop>[]]);
-      });
+    if (t.days.length >= Trip.maxDays) return t;
+    return t.copyWith(days: <List<TripStop>>[..._copyDays(t), <TripStop>[]]);
+  });
 
   /// Removes a day and its stops; a trip always keeps one day.
   Future<void> removeDay(String id, int day) => _update(id, (Trip t) {
-        if (t.days.length <= 1 || day >= t.days.length) return t;
-        return t.copyWith(days: _copyDays(t)..removeAt(day));
-      });
+    if (t.days.length <= 1 || day >= t.days.length) return t;
+    return t.copyWith(days: _copyDays(t)..removeAt(day));
+  });
 
   Trip? _find(String id) {
     for (final Trip t in state) {
@@ -136,8 +159,8 @@ class TripsController extends Notifier<List<Trip>> {
   }
 
   static List<List<TripStop>> _copyDays(Trip t) => <List<TripStop>>[
-        for (final List<TripStop> d in t.days) List<TripStop>.of(d),
-      ];
+    for (final List<TripStop> d in t.days) List<TripStop>.of(d),
+  ];
 
   Future<void> _update(String id, Trip Function(Trip) change) async {
     final Trip? trip = _find(id);
@@ -152,7 +175,9 @@ class TripsController extends Notifier<List<Trip>> {
 
   Future<void> _save(List<Trip> trips) async {
     state = trips;
-    await ref.read(sharedPreferencesProvider).setString(
+    await ref
+        .read(sharedPreferencesProvider)
+        .setString(
           storageKey,
           jsonEncode(<Object?>[for (final Trip t in trips) t.toJson()]),
         );

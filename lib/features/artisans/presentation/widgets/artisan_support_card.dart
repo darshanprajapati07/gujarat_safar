@@ -92,6 +92,7 @@ class ArtisanSupportCard extends ConsumerWidget {
                     id: item.id,
                     title: item.name,
                     location: item.location,
+                    image: item.photoUrl,
                   ),
                 ),
                 icon: const Icon(Icons.luggage_outlined),

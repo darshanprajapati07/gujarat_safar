@@ -13,6 +13,7 @@ class TripStop {
     this.location,
     this.mapQuery,
     this.isPlace = false,
+    this.image,
   });
 
   final TripStopKind kind;
@@ -26,7 +27,16 @@ class TripStop {
   /// A culture item in the Places category.
   final bool isPlace;
 
+  /// The item's photo when it was added, for the trip's cover and timeline.
+  final String? image;
+
   String get key => '${kind.name}:$id';
+
+  /// Only https links are kept as photos.
+  static String? _https(String? url) =>
+      url != null && url.startsWith('https://') && url.length <= 1000
+      ? url
+      : null;
 
   /// What to search for in Maps: the editors' text, else name and place
   /// (English when available, as Maps reads it more reliably).
@@ -35,20 +45,23 @@ class TripStop {
     if (q != null && q.isNotEmpty) return q;
     String pick(LocalizedText t) =>
         (t.en != null && t.en!.trim().isNotEmpty) ? t.en!.trim() : t.gu;
-    return <String>[pick(title), if (location != null) pick(location!)]
-        .join(', ');
+    return <String>[
+      pick(title),
+      if (location != null) pick(location!),
+    ].join(', ');
   }
 
   Map<String, Object?> toJson() => <String, Object?>{
-        'k': kind.name,
-        'id': id,
-        'gu': title.gu,
-        if (title.en != null) 'en': title.en,
-        if (location != null) 'locGu': location!.gu,
-        if (location?.en != null) 'locEn': location!.en,
-        if (mapQuery != null) 'map': mapQuery,
-        if (isPlace) 'place': true,
-      };
+    'k': kind.name,
+    'id': id,
+    'gu': title.gu,
+    if (title.en != null) 'en': title.en,
+    if (location != null) 'locGu': location!.gu,
+    if (location?.en != null) 'locEn': location!.en,
+    if (mapQuery != null) 'map': mapQuery,
+    if (isPlace) 'place': true,
+    if (image != null) 'img': image,
+  };
 
   static TripStop? tryFromJson(Object? json) {
     if (json is! Map) return null;
@@ -64,10 +77,12 @@ class TripStop {
       kind: kind,
       id: id,
       title: LocalizedText(gu: gu, en: str('en')),
-      location:
-          locGu == null ? null : LocalizedText(gu: locGu, en: str('locEn')),
+      location: locGu == null
+          ? null
+          : LocalizedText(gu: locGu, en: str('locEn')),
       mapQuery: str('map'),
       isPlace: json['place'] == true,
+      image: _https(str('img')),
     );
   }
 }
@@ -94,6 +109,16 @@ class Trip {
   final String notes;
   final DateTime updatedAt;
 
+  /// The first stop photo, used as the trip's cover.
+  String? get coverImage {
+    for (final List<TripStop> d in days) {
+      for (final TripStop s in d) {
+        if (s.image != null) return s.image;
+      }
+    }
+    return null;
+  }
+
   int get stopCount =>
       days.fold<int>(0, (int n, List<TripStop> d) => n + d.length);
 
@@ -103,8 +128,11 @@ class Trip {
   /// The trip's dates, when it has a start date.
   DateTime? get lastDate => startDate == null
       ? null
-      : DateTime(startDate!.year, startDate!.month,
-          startDate!.day + days.length - 1);
+      : DateTime(
+          startDate!.year,
+          startDate!.month,
+          startDate!.day + days.length - 1,
+        );
 
   DateTime? dateOfDay(int day) => startDate == null
       ? null
@@ -117,15 +145,14 @@ class Trip {
     List<List<TripStop>>? days,
     String? notes,
     DateTime? updatedAt,
-  }) =>
-      Trip(
-        id: id,
-        title: title ?? this.title,
-        startDate: clearStartDate ? null : (startDate ?? this.startDate),
-        days: days ?? this.days,
-        notes: notes ?? this.notes,
-        updatedAt: updatedAt ?? this.updatedAt,
-      );
+  }) => Trip(
+    id: id,
+    title: title ?? this.title,
+    startDate: clearStartDate ? null : (startDate ?? this.startDate),
+    days: days ?? this.days,
+    notes: notes ?? this.notes,
+    updatedAt: updatedAt ?? this.updatedAt,
+  );
 
   static String _date(DateTime d) =>
       '${d.year.toString().padLeft(4, '0')}-'
@@ -136,23 +163,26 @@ class Trip {
     if (v is! String) return null;
     final RegExpMatch? m = RegExp(r'^(\d{4})-(\d{2})-(\d{2})$').firstMatch(v);
     if (m == null) return null;
-    final DateTime d =
-        DateTime(int.parse(m[1]!), int.parse(m[2]!), int.parse(m[3]!));
+    final DateTime d = DateTime(
+      int.parse(m[1]!),
+      int.parse(m[2]!),
+      int.parse(m[3]!),
+    );
     return d.month == int.parse(m[2]!) ? d : null;
   }
 
   /// 'at' is the update time: the account backup keeps the newer copy.
   Map<String, Object?> toJson() => <String, Object?>{
-        'id': id,
-        'at': updatedAt.millisecondsSinceEpoch,
-        'title': title,
-        if (startDate != null) 'start': _date(startDate!),
-        'days': <Object?>[
-          for (final List<TripStop> d in days)
-            <Object?>[for (final TripStop s in d) s.toJson()],
-        ],
-        if (notes.isNotEmpty) 'notes': notes,
-      };
+    'id': id,
+    'at': updatedAt.millisecondsSinceEpoch,
+    'title': title,
+    if (startDate != null) 'start': _date(startDate!),
+    'days': <Object?>[
+      for (final List<TripStop> d in days)
+        <Object?>[for (final TripStop s in d) s.toJson()],
+    ],
+    if (notes.isNotEmpty) 'notes': notes,
+  };
 
   static Trip? tryFromJson(Object? json) {
     if (json is! Map) return null;
