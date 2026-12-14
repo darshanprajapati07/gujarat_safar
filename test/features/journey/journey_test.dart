@@ -236,4 +236,53 @@ void main() {
 
     expect(find.bySemanticsLabel('પ્રદેશ: 0/6'), findsOneWidget);
   });
+
+  testWidgets('a new user gets a start card and the first region to explore', (
+    tester,
+  ) async {
+    await _pumpScreen(tester, <String, Object>{});
+    await tester.scrollUntilVisible(find.text('શોધવાનું શરૂ કરો'), 200);
+    expect(find.text('તમારી સફર શરૂ કરો'), findsOneWidget);
+    expect(find.text('શોધવાનું શરૂ કરો'), findsOneWidget);
+    expect(find.text('સફર ચાલુ રાખો'), findsNothing);
+    await tester.scrollUntilVisible(find.text('હવે કચ્છ શોધો'), 200);
+    expect(find.text('હવે કચ્છ શોધો'), findsOneWidget);
+    // Not signed in: honest about where the journey is kept.
+    await tester.scrollUntilVisible(
+      find.text(
+        'તમારી સફર આ ફોનમાં સંગ્રહાય છે. સાઇન ઇન કરશો તો તેનો બેકઅપ પણ લેવાશે.',
+      ),
+      200,
+    );
+  });
+
+  testWidgets('continue is not repeated below; long lists fold', (
+    tester,
+  ) async {
+    final DateTime now = DateTime.now();
+    await _pumpScreen(tester, <String, Object>{
+      JourneyController.storageKey: _stored(<JourneyEntry>[
+        for (int i = 0; i < 8; i++)
+          JourneyEntry(
+            kind: JourneyKind.culture,
+            id: 'c$i',
+            title: LocalizedText(gu: 'પાનું $i'),
+            visitedAt: now.subtract(Duration(days: i)),
+          ),
+        JourneyEntry(kind: JourneyKind.region, id: 'kutch', visitedAt: now),
+      ]),
+    });
+    expect(find.text('તમારી સફર શરૂ કરો'), findsNothing);
+    // Kutch is explored, so the next suggestion is the next region.
+    await tester.scrollUntilVisible(find.text('હવે સૌરાષ્ટ્ર શોધો'), 200);
+    await tester.scrollUntilVisible(find.text('બધું બતાવો (7)'), 200);
+    expect(find.text('પાનું 0'), findsOneWidget); // only in "continue"
+    expect(find.text('પાનું 1'), findsOneWidget);
+    expect(find.text('પાનું 6'), findsNothing); // folded away
+    expect(find.text('સંસ્કૃતિ · ગઈકાલે'), findsOneWidget);
+    await tester.tap(find.text('બધું બતાવો (7)'));
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(find.text('પાનું 7'), 200);
+    expect(find.text('ઓછું બતાવો'), findsOneWidget);
+  });
 }

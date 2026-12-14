@@ -929,7 +929,7 @@ abstract class AppLocalizations {
   /// No description provided for @journeyClearBody.
   ///
   /// In gu, this message translates to:
-  /// **'આ ફક્ત આ ફોનમાંથી તમારી સફરનો ઇતિહાસ કાઢી નાખશે. સાચવેલી વસ્તુઓ રહેશે.'**
+  /// **'આ તમે ખોલેલાં પાનાં અને પ્રદેશોનો ઇતિહાસ કાઢી નાખશે, એટલે પાસપોર્ટના સિક્કા અને પોઇન્ટ પણ ઘટશે. સાચવેલી વસ્તુઓ, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ રહેશે.'**
   String get journeyClearBody;
 
   /// No description provided for @journeyClearConfirm.
@@ -941,7 +941,7 @@ abstract class AppLocalizations {
   /// No description provided for @journeyPrivacyNote.
   ///
   /// In gu, this message translates to:
-  /// **'તમારી સફર ફક્ત આ ફોનમાં સંગ્રહાય છે.'**
+  /// **'તમારી સફર આ ફોનમાં સંગ્રહાય છે. સાઇન ઇન કરશો તો તેનો બેકઅપ પણ લેવાશે.'**
   String get journeyPrivacyNote;
 
   /// No description provided for @savedTitle.
@@ -3523,6 +3523,78 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'ફરી પ્રયાસ કરો'**
   String get tripPickerRetry;
+
+  /// No description provided for @journeyPrivacyBackedUp.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી સફર આ ફોનમાં છે અને તમારા એકાઉન્ટમાં બેકઅપ લેવાય છે.'**
+  String get journeyPrivacyBackedUp;
+
+  /// No description provided for @journeyShowAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું બતાવો ({count})'**
+  String journeyShowAll(int count);
+
+  /// No description provided for @journeyShowLess.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓછું બતાવો'**
+  String get journeyShowLess;
+
+  /// No description provided for @journeyToday.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજે'**
+  String get journeyToday;
+
+  /// No description provided for @journeyYesterday.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગઈકાલે'**
+  String get journeyYesterday;
+
+  /// No description provided for @journeyDaysAgo.
+  ///
+  /// In gu, this message translates to:
+  /// **'{days} દિવસ પહેલાં'**
+  String journeyDaysAgo(int days);
+
+  /// No description provided for @journeyNextRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'હવે {region} શોધો'**
+  String journeyNextRegion(String region);
+
+  /// No description provided for @journeyStartTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી સફર શરૂ કરો'**
+  String get journeyStartTitle;
+
+  /// No description provided for @journeyStartStep1.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ પ્રદેશ, હસ્તકલા કે સ્થળ ખોલો: તે અહીં તમારી સફરમાં ઉમેરાશે.'**
+  String get journeyStartStep1;
+
+  /// No description provided for @journeyStartStep2.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળે જાઓ ત્યારે “મેં અહીં મુલાકાત લીધી છે” દબાવો: પોઇન્ટ અને સિક્કા મળશે.'**
+  String get journeyStartStep2;
+
+  /// No description provided for @journeyStartStep3.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશમાંથી એક ટેપમાં યાત્રા બનાવો.'**
+  String get journeyStartStep3;
+
+  /// No description provided for @journeyStartButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધવાનું શરૂ કરો'**
+  String get journeyStartButton;
 }
 
 class _AppLocalizationsDelegate

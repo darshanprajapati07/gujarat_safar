@@ -147,7 +147,8 @@ void main() {
       const JourneyScreen(),
       <String, Object>{'journey_log_v1': log},
     );
-    expect(find.text('સ્થળ'), findsWidgets);
-    expect(find.text('સંસ્કૃતિ'), findsNothing);
+    // "Place · <when>", never "Culture".
+    expect(find.textContaining(RegExp('^સ્થળ · ')), findsWidgets);
+    expect(find.textContaining('સંસ્કૃતિ'), findsNothing);
   });
 }

@@ -458,13 +458,14 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get journeyClearBody =>
-      'આ ફક્ત આ ફોનમાંથી તમારી સફરનો ઇતિહાસ કાઢી નાખશે. સાચવેલી વસ્તુઓ રહેશે.';
+      'આ તમે ખોલેલાં પાનાં અને પ્રદેશોનો ઇતિહાસ કાઢી નાખશે, એટલે પાસપોર્ટના સિક્કા અને પોઇન્ટ પણ ઘટશે. સાચવેલી વસ્તુઓ, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ રહેશે.';
 
   @override
   String get journeyClearConfirm => 'સાફ કરો';
 
   @override
-  String get journeyPrivacyNote => 'તમારી સફર ફક્ત આ ફોનમાં સંગ્રહાય છે.';
+  String get journeyPrivacyNote =>
+      'તમારી સફર આ ફોનમાં સંગ્રહાય છે. સાઇન ઇન કરશો તો તેનો બેકઅપ પણ લેવાશે.';
 
   @override
   String get savedTitle => 'મારો ગુજરાત સંગ્રહ';
@@ -1961,4 +1962,49 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get tripPickerRetry => 'ફરી પ્રયાસ કરો';
+
+  @override
+  String get journeyPrivacyBackedUp =>
+      'તમારી સફર આ ફોનમાં છે અને તમારા એકાઉન્ટમાં બેકઅપ લેવાય છે.';
+
+  @override
+  String journeyShowAll(int count) {
+    return 'બધું બતાવો ($count)';
+  }
+
+  @override
+  String get journeyShowLess => 'ઓછું બતાવો';
+
+  @override
+  String get journeyToday => 'આજે';
+
+  @override
+  String get journeyYesterday => 'ગઈકાલે';
+
+  @override
+  String journeyDaysAgo(int days) {
+    return '$days દિવસ પહેલાં';
+  }
+
+  @override
+  String journeyNextRegion(String region) {
+    return 'હવે $region શોધો';
+  }
+
+  @override
+  String get journeyStartTitle => 'તમારી સફર શરૂ કરો';
+
+  @override
+  String get journeyStartStep1 =>
+      'કોઈ પ્રદેશ, હસ્તકલા કે સ્થળ ખોલો: તે અહીં તમારી સફરમાં ઉમેરાશે.';
+
+  @override
+  String get journeyStartStep2 =>
+      'સ્થળે જાઓ ત્યારે “મેં અહીં મુલાકાત લીધી છે” દબાવો: પોઇન્ટ અને સિક્કા મળશે.';
+
+  @override
+  String get journeyStartStep3 => 'પ્રદેશમાંથી એક ટેપમાં યાત્રા બનાવો.';
+
+  @override
+  String get journeyStartButton => 'શોધવાનું શરૂ કરો';
 }

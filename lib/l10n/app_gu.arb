@@ -178,9 +178,9 @@
   "journeyKindCulture": "સંસ્કૃતિ",
   "journeyClear": "મારી સફર સાફ કરો",
   "journeyClearTitle": "સફર સાફ કરવી છે?",
-  "journeyClearBody": "આ ફક્ત આ ફોનમાંથી તમારી સફરનો ઇતિહાસ કાઢી નાખશે. સાચવેલી વસ્તુઓ રહેશે.",
+  "journeyClearBody": "આ તમે ખોલેલાં પાનાં અને પ્રદેશોનો ઇતિહાસ કાઢી નાખશે, એટલે પાસપોર્ટના સિક્કા અને પોઇન્ટ પણ ઘટશે. સાચવેલી વસ્તુઓ, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ રહેશે.",
   "journeyClearConfirm": "સાફ કરો",
-  "journeyPrivacyNote": "તમારી સફર ફક્ત આ ફોનમાં સંગ્રહાય છે.",
+  "journeyPrivacyNote": "તમારી સફર આ ફોનમાં સંગ્રહાય છે. સાઇન ઇન કરશો તો તેનો બેકઅપ પણ લેવાશે.",
   "savedTitle": "મારો ગુજરાત સંગ્રહ",
   "savedCount": "{count, plural, other{{count} વસ્તુ સાચવી}}",
   "@savedCount": {
@@ -673,5 +673,20 @@
   "tripPickerNone": "અહીં હજી કંઈ પ્રકાશિત થયું નથી.",
   "tripPickerNoMatch": "કંઈ મળ્યું નહીં. બીજો શબ્દ કે બીજી શ્રેણી અજમાવો.",
   "tripPickerError": "યાદી લાવી શકાઈ નહીં. ઇન્ટરનેટ તપાસો.",
-  "tripPickerRetry": "ફરી પ્રયાસ કરો"
+  "tripPickerRetry": "ફરી પ્રયાસ કરો",
+  "journeyPrivacyBackedUp": "તમારી સફર આ ફોનમાં છે અને તમારા એકાઉન્ટમાં બેકઅપ લેવાય છે.",
+  "journeyShowAll": "બધું બતાવો ({count})",
+  "@journeyShowAll": { "placeholders": { "count": { "type": "int" } } },
+  "journeyShowLess": "ઓછું બતાવો",
+  "journeyToday": "આજે",
+  "journeyYesterday": "ગઈકાલે",
+  "journeyDaysAgo": "{days} દિવસ પહેલાં",
+  "@journeyDaysAgo": { "placeholders": { "days": { "type": "int" } } },
+  "journeyNextRegion": "હવે {region} શોધો",
+  "@journeyNextRegion": { "placeholders": { "region": { "type": "String" } } },
+  "journeyStartTitle": "તમારી સફર શરૂ કરો",
+  "journeyStartStep1": "કોઈ પ્રદેશ, હસ્તકલા કે સ્થળ ખોલો: તે અહીં તમારી સફરમાં ઉમેરાશે.",
+  "journeyStartStep2": "સ્થળે જાઓ ત્યારે “મેં અહીં મુલાકાત લીધી છે” દબાવો: પોઇન્ટ અને સિક્કા મળશે.",
+  "journeyStartStep3": "પ્રદેશમાંથી એક ટેપમાં યાત્રા બનાવો.",
+  "journeyStartButton": "શોધવાનું શરૂ કરો"
 }

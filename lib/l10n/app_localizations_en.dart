@@ -462,13 +462,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get journeyClearBody =>
-      'This removes your journey history from this phone only. Saved items stay.';
+      'This removes your history of opened pages and regions, so passport stamps and points go down too. Saved items, places you\'ve visited and trips stay.';
 
   @override
   String get journeyClearConfirm => 'Clear';
 
   @override
-  String get journeyPrivacyNote => 'Your journey is stored on this phone only.';
+  String get journeyPrivacyNote =>
+      'Your journey is stored on this phone. Sign in to back it up.';
 
   @override
   String get savedTitle => 'My Gujarat Collection';
@@ -2017,4 +2018,49 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tripPickerRetry => 'Try again';
+
+  @override
+  String get journeyPrivacyBackedUp =>
+      'Your journey is on this phone and backed up to your account.';
+
+  @override
+  String journeyShowAll(int count) {
+    return 'Show all ($count)';
+  }
+
+  @override
+  String get journeyShowLess => 'Show less';
+
+  @override
+  String get journeyToday => 'Today';
+
+  @override
+  String get journeyYesterday => 'Yesterday';
+
+  @override
+  String journeyDaysAgo(int days) {
+    return '$days days ago';
+  }
+
+  @override
+  String journeyNextRegion(String region) {
+    return 'Explore $region next';
+  }
+
+  @override
+  String get journeyStartTitle => 'Start your journey';
+
+  @override
+  String get journeyStartStep1 =>
+      'Open a region, craft or place: it\'s added to your journey here.';
+
+  @override
+  String get journeyStartStep2 =>
+      'When you visit a place, tap “I\'ve been here” to earn points and stamps.';
+
+  @override
+  String get journeyStartStep3 => 'Make a trip from any region in one tap.';
+
+  @override
+  String get journeyStartButton => 'Start exploring';
 }

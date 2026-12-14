@@ -22,6 +22,8 @@ import 'journey_map.dart';
 import 'journey_actions.dart';
 import 'visited_button.dart';
 import 'traveller_card.dart';
+import '../../auth/application/auth_controller.dart';
+import '../../trips/presentation/trip_helpers.dart';
 import '../../../models/trip.dart';
 import '../../trips/application/trips_controller.dart';
 import '../../passport/application/passport_provider.dart';
@@ -36,11 +38,22 @@ class JourneyScreen extends ConsumerWidget {
     final List<JourneyEntry> entries = ref.watch(journeyProvider);
     final Set<Region> explored = ref.watch(exploredRegionsProvider);
     final List<VisitedPlace> visited = ref.watch(visitedPlacesProvider);
+    final bool signedIn = ref.watch(currentUserProvider) != null;
 
-    List<JourneyEntry> only(Set<JourneyKind> kinds) => entries
-        .where((JourneyEntry e) => kinds.contains(e.kind))
+    // Pages (not regions), newest first. The newest is "continue"; the rest
+    // are the recent list, so nothing shows twice.
+    final List<JourneyEntry> pages = entries
+        .where((JourneyEntry e) => e.kind != JourneyKind.region)
+        .toList();
+    final JourneyEntry? last = pages.isEmpty ? null : pages.first;
+    final List<JourneyEntry> recent = pages
+        .skip(1)
         .take(JourneyConstants.maxListed)
         .toList();
+    final bool isNew = entries.isEmpty && visited.isEmpty;
+    final Region? nextRegion = Region.values
+        .where((Region r) => !explored.contains(r))
+        .firstOrNull;
 
     return SafeArea(
       bottom: false,
@@ -77,11 +90,15 @@ class JourneyScreen extends ConsumerWidget {
               ],
             ),
           ),
-          if (entries.isNotEmpty) ...<Widget>[
+          if (isNew) ...<Widget>[
+            const SizedBox(height: AppSpacing.md),
+            const _StartCard(),
+          ],
+          if (last != null) ...<Widget>[
             const SizedBox(height: AppSpacing.xl),
             GSSectionHeader(title: l10n.journeyContinueTitle),
             const SizedBox(height: AppSpacing.sm),
-            _EntryTile(entry: entries.first, highlight: true),
+            _EntryTile(entry: last, highlight: true),
           ],
           const SizedBox(height: AppSpacing.xl),
           GSSectionHeader(title: l10n.journeyRegionsTitle),
@@ -105,18 +122,14 @@ class JourneyScreen extends ConsumerWidget {
             l10n.journeyThreadNote,
             style: AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
           ),
+          if (nextRegion != null) ...<Widget>[
+            const SizedBox(height: AppSpacing.sm),
+            _NextRegion(region: nextRegion),
+          ],
           const SizedBox(height: AppSpacing.xl),
           _VisitedSection(places: visited),
           const SizedBox(height: AppSpacing.xl),
-          _EntrySection(
-            title: l10n.journeyRecentTitle,
-            entries: only(<JourneyKind>{
-              JourneyKind.culture,
-              JourneyKind.artisan,
-              JourneyKind.story,
-              JourneyKind.video,
-            }),
-          ),
+          _EntrySection(title: l10n.journeyRecentTitle, entries: recent),
           const SizedBox(height: AppSpacing.xl),
           Container(
             padding: const EdgeInsets.all(AppSpacing.md),
@@ -126,15 +139,19 @@ class JourneyScreen extends ConsumerWidget {
             ),
             child: Row(
               children: <Widget>[
-                const Icon(
-                  Icons.lock_outline_rounded,
+                Icon(
+                  signedIn
+                      ? Icons.cloud_done_outlined
+                      : Icons.lock_outline_rounded,
                   size: 18,
                   color: AppColors.mutedBrown,
                 ),
                 const SizedBox(width: AppSpacing.xs),
                 Expanded(
                   child: Text(
-                    l10n.journeyPrivacyNote,
+                    signedIn
+                        ? l10n.journeyPrivacyBackedUp
+                        : l10n.journeyPrivacyNote,
                     style: AppTextStyles.caption.copyWith(
                       color: AppColors.mutedBrown,
                     ),
@@ -167,31 +184,164 @@ String _titleOf(BuildContext context, JourneyEntry entry) {
       _kindLabel(l10n, entry);
 }
 
-class _EntrySection extends StatelessWidget {
+/// How many rows a list shows before "Show all".
+const int _shortList = 5;
+
+/// "Today", "Yesterday", "3 days ago", or the date.
+String journeyWhen(BuildContext context, DateTime when, DateTime now) {
+  final AppLocalizations l10n = AppLocalizations.of(context);
+  final int days = DateTime.utc(
+    now.year,
+    now.month,
+    now.day,
+  ).difference(DateTime.utc(when.year, when.month, when.day)).inDays;
+  if (days <= 0) return l10n.journeyToday;
+  if (days == 1) return l10n.journeyYesterday;
+  if (days < 7) return l10n.journeyDaysAgo(days);
+  return formatVisitDate(context, when);
+}
+
+/// A "Show all (12)" / "Show less" toggle.
+class _ShowAll extends StatelessWidget {
+  const _ShowAll({
+    required this.expanded,
+    required this.total,
+    required this.onTap,
+  });
+
+  final bool expanded;
+  final int total;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    return Align(
+      alignment: AlignmentDirectional.centerStart,
+      child: TextButton.icon(
+        onPressed: onTap,
+        icon: Icon(
+          expanded ? Icons.expand_less_rounded : Icons.expand_more_rounded,
+        ),
+        label: Text(
+          expanded ? l10n.journeyShowLess : l10n.journeyShowAll(total),
+        ),
+      ),
+    );
+  }
+}
+
+class _EntrySection extends StatefulWidget {
   const _EntrySection({required this.title, required this.entries});
 
   final String title;
   final List<JourneyEntry> entries;
 
   @override
+  State<_EntrySection> createState() => _EntrySectionState();
+}
+
+class _EntrySectionState extends State<_EntrySection> {
+  bool _all = false;
+
+  @override
   Widget build(BuildContext context) {
+    final List<JourneyEntry> entries = widget.entries;
+    final List<JourneyEntry> shown = _all
+        ? entries
+        : entries.take(_shortList).toList();
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
-        GSSectionHeader(title: title),
+        GSSectionHeader(title: widget.title),
         const SizedBox(height: AppSpacing.sm),
         if (entries.isEmpty)
           Text(
             AppLocalizations.of(context).journeyEmptySection,
             style: AppTextStyles.body.copyWith(color: AppColors.mutedBrown),
           )
-        else
-          for (final JourneyEntry e in entries)
+        else ...<Widget>[
+          for (final JourneyEntry e in shown)
             Padding(
               padding: const EdgeInsets.only(bottom: AppSpacing.sm),
               child: _EntryTile(entry: e),
             ),
+          if (entries.length > _shortList)
+            _ShowAll(
+              expanded: _all,
+              total: entries.length,
+              onTap: () => setState(() => _all = !_all),
+            ),
+        ],
       ],
+    );
+  }
+}
+
+/// For someone who hasn't opened anything yet: what this tab is for, and
+/// one button to begin.
+class _StartCard extends StatelessWidget {
+  const _StartCard();
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    Widget step(IconData icon, String text) => Padding(
+      padding: const EdgeInsets.only(bottom: AppSpacing.xs),
+      child: Row(
+        children: <Widget>[
+          Icon(icon, size: 20, color: AppColors.terracotta),
+          const SizedBox(width: AppSpacing.sm),
+          Expanded(child: Text(text, style: AppTextStyles.body)),
+        ],
+      ),
+    );
+    return Container(
+      padding: const EdgeInsets.all(AppSpacing.md),
+      decoration: AppDecorations.card(color: AppColors.lightGold),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          Text(l10n.journeyStartTitle, style: AppTextStyles.heritageH3),
+          const SizedBox(height: AppSpacing.sm),
+          step(Icons.map_outlined, l10n.journeyStartStep1),
+          step(Icons.where_to_vote_outlined, l10n.journeyStartStep2),
+          step(Icons.luggage_outlined, l10n.journeyStartStep3),
+          const SizedBox(height: AppSpacing.sm),
+          FilledButton.icon(
+            onPressed: () => context.go(AppRoutes.explore),
+            style: FilledButton.styleFrom(
+              minimumSize: const Size.fromHeight(46),
+              backgroundColor: AppColors.maroon,
+              foregroundColor: AppColors.warmWhite,
+            ),
+            icon: const Icon(Icons.explore_outlined, size: 18),
+            label: Text(l10n.journeyStartButton),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// The next region not yet explored, one tap away.
+class _NextRegion extends StatelessWidget {
+  const _NextRegion({required this.region});
+
+  final Region region;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    return OutlinedButton.icon(
+      onPressed: () => context.go(AppRoutes.exploreRegion(region)),
+      style: OutlinedButton.styleFrom(
+        minimumSize: const Size.fromHeight(46),
+        foregroundColor: AppColors.maroon,
+        side: const BorderSide(color: AppColors.maroon),
+      ),
+      icon: const Icon(Icons.near_me_outlined, size: 18),
+      label: Text(l10n.journeyNextRegion(region.label(l10n))),
     );
   }
 }
@@ -254,7 +404,8 @@ class _EntryTile extends StatelessWidget {
                       ),
                       const SizedBox(height: AppSpacing.xxs),
                       Text(
-                        _kindLabel(l10n, entry),
+                        '${_kindLabel(l10n, entry)} · '
+                        '${journeyWhen(context, entry.visitedAt, DateTime.now())}',
                         style: AppTextStyles.caption.copyWith(
                           color: AppColors.mutedBrown,
                         ),
@@ -277,19 +428,35 @@ class _EntryTile extends StatelessWidget {
 
 /// The travel diary: places the user marked "I've been here", newest first,
 /// drawn as stops on a thread.
-class _VisitedSection extends StatelessWidget {
+class _VisitedSection extends StatefulWidget {
   const _VisitedSection({required this.places});
 
   final List<VisitedPlace> places;
 
   @override
+  State<_VisitedSection> createState() => _VisitedSectionState();
+}
+
+class _VisitedSectionState extends State<_VisitedSection> {
+  bool _all = false;
+
+  @override
   Widget build(BuildContext context) {
+    final List<VisitedPlace> all = widget.places;
+    final List<VisitedPlace> places = _all
+        ? all
+        : all.take(_shortList).toList();
     final AppLocalizations l10n = AppLocalizations.of(context);
     final Locale locale = Localizations.localeOf(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         GSSectionHeader(title: l10n.journeyVisitedTitle),
+        if (all.isNotEmpty)
+          Text(
+            l10n.journeyVisitedCount(all.length),
+            style: AppTextStyles.body.copyWith(color: AppColors.maroon),
+          ),
         const SizedBox(height: AppSpacing.sm),
         if (places.isEmpty)
           Text(
@@ -313,6 +480,12 @@ class _VisitedSection extends StatelessWidget {
                 ],
               ),
             ),
+          ),
+        if (all.length > _shortList)
+          _ShowAll(
+            expanded: _all,
+            total: all.length,
+            onTap: () => setState(() => _all = !_all),
           ),
       ],
     );
@@ -496,15 +669,37 @@ class _TripsEntry extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final List<Trip> trips = ref.watch(tripsProvider);
+    final DateTime today = DateTime.now();
+    // An ongoing trip first, then the soonest upcoming one, then the latest.
+    Trip? pick;
+    int best = 1 << 30;
+    for (final Trip t in trips) {
+      final (TripPhase phase, int n) = tripPhase(t, today);
+      final int rank = switch (phase) {
+        TripPhase.ongoing => -1,
+        TripPhase.upcoming => n,
+        _ => 1 << 29,
+      };
+      if (rank < best) {
+        best = rank;
+        pick = t;
+      }
+    }
+    final Trip? shown = pick;
+    final String? phase = shown == null
+        ? null
+        : tripPhaseLabel(l10n, shown, today);
     return _QuickTile(
       icon: Icons.luggage_outlined,
       title: trips.isEmpty
           ? l10n.tripsTitle
           : '${l10n.tripsTitle} (${trips.length})',
-      subtitle: trips.isEmpty
+      subtitle: shown == null
           ? l10n.tripsSubtitle
-          : '${trips.first.title} · ${l10n.tripStops(trips.first.stopCount)}',
-      onTap: () => context.push(AppRoutes.trips),
+          : '${shown.title} · ${phase ?? l10n.tripStops(shown.stopCount)}',
+      onTap: () => trips.length == 1
+          ? context.push(AppRoutes.tripItem(trips.single.id))
+          : context.push(AppRoutes.trips),
     );
   }
 }
