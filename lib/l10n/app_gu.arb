@@ -658,5 +658,20 @@
   "tripOnDay": "આજે દિવસ {day} / {total}",
   "@tripOnDay": { "placeholders": { "day": { "type": "int" }, "total": { "type": "int" } } },
   "tripFinished": "યાત્રા પૂરી થઈ",
-  "tripToday": "આજે"
+  "tripToday": "આજે",
+  "tripAddPlaces": "સ્થળો ઉમેરો",
+  "tripAddPlacesTo": "દિવસ {n}માં વધુ ઉમેરો",
+  "@tripAddPlacesTo": { "placeholders": { "n": { "type": "int" } } },
+  "tripPickerTitle": "દિવસ {n}માં ઉમેરો",
+  "@tripPickerTitle": { "placeholders": { "n": { "type": "int" } } },
+  "tripPickerSearch": "સ્થળ, પરંપરા કે કારીગર શોધો",
+  "tripPickerDone": "થઈ ગયું",
+  "tripPickerAdd": "ઉમેરો",
+  "tripPickerAdded": "ઉમેર્યું, ફરી દબાવીને કાઢો",
+  "tripPickerInOtherDay": "આ યાત્રાના બીજા દિવસમાં છે",
+  "tripPickerOtherDay": "આ આ યાત્રાના બીજા દિવસમાં પહેલેથી છે",
+  "tripPickerNone": "અહીં હજી કંઈ પ્રકાશિત થયું નથી.",
+  "tripPickerNoMatch": "કંઈ મળ્યું નહીં. બીજો શબ્દ કે બીજી શ્રેણી અજમાવો.",
+  "tripPickerError": "યાદી લાવી શકાઈ નહીં. ઇન્ટરનેટ તપાસો.",
+  "tripPickerRetry": "ફરી પ્રયાસ કરો"
 }

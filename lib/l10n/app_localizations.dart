@@ -3445,6 +3445,84 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'આજે'**
   String get tripToday;
+
+  /// No description provided for @tripAddPlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળો ઉમેરો'**
+  String get tripAddPlaces;
+
+  /// No description provided for @tripAddPlacesTo.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ {n}માં વધુ ઉમેરો'**
+  String tripAddPlacesTo(int n);
+
+  /// No description provided for @tripPickerTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ {n}માં ઉમેરો'**
+  String tripPickerTitle(int n);
+
+  /// No description provided for @tripPickerSearch.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળ, પરંપરા કે કારીગર શોધો'**
+  String get tripPickerSearch;
+
+  /// No description provided for @tripPickerDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'થઈ ગયું'**
+  String get tripPickerDone;
+
+  /// No description provided for @tripPickerAdd.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉમેરો'**
+  String get tripPickerAdd;
+
+  /// No description provided for @tripPickerAdded.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉમેર્યું, ફરી દબાવીને કાઢો'**
+  String get tripPickerAdded;
+
+  /// No description provided for @tripPickerInOtherDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાત્રાના બીજા દિવસમાં છે'**
+  String get tripPickerInOtherDay;
+
+  /// No description provided for @tripPickerOtherDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ આ યાત્રાના બીજા દિવસમાં પહેલેથી છે'**
+  String get tripPickerOtherDay;
+
+  /// No description provided for @tripPickerNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીં હજી કંઈ પ્રકાશિત થયું નથી.'**
+  String get tripPickerNone;
+
+  /// No description provided for @tripPickerNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'કંઈ મળ્યું નહીં. બીજો શબ્દ કે બીજી શ્રેણી અજમાવો.'**
+  String get tripPickerNoMatch;
+
+  /// No description provided for @tripPickerError.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદી લાવી શકાઈ નહીં. ઇન્ટરનેટ તપાસો.'**
+  String get tripPickerError;
+
+  /// No description provided for @tripPickerRetry.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી પ્રયાસ કરો'**
+  String get tripPickerRetry;
 }
 
 class _AppLocalizationsDelegate

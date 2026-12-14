@@ -1973,4 +1973,48 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tripToday => 'Today';
+
+  @override
+  String get tripAddPlaces => 'Add places';
+
+  @override
+  String tripAddPlacesTo(int n) {
+    return 'Add more to Day $n';
+  }
+
+  @override
+  String tripPickerTitle(int n) {
+    return 'Add to Day $n';
+  }
+
+  @override
+  String get tripPickerSearch => 'Search places, traditions or artisans';
+
+  @override
+  String get tripPickerDone => 'Done';
+
+  @override
+  String get tripPickerAdd => 'Add';
+
+  @override
+  String get tripPickerAdded => 'Added; tap again to remove';
+
+  @override
+  String get tripPickerInOtherDay => 'Already on another day of this trip';
+
+  @override
+  String get tripPickerOtherDay =>
+      'This is already on another day of this trip';
+
+  @override
+  String get tripPickerNone => 'Nothing published here yet.';
+
+  @override
+  String get tripPickerNoMatch => 'Nothing found. Try another word or type.';
+
+  @override
+  String get tripPickerError => 'Couldn\'t load the list. Check your internet.';
+
+  @override
+  String get tripPickerRetry => 'Try again';
 }

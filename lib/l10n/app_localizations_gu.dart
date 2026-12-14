@@ -1917,4 +1917,48 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get tripToday => 'આજે';
+
+  @override
+  String get tripAddPlaces => 'સ્થળો ઉમેરો';
+
+  @override
+  String tripAddPlacesTo(int n) {
+    return 'દિવસ $nમાં વધુ ઉમેરો';
+  }
+
+  @override
+  String tripPickerTitle(int n) {
+    return 'દિવસ $nમાં ઉમેરો';
+  }
+
+  @override
+  String get tripPickerSearch => 'સ્થળ, પરંપરા કે કારીગર શોધો';
+
+  @override
+  String get tripPickerDone => 'થઈ ગયું';
+
+  @override
+  String get tripPickerAdd => 'ઉમેરો';
+
+  @override
+  String get tripPickerAdded => 'ઉમેર્યું, ફરી દબાવીને કાઢો';
+
+  @override
+  String get tripPickerInOtherDay => 'આ યાત્રાના બીજા દિવસમાં છે';
+
+  @override
+  String get tripPickerOtherDay => 'આ આ યાત્રાના બીજા દિવસમાં પહેલેથી છે';
+
+  @override
+  String get tripPickerNone => 'અહીં હજી કંઈ પ્રકાશિત થયું નથી.';
+
+  @override
+  String get tripPickerNoMatch =>
+      'કંઈ મળ્યું નહીં. બીજો શબ્દ કે બીજી શ્રેણી અજમાવો.';
+
+  @override
+  String get tripPickerError => 'યાદી લાવી શકાઈ નહીં. ઇન્ટરનેટ તપાસો.';
+
+  @override
+  String get tripPickerRetry => 'ફરી પ્રયાસ કરો';
 }

@@ -7,6 +7,8 @@ import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
 import 'package:gujarat_safar/core/theme/app_theme.dart';
 import 'package:gujarat_safar/features/events/application/events_providers.dart';
 import 'package:gujarat_safar/features/events/domain/events_repository.dart';
+import 'package:gujarat_safar/features/explore/application/explore_providers.dart';
+import 'package:gujarat_safar/features/explore/domain/search_index.dart';
 import 'package:gujarat_safar/features/sync/domain/library_snapshot.dart';
 import 'package:gujarat_safar/features/trips/application/trips_controller.dart';
 import 'package:gujarat_safar/features/trips/presentation/add_to_trip.dart';
@@ -14,6 +16,8 @@ import 'package:gujarat_safar/features/trips/presentation/trip_helpers.dart';
 import 'package:gujarat_safar/features/trips/presentation/trip_screen.dart';
 import 'package:gujarat_safar/features/trips/presentation/trips_screen.dart';
 import 'package:gujarat_safar/l10n/app_localizations.dart';
+import 'package:gujarat_safar/models/featured_item.dart';
+import 'package:gujarat_safar/models/featured_kind.dart';
 import 'package:gujarat_safar/models/festival_event.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:gujarat_safar/models/trip.dart';
@@ -53,6 +57,7 @@ Future<SharedPreferences> _pump(
   Widget child, {
   Map<String, Object>? prefs,
   List<FestivalEvent> events = const <FestivalEvent>[],
+  SearchIndex? index,
 }) async {
   tester.view.physicalSize = const Size(800, 2400);
   tester.view.devicePixelRatio = 1;
@@ -65,6 +70,8 @@ Future<SharedPreferences> _pump(
         sharedPreferencesProvider.overrideWithValue(p),
         todayProvider.overrideWithValue(DateTime(2027, 1, 1)),
         eventsRepositoryProvider.overrideWithValue(_Events(events)),
+        if (index != null)
+          searchIndexProvider.overrideWith((ref) async => index),
       ],
       child: MaterialApp(
         theme: AppTheme.light,
@@ -252,6 +259,83 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('ટેસ્ટ a'), findsNothing);
     expect(prefs.getString(TripsController.storageKey), isNot(contains('"a"')));
+  });
+
+  testWidgets('trip page: add places to a day from inside the trip', (
+    tester,
+  ) async {
+    FeaturedItem item(String id, FeaturedKind k) => FeaturedItem(
+      id: id,
+      title: LocalizedText(gu: 'ટેસ્ટ $id'),
+      subtitle: const LocalizedText(gu: 'ગામ'),
+      kind: k,
+    );
+    final SharedPreferences prefs = await _pump(
+      tester,
+      const TripScreen(tripId: 't1'),
+      prefs: <String, Object>{
+        TripsController.storageKey: _stored(<Trip>[
+          Trip(
+            id: 't1',
+            title: 'Kutch',
+            days: <List<TripStop>>[
+              <TripStop>[_stop('a')],
+              <TripStop>[],
+            ],
+            updatedAt: DateTime(2026),
+          ),
+        ]),
+      },
+      index: SearchIndex(<SearchEntry>[
+        SearchEntry(
+          item: item('a', FeaturedKind.culture),
+          texts: const <String>[],
+          isPlace: true,
+        ),
+        SearchEntry(
+          item: item('p2', FeaturedKind.culture),
+          texts: const <String>[],
+          isPlace: true,
+        ),
+        SearchEntry(
+          item: item('craft', FeaturedKind.culture),
+          texts: const <String>[],
+        ),
+        SearchEntry(
+          item: item('story', FeaturedKind.story),
+          texts: const <String>[],
+        ),
+      ]),
+    );
+
+    // The empty day offers "Add places", which opens the picker for Day 2.
+    await tester.tap(find.text('સ્થળો ઉમેરો'));
+    await tester.pumpAndSettle();
+    expect(find.text('દિવસ 2માં ઉમેરો'), findsOneWidget);
+    // Places tab: both places; 'a' is already on Day 1.
+    expect(find.text('આ યાત્રાના બીજા દિવસમાં છે'), findsOneWidget);
+    expect(find.text('ટેસ્ટ craft'), findsNothing);
+    expect(find.text('ટેસ્ટ story'), findsNothing);
+
+    await tester.tap(find.text('ટેસ્ટ p2'));
+    await tester.pumpAndSettle();
+    expect(find.byIcon(Icons.check_circle_rounded), findsOneWidget);
+
+    // Traditions are a tap away.
+    await tester.tap(find.text('સંસ્કૃતિ'));
+    await tester.pumpAndSettle();
+    expect(find.text('ટેસ્ટ craft'), findsOneWidget);
+
+    await tester.tap(find.text('થઈ ગયું'));
+    await tester.pumpAndSettle();
+    expect(find.text('ટેસ્ટ p2'), findsOneWidget);
+    expect(find.text('દિવસ 2માં વધુ ઉમેરો'), findsOneWidget);
+    final Trip saved = Trip.tryFromJson(
+      (jsonDecode(prefs.getString(TripsController.storageKey)!) as List).first
+          as Map<String, Object?>,
+    )!;
+    expect(saved.days[1].single.id, 'p2');
+    expect(saved.days[1].single.isPlace, isTrue);
   });
 
   testWidgets('trip page: a deleted trip says so', (tester) async {

@@ -584,5 +584,18 @@
   "tripStartsToday": "Starts today",
   "tripOnDay": "Today is day {day} of {total}",
   "tripFinished": "Trip completed",
-  "tripToday": "Today"
+  "tripToday": "Today",
+  "tripAddPlaces": "Add places",
+  "tripAddPlacesTo": "Add more to Day {n}",
+  "tripPickerTitle": "Add to Day {n}",
+  "tripPickerSearch": "Search places, traditions or artisans",
+  "tripPickerDone": "Done",
+  "tripPickerAdd": "Add",
+  "tripPickerAdded": "Added; tap again to remove",
+  "tripPickerInOtherDay": "Already on another day of this trip",
+  "tripPickerOtherDay": "This is already on another day of this trip",
+  "tripPickerNone": "Nothing published here yet.",
+  "tripPickerNoMatch": "Nothing found. Try another word or type.",
+  "tripPickerError": "Couldn't load the list. Check your internet.",
+  "tripPickerRetry": "Try again"
 }

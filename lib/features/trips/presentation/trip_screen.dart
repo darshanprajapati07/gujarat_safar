@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../core/router/app_routes.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/motifs/craft_bands.dart';
 import '../../../core/widgets/motifs/toran.dart';
@@ -25,6 +24,7 @@ import '../../events/application/events_providers.dart';
 import '../../events/presentation/event_tile.dart';
 import '../application/trips_controller.dart';
 import 'trip_helpers.dart';
+import 'trip_place_picker.dart';
 
 /// One trip, day by day: reorder and move stops, open each day's route in
 /// Maps, see festivals that fall in the trip's dates, keep notes.
@@ -249,7 +249,19 @@ class _TripScreenState extends ConsumerState<TripScreen> {
               Align(
                 alignment: AlignmentDirectional.centerStart,
                 child: OutlinedButton.icon(
-                  onPressed: () => _trips.addDay(trip.id),
+                  // A new day opens straight onto the place picker.
+                  onPressed: () async {
+                    final int newDay = trip.days.length;
+                    await _trips.addDay(trip.id);
+                    if (!context.mounted) return;
+                    final Trip? now = ref.read(tripProvider(trip.id));
+                    if (now == null || now.days.length <= newDay) return;
+                    await showTripPlacePicker(
+                      context,
+                      tripId: trip.id,
+                      day: newDay,
+                    );
+                  },
                   icon: const Icon(Icons.add_rounded),
                   label: Text(l10n.tripAddDay),
                 ),
@@ -619,9 +631,15 @@ class _DaySection extends ConsumerWidget {
                     ),
                   ),
                 ),
-                TextButton(
-                  onPressed: () => context.go(AppRoutes.explore),
-                  child: Text(l10n.tripExplore),
+                FilledButton.icon(
+                  onPressed: () =>
+                      showTripPlacePicker(context, tripId: trip.id, day: day),
+                  style: FilledButton.styleFrom(
+                    backgroundColor: AppColors.maroon,
+                    foregroundColor: AppColors.warmWhite,
+                  ),
+                  icon: const Icon(Icons.add_location_alt_outlined, size: 18),
+                  label: Text(l10n.tripAddPlaces),
                 ),
               ],
             ),
@@ -652,6 +670,16 @@ class _DaySection extends ConsumerWidget {
                 day: day,
                 index: i,
               ),
+            ),
+          ),
+        if (stops.isNotEmpty)
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: TextButton.icon(
+              onPressed: () =>
+                  showTripPlacePicker(context, tripId: trip.id, day: day),
+              icon: const Icon(Icons.add_location_alt_outlined, size: 20),
+              label: Text(l10n.tripAddPlacesTo(day + 1)),
             ),
           ),
       ],
