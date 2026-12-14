@@ -20,9 +20,9 @@ class _Fake implements CategoryRepository {
 
   @override
   Future<PagedResult<FeaturedItem>> load(
-      CultureCategory category, {
-        Object? after,
-      }) async {
+    CultureCategory category, {
+    Object? after,
+  }) async {
     calls++;
     final int i = after is int ? after + 1 : 0;
     return PagedResult<FeaturedItem>(
@@ -35,7 +35,10 @@ class _Fake implements CategoryRepository {
 
 List<FeaturedItem> _items(int from, int count) => <FeaturedItem>[
   for (int i = from; i < from + count; i++)
-    FeaturedItem(id: 'i$i', title: LocalizedText(gu: 'TEST $i')),
+    FeaturedItem(
+      id: 'i$i',
+      title: LocalizedText(gu: 'TEST $i'),
+    ),
 ];
 
 Future<void> _pump(WidgetTester tester, _Fake? fake) async {
@@ -57,15 +60,16 @@ Future<void> _pump(WidgetTester tester, _Fake? fake) async {
 }
 
 void main() {
-  testWidgets('a single page lists its items and loads no more',
-          (tester) async {
-        final _Fake fake = _Fake(<List<FeaturedItem>>[_items(0, 3)]);
-        await _pump(tester, fake);
+  testWidgets('a single page lists its items and loads no more', (
+    tester,
+  ) async {
+    final _Fake fake = _Fake(<List<FeaturedItem>>[_items(0, 3)]);
+    await _pump(tester, fake);
 
-        expect(find.text('TEST 0'), findsOneWidget);
-        expect(find.text('TEST 2'), findsOneWidget);
-        expect(fake.calls, 1);
-      });
+    expect(find.text('TEST 0'), findsOneWidget);
+    expect(find.text('TEST 2'), findsOneWidget);
+    expect(fake.calls, 1);
+  });
 
   testWidgets('scrolling to the end loads the next page', (tester) async {
     final _Fake fake = _Fake(<List<FeaturedItem>>[

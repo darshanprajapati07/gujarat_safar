@@ -18,7 +18,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 class _FakeDownloader implements PackDownloader {
   Completer<void> release = Completer<void>();
   bool fail = false;
-  List<String> images = <String>['https://example.org/a.jpg', 'https://example.org/b.jpg'];
+  List<String> images = <String>[
+    'https://example.org/a.jpg',
+    'https://example.org/b.jpg',
+  ];
   final List<String> removed = <String>[];
 
   @override
@@ -40,21 +43,26 @@ class _FakeDownloader implements PackDownloader {
   }
 
   @override
-  Future<void> removePhotos(Iterable<String> urls) async => removed.addAll(urls);
+  Future<void> removePhotos(Iterable<String> urls) async =>
+      removed.addAll(urls);
 
   @override
   dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
 }
 
-Future<ProviderContainer> _container(_FakeDownloader d,
-    [Map<String, Object> prefs = const <String, Object>{}]) async {
+Future<ProviderContainer> _container(
+  _FakeDownloader d, [
+  Map<String, Object> prefs = const <String, Object>{},
+]) async {
   SharedPreferences.setMockInitialValues(prefs);
   final SharedPreferences p = await SharedPreferences.getInstance();
-  return ProviderContainer(overrides: [
-    sharedPreferencesProvider.overrideWithValue(p),
-    packDownloaderProvider.overrideWithValue(d),
-    offlineProvider.overrideWith((ref) => Stream<bool>.value(false)),
-  ]);
+  return ProviderContainer(
+    overrides: [
+      sharedPreferencesProvider.overrideWithValue(p),
+      packDownloaderProvider.overrideWithValue(d),
+      offlineProvider.overrideWith((ref) => Stream<bool>.value(false)),
+    ],
+  );
 }
 
 void main() {
@@ -74,8 +82,11 @@ void main() {
       'products': <Object?>['p1'],
       'tags': <Object?>['https://example.org/not-a-photo.jpg'],
     };
-    expect(linkedPaths(doc).toSet(),
-        <String>{'artisans/m1', 'artisans/m2', 'products/p1'});
+    expect(linkedPaths(doc).toSet(), <String>{
+      'artisans/m1',
+      'artisans/m2',
+      'products/p1',
+    });
     expect(imageLinks(doc).toSet(), <String>{
       'https://example.org/main.jpg',
       'https://example.org/p1.jpg',
@@ -102,32 +113,46 @@ void main() {
     expect(formatBytes(30 * 1024 * 1024), '30 MB');
   });
 
-  test('download saves the pack; remove keeps photos another pack uses', () async {
-    final _FakeDownloader d = _FakeDownloader()..release.complete();
-    final ProviderContainer c = await _container(d);
-    addTearDown(c.dispose);
-    final OfflinePacksController packs = c.read(offlinePacksProvider.notifier);
+  test(
+    'download saves the pack; remove keeps photos another pack uses',
+    () async {
+      final _FakeDownloader d = _FakeDownloader()..release.complete();
+      final ProviderContainer c = await _container(d);
+      addTearDown(c.dispose);
+      final OfflinePacksController packs = c.read(
+        offlinePacksProvider.notifier,
+      );
 
-    expect(await packs.download(Region.kutch), isTrue);
-    d.images = <String>['https://example.org/b.jpg', 'https://example.org/c.jpg'];
-    expect(await packs.download(Region.saurashtra), isTrue);
-    expect(c.read(offlinePacksProvider).keys,
-        containsAll(<Region>[Region.kutch, Region.saurashtra]));
-    expect(c.read(packDownloadsProvider), isEmpty);
+      expect(await packs.download(Region.kutch), isTrue);
+      d.images = <String>[
+        'https://example.org/b.jpg',
+        'https://example.org/c.jpg',
+      ];
+      expect(await packs.download(Region.saurashtra), isTrue);
+      expect(
+        c.read(offlinePacksProvider).keys,
+        containsAll(<Region>[Region.kutch, Region.saurashtra]),
+      );
+      expect(c.read(packDownloadsProvider), isEmpty);
 
-    // Saved on the phone: a fresh start reads it back.
-    final String saved = c
-        .read(sharedPreferencesProvider)
-        .getString(OfflinePacksController.storageKey)!;
-    final ProviderContainer again = await _container(
-        d, <String, Object>{OfflinePacksController.storageKey: saved});
-    addTearDown(again.dispose);
-    expect(again.read(offlinePacksProvider)[Region.kutch]!.bytes, 3 * 1024 * 1024);
+      // Saved on the phone: a fresh start reads it back.
+      final String saved = c
+          .read(sharedPreferencesProvider)
+          .getString(OfflinePacksController.storageKey)!;
+      final ProviderContainer again = await _container(d, <String, Object>{
+        OfflinePacksController.storageKey: saved,
+      });
+      addTearDown(again.dispose);
+      expect(
+        again.read(offlinePacksProvider)[Region.kutch]!.bytes,
+        3 * 1024 * 1024,
+      );
 
-    await packs.remove(Region.kutch);
-    expect(c.read(offlinePacksProvider).containsKey(Region.kutch), isFalse);
-    expect(d.removed, <String>['https://example.org/a.jpg']); // b is shared
-  });
+      await packs.remove(Region.kutch);
+      expect(c.read(offlinePacksProvider).containsKey(Region.kutch), isFalse);
+      expect(d.removed, <String>['https://example.org/a.jpg']); // b is shared
+    },
+  );
 
   test('a failed download is reported and saves nothing', () async {
     final _FakeDownloader d = _FakeDownloader()
@@ -135,41 +160,53 @@ void main() {
       ..release.complete();
     final ProviderContainer c = await _container(d);
     addTearDown(c.dispose);
-    expect(await c.read(offlinePacksProvider.notifier).download(Region.kutch),
-        isFalse);
+    expect(
+      await c.read(offlinePacksProvider.notifier).download(Region.kutch),
+      isFalse,
+    );
     expect(c.read(offlinePacksProvider), isEmpty);
     expect(c.read(packErrorsProvider), contains(Region.kutch));
   });
 
-  Future<_FakeDownloader> pump(WidgetTester tester, Widget home,
-      {bool offline = false}) async {
+  Future<_FakeDownloader> pump(
+    WidgetTester tester,
+    Widget home, {
+    bool offline = false,
+  }) async {
     tester.view.physicalSize = const Size(800, 1800);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     SharedPreferences.setMockInitialValues(<String, Object>{});
     final SharedPreferences p = await SharedPreferences.getInstance();
     final _FakeDownloader d = _FakeDownloader();
-    await tester.pumpWidget(ProviderScope(
-      overrides: [
-        sharedPreferencesProvider.overrideWithValue(p),
-        packDownloaderProvider.overrideWithValue(d),
-        offlineProvider.overrideWith((ref) => Stream<bool>.value(offline)),
-      ],
-      child: MaterialApp(
-        theme: AppTheme.light,
-        locale: const Locale('gu'),
-        supportedLocales: AppLocalizations.supportedLocales,
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
-        home: Scaffold(body: home, bottomNavigationBar: const OfflineBanner()),
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          sharedPreferencesProvider.overrideWithValue(p),
+          packDownloaderProvider.overrideWithValue(d),
+          offlineProvider.overrideWith((ref) => Stream<bool>.value(offline)),
+        ],
+        child: MaterialApp(
+          theme: AppTheme.light,
+          locale: const Locale('gu'),
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          home: Scaffold(
+            body: home,
+            bottomNavigationBar: const OfflineBanner(),
+          ),
+        ),
       ),
-    ));
+    );
     await tester.pumpAndSettle();
     return d;
   }
 
   testWidgets('region card: download, progress, saved, remove', (tester) async {
-    final _FakeDownloader d =
-        await pump(tester, const OfflinePackCard(region: Region.kutch));
+    final _FakeDownloader d = await pump(
+      tester,
+      const OfflinePackCard(region: Region.kutch),
+    );
     expect(find.text('ઑફલાઇન માટે સાચવો'), findsOneWidget);
     expect(find.textContaining('કચ્છ'), findsOneWidget);
 
@@ -191,9 +228,14 @@ void main() {
 
   testWidgets('offline: banner shows, download is disabled', (tester) async {
     await pump(tester, const OfflinePacksScreen(), offline: true);
-    expect(find.text('તમે ઑફલાઇન છો. સાચવેલા પ્રદેશો હજી ખૂલશે.'), findsOneWidget);
+    expect(
+      find.text('તમે ઑફલાઇન છો. સાચવેલા પ્રદેશો હજી ખૂલશે.'),
+      findsOneWidget,
+    );
     expect(find.text('ડાઉનલોડ કરવા ઇન્ટરનેટ ચાલુ કરો.'), findsWidgets);
-    final FilledButton b = tester.widget<FilledButton>(find.byType(FilledButton).first);
+    final FilledButton b = tester.widget<FilledButton>(
+      find.byType(FilledButton).first,
+    );
     expect(b.onPressed, isNull);
     // Every region is listed.
     expect(find.byType(OfflinePackCard), findsNWidgets(Region.values.length));

@@ -32,9 +32,9 @@ String _stored(List<JourneyEntry> entries) =>
     jsonEncode(<Object?>[for (final JourneyEntry e in entries) e.toJson()]);
 
 Future<void> _pumpScreen(
-    WidgetTester tester,
-    Map<String, Object> initial,
-    ) async {
+  WidgetTester tester,
+  Map<String, Object> initial,
+) async {
   SharedPreferences.setMockInitialValues(initial);
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -70,11 +70,16 @@ void main() {
 
     test('malformed data becomes null', () {
       expect(JourneyEntry.tryFromJson('x'), isNull);
-      expect(JourneyEntry.tryFromJson(<String, Object>{'kind': 'nope'}), isNull);
       expect(
-        JourneyEntry.tryFromJson(
-          <String, Object>{'kind': 'culture', 'id': '', 'at': 1},
-        ),
+        JourneyEntry.tryFromJson(<String, Object>{'kind': 'nope'}),
+        isNull,
+      );
+      expect(
+        JourneyEntry.tryFromJson(<String, Object>{
+          'kind': 'culture',
+          'id': '',
+          'at': 1,
+        }),
         isNull,
       );
     });
@@ -87,7 +92,10 @@ void main() {
     expect(journeyRoute(e(JourneyKind.artisan, 'x')), '/artisan/x');
     expect(journeyRoute(e(JourneyKind.story, 'x')), '/story/x');
     expect(journeyRoute(e(JourneyKind.video, 'x')), '/video/x');
-    expect(journeyRoute(e(JourneyKind.region, 'kutch')), '/explore/region/kutch');
+    expect(
+      journeyRoute(e(JourneyKind.region, 'kutch')),
+      '/explore/region/kutch',
+    );
     expect(journeyRoute(e(JourneyKind.region, 'nowhere')), isNull);
   });
 
@@ -100,7 +108,10 @@ void main() {
       await n.record(JourneyKind.artisan, 'b');
       await n.record(JourneyKind.culture, 'a');
 
-      expect(c.read(journeyProvider).map((JourneyEntry e) => e.id), <String>['a', 'b']);
+      expect(c.read(journeyProvider).map((JourneyEntry e) => e.id), <String>[
+        'a',
+        'b',
+      ]);
       expect(prefs.getString(JourneyController.storageKey), isNotNull);
 
       final ProviderContainer again = ProviderContainer(
@@ -120,9 +131,9 @@ void main() {
     });
 
     test('corrupt stored data starts a fresh log', () async {
-      final (ProviderContainer c, _) = await _container(
-        <String, Object>{JourneyController.storageKey: '{not json'},
-      );
+      final (ProviderContainer c, _) = await _container(<String, Object>{
+        JourneyController.storageKey: '{not json',
+      });
       expect(c.read(journeyProvider), isEmpty);
     });
 
@@ -157,62 +168,68 @@ void main() {
     );
     await tester.pump();
 
-    final ProviderContainer c =
-    ProviderScope.containerOf(tester.element(find.byType(JourneyRecorder)));
+    final ProviderContainer c = ProviderScope.containerOf(
+      tester.element(find.byType(JourneyRecorder)),
+    );
     expect(c.read(journeyProvider).single.id, 'x');
   });
 
-  testWidgets('empty journey: 0 of 6, honest empty lines, no clear button',
-          (tester) async {
-        await _pumpScreen(tester, <String, Object>{});
+  testWidgets('empty journey: 0 of 6, honest empty lines, no clear button', (
+    tester,
+  ) async {
+    await _pumpScreen(tester, <String, Object>{});
 
-        expect(find.text('0 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
-        await tester.scrollUntilVisible(find.text('શોધેલી સંસ્કૃતિ અને કારીગરો'), 200);
-        expect(find.text('હજી કંઈ નથી.'), findsWidgets);
-        expect(find.text('મારી સફર સાફ કરો'), findsNothing);
-      });
+    expect(find.text('0 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('શોધેલી સંસ્કૃતિ અને કારીગરો'),
+      200,
+    );
+    expect(find.text('હજી કંઈ નથી.'), findsWidgets);
+    expect(find.text('મારી સફર સાફ કરો'), findsNothing);
+  });
 
-  testWidgets('with entries: progress, continue card, clear flow',
-          (tester) async {
-        final DateTime now = DateTime.now();
-        await _pumpScreen(tester, <String, Object>{
-          JourneyController.storageKey: _stored(<JourneyEntry>[
-            JourneyEntry(
-              kind: JourneyKind.culture,
-              id: 'c',
-              title: const LocalizedText(gu: 'TEST ITEM'),
-              visitedAt: now,
-            ),
-            JourneyEntry(kind: JourneyKind.region, id: 'kutch', visitedAt: now),
-          ]),
-        });
+  testWidgets('with entries: progress, continue card, clear flow', (
+    tester,
+  ) async {
+    final DateTime now = DateTime.now();
+    await _pumpScreen(tester, <String, Object>{
+      JourneyController.storageKey: _stored(<JourneyEntry>[
+        JourneyEntry(
+          kind: JourneyKind.culture,
+          id: 'c',
+          title: const LocalizedText(gu: 'TEST ITEM'),
+          visitedAt: now,
+        ),
+        JourneyEntry(kind: JourneyKind.region, id: 'kutch', visitedAt: now),
+      ]),
+    });
 
-        expect(find.text('1 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
-        expect(find.text('TEST ITEM'), findsWidgets);
+    expect(find.text('1 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
+    expect(find.text('TEST ITEM'), findsWidgets);
 
-        final Finder kutch = find.bySemanticsLabel(RegExp('^કચ્છ, શોધ્યું'));
-        await tester.scrollUntilVisible(kutch, 200);
-        expect(kutch, findsOneWidget);
-        expect(
-          find.bySemanticsLabel(RegExp('^સૌરાષ્ટ્ર, હજી શોધવાનું બાકી')),
-          findsOneWidget,
-        );
+    final Finder kutch = find.bySemanticsLabel(RegExp('^કચ્છ, શોધ્યું'));
+    await tester.scrollUntilVisible(kutch, 200);
+    expect(kutch, findsOneWidget);
+    expect(
+      find.bySemanticsLabel(RegExp('^સૌરાષ્ટ્ર, હજી શોધવાનું બાકી')),
+      findsOneWidget,
+    );
 
-        await tester.scrollUntilVisible(find.text('મારી સફર સાફ કરો'), 300);
-        await tester.tap(find.text('મારી સફર સાફ કરો'));
-        await tester.pumpAndSettle();
-        await tester.tap(find.text('સાફ કરો'));
-        await tester.pump();
-        await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(find.text('મારી સફર સાફ કરો'), 300);
+    await tester.tap(find.text('મારી સફર સાફ કરો'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('સાફ કરો'));
+    await tester.pump();
+    await tester.pumpAndSettle();
 
-        expect(find.text('મારી સફર સાફ કરો'), findsNothing);
+    expect(find.text('મારી સફર સાફ કરો'), findsNothing);
 
-        await tester.scrollUntilVisible(
-          find.text('0 / 6 પ્રદેશ શોધ્યા'),
-          -300,
-          scrollable: find.byType(Scrollable).first,
-        );
+    await tester.scrollUntilVisible(
+      find.text('0 / 6 પ્રદેશ શોધ્યા'),
+      -300,
+      scrollable: find.byType(Scrollable).first,
+    );
 
-        expect(find.text('0 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
+    expect(find.text('0 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
   });
 }

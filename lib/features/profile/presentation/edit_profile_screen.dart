@@ -214,16 +214,17 @@ class _EditFormState extends ConsumerState<_EditForm> {
                 ),
                 if (_creating) ...<Widget>[
                   const SizedBox(height: AppSpacing.md),
-                  Container(
-                    decoration: BoxDecoration(
-                      color: AppColors.lightGold.withValues(alpha: 0.6),
+                  Material(
+                    color: AppColors.lightGold.withValues(alpha: 0.6),
+                    shape: RoundedRectangleBorder(
                       borderRadius: AppRadius.cardBorder,
-                      border: Border.all(
+                      side: BorderSide(
                         color: _consentError
                             ? AppColors.error
                             : AppColors.border,
                       ),
                     ),
+                    clipBehavior: Clip.antiAlias,
                     child: CheckboxListTile(
                       value: _consent,
                       onChanged: _saving

@@ -34,21 +34,20 @@ ArtisanItem _a(
   bool orders = false,
   VerificationStatus status = VerificationStatus.verified,
   ArtisanContact? contact,
-}) =>
-    ArtisanItem(
-      id: id,
-      name: LocalizedText(gu: 'કારીગર $id'),
-      status: status,
-      craft: const LocalizedText(gu: 'ટેસ્ટ કળા'),
-      region: region,
-      offersVisits: visits,
-      takesOrders: orders,
-      shipsIndia: visits,
-      languages: visits ? const LocalizedText(gu: 'ગુજરાતી') : null,
-      visitNote: visits ? const LocalizedText(gu: 'એક દિવસ પહેલાં ફોન કરો') : null,
-      contact: contact,
-      contactConsent: contact != null,
-    );
+}) => ArtisanItem(
+  id: id,
+  name: LocalizedText(gu: 'કારીગર $id'),
+  status: status,
+  craft: const LocalizedText(gu: 'ટેસ્ટ કળા'),
+  region: region,
+  offersVisits: visits,
+  takesOrders: orders,
+  shipsIndia: visits,
+  languages: visits ? const LocalizedText(gu: 'ગુજરાતી') : null,
+  visitNote: visits ? const LocalizedText(gu: 'એક દિવસ પહેલાં ફોન કરો') : null,
+  contact: contact,
+  contactConsent: contact != null,
+);
 
 Future<void> _pump(
   WidgetTester tester,
@@ -80,12 +79,16 @@ Future<void> _pump(
 
 void main() {
   test('pre-filled WhatsApp and email messages', () {
-    final Uri wa =
-        ContactLinks.whatsApp('+00 00000 00000', message: 'નમસ્તે, a & b')!;
+    final Uri wa = ContactLinks.whatsApp(
+      '+00 00000 00000',
+      message: 'નમસ્તે, a & b',
+    )!;
     expect(wa.host, 'wa.me');
     expect(wa.queryParameters['text'], 'નમસ્તે, a & b');
-    expect(ContactLinks.whatsApp('+00 00000 00000').toString(),
-        'https://wa.me/000000000000');
+    expect(
+      ContactLinks.whatsApp('+00 00000 00000').toString(),
+      'https://wa.me/000000000000',
+    );
 
     final Uri mail = ContactLinks.email(
       'services@example.invalid',
@@ -119,8 +122,9 @@ void main() {
     );
   });
 
-  testWidgets('support card: on verified profiles, with a visit button',
-      (tester) async {
+  testWidgets('support card: on verified profiles, with a visit button', (
+    tester,
+  ) async {
     await _pump(
       tester,
       ArtisanDetailView(
@@ -138,14 +142,16 @@ void main() {
     expect(find.text('બોલે છે: ગુજરાતી'), findsOneWidget);
     expect(find.text('એક દિવસ પહેલાં ફોન કરો'), findsOneWidget);
     expect(find.text('મુલાકાતનું આયોજન'), findsOneWidget);
-    await tester.scrollUntilVisible(find.textContaining('કમિશન લેતું નથી'), 300);
+    await tester.scrollUntilVisible(
+      find.textContaining('કમિશન લેતું નથી'),
+      300,
+    );
     expect(find.text('ઓર્ડર પર બનાવી આપે છે'), findsNothing);
     // The app says it sells nothing, next to the contact buttons.
     expect(find.textContaining('કમિશન લેતું નથી'), findsOneWidget);
   });
 
-  testWidgets('support card: hidden on an unverified profile',
-      (tester) async {
+  testWidgets('support card: hidden on an unverified profile', (tester) async {
     await _pump(
       tester,
       ArtisanDetailView(
@@ -160,8 +166,9 @@ void main() {
     expect(find.text('કારીગરોની માહિતી ઉમેરાઈ રહી છે'), findsOneWidget);
   });
 
-  testWidgets('directory: region and visit filters narrow the list',
-      (tester) async {
+  testWidgets('directory: region and visit filters narrow the list', (
+    tester,
+  ) async {
     await _pump(
       tester,
       const ArtisansScreen(),

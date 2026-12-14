@@ -41,10 +41,10 @@ class _TestApp extends ConsumerWidget {
 }
 
 Future<void> _pump(
-    WidgetTester tester,
-    Widget home, [
-      Map<String, Object> initial = const <String, Object>{},
-    ]) async {
+  WidgetTester tester,
+  Widget home, [
+  Map<String, Object> initial = const <String, Object>{},
+]) async {
   SharedPreferences.setMockInitialValues(initial);
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -72,9 +72,9 @@ void main() {
     });
 
     test('a blank stored value reads as no name', () async {
-      final (ProviderContainer c, _) = await _container(
-        <String, Object>{ProfileNameController.storageKey: '   '},
-      );
+      final (ProviderContainer c, _) = await _container(<String, Object>{
+        ProfileNameController.storageKey: '   ',
+      });
       expect(c.read(profileNameProvider), isNull);
     });
   });
@@ -88,24 +88,39 @@ void main() {
       expect(c.read(localeProvider), const Locale('en'));
       expect(prefs.getString(LocaleController.storageKey), 'en');
 
-      final (ProviderContainer junk, _) = await _container(
-        <String, Object>{LocaleController.storageKey: 'fr'},
-      );
+      final (ProviderContainer junk, _) = await _container(<String, Object>{
+        LocaleController.storageKey: 'fr',
+      });
       expect(junk.read(localeProvider), const Locale('gu'));
     });
   });
 
-  testWidgets('profile: prompt, counts and disabled rows', (tester) async {
+  testWidgets('profile: join card, counts and disabled rows', (tester) async {
     await _pump(tester, const ProfileScreen(), <String, Object>{
       'saved_culture_ids': <String>['a'],
     });
 
+    // Signed out: what an account gives, with sign-up and log-in.
     expect(find.text('ગુજરાત સફરમાં જોડાઓ'), findsOneWidget);
-    expect(find.text('0 / 6 પ્રદેશ શોધ્યા'), findsOneWidget);
-    expect(find.text('1 વસ્તુ સાચવી'), findsOneWidget);
-    // Notifications and Contact are disabled and say so.
-    expect(find.text('ટૂંક સમયમાં'), findsNWidgets(2));
-    expect(find.text('સંપર્ક માહિતી ટૂંક સમયમાં ઉમેરાશે'), findsOneWidget);
+    expect(find.text('ખાતું બનાવો'), findsOneWidget);
+    expect(find.text('સાઇન ઇન કરો'), findsOneWidget);
+    // Account-only rows are hidden.
+    expect(find.text('સાઇન આઉટ'), findsNothing);
+
+    final Finder list = find
+        .descendant(
+          of: find.byKey(ProfileScreen.listKey),
+          matching: find.byType(Scrollable),
+        )
+        .first;
+    Future<void> see(String text) =>
+        tester.scrollUntilVisible(find.text(text), 200, scrollable: list);
+
+    await see('0 / 6 પ્રદેશ શોધ્યા');
+    await see('1 વસ્તુ સાચવી');
+    // Contact is disabled and says so.
+    await see('સંપર્ક માહિતી ટૂંક સમયમાં ઉમેરાશે');
+    expect(find.text('સાઇન આઉટ'), findsNothing);
   });
 
   testWidgets('profile: editing the name shows and stores it', (tester) async {
@@ -130,26 +145,29 @@ void main() {
     await tester.tap(find.byTooltip('નામ બદલો'));
     await tester.pumpAndSettle();
     await tester.enterText(find.byType(TextField), 'OTHER');
-    await tester.tap(find.text(
-      MaterialLocalizations.of(tester.element(find.byType(TextField)))
-          .cancelButtonLabel,
-    ));
+    await tester.tap(
+      find.text(
+        MaterialLocalizations.of(tester.element(find.byType(TextField)))
+            .cancelButtonLabel,
+      ),
+    );
     await tester.pumpAndSettle();
 
     expect(find.text('TEST NAME'), findsOneWidget);
     expect(find.text('OTHER'), findsNothing);
   });
 
-  testWidgets('settings: switching language applies immediately',
-          (tester) async {
-        await _pump(tester, const SettingsScreen());
-        expect(find.text('ભાષા'), findsOneWidget);
+  testWidgets('settings: switching language applies immediately', (
+    tester,
+  ) async {
+    await _pump(tester, const SettingsScreen());
+    expect(find.text('ભાષા'), findsOneWidget);
 
-        await tester.tap(find.text('English'));
-        await tester.pumpAndSettle();
+    await tester.tap(find.text('English'));
+    await tester.pumpAndSettle();
 
-        expect(find.text('Language'), findsOneWidget);
-        final SharedPreferences prefs = await SharedPreferences.getInstance();
-        expect(prefs.getString(LocaleController.storageKey), 'en');
-      });
+    expect(find.text('Language'), findsOneWidget);
+    final SharedPreferences prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString(LocaleController.storageKey), 'en');
+  });
 }

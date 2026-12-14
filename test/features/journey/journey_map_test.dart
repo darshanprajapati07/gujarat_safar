@@ -26,22 +26,22 @@ class _Regions implements RegionRepository {
   const _Regions();
   @override
   Future<RegionInfo> load(Region region) async => RegionInfo(
-        region: region,
-        places: region == Region.kutch
-            ? const <FeaturedItem>[
-                FeaturedItem(
-                  id: 'p1',
-                  kind: FeaturedKind.place,
-                  title: LocalizedText(gu: 'ટ'),
-                ),
-                FeaturedItem(
-                  id: 'p2',
-                  kind: FeaturedKind.place,
-                  title: LocalizedText(gu: 'ટ'),
-                ),
-              ]
-            : const <FeaturedItem>[],
-      );
+    region: region,
+    places: region == Region.kutch
+        ? const <FeaturedItem>[
+            FeaturedItem(
+              id: 'p1',
+              kind: FeaturedKind.place,
+              title: LocalizedText(gu: 'ટ'),
+            ),
+            FeaturedItem(
+              id: 'p2',
+              kind: FeaturedKind.place,
+              title: LocalizedText(gu: 'ટ'),
+            ),
+          ]
+        : const <FeaturedItem>[],
+  );
 }
 
 void main() {
@@ -63,8 +63,9 @@ void main() {
     }
   });
 
-  testWidgets('map: explored state, tap opens the region, thread finishes',
-      (tester) async {
+  testWidgets('map: explored state, tap opens the region, thread finishes', (
+    tester,
+  ) async {
     Region? opened;
     await tester.pumpWidget(
       MaterialApp(
@@ -100,13 +101,33 @@ void main() {
   test('order: first explored first; visited counted per region', () async {
     SharedPreferences.setMockInitialValues(<String, Object>{
       JourneyController.storageKey: jsonEncode(<Object?>[
-        JourneyEntry(kind: JourneyKind.region, id: 'saurashtra', visitedAt: DateTime(2026, 3)).toJson(),
-        JourneyEntry(kind: JourneyKind.culture, id: 'x', visitedAt: DateTime(2026, 2)).toJson(),
-        JourneyEntry(kind: JourneyKind.region, id: 'kutch', visitedAt: DateTime(2026)).toJson(),
+        JourneyEntry(
+          kind: JourneyKind.region,
+          id: 'saurashtra',
+          visitedAt: DateTime(2026, 3),
+        ).toJson(),
+        JourneyEntry(
+          kind: JourneyKind.culture,
+          id: 'x',
+          visitedAt: DateTime(2026, 2),
+        ).toJson(),
+        JourneyEntry(
+          kind: JourneyKind.region,
+          id: 'kutch',
+          visitedAt: DateTime(2026),
+        ).toJson(),
       ]),
       VisitedPlacesController.storageKey: jsonEncode(<Object?>[
-        VisitedPlace(id: 'p1', title: const LocalizedText(gu: 'ટ'), visitedOn: DateTime(2026)).toJson(),
-        VisitedPlace(id: 'elsewhere', title: const LocalizedText(gu: 'ટ'), visitedOn: DateTime(2026)).toJson(),
+        VisitedPlace(
+          id: 'p1',
+          title: const LocalizedText(gu: 'ટ'),
+          visitedOn: DateTime(2026),
+        ).toJson(),
+        VisitedPlace(
+          id: 'elsewhere',
+          title: const LocalizedText(gu: 'ટ'),
+          visitedOn: DateTime(2026),
+        ).toJson(),
       ]),
     });
     final SharedPreferences prefs = await SharedPreferences.getInstance();
@@ -117,10 +138,15 @@ void main() {
       ],
     );
     addTearDown(c.dispose);
-    expect(c.read(exploredRegionOrderProvider), <Region>[Region.kutch, Region.saurashtra]);
+    expect(c.read(exploredRegionOrderProvider), <Region>[
+      Region.kutch,
+      Region.saurashtra,
+    ]);
 
-    final ProviderSubscription<Map<Region, int>> sub =
-        c.listen(visitedByRegionProvider, (_, _) {});
+    final ProviderSubscription<Map<Region, int>> sub = c.listen(
+      visitedByRegionProvider,
+      (_, _) {},
+    );
     for (final Region r in Region.values) {
       await c.read(regionInfoProvider(r).future);
     }

@@ -13,6 +13,7 @@ import 'package:gujarat_safar/models/region_info.dart';
 import 'package:gujarat_safar/models/verification_status.dart';
 import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
 /// Test data only; not real cultural content.
 class _FakeRepository implements RegionRepository {
   const _FakeRepository(this.status);
@@ -28,10 +29,10 @@ class _FakeRepository implements RegionRepository {
 }
 
 Future<void> _pump(
-    WidgetTester tester, {
-      VerificationStatus? status,
-      bool showDrafts = false,
-    }) async {
+  WidgetTester tester, {
+  VerificationStatus? status,
+  bool showDrafts = false,
+}) async {
   SharedPreferences.setMockInitialValues(<String, Object>{});
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -69,41 +70,41 @@ void main() {
     );
   });
 
-  testWidgets('with no content: name, pending state, other regions',
-          (tester) async {
-        await _pump(tester);
+  testWidgets('with no content: name, pending state, other regions', (
+    tester,
+  ) async {
+    await _pump(tester);
 
-        expect(find.text('કચ્છ'), findsOneWidget);
-        expect(find.text('સામગ્રી ભેગી થઈ રહી છે'), findsOneWidget);
-        await tester.scrollUntilVisible(find.text('સૌરાષ્ટ્ર'), 200);
-        expect(find.text('સૌરાષ્ટ્ર'), findsOneWidget);
-      });
+    expect(find.text('કચ્છ'), findsOneWidget);
+    expect(find.text('સામગ્રી ભેગી થઈ રહી છે'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('સૌરાષ્ટ્ર'), 200);
+    expect(find.text('સૌરાષ્ટ્ર'), findsOneWidget);
+  });
 
-  testWidgets('verified intro is shown, without a draft badge',
-          (tester) async {
-        await _pump(tester, status: VerificationStatus.verified);
+  testWidgets('verified intro is shown, without a draft badge', (tester) async {
+    await _pump(tester, status: VerificationStatus.verified);
 
-        expect(find.text('પરીક્ષણ પરિચય'), findsOneWidget);
-        expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsNothing);
-      });
+    expect(find.text('પરીક્ષણ પરિચય'), findsOneWidget);
+    expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsNothing);
+  });
 
-  testWidgets('unverified intro is hidden when drafts are off',
-          (tester) async {
-        await _pump(tester, status: VerificationStatus.unverified);
+  testWidgets('unverified intro is hidden when drafts are off', (tester) async {
+    await _pump(tester, status: VerificationStatus.unverified);
 
-        expect(find.text('પરીક્ષણ પરિચય'), findsNothing);
-        expect(find.text('સામગ્રી ભેગી થઈ રહી છે'), findsOneWidget);
-      });
+    expect(find.text('પરીક્ષણ પરિચય'), findsNothing);
+    expect(find.text('સામગ્રી ભેગી થઈ રહી છે'), findsOneWidget);
+  });
 
-  testWidgets('unverified intro is previewed with a badge when drafts are on',
-          (tester) async {
-        await _pump(
-          tester,
-          status: VerificationStatus.unverified,
-          showDrafts: true,
-        );
+  testWidgets('unverified intro is previewed with a badge when drafts are on', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      status: VerificationStatus.unverified,
+      showDrafts: true,
+    );
 
-        expect(find.text('પરીક્ષણ પરિચય'), findsOneWidget);
-        expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
-      });
+    expect(find.text('પરીક્ષણ પરિચય'), findsOneWidget);
+    expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
+  });
 }

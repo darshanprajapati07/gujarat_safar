@@ -55,7 +55,10 @@ const AudioTrack _read = AudioTrack.readAloud(
 
 void main() {
   test('speech is split at sentence ends, nothing lost', () {
-    final String text = List<String>.generate(40, (int i) => 'વાક્ય $i છે.').join(' ');
+    final String text = List<String>.generate(
+      40,
+      (int i) => 'વાક્ય $i છે.',
+    ).join(' ');
     final List<String> parts = speechChunks(text, max: 100);
     expect(parts.length, greaterThan(1));
     for (final String p in parts) {
@@ -69,7 +72,9 @@ void main() {
     expect(MediaUrl.audio('https://example.org/a.mp3'), isNotNull);
     expect(MediaUrl.audio('https://example.org/a.M4A'), isNotNull);
     expect(
-      MediaUrl.audio('https://firebasestorage.googleapis.com/v0/b/x/o/a?alt=media'),
+      MediaUrl.audio(
+        'https://firebasestorage.googleapis.com/v0/b/x/o/a?alt=media',
+      ),
       isNotNull,
     );
     expect(MediaUrl.audio('https://example.org/podcast/episode/'), isNull);
@@ -79,10 +84,10 @@ void main() {
 
   test('mapper keeps a real audio file and drops a web page', () {
     CultureItem? c(String url) => ContentMappers.culture('a', <String, Object?>{
-          'title': <String, Object?>{'gu': 'ટ'},
-          'audioUrl': url,
-          'narrator': <String, Object?>{'gu': 'વાચક'},
-        });
+      'title': <String, Object?>{'gu': 'ટ'},
+      'audioUrl': url,
+      'narrator': <String, Object?>{'gu': 'વાચક'},
+    });
     expect(c('https://example.org/a.mp3')!.audioUrl, isNotNull);
     expect(c('https://example.org/a.mp3')!.narrator!.gu, 'વાચક');
     expect(c('https://example.org/page.html')!.audioUrl, isNull);
@@ -110,8 +115,10 @@ void main() {
       await p.toggle(_read);
       expect(c.read(audioProvider).phase, AudioPhase.paused);
       await p.toggle(_read);
-      expect(engine.calls.sublist(engine.calls.length - 2),
-          <String>['pause', 'resume']);
+      expect(engine.calls.sublist(engine.calls.length - 2), <String>[
+        'pause',
+        'resume',
+      ]);
 
       await p.nextSpeed();
       expect(c.read(audioProvider).speed, 1.25);
@@ -134,32 +141,39 @@ void main() {
       final AudioController p = c.read(audioProvider.notifier);
       await p.play(_read);
       final void Function(AudioEngineEvent) old = engine.emit!;
-      await p.play(const AudioTrack.narration(
-        key: 'story:b',
-        title: 'બી',
-        route: '/story/b',
-        url: 'https://example.org/b.mp3',
-      ));
+      await p.play(
+        const AudioTrack.narration(
+          key: 'story:b',
+          title: 'બી',
+          route: '/story/b',
+          url: 'https://example.org/b.mp3',
+        ),
+      );
       old(const AudioEngineEvent(ended: true));
       expect(c.read(audioProvider).phase, AudioPhase.loading);
       expect(c.read(audioProvider).track!.key, 'story:b');
     });
   });
 
-  testWidgets('tracks: narration first, else page text in one language',
-      (tester) async {
+  testWidgets('tracks: narration first, else page text in one language', (
+    tester,
+  ) async {
     late BuildContext gu;
     late BuildContext en;
     Widget app(Locale l, void Function(BuildContext) grab) => MaterialApp(
-          locale: l,
-          supportedLocales: AppLocalizations.supportedLocales,
-          localizationsDelegates: AppLocalizations.localizationsDelegates,
-          home: Builder(builder: (BuildContext c) {
-            grab(c);
-            return const SizedBox();
-          }),
-        );
-    await tester.pumpWidget(app(const Locale('gu'), (BuildContext c) => gu = c));
+      locale: l,
+      supportedLocales: AppLocalizations.supportedLocales,
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      home: Builder(
+        builder: (BuildContext c) {
+          grab(c);
+          return const SizedBox();
+        },
+      ),
+    );
+    await tester.pumpWidget(
+      app(const Locale('gu'), (BuildContext c) => gu = c),
+    );
     const CultureItem item = CultureItem(
       id: 'a',
       title: LocalizedText(gu: 'શીર્ષક', en: 'Title'),
@@ -172,7 +186,9 @@ void main() {
     expect(t.text, contains('વિશે લખાણ'));
     expect(t.text, isNot(contains('About')));
 
-    await tester.pumpWidget(app(const Locale('en'), (BuildContext c) => en = c));
+    await tester.pumpWidget(
+      app(const Locale('en'), (BuildContext c) => en = c),
+    );
     final AudioTrack te = cultureTrack(en, item)!;
     expect(te.languageTag, 'en-IN');
     expect(te.text, contains('About text'));
@@ -184,13 +200,20 @@ void main() {
     );
     expect(cultureTrack(en, recorded)!.isReadAloud, isFalse);
     expect(
-      cultureTrack(en, const CultureItem(id: 'e', title: LocalizedText(gu: 'ખાલી'))),
+      cultureTrack(
+        en,
+        const CultureItem(
+          id: 'e',
+          title: LocalizedText(gu: 'ખાલી'),
+        ),
+      ),
       isNull,
     );
   });
 
-  testWidgets('listen card plays; mini player shows and stops it',
-      (tester) async {
+  testWidgets('listen card plays; mini player shows and stops it', (
+    tester,
+  ) async {
     final _FakeEngine engine = _FakeEngine();
     await tester.pumpWidget(
       ProviderScope(

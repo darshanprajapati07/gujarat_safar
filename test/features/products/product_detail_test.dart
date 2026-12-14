@@ -31,14 +31,13 @@ class _FakeRepository implements ProductRepository {
 ProductItem _product({
   VerificationStatus status = VerificationStatus.verified,
   ProductAvailability availability = ProductAvailability.available,
-}) =>
-    ProductItem(
-      id: 'p',
-      name: const LocalizedText(gu: 'TEST NAME'),
-      status: status,
-      price: const LocalizedText(gu: 'TEST PRICE 000'),
-      availability: availability,
-    );
+}) => ProductItem(
+  id: 'p',
+  name: const LocalizedText(gu: 'TEST NAME'),
+  status: status,
+  price: const LocalizedText(gu: 'TEST PRICE 000'),
+  availability: availability,
+);
 
 ArtisanItem _maker({bool consent = true}) => ArtisanItem(
   id: 'm',
@@ -49,11 +48,11 @@ ArtisanItem _maker({bool consent = true}) => ArtisanItem(
 );
 
 Future<SharedPreferences> _pump(
-    WidgetTester tester,
-    Widget home, {
-      ProductItem? repositoryItem,
-      bool showDrafts = false,
-    }) async {
+  WidgetTester tester,
+  Widget home, {
+  ProductItem? repositoryItem,
+  bool showDrafts = false,
+}) async {
   SharedPreferences.setMockInitialValues(<String, Object>{});
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -61,8 +60,9 @@ Future<SharedPreferences> _pump(
       overrides: [
         sharedPreferencesProvider.overrideWithValue(prefs),
         showDraftContentProvider.overrideWithValue(showDrafts),
-        productRepositoryProvider
-            .overrideWithValue(_FakeRepository(repositoryItem)),
+        productRepositoryProvider.overrideWithValue(
+          _FakeRepository(repositoryItem),
+        ),
       ],
       child: MaterialApp(
         theme: AppTheme.light,
@@ -114,22 +114,23 @@ void main() {
     expect(find.text('હાલ ઉપલબ્ધ નથી'), findsNothing);
   });
 
-  testWidgets('maker with consent: contact is shown and enabled',
-          (tester) async {
-        await _pump(
-          tester,
-          ProductDetailView(item: _product(), contactArtisan: _maker()),
-        );
+  testWidgets('maker with consent: contact is shown and enabled', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      ProductDetailView(item: _product(), contactArtisan: _maker()),
+    );
 
-        expect(find.text('સંપર્ક કરો'), findsOneWidget);
-        final ButtonStyleButton call = tester.widget<ButtonStyleButton>(
-          find.ancestor(
-            of: find.text('ફોન કરો'),
-            matching: find.bySubtype<ButtonStyleButton>(),
-          ),
-        );
-        expect(call.onPressed, isNotNull);
-      });
+    expect(find.text('સંપર્ક કરો'), findsOneWidget);
+    final ButtonStyleButton call = tester.widget<ButtonStyleButton>(
+      find.ancestor(
+        of: find.text('ફોન કરો'),
+        matching: find.bySubtype<ButtonStyleButton>(),
+      ),
+    );
+    expect(call.onPressed, isNotNull);
+  });
 
   testWidgets('maker without consent: no buy path at all', (tester) async {
     await _pump(
@@ -150,19 +151,22 @@ void main() {
     expect(find.text('સંપર્ક કરો'), findsNothing);
   });
 
-  testWidgets('the TEST PRODUCT is marked as a draft, with no commerce',
-          (tester) async {
-        await _pump(tester, const ProductDetailView(item: testProductItem));
+  testWidgets('the TEST PRODUCT is marked as a draft, with no commerce', (
+    tester,
+  ) async {
+    await _pump(tester, const ProductDetailView(item: testProductItem));
 
-        expect(find.textContaining('TEST PRODUCT'), findsWidgets);
-        expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
-        expect(testProductItem.status, VerificationStatus.unverified);
-        expect(find.text('TEST PRICE 000'), findsNothing);
-      });
+    expect(find.textContaining('TEST PRODUCT'), findsWidgets);
+    expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
+    expect(testProductItem.status, VerificationStatus.unverified);
+    expect(find.text('TEST PRICE 000'), findsNothing);
+  });
 
   testWidgets('save toggles and is remembered on the device', (tester) async {
-    final SharedPreferences prefs =
-    await _pump(tester, const ProductDetailView(item: testProductItem));
+    final SharedPreferences prefs = await _pump(
+      tester,
+      const ProductDetailView(item: testProductItem),
+    );
 
     await tester.tap(find.byTooltip('સાચવો'));
     await tester.pumpAndSettle();
@@ -177,15 +181,16 @@ void main() {
     expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
   });
 
-  testWidgets('screen: unverified product is hidden when drafts are off',
-          (tester) async {
-        await _pump(
-          tester,
-          const ProductDetailScreen(id: 'services-product'),
-          repositoryItem: testProductItem,
-        );
+  testWidgets('screen: unverified product is hidden when drafts are off', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const ProductDetailScreen(id: 'services-product'),
+      repositoryItem: testProductItem,
+    );
 
-        expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
-        expect(find.textContaining('TEST PRODUCT'), findsNothing);
-      });
+    expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
+    expect(find.textContaining('TEST PRODUCT'), findsNothing);
+  });
 }

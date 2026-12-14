@@ -21,13 +21,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 // Test data only: invented names, not real places or events.
 TripStop _stop(String id, {String? map}) => TripStop(
-      kind: TripStopKind.culture,
-      id: id,
-      title: LocalizedText(gu: 'ટેસ્ટ $id', en: 'Test $id'),
-      location: const LocalizedText(gu: 'ગામ', en: 'Village'),
-      mapQuery: map,
-      isPlace: true,
-    );
+  kind: TripStopKind.culture,
+  id: id,
+  title: LocalizedText(gu: 'ટેસ્ટ $id', en: 'Test $id'),
+  location: const LocalizedText(gu: 'ગામ', en: 'Village'),
+  mapQuery: map,
+  isPlace: true,
+);
 
 class _Events implements EventsRepository {
   const _Events(this.events);
@@ -84,8 +84,7 @@ String _stored(List<Trip> trips) =>
 
 void main() {
   group('TripsController', () {
-    test('create, add, no duplicates, move across days, remove day',
-        () async {
+    test('create, add, no duplicates, move across days, remove day', () async {
       final ProviderContainer c = await _container();
       final TripsController trips = c.read(tripsProvider.notifier);
       final String id = (await trips.create('  Kutch  '))!;
@@ -97,8 +96,13 @@ void main() {
       await trips.addDay(id);
       await trips.moveStop(id, fromDay: 0, fromIndex: 0, toDay: 1, toIndex: 0);
       Trip t = c.read(tripProvider(id))!;
-      expect(t.days.map((d) => d.map((s) => s.id).toList()).toList(),
-          <List<String>>[<String>['b'], <String>['a']]);
+      expect(
+        t.days.map((d) => d.map((s) => s.id).toList()).toList(),
+        <List<String>>[
+          <String>['b'],
+          <String>['a'],
+        ],
+      );
 
       await trips.removeDay(id, 0);
       t = c.read(tripProvider(id))!;
@@ -161,8 +165,8 @@ void main() {
 
   test('backup merge keeps the newer copy of a trip', () {
     String lib(String title, int at) => jsonEncode(<Object?>[
-          <String, Object?>{'id': 't1', 'at': at, 'title': title, 'days': []},
-        ]);
+      <String, Object?>{'id': 't1', 'at': at, 'title': title, 'days': []},
+    ]);
     final LibrarySnapshot merged = LibrarySnapshot.merge(
       LibrarySnapshot(<String, Object>{'trips_v1': lib('old', 1)}),
       LibrarySnapshot(<String, Object>{'trips_v1': lib('new', 2)}),
@@ -171,8 +175,7 @@ void main() {
     expect(merged.values['trips_v1'], isNot(contains('"old"')));
   });
 
-  testWidgets('trips list: empty state, then a card per trip',
-      (tester) async {
+  testWidgets('trips list: empty state, then a card per trip', (tester) async {
     await _pump(tester, const TripsScreen());
     expect(find.text('હજી કોઈ યાત્રા નથી'), findsOneWidget);
 
@@ -184,7 +187,9 @@ void main() {
           Trip(
             id: 't1',
             title: 'Kutch',
-            days: <List<TripStop>>[<TripStop>[_stop('a'), _stop('b')]],
+            days: <List<TripStop>>[
+              <TripStop>[_stop('a'), _stop('b')],
+            ],
             updatedAt: DateTime(2026),
           ),
         ]),
@@ -195,8 +200,9 @@ void main() {
     expect(find.text('ટેસ્ટ a → ટેસ્ટ b'), findsOneWidget);
   });
 
-  testWidgets('trip page: days, dates, festivals in range, remove a stop',
-      (tester) async {
+  testWidgets('trip page: days, dates, festivals in range, remove a stop', (
+    tester,
+  ) async {
     final SharedPreferences prefs = await _pump(
       tester,
       const TripScreen(tripId: 't1'),
@@ -235,10 +241,12 @@ void main() {
     expect(find.text('ટેસ્ટ ઉત્સવ'), findsOneWidget);
     expect(find.text('બહારનો ઉત્સવ'), findsNothing);
 
-    await tester.tap(find.descendant(
-      of: find.widgetWithText(ListTile, 'ટેસ્ટ a'),
-      matching: find.byTooltip('વધુ વિકલ્પો'),
-    ));
+    await tester.tap(
+      find.descendant(
+        of: find.widgetWithText(ListTile, 'ટેસ્ટ a'),
+        matching: find.byTooltip('વધુ વિકલ્પો'),
+      ),
+    );
     await tester.pumpAndSettle();
     await tester.tap(find.text('દૂર કરો'));
     await tester.pumpAndSettle();
@@ -251,8 +259,9 @@ void main() {
     expect(find.text('આ યાત્રા કાઢી નાખવામાં આવી છે.'), findsOneWidget);
   });
 
-  testWidgets('Add to trip: new trip from the sheet, then confirmation',
-      (tester) async {
+  testWidgets('Add to trip: new trip from the sheet, then confirmation', (
+    tester,
+  ) async {
     final SharedPreferences prefs = await _pump(
       tester,
       Scaffold(

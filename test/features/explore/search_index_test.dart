@@ -12,20 +12,30 @@ SearchEntry _e(
   FeaturedKind kind = FeaturedKind.culture,
   bool isPlace = false,
   List<String> texts = const <String>[],
-}) =>
-    SearchEntry(
-      item: FeaturedItem(
-        id: id,
-        kind: kind,
-        title: LocalizedText(gu: gu, en: en),
-      ),
-      isPlace: isPlace,
-      texts: texts,
-    );
+}) => SearchEntry(
+  item: FeaturedItem(
+    id: id,
+    kind: kind,
+    title: LocalizedText(gu: gu, en: en),
+  ),
+  isPlace: isPlace,
+  texts: texts,
+);
 
 final SearchIndex _index = SearchIndex(<SearchEntry>[
-  _e('rann', 'ટેસ્ટ રણ', 'White Desert', isPlace: true, texts: <String>['salt']),
-  _e('emb', 'ટેસ્ટ ભરતકામ', 'Mirror Embroidery', texts: <String>['desert craft']),
+  _e(
+    'rann',
+    'ટેસ્ટ રણ',
+    'White Desert',
+    isPlace: true,
+    texts: <String>['salt'],
+  ),
+  _e(
+    'emb',
+    'ટેસ્ટ ભરતકામ',
+    'Mirror Embroidery',
+    texts: <String>['desert craft'],
+  ),
   _e('maker', 'ટેસ્ટ કારીગર', 'Test Maker', kind: FeaturedKind.artisan),
 ]);
 

@@ -22,16 +22,16 @@ class _FakeRepository implements ExploreRepository {
 
   @override
   Future<SearchIndex> loadSearchIndex() async => SearchIndex(<SearchEntry>[
-        for (final FeaturedItem item in results)
-          SearchEntry(item: item, texts: const <String>[]),
-      ]);
+    for (final FeaturedItem item in results)
+      SearchEntry(item: item, texts: const <String>[]),
+  ]);
 }
 
 Future<void> _pump(
-    WidgetTester tester,
-    Widget screen, {
-      List<FeaturedItem>? searchResults,
-    }) async {
+  WidgetTester tester,
+  Widget screen, {
+  List<FeaturedItem>? searchResults,
+}) async {
   SharedPreferences.setMockInitialValues(<String, Object>{});
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -39,8 +39,9 @@ Future<void> _pump(
       overrides: [
         sharedPreferencesProvider.overrideWithValue(prefs),
         if (searchResults != null)
-          exploreRepositoryProvider
-              .overrideWithValue(_FakeRepository(searchResults)),
+          exploreRepositoryProvider.overrideWithValue(
+            _FakeRepository(searchResults),
+          ),
       ],
       child: MaterialApp(
         theme: AppTheme.light,
@@ -55,84 +56,91 @@ Future<void> _pump(
 }
 
 void main() {
-  testWidgets('Explore shows all categories and all six regions',
-          (tester) async {
-        await _pump(tester, const Scaffold(body: ExploreScreen()));
+  testWidgets('Explore shows all categories and all six regions', (
+    tester,
+  ) async {
+    await _pump(tester, const Scaffold(body: ExploreScreen()));
 
-        expect(find.text('હસ્તકલા'), findsOneWidget);
-        expect(find.text('સ્થાનિક વસ્તુઓ'), findsOneWidget);
+    expect(find.text('હસ્તકલા'), findsOneWidget);
+    expect(find.text('સ્થાનિક વસ્તુઓ'), findsOneWidget);
 
-        await tester.scrollUntilVisible(find.text('દક્ષિણ ગુજરાત'), 200);
-        expect(find.text('કચ્છ'), findsOneWidget);
-        expect(find.text('સૌરાષ્ટ્ર'), findsOneWidget);
-        expect(find.text('દક્ષિણ ગુજરાત'), findsOneWidget);
-      });
+    await tester.scrollUntilVisible(find.text('દક્ષિણ ગુજરાત'), 200);
+    expect(find.text('કચ્છ'), findsOneWidget);
+    expect(find.text('સૌરાષ્ટ્ર'), findsOneWidget);
+    expect(find.text('દક્ષિણ ગુજરાત'), findsOneWidget);
+  });
 
-  testWidgets('Search: prompt first, then no-results for an empty repository',
-          (tester) async {
-        await _pump(tester, const SearchScreen());
+  testWidgets('Search: prompt first, then no-results for an empty repository', (
+    tester,
+  ) async {
+    await _pump(tester, const SearchScreen());
 
-        expect(find.text('શું શોધવું છે?'), findsOneWidget);
+    expect(find.text('શું શોધવું છે?'), findsOneWidget);
 
-        await tester.enterText(find.byType(TextField), 'abc');
-        await tester.pump(const Duration(milliseconds: 400));
-        await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'abc');
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pumpAndSettle();
 
-        expect(find.text('કંઈ મળ્યું નહીં'), findsOneWidget);
-      });
+    expect(find.text('કંઈ મળ્યું નહીં'), findsOneWidget);
+  });
 
-  testWidgets('Search: shows results, and clear returns to the prompt',
-          (tester) async {
-        await _pump(
-          tester,
-          const SearchScreen(),
-          searchResults: const <FeaturedItem>[
-            FeaturedItem(id: 'services-1', title: LocalizedText(gu: 'પરીક્ષણ પરિણામ')),
-          ],
-        );
+  testWidgets('Search: shows results, and clear returns to the prompt', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const SearchScreen(),
+      searchResults: const <FeaturedItem>[
+        FeaturedItem(
+          id: 'services-1',
+          title: LocalizedText(gu: 'પરીક્ષણ પરિણામ'),
+        ),
+      ],
+    );
 
-        await tester.enterText(find.byType(TextField), 'પરીક્ષ');
-        await tester.pump(const Duration(milliseconds: 400));
-        await tester.pumpAndSettle();
-        expect(find.text('પરીક્ષણ પરિણામ'), findsOneWidget);
-        expect(find.text('1 પરિણામ'), findsOneWidget);
+    await tester.enterText(find.byType(TextField), 'પરીક્ષ');
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pumpAndSettle();
+    expect(find.text('પરીક્ષણ પરિણામ'), findsOneWidget);
+    expect(find.text('1 પરિણામ'), findsOneWidget);
 
-        await tester.tap(find.byIcon(Icons.close_rounded));
-        await tester.pumpAndSettle();
-        expect(find.text('શું શોધવું છે?'), findsOneWidget);
-      });
+    await tester.tap(find.byIcon(Icons.close_rounded));
+    await tester.pumpAndSettle();
+    expect(find.text('શું શોધવું છે?'), findsOneWidget);
+  });
 
-  testWidgets('Search: filters by kind and remembers recent searches',
-          (tester) async {
-        await _pump(
-          tester,
-          const SearchScreen(),
-          searchResults: const <FeaturedItem>[
-            FeaturedItem(
-              id: 'a1',
-              kind: FeaturedKind.artisan,
-              title: LocalizedText(gu: 'ટેસ્ટ કારીગર', en: 'Test Maker'),
-            ),
-            FeaturedItem(
-              id: 'p1',
-              kind: FeaturedKind.product,
-              title: LocalizedText(gu: 'ટેસ્ટ વસ્તુ', en: 'Test Thing'),
-            ),
-          ],
-        );
-        await tester.enterText(find.byType(TextField), 'test');
-        await tester.testTextInput.receiveAction(TextInputAction.search);
-        await tester.pumpAndSettle();
-        expect(find.text('2 પરિણામ'), findsOneWidget);
+  testWidgets('Search: filters by kind and remembers recent searches', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const SearchScreen(),
+      searchResults: const <FeaturedItem>[
+        FeaturedItem(
+          id: 'a1',
+          kind: FeaturedKind.artisan,
+          title: LocalizedText(gu: 'ટેસ્ટ કારીગર', en: 'Test Maker'),
+        ),
+        FeaturedItem(
+          id: 'p1',
+          kind: FeaturedKind.product,
+          title: LocalizedText(gu: 'ટેસ્ટ વસ્તુ', en: 'Test Thing'),
+        ),
+      ],
+    );
+    await tester.enterText(find.byType(TextField), 'test');
+    await tester.testTextInput.receiveAction(TextInputAction.search);
+    await tester.pumpAndSettle();
+    expect(find.text('2 પરિણામ'), findsOneWidget);
 
-        await tester.tap(find.widgetWithText(ChoiceChip, 'કારીગરો'));
-        await tester.pumpAndSettle();
-        expect(find.text('ટેસ્ટ કારીગર'), findsOneWidget);
-        expect(find.text('ટેસ્ટ વસ્તુ'), findsNothing);
+    await tester.tap(find.widgetWithText(ChoiceChip, 'કારીગરો'));
+    await tester.pumpAndSettle();
+    expect(find.text('ટેસ્ટ કારીગર'), findsOneWidget);
+    expect(find.text('ટેસ્ટ વસ્તુ'), findsNothing);
 
-        await tester.tap(find.byIcon(Icons.close_rounded));
-        await tester.pumpAndSettle();
-        expect(find.text('તાજેતરની શોધ'), findsOneWidget);
-        expect(find.widgetWithText(ActionChip, 'test'), findsOneWidget);
-      });
+    await tester.tap(find.byIcon(Icons.close_rounded));
+    await tester.pumpAndSettle();
+    expect(find.text('તાજેતરની શોધ'), findsOneWidget);
+    expect(find.widgetWithText(ActionChip, 'test'), findsOneWidget);
+  });
 }

@@ -11,6 +11,7 @@ import 'package:gujarat_safar/models/featured_item.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
 /// Test data only; not real cultural content.
 class _FakeRepository implements HomeRepository {
   const _FakeRepository(this.content);
@@ -44,32 +45,34 @@ Future<void> _pumpHome(WidgetTester tester, {HomeContent? content}) async {
 }
 
 void main() {
-  testWidgets('with no content: honest empty state, categories, journey',
-          (tester) async {
-        await _pumpHome(tester);
+  testWidgets('with no content: honest empty state, categories, journey', (
+    tester,
+  ) async {
+    await _pumpHome(tester);
 
-        expect(find.text('વાર્તાઓ ભેગી થઈ રહી છે'), findsOneWidget);
-        expect(find.text('હસ્તકલા'), findsOneWidget);
-        expect(find.text('સ્થાનિક વસ્તુઓ'), findsOneWidget);
-        expect(find.text('તમારી ગુજરાત સફર'), findsOneWidget);
-      });
+    expect(find.text('વાર્તાઓ ભેગી થઈ રહી છે'), findsOneWidget);
+    expect(find.text('હસ્તકલા'), findsOneWidget);
+    expect(find.text('સ્થાનિક વસ્તુઓ'), findsOneWidget);
+    expect(find.text('તમારી ગુજરાત સફર'), findsOneWidget);
+  });
 
-  testWidgets('with content: shows the section and hides the empty state',
-          (tester) async {
-        await _pumpHome(
-          tester,
-          content: const HomeContent(
-            crafts: <FeaturedItem>[
-              FeaturedItem(
-                id: 'services-1',
-                title: LocalizedText(gu: 'પરીક્ષણ આઇટમ'),
-              ),
-            ],
+  testWidgets('with content: shows the section and hides the empty state', (
+    tester,
+  ) async {
+    await _pumpHome(
+      tester,
+      content: const HomeContent(
+        crafts: <FeaturedItem>[
+          FeaturedItem(
+            id: 'services-1',
+            title: LocalizedText(gu: 'પરીક્ષણ આઇટમ'),
           ),
-        );
+        ],
+      ),
+    );
 
-        expect(find.text('ખાસ કળા'), findsOneWidget);
-        expect(find.text('પરીક્ષણ આઇટમ'), findsOneWidget);
-        expect(find.text('વાર્તાઓ ભેગી થઈ રહી છે'), findsNothing);
-      });
+    expect(find.text('ખાસ કળા'), findsOneWidget);
+    expect(find.text('પરીક્ષણ આઇટમ'), findsOneWidget);
+    expect(find.text('વાર્તાઓ ભેગી થઈ રહી છે'), findsNothing);
+  });
 }

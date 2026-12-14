@@ -111,7 +111,10 @@ void main() {
         .read(visitedPlacesProvider.notifier)
         .toggle('x', title: const LocalizedText(gu: 'X'));
     expect(c.read(isPlaceVisitedProvider('x')), isTrue);
-    expect(prefs.getString(VisitedPlacesController.storageKey), contains('"x"'));
+    expect(
+      prefs.getString(VisitedPlacesController.storageKey),
+      contains('"x"'),
+    );
 
     await c
         .read(visitedPlacesProvider.notifier)
@@ -133,8 +136,9 @@ void main() {
     expect(unknown?.category, isNull);
   });
 
-  testWidgets('place pages offer "I\'ve been here"; crafts do not',
-      (tester) async {
+  testWidgets('place pages offer "I\'ve been here"; crafts do not', (
+    tester,
+  ) async {
     await _pump(tester, const CultureDetailView(item: _craft));
     expect(find.text('મેં અહીં મુલાકાત લીધી છે'), findsNothing);
 
@@ -142,20 +146,21 @@ void main() {
     expect(find.text('મેં અહીં મુલાકાત લીધી છે'), findsOneWidget);
   });
 
-  testWidgets('marking a place shows the date and adds it to Journey',
-      (tester) async {
-    final SharedPreferences prefs =
-        await _pump(tester, const CultureDetailView(item: _place));
+  testWidgets('marking a place shows the date and adds it to Journey', (
+    tester,
+  ) async {
+    final SharedPreferences prefs = await _pump(
+      tester,
+      const CultureDetailView(item: _place),
+    );
     await tester.tap(find.text('મેં અહીં મુલાકાત લીધી છે'));
     await tester.pumpAndSettle();
     expect(find.textContaining('મુલાકાત લીધી ·'), findsOneWidget);
 
     final String stored = prefs.getString(VisitedPlacesController.storageKey)!;
-    await _pump(
-      tester,
-      const JourneyScreen(),
-      <String, Object>{VisitedPlacesController.storageKey: stored},
-    );
+    await _pump(tester, const JourneyScreen(), <String, Object>{
+      VisitedPlacesController.storageKey: stored,
+    });
     expect(find.text('મેં મુલાકાત લીધેલાં સ્થળો'), findsOneWidget);
     expect(find.text('ટેસ્ટ સ્થળ'), findsOneWidget);
     expect(find.text('1 સ્થળોની મુલાકાત'), findsOneWidget);
@@ -171,14 +176,16 @@ void main() {
     expect(find.text('મુલાકાત લીધેલાં સ્થળોમાંથી કાઢ્યું'), findsOneWidget);
   });
 
-  testWidgets('Journey explains how to add places when none are visited',
-      (tester) async {
+  testWidgets('Journey explains how to add places when none are visited', (
+    tester,
+  ) async {
     await _pump(tester, const JourneyScreen());
     expect(find.textContaining('પ્રવાસ ડાયરીમાં ઉમેરાશે'), findsOneWidget);
   });
 
-  testWidgets('Home lists recently discovered pages, not regions',
-      (tester) async {
+  testWidgets('Home lists recently discovered pages, not regions', (
+    tester,
+  ) async {
     await _pump(tester, const HomeScreen());
     expect(find.text('તાજેતરમાં શોધ્યું'), findsNothing);
 
@@ -195,17 +202,17 @@ void main() {
         visitedAt: DateTime(2026),
       ).toJson(),
     ]);
-    await _pump(
-      tester,
-      const HomeScreen(),
-      <String, Object>{JourneyController.storageKey: log},
-    );
+    await _pump(tester, const HomeScreen(), <String, Object>{
+      JourneyController.storageKey: log,
+    });
     await tester.scrollUntilVisible(
       find.text('તાજેતરમાં શોધ્યું'),
       300,
       scrollable: find
-          .byWidgetPredicate((Widget w) =>
-              w is Scrollable && w.axisDirection == AxisDirection.down)
+          .byWidgetPredicate(
+            (Widget w) =>
+                w is Scrollable && w.axisDirection == AxisDirection.down,
+          )
           .first,
     );
     expect(find.text('ટેસ્ટ શોધ'), findsOneWidget);

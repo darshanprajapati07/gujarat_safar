@@ -46,10 +46,10 @@ Future<(ProviderContainer, SharedPreferences)> _container([
 }
 
 Future<void> _pump(
-    WidgetTester tester,
-    Widget home,
-    Map<String, Object> initial,
-    ) async {
+  WidgetTester tester,
+  Widget home,
+  Map<String, Object> initial,
+) async {
   SharedPreferences.setMockInitialValues(initial);
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -69,13 +69,17 @@ Future<void> _pump(
 
 void main() {
   test('SavedItem round-trips and drops malformed data', () {
-    final SavedItem back =
-    SavedItem.tryFromJson(_snap(SavedKind.video, 'v', 'TEST', 5).toJson())!;
+    final SavedItem back = SavedItem.tryFromJson(
+      _snap(SavedKind.video, 'v', 'TEST', 5).toJson(),
+    )!;
     expect(back.kind, SavedKind.video);
     expect(back.title?.gu, 'TEST');
     expect(back.savedAt, DateTime.fromMillisecondsSinceEpoch(5));
     expect(SavedItem.tryFromJson('x'), isNull);
-    expect(SavedItem.tryFromJson(<String, Object>{'kind': 'nope', 'id': 'a'}), isNull);
+    expect(
+      SavedItem.tryFromJson(<String, Object>{'kind': 'nope', 'id': 'a'}),
+      isNull,
+    );
   });
 
   test('saving with a title stores a snapshot; unsaving removes it', () async {
@@ -145,26 +149,29 @@ void main() {
       },
     );
 
-    final ProviderContainer c =
-    ProviderScope.containerOf(tester.element(find.byType(SavedBackfill)));
+    final ProviderContainer c = ProviderScope.containerOf(
+      tester.element(find.byType(SavedBackfill)),
+    );
     expect(c.read(savedSnapshotsProvider)['culture:a']?.title?.gu, 'TEST A');
   });
 
-  testWidgets('backfill does nothing for an item that is not saved',
-          (tester) async {
-        await _pump(
-          tester,
-          const SavedBackfill(
-            kind: SavedKind.culture,
-            id: 'a',
-            title: LocalizedText(gu: 'TEST A'),
-            child: SizedBox(),
-          ),
-          <String, Object>{},
-        );
+  testWidgets('backfill does nothing for an item that is not saved', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const SavedBackfill(
+        kind: SavedKind.culture,
+        id: 'a',
+        title: LocalizedText(gu: 'TEST A'),
+        child: SizedBox(),
+      ),
+      <String, Object>{},
+    );
 
-        final ProviderContainer c =
-        ProviderScope.containerOf(tester.element(find.byType(SavedBackfill)));
-        expect(c.read(savedSnapshotsProvider), isEmpty);
-      });
+    final ProviderContainer c = ProviderScope.containerOf(
+      tester.element(find.byType(SavedBackfill)),
+    );
+    expect(c.read(savedSnapshotsProvider), isEmpty);
+  });
 }

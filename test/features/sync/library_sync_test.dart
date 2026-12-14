@@ -115,20 +115,19 @@ void main() {
         ..docs['u1'] = const LibrarySnapshot(<String, Object>{
           'saved_culture_ids': <String>['from-cloud'],
         });
-      final ProviderContainer c = await makeContainer(
-        remote,
-        <String, Object>{'saved_culture_ids': <String>['from-phone']},
-      );
+      final ProviderContainer c = await makeContainer(remote, <String, Object>{
+        'saved_culture_ids': <String>['from-phone'],
+      });
       c.read(uidProvider.notifier).set('u1');
       await settle();
-      expect(
-        c.read(savedCultureIdsProvider),
-        <String>{'from-phone', 'from-cloud'},
-      );
-      expect(
-        remote.docs['u1']!.values['saved_culture_ids'],
-        <String>['from-phone', 'from-cloud'],
-      );
+      expect(c.read(savedCultureIdsProvider), <String>{
+        'from-phone',
+        'from-cloud',
+      });
+      expect(remote.docs['u1']!.values['saved_culture_ids'], <String>[
+        'from-phone',
+        'from-cloud',
+      ]);
       expect(c.read(librarySyncProvider).phase, SyncPhase.synced);
     });
 
@@ -170,9 +169,11 @@ void main() {
       final ProviderContainer c = await makeContainer(remote);
       c.read(uidProvider.notifier).set('u1');
       await settle();
-      remote.changes.add(const LibrarySnapshot(<String, Object>{
-        'saved_culture_ids': <String>['c2'],
-      }));
+      remote.changes.add(
+        const LibrarySnapshot(<String, Object>{
+          'saved_culture_ids': <String>['c2'],
+        }),
+      );
       await settle();
       expect(c.read(savedCultureIdsProvider), <String>{'c2'});
     });

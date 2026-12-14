@@ -51,8 +51,9 @@ Future<void> _pump(WidgetTester tester, CultureItem item) async {
 }
 
 void main() {
-  testWidgets('a place shows the visit card with only known details',
-      (tester) async {
+  testWidgets('a place shows the visit card with only known details', (
+    tester,
+  ) async {
     await _pump(tester, _place);
     expect(find.text('મુલાકાતનું આયોજન'), findsOneWidget);
     expect(find.text('સમય'), findsOneWidget);
@@ -63,8 +64,7 @@ void main() {
     expect(find.text('કેવી રીતે બને છે'), findsNothing);
   });
 
-  testWidgets('a craft keeps craft headings and no visit card',
-      (tester) async {
+  testWidgets('a craft keeps craft headings and no visit card', (tester) async {
     await _pump(tester, _craft);
     expect(find.text('મુલાકાતનું આયોજન'), findsNothing);
     expect(find.text('કેવી રીતે બને છે'), findsOneWidget);

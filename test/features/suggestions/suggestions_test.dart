@@ -38,11 +38,15 @@ class _Repo implements SuggestionsRepository {
     SuggestionTarget? target,
     required String lang,
     String? appVersion,
-  }) async =>
-      sent.add(<String, Object?>{
-        'uid': uid, 'kind': kind, 'text': text, 'source': source,
-        'target': target?.toJson(), 'lang': lang, 'app': appVersion,
-      });
+  }) async => sent.add(<String, Object?>{
+    'uid': uid,
+    'kind': kind,
+    'text': text,
+    'source': source,
+    'target': target?.toJson(),
+    'lang': lang,
+    'app': appVersion,
+  });
 
   @override
   Future<List<Suggestion>> mine(String uid) async => items;
@@ -65,34 +69,41 @@ Future<void> _pump(
   addTearDown(tester.view.reset);
   SharedPreferences.setMockInitialValues(<String, Object>{});
   final SharedPreferences prefs = await SharedPreferences.getInstance();
-  final GoRouter router = GoRouter(routes: <RouteBase>[
-    GoRoute(path: '/', builder: (_, __) => home),
-    GoRoute(path: AppRoutes.suggest, builder: (_, GoRouterState s) => SuggestScreen(
-      target: s.uri.queryParameters['id'] == null
-          ? null
-          : SuggestionTarget(
-              collection: s.uri.queryParameters['col']!,
-              id: s.uri.queryParameters['id']!,
-              title: s.uri.queryParameters['title'],
-            ),
-    )),
-    GoRoute(path: AppRoutes.login, builder: (_, __) => const Text('LOGIN')),
-  ]);
-  await tester.pumpWidget(ProviderScope(
-    overrides: [
-      sharedPreferencesProvider.overrideWithValue(prefs),
-      suggestionsRepositoryProvider.overrideWithValue(repo),
-      currentUserProvider.overrideWithValue(signedIn ? _User() : null),
-      appVersionProvider.overrideWith((ref) async => '9.9.9'),
+  final GoRouter router = GoRouter(
+    routes: <RouteBase>[
+      GoRoute(path: '/', builder: (_, __) => home),
+      GoRoute(
+        path: AppRoutes.suggest,
+        builder: (_, GoRouterState s) => SuggestScreen(
+          target: s.uri.queryParameters['id'] == null
+              ? null
+              : SuggestionTarget(
+                  collection: s.uri.queryParameters['col']!,
+                  id: s.uri.queryParameters['id']!,
+                  title: s.uri.queryParameters['title'],
+                ),
+        ),
+      ),
+      GoRoute(path: AppRoutes.login, builder: (_, __) => const Text('LOGIN')),
     ],
-    child: MaterialApp.router(
-      theme: AppTheme.light,
-      locale: const Locale('gu'),
-      supportedLocales: AppLocalizations.supportedLocales,
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
-      routerConfig: router,
+  );
+  await tester.pumpWidget(
+    ProviderScope(
+      overrides: [
+        sharedPreferencesProvider.overrideWithValue(prefs),
+        suggestionsRepositoryProvider.overrideWithValue(repo),
+        currentUserProvider.overrideWithValue(signedIn ? _User() : null),
+        appVersionProvider.overrideWith((ref) async => '9.9.9'),
+      ],
+      child: MaterialApp.router(
+        theme: AppTheme.light,
+        locale: const Locale('gu'),
+        supportedLocales: AppLocalizations.supportedLocales,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        routerConfig: router,
+      ),
     ),
-  ));
+  );
   await tester.pumpAndSettle();
 }
 
@@ -104,25 +115,44 @@ void main() {
     expect(isValidSourceLink('example'), isFalse);
 
     final Suggestion s = Suggestion.tryFrom('x', <String, dynamic>{
-      'kind': 'place', 'text': 'A place to add', 'status': 'done',
-      'reviewNote': 'Added, thanks', 'createdAt': DateTime(2026, 12, 1),
+      'kind': 'place',
+      'text': 'A place to add',
+      'status': 'done',
+      'reviewNote': 'Added, thanks',
+      'createdAt': DateTime(2026, 12, 1),
       'target': <String, Object?>{'col': 'culture', 'id': 'c'},
     })!;
     expect(s.status, SuggestionStatus.done);
     expect(s.target!.id, 'c');
     expect(s.reviewNote, 'Added, thanks');
-    expect(Suggestion.tryFrom('y', <String, dynamic>{'kind': 'nope', 'text': 't'}), isNull);
+    expect(
+      Suggestion.tryFrom('y', <String, dynamic>{'kind': 'nope', 'text': 't'}),
+      isNull,
+    );
     expect(Suggestion.statusOf('weird'), SuggestionStatus.newOne);
 
     final String long = 'ક' * 300;
-    expect((SuggestionTarget(collection: 'culture', id: 'c', title: long)
-            .toJson()['title']! as String)
-        .length, 200);
-    expect(AppRoutes.suggestFor(const SuggestionTarget(collection: 'culture', id: 'a b', title: 'ટ')),
-        contains('id=a+b'));
+    expect(
+      (SuggestionTarget(
+                collection: 'culture',
+                id: 'c',
+                title: long,
+              ).toJson()['title']!
+              as String)
+          .length,
+      200,
+    );
+    expect(
+      AppRoutes.suggestFor(
+        const SuggestionTarget(collection: 'culture', id: 'a b', title: 'ટ'),
+      ),
+      contains('id=a+b'),
+    );
   });
 
-  testWidgets('detail pages link to a correction for that page', (tester) async {
+  testWidgets('detail pages link to a correction for that page', (
+    tester,
+  ) async {
     final _Repo repo = _Repo();
     await _pump(
       tester,
@@ -130,7 +160,11 @@ void main() {
         hero: SizedBox(),
         heroHeight: 100,
         body: SizedBox(height: 50),
-        suggestTarget: SuggestionTarget(collection: 'culture', id: 'c1', title: 'ટેસ્ટ'),
+        suggestTarget: SuggestionTarget(
+          collection: 'culture',
+          id: 'c1',
+          title: 'ટેસ્ટ',
+        ),
       ),
       repo: repo,
     );
@@ -148,25 +182,39 @@ void main() {
     expect(find.text('https:// થી શરૂ થતી લિંક લખો'), findsOneWidget);
     expect(repo.sent, isEmpty);
 
-    await tester.enterText(find.byType(TextFormField).first, 'ખુલવાનો સમય ખોટો લખેલો છે.');
-    await tester.enterText(find.byType(TextFormField).last, 'https://example.org/hours');
+    await tester.enterText(
+      find.byType(TextFormField).first,
+      'ખુલવાનો સમય ખોટો લખેલો છે.',
+    );
+    await tester.enterText(
+      find.byType(TextFormField).last,
+      'https://example.org/hours',
+    );
     await tester.tap(find.text('મોકલો'));
     await tester.pumpAndSettle();
     expect(repo.sent.single['uid'], 'u1');
     expect(repo.sent.single['kind'], SuggestionKind.correction);
-    expect(repo.sent.single['target'], <String, Object?>{'col': 'culture', 'id': 'c1', 'title': 'ટેસ્ટ'});
+    expect(repo.sent.single['target'], <String, Object?>{
+      'col': 'culture',
+      'id': 'c1',
+      'title': 'ટેસ્ટ',
+    });
     expect(repo.sent.single['lang'], 'gu');
     expect(repo.sent.single['app'], '9.9.9');
     expect(find.text('આભાર! અમારી ટીમ તમારું સૂચન તપાસશે.'), findsOneWidget);
     expect(find.text('સુધારો સૂચવો'), findsNothing); // back on the page
   });
 
-  testWidgets('new suggestion: pick a kind; guests are asked to sign in',
-      (tester) async {
+  testWidgets('new suggestion: pick a kind; guests are asked to sign in', (
+    tester,
+  ) async {
     final _Repo repo = _Repo();
     await _pump(tester, const SuggestScreen(), repo: repo);
     await tester.tap(find.text('કોઈ કારીગર'));
-    await tester.enterText(find.byType(TextFormField).first, 'ભુજ પાસેના એક બાંધણી કારીગર.');
+    await tester.enterText(
+      find.byType(TextFormField).first,
+      'ભુજ પાસેના એક બાંધણી કારીગર.',
+    );
     await tester.tap(find.text('મોકલો'));
     await tester.pumpAndSettle();
     expect(repo.sent.single['kind'], SuggestionKind.artisan);
@@ -185,12 +233,24 @@ void main() {
     final _Repo repo = _Repo()
       ..items = <Suggestion>[
         Suggestion(
-          id: 's1', kind: SuggestionKind.correction, text: 'સમય ખોટો છે.',
-          status: SuggestionStatus.done, reviewNote: 'સુધાર્યું',
-          target: const SuggestionTarget(collection: 'culture', id: 'c', title: 'ટેસ્ટ'),
+          id: 's1',
+          kind: SuggestionKind.correction,
+          text: 'સમય ખોટો છે.',
+          status: SuggestionStatus.done,
+          reviewNote: 'સુધાર્યું',
+          target: const SuggestionTarget(
+            collection: 'culture',
+            id: 'c',
+            title: 'ટેસ્ટ',
+          ),
           createdAt: DateTime(2026, 12, 1),
         ),
-        const Suggestion(id: 's2', kind: SuggestionKind.place, text: 'એક સ્થળ.', status: SuggestionStatus.newOne),
+        const Suggestion(
+          id: 's2',
+          kind: SuggestionKind.place,
+          text: 'એક સ્થળ.',
+          status: SuggestionStatus.newOne,
+        ),
       ];
     await _pump(tester, const MySuggestionsScreen(), repo: repo);
     expect(find.text('એપમાં ઉમેર્યું'), findsOneWidget);

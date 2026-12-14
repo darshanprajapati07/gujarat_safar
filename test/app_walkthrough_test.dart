@@ -1,4 +1,5 @@
 import 'package:flutter/widgets.dart' show Scrollable;
+import 'package:gujarat_safar/features/profile/presentation/profile_screen.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gujarat_safar/core/widgets/gs_textile_background.dart';
 import 'package:gujarat_safar/features/profile/presentation/settings_screen.dart';
@@ -22,8 +23,8 @@ void main() {
       find.text('સેટિંગ્સ'),
       300,
       scrollable: find
-          .ancestor(
-            of: find.text('મારી પ્રોફાઇલ'),
+          .descendant(
+            of: find.byKey(ProfileScreen.listKey),
             matching: find.byType(Scrollable),
           )
           .first,

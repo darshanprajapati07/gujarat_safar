@@ -29,6 +29,9 @@ import '../../../core/widgets/motifs/craft_bands.dart';
 class ProfileScreen extends ConsumerWidget {
   const ProfileScreen({super.key});
 
+  /// Lets tests scroll the page.
+  static const Key listKey = Key('profile-list');
+
   Future<void> _editName(
     BuildContext context,
     WidgetRef ref,
@@ -171,6 +174,7 @@ class ProfileScreen extends ConsumerWidget {
     return SafeArea(
       bottom: false,
       child: ListView(
+        key: ProfileScreen.listKey,
         padding: const EdgeInsets.fromLTRB(
           AppSpacing.screenHorizontal,
           AppSpacing.md,

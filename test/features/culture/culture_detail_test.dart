@@ -26,11 +26,11 @@ class _FakeRepository implements CultureRepository {
 }
 
 Future<SharedPreferences> _pump(
-    WidgetTester tester,
-    Widget home, {
-      CultureItem? repositoryItem,
-      bool showDrafts = false,
-    }) async {
+  WidgetTester tester,
+  Widget home, {
+  CultureItem? repositoryItem,
+  bool showDrafts = false,
+}) async {
   SharedPreferences.setMockInitialValues(<String, Object>{});
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -38,8 +38,9 @@ Future<SharedPreferences> _pump(
       overrides: [
         sharedPreferencesProvider.overrideWithValue(prefs),
         showDraftContentProvider.overrideWithValue(showDrafts),
-        cultureRepositoryProvider
-            .overrideWithValue(_FakeRepository(repositoryItem)),
+        cultureRepositoryProvider.overrideWithValue(
+          _FakeRepository(repositoryItem),
+        ),
       ],
       child: MaterialApp(
         theme: AppTheme.light,
@@ -55,14 +56,15 @@ Future<SharedPreferences> _pump(
 }
 
 void main() {
-  testWidgets('the TEST CRAFT item is clearly marked as a draft',
-          (tester) async {
-        await _pump(tester, const CultureDetailView(item: testCultureItem));
+  testWidgets('the TEST CRAFT item is clearly marked as a draft', (
+    tester,
+  ) async {
+    await _pump(tester, const CultureDetailView(item: testCultureItem));
 
-        expect(find.textContaining('TEST CRAFT'), findsWidgets);
-        expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
-        expect(testCultureItem.status, VerificationStatus.unverified);
-      });
+    expect(find.textContaining('TEST CRAFT'), findsWidgets);
+    expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
+    expect(testCultureItem.status, VerificationStatus.unverified);
+  });
 
   testWidgets('sections without data are hidden', (tester) async {
     await _pump(
@@ -83,8 +85,10 @@ void main() {
   });
 
   testWidgets('save toggles and is remembered on the device', (tester) async {
-    final SharedPreferences prefs =
-    await _pump(tester, const CultureDetailView(item: testCultureItem));
+    final SharedPreferences prefs = await _pump(
+      tester,
+      const CultureDetailView(item: testCultureItem),
+    );
 
     await tester.tap(find.byTooltip('સાચવો'));
     await tester.pumpAndSettle();
@@ -103,28 +107,30 @@ void main() {
     expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
   });
 
-  testWidgets('screen: unverified item is hidden when drafts are off',
-          (tester) async {
-        await _pump(
-          tester,
-          const CultureDetailScreen(id: 'services-craft'),
-          repositoryItem: testCultureItem,
-        );
+  testWidgets('screen: unverified item is hidden when drafts are off', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const CultureDetailScreen(id: 'services-craft'),
+      repositoryItem: testCultureItem,
+    );
 
-        expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
-        expect(find.textContaining('TEST CRAFT'), findsNothing);
-      });
+    expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
+    expect(find.textContaining('TEST CRAFT'), findsNothing);
+  });
 
-  testWidgets('screen: unverified item is previewed when drafts are on',
-          (tester) async {
-        await _pump(
-          tester,
-          const CultureDetailScreen(id: 'services-craft'),
-          repositoryItem: testCultureItem,
-          showDrafts: true,
-        );
+  testWidgets('screen: unverified item is previewed when drafts are on', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const CultureDetailScreen(id: 'services-craft'),
+      repositoryItem: testCultureItem,
+      showDrafts: true,
+    );
 
-        expect(find.textContaining('TEST CRAFT'), findsWidgets);
-        expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
-      });
+    expect(find.textContaining('TEST CRAFT'), findsWidgets);
+    expect(find.text('ડ્રાફ્ટ · ચકાસણી બાકી'), findsOneWidget);
+  });
 }

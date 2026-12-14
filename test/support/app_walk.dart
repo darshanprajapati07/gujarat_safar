@@ -1,3 +1,4 @@
+import 'package:gujarat_safar/features/profile/presentation/profile_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -75,8 +76,8 @@ Future<void> walkTheApp(WidgetTester tester) async {
     find.text('સેટિંગ્સ'),
     300,
     scrollable: find
-        .ancestor(
-          of: find.text('મારી પ્રોફાઇલ'),
+        .descendant(
+          of: find.byKey(ProfileScreen.listKey),
           matching: find.byType(Scrollable),
         )
         .first,

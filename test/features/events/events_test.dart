@@ -19,12 +19,12 @@ import 'package:shared_preferences/shared_preferences.dart';
 final DateTime _today = DateTime(2026, 12, 10);
 
 FestivalEvent _ev(String id, DateTime start, [DateTime? end]) => FestivalEvent(
-      id: id,
-      title: LocalizedText(gu: 'ટેસ્ટ $id', en: 'Test $id'),
-      startDate: start,
-      endDate: end,
-      type: EventType.fair,
-    );
+  id: id,
+  title: LocalizedText(gu: 'ટેસ્ટ $id', en: 'Test $id'),
+  startDate: start,
+  endDate: end,
+  type: EventType.fair,
+);
 
 final List<FestivalEvent> _events = <FestivalEvent>[
   _ev('past', DateTime(2026, 11, 1), DateTime(2026, 11, 3)),
@@ -122,8 +122,9 @@ void main() {
     expect(uri.queryParameters['dates'], '20261230/20270101');
   });
 
-  testWidgets('calendar: on now first, then by month; past hidden',
-      (tester) async {
+  testWidgets('calendar: on now first, then by month; past hidden', (
+    tester,
+  ) async {
     await _pump(tester, const EventsScreen());
     expect(find.text('હાલ ચાલુ છે'), findsOneWidget);
     expect(find.text('ટેસ્ટ now'), findsOneWidget);
@@ -138,14 +139,16 @@ void main() {
     expect(now < soon && soon < jan, isTrue);
   });
 
-  testWidgets('calendar: empty state says dates are being added',
-      (tester) async {
+  testWidgets('calendar: empty state says dates are being added', (
+    tester,
+  ) async {
     await _pump(tester, const EventsScreen(), events: <FestivalEvent>[]);
     expect(find.text('ઉત્સવોની તારીખો ઉમેરાઈ રહી છે'), findsOneWidget);
   });
 
-  testWidgets('Home shows only the next 60 days, and hides when none',
-      (tester) async {
+  testWidgets('Home shows only the next 60 days, and hides when none', (
+    tester,
+  ) async {
     await _pump(tester, const Scaffold(body: HomeEventsSection()));
     expect(find.text('આ મોસમમાં ગુજરાત'), findsOneWidget);
     expect(find.text('ટેસ્ટ jan'), findsOneWidget);
@@ -159,8 +162,9 @@ void main() {
     expect(find.text('આ મોસમમાં ગુજરાત'), findsNothing);
   });
 
-  testWidgets('event page: dates, countdown, calendar and Maps buttons',
-      (tester) async {
+  testWidgets('event page: dates, countdown, calendar and Maps buttons', (
+    tester,
+  ) async {
     await _pump(tester, EventDetailView(event: _events[1]));
     expect(find.text('ટેસ્ટ now'), findsOneWidget);
     expect(find.text('મેળો'.toUpperCase()), findsOneWidget);

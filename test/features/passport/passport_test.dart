@@ -18,16 +18,22 @@ import 'package:gujarat_safar/models/visited_place.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 // Test data only: nothing here names a real craft, place or person.
-JourneyEntry _e(JourneyKind k, String id,
-        {String? cat, bool place = false, int day = 1}) =>
-    JourneyEntry(
-      kind: k,
-      id: id,
-      title: k == JourneyKind.region ? null : LocalizedText(gu: 'ટ-$id', en: 'T-$id'),
-      category: cat,
-      isPlace: place,
-      visitedAt: DateTime(2026, 12, day),
-    );
+JourneyEntry _e(
+  JourneyKind k,
+  String id, {
+  String? cat,
+  bool place = false,
+  int day = 1,
+}) => JourneyEntry(
+  kind: k,
+  id: id,
+  title: k == JourneyKind.region
+      ? null
+      : LocalizedText(gu: 'ટ-$id', en: 'T-$id'),
+  category: cat,
+  isPlace: place,
+  visitedAt: DateTime(2026, 12, day),
+);
 
 void main() {
   test('stamps come from the journey and real visits', () {
@@ -44,7 +50,11 @@ void main() {
         _e(JourneyKind.story, 's1'),
       ],
       <VisitedPlace>[
-        VisitedPlace(id: 'p1', title: const LocalizedText(gu: 'સ્થળ'), visitedOn: DateTime(2026, 12, 5)),
+        VisitedPlace(
+          id: 'p1',
+          title: const LocalizedText(gu: 'સ્થળ'),
+          visitedOn: DateTime(2026, 12, 5),
+        ),
       ],
     );
     expect(p.regions.keys, <Region>[Region.kutch]);
@@ -64,8 +74,10 @@ void main() {
     expect(m[MilestoneKind.firstVisit]!.earned, isTrue);
     expect(m[MilestoneKind.threeRegions]!.progress, 1);
     expect(m[MilestoneKind.allRegions]!.goal, 6);
-    expect(Passport.from(const <JourneyEntry>[], const <VisitedPlace>[]).isEmpty,
-        isTrue);
+    expect(
+      Passport.from(const <JourneyEntry>[], const <VisitedPlace>[]).isEmpty,
+      isTrue,
+    );
   });
 
   test('reopening keeps the first date and the category', () async {
@@ -87,14 +99,16 @@ void main() {
 
     // And both survive storage.
     final List<Object?> stored = jsonDecode(
-        prefs.getString(JourneyController.storageKey)!) as List<Object?>;
+      prefs.getString(JourneyController.storageKey)!,
+    ) as List<Object?>;
     final JourneyEntry back = JourneyEntry.tryFromJson(stored.single)!;
     expect(back.firstAt.millisecondsSinceEpoch, first.millisecondsSinceEpoch);
     expect(back.category, 'crafts');
   });
 
-  testWidgets('passport page shows visas, stamps, empty slots, milestones',
-      (tester) async {
+  testWidgets('passport page shows visas, stamps, empty slots, milestones', (
+    tester,
+  ) async {
     tester.view.physicalSize = const Size(400, 4000);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
@@ -112,16 +126,18 @@ void main() {
       ]),
     });
     final SharedPreferences prefs = await SharedPreferences.getInstance();
-    await tester.pumpWidget(ProviderScope(
-      overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
-      child: MaterialApp(
-        theme: AppTheme.light,
-        locale: const Locale('gu'),
-        supportedLocales: AppLocalizations.supportedLocales,
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
-        home: const PassportScreen(),
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+        child: MaterialApp(
+          theme: AppTheme.light,
+          locale: const Locale('gu'),
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          home: const PassportScreen(),
+        ),
       ),
-    ));
+    );
     await tester.pumpAndSettle();
 
     expect(find.text('મારો ગુજરાત પાસપોર્ટ'), findsOneWidget);

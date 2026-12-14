@@ -73,20 +73,23 @@ Answer as follows. It matches [the privacy policy](../tools/admin-panel/public/l
 | Data type | Collected | Shared | Optional? | Why |
 |---|---|---|---|---|
 | Personal info → Email address | Yes | No | Optional (only if the user signs in) | Account management |
-| Personal info → Name | Yes | No | Optional | Account management, app functionality |
+| Personal info → Name | Yes | No | Optional (required only to create an account) | Account management, app functionality |
+| Personal info → Phone number | Yes | No | Optional (sign-up profile; never used to call or text) | App functionality, account management |
+| Personal info → Address (only the district, state or country, and city or village; no street address) | Yes | No | Optional (sign-up profile) | App functionality, personalization |
+| Personal info → Other info (age group, interests, app language, "About me") | Yes | No | Optional (sign-up profile) | App functionality, personalization |
 | App activity → Other user-generated content (suggestions) | Yes | No | Optional | App functionality |
 | App activity → Other actions (saved items, journey, visits, trips backup) | Yes | No | Optional (signed-in users) | App functionality |
 | App activity → App interactions | Yes | No | Optional (only with consent) | Analytics (linked to a random app-instance ID, not the advertising ID) |
 | App info and performance → Crash logs, Diagnostics | Yes | No | Optional (only with consent) | App functionality (crash fixing) |
 
-Not collected: location, contacts, photos, audio, messages, payment info, health, calendar, web history. Opening a place in Maps or adding a festival to Google Calendar hands over to those apps; the app itself reads none of that.
+Not collected: precise or approximate device location (the app never reads GPS; the place in the profile is typed by the user), contacts, photos, audio, messages, payment info, health, calendar, web history. Opening a place in Maps or adding a festival to Google Calendar hands over to those apps; the app itself reads none of that.
 
 **Advertising ID:** in App content → Advertising ID, answer **No**. The app shows no ads, and the build removes the AD_ID permission that Firebase Analytics would otherwise add.
 
 ## Other App content forms
 
 - **Ads:** No ads.
-- **App access:** All features work without signing in; no special access needed for review.
+- **App access:** All features work without signing in; no special access needed for review. Reviewers can create their own account in the app (Profile → Create account).
 - **Content rating:** Reference questionnaire. No violence, sexual content, gambling or drugs; users can send text suggestions, which are reviewed by staff and never published automatically.
 - **Target audience:** 13+ is the simplest choice (13–15, 16–17, 18+). Choosing under 13 brings the Families policy and extra rules.
 - **News app:** No. **Government app:** No. **Financial features:** None. **Health:** None.

@@ -393,14 +393,15 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
-        Container(
-          decoration: BoxDecoration(
-            color: AppColors.lightGold.withValues(alpha: 0.6),
+        Material(
+          color: AppColors.lightGold.withValues(alpha: 0.6),
+          shape: RoundedRectangleBorder(
             borderRadius: AppRadius.cardBorder,
-            border: Border.all(
+            side: BorderSide(
               color: _consentError ? AppColors.error : AppColors.border,
             ),
           ),
+          clipBehavior: Clip.antiAlias,
           child: CheckboxListTile(
             value: _consent,
             onChanged: loading

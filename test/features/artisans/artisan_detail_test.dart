@@ -39,21 +39,20 @@ const ArtisanContact _contact = ArtisanContact(
 ArtisanItem _artisan({
   VerificationStatus status = VerificationStatus.verified,
   bool consent = true,
-}) =>
-    ArtisanItem(
-      id: 't',
-      name: const LocalizedText(gu: 'TEST NAME'),
-      status: status,
-      contact: _contact,
-      contactConsent: consent,
-    );
+}) => ArtisanItem(
+  id: 't',
+  name: const LocalizedText(gu: 'TEST NAME'),
+  status: status,
+  contact: _contact,
+  contactConsent: consent,
+);
 
 Future<SharedPreferences> _pump(
-    WidgetTester tester,
-    Widget home, {
-      ArtisanItem? repositoryItem,
-      bool showDrafts = false,
-    }) async {
+  WidgetTester tester,
+  Widget home, {
+  ArtisanItem? repositoryItem,
+  bool showDrafts = false,
+}) async {
   SharedPreferences.setMockInitialValues(<String, Object>{});
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -61,8 +60,9 @@ Future<SharedPreferences> _pump(
       overrides: [
         sharedPreferencesProvider.overrideWithValue(prefs),
         showDraftContentProvider.overrideWithValue(showDrafts),
-        artisanRepositoryProvider
-            .overrideWithValue(_FakeRepository(repositoryItem)),
+        artisanRepositoryProvider.overrideWithValue(
+          _FakeRepository(repositoryItem),
+        ),
       ],
       child: MaterialApp(
         theme: AppTheme.light,
@@ -131,19 +131,20 @@ void main() {
     );
   });
 
-  testWidgets('verified + consent: contact buttons are shown and enabled',
-          (tester) async {
-        await _pump(tester, ArtisanDetailView(item: _artisan()));
+  testWidgets('verified + consent: contact buttons are shown and enabled', (
+    tester,
+  ) async {
+    await _pump(tester, ArtisanDetailView(item: _artisan()));
 
-        expect(find.text('સંપર્ક કરો'), findsOneWidget);
-        final ButtonStyleButton call = tester.widget<ButtonStyleButton>(
-          find.ancestor(
-            of: find.text('ફોન કરો'),
-            matching: find.bySubtype<ButtonStyleButton>(),
-          ),
-        );
-        expect(call.onPressed, isNotNull);
-      });
+    expect(find.text('સંપર્ક કરો'), findsOneWidget);
+    final ButtonStyleButton call = tester.widget<ButtonStyleButton>(
+      find.ancestor(
+        of: find.text('ફોન કરો'),
+        matching: find.bySubtype<ButtonStyleButton>(),
+      ),
+    );
+    expect(call.onPressed, isNotNull);
+  });
 
   testWidgets('verified without consent: contact is hidden', (tester) async {
     await _pump(tester, ArtisanDetailView(item: _artisan(consent: false)));
@@ -161,25 +162,26 @@ void main() {
     expect(find.text('સંપર્ક કરો'), findsNothing);
   });
 
-  testWidgets('preview mode shows contact with disabled buttons',
-          (tester) async {
-        await _pump(
-          tester,
-          ArtisanDetailView(
-            item: _artisan(status: VerificationStatus.unverified),
-            previewContact: true,
-          ),
-        );
+  testWidgets('preview mode shows contact with disabled buttons', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      ArtisanDetailView(
+        item: _artisan(status: VerificationStatus.unverified),
+        previewContact: true,
+      ),
+    );
 
-        expect(find.text('ફોન કરો'), findsOneWidget);
-        final ButtonStyleButton call = tester.widget<ButtonStyleButton>(
-          find.ancestor(
-            of: find.text('ફોન કરો'),
-            matching: find.bySubtype<ButtonStyleButton>(),
-          ),
-        );
-        expect(call.onPressed, isNull);
-      });
+    expect(find.text('ફોન કરો'), findsOneWidget);
+    final ButtonStyleButton call = tester.widget<ButtonStyleButton>(
+      find.ancestor(
+        of: find.text('ફોન કરો'),
+        matching: find.bySubtype<ButtonStyleButton>(),
+      ),
+    );
+    expect(call.onPressed, isNull);
+  });
 
   testWidgets('the TEST ARTISAN is clearly marked as a draft', (tester) async {
     await _pump(tester, const ArtisanDetailView(item: testArtisanItem));
@@ -192,8 +194,10 @@ void main() {
   });
 
   testWidgets('save toggles and is remembered on the device', (tester) async {
-    final SharedPreferences prefs =
-    await _pump(tester, const ArtisanDetailView(item: testArtisanItem));
+    final SharedPreferences prefs = await _pump(
+      tester,
+      const ArtisanDetailView(item: testArtisanItem),
+    );
 
     await tester.tap(find.byTooltip('સાચવો'));
     await tester.pumpAndSettle();
@@ -208,15 +212,16 @@ void main() {
     expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
   });
 
-  testWidgets('screen: unverified artisan is hidden when drafts are off',
-          (tester) async {
-        await _pump(
-          tester,
-          const ArtisanDetailScreen(id: 'services-artisan'),
-          repositoryItem: testArtisanItem,
-        );
+  testWidgets('screen: unverified artisan is hidden when drafts are off', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const ArtisanDetailScreen(id: 'services-artisan'),
+      repositoryItem: testArtisanItem,
+    );
 
-        expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
-        expect(find.textContaining('TEST ARTISAN'), findsNothing);
-      });
+    expect(find.text('આ પાનું મળ્યું નથી'), findsOneWidget);
+    expect(find.textContaining('TEST ARTISAN'), findsNothing);
+  });
 }
