@@ -4129,6 +4129,162 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'જતાં પહેલાં સમય અને ખુલવાના દિવસો તપાસી લો.'**
   String get routeCheckTimes;
+
+  /// No description provided for @craftsHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતની હસ્તકલા'**
+  String get craftsHeroTitle;
+
+  /// No description provided for @craftsHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાથના હુન્નર, પેઢીઓની પરંપરા: દરેક ટાંકો, દરેક છાપ એક વાર્તા કહે છે.'**
+  String get craftsHeroBody;
+
+  /// No description provided for @craftsStatCrafts.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 હસ્તકલા} other{{n} હસ્તકલા}}'**
+  String craftsStatCrafts(int n);
+
+  /// No description provided for @craftsStatMakers.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 કારીગર} other{{n} કારીગરો}}'**
+  String craftsStatMakers(int n);
+
+  /// No description provided for @craftsStatProducts.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 ઉત્પાદન} other{{n} ઉત્પાદનો}}'**
+  String craftsStatProducts(int n);
+
+  /// No description provided for @craftsProgress.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે {total}માંથી {seen} હસ્તકલા શોધી'**
+  String craftsProgress(int seen, int total);
+
+  /// No description provided for @craftsProgressAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાહ! તમે બધી હસ્તકલા શોધી લીધી'**
+  String get craftsProgressAll;
+
+  /// No description provided for @craftsProgressNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'હસ્તકલા ખોલો અને તમારા પાસપોર્ટમાં સિક્કો મેળવો'**
+  String get craftsProgressNone;
+
+  /// No description provided for @craftsPassport.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસપોર્ટ'**
+  String get craftsPassport;
+
+  /// No description provided for @craftsSpotlight.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજની ખાસ હસ્તકલા'**
+  String get craftsSpotlight;
+
+  /// No description provided for @craftsLearnMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'વધુ જાણો'**
+  String get craftsLearnMore;
+
+  /// No description provided for @craftsAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધી હસ્તકલા'**
+  String get craftsAll;
+
+  /// No description provided for @craftsAllChip.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું'**
+  String get craftsAllChip;
+
+  /// No description provided for @craftsNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ હસ્તકલા નથી.'**
+  String get craftsNoMatch;
+
+  /// No description provided for @craftsDiscovered.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધ્યું'**
+  String get craftsDiscovered;
+
+  /// No description provided for @craftsMakersCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 કારીગર} other{{n} કારીગરો}}'**
+  String craftsMakersCount(int n);
+
+  /// No description provided for @craftsMakersTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરોને મળો'**
+  String get craftsMakersTitle;
+
+  /// No description provided for @craftsMakersBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ હુન્નર જીવંત રાખનારા લોકો.'**
+  String get craftsMakersBody;
+
+  /// No description provided for @craftsSeeAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા જુઓ'**
+  String get craftsSeeAll;
+
+  /// No description provided for @craftsBuyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર પાસેથી સીધું ખરીદો'**
+  String get craftsBuyTitle;
+
+  /// No description provided for @craftsBuyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપ કંઈ વેચતી નથી અને કમિશન લેતી નથી: કિંમત અને ડિલિવરી કારીગર સાથે નક્કી કરો.'**
+  String get craftsBuyBody;
+
+  /// No description provided for @craftsSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ હસ્તકલા ખૂટે છે?'**
+  String get craftsSuggestTitle;
+
+  /// No description provided for @craftsSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'પટોળા, બાંધણી, અજરખ, કે તમારા ગામની કોઈ કળા: અમને જણાવો. અમારી ટીમ તપાસીને ઉમેરશે.'**
+  String get craftsSuggestBody;
+
+  /// No description provided for @craftsSuggestButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'હસ્તકલા સૂચવો'**
+  String get craftsSuggestButton;
+
+  /// No description provided for @craftsEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હસ્તકલાની માહિતી ઉમેરાઈ રહી છે'**
+  String get craftsEmptyTitle;
+
+  /// No description provided for @craftsEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'અમારી ટીમ દરેક હસ્તકલા વિશ્વસનીય સ્ત્રોત સાથે તપાસીને ઉમેરે છે. ત્યાં સુધી તમે જાણો છો તે હસ્તકલા સૂચવો.'**
+  String get craftsEmptyBody;
 }
 
 class _AppLocalizationsDelegate

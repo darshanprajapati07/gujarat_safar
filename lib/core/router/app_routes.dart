@@ -60,6 +60,12 @@ abstract final class AppRoutes {
     },
   ).toString();
   static const String trips = '/trips';
+
+  /// The suggestion form with [kind] already picked.
+  static String suggestKind(SuggestionKind kind) => Uri(
+    path: suggest,
+    queryParameters: <String, String>{'kind': kind.name},
+  ).toString();
   static const String routeRoute = '/routes/:id';
   static String routeItem(String id) => '/routes/${Uri.encodeComponent(id)}';
   static const String tripRoute = '/trips/:id';

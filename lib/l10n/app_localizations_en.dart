@@ -2387,4 +2387,121 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get routeCheckTimes => 'Check timings and opening days before you go.';
+
+  @override
+  String get craftsHeroTitle => 'Crafts of Gujarat';
+
+  @override
+  String get craftsHeroBody =>
+      'Skills of the hand, handed down for generations: every stitch and every print tells a story.';
+
+  @override
+  String craftsStatCrafts(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n crafts',
+      one: '1 craft',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String craftsStatMakers(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n makers',
+      one: '1 maker',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String craftsStatProducts(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n products',
+      one: '1 product',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String craftsProgress(int seen, int total) {
+    return 'You\'ve discovered $seen of $total crafts';
+  }
+
+  @override
+  String get craftsProgressAll => 'Wonderful! You\'ve discovered every craft';
+
+  @override
+  String get craftsProgressNone =>
+      'Open a craft to earn its stamp in your passport';
+
+  @override
+  String get craftsPassport => 'Passport';
+
+  @override
+  String get craftsSpotlight => 'Craft spotlight';
+
+  @override
+  String get craftsLearnMore => 'Learn more';
+
+  @override
+  String get craftsAll => 'All crafts';
+
+  @override
+  String get craftsAllChip => 'All';
+
+  @override
+  String get craftsNoMatch => 'No craft matches this choice.';
+
+  @override
+  String get craftsDiscovered => 'Discovered';
+
+  @override
+  String craftsMakersCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n makers',
+      one: '1 maker',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get craftsMakersTitle => 'Meet the makers';
+
+  @override
+  String get craftsMakersBody => 'The people keeping these skills alive.';
+
+  @override
+  String get craftsSeeAll => 'See all';
+
+  @override
+  String get craftsBuyTitle => 'Buy directly from artisans';
+
+  @override
+  String get craftsBuyBody =>
+      'The app sells nothing and takes no commission: agree price and delivery with the artisan.';
+
+  @override
+  String get craftsSuggestTitle => 'Is a craft missing?';
+
+  @override
+  String get craftsSuggestBody =>
+      'Patola, bandhani, ajrakh, or a craft from your village: tell us. Our team checks it and adds it.';
+
+  @override
+  String get craftsSuggestButton => 'Suggest a craft';
+
+  @override
+  String get craftsEmptyTitle => 'Crafts are being added';
+
+  @override
+  String get craftsEmptyBody =>
+      'Our team adds each craft after checking it with a reliable source. Meanwhile, suggest a craft you know.';
 }

@@ -2299,4 +2299,121 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get routeCheckTimes => 'જતાં પહેલાં સમય અને ખુલવાના દિવસો તપાસી લો.';
+
+  @override
+  String get craftsHeroTitle => 'ગુજરાતની હસ્તકલા';
+
+  @override
+  String get craftsHeroBody =>
+      'હાથના હુન્નર, પેઢીઓની પરંપરા: દરેક ટાંકો, દરેક છાપ એક વાર્તા કહે છે.';
+
+  @override
+  String craftsStatCrafts(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n હસ્તકલા',
+      one: '1 હસ્તકલા',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String craftsStatMakers(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n કારીગરો',
+      one: '1 કારીગર',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String craftsStatProducts(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ઉત્પાદનો',
+      one: '1 ઉત્પાદન',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String craftsProgress(int seen, int total) {
+    return 'તમે $totalમાંથી $seen હસ્તકલા શોધી';
+  }
+
+  @override
+  String get craftsProgressAll => 'વાહ! તમે બધી હસ્તકલા શોધી લીધી';
+
+  @override
+  String get craftsProgressNone =>
+      'હસ્તકલા ખોલો અને તમારા પાસપોર્ટમાં સિક્કો મેળવો';
+
+  @override
+  String get craftsPassport => 'પાસપોર્ટ';
+
+  @override
+  String get craftsSpotlight => 'આજની ખાસ હસ્તકલા';
+
+  @override
+  String get craftsLearnMore => 'વધુ જાણો';
+
+  @override
+  String get craftsAll => 'બધી હસ્તકલા';
+
+  @override
+  String get craftsAllChip => 'બધું';
+
+  @override
+  String get craftsNoMatch => 'આ પસંદગીમાં કોઈ હસ્તકલા નથી.';
+
+  @override
+  String get craftsDiscovered => 'શોધ્યું';
+
+  @override
+  String craftsMakersCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n કારીગરો',
+      one: '1 કારીગર',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get craftsMakersTitle => 'કારીગરોને મળો';
+
+  @override
+  String get craftsMakersBody => 'આ હુન્નર જીવંત રાખનારા લોકો.';
+
+  @override
+  String get craftsSeeAll => 'બધા જુઓ';
+
+  @override
+  String get craftsBuyTitle => 'કારીગર પાસેથી સીધું ખરીદો';
+
+  @override
+  String get craftsBuyBody =>
+      'એપ કંઈ વેચતી નથી અને કમિશન લેતી નથી: કિંમત અને ડિલિવરી કારીગર સાથે નક્કી કરો.';
+
+  @override
+  String get craftsSuggestTitle => 'કોઈ હસ્તકલા ખૂટે છે?';
+
+  @override
+  String get craftsSuggestBody =>
+      'પટોળા, બાંધણી, અજરખ, કે તમારા ગામની કોઈ કળા: અમને જણાવો. અમારી ટીમ તપાસીને ઉમેરશે.';
+
+  @override
+  String get craftsSuggestButton => 'હસ્તકલા સૂચવો';
+
+  @override
+  String get craftsEmptyTitle => 'હસ્તકલાની માહિતી ઉમેરાઈ રહી છે';
+
+  @override
+  String get craftsEmptyBody =>
+      'અમારી ટીમ દરેક હસ્તકલા વિશ્વસનીય સ્ત્રોત સાથે તપાસીને ઉમેરે છે. ત્યાં સુધી તમે જાણો છો તે હસ્તકલા સૂચવો.';
 }

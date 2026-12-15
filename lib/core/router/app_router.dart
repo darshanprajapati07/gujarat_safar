@@ -18,6 +18,7 @@ import '../../features/artisans/presentation/artisans_screen.dart';
 import '../../features/events/presentation/events_screen.dart';
 import '../../features/trips/presentation/trip_screen.dart';
 import '../../features/trips/presentation/trips_screen.dart';
+import '../../features/crafts/presentation/crafts_screen.dart';
 import '../../features/explore/presentation/category_screen.dart';
 import '../../features/explore/presentation/explore_screen.dart';
 import '../../features/explore/presentation/search_screen.dart';
@@ -105,11 +106,14 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                 pageBuilder: (BuildContext context, GoRouterState state) =>
                     _tabSlidePage(
                       state,
-                      CategoryScreen(
-                        category: CultureCategory.values.byName(
-                          state.pathParameters['category']!,
-                        ),
-                      ),
+                      state.pathParameters['category'] ==
+                              CultureCategory.crafts.name
+                          ? const CraftsScreen()
+                          : CategoryScreen(
+                              category: CultureCategory.values.byName(
+                                state.pathParameters['category']!,
+                              ),
+                            ),
                     ),
               ),
               GoRoute(
@@ -190,6 +194,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                       id: id,
                       title: q['title'],
                     ),
+              initialKind: SuggestionKind.values.asNameMap()[q['kind']],
             ),
           );
         },

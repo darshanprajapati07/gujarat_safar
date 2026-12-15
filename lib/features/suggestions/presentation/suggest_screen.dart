@@ -22,9 +22,12 @@ import 'suggest_widgets.dart';
 /// Send the team a correction to [target], or (without a target) a place,
 /// tradition or artisan to add. Needs a signed-in user.
 class SuggestScreen extends ConsumerStatefulWidget {
-  const SuggestScreen({super.key, this.target});
+  const SuggestScreen({super.key, this.target, this.initialKind});
 
   final SuggestionTarget? target;
+
+  /// Which kind is picked when the form opens (not for corrections).
+  final SuggestionKind? initialKind;
 
   @override
   ConsumerState<SuggestScreen> createState() => _SuggestScreenState();
@@ -38,7 +41,10 @@ class _SuggestScreenState extends ConsumerState<SuggestScreen> {
   final TextEditingController _source = TextEditingController();
   late SuggestionKind _kind = widget.target != null
       ? SuggestionKind.correction
-      : SuggestionKind.place;
+      : (widget.initialKind == SuggestionKind.correction
+                ? null
+                : widget.initialKind) ??
+            SuggestionKind.place;
   CorrectionIssue? _issue;
   Region? _region;
   SuggestionBasis? _basis;
