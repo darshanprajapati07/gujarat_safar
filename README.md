@@ -112,6 +112,8 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 
 **Improvement plan:** the full review (Dec 2026) and what is being fixed next is in [docs/IMPROVEMENT_PLAN.md](docs/IMPROVEMENT_PLAN.md).
 
+**Next feature, planned:** Music (songs, singers, filters, player) is in [docs/MUSIC_PLAN.md](docs/MUSIC_PLAN.md).
+
 **Content rule:** never invent historical facts, artisan names, regional
 associations, dates or prices. Uncertain content stays unverified and is marked
 for verification. Only `published` documents are visible in the app.
