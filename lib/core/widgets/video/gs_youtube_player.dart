@@ -431,9 +431,15 @@ class _YouTubePlayerState extends State<_YouTubePlayer>
     ]).ignore();
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky).ignore();
     await nav.push(
-      MaterialPageRoute<void>(
+      PageRouteBuilder<void>(
+        // Not opaque: a covered page is taken off the screen, and YouTube
+        // pauses a player it thinks is hidden.
+        opaque: false,
         fullscreenDialog: true,
-        builder: (_) => Scaffold(backgroundColor: Colors.black, body: video),
+        transitionDuration: Duration.zero,
+        reverseTransitionDuration: Duration.zero,
+        pageBuilder: (_, _, _) =>
+            Scaffold(backgroundColor: Colors.black, body: video),
       ),
     );
     // Left with the back button: tell the web page too.
