@@ -18,12 +18,12 @@ const LABELS = {
   regions: 'Region', culture: 'Place / tradition', artisans: 'Artisan',
   products: 'Product', stories: 'Story', videos: 'Video',
   events: 'Festival', routes: 'Trip route',
-  singers: 'Singer', tracks: 'Song', playlists: 'Playlist',
+  singers: 'Singer', tracks: 'Song', playlists: 'Playlist', stalls: 'Food stall',
 };
 const KIND_OF = {
   culture: 'culture', artisans: 'artisan', products: 'product', stories: 'story',
   videos: 'video', events: 'event', routes: 'route',
-  singers: 'singer', tracks: 'track', playlists: 'playlist',
+  singers: 'singer', tracks: 'track', playlists: 'playlist', stalls: 'stall',
 };
 const STAGE = { unverified: 'Draft', inReview: 'In review', verified: 'Published' };
 const REGION_NAME = {
@@ -45,7 +45,7 @@ const state = {
   user: null, role: null, selfVerify: false, view: 'home',
   rows: [], live: new Map(), selected: new Set(), edit: null, activity: [], msg: null,
   suggestions: [], suggestFilter: 'new', suggestKind: 'all',
-  filter: { type: 'all', stage: 'all', q: '' }, calendar: 'upcoming', music: 'tracks', loaded: false,
+  filter: { type: 'all', stage: 'all', q: '' }, calendar: 'upcoming', music: 'tracks', food: 'dishes', loaded: false,
 };
 
 const by = () => state.user.email;
@@ -294,6 +294,7 @@ function renderShell(content) {
     ['events', 'Festival calendar', 'calendar'],
     ['routes', 'Trip routes', 'route'],
     ['music', 'Music', 'music'],
+    ['food', 'Food and stalls', 'food'],
     ['suggestions', 'Suggestions', 'chat', waiting],
     ...(state.role === 'verifier' ? [['contacts', 'Artisan contacts', 'person']] : []),
     ['activity', 'Activity log', 'history'],
@@ -342,6 +343,10 @@ function healthIssues() {
     if (r.col === 'tracks') {
       if (!d.rightsNote) add(r, 'Song has no permission note: it can\'t be published.');
       if (!(d.singers || []).length) add(r, 'Song has no singer, so nobody finds it by singer.');
+    }
+    if (r.col === 'stalls') {
+      if (!d.address && !d.mapQuery) add(r, 'Food stall has no address, so people can\'t find it.');
+      if (!(d.dishes || []).length) add(r, 'Food stall is not linked to a dish, so no dish page shows it.');
     }
     if (r.col === 'events' && r.live && (d.endDate || d.startDate) < today()) add(r, 'Festival is over but still published: add next year\'s dates.');
   }
@@ -599,6 +604,53 @@ function renderMusic() {
       : h('div', { class: 'empty' }, `No ${tabs[col].toLowerCase()} yet.`));
 }
 
+/* ---------- food ---------- */
+function renderFood() {
+  const tabs = { dishes: 'Dishes', stalls: 'Food stalls' };
+  const tab = state.food;
+  const dishes = state.rows.filter((r) => r.col === 'culture' && r.data.category === 'food');
+  const stalls = state.rows.filter((r) => r.col === 'stalls');
+  const list = tab === 'dishes' ? dishes : stalls;
+  const refId = (x) => (typeof x === 'string' ? x : x.id);
+  const nameOf = new Map(dishes.map((r) => [r.id, r.title]));
+  const line = (r) => {
+    const d = r.data;
+    if (r.col === 'stalls') {
+      return [textOf(d.city), d.since && `since ${d.since}`,
+        (d.dishes || []).map((x) => nameOf.get(refId(x)) || refId(x)).join(', ')];
+    }
+    const measured = (d.ingredients || []).some((i) => i.qty !== undefined);
+    const at = stalls.filter((s) => (s.data.dishes || []).some((x) => refId(x) === r.id)).length;
+    return [measured && (d.cookSteps || []).length ? 'Full recipe' : 'Recipe not complete',
+      (d.watchVideos || []).length ? 'Video' : 'No video', `${at} stall(s)`];
+  };
+  return h('div', {},
+    head('Food and stalls', 'Dishes with their recipes, and the stalls and shops known for them.',
+      h('button', { class: 'btn', onclick: () => openEditor('culture', null, { category: 'food' }) }, '+ Dish'),
+      h('button', { class: 'btn ghost', onclick: () => openEditor('stalls', null) }, '+ Food stall')),
+    h('div', { class: 'card tip' },
+      h('strong', {}, 'Adding a food stall'),
+      h('ol', {},
+        h('li', {}, 'Use a public source: a newspaper, the shop\'s own website, or a visit by our team. Link it under Sources.'),
+        h('li', {}, 'Name the owner only when that source does. Never add a private phone number.'),
+        h('li', {}, 'Link the dishes to eat there. The stall then shows on those dishes\' pages.'),
+        h('li', {}, 'Check that the stall is still open before you publish it.'))),
+    h('div', { class: 'filters' }, ...Object.entries(tabs).map(([c, t]) => h('button', {
+      class: `fchip${tab === c ? ' on' : ''}`,
+      onclick: () => { state.food = c; render(); },
+    }, t, h('span', {}, String((c === 'dishes' ? dishes : stalls).length))))),
+    bulkBar(),
+    list.length
+      ? h('div', { class: 'routegrid' }, ...list.map((r) => h('div', { class: 'routecard' },
+        h('div', { class: 'cover' }, imageOf(r.data) ? h('img', { src: imageOf(r.data), alt: '' }) : h('div', { class: 'ph' }, icon('food')),
+          h('div', { class: 'over' }, check(r))),
+        h('div', { class: 'body' },
+          h('div', { class: 'hint' }, line(r).filter(Boolean).join(' · ')),
+          h('div', { class: 'ttl' }, r.title),
+          h('div', { class: 'row' }, stagePill(r), livePill(r), h('span', { class: 'grow' }), editBtn(r))))))
+      : h('div', { class: 'empty' }, `No ${tabs[tab].toLowerCase()} yet.`));
+}
+
 /* ---------- suggestions ---------- */
 const SUGGEST_KIND = {
   correction: 'Correction', place: 'New place', tradition: 'New craft / tradition',
@@ -797,7 +849,7 @@ function render() {
   }
   if (!state.loaded) return renderShell(h('div', { class: 'loading' }, h('div', { class: 'garba' }), 'Loading…'));
   const views = {
-    home: renderHome, items: renderItems, edit: renderEditor, events: renderEvents, routes: renderRoutes, music: renderMusic,
+    home: renderHome, items: renderItems, edit: renderEditor, events: renderEvents, routes: renderRoutes, music: renderMusic, food: renderFood,
     suggestions: renderSuggestions, contacts: renderContacts, activity: renderActivity,
   };
   return renderShell((views[state.view] || renderHome)());

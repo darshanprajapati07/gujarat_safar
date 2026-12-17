@@ -12,7 +12,7 @@ const AUDIT = 'admin_audit';
 const CONSENTS = 'admin_consents';
 const CONTACTS = 'artisan_contacts';
 const LIVE = ['regions', 'culture', 'artisans', 'products', 'stories', 'videos', 'events', 'routes',
-  'singers', 'tracks', 'playlists'];
+  'singers', 'tracks', 'playlists', 'stalls'];
 const CONSENT_METHODS = ['written', 'recorded-verbal', 'in-person-form'];
 
 const draftId = (collection, id) => `${collection}__${id}`;

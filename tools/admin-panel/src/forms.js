@@ -1,9 +1,9 @@
-import { DANCE_FIELDS, FOOD_FIELDS, REGIONS, SCHEMAS } from '../../admin/src/schema.js';
+import { DANCE_FIELDS, FOOD_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 import { STORAGE_ON, libraryFiles } from './media.js';
 
 const SHORT = new Set(['title', 'name', 'location', 'craft', 'craftCategory', 'price', 'languages', 'narrator',
-  'lyricist', 'composer', 'album', 'place', 'language']);
+  'lyricist', 'composer', 'album', 'place', 'language', 'city', 'makes', 'waitNote', 'timings', 'founder', 'runBy']);
 
 /** Friendly names for every field. */
 const NAMES = {
@@ -38,7 +38,11 @@ const NAMES = {
   foodType: 'Part of the meal', foodLook: 'Shape the app draws', foodColour: 'Colour the app draws',
   tastes: 'Taste', cookMethod: 'How it is cooked', foodRegion: 'Region it comes from', foodSeason: 'Season',
   foodDiet: 'Vegetarian or not', otherNames: 'Other names', whenEaten: 'When it is eaten',
-  servedWith: 'Eaten with', ingredients: 'Main ingredients', cookSteps: 'How to make it, in order',
+  servedWith: 'Eaten with', ingredients: 'Ingredients', cookSteps: 'How to make it, in order',
+  serves: 'Serves (people)', makes: 'Makes', prepMinutes: 'Preparing (minutes)', cookMinutes: 'Cooking (minutes)',
+  waitNote: 'Soaking or resting', cookTips: 'Tips', recipeFrom: 'Whose measures',
+  city: 'Town or city', famousFor: 'Famous for', dishes: 'Dishes to eat here', address: 'Address', branches: 'Branches',
+  founder: 'Who started it', runBy: 'Who runs it today', since: 'Since (year)',
   day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
 };
 
@@ -85,7 +89,19 @@ const HINTS = {
   otherNames: 'Names used in other places or languages.',
   whenEaten: 'Festival, time of day or occasion, as your source says.',
   servedWith: 'One per line: ગુજરાતી | English (English optional).',
-  ingredients: 'One per line, without amounts: ગુજરાતી | English (English optional).',
+  ingredients: 'Leave the amount empty for "to taste". Give a part (e.g. "For the tempering") to start a new group.',
+  serves: 'As the recipe says. The app works out amounts for more or fewer people.',
+  makes: 'e.g. "૧૨ નંગ". Use when the recipe gives pieces, not people.',
+  waitNote: 'e.g. "Soak 4 hours, ferment overnight". Not counted in the minutes.',
+  cookTips: 'One per line: ગુજરાતી | English (English optional).',
+  recipeFrom: 'Name and link of the recipe the amounts come from, e.g. "Hebbar\'s Kitchen - https://…". Shown in the app.',
+  famousFor: 'Required to publish. One short line, e.g. "Vati dal khaman".',
+  dishes: 'The stall then appears on the pages of these dishes.',
+  address: 'As a public source gives it.',
+  timings: 'Only if a source says. Timings change, and the app says so.',
+  founder: 'Only a name that a public source gives. Never a private phone number.',
+  runBy: 'Only a name that a public source gives.',
+  since: 'Only if a source says. Leave empty when sources disagree, and write it in the story.',
   cookSteps: 'One step per line, in your own words: ગુજરાતી | English (English optional). The app numbers them.',
   event: 'In the three weeks before this festival the playlist moves to the top.',
 };
@@ -95,6 +111,10 @@ const BY_COL = {
   tracks: {
     names: { featured: 'Recommended by the team', about: 'Meaning and story', audioUrl: 'Recording', imageUrl: 'Cover photo', imageDescription: 'Cover photo description' },
     hints: { audioUrl: 'An .mp3, .m4a or .ogg file. Only recordings we have permission to use.', featured: 'Marks a song the team recommends.' },
+  },
+  stalls: {
+    names: { featured: 'Show first', name: 'Name of the stall or shop', story: 'Its story' },
+    hints: { featured: 'Shows this stall before the others.' },
   },
   singers: { names: { featured: 'Show first' }, hints: { featured: 'Shows this singer first on the Music page.' } },
   playlists: {
@@ -107,7 +127,8 @@ const BY_COL = {
 const GROUPS = [
   ['Basics', ['category', 'eventType', 'featured', 'title', 'name', 'region', 'startDate', 'endDate',
     'location', 'craft', 'craftCategory', 'availability', 'price', 'summary', 'yearsActive', 'generations', 'musicType', 'isGroup',
-    'singers', 'tracks', 'occasion', 'event']],
+    'singers', 'tracks', 'occasion', 'event', 'city', 'famousFor']],
+  ['The stall', ['dishes', 'address', 'mapQuery', 'timings', 'branches', 'founder', 'runBy', 'since'], 'stalls'],
   ['Dance details', DANCE_FIELDS, 'culture'],
   ['Food details', FOOD_FIELDS, 'culture'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
@@ -129,7 +150,7 @@ const GROUPS = [
 const KIND_NAME = {
   culture: 'tradition / place', artisan: 'artisan', product: 'product', story: 'story',
   video: 'video', place: 'place', event: 'festival', route: 'route',
-  singer: 'singer', track: 'song', playlist: 'playlist',
+  singer: 'singer', track: 'song', playlist: 'playlist', stall: 'food stall',
 };
 
 export const fieldLabel = (n) => NAMES[n] || n.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
@@ -340,9 +361,9 @@ function imagesW(ctx) {
   };
 }
 
-function intW(isYear) {
+function intW(isYear, from = 1900) {
   const input = h('input', isYear
-    ? { type: 'number', min: '1900', max: String(new Date().getFullYear()), step: '1', placeholder: 'e.g. 1998' }
+    ? { type: 'number', min: String(from), max: String(new Date().getFullYear()), step: '1', placeholder: 'e.g. 1998' }
     : { type: 'number', min: '1', step: '1' });
   return {
     el: input,
@@ -385,6 +406,61 @@ function youtubeW() {
         const gu = r.gu.value.trim();
         const en = r.en.value.trim();
         if (gu || en) v.title = en ? { gu, en } : { gu };
+        return v;
+      });
+      return out.length ? out : undefined;
+    },
+    set(list) {
+      rows.length = 0;
+      box.replaceChildren();
+      for (const v of list || []) add(v);
+    },
+  };
+}
+
+/** Ingredients: name, how much, and optionally which part of the recipe. */
+function amountsW() {
+  const box = h('div', { class: 'images' });
+  const rows = [];
+  const add = (v = {}) => {
+    const gu = h('input', { type: 'text', placeholder: 'સામગ્રી ગુજરાતીમાં' });
+    const en = h('input', { type: 'text', placeholder: 'Ingredient in English' });
+    const qty = h('input', { type: 'number', min: '0', step: 'any', placeholder: 'How much' });
+    const qtyTo = h('input', { type: 'number', min: '0', step: 'any', placeholder: 'to (optional)' });
+    const unit = h('select', {}, h('option', { value: '' }, '(number only)'), ...UNITS.map((u) => h('option', { value: u }, u)));
+    const pg = h('input', { type: 'text', placeholder: 'ભાગ, દા.ત. વઘાર માટે' });
+    const pe = h('input', { type: 'text', placeholder: 'Part, e.g. For the tempering' });
+    const row = { gu, en, qty, qtyTo, unit, pg, pe };
+    const el = h('div', { class: 'imgrow' }, h('div', {},
+      h('div', { class: 'row' }, gu, en),
+      h('div', { class: 'row' }, qty, qtyTo, unit),
+      h('div', { class: 'row' }, pg, pe, h('button', {
+        type: 'button',
+        class: 'btn small ghost danger',
+        onclick: () => { rows.splice(rows.indexOf(row), 1); el.remove(); },
+      }, 'Remove'))));
+    gu.value = v.gu || '';
+    en.value = v.en || '';
+    qty.value = v.qty ?? '';
+    qtyTo.value = v.qtyTo ?? '';
+    unit.value = v.unit || '';
+    pg.value = (v.part && v.part.gu) || '';
+    pe.value = (v.part && v.part.en) || '';
+    rows.push(row);
+    box.append(el);
+  };
+  return {
+    el: h('div', {}, box, h('button', { type: 'button', class: 'btn small ghost', onclick: () => add() }, '+ Add an ingredient')),
+    get() {
+      const out = rows.filter((r) => [r.gu, r.en, r.qty].some((i) => i.value.trim())).map((r) => {
+        const v = { gu: r.gu.value.trim() };
+        if (r.en.value.trim()) v.en = r.en.value.trim();
+        if (r.qty.value !== '') v.qty = Number(r.qty.value);
+        if (r.qtyTo.value !== '') v.qtyTo = Number(r.qtyTo.value);
+        if (r.unit.value) v.unit = r.unit.value;
+        const gu = r.pg.value.trim();
+        const en = r.pe.value.trim();
+        if (gu || en) v.part = en ? { gu, en } : { gu };
         return v;
       });
       return out.length ? out : undefined;
@@ -579,6 +655,8 @@ function make(name, type, ctx) {
     }
     if (type === 'url') return urlW(name, ctx);
     if (type === 'int' || type === 'year') return intW(type === 'year');
+    if (type === 'founded') return intW(true, 1500);
+    if (type === 'amounts') return amountsW();
     if (type === 'ints') return intsW();
     if (type === 'bool') return boolW(name, ctx.label(name));
     if (type === 'date') return dateW();

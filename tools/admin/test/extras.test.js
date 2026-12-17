@@ -81,6 +81,35 @@ test('the drafts in the repository are valid, with a source for each item', () =
   }
 });
 
+test('recipes carry measures that make sense', () => {
+  const { validateDoc } = require('../src/validate');
+  const run = (ingredients) => validateDoc('culture', 'a', { title: { gu: 'x' }, category: 'food', serves: 4, ingredients });
+  const ok = run([
+    { gu: 'લોટ', en: 'Flour', qty: 1.5, unit: 'cup' },
+    { gu: 'મરચાં', qty: 2, qtyTo: 3 },
+    { gu: 'મીઠું', part: { gu: 'વઘાર માટે' } },
+  ]);
+  assert.deepEqual(ok.errors, []);
+  assert.deepEqual(ok.clean.ingredients[0], { gu: 'લોટ', en: 'Flour', qty: 1.5, unit: 'cup' });
+  const bad = (x) => assert.ok(run([x]).errors.length, JSON.stringify(x));
+  bad({ gu: 'લોટ', qty: 0 });
+  bad({ gu: 'લોટ', qty: '2 cup' });
+  bad({ gu: 'લોટ', qty: 2, qtyTo: 1 });
+  bad({ gu: 'લોટ', unit: 'cup' });
+  bad({ gu: 'લોટ', qty: 1, unit: 'bucket' });
+  bad({ gu: 'લોટ', amount: 1 });
+  bad({ qty: 1 });
+});
+
+test('a food stall needs a name, a city and, to be published, what it is famous for', async () => {
+  const { validateDoc } = require('../src/validate');
+  const run = (o) => validateDoc('stalls', 'a', { name: { gu: 'x' }, city: { gu: 'y' }, ...o }).errors;
+  assert.deepEqual(run({ since: 1845, dishes: ['khaman'], region: 'saurashtra' }), []);
+  assert.ok(run({ since: 1200 }).length);
+  assert.ok(run({ phone: '+91 00000 00000' }).some((e) => e.includes('unknown field')));
+  assert.ok(validateDoc('stalls', 'a', { name: { gu: 'x' } }).errors.some((e) => e.includes('.city')));
+});
+
 test('food details are checked, and only food can have them', () => {
   const { validateDoc } = require('../src/validate');
   const errs = (o) => validateDoc('culture', 'a', { title: { gu: 'x' }, category: 'food', ...o }).errors;

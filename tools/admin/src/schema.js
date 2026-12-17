@@ -22,6 +22,7 @@ const KIND_COLLECTION = {
   singer: 'singers',
   track: 'tracks',
   playlist: 'playlists',
+  stall: 'stalls',
 };
 
 const EVENT_TYPES = ['festival', 'fair', 'utsav'];
@@ -65,7 +66,13 @@ const FOOD_SEASONS = ['winter', 'summer', 'monsoon'];
 const FOOD_DIETS = ['veg', 'nonVeg'];
 const FOOD_FIELDS = [
   'foodType', 'foodLook', 'foodColour', 'tastes', 'cookMethod', 'foodRegion', 'foodSeason',
-  'foodDiet', 'otherNames', 'whenEaten', 'servedWith', 'ingredients', 'cookSteps',
+  'foodDiet', 'otherNames', 'whenEaten', 'servedWith', 'ingredients', 'serves', 'makes',
+  'prepMinutes', 'cookMinutes', 'waitNote', 'cookSteps', 'cookTips', 'recipeFrom',
+];
+// How an ingredient is measured (lib/models/food_info.dart): keep in step.
+const UNITS = [
+  'cup', 'tbsp', 'tsp', 'g', 'kg', 'ml', 'l', 'piece', 'pinch', 'clove', 'inch', 'handful',
+  'sprig', 'leaf',
 ];
 
 const ref = (...kinds) => ({ ref: kinds });
@@ -74,8 +81,8 @@ const oneOf = (...values) => ({ oneOf: values });
 const manyOf = (...values) => ({ manyOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
-// 'int', 'ints' (list), 'year' (1900 to this year), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
-// 'youtube' ([{url, by, title?}]), oneOf, manyOf (a list of choices), ref, refs.
+// 'int', 'ints' (list), 'year' (1900 to this year), 'founded' (a year from 1500), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
+// 'youtube' ([{url, by, title?}]), 'amounts' ([{gu, en?, qty?, qtyTo?, unit?, part?}]), oneOf, manyOf (a list of choices), ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
   regions: {
@@ -157,8 +164,16 @@ const SCHEMAS = {
       otherNames: 'text',
       whenEaten: 'text',
       servedWith: 'texts',
-      ingredients: 'texts',
+      ingredients: 'amounts',
+      serves: 'int',
+      makes: 'text',
+      prepMinutes: 'int',
+      cookMinutes: 'int',
+      waitNote: 'text',
       cookSteps: 'texts',
+      cookTips: 'texts',
+      // Whose measures these are: "Name - https://...".
+      recipeFrom: 'str',
     },
   },
   artisans: {
@@ -395,6 +410,42 @@ const SCHEMAS = {
       references: 'strs',
     },
   },
+  // A shop, stall or eating house known for a dish. The owner is named only
+  // when a public source names them; never a private phone number.
+  stalls: {
+    kind: 'stall',
+    titleField: 'name',
+    subtitleField: 'city',
+    required: ['name', 'city'],
+    requiredToPublish: ['famousFor'],
+    needsReferences: true,
+    searchFields: ['name', 'city', 'famousFor'],
+    mainImage: (d) => d.imageUrl,
+    hero: (d) => ({ url: d.imageUrl, description: d.imageDescription }),
+    fields: {
+      featured: 'bool',
+      name: 'text',
+      city: 'text',
+      region: oneOf(...REGIONS),
+      famousFor: 'text',
+      dishes: refs('culture'),
+      address: 'text',
+      mapQuery: 'str',
+      timings: 'text',
+      branches: 'text',
+      founder: 'text',
+      runBy: 'text',
+      since: 'founded',
+      about: 'text',
+      story: 'text',
+      thumbUrl: 'url',
+      imageUrl: 'url',
+      imageDescription: 'text',
+      photos: 'images',
+      watchVideos: 'youtube',
+      references: 'strs',
+    },
+  },
   // A playlist made by the team, e.g. for Navratri.
   playlists: {
     kind: 'playlist',
@@ -425,5 +476,5 @@ function refFields(collection) {
 
 module.exports = {
   SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
-  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, refFields,
+  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, UNITS, refFields,
 };

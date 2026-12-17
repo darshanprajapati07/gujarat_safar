@@ -1,6 +1,6 @@
 'use strict';
 
-const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS } = require('./schema');
+const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, UNITS } = require('./schema');
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const MAX_TEXT = 20000;
@@ -222,6 +222,37 @@ function checkYoutube(v, path, errors) {
   return id && by ? out : undefined;
 }
 
+const isAmount = (x) => typeof x === 'number' && Number.isFinite(x) && x > 0 && x < 10000;
+
+/** One ingredient: its name, and how much when a source says. */
+function checkAmount(v, path, errors) {
+  if (!isObj(v)) {
+    errors.push(`${path}: must look like {"gu": "...", "en": "...", "qty": 1, "unit": "cup"}`);
+    return undefined;
+  }
+  const { qty, qtyTo, unit, part, ...name } = v;
+  const out = checkText(name, path, errors);
+  if (!out) return undefined;
+  if (qty !== undefined) {
+    if (isAmount(qty)) out.qty = qty;
+    else errors.push(`${path}.qty: must be a number above 0`);
+  }
+  if (qtyTo !== undefined) {
+    if (isAmount(qtyTo) && isAmount(qty) && qtyTo > qty) out.qtyTo = qtyTo;
+    else errors.push(`${path}.qtyTo: must be more than qty`);
+  }
+  if (unit !== undefined) {
+    if (!UNITS.includes(unit)) errors.push(`${path}.unit: must be one of ${UNITS.join(', ')}`);
+    else if (qty === undefined) errors.push(`${path}.unit: needs qty`);
+    else out.unit = unit;
+  }
+  if (part !== undefined) {
+    const p = checkText(part, `${path}.part`, errors);
+    if (p) out.part = p;
+  }
+  return out;
+}
+
 function checkField(type, v, path, errors) {
   if (typeof type === 'string') {
     switch (type) {
@@ -268,6 +299,12 @@ function checkField(type, v, path, errors) {
         errors.push(`${path}: must be a year from 1900 to ${now}`);
         return undefined;
       }
+      case 'founded': {
+        const now = new Date().getUTCFullYear();
+        if (Number.isInteger(v) && v >= 1500 && v <= now) return v;
+        errors.push(`${path}: must be a year from 1500 to ${now}`);
+        return undefined;
+      }
       case 'bool':
         if (typeof v === 'boolean') return v;
         errors.push(`${path}: must be true or false`);
@@ -284,6 +321,8 @@ function checkField(type, v, path, errors) {
         return checkList(v, path, errors, (x, p) => checkImage(x, p, errors));
       case 'youtube':
         return checkList(v, path, errors, (x, p) => checkYoutube(x, p, errors));
+      case 'amounts':
+        return checkList(v, path, errors, (x, p) => checkAmount(x, p, errors));
       default:
         throw new Error(`schema bug: unknown type ${type}`);
     }

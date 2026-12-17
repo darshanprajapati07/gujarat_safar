@@ -300,8 +300,8 @@ test('profiles: updates keep the sign-up dates', async () => {
   await assertFails(updateDoc(ref, { acceptedTermsAt: new Date(0), updatedAt: serverTimestamp() }));
 });
 
-test('music: public reads verified only; only verifiers write', async () => {
-  for (const col of ['singers', 'tracks', 'playlists']) {
+test('music and food stalls: public reads verified only; only verifiers write', async () => {
+  for (const col of ['singers', 'tracks', 'playlists', 'stalls']) {
     await env.withSecurityRulesDisabled(async (ctx) => {
       await setDoc(doc(ctx.firestore(), `${col}/v`), { status: 'verified' });
       await setDoc(doc(ctx.firestore(), `${col}/u`), { status: 'unverified' });
@@ -318,6 +318,10 @@ test('music: public reads verified only; only verifiers write', async () => {
 
 test('dance practice can be backed up', async () => {
   await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup({ dance_progress_v1: '[]' })));
+});
+
+test('dishes tasted can be backed up', async () => {
+  await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup({ food_progress_v1: '[]' })));
 });
 
 test('the music library can be backed up', async () => {
