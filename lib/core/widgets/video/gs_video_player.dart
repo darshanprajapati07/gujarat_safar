@@ -21,6 +21,7 @@ class GSVideoPlayer extends StatefulWidget {
     required this.videoUrl,
     required this.label,
     this.posterUrl,
+    this.learning = false,
   });
 
   final String? videoUrl;
@@ -29,6 +30,9 @@ class GSVideoPlayer extends StatefulWidget {
   final String label;
 
   final String? posterUrl;
+
+  /// Adds slow speeds and a mirror view, to follow dance steps.
+  final bool learning;
 
   @override
   State<GSVideoPlayer> createState() => _GSVideoPlayerState();
@@ -44,6 +48,7 @@ class _GSVideoPlayerState extends State<GSVideoPlayer>
 
   VideoPlayerController? _controller;
   _Phase _phase = _Phase.idle;
+  bool _mirrored = false;
 
   @override
   void initState() {
@@ -105,7 +110,8 @@ class _GSVideoPlayerState extends State<GSVideoPlayer>
     await Navigator.of(context, rootNavigator: true).push(
       MaterialPageRoute<void>(
         fullscreenDialog: true,
-        builder: (BuildContext context) => _FullscreenVideo(controller: c),
+        builder: (BuildContext context) =>
+            _FullscreenVideo(controller: c, mirrored: _mirrored),
       ),
     );
     await SystemChrome.setPreferredOrientations(
@@ -136,6 +142,12 @@ class _GSVideoPlayerState extends State<GSVideoPlayer>
               ),
             ),
             if (ready) _Controls(controller: c, onFullscreen: _openFullscreen),
+            if (ready && widget.learning)
+              _LearningBar(
+                controller: c,
+                mirrored: _mirrored,
+                onMirror: (bool v) => setState(() => _mirrored = v),
+              ),
           ],
         ),
       ),
@@ -150,7 +162,10 @@ class _GSVideoPlayerState extends State<GSVideoPlayer>
     if (ready != null) {
       return Semantics(
         label: widget.label,
-        child: GestureDetector(onTap: _toggle, child: VideoPlayer(ready)),
+        child: GestureDetector(
+          onTap: _toggle,
+          child: Transform.flip(flipX: _mirrored, child: VideoPlayer(ready)),
+        ),
       );
     }
     switch (_phase) {
@@ -323,10 +338,65 @@ class _Controls extends StatelessWidget {
   }
 }
 
-class _FullscreenVideo extends StatelessWidget {
-  const _FullscreenVideo({required this.controller});
+/// Slower speeds, and a mirror so the learner's left matches the teacher's
+/// side of the screen.
+class _LearningBar extends StatelessWidget {
+  const _LearningBar({
+    required this.controller,
+    required this.mirrored,
+    required this.onMirror,
+  });
 
   final VideoPlayerController controller;
+  final bool mirrored;
+  final ValueChanged<bool> onMirror;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    return Container(
+      width: double.infinity,
+      color: AppColors.warmWhite,
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.sm,
+        0,
+        AppSpacing.sm,
+        AppSpacing.xs,
+      ),
+      child: ValueListenableBuilder<VideoPlayerValue>(
+        valueListenable: controller,
+        builder: (BuildContext context, VideoPlayerValue value, Widget? _) =>
+            Wrap(
+              spacing: AppSpacing.xs,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: <Widget>[
+                for (final double s in const <double>[0.5, 0.75, 1])
+                  ChoiceChip(
+                    label: Text('$s×'.replaceFirst('.0', '')),
+                    tooltip: '${l10n.videoSpeed}: $s×',
+                    selected: value.playbackSpeed == s,
+                    onSelected: (_) => controller.setPlaybackSpeed(s),
+                  ),
+                FilterChip(
+                  avatar: const Icon(Icons.flip_rounded, size: 18),
+                  label: Text(l10n.videoMirror),
+                  tooltip: l10n.videoMirrorHint,
+                  selected: mirrored,
+                  showCheckmark: false,
+                  onSelected: onMirror,
+                ),
+              ],
+            ),
+      ),
+    );
+  }
+}
+
+class _FullscreenVideo extends StatelessWidget {
+  const _FullscreenVideo({required this.controller, this.mirrored = false});
+
+  final VideoPlayerController controller;
+  final bool mirrored;
 
   @override
   Widget build(BuildContext context) {
@@ -345,7 +415,10 @@ class _FullscreenVideo extends StatelessWidget {
                   child: GestureDetector(
                     onTap: () =>
                     value.isPlaying ? controller.pause() : controller.play(),
-                    child: VideoPlayer(controller),
+                    child: Transform.flip(
+                      flipX: mirrored,
+                      child: VideoPlayer(controller),
+                    ),
                   ),
                 ),
               ),

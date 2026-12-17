@@ -1,4 +1,5 @@
 import 'culture_category.dart';
+import 'dance_info.dart';
 import 'featured_item.dart';
 import 'localized_text.dart';
 import 'verification_status.dart';
@@ -36,6 +37,7 @@ class CultureItem {
     this.entry,
     this.howToReach,
     this.mapQuery,
+    this.dance,
   });
 
   final String id;
@@ -84,6 +86,9 @@ class CultureItem {
   /// What to search for in Maps, e.g. "Dholavira, Kutch, Gujarat". When
   /// missing, the title and location are used.
   final String? mapQuery;
+
+  /// Set for dances only (category [CultureCategory.folkDance]).
+  final DanceInfo? dance;
 
   bool get isPlace => category == CultureCategory.places;
 }

@@ -1589,7 +1589,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyAccountBody =>
-      'The profile you fill in at sign-up (your name, where you\'re from, and if you give them your city, mobile number, age group, interests and “About me”) is stored in Google Firebase; only you can read or change it, not even the team. Your mobile number is never used to call or text you. Your saved items, journey, visited places, trips and music library (liked and recently played songs, followed singers, playlists) are also backed up to your account, so they come back on a new phone. Suggestions you send are stored with your account ID for the Gujarat Safar team to review. Deleting your account (Profile → Delete account) removes your profile, backup and suggestions.';
+      'The profile you fill in at sign-up (your name, where you\'re from, and if you give them your city, mobile number, age group, interests and “About me”) is stored in Google Firebase; only you can read or change it, not even the team. Your mobile number is never used to call or text you. Your saved items, journey, visited places, trips and music library (liked and recently played songs, followed singers, playlists) and dance practice are also backed up to your account, so they come back on a new phone. Suggestions you send are stored with your account ID for the Gujarat Safar team to review. Deleting your account (Profile → Delete account) removes your profile, backup and suggestions.';
 
   @override
   String signupStepOf(int step, int total) {
@@ -3033,4 +3033,329 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get musicClearSearch => 'Clear the search';
+
+  @override
+  String get danceHeroTitle => 'Gujarat in step';
+
+  @override
+  String get danceHeroBody =>
+      'The circle of garba, the sticks of raas, the dances of every village: discover them, catch the beat and join in.';
+
+  @override
+  String danceStat(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n dances',
+      one: '1 dance',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String danceStatLearned(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n I know',
+      one: '1 I know',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get dancePractise => 'Catch the beat';
+
+  @override
+  String get dancePractiseThis => 'Practise this taal';
+
+  @override
+  String get danceLampsTitle => 'Nine lamps for nine nights';
+
+  @override
+  String get danceLampsBody => 'Practise for a minute a day and light a lamp.';
+
+  @override
+  String danceLampsCount(int n) {
+    return '$n of 9 lamps lit';
+  }
+
+  @override
+  String get danceLampsDone => 'Wonderful! All nine lamps are glowing.';
+
+  @override
+  String get danceLampLit => 'Today\'s lamp is lit!';
+
+  @override
+  String get danceFeatured => 'In the chowk today';
+
+  @override
+  String get danceAll => 'All dances';
+
+  @override
+  String get danceAllChip => 'All';
+
+  @override
+  String get danceFilterRegion => 'Region';
+
+  @override
+  String get danceFilterWho => 'Who dances';
+
+  @override
+  String get danceNoMatch => 'No dance matches this choice.';
+
+  @override
+  String get danceClearFilters => 'Clear choices';
+
+  @override
+  String danceProgress(int total, int seen) {
+    return 'You\'ve discovered $seen of $total dances';
+  }
+
+  @override
+  String get danceProgressAll => 'Wonderful! You\'ve discovered every dance';
+
+  @override
+  String get danceProgressNone =>
+      'Open a dance to earn its stamp in your passport';
+
+  @override
+  String get danceSongsTitle => 'Songs to dance to';
+
+  @override
+  String get danceEventsTitle => 'Where to see it or join in';
+
+  @override
+  String get danceEmptyTitle => 'Dances are being added';
+
+  @override
+  String get danceEmptyBody =>
+      'Our team adds each dance after checking it with a reliable source. Meanwhile, practise the beat.';
+
+  @override
+  String get danceSuggestTitle => 'Is your village\'s dance missing?';
+
+  @override
+  String get danceSuggestBody =>
+      'Who dances it, when, and to which instruments: tell us. Our team checks it and adds it.';
+
+  @override
+  String get danceSuggestButton => 'Suggest a dance';
+
+  @override
+  String get danceTypeGarba => 'Garba';
+
+  @override
+  String get danceTypeRaas => 'Raas';
+
+  @override
+  String get danceTypeAdivasi => 'Adivasi dance';
+
+  @override
+  String get danceTypeWork => 'Dance of work';
+
+  @override
+  String get danceTypeDevotional => 'Devotional dance';
+
+  @override
+  String get danceTypeTheatre => 'Folk theatre';
+
+  @override
+  String get danceTypeOther => 'Other';
+
+  @override
+  String get danceFormCircle => 'In a circle';
+
+  @override
+  String get danceFormRows => 'In facing rows';
+
+  @override
+  String get danceFormPairs => 'In pairs';
+
+  @override
+  String get danceFormSeated => 'Sitting';
+
+  @override
+  String get danceFormFree => 'Freely';
+
+  @override
+  String get danceByWomen => 'Women';
+
+  @override
+  String get danceByMen => 'Men';
+
+  @override
+  String get danceByEveryone => 'Women and men';
+
+  @override
+  String get danceHandsClaps => 'Claps';
+
+  @override
+  String get danceHandsSticks => 'Dandiya sticks';
+
+  @override
+  String get danceHandsCymbals => 'Manjira cymbals';
+
+  @override
+  String get danceHandsPoles => 'Tippani rods';
+
+  @override
+  String get danceHandsSwords => 'Swords';
+
+  @override
+  String get danceHandsEmpty => 'Nothing';
+
+  @override
+  String get dancePaceSlow => 'Slow';
+
+  @override
+  String get dancePaceMedium => 'Medium';
+
+  @override
+  String get dancePaceFast => 'Fast';
+
+  @override
+  String get dancePaceRising => 'Slow, then faster';
+
+  @override
+  String get danceFactsTitle => 'At a glance';
+
+  @override
+  String get danceFactWho => 'Who dances';
+
+  @override
+  String get danceFactForm => 'Formation';
+
+  @override
+  String get danceFactHands => 'In the hands';
+
+  @override
+  String get danceFactPace => 'Pace';
+
+  @override
+  String get danceFactCommunity => 'Community';
+
+  @override
+  String get danceFactWhen => 'When';
+
+  @override
+  String get danceFactRegion => 'Region';
+
+  @override
+  String get danceTaalTitle => 'Taal';
+
+  @override
+  String danceTaalBeats(int n) {
+    return '$n beats in one round';
+  }
+
+  @override
+  String get danceStepsTitle => 'How to dance it';
+
+  @override
+  String get danceStepsNote =>
+      'Steps vary from village to village and teacher to teacher.';
+
+  @override
+  String get danceWearTitle => 'What they wear';
+
+  @override
+  String get danceInstrumentsTitle => 'Instruments';
+
+  @override
+  String get danceSectionHow => 'How it is danced';
+
+  @override
+  String get danceSectionPeople => 'Dancers and groups';
+
+  @override
+  String get danceWatch => 'Watch and learn';
+
+  @override
+  String get danceKnow => 'I know this dance';
+
+  @override
+  String get danceKnowMark => 'Learned it? Mark it';
+
+  @override
+  String get danceKnowUndo => 'Tap to remove the mark';
+
+  @override
+  String get videoMirror => 'Mirror';
+
+  @override
+  String get videoMirrorHint =>
+      'Swap left and right, to follow along face to face';
+
+  @override
+  String get videoSpeed => 'Speed';
+
+  @override
+  String get practiceTitle => 'Taal practice';
+
+  @override
+  String get practiceIntro => 'Step with the lamps. Clap on the marked ones.';
+
+  @override
+  String get practiceStart => 'Start';
+
+  @override
+  String get practiceStop => 'Stop';
+
+  @override
+  String get practiceTwoClaps => 'Two claps';
+
+  @override
+  String get practiceThreeClaps => 'Three claps';
+
+  @override
+  String get practicePattern => 'Where to clap';
+
+  @override
+  String get practiceMoveClaps =>
+      'Tap a lamp to add or remove a clap. Every village and teacher has their own way, so set it to match yours.';
+
+  @override
+  String practiceBeatClap(int n) {
+    return 'Beat $n, clap';
+  }
+
+  @override
+  String practiceBeatPlain(int n) {
+    return 'Beat $n';
+  }
+
+  @override
+  String practiceBeats(int n) {
+    return 'Beats: $n';
+  }
+
+  @override
+  String get practiceBeatsMore => 'One more beat';
+
+  @override
+  String get practiceBeatsLess => 'One beat less';
+
+  @override
+  String practiceTempo(int n) {
+    return '$n beats a minute';
+  }
+
+  @override
+  String get practiceRising => 'Get faster little by little';
+
+  @override
+  String get practiceRisingBody => 'Like garba: a slow start, then a whirl.';
+
+  @override
+  String get practiceSound => 'Sound';
+
+  @override
+  String get practiceSoundOn => 'Turn the sound on';
+
+  @override
+  String get practiceSoundOff => 'Turn the sound off';
+
+  @override
+  String get practiceBuzz => 'Buzz on every clap';
 }

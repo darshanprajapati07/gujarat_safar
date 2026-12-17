@@ -102,10 +102,12 @@ class ListenCard extends ConsumerWidget {
                             color: AppColors.maroon,
                           ),
                           const SizedBox(width: AppSpacing.xxs),
-                          Text(
-                            l10n.listenTitle,
-                            style: AppTextStyles.title.copyWith(
-                              color: AppColors.maroon,
+                          Flexible(
+                            child: Text(
+                              l10n.listenTitle,
+                              style: AppTextStyles.title.copyWith(
+                                color: AppColors.maroon,
+                              ),
                             ),
                           ),
                         ],

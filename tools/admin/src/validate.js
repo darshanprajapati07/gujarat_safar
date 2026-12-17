@@ -1,6 +1,6 @@
 'use strict';
 
-const { SCHEMAS, REGIONS } = require('./schema');
+const { SCHEMAS, REGIONS, DANCE_FIELDS } = require('./schema');
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const MAX_TEXT = 20000;
@@ -221,6 +221,12 @@ function checkField(type, v, path, errors) {
         if (Number.isInteger(v) && v > 0 && v < 1e7) return v;
         errors.push(`${path}: must be a positive whole number`);
         return undefined;
+      case 'ints':
+        return checkList(v, path, errors, (x, p) => {
+          if (Number.isInteger(x) && x > 0 && x < 1e7) return x;
+          errors.push(`${p}: must be a positive whole number`);
+          return undefined;
+        });
       case 'year': {
         const now = new Date().getUTCFullYear();
         if (Number.isInteger(v) && v >= 1900 && v <= now) return v;
@@ -254,6 +260,30 @@ function checkField(type, v, path, errors) {
   return checkList(v, path, errors, (x, p) => checkRef(x, type.refs, p, errors));
 }
 
+/** A dance's extra details: only on dances, and a taal that adds up. */
+function checkDance(clean, at, errors) {
+  if (clean.category !== 'folkDance') {
+    const stray = DANCE_FIELDS.filter((f) => f in clean);
+    if (stray.length) errors.push(`${at}: ${stray.join(', ')} only for category "folkDance"`);
+    return;
+  }
+  if (clean.beats !== undefined && (clean.beats < 2 || clean.beats > 16)) {
+    errors.push(`${at}.beats: must be 2 to 16`);
+  }
+  if (clean.tempo !== undefined && (clean.tempo < 40 || clean.tempo > 240)) {
+    errors.push(`${at}.tempo: must be 40 to 240 beats a minute`);
+  }
+  if (clean.clapBeats) {
+    if (clean.beats === undefined) errors.push(`${at}.clapBeats: needs beats`);
+    else if (clean.clapBeats.some((c) => c > clean.beats)) {
+      errors.push(`${at}.clapBeats: no beat can be above ${clean.beats}`);
+    }
+    if (new Set(clean.clapBeats).size !== clean.clapBeats.length) {
+      errors.push(`${at}.clapBeats: lists a beat twice`);
+    }
+  }
+}
+
 /** Checks one document. `clean` is the normalised copy that gets stored. */
 function validateDoc(collection, id, raw) {
   const schema = SCHEMAS[collection];
@@ -284,6 +314,7 @@ function validateDoc(collection, id, raw) {
   if (clean.startDate && clean.endDate && clean.endDate < clean.startDate) {
     errors.push(`${at}.endDate: must not be before startDate`);
   }
+  if (collection === 'culture') checkDance(clean, at, errors);
   return { errors, clean };
 }
 

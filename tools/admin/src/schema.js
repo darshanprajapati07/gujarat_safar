@@ -37,12 +37,25 @@ const MUSIC_OCCASIONS = [
   'morning', 'evening', 'bedtime',
 ];
 
+// What makes a culture item a dance (lib/models/dance_info.dart): keep the
+// names in step.
+const DANCE_TYPES = ['garba', 'raas', 'adivasi', 'work', 'devotional', 'theatre', 'other'];
+const DANCE_FORMATIONS = ['circle', 'rows', 'pairs', 'seated', 'free'];
+const DANCED_BY = ['women', 'men', 'everyone'];
+const DANCE_HANDS = ['claps', 'sticks', 'cymbals', 'poles', 'swords', 'empty'];
+const DANCE_PACES = ['slow', 'medium', 'fast', 'rising'];
+const DANCE_FIELDS = [
+  'danceType', 'formation', 'dancedBy', 'inHands', 'pace', 'danceRegion',
+  'community', 'whenDanced', 'taalName', 'beats', 'clapBeats', 'tempo',
+  'steps', 'womenWear', 'menWear', 'instruments',
+];
+
 const ref = (...kinds) => ({ ref: kinds });
 const refs = (...kinds) => ({ refs: kinds });
 const oneOf = (...values) => ({ oneOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
-// 'int', 'year' (1900 to this year), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]), oneOf, ref, refs.
+// 'int', 'ints' (list), 'year' (1900 to this year), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]), oneOf, ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
   regions: {
@@ -92,6 +105,24 @@ const SCHEMAS = {
       entry: 'text',
       howToReach: 'text',
       mapQuery: 'str',
+      // Only for dances (category 'folkDance'): DANCE_FIELDS. All optional.
+      danceType: oneOf(...DANCE_TYPES),
+      formation: oneOf(...DANCE_FORMATIONS),
+      dancedBy: oneOf(...DANCED_BY),
+      inHands: oneOf(...DANCE_HANDS),
+      pace: oneOf(...DANCE_PACES),
+      danceRegion: oneOf(...REGIONS),
+      community: 'text',
+      whenDanced: 'text',
+      // The taal: beats in one round (2-16), and which of them are clapped.
+      taalName: 'text',
+      beats: 'int',
+      clapBeats: 'ints',
+      tempo: 'int',
+      steps: 'texts',
+      womenWear: 'text',
+      menWear: 'text',
+      instruments: 'texts',
     },
   },
   artisans: {
@@ -358,5 +389,5 @@ function refFields(collection) {
 
 module.exports = {
   SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
-  KIND_COLLECTION, refFields,
+  KIND_COLLECTION, DANCE_FIELDS, refFields,
 };

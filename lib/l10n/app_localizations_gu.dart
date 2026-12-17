@@ -1568,7 +1568,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get privacyAccountBody =>
-      'સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો, યાત્રાઓ અને મારું સંગીત (ગમતાં અને હમણાં સાંભળેલાં ગીતો, ફૉલો કરેલા ગાયકો, યાદીઓ) પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.';
+      'સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો, યાત્રાઓ અને મારું સંગીત (ગમતાં અને હમણાં સાંભળેલાં ગીતો, ફૉલો કરેલા ગાયકો, યાદીઓ) અને નૃત્યનો અભ્યાસ પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.';
 
   @override
   String signupStepOf(int step, int total) {
@@ -2958,4 +2958,330 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get musicClearSearch => 'શોધ સાફ કરો';
+
+  @override
+  String get danceHeroTitle => 'તાલે તાલે ગુજરાત';
+
+  @override
+  String get danceHeroBody =>
+      'ગરબાનું વર્તુળ, રાસના દાંડિયા, ગામેગામનાં લોકનૃત્યો: જાણો, તાલ પકડો અને જોડાઓ.';
+
+  @override
+  String danceStat(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n નૃત્યો',
+      one: '1 નૃત્ય',
+      zero: '$n નૃત્યો',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String danceStatLearned(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n આવડે છે',
+      one: '1 આવડે છે',
+      zero: '$n આવડે છે',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get dancePractise => 'તાલ પકડો';
+
+  @override
+  String get dancePractiseThis => 'આ તાલનો અભ્યાસ કરો';
+
+  @override
+  String get danceLampsTitle => 'નવ રાતના નવ દીવા';
+
+  @override
+  String get danceLampsBody =>
+      'દરરોજ એક મિનિટ અભ્યાસ કરો અને એક દીવો પ્રગટાવો.';
+
+  @override
+  String danceLampsCount(int n) {
+    return '9માંથી $n દીવા પ્રગટ્યા';
+  }
+
+  @override
+  String get danceLampsDone => 'વાહ! નવે નવ દીવા ઝળહળે છે.';
+
+  @override
+  String get danceLampLit => 'આજનો દીવો પ્રગટ્યો!';
+
+  @override
+  String get danceFeatured => 'ચોકમાં આજે';
+
+  @override
+  String get danceAll => 'બધાં નૃત્યો';
+
+  @override
+  String get danceAllChip => 'બધાં';
+
+  @override
+  String get danceFilterRegion => 'પ્રદેશ';
+
+  @override
+  String get danceFilterWho => 'કોણ રમે';
+
+  @override
+  String get danceNoMatch => 'આ પસંદગીમાં કોઈ નૃત્ય નથી.';
+
+  @override
+  String get danceClearFilters => 'પસંદગી હટાવો';
+
+  @override
+  String danceProgress(int total, int seen) {
+    return 'તમે $totalમાંથી $seen નૃત્યો શોધ્યાં';
+  }
+
+  @override
+  String get danceProgressAll => 'વાહ! તમે બધાં નૃત્યો શોધી લીધાં';
+
+  @override
+  String get danceProgressNone =>
+      'નૃત્ય ખોલો અને તમારા પાસપોર્ટમાં સિક્કો મેળવો';
+
+  @override
+  String get danceSongsTitle => 'રમવા માટેનાં ગીતો';
+
+  @override
+  String get danceEventsTitle => 'ક્યાં જોવા કે રમવા મળશે';
+
+  @override
+  String get danceEmptyTitle => 'નૃત્યોની માહિતી ઉમેરાઈ રહી છે';
+
+  @override
+  String get danceEmptyBody =>
+      'અમારી ટીમ દરેક નૃત્ય વિશ્વસનીય સ્ત્રોત સાથે તપાસીને ઉમેરે છે. ત્યાં સુધી તાલનો અભ્યાસ કરો.';
+
+  @override
+  String get danceSuggestTitle => 'તમારા ગામનું નૃત્ય ખૂટે છે?';
+
+  @override
+  String get danceSuggestBody =>
+      'કોણ રમે છે, ક્યારે રમે છે, કયા વાદ્ય વાગે છે: અમને જણાવો. અમારી ટીમ તપાસીને ઉમેરશે.';
+
+  @override
+  String get danceSuggestButton => 'નૃત્ય સૂચવો';
+
+  @override
+  String get danceTypeGarba => 'ગરબા';
+
+  @override
+  String get danceTypeRaas => 'રાસ';
+
+  @override
+  String get danceTypeAdivasi => 'આદિવાસી નૃત્ય';
+
+  @override
+  String get danceTypeWork => 'શ્રમનું નૃત્ય';
+
+  @override
+  String get danceTypeDevotional => 'ભક્તિ નૃત્ય';
+
+  @override
+  String get danceTypeTheatre => 'લોકનાટ્ય';
+
+  @override
+  String get danceTypeOther => 'અન્ય';
+
+  @override
+  String get danceFormCircle => 'ગોળાકારે';
+
+  @override
+  String get danceFormRows => 'સામસામી હરોળમાં';
+
+  @override
+  String get danceFormPairs => 'જોડીમાં';
+
+  @override
+  String get danceFormSeated => 'બેસીને';
+
+  @override
+  String get danceFormFree => 'છૂટથી';
+
+  @override
+  String get danceByWomen => 'સ્ત્રીઓ';
+
+  @override
+  String get danceByMen => 'પુરુષો';
+
+  @override
+  String get danceByEveryone => 'સ્ત્રી-પુરુષ સૌ';
+
+  @override
+  String get danceHandsClaps => 'તાળી';
+
+  @override
+  String get danceHandsSticks => 'દાંડિયા';
+
+  @override
+  String get danceHandsCymbals => 'મંજીરા';
+
+  @override
+  String get danceHandsPoles => 'ટિપ્પણી';
+
+  @override
+  String get danceHandsSwords => 'તલવાર';
+
+  @override
+  String get danceHandsEmpty => 'ખાલી હાથ';
+
+  @override
+  String get dancePaceSlow => 'ધીમી';
+
+  @override
+  String get dancePaceMedium => 'મધ્યમ';
+
+  @override
+  String get dancePaceFast => 'ઝડપી';
+
+  @override
+  String get dancePaceRising => 'ધીમેથી ઝડપી';
+
+  @override
+  String get danceFactsTitle => 'એક નજરે';
+
+  @override
+  String get danceFactWho => 'કોણ રમે';
+
+  @override
+  String get danceFactForm => 'ગોઠવણ';
+
+  @override
+  String get danceFactHands => 'હાથમાં';
+
+  @override
+  String get danceFactPace => 'ગતિ';
+
+  @override
+  String get danceFactCommunity => 'સમુદાય';
+
+  @override
+  String get danceFactWhen => 'ક્યારે';
+
+  @override
+  String get danceFactRegion => 'પ્રદેશ';
+
+  @override
+  String get danceTaalTitle => 'તાલ';
+
+  @override
+  String danceTaalBeats(int n) {
+    return 'એક આવર્તનમાં $n માત્રા';
+  }
+
+  @override
+  String get danceStepsTitle => 'કેવી રીતે રમાય';
+
+  @override
+  String get danceStepsNote => 'સ્ટેપ ગામ અને શીખવનાર પ્રમાણે બદલાય છે.';
+
+  @override
+  String get danceWearTitle => 'પહેરવેશ';
+
+  @override
+  String get danceInstrumentsTitle => 'વાદ્યો';
+
+  @override
+  String get danceSectionHow => 'નૃત્યની રીત';
+
+  @override
+  String get danceSectionPeople => 'કલાકારો અને મંડળીઓ';
+
+  @override
+  String get danceWatch => 'નૃત્ય જુઓ અને શીખો';
+
+  @override
+  String get danceKnow => 'મને આ આવડે છે';
+
+  @override
+  String get danceKnowMark => 'આવડી ગયું? નોંધો';
+
+  @override
+  String get danceKnowUndo => 'નોંધ હટાવવા ટેપ કરો';
+
+  @override
+  String get videoMirror => 'અરીસાની જેમ';
+
+  @override
+  String get videoMirrorHint => 'ડાબું-જમણું ઉલટાવો, જેથી સામે જોઈને શીખી શકાય';
+
+  @override
+  String get videoSpeed => 'ઝડપ';
+
+  @override
+  String get practiceTitle => 'તાલનો અભ્યાસ';
+
+  @override
+  String get practiceIntro => 'દીવા સાથે પગલાં લો. હાથના નિશાન પર તાળી પાડો.';
+
+  @override
+  String get practiceStart => 'શરૂ કરો';
+
+  @override
+  String get practiceStop => 'રોકો';
+
+  @override
+  String get practiceTwoClaps => 'બે તાળી';
+
+  @override
+  String get practiceThreeClaps => 'ત્રણ તાળી';
+
+  @override
+  String get practicePattern => 'તાળીની ગોઠવણ';
+
+  @override
+  String get practiceMoveClaps =>
+      'દીવા પર ટેપ કરો: તાળી ઉમેરો કે હટાવો. દરેક ગામ અને ગુરુની રીત જુદી હોય છે, એટલે તમારી રીત પ્રમાણે ગોઠવો.';
+
+  @override
+  String practiceBeatClap(int n) {
+    return 'માત્રા $n, તાળી';
+  }
+
+  @override
+  String practiceBeatPlain(int n) {
+    return 'માત્રા $n';
+  }
+
+  @override
+  String practiceBeats(int n) {
+    return 'માત્રા: $n';
+  }
+
+  @override
+  String get practiceBeatsMore => 'એક માત્રા વધારો';
+
+  @override
+  String get practiceBeatsLess => 'એક માત્રા ઘટાડો';
+
+  @override
+  String practiceTempo(int n) {
+    return 'મિનિટે $n માત્રા';
+  }
+
+  @override
+  String get practiceRising => 'ધીમે ધીમે ઝડપ વધારો';
+
+  @override
+  String get practiceRisingBody => 'ગરબાની જેમ: ધીમી શરૂઆત, પછી રમઝટ.';
+
+  @override
+  String get practiceSound => 'અવાજ';
+
+  @override
+  String get practiceSoundOn => 'અવાજ ચાલુ કરો';
+
+  @override
+  String get practiceSoundOff => 'અવાજ બંધ કરો';
+
+  @override
+  String get practiceBuzz => 'તાળી પર ફોન ધ્રૂજે';
 }

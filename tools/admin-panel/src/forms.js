@@ -1,4 +1,4 @@
-import { REGIONS, SCHEMAS } from '../../admin/src/schema.js';
+import { DANCE_FIELDS, REGIONS, SCHEMAS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 import { STORAGE_ON, libraryFiles } from './media.js';
 
@@ -30,6 +30,11 @@ const NAMES = {
   traditional: 'Traditional song', live: 'Live recording', place: 'Village or town', language: 'Language or dialect',
   instruments: 'Instruments', lyrics: 'Lyrics', rightsNote: 'Permission to play it', downloadable: 'Users may download it',
   isGroup: 'Group, not one person', tracks: 'Songs', event: 'Festival',
+  danceType: 'Kind of dance', formation: 'How the dancers stand', dancedBy: 'Who dances',
+  inHands: 'In their hands', pace: 'Pace', danceRegion: 'Region it comes from', community: 'Community',
+  whenDanced: 'When it is danced', taalName: 'Name of the taal', beats: 'Beats in one round',
+  clapBeats: 'Clapped beats', tempo: 'Speed (beats a minute)', steps: 'Steps, in order',
+  womenWear: 'What women wear', menWear: 'What men wear',
   day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
 };
 
@@ -63,6 +68,13 @@ const HINTS = {
   traditional: 'Tick when no single author is known.',
   instruments: 'One per line: ગુજરાતી | English (English optional).',
   durationSeconds: 'Filled in by itself when you choose or link a recording.',
+  danceType: 'The app draws the dance from these choices when there is no photo, so choose only what a source says.',
+  danceRegion: 'Leave empty for a dance of all Gujarat.',
+  community: 'Only as the community is named in your source.',
+  beats: 'Matra in one round, 2 to 16. Leave empty when sources disagree.',
+  clapBeats: 'Which beats have a clap or a strike: numbers with commas, counted from 1. Leave empty when unsure.',
+  tempo: '40 to 240. The practice page starts at this speed.',
+  steps: 'One step per line: ગુજરાતી | English (English optional). The app numbers them.',
   event: 'In the three weeks before this festival the playlist moves to the top.',
 };
 
@@ -84,6 +96,7 @@ const GROUPS = [
   ['Basics', ['category', 'eventType', 'featured', 'title', 'name', 'region', 'startDate', 'endDate',
     'location', 'craft', 'craftCategory', 'availability', 'price', 'summary', 'yearsActive', 'generations', 'musicType', 'isGroup',
     'singers', 'tracks', 'occasion', 'event']],
+  ['Dance details', DANCE_FIELDS, 'culture'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
   ['Song details', ['album', 'releaseYear', 'recordingYear', 'traditional', 'live', 'lyricist', 'composer',
     'place', 'language', 'instruments', 'lyrics']],
@@ -325,6 +338,20 @@ function intW(isYear) {
   };
 }
 
+function intsW() {
+  const input = h('input', { type: 'text', inputmode: 'numeric', placeholder: 'Numbers with commas' });
+  return {
+    el: input,
+    get() {
+      const parts = input.value.split(/[\s,]+/).filter(Boolean);
+      if (!parts.length) return undefined;
+      if (parts.some((p) => !/^\d+$/.test(p))) throw new Error('only numbers, with commas between them');
+      return parts.map(Number);
+    },
+    set: (v) => { input.value = (v || []).join(', '); },
+  };
+}
+
 function dateW() {
   const input = h('input', { type: 'date', min: '2000-01-01', max: '2100-12-31' });
   return {
@@ -360,6 +387,14 @@ const OPTION_NAMES = {
   navratri: 'Navratri · નવરાત્રિ', wedding: 'Wedding · લગ્ન', uttarayan: 'Uttarayan · ઉત્તરાયણ', holi: 'Holi · હોળી',
   janmashtami: 'Janmashtami · જન્માષ્ટમી', morning: 'Morning · સવાર', evening: 'Evening · સાંજ',
   bedtime: 'Bedtime · સૂવાનો સમય',
+  adivasi: 'Adivasi dance · આદિવાસી નૃત્ય', work: 'Dance of work · શ્રમનું નૃત્ય',
+  devotional: 'Devotional dance · ભક્તિ નૃત્ય', theatre: 'Folk theatre · લોકનાટ્ય',
+  circle: 'In a circle · ગોળાકારે', rows: 'In facing rows · સામસામી હરોળ', pairs: 'In pairs · જોડીમાં',
+  seated: 'Sitting · બેસીને', free: 'Freely · છૂટથી',
+  women: 'Women · સ્ત્રીઓ', men: 'Men · પુરુષો', everyone: 'Women and men · સ્ત્રી-પુરુષ સૌ',
+  claps: 'Claps · તાળી', sticks: 'Dandiya sticks · દાંડિયા', cymbals: 'Manjira · મંજીરા',
+  poles: 'Tippani rods · ટિપ્પણી', swords: 'Swords · તલવાર', empty: 'Nothing · ખાલી હાથ',
+  slow: 'Slow · ધીમી', medium: 'Medium · મધ્યમ', fast: 'Fast · ઝડપી', rising: 'Slow, then faster · ધીમેથી ઝડપી',
 };
 
 function selectW(values) {
@@ -462,6 +497,7 @@ function make(name, type, ctx) {
     }
     if (type === 'url') return urlW(name, ctx);
     if (type === 'int' || type === 'year') return intW(type === 'year');
+    if (type === 'ints') return intsW();
     if (type === 'bool') return boolW(name, ctx.label(name));
     if (type === 'date') return dateW();
     if (type === 'images') return imagesW(ctx);
@@ -514,6 +550,7 @@ export function buildEditor(col, data, id, ctx) {
   };
 
   const sections = [];
+  let danceSec = null;
   sections.push(h('section', { class: 'fsec' }, h('h3', {}, 'Address'),
     h('div', { class: 'field' },
       h('label', {}, 'ID', h('span', { class: 'req' }, ' *')),
@@ -524,7 +561,17 @@ export function buildEditor(col, data, id, ctx) {
     if (only && only !== col) continue;
     const here = entries.filter(([n]) => names.includes(n) && !placed.has(n));
     if (!here.length) continue;
-    sections.push(h('section', { class: 'fsec' }, h('h3', {}, title), ...here.map(([n, t]) => fieldEl(n, t))));
+    const sec = h('section', { class: 'fsec' }, h('h3', {}, title), ...here.map(([n, t]) => fieldEl(n, t)));
+    if (names === DANCE_FIELDS) danceSec = sec;
+    sections.push(sec);
+  }
+  // Dance details only for dances: hidden ones are not saved.
+  const category = fields.find(([n]) => n === 'category');
+  const isDance = () => !!category && category[1].get() === 'folkDance';
+  if (danceSec) {
+    const show = () => { danceSec.hidden = !isDance(); };
+    category[1].el.addEventListener('change', show);
+    show();
   }
   const rest = entries.filter(([n]) => !placed.has(n));
   if (rest.length) {
@@ -537,6 +584,7 @@ export function buildEditor(col, data, id, ctx) {
       const raw = { id: idEl.value.trim() };
       const errors = [];
       for (const [name, w] of fields) {
+        if (danceSec && DANCE_FIELDS.includes(name) && !isDance()) continue;
         try {
           const v = w.get();
           if (v !== undefined) raw[name] = v;

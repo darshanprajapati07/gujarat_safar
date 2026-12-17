@@ -29,6 +29,8 @@ import '../../audio/presentation/audio_tracks.dart';
 import '../../audio/presentation/listen_widgets.dart';
 import '../../audio/domain/audio_track.dart';
 import '../../suggestions/domain/suggestion.dart';
+import '../../dance/presentation/dance_art.dart';
+import '../../dance/presentation/dance_detail_sections.dart';
 
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
@@ -132,14 +134,17 @@ class _Hero extends StatelessWidget {
       Localizations.localeOf(context),
     );
 
-    final Widget image = url == null
+    final Widget placeholder = item.dance == null
         ? const _HeroPlaceholder()
+        : GSDanceScene(info: item.dance!, animate: url == null);
+    final Widget image = url == null
+        ? placeholder
         : GSNetworkImage(
             url: url,
             fit: BoxFit.cover,
             width: double.infinity,
             decodeWidth: CultureConstants.heroDecodeWidth,
-            placeholder: const _HeroPlaceholder(),
+            placeholder: placeholder,
           );
 
     if (description == null) return image;
@@ -185,20 +190,28 @@ class _Body extends StatelessWidget {
 
     final String? alternateTitle = item.title.alternate(locale);
     final String? location = text(item.location);
+    final bool isDance = item.dance != null;
     final bool isDraft = !ContentPolicy.isPublishable(item.status);
 
     final List<(String, String?)> texts = <(String, String?)>[
       (l10n.cultureSectionAbout, text(item.about)),
       (l10n.cultureSectionHistory, text(item.history)),
       (
-        item.isPlace ? l10n.placeSectionHighlights : l10n.cultureSectionHowMade,
+        item.isPlace
+            ? l10n.placeSectionHighlights
+            : isDance
+            ? l10n.danceSectionHow
+            : l10n.cultureSectionHowMade,
         text(item.howItsMade),
       ),
       (l10n.cultureSectionSignificance, text(item.significance)),
     ];
     final List<(String, List<FeaturedItem>)> related =
         <(String, List<FeaturedItem>)>[
-          (l10n.cultureSectionMaker, item.makers),
+          (
+            isDance ? l10n.danceSectionPeople : l10n.cultureSectionMaker,
+            item.makers,
+          ),
           (l10n.cultureSectionProducts, item.products),
           (l10n.cultureSectionPlaces, item.places),
           (l10n.cultureSectionStories, item.stories),
@@ -216,13 +229,20 @@ class _Body extends StatelessWidget {
     final AudioTrack? listen = cultureTrack(context, item);
     final List<Widget> blocks = <Widget>[
       if (listen != null) ListenCard(track: listen),
-      ...textSections,
+      if (isDance && textSections.isNotEmpty) textSections.first,
+      if (isDance) ...danceSections(context, item),
+      ...textSections.skip(isDance ? 1 : 0),
     ];
     final String? videoUrl = item.videoUrl;
     if (videoUrl != null && videoUrl.trim().isNotEmpty) {
       blocks.add(
         GSVideoSection(
-          title: item.isPlace ? l10n.placeWatchVideo : l10n.videoWatchProcess,
+          title: item.isPlace
+              ? l10n.placeWatchVideo
+              : isDance
+              ? l10n.danceWatch
+              : l10n.videoWatchProcess,
+          learning: isDance,
           videoUrl: videoUrl,
           label: item.title.resolve(locale),
         ),
@@ -297,6 +317,13 @@ class _Body extends StatelessWidget {
               ),
             ),
           ],
+          if (isDance) ...<Widget>[
+            const SizedBox(height: AppSpacing.md),
+            Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: LearnedButton(danceId: item.id),
+            ),
+          ],
           if (item.tags.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.md),
             Wrap(
@@ -318,6 +345,7 @@ class _Body extends StatelessWidget {
             const SizedBox(height: AppSpacing.xl),
             ..._spaced(blocks),
           ],
+          if (isDance) DanceLinks(danceId: item.id),
         ],
       ),
     );

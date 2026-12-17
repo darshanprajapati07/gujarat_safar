@@ -5,7 +5,8 @@ import 'package:flutter/material.dart';
 import 'abhla.dart';
 import 'motif_colors.dart';
 
-/// Loading indicator: dancers turning in a garba circle around a mirror,
+/// Loading indicator: dancers turning in a garba circle around a mirror
+/// (counter-clockwise, as garba is danced),
 /// each skirt swirling as they step. Holds still (a calm ring) when the
 /// user has turned animations off.
 class GSGarbaLoader extends StatefulWidget {
@@ -100,7 +101,7 @@ class GarbaPainter extends CustomPainter {
 
     for (int i = 0; i < dancers; i++) {
       final double phase = i / dancers;
-      final double a = 2 * math.pi * (phase + t) - math.pi / 2;
+      final double a = 2 * math.pi * (phase - t) - math.pi / 2;
       // Garba step: a small bounce and a skirt swirl, twice per lap.
       final double step = math.sin(2 * math.pi * (t * 4 + phase));
       final Offset p = c + Offset(math.cos(a), math.sin(a)) * orbit;

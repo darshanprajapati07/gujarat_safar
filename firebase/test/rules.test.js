@@ -316,6 +316,10 @@ test('music: public reads verified only; only verifiers write', async () => {
   }
 });
 
+test('dance practice can be backed up', async () => {
+  await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup({ dance_progress_v1: '[]' })));
+});
+
 test('the music library can be backed up', async () => {
   await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup({ music_library_v1: '[]' })));
 });

@@ -3,8 +3,8 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// The user's library as stored on the device: saved items, their snapshots,
-/// the journey log, visited places, trips and the music library. Each entry is the raw value of one
-/// SharedPreferences key, so backup never needs to know the models.
+/// the journey log, visited places, trips, the music library and dance
+/// practice. Each entry is the raw value of one SharedPreferences key, so backup never needs to know the models.
 class LibrarySnapshot {
   const LibrarySnapshot(this.values);
 
@@ -24,6 +24,7 @@ class LibrarySnapshot {
     'visited_places_v1': <String>['id'],
     'trips_v1': <String>['id'],
     'music_library_v1': <String>['kind', 'id'],
+    'dance_progress_v1': <String>['kind', 'id'],
   };
 
   static const int journeyMax = 500;

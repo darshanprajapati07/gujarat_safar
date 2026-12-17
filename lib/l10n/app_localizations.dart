@@ -2801,7 +2801,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyAccountBody.
   ///
   /// In gu, this message translates to:
-  /// **'સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો, યાત્રાઓ અને મારું સંગીત (ગમતાં અને હમણાં સાંભળેલાં ગીતો, ફૉલો કરેલા ગાયકો, યાદીઓ) પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.'**
+  /// **'સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો, યાત્રાઓ અને મારું સંગીત (ગમતાં અને હમણાં સાંભળેલાં ગીતો, ફૉલો કરેલા ગાયકો, યાદીઓ) અને નૃત્યનો અભ્યાસ પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.'**
   String get privacyAccountBody;
 
   /// No description provided for @signupStepOf.
@@ -5227,6 +5227,582 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'શોધ સાફ કરો'**
   String get musicClearSearch;
+
+  /// No description provided for @danceHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાલે તાલે ગુજરાત'**
+  String get danceHeroTitle;
+
+  /// No description provided for @danceHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગરબાનું વર્તુળ, રાસના દાંડિયા, ગામેગામનાં લોકનૃત્યો: જાણો, તાલ પકડો અને જોડાઓ.'**
+  String get danceHeroBody;
+
+  /// No description provided for @danceStat.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} નૃત્યો} =1{1 નૃત્ય} other{{n} નૃત્યો}}'**
+  String danceStat(int n);
+
+  /// No description provided for @danceStatLearned.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} આવડે છે} =1{1 આવડે છે} other{{n} આવડે છે}}'**
+  String danceStatLearned(int n);
+
+  /// No description provided for @dancePractise.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાલ પકડો'**
+  String get dancePractise;
+
+  /// No description provided for @dancePractiseThis.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ તાલનો અભ્યાસ કરો'**
+  String get dancePractiseThis;
+
+  /// No description provided for @danceLampsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવ રાતના નવ દીવા'**
+  String get danceLampsTitle;
+
+  /// No description provided for @danceLampsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરરોજ એક મિનિટ અભ્યાસ કરો અને એક દીવો પ્રગટાવો.'**
+  String get danceLampsBody;
+
+  /// No description provided for @danceLampsCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'9માંથી {n} દીવા પ્રગટ્યા'**
+  String danceLampsCount(int n);
+
+  /// No description provided for @danceLampsDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાહ! નવે નવ દીવા ઝળહળે છે.'**
+  String get danceLampsDone;
+
+  /// No description provided for @danceLampLit.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજનો દીવો પ્રગટ્યો!'**
+  String get danceLampLit;
+
+  /// No description provided for @danceFeatured.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચોકમાં આજે'**
+  String get danceFeatured;
+
+  /// No description provided for @danceAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાં નૃત્યો'**
+  String get danceAll;
+
+  /// No description provided for @danceAllChip.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાં'**
+  String get danceAllChip;
+
+  /// No description provided for @danceFilterRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get danceFilterRegion;
+
+  /// No description provided for @danceFilterWho.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણ રમે'**
+  String get danceFilterWho;
+
+  /// No description provided for @danceNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ નૃત્ય નથી.'**
+  String get danceNoMatch;
+
+  /// No description provided for @danceClearFilters.
+  ///
+  /// In gu, this message translates to:
+  /// **'પસંદગી હટાવો'**
+  String get danceClearFilters;
+
+  /// No description provided for @danceProgress.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે {total}માંથી {seen} નૃત્યો શોધ્યાં'**
+  String danceProgress(int total, int seen);
+
+  /// No description provided for @danceProgressAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાહ! તમે બધાં નૃત્યો શોધી લીધાં'**
+  String get danceProgressAll;
+
+  /// No description provided for @danceProgressNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'નૃત્ય ખોલો અને તમારા પાસપોર્ટમાં સિક્કો મેળવો'**
+  String get danceProgressNone;
+
+  /// No description provided for @danceSongsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'રમવા માટેનાં ગીતો'**
+  String get danceSongsTitle;
+
+  /// No description provided for @danceEventsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાં જોવા કે રમવા મળશે'**
+  String get danceEventsTitle;
+
+  /// No description provided for @danceEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'નૃત્યોની માહિતી ઉમેરાઈ રહી છે'**
+  String get danceEmptyTitle;
+
+  /// No description provided for @danceEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'અમારી ટીમ દરેક નૃત્ય વિશ્વસનીય સ્ત્રોત સાથે તપાસીને ઉમેરે છે. ત્યાં સુધી તાલનો અભ્યાસ કરો.'**
+  String get danceEmptyBody;
+
+  /// No description provided for @danceSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ગામનું નૃત્ય ખૂટે છે?'**
+  String get danceSuggestTitle;
+
+  /// No description provided for @danceSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણ રમે છે, ક્યારે રમે છે, કયા વાદ્ય વાગે છે: અમને જણાવો. અમારી ટીમ તપાસીને ઉમેરશે.'**
+  String get danceSuggestBody;
+
+  /// No description provided for @danceSuggestButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'નૃત્ય સૂચવો'**
+  String get danceSuggestButton;
+
+  /// No description provided for @danceTypeGarba.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગરબા'**
+  String get danceTypeGarba;
+
+  /// No description provided for @danceTypeRaas.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાસ'**
+  String get danceTypeRaas;
+
+  /// No description provided for @danceTypeAdivasi.
+  ///
+  /// In gu, this message translates to:
+  /// **'આદિવાસી નૃત્ય'**
+  String get danceTypeAdivasi;
+
+  /// No description provided for @danceTypeWork.
+  ///
+  /// In gu, this message translates to:
+  /// **'શ્રમનું નૃત્ય'**
+  String get danceTypeWork;
+
+  /// No description provided for @danceTypeDevotional.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભક્તિ નૃત્ય'**
+  String get danceTypeDevotional;
+
+  /// No description provided for @danceTypeTheatre.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકનાટ્ય'**
+  String get danceTypeTheatre;
+
+  /// No description provided for @danceTypeOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'અન્ય'**
+  String get danceTypeOther;
+
+  /// No description provided for @danceFormCircle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગોળાકારે'**
+  String get danceFormCircle;
+
+  /// No description provided for @danceFormRows.
+  ///
+  /// In gu, this message translates to:
+  /// **'સામસામી હરોળમાં'**
+  String get danceFormRows;
+
+  /// No description provided for @danceFormPairs.
+  ///
+  /// In gu, this message translates to:
+  /// **'જોડીમાં'**
+  String get danceFormPairs;
+
+  /// No description provided for @danceFormSeated.
+  ///
+  /// In gu, this message translates to:
+  /// **'બેસીને'**
+  String get danceFormSeated;
+
+  /// No description provided for @danceFormFree.
+  ///
+  /// In gu, this message translates to:
+  /// **'છૂટથી'**
+  String get danceFormFree;
+
+  /// No description provided for @danceByWomen.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્ત્રીઓ'**
+  String get danceByWomen;
+
+  /// No description provided for @danceByMen.
+  ///
+  /// In gu, this message translates to:
+  /// **'પુરુષો'**
+  String get danceByMen;
+
+  /// No description provided for @danceByEveryone.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્ત્રી-પુરુષ સૌ'**
+  String get danceByEveryone;
+
+  /// No description provided for @danceHandsClaps.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાળી'**
+  String get danceHandsClaps;
+
+  /// No description provided for @danceHandsSticks.
+  ///
+  /// In gu, this message translates to:
+  /// **'દાંડિયા'**
+  String get danceHandsSticks;
+
+  /// No description provided for @danceHandsCymbals.
+  ///
+  /// In gu, this message translates to:
+  /// **'મંજીરા'**
+  String get danceHandsCymbals;
+
+  /// No description provided for @danceHandsPoles.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટિપ્પણી'**
+  String get danceHandsPoles;
+
+  /// No description provided for @danceHandsSwords.
+  ///
+  /// In gu, this message translates to:
+  /// **'તલવાર'**
+  String get danceHandsSwords;
+
+  /// No description provided for @danceHandsEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાલી હાથ'**
+  String get danceHandsEmpty;
+
+  /// No description provided for @dancePaceSlow.
+  ///
+  /// In gu, this message translates to:
+  /// **'ધીમી'**
+  String get dancePaceSlow;
+
+  /// No description provided for @dancePaceMedium.
+  ///
+  /// In gu, this message translates to:
+  /// **'મધ્યમ'**
+  String get dancePaceMedium;
+
+  /// No description provided for @dancePaceFast.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઝડપી'**
+  String get dancePaceFast;
+
+  /// No description provided for @dancePaceRising.
+  ///
+  /// In gu, this message translates to:
+  /// **'ધીમેથી ઝડપી'**
+  String get dancePaceRising;
+
+  /// No description provided for @danceFactsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક નજરે'**
+  String get danceFactsTitle;
+
+  /// No description provided for @danceFactWho.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણ રમે'**
+  String get danceFactWho;
+
+  /// No description provided for @danceFactForm.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગોઠવણ'**
+  String get danceFactForm;
+
+  /// No description provided for @danceFactHands.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાથમાં'**
+  String get danceFactHands;
+
+  /// No description provided for @danceFactPace.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગતિ'**
+  String get danceFactPace;
+
+  /// No description provided for @danceFactCommunity.
+  ///
+  /// In gu, this message translates to:
+  /// **'સમુદાય'**
+  String get danceFactCommunity;
+
+  /// No description provided for @danceFactWhen.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યારે'**
+  String get danceFactWhen;
+
+  /// No description provided for @danceFactRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get danceFactRegion;
+
+  /// No description provided for @danceTaalTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાલ'**
+  String get danceTaalTitle;
+
+  /// No description provided for @danceTaalBeats.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક આવર્તનમાં {n} માત્રા'**
+  String danceTaalBeats(int n);
+
+  /// No description provided for @danceStepsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેવી રીતે રમાય'**
+  String get danceStepsTitle;
+
+  /// No description provided for @danceStepsNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્ટેપ ગામ અને શીખવનાર પ્રમાણે બદલાય છે.'**
+  String get danceStepsNote;
+
+  /// No description provided for @danceWearTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેરવેશ'**
+  String get danceWearTitle;
+
+  /// No description provided for @danceInstrumentsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાદ્યો'**
+  String get danceInstrumentsTitle;
+
+  /// No description provided for @danceSectionHow.
+  ///
+  /// In gu, this message translates to:
+  /// **'નૃત્યની રીત'**
+  String get danceSectionHow;
+
+  /// No description provided for @danceSectionPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'કલાકારો અને મંડળીઓ'**
+  String get danceSectionPeople;
+
+  /// No description provided for @danceWatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'નૃત્ય જુઓ અને શીખો'**
+  String get danceWatch;
+
+  /// No description provided for @danceKnow.
+  ///
+  /// In gu, this message translates to:
+  /// **'મને આ આવડે છે'**
+  String get danceKnow;
+
+  /// No description provided for @danceKnowMark.
+  ///
+  /// In gu, this message translates to:
+  /// **'આવડી ગયું? નોંધો'**
+  String get danceKnowMark;
+
+  /// No description provided for @danceKnowUndo.
+  ///
+  /// In gu, this message translates to:
+  /// **'નોંધ હટાવવા ટેપ કરો'**
+  String get danceKnowUndo;
+
+  /// No description provided for @videoMirror.
+  ///
+  /// In gu, this message translates to:
+  /// **'અરીસાની જેમ'**
+  String get videoMirror;
+
+  /// No description provided for @videoMirrorHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાબું-જમણું ઉલટાવો, જેથી સામે જોઈને શીખી શકાય'**
+  String get videoMirrorHint;
+
+  /// No description provided for @videoSpeed.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઝડપ'**
+  String get videoSpeed;
+
+  /// No description provided for @practiceTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાલનો અભ્યાસ'**
+  String get practiceTitle;
+
+  /// No description provided for @practiceIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'દીવા સાથે પગલાં લો. હાથના નિશાન પર તાળી પાડો.'**
+  String get practiceIntro;
+
+  /// No description provided for @practiceStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'શરૂ કરો'**
+  String get practiceStart;
+
+  /// No description provided for @practiceStop.
+  ///
+  /// In gu, this message translates to:
+  /// **'રોકો'**
+  String get practiceStop;
+
+  /// No description provided for @practiceTwoClaps.
+  ///
+  /// In gu, this message translates to:
+  /// **'બે તાળી'**
+  String get practiceTwoClaps;
+
+  /// No description provided for @practiceThreeClaps.
+  ///
+  /// In gu, this message translates to:
+  /// **'ત્રણ તાળી'**
+  String get practiceThreeClaps;
+
+  /// No description provided for @practicePattern.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાળીની ગોઠવણ'**
+  String get practicePattern;
+
+  /// No description provided for @practiceMoveClaps.
+  ///
+  /// In gu, this message translates to:
+  /// **'દીવા પર ટેપ કરો: તાળી ઉમેરો કે હટાવો. દરેક ગામ અને ગુરુની રીત જુદી હોય છે, એટલે તમારી રીત પ્રમાણે ગોઠવો.'**
+  String get practiceMoveClaps;
+
+  /// No description provided for @practiceBeatClap.
+  ///
+  /// In gu, this message translates to:
+  /// **'માત્રા {n}, તાળી'**
+  String practiceBeatClap(int n);
+
+  /// No description provided for @practiceBeatPlain.
+  ///
+  /// In gu, this message translates to:
+  /// **'માત્રા {n}'**
+  String practiceBeatPlain(int n);
+
+  /// No description provided for @practiceBeats.
+  ///
+  /// In gu, this message translates to:
+  /// **'માત્રા: {n}'**
+  String practiceBeats(int n);
+
+  /// No description provided for @practiceBeatsMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક માત્રા વધારો'**
+  String get practiceBeatsMore;
+
+  /// No description provided for @practiceBeatsLess.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક માત્રા ઘટાડો'**
+  String get practiceBeatsLess;
+
+  /// No description provided for @practiceTempo.
+  ///
+  /// In gu, this message translates to:
+  /// **'મિનિટે {n} માત્રા'**
+  String practiceTempo(int n);
+
+  /// No description provided for @practiceRising.
+  ///
+  /// In gu, this message translates to:
+  /// **'ધીમે ધીમે ઝડપ વધારો'**
+  String get practiceRising;
+
+  /// No description provided for @practiceRisingBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગરબાની જેમ: ધીમી શરૂઆત, પછી રમઝટ.'**
+  String get practiceRisingBody;
+
+  /// No description provided for @practiceSound.
+  ///
+  /// In gu, this message translates to:
+  /// **'અવાજ'**
+  String get practiceSound;
+
+  /// No description provided for @practiceSoundOn.
+  ///
+  /// In gu, this message translates to:
+  /// **'અવાજ ચાલુ કરો'**
+  String get practiceSoundOn;
+
+  /// No description provided for @practiceSoundOff.
+  ///
+  /// In gu, this message translates to:
+  /// **'અવાજ બંધ કરો'**
+  String get practiceSoundOff;
+
+  /// No description provided for @practiceBuzz.
+  ///
+  /// In gu, this message translates to:
+  /// **'તાળી પર ફોન ધ્રૂજે'**
+  String get practiceBuzz;
 }
 
 class _AppLocalizationsDelegate

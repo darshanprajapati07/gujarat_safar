@@ -41,3 +41,28 @@ test('setRole validates and applies claims', async () => {
   assert.deepEqual(ok.errors, []);
   assert.deepEqual(calls, [['u1', { role: 'verifier', selfVerify: true }]]);
 });
+test('dance details are checked, and only dances can have them', () => {
+  const { validateDoc } = require('../src/validate');
+  const base = { title: { gu: 'x' }, category: 'folkDance' };
+  const errs = (o) => validateDoc('culture', 'a', { ...base, ...o }).errors;
+  assert.deepEqual(errs({ danceType: 'raas', beats: 8, clapBeats: [1, 3], tempo: 90, steps: [{ gu: 'y' }] }), []);
+  assert.ok(errs({ danceType: 'disco' }).length);
+  assert.ok(errs({ beats: 17 }).some((e) => e.includes('2 to 16')));
+  assert.ok(errs({ beats: 4, clapBeats: [5] }).some((e) => e.includes('above 4')));
+  assert.ok(errs({ beats: 4, clapBeats: [1, 1] }).some((e) => e.includes('twice')));
+  assert.ok(errs({ clapBeats: [1] }).some((e) => e.includes('needs beats')));
+  assert.ok(errs({ tempo: 500 }).length);
+  assert.ok(errs({ category: 'crafts', danceType: 'raas' }).some((e) => e.includes('only for category')));
+});
+
+test('the drafts in the repository are valid, with a source for each item', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const { parseBundle } = require('../src/validate');
+  const dir = path.join(__dirname, '..', 'drafts');
+  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
+    const r = parseBundle(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
+    assert.deepEqual(r.errors, [], f);
+    for (const i of r.items) assert.ok(i.clean.references?.length, `${f}: ${i.key} has no source`);
+  }
+});

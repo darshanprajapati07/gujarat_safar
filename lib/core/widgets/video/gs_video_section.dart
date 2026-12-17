@@ -12,12 +12,16 @@ class GSVideoSection extends StatelessWidget {
     required this.videoUrl,
     required this.label,
     this.posterUrl,
+    this.learning = false,
   });
 
   final String title;
   final String videoUrl;
   final String label;
   final String? posterUrl;
+
+  /// See [GSVideoPlayer.learning].
+  final bool learning;
 
   @override
   Widget build(BuildContext context) {
@@ -29,7 +33,12 @@ class GSVideoSection extends StatelessWidget {
           child: Text(title, style: AppTextStyles.heritageH3),
         ),
         const SizedBox(height: AppSpacing.sm),
-        GSVideoPlayer(videoUrl: videoUrl, label: label, posterUrl: posterUrl),
+        GSVideoPlayer(
+          videoUrl: videoUrl,
+          label: label,
+          posterUrl: posterUrl,
+          learning: learning,
+        ),
       ],
     );
   }

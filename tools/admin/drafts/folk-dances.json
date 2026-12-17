@@ -1,0 +1,333 @@
+{
+  "_about": "Twelve folk dances, researched 17 Dec 2026. Drafts only: a verifier who knows the dance, ideally from its own community, must check each one before publishing. Fields are left empty where sources disagree or say nothing (for example the beat count of garba and dandiya raas). Please check with care: the Padhar also have a raas with sticks (Sahapedia has videos of both); the dancers of Siddi Dhamal and Gop Raas's origin story rest on one source each. Sahapedia's article is by Dr Utpala Desai, a scholar of Gujarat's folk traditions; the Parampara Project is run for the Ministry of Culture by CEE.",
+  "culture": [
+    {
+      "id": "garba",
+      "category": "folkDance",
+      "featured": true,
+      "title": { "gu": "ગરબા", "en": "Garba" },
+      "location": { "gu": "સમગ્ર ગુજરાત", "en": "All of Gujarat" },
+      "tags": [{ "gu": "નવરાત્રિ", "en": "Navratri" }, { "gu": "યુનેસ્કો", "en": "UNESCO" }],
+      "about": {
+        "gu": "ગરબા નવરાત્રિમાં શક્તિની આરાધના માટે રમાતું ભક્તિમય નૃત્ય છે. છિદ્રોવાળા માટીના ગરબામાં દીવો પ્રગટાવાય છે, અથવા મા અંબાની છબી પધરાવાય છે, અને તેની ફરતે સૌ તાળીના તાલે ગાતાં ગાતાં ઘૂમે છે.",
+        "en": "Garba is a devotional dance for Navratri, in worship of Shakti. A lamp is lit inside an earthen pot pierced with holes, or an image of Mother Amba is placed at the centre, and everyone circles around it, singing and clapping together."
+      },
+      "significance": {
+        "gu": "2023માં યુનેસ્કોએ 'ગુજરાતના ગરબા'ને માનવજાતના અમૂર્ત સાંસ્કૃતિક વારસાની પ્રતિનિધિ યાદીમાં સ્થાન આપ્યું. ઉંમર, લિંગ કે આર્થિક સ્થિતિના ભેદ વિના સૌ એક વર્તુળમાં જોડાય છે.",
+        "en": "In 2023 UNESCO added 'Garba of Gujarat' to its Representative List of the Intangible Cultural Heritage of Humanity. People join one circle regardless of age, gender or wealth."
+      },
+      "danceType": "garba",
+      "formation": "circle",
+      "dancedBy": "everyone",
+      "inHands": "claps",
+      "pace": "rising",
+      "whenDanced": { "gu": "નવરાત્રિ", "en": "Navratri" },
+      "steps": [
+        { "gu": "ગરબા કે માતાજીની છબીની ફરતે વર્તુળ બનાવો.", "en": "Form a circle around the garbo or the image of the goddess." },
+        { "gu": "ઘડિયાળના કાંટાની ઊલટી દિશામાં, સાદાં પગલાંથી આગળ વધો.", "en": "Move counter-clockwise with simple steps." },
+        { "gu": "ગાતાં ગાતાં સૌની સાથે તાળી પાડો.", "en": "Sing, and clap in time with everyone." },
+        { "gu": "શરૂઆત ધીમી રાખો; તાલ વધે તેમ ઝડપ અને ઘૂમરી વધારો.", "en": "Begin slowly; step faster and whirl as the beat quickens." }
+      ],
+      "womenWear": { "gu": "ચણિયાચોળી", "en": "Chaniya choli" },
+      "menWear": { "gu": "કેડિયું", "en": "Kediyu" },
+      "instruments": [{ "gu": "ઢોલ", "en": "Dhol" }, { "gu": "ઢોલક", "en": "Dholak" }],
+      "references": [
+        "https://ich.unesco.org/en/RL/garba-of-gujarat-01962",
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=1983133",
+        "https://en.wikipedia.org/wiki/Garba_(dance)"
+      ]
+    },
+    {
+      "id": "dandiya-raas",
+      "category": "folkDance",
+      "featured": true,
+      "title": { "gu": "દાંડિયા રાસ", "en": "Dandiya Raas" },
+      "location": { "gu": "સૌરાષ્ટ્ર", "en": "Saurashtra" },
+      "tags": [{ "gu": "નવરાત્રિ", "en": "Navratri" }, { "gu": "જન્માષ્ટમી", "en": "Janmashtami" }],
+      "about": {
+        "gu": "લાકડાની બે દાંડીના ટકોરે તાલ આપીને રમાતો રાસ. સૌરાષ્ટ્રમાં તે ખેતી સાથે જોડાયેલો છે અને વાવણી-લણણીનો આનંદ વ્યક્ત કરે છે.",
+        "en": "A raas danced to the tap of two wooden sticks. In Saurashtra it is tied to farming and to the joy of sowing and harvest."
+      },
+      "history": {
+        "gu": "પરંપરા પ્રમાણે સૌરાષ્ટ્રમાં રાસ પુરુષો રમતા. આજે નવરાત્રિમાં સ્ત્રી-પુરુષો સાથે દાંડિયા રમે છે. ગીતોમાં ઘણી વાર શ્રીકૃષ્ણનાં ગુણગાન હોય છે.",
+        "en": "By tradition, raas in Saurashtra was danced by men. Today women and men play dandiya together at Navratri. The songs often praise Lord Krishna."
+      },
+      "danceType": "raas",
+      "formation": "circle",
+      "dancedBy": "everyone",
+      "inHands": "sticks",
+      "pace": "rising",
+      "danceRegion": "saurashtra",
+      "whenDanced": { "gu": "નવરાત્રિ, સાતમ-આઠમના મેળા અને લગ્ન", "en": "Navratri, the Satam-Atham (Janmashtami) fairs and weddings" },
+      "steps": [
+        { "gu": "દુહાથી શરૂઆત થાય છે; તેમાં તાલ હોતો નથી.", "en": "It opens with a doha, sung without a beat." },
+        { "gu": "છંદ બમણી ગતિએ ગવાય ત્યારે ખેલૈયાઓ દાંડિયાના ટકોરા સાથે પ્રવેશે છે.", "en": "As the chhand is sung at double speed, the dancers enter striking their sticks." },
+        { "gu": "રાસગીત પર વર્તુળમાં જુદી જુદી ભાત રચાય છે.", "en": "To the raas song they weave patterns in the circle." },
+        { "gu": "અંતે ફરી છંદ અને ઝડપી ચાલ સાથે પરાકાષ્ઠા આવે છે.", "en": "It ends with the chhand again and a fast finale." }
+      ],
+      "menWear": { "gu": "કેડિયું, ચોયણી, કમરે ભેટ અને માથે પાઘડી કે ભરતવાળી ટોપી", "en": "Kediyu, choyani, a bhet tied at the waist, and a turban or embroidered cap" },
+      "instruments": [
+        { "gu": "ઢોલ", "en": "Dhol" }, { "gu": "શરણાઈ", "en": "Shehnai" }, { "gu": "પાવો", "en": "Pavo (flute)" },
+        { "gu": "ઝાંઝ", "en": "Zanz" }, { "gu": "તબલાં", "en": "Tabla" }, { "gu": "હાર્મોનિયમ", "en": "Harmonium" }
+      ],
+      "references": ["https://www.sahapedia.org/raas-traditions-of-gujarat"]
+    },
+    {
+      "id": "maniyaro-raas",
+      "category": "folkDance",
+      "featured": true,
+      "title": { "gu": "મણિયારો રાસ", "en": "Maniyaro Raas" },
+      "location": { "gu": "પોરબંદર અને જૂનાગઢ", "en": "Porbandar and Junagadh" },
+      "tags": [{ "gu": "શૌર્ય રાસ", "en": "Dance of valour" }],
+      "about": {
+        "gu": "મહેર સમુદાયના પુરુષોનો શૌર્ય રાસ. વીરાસનની મુદ્રાઓ અને ઊંચા કૂદકા તેની ઓળખ છે. 'મણિયારો' નામ 11 માત્રાના અનોખા તાલ પરથી પડ્યું છે.",
+        "en": "The raas of valour, danced by men of the Maher community. Warrior poses and high leaps mark it out. It takes its name from maniyaro, a rare taal of 11 beats."
+      },
+      "howItsMade": {
+        "gu": "દાંડિયાને બદલે મહેરો વાંસની જાડી, લાંબી 'પરોણા' જોડી વાપરે છે. 'ચાબખી' નામની ચાલમાં ખેલૈયા વીજળીની ઝડપે ફરીને ઊંચે કૂદે છે.",
+        "en": "Instead of dandiya the Mahers use parona, a pair of long, thick bamboo sticks. In the move called chabakhi (whip) the dancers whirl and leap high in the air."
+      },
+      "danceType": "raas",
+      "formation": "circle",
+      "dancedBy": "men",
+      "inHands": "sticks",
+      "pace": "rising",
+      "danceRegion": "saurashtra",
+      "community": { "gu": "મહેર", "en": "Maher" },
+      "whenDanced": { "gu": "હોળી અને લગ્ન", "en": "Holi and weddings" },
+      "taalName": { "gu": "મણિયારો", "en": "Maniyaro" },
+      "beats": 11,
+      "steps": [
+        { "gu": "તાલ વિનાના દુહાથી આરંભ થાય છે.", "en": "It begins with a doha, without a beat." },
+        { "gu": "ઢોલ અને શરણાઈ શરૂ થતાં ખેલૈયા ઝડપથી પ્રવેશી હીંચ તાલમાં વર્તુળ બનાવે છે.", "en": "As dhol and shehnai strike up, the dancers rush in and form a circle to hinch taal." },
+        { "gu": "વર્તુળ બને એટલે મણિયારો તાલ અને રાસગીત શરૂ થાય છે.", "en": "Once the circle is formed, the maniyaro taal and the song begin." },
+        { "gu": "છેલ્લે છંદ પર ગતિ બમણી થાય છે અને ખેલૈયા બહાર નીકળે છે.", "en": "Finally, on the chhand, the speed doubles and the dancers leave." }
+      ],
+      "menWear": { "gu": "સફેદ આંગણી, ચોયણો અને પાઘડી; ખભાથી કમર સુધી લાલ પટ્ટો", "en": "White angani, choyano and turban, with a red sash from shoulder to waist" },
+      "instruments": [{ "gu": "ઢોલ", "en": "Dhol" }, { "gu": "શરણાઈ", "en": "Shehnai" }],
+      "references": [
+        "https://www.sahapedia.org/raas-traditions-of-gujarat",
+        "https://www.sahapedia.org/maniaro-or-maher-raas"
+      ]
+    },
+    {
+      "id": "kanabi-raas",
+      "category": "folkDance",
+      "title": { "gu": "કણબી રાસ", "en": "Kanabi Raas" },
+      "location": { "gu": "જામનગર અને રાજકોટ", "en": "Jamnagar and Rajkot" },
+      "about": {
+        "gu": "ખેડૂતોનો રાસ. ઘૂંટણિયે બેસવું, કૂદવું, પગ ઊંચા કરવા: ખેતરમાં રોજ થતી હલનચલન તેમાં દેખાય છે. ખુલ્લા ગળે ગવાતાં ગીતો બાળકૃષ્ણનાં છે.",
+        "en": "The raas of farmers. Kneeling, hopping, lifting the feet high: the movements of a day in the fields are in it. The songs, sung at full voice, tell of Krishna's childhood."
+      },
+      "danceType": "raas",
+      "formation": "circle",
+      "dancedBy": "men",
+      "inHands": "sticks",
+      "pace": "fast",
+      "danceRegion": "saurashtra",
+      "community": { "gu": "કણબી (ખેડૂત)", "en": "Kanabi (farmers)" },
+      "whenDanced": { "gu": "સાતમ-આઠમ, મેળા અને લગ્ન", "en": "Satam-Atham (Janmashtami), fairs and weddings" },
+      "menWear": { "gu": "ભરતકામવાળું કેડિયું, ચોયણી, રંગીન ભેટ, પાઘડી અને ઘૂઘરા", "en": "Embroidered kediyu, choyani, a colourful bhet, turban and ankle bells" },
+      "instruments": [
+        { "gu": "ઢોલ", "en": "Dhol" }, { "gu": "તબલાં", "en": "Tabla" }, { "gu": "ઝાંઝ", "en": "Zanz" },
+        { "gu": "પાવો", "en": "Pavo (flute)" }, { "gu": "હાર્મોનિયમ", "en": "Harmonium" }
+      ],
+      "references": ["https://www.sahapedia.org/raas-traditions-of-gujarat"]
+    },
+    {
+      "id": "talwar-raas",
+      "category": "folkDance",
+      "title": { "gu": "તલવાર રાસ", "en": "Talwar Raas" },
+      "location": { "gu": "લતીપુર, જામનગર", "en": "Latipur, Jamnagar" },
+      "about": {
+        "gu": "ઢાલ અને તલવાર સાથેનો રાસ. ભૂચર મોરીના ઐતિહાસિક યુદ્ધ (18 જુલાઈ 1591)માં વીરગતિ પામેલા યોદ્ધાઓની સ્મૃતિમાં તે રચાયો છે.",
+        "en": "A raas with sword and shield, created in memory of the warriors who fell in the battle of Bhuchar Mori (18 July 1591)."
+      },
+      "danceType": "raas",
+      "dancedBy": "men",
+      "inHands": "swords",
+      "danceRegion": "saurashtra",
+      "community": { "gu": "લતીપુરના કણબી", "en": "The Kanabis of Latipur" },
+      "menWear": { "gu": "કાળી પાઘડી અને અડધા ચહેરા પર કાળું કપડું", "en": "Black turbans, with black cloth covering half the face" },
+      "references": ["https://www.sahapedia.org/raas-traditions-of-gujarat"]
+    },
+    {
+      "id": "padhar-raas",
+      "category": "folkDance",
+      "featured": true,
+      "title": { "gu": "પઢાર રાસ", "en": "Padhar Raas" },
+      "location": { "gu": "નળ સરોવર", "en": "Nal Sarovar" },
+      "tags": [{ "gu": "મંજીરા રાસ", "en": "Manjira raas" }],
+      "about": {
+        "gu": "નળ સરોવરના કાંઠે વસતા પઢારોનો રાસ. તેની ઓળખ છે હાથમાંના મંજીરા. બેસીને આગળ-પાછળ ઝૂકતા ખેલૈયા હોડી હંકારતા નાવિકો અને ઊછળતાં મોજાંનું દૃશ્ય સર્જે છે.",
+        "en": "The raas of the Padhar, who live around Nal Sarovar. Its mark is the manjira in the dancers' hands. Sitting and swaying back and forth, the dancers become boatmen rowing through rising waves."
+      },
+      "danceType": "raas",
+      "formation": "seated",
+      "dancedBy": "men",
+      "inHands": "cymbals",
+      "pace": "fast",
+      "danceRegion": "saurashtra",
+      "community": { "gu": "પઢાર", "en": "Padhar" },
+      "steps": [
+        { "gu": "વર્તુળમાં બેસીને મંજીરા વગાડો; શરીરને આગળ નમાવી ઝડપથી પાછળ ખેંચો, જાણે હલેસાં મારતા હો.", "en": "Sit in a circle playing the manjira; bend forward and pull back quickly, as if rowing." },
+        { "gu": "જમીન પર સૂઈને મંજીરા વગાડતાં હાથ એક બાજુથી બીજી બાજુ સાથે ફેરવો.", "en": "Lie on the floor and swing the hands from side to side together, still playing." },
+        { "gu": "ધીમે ધીમે ઊભા થઈ, ઊછળતી ભરતીની જેમ વર્તુળમાં દોડો.", "en": "Rise little by little and run in a circle like a rushing tide." }
+      ],
+      "menWear": { "gu": "ચોયણી, ચમકતું આખી બાંયનું પહેરણ, બંડી અને માથે રંગીન ફેંટો", "en": "Choyani, a shiny full-sleeved shirt with a jacket, and a colourful head cloth" },
+      "instruments": [{ "gu": "મંજીરા", "en": "Manjira" }, { "gu": "ઝાંઝ", "en": "Zanz" }, { "gu": "તબલાં", "en": "Tabla" }],
+      "references": [
+        "https://www.sahapedia.org/raas-traditions-of-gujarat",
+        "https://en.wikipedia.org/wiki/Padhar_dance"
+      ]
+    },
+    {
+      "id": "hudo",
+      "category": "folkDance",
+      "title": { "gu": "હુડો", "en": "Hudo" },
+      "location": { "gu": "તરણેતર, સુરેન્દ્રનગર", "en": "Tarnetar, Surendranagar" },
+      "about": {
+        "gu": "ભરવાડ સમુદાયનું જોશીલું નૃત્ય. ઘેટાંની લડાઈ પરથી તેની પ્રેરણા મળી હોવાનું કહેવાય છે: સામસામે આવીને ખેલૈયા જોરથી તાળી આપે છે.",
+        "en": "A spirited dance of the Bharwad community. It is said to be inspired by fighting rams: dancers come face to face and clap hands with force."
+      },
+      "danceType": "raas",
+      "formation": "rows",
+      "dancedBy": "everyone",
+      "inHands": "claps",
+      "danceRegion": "saurashtra",
+      "community": { "gu": "ભરવાડ; રબારી અને કોળી પણ રમે છે", "en": "Bharwad; also danced by Rabari and Koli" },
+      "whenDanced": { "gu": "લગ્ન, મેળા, અષાઢી બીજ અને હોળી", "en": "Weddings, fairs, Ashadhi Beej and Holi" },
+      "womenWear": { "gu": "ઘેરા રંગની જીમી, કાપડું, ઓઢણી અને ચાંદીનાં ઘરેણાં", "en": "Dark jimi, kapdu and odhani, with silver jewellery" },
+      "menWear": { "gu": "ભરત ભરેલી કિનારવાળું ધોતિયું, કોટી અને રંગીન ઝાલરવાળી ટોપી", "en": "Dhoti with embroidered border, koti, and a cap with a colourful frill" },
+      "instruments": [
+        { "gu": "ઢોલ", "en": "Dhol" }, { "gu": "ઢોલક", "en": "Dholak" }, { "gu": "વાંસળી", "en": "Flute" },
+        { "gu": "મંજીરા", "en": "Manjira" }, { "gu": "હાર્મોનિયમ", "en": "Harmonium" }
+      ],
+      "references": [
+        "https://paramparaproject.org/traditions_hudo-dance.html"
+      ]
+    },
+    {
+      "id": "gop-raas",
+      "category": "folkDance",
+      "title": { "gu": "ગોપ રાસ (મિશ્ર રાસ)", "en": "Gop Raas (Mishra Raas)" },
+      "about": {
+        "gu": "શ્રીકૃષ્ણ અને ગોપીઓના રાસની કથાઓ પરથી પ્રેરિત, સ્ત્રી-પુરુષો સાથે રમતા રાસ.",
+        "en": "A raas danced by women and men together, inspired by the stories of Krishna and the gopis."
+      },
+      "history": {
+        "gu": "આ સ્વરૂપ પ્રમાણમાં નવું છે: 1961ના પ્રજાસત્તાક દિન માટે ભાવનગરનાં વિદ્યાર્થી-વિદ્યાર્થિનીઓની મંડળીએ દિલ્હીમાં તે રજૂ કર્યું હોવાનું કહેવાય છે.",
+        "en": "This form is fairly new: it is said to have begun with a troupe of Bhavnagar students, girls and boys, who performed in Delhi for Republic Day 1961."
+      },
+      "danceType": "raas",
+      "dancedBy": "everyone",
+      "inHands": "sticks",
+      "womenWear": { "gu": "ચણિયો, કાપડું કે બ્લાઉઝ અને ઓઢણી", "en": "Chaniyo, kapdu or blouse, and odhani" },
+      "menWear": { "gu": "ચોયણી, ભરત ભરેલું કેડિયું, ભેટ અને પાઘડી", "en": "Choyani, embroidered kediyu, bhet and turban" },
+      "instruments": [
+        { "gu": "ઢોલ", "en": "Dhol" }, { "gu": "ઝાંઝ", "en": "Zanz" }, { "gu": "પાવો", "en": "Pavo (flute)" },
+        { "gu": "હાર્મોનિયમ", "en": "Harmonium" }
+      ],
+      "references": ["https://www.sahapedia.org/raas-traditions-of-gujarat"]
+    },
+    {
+      "id": "tippani",
+      "category": "folkDance",
+      "featured": true,
+      "title": { "gu": "ટિપ્પણી", "en": "Tippani" },
+      "location": { "gu": "ચોરવાડ અને વેરાવળ", "en": "Chorwad and Veraval" },
+      "tags": [{ "gu": "શ્રમગીત", "en": "Work songs" }],
+      "about": {
+        "gu": "મહેનતમાંથી જન્મેલું બહેનોનું નૃત્ય. ઘરનો ચૂનાનો ધાબો ટીપતી વખતે થાક અને કંટાળો ભૂલવા ગીતો ગવાતાં; એ ટીપવાની લય જ નૃત્ય બની ગઈ.",
+        "en": "A women's dance born of hard work. Songs lightened the labour of beating a lime floor flat, and the rhythm of the beating became the dance."
+      },
+      "howItsMade": {
+        "gu": "ટિપ્પણી એટલે લાંબી લાકડી, જેના નીચલા છેડે લાકડા કે લોખંડનો ચોરસ ટુકડો હોય છે. બહેનો બે સામસામી હરોળમાં ઊભી રહી, ગાતાં ગાતાં તાલમાં જમીન પર ટીપે છે.",
+        "en": "A tippani is a long rod with a square block of wood or iron at its foot. The women stand in two facing rows and beat the floor in time as they sing."
+      },
+      "danceType": "work",
+      "formation": "rows",
+      "dancedBy": "women",
+      "inHands": "poles",
+      "danceRegion": "saurashtra",
+      "community": { "gu": "કોળી અને ખારવા", "en": "Koli and Kharva" },
+      "whenDanced": { "gu": "તહેવારો અને લગ્ન", "en": "Festivals and weddings" },
+      "instruments": [
+        { "gu": "થાળી", "en": "Thali (brass plate)" }, { "gu": "તૂરી", "en": "Turi" }, { "gu": "ઝાંઝ", "en": "Zanz" },
+        { "gu": "મંજીરા", "en": "Manjira" }, { "gu": "ઢોલ", "en": "Dhol" }, { "gu": "શરણાઈ", "en": "Shehnai" }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Tippani_Dance",
+        "https://www.indianetzone.com/the_tippani_dance_gujarat"
+      ]
+    },
+    {
+      "id": "siddi-dhamal",
+      "category": "folkDance",
+      "featured": true,
+      "title": { "gu": "સીદી ધમાલ", "en": "Siddi Dhamal" },
+      "about": {
+        "gu": "આફ્રિકન મૂળના સીદી સમુદાયની સૂફી અને પૂર્વ આફ્રિકન પરંપરાનો સંગમ. બાવા ગોર અને માઈ મિસરા જેવા સંતોની સ્મૃતિમાં તે રજૂ થાય છે.",
+        "en": "A meeting of Sufi and East African traditions, kept by the Siddi community, who trace their roots to Africa. It honours saints such as Bava Gor and Mai Misra."
+      },
+      "howItsMade": {
+        "gu": "શંખનાદથી શરૂઆત થાય છે. પછી ઢોલના ધીમા તાલ સાથે પગના ઠેકા, અને ધીમે ધીમે બધું વેગ પકડે છે. ગવાતી રચનાઓને 'ઝિક્ર' કહે છે. બેઠક ધમાલમાં શબ્દો મુખ્ય છે, નૃત્ય ધમાલમાં વાદ્યો.",
+        "en": "It opens with a conch. Slow drums and the thump of feet follow, and everything gathers speed. The songs are called zikr. In the sitting (baithaki) dhamal the words lead; in the dance dhamal, the instruments."
+      },
+      "danceType": "devotional",
+      "pace": "rising",
+      "community": { "gu": "સીદી", "en": "Siddi" },
+      "whenDanced": { "gu": "સંતોની જન્મ અને પુણ્યતિથિએ", "en": "On the birth and death anniversaries of saints" },
+      "instruments": [
+        { "gu": "મુગરમાન", "en": "Mugarman" }, { "gu": "મુસિન્ડો", "en": "Musindo" }, { "gu": "મિસર કાંગા", "en": "Misr kanga" },
+        { "gu": "ઢોલક", "en": "Dholak" }, { "gu": "હાર્મોનિયમ", "en": "Harmonium" }
+      ],
+      "references": [
+        "https://www.downtoearth.org.in/africa/dhamaal-the-incredible-story-of-how-east-african-culture-shaped-the-music-of-a-state-in-india-87491"
+      ]
+    },
+    {
+      "id": "dangi-nritya",
+      "category": "folkDance",
+      "title": { "gu": "ડાંગી નૃત્ય", "en": "Dangi Dance" },
+      "location": { "gu": "આહવા, ડાંગ", "en": "Ahwa, Dang" },
+      "about": {
+        "gu": "ડાંગના આદિવાસી સમુદાયોનું નૃત્ય. એકબીજાની કમર પકડીને ખેલૈયા વર્તુળની અંદર વર્તુળ રચે છે અને તાલવાદ્યો તથા ફૂંકવાદ્યોના સૂરે ઘૂમે છે. ડાંગ દરબારમાં તે જોવા મળે છે.",
+        "en": "The dance of the Adivasi communities of Dang. Holding each other by the waist, the dancers turn in circles within circles to drums and wind instruments. It can be seen at the Dang Darbar."
+      },
+      "danceType": "adivasi",
+      "formation": "circle",
+      "dancedBy": "everyone",
+      "inHands": "empty",
+      "danceRegion": "southGujarat",
+      "community": { "gu": "ભીલ, કુનબી, વારલી અને ગામીત", "en": "Bhil, Kunbi, Warli and Gamit" },
+      "whenDanced": { "gu": "હોળી પહેલાં ડાંગ દરબારમાં", "en": "At the Dang Darbar, just before Holi" },
+      "womenWear": { "gu": "સાડી, બ્લાઉઝ અને ચાંદીનાં ભારે ઘરેણાં", "en": "Saree and blouse with heavy silver jewellery" },
+      "menWear": { "gu": "લંગોટ, બંડી અને રંગીન પાઘડી", "en": "Loincloth, waistcoat and a coloured turban" },
+      "references": [
+        "https://gujarattourism.com/fair-and-festival/dang-darbar.html",
+        "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/dang-darbar"
+      ]
+    },
+    {
+      "id": "bhavai",
+      "category": "folkDance",
+      "title": { "gu": "ભવાઈ", "en": "Bhavai" },
+      "about": {
+        "gu": "ગુજરાતનું લોકનાટ્ય: અભિનય, સંગીત, નૃત્ય અને હાસ્ય એકસાથે. મા અંબાની આરાધના તરીકે રજૂ થતી ભવાઈ સમાજની ખામીઓ પર હસતાં હસતાં સવાલ પણ કરે છે.",
+        "en": "Gujarat's folk theatre: acting, music, dance and comedy in one. Offered to Mother Amba, it also questions society's faults with a smile."
+      },
+      "history": {
+        "gu": "ચૌદમી સદીના અસાઈત ઠાકર તેના પ્રણેતા ગણાય છે. તેમણે 360 જેટલા 'વેશ' લખ્યા હોવાનું કહેવાય છે.",
+        "en": "Asaita Thakar, in the fourteenth century, is regarded as its founder. He is said to have written some 360 plays, called vesh."
+      },
+      "danceType": "theatre",
+      "community": { "gu": "તરગાળા (ભવાયા)", "en": "Targala (Bhavaya)" },
+      "instruments": [{ "gu": "ભૂંગળ", "en": "Bhungal" }],
+      "references": [
+        "https://paramparaproject.org/traditions_bhavai.html",
+        "https://en.wikipedia.org/wiki/Bhavai"
+      ]
+    }
+  ]
+}

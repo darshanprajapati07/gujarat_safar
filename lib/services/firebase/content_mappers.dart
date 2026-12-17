@@ -1,6 +1,7 @@
 import '../../models/artisan_contact.dart';
 import '../../models/artisan_item.dart';
 import '../../models/culture_item.dart';
+import '../../models/dance_info.dart';
 import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
 import '../../models/localized_text.dart';
@@ -128,6 +129,41 @@ abstract final class ContentMappers {
       entry: DocParsing.text(d['entry']),
       howToReach: DocParsing.text(d['howToReach']),
       mapQuery: DocParsing.str(d['mapQuery']),
+      dance: d['category'] == CultureCategory.folkDance.name ? dance(d) : null,
+    );
+  }
+
+  static DanceInfo dance(Doc d) {
+    final int? beats = DocParsing.positiveInt(d['beats']);
+    final int? usable =
+        beats != null &&
+            beats >= DanceInfo.minBeats &&
+            beats <= DanceInfo.maxBeats
+        ? beats
+        : null;
+    final Object? claps = d['clapBeats'];
+    return DanceInfo(
+      type: DanceType.values.asNameMap()[d['danceType']],
+      formation: DanceFormation.values.asNameMap()[d['formation']],
+      dancedBy: DancedBy.values.asNameMap()[d['dancedBy']],
+      hands: DanceHands.values.asNameMap()[d['inHands']],
+      pace: DancePace.values.asNameMap()[d['pace']],
+      region: Region.values.asNameMap()[d['danceRegion']],
+      community: DocParsing.text(d['community']),
+      whenDanced: DocParsing.text(d['whenDanced']),
+      taalName: DocParsing.text(d['taalName']),
+      beats: usable,
+      clapBeats: usable != null && claps is List
+          ? (<int>{
+              for (final Object? c in claps)
+                if (c is int && c >= 1 && c <= usable) c,
+            }.toList()..sort())
+          : const <int>[],
+      tempo: DocParsing.positiveInt(d['tempo']),
+      steps: DocParsing.texts(d['steps']),
+      womenWear: DocParsing.text(d['womenWear']),
+      menWear: DocParsing.text(d['menWear']),
+      instruments: DocParsing.texts(d['instruments']),
     );
   }
 

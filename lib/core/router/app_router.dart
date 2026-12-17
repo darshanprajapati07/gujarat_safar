@@ -19,6 +19,8 @@ import '../../features/events/presentation/events_screen.dart';
 import '../../features/trips/presentation/trip_screen.dart';
 import '../../features/trips/presentation/trips_screen.dart';
 import '../../features/crafts/presentation/crafts_screen.dart';
+import '../../features/dance/presentation/dance_practice_screen.dart';
+import '../../features/dance/presentation/dance_screen.dart';
 import '../../features/explore/presentation/category_screen.dart';
 import '../../features/explore/presentation/explore_screen.dart';
 import '../../features/explore/presentation/search_screen.dart';
@@ -162,14 +164,13 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                 pageBuilder: (BuildContext context, GoRouterState state) =>
                     _tabSlidePage(
                       state,
-                      state.pathParameters['category'] ==
-                              CultureCategory.crafts.name
-                          ? const CraftsScreen()
-                          : CategoryScreen(
-                              category: CultureCategory.values.byName(
-                                state.pathParameters['category']!,
-                              ),
-                            ),
+                      switch (CultureCategory.values.byName(
+                        state.pathParameters['category']!,
+                      )) {
+                        CultureCategory.crafts => const CraftsScreen(),
+                        CultureCategory.folkDance => const DanceScreen(),
+                        final CultureCategory c => CategoryScreen(category: c),
+                      },
                     ),
               ),
               GoRoute(
@@ -232,6 +233,14 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
         path: AppRoutes.musicPlayer,
         pageBuilder: (BuildContext context, GoRouterState state) =>
             _risePage(state, const MusicPlayerScreen()),
+      ),
+
+      GoRoute(
+        path: AppRoutes.dancePracticeRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          DancePracticeScreen(danceId: state.uri.queryParameters['dance']),
+        ),
       ),
 
       // Top-level detail routes
