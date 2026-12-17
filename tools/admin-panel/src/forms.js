@@ -1,5 +1,6 @@
 import { REGIONS, SCHEMAS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
+import { STORAGE_ON, libraryFiles } from './media.js';
 
 const SHORT = new Set(['title', 'name', 'location', 'craft', 'craftCategory', 'price', 'languages', 'narrator',
   'lyricist', 'composer', 'album', 'place', 'language']);
@@ -43,14 +44,14 @@ const HINTS = {
   startDate: 'From an official source for this year; lunar festivals move every year.',
   endDate: 'Leave empty for a one-day event.',
   mapQuery: 'What to search in Maps, e.g. "Dhordo, Kutch, Gujarat". Optional.',
-  audioUrl: 'A recorded narration (.mp3 / .m4a, or an upload). Use recordings you have the rights to.',
+  audioUrl: 'A recorded narration (.mp3 / .m4a), chosen from the library or linked. Use recordings you have the rights to.',
   narrator: 'Who reads it, e.g. the artisan, or a team member.',
   offersVisits: 'Tick only if the artisan agreed to visitors at their workshop.',
   takesOrders: 'Tick only if the artisan agreed to take custom orders.',
   shipsIndia: 'Tick only if the artisan sends pieces across India.',
   languages: 'Languages the artisan speaks, e.g. "ગુજરાતી, હિન્દી".',
   visitNote: 'How to visit, in the artisan\'s words, e.g. "Call a day ahead; mornings only".',
-  videoUrl: 'A video file (.mp4) or an upload. Web pages are refused.',
+  videoUrl: 'A direct link to a video file (.mp4). Web pages are refused.',
   summary: 'One or two sentences shown on cards.',
   tips: 'Practical advice for the whole route. Optional.',
   day1: 'Stops in visiting order. Only published items (or items verified together with this route).',
@@ -61,7 +62,7 @@ const HINTS = {
   recordingYear: 'When this recording was made.',
   traditional: 'Tick when no single author is known.',
   instruments: 'One per line: ગુજરાતી | English (English optional).',
-  durationSeconds: 'Filled in by itself when you upload or link a recording.',
+  durationSeconds: 'Filled in by itself when you choose or link a recording.',
   event: 'In the three weeks before this festival the playlist moves to the top.',
 };
 
@@ -161,7 +162,34 @@ function linesW(isTexts) {
   };
 }
 
+/** Lists the media library under the field, to pick from. */
+function libraryButton(kind, onUrl, status, list) {
+  return h('button', {
+    type: 'button',
+    class: 'btn small ghost',
+    onclick: async () => {
+      if (list.childElementCount) { list.replaceChildren(); return; }
+      status.className = 'hint';
+      status.textContent = 'Opening the library…';
+      try {
+        const files = await libraryFiles(kind);
+        status.textContent = files.length ? '' : 'The library is empty. Put files in media/inbox on the main computer and run "Add songs" in tools/media.';
+        list.replaceChildren(...files.map((f) => h('button', {
+          type: 'button',
+          class: 'libitem',
+          onclick: () => { onUrl(f.url); list.replaceChildren(); },
+        }, kind === 'image' && h('img', { src: f.url, alt: '', loading: 'lazy' }),
+        h('span', {}, f.name), h('small', {}, `${(f.bytes / 1048576).toFixed(1)} MB · ${f.added || ''}`))));
+      } catch (e) {
+        status.className = 'hint err';
+        status.textContent = e.message;
+      }
+    },
+  }, kind === 'audio' ? '♪ Choose a recording' : '▣ Choose a photo');
+}
+
 function uploadButton(kind, ctx, onUrl, status) {
+  if (!STORAGE_ON) return '';
   return h('button', {
     type: 'button',
     class: 'btn small ghost',
@@ -201,9 +229,10 @@ function preview() {
 }
 
 function urlW(name, ctx) {
-  const input = h('input', { type: 'url', placeholder: 'https://… or upload a file' });
-  const status = h('span', { class: 'hint' });
   const kind = name === 'videoUrl' ? 'video' : name === 'audioUrl' ? 'audio' : 'image';
+  const input = h('input', { type: 'url', placeholder: kind === 'video' && !STORAGE_ON ? 'https://….mp4' : STORAGE_ON ? 'https://… or upload a file' : 'https://… or choose from the library' });
+  const list = h('div', { class: 'liblist' });
+  const status = h('span', { class: 'hint' });
   const pv = isImageField(name) ? preview() : null;
   const player = kind === 'audio' ? h('audio', { class: 'preview hidden', controls: true, preload: 'metadata' }) : null;
   if (player) {
@@ -223,8 +252,8 @@ function urlW(name, ctx) {
   input.addEventListener('change', () => show(input.value.trim()));
   return {
     el: h('div', {},
-      h('div', { class: 'row' }, input, uploadButton(kind, ctx, setUrl, status)),
-      status, pv && pv.el, player),
+      h('div', { class: 'row' }, input, kind !== 'video' && libraryButton(kind, setUrl, status, list), uploadButton(kind, ctx, setUrl, status)),
+      status, list, pv && pv.el, player),
     get: () => input.value.trim() || undefined,
     set: (v) => setUrl(v || ''),
   };
@@ -234,10 +263,11 @@ function imagesW(ctx) {
   const box = h('div', { class: 'images' });
   const rows = [];
   const add = (v = {}) => {
-    const url = h('input', { type: 'url', placeholder: 'https://… or upload' });
+    const url = h('input', { type: 'url', placeholder: 'https://… or choose from the library' });
     const dg = h('input', { type: 'text', placeholder: 'વર્ણન ગુજરાતીમાં' });
     const de = h('input', { type: 'text', placeholder: 'Description in English' });
     const status = h('span', { class: 'hint' });
+    const list = h('div', { class: 'liblist' });
     const pv = preview();
     url.addEventListener('change', () => pv.show(url.value.trim()));
     const row = { url, dg, de };
@@ -247,13 +277,15 @@ function imagesW(ctx) {
         url,
         h('div', { class: 'row' }, dg, de),
         h('div', { class: 'row' },
+          libraryButton('image', (u) => { url.value = u; pv.show(u); }, status, list),
           uploadButton('image', ctx, (u) => { url.value = u; pv.show(u); }, status),
           h('button', {
             type: 'button',
             class: 'btn small ghost danger',
             onclick: () => { rows.splice(rows.indexOf(row), 1); el.remove(); },
           }, 'Remove'),
-          status)));
+          status),
+        list));
     url.value = v.url || '';
     pv.show(url.value);
     dg.value = (v.description && v.description.gu) || '';

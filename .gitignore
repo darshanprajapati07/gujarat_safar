@@ -61,3 +61,7 @@ tools/admin/tools/
 
 # Firebase CLI deploy cache
 .firebase/
+
+# Songs and photos: kept on this computer (OneDrive) and on the media site,
+# never in the public repository.
+/media/

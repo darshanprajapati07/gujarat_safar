@@ -324,8 +324,8 @@ function healthIssues() {
     const d = r.data;
     for (const f of ['imageUrl', 'photoUrl', 'thumbUrl']) {
       const u = d[f];
-      if (u && !/firebasestorage\.googleapis\.com|storage\.googleapis\.com/.test(u)) {
-        add(r, 'Photo is linked from another website: it may break, and rights are unclear. Upload it instead.');
+      if (u && !/firebasestorage\.googleapis\.com|storage\.googleapis\.com|\/\/gujarat-safar-media\.web\.app\//.test(u)) {
+        add(r, 'Photo is linked from another website: it may break, and rights are unclear. Move it to our media library.');
         break;
       }
     }
@@ -579,7 +579,8 @@ function renderMusic() {
       h('strong', {}, 'Adding a song'),
       h('ol', {},
         h('li', {}, 'Get permission first: our own recording, the singer\'s written yes, or an open licence that allows it. Film songs and label recordings need the label\'s licence.'),
-        h('li', {}, 'Add the singer, then the song. Upload the recording and write why we may play it.'),
+        h('li', {}, 'Put the recording in the media library: on the main computer, copy it to media/inbox and run "Add songs" in tools/media.'),
+        h('li', {}, 'Add the singer, then the song. Choose the recording and write why we may play it.'),
         h('li', {}, 'Fill in only what a source confirms. An empty year is better than a wrong one.'),
         h('li', {}, 'Submit both together; a verifier publishes them.'))),
     h('div', { class: 'filters' }, ...Object.entries(tabs).map(([c, t]) => h('button', {

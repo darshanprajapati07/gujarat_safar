@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:audio_service/audio_service.dart';
 import 'package:audio_session/audio_session.dart';
@@ -7,6 +8,7 @@ import 'package:just_audio/just_audio.dart';
 
 import '../domain/music.dart';
 import '../domain/music_engine.dart';
+import 'song_cache.dart';
 
 /// Plays songs with just_audio, inside an audio_service so they carry on
 /// with the screen off and show lock-screen controls.
@@ -16,6 +18,7 @@ class DeviceMusicEngine implements MusicEngine {
   void Function(MusicEngineEvent)? _onEvent;
   late MusicRemote _remote;
   Future<_Handler>? _handler;
+  final SongCache _cache = SongCache();
 
   /// Bumped by every start and stop, so a song still loading when another
   /// is chosen never reports or plays.
@@ -71,8 +74,11 @@ class DeviceMusicEngine implements MusicEngine {
           duration: track.duration,
           artUri: track.imageUrl == null ? null : Uri.parse(track.imageUrl!),
         ),
-        localPath == null ? Uri.parse(track.audioUrl) : Uri.file(localPath),
+        localPath == null
+            ? await _source(track.audioUrl)
+            : AudioSource.uri(Uri.file(localPath)),
         speed,
+        online: localPath == null ? Uri.parse(track.audioUrl) : null,
         isCurrent: () => mine == _generation,
       );
     } catch (e) {
@@ -81,6 +87,26 @@ class DeviceMusicEngine implements MusicEngine {
       debugPrint('Music failed: $e');
       _onEvent?.call(const MusicEngineEvent(failed: true));
     }
+  }
+
+  /// The copy kept from an earlier play; else a stream that keeps one.
+  /// Saving is a bonus: any trouble with it means plain streaming.
+  Future<AudioSource> _source(String url) async {
+    final Uri uri = Uri.parse(url);
+    if (Platform.isAndroid) {
+      try {
+        final File? saved = await _cache.saved(url);
+        if (saved != null) return AudioSource.uri(Uri.file(saved.path));
+        final File? keepIn = await _cache.reserve(url);
+        if (keepIn != null) {
+          // ignore: experimental_member_use
+          return LockCachingAudioSource(uri, cacheFile: keepIn);
+        }
+      } on FileSystemException catch (e) {
+        debugPrint('Song cache unavailable: $e');
+      }
+    }
+    return AudioSource.uri(uri);
   }
 
   Future<void> _with(Future<void> Function(_Handler h) act) async {
@@ -117,8 +143,10 @@ class _Handler extends BaseAudioHandler with SeekHandler {
   _Handler(this._remote, this._emit) {
     player.playbackEventStream.listen(
       (PlaybackEvent _) => _broadcast(),
-      onError: (Object e, StackTrace _) =>
-          _emit(const MusicEngineEvent(failed: true)),
+      onError: (Object e, StackTrace _) {
+        // While a song is being loaded, load() deals with it.
+        if (!_starting) unawaited(_recover(e));
+      },
     );
     player.playerStateStream.listen((PlayerState s) {
       _broadcast();
@@ -163,15 +191,56 @@ class _Handler extends BaseAudioHandler with SeekHandler {
   /// "ready but not playing" then, which must not look like a pause.
   bool _starting = false;
 
+  /// Where to stream from directly if the first way of playing fails.
+  Uri? _online;
+
+  /// Playback broke off: go on from the same place, streaming directly,
+  /// once. If that fails too, say so.
+  Future<void> _recover(Object error) async {
+    final Uri? online = _online;
+    _online = null;
+    if (online == null) {
+      _emit(const MusicEngineEvent(failed: true));
+      return;
+    }
+    debugPrint('Music: streaming directly after $error');
+    final String? id = mediaItem.value?.id;
+    final Duration at = player.position;
+    final bool playing = player.playing;
+    _starting = true;
+    try {
+      await player.setAudioSource(AudioSource.uri(online), initialPosition: at);
+      if (mediaItem.value?.id != id) return;
+      _starting = false;
+      _emit(MusicEngineEvent(playing: playing, loading: false));
+    } on PlayerInterruptedException {
+      // Another song was chosen meanwhile.
+    } catch (_) {
+      if (mediaItem.value?.id == id) {
+        _emit(const MusicEngineEvent(failed: true));
+      }
+    }
+  }
+
   Future<void> load(
     MediaItem item,
-    Uri source,
+    AudioSource source,
     double speed, {
+    required Uri? online,
     required bool Function() isCurrent,
   }) async {
     mediaItem.add(item);
     _starting = true;
-    await player.setAudioSource(AudioSource.uri(source));
+    _online = null;
+    try {
+      await player.setAudioSource(source);
+      _online = online;
+    } on PlayerInterruptedException {
+      rethrow;
+    } catch (_) {
+      if (online == null || !isCurrent()) rethrow;
+      await player.setAudioSource(AudioSource.uri(online));
+    }
     if (!isCurrent()) return;
     _ended = false;
     await player.setSpeed(speed);

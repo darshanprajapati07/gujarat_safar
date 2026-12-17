@@ -4,6 +4,30 @@ import {
 import { bucket, storage } from './fb.js';
 
 const MAX = { image: 10 * 1024 * 1024, video: 100 * 1024 * 1024, audio: 30 * 1024 * 1024 };
+/**
+ * File storage needs Firebase's paid plan, which this project does not use.
+ * Songs and photos come from the media library instead (tools/media).
+ * If Storage is ever switched on, set this to true: upload buttons return.
+ */
+export const STORAGE_ON = false;
+export const LIBRARY = 'https://gujarat-safar-media.web.app';
+
+/** The files in the media library, newest first. kind: 'audio' or 'image'. */
+export async function libraryFiles(kind) {
+  let r;
+  try {
+    r = await fetch(`${LIBRARY}/library.json`, { cache: 'no-store' });
+  } catch {
+    throw new Error('Could not reach the media library. Check the internet and try again.');
+  }
+  if (r.status === 404) return [];
+  if (!r.ok) throw new Error(`The media library answered ${r.status}. Try again later.`);
+  const { files } = await r.json();
+  return files.filter((f) => f.kind === kind)
+    .sort((a, b) => (b.added || '').localeCompare(a.added || '') || a.path.localeCompare(b.path))
+    .map((f) => ({ ...f, url: `${LIBRARY}/${f.path}`, name: f.path.split('/').pop() }));
+}
+
 const DRAFT_URL =
   /^https:\/\/firebasestorage\.googleapis\.com\/v0\/b\/([^/]+)\/o\/(drafts(?:%2F|\/)[^?]+)\?alt=media$/i;
 
