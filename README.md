@@ -106,7 +106,7 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | 14 Firebase integration | ✅ done (Firestore repos, auth screens, consent-gated analytics) |
 | 15 Admin / content management | ✅ CLI + web panel, review workflow (unverified → inReview → published) |
 | 16 Performance | ✅ assets resized to display size (29 MB → 7.7 MB), cached + down-sampled network images, Firestore offline cache |
-| 17 Testing | ✅ 308 unit/widget tests + 25 admin tests + 8 media tests + 27 rules tests passing, rules tests, integration test |
+| 17 Testing | ✅ 308 unit/widget tests + 25 admin tests + 9 media tests + 27 rules tests passing, rules tests, integration test |
 | 18 Android release | 🔄 version 1.0.0, app bundle builds, OS backup off, no ad-ID permissions, privacy policy + account-deletion web pages (`tools/admin-panel/public/legal/`), store listing and Data safety answers in [docs/PLAY_STORE.md](docs/PLAY_STORE.md). Pending: upload key, Play Console account, contact email, screenshots — see [docs/RELEASE_ANDROID.md](docs/RELEASE_ANDROID.md) |
 | 19 iOS release | ⏳ next (needs a Mac + Apple developer account) |
 

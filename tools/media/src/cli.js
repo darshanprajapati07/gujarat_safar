@@ -4,7 +4,7 @@ import { mkdir, readFile, rename } from 'node:fs/promises';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { prepare } from './files.js';
-import { completeFiles, emptyLibrary, liveLibrary, mergeLibraries, readLibrary, verifyLive, writeLibrary, writeSafely } from './library.js';
+import { completeFiles, emptyLibrary, liveLibrary, mergeLibraries, readLibrary, settle, verifyLive, writeLibrary, writeSafely } from './library.js';
 
 const SITE_ID = 'gujarat-safar-media';
 const SITE = `https://${SITE_ID}.web.app`;
@@ -33,7 +33,8 @@ async function publish(lib, live) {
   deploy();
   const had = new Set(live.files.map((f) => f.path));
   const fresh = lib.files.map((f) => f.path).filter((p) => !had.has(p));
-  const problems = await verifyLive(lib, fresh, SITE);
+  console.log('Checking the live site…');
+  const problems = await settle(() => verifyLive(lib, fresh, SITE));
   if (problems.length) throw new Error(`Published, but these need a look:\n  ${problems.join('\n  ')}`);
   return fresh;
 }

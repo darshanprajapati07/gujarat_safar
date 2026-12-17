@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { prepare, sha256 } from '../src/files.js';
-import { checkLibrary, completeFiles, emptyLibrary, liveLibrary, mergeLibraries, readLibrary, verifyLive, writeLibrary } from '../src/library.js';
+import { checkLibrary, completeFiles, emptyLibrary, liveLibrary, mergeLibraries, readLibrary, settle, verifyLive, writeLibrary } from '../src/library.js';
 
 const mp3 = (s = 'a') => Buffer.concat([Buffer.from('ID3'), Buffer.from(s.repeat(50))]);
 const entry = (path, body) => ({ path, kind: 'audio', bytes: body.length, sha256: sha256(body), added: '2026-12-17' });
@@ -87,4 +87,11 @@ test('the live check notices a wrong file and a site that cannot skip ahead', as
   assert.deepEqual(await verifyLive(lib, [A], 'x', site(mp3('a'), true)), []);
   assert.match((await verifyLive(lib, [A], 'x', site(mp3('b'), true)))[0], /not the same/);
   assert.match((await verifyLive(lib, [A], 'x', site(mp3('a'), false)))[0], /skipping ahead/);
+});
+
+test('a slow update is given time; a real fault is still reported', async () => {
+  let n = 0;
+  assert.deepEqual(await settle(async () => (++n < 3 ? ['not yet'] : []), { wait: 0 }), []);
+  assert.equal(n, 3);
+  assert.deepEqual(await settle(async () => { throw new Error('offline'); }, { tries: 2, wait: 0 }), ['offline']);
 });

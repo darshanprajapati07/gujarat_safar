@@ -70,6 +70,17 @@ export async function completeFiles(dir, lib, site, fetcher = fetch) {
   return restored;
 }
 
+/** Checks again for a while: a new version takes some seconds to reach every Firebase server. */
+export async function settle(check, { tries = 8, wait = 4000 } = {}) {
+  let problems = [];
+  for (let i = 0; i < tries; i++) {
+    if (i) await new Promise((r) => setTimeout(r, wait));
+    try { problems = await check(); } catch (e) { problems = [e.message]; }
+    if (!problems.length) break;
+  }
+  return problems;
+}
+
 /** Reads each file back from the live site, whole and in part (the player needs parts to skip ahead). */
 export async function verifyLive(lib, paths, site, fetcher = fetch) {
   const problems = [];
