@@ -199,6 +199,10 @@
         {
           "gu": "કોથમીર",
           "en": "Coriander leaves"
+        },
+        {
+          "gu": "કોપરું",
+          "en": "Coconut"
         }
       ],
       "cookSteps": [
@@ -298,6 +302,10 @@
         {
           "gu": "કોથમીર",
           "en": "Coriander leaves"
+        },
+        {
+          "gu": "તેલ",
+          "en": "Oil"
         }
       ],
       "cookSteps": [
@@ -404,6 +412,10 @@
         {
           "gu": "તલ",
           "en": "Sesame seeds"
+        },
+        {
+          "gu": "તેલ",
+          "en": "Oil"
         }
       ],
       "cookSteps": [
@@ -525,6 +537,14 @@
         {
           "gu": "સિંગતેલ",
           "en": "Groundnut oil"
+        },
+        {
+          "gu": "ગોળ",
+          "en": "Jaggery"
+        },
+        {
+          "gu": "મીઠો લીમડો",
+          "en": "Curry leaves"
         }
       ],
       "cookSteps": [
@@ -639,6 +659,10 @@
         {
           "gu": "તલ",
           "en": "Sesame seeds"
+        },
+        {
+          "gu": "તેલ",
+          "en": "Oil"
         }
       ],
       "cookSteps": [
@@ -850,6 +874,10 @@
         {
           "gu": "સેવ",
           "en": "Sev"
+        },
+        {
+          "gu": "ડુંગળી",
+          "en": "Onion"
         }
       ],
       "cookSteps": [
@@ -953,6 +981,18 @@
         {
           "gu": "કોથમીર",
           "en": "Coriander leaves"
+        },
+        {
+          "gu": "રાઈ",
+          "en": "Mustard seeds"
+        },
+        {
+          "gu": "તેલ",
+          "en": "Oil"
+        },
+        {
+          "gu": "દાડમના દાણા",
+          "en": "Pomegranate seeds"
         }
       ],
       "cookSteps": [
@@ -1374,6 +1414,14 @@
         {
           "gu": "લસણની ચટણી",
           "en": "Garlic chutney"
+        },
+        {
+          "gu": "ડુંગળી",
+          "en": "Onion"
+        },
+        {
+          "gu": "માખણ",
+          "en": "Butter"
         }
       ],
       "cookSteps": [
@@ -1485,6 +1533,10 @@
         {
           "gu": "તેલ",
           "en": "Oil"
+        },
+        {
+          "gu": "કોથમીર",
+          "en": "Coriander leaves"
         }
       ],
       "cookSteps": [
@@ -1806,6 +1858,10 @@
         {
           "gu": "લીંબુ",
           "en": "Lemon"
+        },
+        {
+          "gu": "તેલ",
+          "en": "Oil"
         }
       ],
       "cookSteps": [
@@ -2123,6 +2179,10 @@
         {
           "gu": "તેલ",
           "en": "Oil"
+        },
+        {
+          "gu": "ઘી",
+          "en": "Ghee"
         }
       ],
       "cookSteps": [
@@ -2989,6 +3049,10 @@
         {
           "gu": "મીઠું",
           "en": "Salt"
+        },
+        {
+          "gu": "ડુંગળી",
+          "en": "Onion"
         }
       ],
       "cookSteps": [
@@ -3094,6 +3158,10 @@
           "en": "Aubergine"
         },
         {
+          "gu": "બટાકા",
+          "en": "Potatoes"
+        },
+        {
           "gu": "મેથીનાં મુઠિયાં",
           "en": "Fenugreek muthiya"
         },
@@ -3112,6 +3180,14 @@
         {
           "gu": "સિંગતેલ",
           "en": "Groundnut oil"
+        },
+        {
+          "gu": "આદુ",
+          "en": "Ginger"
+        },
+        {
+          "gu": "લીલાં મરચાં",
+          "en": "Green chillies"
         }
       ],
       "cookSteps": [
@@ -3236,6 +3312,10 @@
         {
           "gu": "લીલાં મરચાં",
           "en": "Green chillies"
+        },
+        {
+          "gu": "આદુ",
+          "en": "Ginger"
         }
       ],
       "cookSteps": [
@@ -3471,6 +3551,14 @@
         {
           "gu": "તેલ",
           "en": "Oil"
+        },
+        {
+          "gu": "રાઈ",
+          "en": "Mustard seeds"
+        },
+        {
+          "gu": "હિંગ",
+          "en": "Asafoetida"
         }
       ],
       "cookSteps": [
@@ -3579,6 +3667,10 @@
         {
           "gu": "લીંબુ",
           "en": "Lemon"
+        },
+        {
+          "gu": "કોથમીર",
+          "en": "Coriander leaves"
         }
       ],
       "cookSteps": [
@@ -3827,6 +3919,10 @@
         {
           "gu": "લીલાં મરચાં",
           "en": "Green chillies"
+        },
+        {
+          "gu": "લીંબુ",
+          "en": "Lemon"
         }
       ],
       "cookSteps": [
@@ -4237,6 +4333,18 @@
         {
           "gu": "ઘી",
           "en": "Ghee"
+        },
+        {
+          "gu": "હળદર",
+          "en": "Turmeric"
+        },
+        {
+          "gu": "તજ અને લવિંગ",
+          "en": "Cinnamon and cloves"
+        },
+        {
+          "gu": "હિંગ",
+          "en": "Asafoetida"
         }
       ],
       "cookSteps": [
@@ -4575,6 +4683,10 @@
         {
           "gu": "ઘી",
           "en": "Ghee"
+        },
+        {
+          "gu": "તેલ",
+          "en": "Oil"
         }
       ],
       "cookSteps": [
@@ -5862,6 +5974,10 @@
         {
           "gu": "જાયફળ",
           "en": "Nutmeg"
+        },
+        {
+          "gu": "દૂધ",
+          "en": "Milk"
         }
       ],
       "cookSteps": [
@@ -6169,6 +6285,10 @@
         {
           "gu": "બદામ",
           "en": "Almonds"
+        },
+        {
+          "gu": "દૂધ",
+          "en": "Milk"
         }
       ],
       "cookSteps": [
@@ -6449,6 +6569,10 @@
         {
           "gu": "દૂધ",
           "en": "Milk"
+        },
+        {
+          "gu": "ખાંડ",
+          "en": "Sugar"
         }
       ],
       "cookSteps": [
@@ -6740,6 +6864,10 @@
         {
           "gu": "એલચી",
           "en": "Cardamom"
+        },
+        {
+          "gu": "દૂધ",
+          "en": "Milk"
         }
       ],
       "cookSteps": [
@@ -6834,6 +6962,10 @@
         {
           "gu": "મીઠું",
           "en": "Salt"
+        },
+        {
+          "gu": "હળદર",
+          "en": "Turmeric"
         }
       ],
       "cookSteps": [
@@ -7200,6 +7332,14 @@
         {
           "gu": "તેલ",
           "en": "Oil"
+        },
+        {
+          "gu": "કોથમીર",
+          "en": "Coriander leaves"
+        },
+        {
+          "gu": "લીંબુ",
+          "en": "Lemon"
         }
       ],
       "cookSteps": [

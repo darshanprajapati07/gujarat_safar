@@ -5879,8 +5879,710 @@ abstract class AppLocalizations {
   /// No description provided for @privacyYouTube.
   ///
   /// In gu, this message translates to:
-  /// **'નૃત્ય જેવા કેટલાક વિડિઓ YouTube પરથી આવે છે. તેનું ચિત્ર દેખાય ત્યારે તમારું IP સરનામું YouTube સુધી પહોંચે છે, અને વિડિઓ ચલાવો ત્યારે YouTubeની શરતો (youtube.com/t/terms) અને Googleની ગોપનીયતા નીતિ (policies.google.com/privacy) લાગુ પડે છે.'**
+  /// **'નૃત્ય અને રસોઈ જેવા કેટલાક વિડિઓ YouTube પરથી આવે છે. તેનું ચિત્ર દેખાય ત્યારે તમારું IP સરનામું YouTube સુધી પહોંચે છે, અને વિડિઓ ચલાવો ત્યારે YouTubeની શરતો (youtube.com/t/terms) અને Googleની ગોપનીયતા નીતિ (policies.google.com/privacy) લાગુ પડે છે.'**
   String get privacyYouTube;
+
+  /// No description provided for @foodHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આવો, જમવા બેસો'**
+  String get foodHeroTitle;
+
+  /// No description provided for @foodHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાઠિયાવાડના રોટલાથી સુરતના જમણ સુધી, ગામેગામનો સ્વાદ એક ભાણામાં.'**
+  String get foodHeroBody;
+
+  /// No description provided for @foodThaliButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી થાળી બનાવો'**
+  String get foodThaliButton;
+
+  /// No description provided for @foodSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાનગી, શહેર કે ઘરમાં પડેલી ચીજ શોધો'**
+  String get foodSearchHint;
+
+  /// No description provided for @foodSearchClear.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધ હટાવો'**
+  String get foodSearchClear;
+
+  /// No description provided for @foodFeatured.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજનું ભાણું'**
+  String get foodFeatured;
+
+  /// No description provided for @foodSeasonWinter.
+  ///
+  /// In gu, this message translates to:
+  /// **'શિયાળાનો સ્વાદ'**
+  String get foodSeasonWinter;
+
+  /// No description provided for @foodSeasonSummer.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉનાળાનો સ્વાદ'**
+  String get foodSeasonSummer;
+
+  /// No description provided for @foodSeasonMonsoon.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચોમાસાનો સ્વાદ'**
+  String get foodSeasonMonsoon;
+
+  /// No description provided for @foodSeasonBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'અત્યારે જ મળે, અત્યારે જ જામે.'**
+  String get foodSeasonBody;
+
+  /// No description provided for @foodRegionsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કયા પ્રદેશમાં શું ખવાય'**
+  String get foodRegionsTitle;
+
+  /// No description provided for @foodAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધી વાનગીઓ'**
+  String get foodAll;
+
+  /// No description provided for @foodFilterTaste.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્વાદ'**
+  String get foodFilterTaste;
+
+  /// No description provided for @foodFilterSeason.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઋતુ'**
+  String get foodFilterSeason;
+
+  /// No description provided for @foodFilterCook.
+  ///
+  /// In gu, this message translates to:
+  /// **'રીત સાથે'**
+  String get foodFilterCook;
+
+  /// No description provided for @foodFilterVeg.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાકાહારી'**
+  String get foodFilterVeg;
+
+  /// No description provided for @foodNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ વાનગી નથી.'**
+  String get foodNoMatch;
+
+  /// No description provided for @foodDiscovered.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસપોર્ટમાં નોંધાયેલી'**
+  String get foodDiscovered;
+
+  /// No description provided for @foodEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'રસોડું તૈયાર થઈ રહ્યું છે'**
+  String get foodEmptyTitle;
+
+  /// No description provided for @foodEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'અમારી ટીમ દરેક વાનગી વિશ્વસનીય સ્ત્રોત સાથે તપાસીને ઉમેરે છે.'**
+  String get foodEmptyBody;
+
+  /// No description provided for @foodEventsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તહેવાર અને તેનો સ્વાદ'**
+  String get foodEventsTitle;
+
+  /// No description provided for @foodSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ગામની વાનગી ખૂટે છે?'**
+  String get foodSuggestTitle;
+
+  /// No description provided for @foodSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાંની છે, ક્યારે બને છે, દાદી કેવી રીતે બનાવતાં: અમને જણાવો. અમારી ટીમ તપાસીને ઉમેરશે.'**
+  String get foodSuggestBody;
+
+  /// No description provided for @foodSuggestButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાનગી સૂચવો'**
+  String get foodSuggestButton;
+
+  /// No description provided for @foodTypeFarsan.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરસાણ અને નાસ્તા'**
+  String get foodTypeFarsan;
+
+  /// No description provided for @foodTypeBread.
+  ///
+  /// In gu, this message translates to:
+  /// **'રોટલા, થેપલાં, ભાખરી'**
+  String get foodTypeBread;
+
+  /// No description provided for @foodTypeShaak.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાક'**
+  String get foodTypeShaak;
+
+  /// No description provided for @foodTypeDalRice.
+  ///
+  /// In gu, this message translates to:
+  /// **'દાળ, કઢી, ખીચડી'**
+  String get foodTypeDalRice;
+
+  /// No description provided for @foodTypeMithai.
+  ///
+  /// In gu, this message translates to:
+  /// **'મીઠાઈ'**
+  String get foodTypeMithai;
+
+  /// No description provided for @foodTypeSide.
+  ///
+  /// In gu, this message translates to:
+  /// **'અથાણાં, ચટણી, પીણાં'**
+  String get foodTypeSide;
+
+  /// No description provided for @foodTasteSweet.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગળ્યું'**
+  String get foodTasteSweet;
+
+  /// No description provided for @foodTasteHot.
+  ///
+  /// In gu, this message translates to:
+  /// **'તીખું'**
+  String get foodTasteHot;
+
+  /// No description provided for @foodTasteSour.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાટું'**
+  String get foodTasteSour;
+
+  /// No description provided for @foodTasteSalty.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખારું'**
+  String get foodTasteSalty;
+
+  /// No description provided for @foodMethodSteamed.
+  ///
+  /// In gu, this message translates to:
+  /// **'બાફીને'**
+  String get foodMethodSteamed;
+
+  /// No description provided for @foodMethodFried.
+  ///
+  /// In gu, this message translates to:
+  /// **'તળીને'**
+  String get foodMethodFried;
+
+  /// No description provided for @foodMethodRoasted.
+  ///
+  /// In gu, this message translates to:
+  /// **'શેકીને'**
+  String get foodMethodRoasted;
+
+  /// No description provided for @foodMethodBaked.
+  ///
+  /// In gu, this message translates to:
+  /// **'ધીમા તાપે શેકીને'**
+  String get foodMethodBaked;
+
+  /// No description provided for @foodMethodSimmered.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચડવીને'**
+  String get foodMethodSimmered;
+
+  /// No description provided for @foodMethodClayPot.
+  ///
+  /// In gu, this message translates to:
+  /// **'માટલામાં'**
+  String get foodMethodClayPot;
+
+  /// No description provided for @foodMethodSunned.
+  ///
+  /// In gu, this message translates to:
+  /// **'તડકે મૂકીને'**
+  String get foodMethodSunned;
+
+  /// No description provided for @foodMethodRaw.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાંધ્યા વગર'**
+  String get foodMethodRaw;
+
+  /// No description provided for @foodWinter.
+  ///
+  /// In gu, this message translates to:
+  /// **'શિયાળો'**
+  String get foodWinter;
+
+  /// No description provided for @foodSummer.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉનાળો'**
+  String get foodSummer;
+
+  /// No description provided for @foodMonsoon.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચોમાસું'**
+  String get foodMonsoon;
+
+  /// No description provided for @foodVeg.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાકાહારી'**
+  String get foodVeg;
+
+  /// No description provided for @foodNonVeg.
+  ///
+  /// In gu, this message translates to:
+  /// **'માંસાહારી'**
+  String get foodNonVeg;
+
+  /// No description provided for @foodFactPart.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભાણામાં સ્થાન'**
+  String get foodFactPart;
+
+  /// No description provided for @foodFactTaste.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્વાદ'**
+  String get foodFactTaste;
+
+  /// No description provided for @foodFactMethod.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેવી રીતે બને'**
+  String get foodFactMethod;
+
+  /// No description provided for @foodFactRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get foodFactRegion;
+
+  /// No description provided for @foodFactSeason.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઋતુ'**
+  String get foodFactSeason;
+
+  /// No description provided for @foodFactDiet.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકાર'**
+  String get foodFactDiet;
+
+  /// No description provided for @foodFactOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજાં નામ'**
+  String get foodFactOther;
+
+  /// No description provided for @foodFactWhen.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યારે ખવાય'**
+  String get foodFactWhen;
+
+  /// No description provided for @foodWatchTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'બનતી જુઓ'**
+  String get foodWatchTitle;
+
+  /// No description provided for @foodIngredientsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું શું જોઈએ'**
+  String get foodIngredientsTitle;
+
+  /// No description provided for @foodIngredientsNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'માપ દરેક ઘરનું જુદું હોય છે. તમારા ઘરમાં જે છે તેના પર ટેપ કરો.'**
+  String get foodIngredientsNote;
+
+  /// No description provided for @foodShopShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'જે ખૂટે છે તેની યાદી મોકલો'**
+  String get foodShopShare;
+
+  /// No description provided for @foodStepsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેવી રીતે બને'**
+  String get foodStepsTitle;
+
+  /// No description provided for @foodCookAlong.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાથે રાંધો'**
+  String get foodCookAlong;
+
+  /// No description provided for @foodServedTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાથે શું ખવાય'**
+  String get foodServedTitle;
+
+  /// No description provided for @foodMoreLike.
+  ///
+  /// In gu, this message translates to:
+  /// **'આવી બીજી વાનગીઓ'**
+  String get foodMoreLike;
+
+  /// No description provided for @foodSectionCooks.
+  ///
+  /// In gu, this message translates to:
+  /// **'બનાવનારા'**
+  String get foodSectionCooks;
+
+  /// No description provided for @foodTasted.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચાખ્યું છે'**
+  String get foodTasted;
+
+  /// No description provided for @foodTastedMark.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચાખ્યું? નોંધો'**
+  String get foodTastedMark;
+
+  /// No description provided for @foodWant.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચાખવું છે'**
+  String get foodWant;
+
+  /// No description provided for @foodWantOn.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદીમાં છે'**
+  String get foodWantOn;
+
+  /// No description provided for @foodWantTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચાખવાની યાદી'**
+  String get foodWantTitle;
+
+  /// No description provided for @foodDabboTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારો મસાલાનો ડબ્બો'**
+  String get foodDabboTitle;
+
+  /// No description provided for @foodDabboBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાનગી ચાખો અને નોંધો. દરેક સ્વાદ સાથે એક વાટકી ભરાતી જશે.'**
+  String get foodDabboBody;
+
+  /// No description provided for @foodDabboFull.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાહ! તમારો ડબ્બો છલોછલ ભરાઈ ગયો.'**
+  String get foodDabboFull;
+
+  /// No description provided for @foodDabboCooked.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાંધેલું'**
+  String get foodDabboCooked;
+
+  /// No description provided for @foodSlotBread.
+  ///
+  /// In gu, this message translates to:
+  /// **'રોટલા'**
+  String get foodSlotBread;
+
+  /// No description provided for @foodSlotFarsan.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરસાણ'**
+  String get foodSlotFarsan;
+
+  /// No description provided for @foodSlotShaak.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાક'**
+  String get foodSlotShaak;
+
+  /// No description provided for @foodSlotDalRice.
+  ///
+  /// In gu, this message translates to:
+  /// **'દાળ, કઢી'**
+  String get foodSlotDalRice;
+
+  /// No description provided for @foodSlotMithai.
+  ///
+  /// In gu, this message translates to:
+  /// **'મીઠાઈ'**
+  String get foodSlotMithai;
+
+  /// No description provided for @foodSlotSide.
+  ///
+  /// In gu, this message translates to:
+  /// **'અથાણું'**
+  String get foodSlotSide;
+
+  /// No description provided for @foodThaliTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી થાળી'**
+  String get foodThaliTitle;
+
+  /// No description provided for @foodThaliIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'થાળીની ખાલી જગ્યા પર ટેપ કરો અને વાનગી મૂકો.'**
+  String get foodThaliIntro;
+
+  /// No description provided for @foodThaliSurprise.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારા માટે પીરસો'**
+  String get foodThaliSurprise;
+
+  /// No description provided for @foodThaliClear.
+  ///
+  /// In gu, this message translates to:
+  /// **'થાળી ખાલી કરો'**
+  String get foodThaliClear;
+
+  /// No description provided for @foodThaliShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'થાળી શેર કરો'**
+  String get foodThaliShare;
+
+  /// No description provided for @foodThaliAnyRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખું ગુજરાત'**
+  String get foodThaliAnyRegion;
+
+  /// No description provided for @foodThaliRemove.
+  ///
+  /// In gu, this message translates to:
+  /// **'થાળીમાંથી કાઢો'**
+  String get foodThaliRemove;
+
+  /// No description provided for @foodThaliPick.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું પીરસીએ?'**
+  String get foodThaliPick;
+
+  /// No description provided for @foodThaliNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીં મૂકવા માટે હજી કોઈ વાનગી નથી.'**
+  String get foodThaliNone;
+
+  /// No description provided for @foodThaliOpen.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાનગી વિશે વાંચો'**
+  String get foodThaliOpen;
+
+  /// No description provided for @foodTipKadhi.
+  ///
+  /// In gu, this message translates to:
+  /// **'કઢી હોય ત્યારે દૂધની મીઠાઈ શોભે: દૂધપાક કે શ્રીખંડ.'**
+  String get foodTipKadhi;
+
+  /// No description provided for @foodTipDal.
+  ///
+  /// In gu, this message translates to:
+  /// **'દાળવાળા જમણમાં ઘઉંની મીઠાઈ જામે: લાપસી કે લાડવા.'**
+  String get foodTipDal;
+
+  /// No description provided for @foodTipSeason.
+  ///
+  /// In gu, this message translates to:
+  /// **'થાળીમાં બીજી ઋતુની વાનગી પણ છે. તાજી તો તેની મોસમમાં જ મળે.'**
+  String get foodTipSeason;
+
+  /// No description provided for @foodTipComplete.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભાણું તૈયાર! હવે હાથ ધોઈને જમવા બેસો.'**
+  String get foodTipComplete;
+
+  /// No description provided for @foodCookStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાંધવાનું શરૂ કરો'**
+  String get foodCookStart;
+
+  /// No description provided for @foodCookGather.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેલાં બધું ભેગું કરો'**
+  String get foodCookGather;
+
+  /// No description provided for @foodCookNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ'**
+  String get foodCookNext;
+
+  /// No description provided for @foodCookBack.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાછળ'**
+  String get foodCookBack;
+
+  /// No description provided for @foodCookDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'તૈયાર છે!'**
+  String get foodCookDone;
+
+  /// No description provided for @foodCookDoneTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાહ, સુગંધ આવી ગઈ!'**
+  String get foodCookDoneTitle;
+
+  /// No description provided for @foodCookDoneBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'અતિથિ દેવો ભવ. હવે પીરસો.'**
+  String get foodCookDoneBody;
+
+  /// No description provided for @foodCookMark.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેં આ રાંધ્યું'**
+  String get foodCookMark;
+
+  /// No description provided for @foodCookMarked.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ડબ્બામાં ઉમેરાયું'**
+  String get foodCookMarked;
+
+  /// No description provided for @foodCookNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વાનગીની રીત હજી ઉમેરાઈ નથી.'**
+  String get foodCookNone;
+
+  /// No description provided for @foodTimer.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટાઈમર'**
+  String get foodTimer;
+
+  /// No description provided for @foodTimerStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટાઈમર શરૂ કરો'**
+  String get foodTimerStart;
+
+  /// No description provided for @foodTimerStop.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટાઈમર બંધ કરો'**
+  String get foodTimerStop;
+
+  /// No description provided for @foodTimerMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક મિનિટ વધારો'**
+  String get foodTimerMore;
+
+  /// No description provided for @foodTimerLess.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક મિનિટ ઘટાડો'**
+  String get foodTimerLess;
+
+  /// No description provided for @foodTimerUp.
+  ///
+  /// In gu, this message translates to:
+  /// **'સમય થઈ ગયો! આંચ જુઓ.'**
+  String get foodTimerUp;
+
+  /// No description provided for @foodStat.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} વાનગીઓ} =1{1 વાનગી} other{{n} વાનગીઓ}}'**
+  String foodStat(int n);
+
+  /// No description provided for @foodStatTasted.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} ચાખી} =1{1 ચાખી} other{{n} ચાખી}}'**
+  String foodStatTasted(int n);
+
+  /// No description provided for @foodProgress.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે {total}માંથી {n} વાનગીઓ ચાખી'**
+  String foodProgress(int total, int n);
+
+  /// No description provided for @foodCookStep.
+  ///
+  /// In gu, this message translates to:
+  /// **'{total}માંથી પગલું {n}'**
+  String foodCookStep(int total, int n);
+
+  /// No description provided for @foodTimerMinutes.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} મિનિટ} =1{1 મિનિટ} other{{n} મિનિટ}}'**
+  String foodTimerMinutes(int n);
+
+  /// No description provided for @foodThaliCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{total}માંથી {n} જગ્યા ભરાઈ'**
+  String foodThaliCount(int total, int n);
+
+  /// No description provided for @foodThaliShareText.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી ગુજરાતી થાળી:\n{dishes}'**
+  String foodThaliShareText(String dishes);
+
+  /// No description provided for @foodThaliPlace.
+  ///
+  /// In gu, this message translates to:
+  /// **'{place}: ખાલી'**
+  String foodThaliPlace(String place);
 }
 
 class _AppLocalizationsDelegate

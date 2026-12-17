@@ -21,6 +21,8 @@ import '../../features/trips/presentation/trips_screen.dart';
 import '../../features/crafts/presentation/crafts_screen.dart';
 import '../../features/dance/presentation/dance_practice_screen.dart';
 import '../../features/dance/presentation/dance_screen.dart';
+import '../../features/food/presentation/cook_screen.dart';
+import '../../features/food/presentation/food_screen.dart';
 import '../../features/explore/presentation/category_screen.dart';
 import '../../features/explore/presentation/explore_screen.dart';
 import '../../features/explore/presentation/search_screen.dart';
@@ -143,8 +145,8 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                     'shelf/:name',
                     (GoRouterState s) => MusicShelfScreen(
                       kind:
-                          MusicShelfKind.values.asNameMap()[s
-                              .pathParameters['name']] ??
+                          MusicShelfKind.values
+                              .asNameMap()[s.pathParameters['name']] ??
                           MusicShelfKind.liked,
                     ),
                   ),
@@ -157,21 +159,19 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                         CultureCategory.folkMusic.name
                     ? AppRoutes.music
                     : CultureCategory.values.asNameMap().containsKey(
-                      state.pathParameters['category'],
-                    )
+                        state.pathParameters['category'],
+                      )
                     ? null
                     : AppRoutes.explore,
                 pageBuilder: (BuildContext context, GoRouterState state) =>
-                    _tabSlidePage(
-                      state,
-                      switch (CultureCategory.values.byName(
-                        state.pathParameters['category']!,
-                      )) {
-                        CultureCategory.crafts => const CraftsScreen(),
-                        CultureCategory.folkDance => const DanceScreen(),
-                        final CultureCategory c => CategoryScreen(category: c),
-                      },
-                    ),
+                    _tabSlidePage(state, switch (CultureCategory.values.byName(
+                      state.pathParameters['category']!,
+                    )) {
+                      CultureCategory.crafts => const CraftsScreen(),
+                      CultureCategory.folkDance => const DanceScreen(),
+                      CultureCategory.food => const FoodScreen(),
+                      final CultureCategory c => CategoryScreen(category: c),
+                    }),
               ),
               GoRoute(
                 path: AppRoutes.regionSegment,
@@ -241,6 +241,12 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
           state,
           DancePracticeScreen(danceId: state.uri.queryParameters['dance']),
         ),
+      ),
+
+      GoRoute(
+        path: AppRoutes.foodCookRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, CookScreen(foodId: state.pathParameters['id']!)),
       ),
 
       // Top-level detail routes

@@ -311,7 +311,11 @@ void paintThali(Canvas canvas, Offset c, double r) {
       ..shader = const RadialGradient(
         center: Alignment(-0.3, -0.4),
         radius: 1.1,
-        colors: <Color>[Color(0xFFF9E6A8), Color(0xFFD9AE54), Color(0xFFB98A36)],
+        colors: <Color>[
+          Color(0xFFF9E6A8),
+          Color(0xFFD9AE54),
+          Color(0xFFB98A36),
+        ],
       ).createShader(b),
   );
   final Paint line = Paint()
@@ -507,12 +511,29 @@ void paintBowlOf(Canvas canvas, Offset c, double r, FoodInfo info) {
   canvas.restore();
 }
 
+/// One helping: in its bowl, on a leaf, or (bread, jars, pots) as it is.
+void paintPortion(Canvas canvas, Offset c, double r, FoodInfo info) {
+  if (_inBowl(info.look)) {
+    paintBowlOf(canvas, c, r, info);
+  } else if (_stands(info.look) || info.type == FoodType.bread) {
+    paintFood(canvas, c, r, info);
+  } else {
+    if (info.look != FoodLook.leafWrap) _leafMat(canvas, c, r);
+    paintFood(canvas, c, r * 0.98, info);
+  }
+}
+
 /// Only the food, filling a circle of radius [r].
-void paintFood(Canvas canvas, Offset c, double r, FoodInfo info) =>
-    _Food(canvas, c, r, info.colour).draw(info.look);
+void paintFood(Canvas canvas, Offset c, double r, FoodInfo info) => _Food(
+  canvas,
+  c,
+  r,
+  info.colour,
+  sweet: info.tastes.contains(FoodTaste.sweet),
+).draw(info.look);
 
 class _Food {
-  _Food(this.canvas, this.c, this.r, FoodColour? colour)
+  _Food(this.canvas, this.c, this.r, FoodColour? colour, {this.sweet = false})
     : col = foodColors(colour),
       rnd = math.Random(7);
 
@@ -521,6 +542,9 @@ class _Food {
   final double r;
   final (Color, Color, Color) col;
   final math.Random rnd;
+
+  /// Nuts go on sweets, sesame on the rest.
+  final bool sweet;
 
   Color get base => col.$1;
   Color get dark => col.$2;
@@ -833,9 +857,7 @@ class _Food {
         canvas.drawCircle(
           o + inside(s * 0.85) * r,
           r * 0.022,
-          fill(
-            (i.isEven ? dark : light).withValues(alpha: 0.75),
-          ),
+          fill((i.isEven ? dark : light).withValues(alpha: 0.75)),
         );
       }
       for (int i = 0; i < 2; i++) {
@@ -1020,11 +1042,7 @@ class _Food {
   }
 
   void _curry() {
-    canvas.drawCircle(
-      c,
-      r,
-      glow(Rect.fromCircle(center: c, radius: r)),
-    );
+    canvas.drawCircle(c, r, glow(Rect.fromCircle(center: c, radius: r)));
     // Vegetables in the gravy.
     for (int i = 0; i < 9; i++) {
       final Offset o =
@@ -1064,7 +1082,7 @@ class _Food {
   }
 
   void _mash() {
-    canvas.drawCircle(c, r, fill(dark));
+    canvas.drawCircle(c, r, glow(Rect.fromCircle(center: c, radius: r)));
     for (int i = 0; i < 26; i++) {
       final Offset o = c + inside(0.72) * r;
       final Rect b = Rect.fromCircle(
@@ -1073,17 +1091,13 @@ class _Food {
       );
       canvas.drawOval(
         b,
-        fill(<Color>[base, light, base][i % 3].withValues(alpha: 0.85)),
+        fill(<Color>[base, light, base][i % 3].withValues(alpha: 0.45)),
       );
     }
     _spiral(c, r * 0.6, 2.2, pen(dark.withValues(alpha: 0.5), 0.05));
     // Oil or ghee pooled in the middle.
     canvas.drawOval(
-      Rect.fromCenter(
-        center: at(0.05, 0.02),
-        width: r * 0.6,
-        height: r * 0.42,
-      ),
+      Rect.fromCenter(center: at(0.05, 0.02), width: r * 0.6, height: r * 0.42),
       fill(const Color(0xFFE8A524).withValues(alpha: 0.75)),
     );
     canvas.drawOval(
@@ -1142,11 +1156,7 @@ class _Food {
       canvas.translate(o.dx, o.dy);
       canvas.rotate(x * 3 + y);
       canvas.drawOval(
-        Rect.fromCenter(
-          center: Offset.zero,
-          width: r * 0.2,
-          height: r * 0.1,
-        ),
+        Rect.fromCenter(center: Offset.zero, width: r * 0.2, height: r * 0.1),
         fill(const Color(0xFFFFF3DA)),
       );
       canvas.drawOval(
@@ -1177,9 +1187,7 @@ class _Food {
         canvas.drawCircle(
           o + inside(s * 0.92) * r,
           r * 0.018,
-          fill(
-            (i.isEven ? light : dark).withValues(alpha: 0.6),
-          ),
+          fill((i.isEven ? light : dark).withValues(alpha: 0.6)),
         );
       }
       canvas.drawOval(
@@ -1207,11 +1215,17 @@ class _Food {
       final Rect b = Rect.fromCircle(center: o, radius: s);
       canvas.drawCircle(o + Offset(0, r * 0.08), s, fill(dark));
       canvas.drawCircle(o, s, glow(b));
-      canvas.drawCircle(
-        o,
-        s * 0.66,
-        pen(dark.withValues(alpha: 0.45), 0.02),
-      );
+      canvas.drawCircle(o, s * 0.66, pen(dark.withValues(alpha: 0.45), 0.02));
+      if (!sweet) {
+        for (int i = 0; i < 12; i++) {
+          canvas.drawCircle(
+            o + inside(0.26) * r,
+            r * 0.02,
+            fill(const Color(0xFFFFF3D6)),
+          );
+        }
+        continue;
+      }
       // Pressed in the middle, with a nut.
       canvas.drawOval(
         Rect.fromCenter(center: o, width: s * 0.5, height: s * 0.28),
@@ -1235,12 +1249,7 @@ class _Food {
       (0, 0.42),
     ]) {
       final Offset o = at(x, y);
-      _spiral(
-        o + Offset(0, r * 0.05),
-        r * 0.36,
-        2.6,
-        pen(Colors.black26, 0.1),
-      );
+      _spiral(o + Offset(0, r * 0.05), r * 0.36, 2.6, pen(Colors.black26, 0.1));
       _spiral(o, r * 0.36, 2.6, pen(dark, 0.1));
       _spiral(o, r * 0.36, 2.6, pen(base, 0.07));
       _spiral(o - Offset(0, r * 0.015), r * 0.36, 2.6, pen(light, 0.02));
@@ -1249,12 +1258,7 @@ class _Food {
 
   void _pudding() {
     canvas.drawCircle(c, r, glow(Rect.fromCircle(center: c, radius: r)));
-    _spiral(
-      c,
-      r * 0.72,
-      2.4,
-      pen(light.withValues(alpha: 0.8), 0.06),
-    );
+    _spiral(c, r * 0.72, 2.4, pen(light.withValues(alpha: 0.8), 0.06));
     // Saffron, then pistachio and almond.
     for (int i = 0; i < 10; i++) {
       final Offset o = c + inside(0.7) * r;
@@ -1364,7 +1368,11 @@ class _Food {
     }
     // White butter, melting.
     canvas.drawOval(
-      Rect.fromCenter(center: at(-0.08, -0.05), width: r * 0.5, height: r * 0.38),
+      Rect.fromCenter(
+        center: at(-0.08, -0.05),
+        width: r * 0.5,
+        height: r * 0.38,
+      ),
       fill(const Color(0xFFFFE9A8).withValues(alpha: 0.75)),
     );
     _butter(at(-0.1, -0.1));
@@ -1411,16 +1419,12 @@ class _Food {
         ..moveTo(0, 0)
         ..arcTo(b, 0, math.pi / 2.3, false)
         ..close();
-      canvas.drawPath(
-        quarter.shift(Offset(0, r * 0.06)),
-        fill(Colors.black26),
-      );
+      canvas.drawPath(quarter.shift(Offset(0, r * 0.06)), fill(Colors.black26));
       canvas.drawPath(
         quarter,
         Paint()
-          ..shader = RadialGradient(
-            colors: <Color>[light, base, dark],
-          ).createShader(b),
+          ..shader = RadialGradient(colors: <Color>[light, base, dark])
+              .createShader(b),
       );
       for (int i = 0; i < 8; i++) {
         final double q = rnd.nextDouble() * math.pi / 2.6 + 0.1;
@@ -1526,9 +1530,24 @@ class _Food {
     );
     final Path cloth = Path()
       ..moveTo(c.dx - r * 0.46, c.dy - r * 0.4)
-      ..quadraticBezierTo(c.dx - r * 0.3, c.dy - r * 0.56, c.dx - r * 0.34, c.dy - r * 0.66)
-      ..quadraticBezierTo(c.dx, c.dy - r * 0.9, c.dx + r * 0.34, c.dy - r * 0.66)
-      ..quadraticBezierTo(c.dx + r * 0.3, c.dy - r * 0.56, c.dx + r * 0.46, c.dy - r * 0.4)
+      ..quadraticBezierTo(
+        c.dx - r * 0.3,
+        c.dy - r * 0.56,
+        c.dx - r * 0.34,
+        c.dy - r * 0.66,
+      )
+      ..quadraticBezierTo(
+        c.dx,
+        c.dy - r * 0.9,
+        c.dx + r * 0.34,
+        c.dy - r * 0.66,
+      )
+      ..quadraticBezierTo(
+        c.dx + r * 0.3,
+        c.dy - r * 0.56,
+        c.dx + r * 0.46,
+        c.dy - r * 0.4,
+      )
       ..close();
     canvas.drawPath(cloth, fill(MotifColors.kumkum));
     for (int i = -3; i <= 3; i++) {
@@ -1565,7 +1584,12 @@ class _Food {
     final Path cup = Path()
       ..moveTo(c.dx - r * 0.44, c.dy - r * 0.5)
       ..lineTo(c.dx - r * 0.32, c.dy + r * 0.76)
-      ..quadraticBezierTo(c.dx, c.dy + r * 0.88, c.dx + r * 0.32, c.dy + r * 0.76)
+      ..quadraticBezierTo(
+        c.dx,
+        c.dy + r * 0.88,
+        c.dx + r * 0.32,
+        c.dy + r * 0.76,
+      )
       ..lineTo(c.dx + r * 0.44, c.dy - r * 0.5)
       ..close();
     final Rect b = cup.getBounds();
@@ -1599,9 +1623,8 @@ class _Food {
     canvas.drawOval(
       mouth.deflate(r * 0.035),
       Paint()
-        ..shader = RadialGradient(
-          colors: <Color>[light, base],
-        ).createShader(mouth),
+        ..shader = RadialGradient(colors: <Color>[light, base])
+            .createShader(mouth),
     );
     // Froth, roasted cumin and a leaf of mint.
     for (int i = 0; i < 16; i++) {
@@ -1649,7 +1672,10 @@ class _Food {
         ).createShader(body),
     );
     // White lines, as the potter's wife paints them.
-    final Paint white = pen(MotifColors.lippanWhite.withValues(alpha: 0.85), 0.025);
+    final Paint white = pen(
+      MotifColors.lippanWhite.withValues(alpha: 0.85),
+      0.025,
+    );
     for (int i = -4; i <= 4; i++) {
       final double x = i * 0.16;
       final double y = 0.38 - x * x * 0.25;
@@ -1678,7 +1704,12 @@ class _Food {
       Path()
         ..addOval(hole)
         ..addRect(
-          Rect.fromLTRB(hole.left, hole.top - r * 0.5, hole.right, hole.center.dy),
+          Rect.fromLTRB(
+            hole.left,
+            hole.top - r * 0.5,
+            hole.right,
+            hole.center.dy,
+          ),
         ),
     );
     const List<Color> veg = <Color>[
@@ -1691,8 +1722,7 @@ class _Food {
     ];
     for (int i = 0; i < 30; i++) {
       final Offset q = inside(1);
-      final Offset o =
-          at(0, -0.42) + Offset(q.dx * r * 0.5, q.dy * r * 0.2);
+      final Offset o = at(0, -0.42) + Offset(q.dx * r * 0.5, q.dy * r * 0.2);
       final double s = r * (0.1 + rnd.nextDouble() * 0.05);
       canvas.drawCircle(o + Offset(0, s * 0.25), s, fill(Colors.black38));
       canvas.drawCircle(o, s, fill(veg[i % veg.length]));

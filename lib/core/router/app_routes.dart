@@ -37,12 +37,20 @@ abstract final class AppRoutes {
   static const String musicSegment = 'music';
   static const String music = '$explore/$musicSegment';
   static const String musicPlayer = '/music-player';
+
   /// Taal practice, starting with one dance's own taal if [danceId] is given.
   static const String dancePracticeRoute = '/dance-practice';
   static String dancePractice([String? danceId]) => Uri(
     path: dancePracticeRoute,
-    queryParameters: danceId == null ? null : <String, String>{'dance': danceId},
+    queryParameters: danceId == null
+        ? null
+        : <String, String>{'dance': danceId},
   ).toString();
+
+  /// Cooking one dish step by step.
+  static const String foodCookRoute = '/cook/:id';
+  static String foodCook(String id) => '/cook/${Uri.encodeComponent(id)}';
+
   static const String musicSingers = '$music/singers';
   static const String musicLibrary = '$music/library';
   static String musicSinger(String id) =>
@@ -77,6 +85,7 @@ abstract final class AppRoutes {
       queryParameters: q.isEmpty ? null : q,
     ).toString();
   }
+
   static String exploreRegion(Region region) =>
       '$explore/region/${region.name}';
 

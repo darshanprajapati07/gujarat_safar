@@ -32,6 +32,8 @@ import '../../audio/domain/audio_track.dart';
 import '../../suggestions/domain/suggestion.dart';
 import '../../dance/presentation/dance_art.dart';
 import '../../dance/presentation/dance_detail_sections.dart';
+import '../../food/presentation/food_art.dart';
+import '../../food/presentation/food_detail_sections.dart';
 
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
@@ -135,9 +137,11 @@ class _Hero extends StatelessWidget {
       Localizations.localeOf(context),
     );
 
-    final Widget placeholder = item.dance == null
-        ? const _HeroPlaceholder()
-        : GSDanceScene(info: item.dance!, animate: url == null);
+    final Widget placeholder = item.dance != null
+        ? GSDanceScene(info: item.dance!, animate: url == null)
+        : item.food != null
+        ? GSDishScene(info: item.food!, animate: url == null)
+        : const _HeroPlaceholder();
     final Widget image = url == null
         ? placeholder
         : GSNetworkImage(
@@ -192,6 +196,7 @@ class _Body extends StatelessWidget {
     final String? alternateTitle = item.title.alternate(locale);
     final String? location = text(item.location);
     final bool isDance = item.dance != null;
+    final bool isFood = item.food != null;
     final bool isDraft = !ContentPolicy.isPublishable(item.status);
 
     final List<(String, String?)> texts = <(String, String?)>[
@@ -210,7 +215,11 @@ class _Body extends StatelessWidget {
     final List<(String, List<FeaturedItem>)> related =
         <(String, List<FeaturedItem>)>[
           (
-            isDance ? l10n.danceSectionPeople : l10n.cultureSectionMaker,
+            isDance
+                ? l10n.danceSectionPeople
+                : isFood
+                ? l10n.foodSectionCooks
+                : l10n.cultureSectionMaker,
             item.makers,
           ),
           (l10n.cultureSectionProducts, item.products),
@@ -237,11 +246,15 @@ class _Body extends StatelessWidget {
       // A dance is best understood by watching it.
       if (isDance && item.watchVideos.isNotEmpty) watch(l10n.danceWatchTitle),
       if (listen != null) ListenCard(track: listen),
-      if (isDance && textSections.isNotEmpty) textSections.first,
+      if ((isDance || isFood) && textSections.isNotEmpty) textSections.first,
       if (isDance) ?danceFacts(context, item),
-      ...textSections.skip(isDance ? 1 : 0),
+      if (isFood) ?foodFacts(context, item),
+      // The kitchen comes before the history book.
+      if (isFood) ...foodSections(item),
+      if (isFood && item.watchVideos.isNotEmpty) watch(l10n.foodWatchTitle),
+      ...textSections.skip(isDance || isFood ? 1 : 0),
       if (isDance) ...danceSections(item),
-      if (!isDance && item.watchVideos.isNotEmpty)
+      if (!isDance && !isFood && item.watchVideos.isNotEmpty)
         watch(item.isPlace ? l10n.placeWatchVideo : l10n.videoWatchProcess),
     ];
     final String? videoUrl = item.videoUrl;
@@ -335,6 +348,10 @@ class _Body extends StatelessWidget {
               child: LearnedButton(danceId: item.id),
             ),
           ],
+          if (isFood) ...<Widget>[
+            const SizedBox(height: AppSpacing.md),
+            FoodMarkButtons(foodId: item.id),
+          ],
           if (item.tags.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.md),
             Wrap(
@@ -360,6 +377,7 @@ class _Body extends StatelessWidget {
             DanceLinks(danceId: item.id),
             MoreDances(item: item),
           ],
+          if (isFood) FoodLinks(item: item),
         ],
       ),
     );

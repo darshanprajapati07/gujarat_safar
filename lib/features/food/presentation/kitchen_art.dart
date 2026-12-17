@@ -47,8 +47,7 @@ class _GSKitchenSceneState extends State<GSKitchenScene>
       child: SizedBox.expand(
         child: AnimatedBuilder(
           animation: _c,
-          builder: (_, _) =>
-              CustomPaint(painter: KitchenPainter(t: _c.value)),
+          builder: (_, _) => CustomPaint(painter: KitchenPainter(t: _c.value)),
         ),
       ),
     ),
@@ -117,11 +116,7 @@ class KitchenPainter extends CustomPainter {
       ..strokeWidth = 2 * u;
     final double top = floor - 22 * u;
     canvas.drawLine(Offset(0, top), Offset(w, top), white);
-    canvas.drawLine(
-      Offset(0, floor - 2 * u),
-      Offset(w, floor - 2 * u),
-      white,
-    );
+    canvas.drawLine(Offset(0, floor - 2 * u), Offset(w, floor - 2 * u), white);
     final double step = 22 * u;
     final Path zig = Path()..moveTo(0, floor - 4 * u);
     int i = 0;
@@ -144,7 +139,10 @@ class KitchenPainter extends CustomPainter {
     final Paint dot = Paint()..color = Colors.white.withValues(alpha: 0.12);
     for (int k = 0; k < 40; k++) {
       canvas.drawCircle(
-        Offset((k * 61 % 100) / 100 * w, floor + (k * 37 % 100) / 100 * (h - floor)),
+        Offset(
+          (k * 61 % 100) / 100 * w,
+          floor + (k * 37 % 100) / 100 * (h - floor),
+        ),
         1.2 * u,
         dot,
       );
@@ -213,7 +211,8 @@ class KitchenPainter extends CustomPainter {
           ..lineTo(x + 4 * u, y + 13 * u)
           ..close(),
         Paint()
-          ..color = MotifColors.toran[(x ~/ (8 * u)) % MotifColors.toran.length],
+          ..color =
+              MotifColors.toran[(x ~/ (8 * u)) % MotifColors.toran.length],
       );
     }
   }
@@ -501,10 +500,7 @@ class KitchenPainter extends CustomPainter {
           ..shader = const LinearGradient(colors: _brass).createShader(mouth),
       );
       canvas.drawOval(mouth, Paint()..color = const Color(0xFFF0CE74));
-      canvas.drawOval(
-        mouth.deflate(k * 0.14),
-        Paint()..color = bowls[i],
-      );
+      canvas.drawOval(mouth.deflate(k * 0.14), Paint()..color = bowls[i]);
     }
     // Bread and a laddu in the open half of the plate.
     final Rect roti = Rect.fromCenter(
@@ -598,9 +594,9 @@ class KitchenPainter extends CustomPainter {
 /// seven cups fills with spice as the user tastes more of one part of the
 /// meal. [levels] are 0..1; the last one is the cup in the middle.
 class GSMasalaDabbo extends StatelessWidget {
-  GSMasalaDabbo({super.key, required this.levels, this.size = 150})
-    : assert(levels.length == 7);
+  const GSMasalaDabbo({super.key, required this.levels, this.size = 150});
 
+  /// Seven of them.
   final List<double> levels;
   final double size;
 

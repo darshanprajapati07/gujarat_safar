@@ -3402,5 +3402,401 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyYouTube =>
-      'Some videos, such as those of dances, come from YouTube. When their picture is shown, your IP address reaches YouTube, and when you play one, YouTube\'s terms (youtube.com/t/terms) and Google\'s privacy policy (policies.google.com/privacy) apply.';
+      'Some videos, such as those of dances and cooking, come from YouTube. When their picture is shown, your IP address reaches YouTube, and when you play one, YouTube\'s terms (youtube.com/t/terms) and Google\'s privacy policy (policies.google.com/privacy) apply.';
+
+  @override
+  String get foodHeroTitle => 'Come, sit down to eat';
+
+  @override
+  String get foodHeroBody =>
+      'From the rotlo of Kathiyawad to the feasts of Surat, the taste of every region on one plate.';
+
+  @override
+  String get foodThaliButton => 'Lay your own thali';
+
+  @override
+  String get foodSearchHint =>
+      'Search a dish, a town or what\'s in your kitchen';
+
+  @override
+  String get foodSearchClear => 'Clear search';
+
+  @override
+  String get foodFeatured => 'On today\'s plate';
+
+  @override
+  String get foodSeasonWinter => 'The taste of winter';
+
+  @override
+  String get foodSeasonSummer => 'The taste of summer';
+
+  @override
+  String get foodSeasonMonsoon => 'The taste of the monsoon';
+
+  @override
+  String get foodSeasonBody => 'Now is the time to eat these.';
+
+  @override
+  String get foodRegionsTitle => 'What each region eats';
+
+  @override
+  String get foodAll => 'All dishes';
+
+  @override
+  String get foodFilterTaste => 'Taste';
+
+  @override
+  String get foodFilterSeason => 'Season';
+
+  @override
+  String get foodFilterCook => 'With recipe';
+
+  @override
+  String get foodFilterVeg => 'Vegetarian';
+
+  @override
+  String get foodNoMatch => 'No dish matches this choice.';
+
+  @override
+  String get foodDiscovered => 'Stamped in your passport';
+
+  @override
+  String get foodEmptyTitle => 'The kitchen is getting ready';
+
+  @override
+  String get foodEmptyBody =>
+      'Our team adds each dish after checking it with a reliable source.';
+
+  @override
+  String get foodEventsTitle => 'Festivals and their flavours';
+
+  @override
+  String get foodSuggestTitle => 'Is a dish from your village missing?';
+
+  @override
+  String get foodSuggestBody =>
+      'Where it is from, when it is made, how your grandmother made it: tell us. Our team checks it and adds it.';
+
+  @override
+  String get foodSuggestButton => 'Suggest a dish';
+
+  @override
+  String get foodTypeFarsan => 'Farsan and snacks';
+
+  @override
+  String get foodTypeBread => 'Rotla, thepla, bhakhri';
+
+  @override
+  String get foodTypeShaak => 'Shaak';
+
+  @override
+  String get foodTypeDalRice => 'Dal, kadhi, khichdi';
+
+  @override
+  String get foodTypeMithai => 'Sweets';
+
+  @override
+  String get foodTypeSide => 'Pickles, chutneys, drinks';
+
+  @override
+  String get foodTasteSweet => 'Sweet';
+
+  @override
+  String get foodTasteHot => 'Hot';
+
+  @override
+  String get foodTasteSour => 'Sour';
+
+  @override
+  String get foodTasteSalty => 'Salty';
+
+  @override
+  String get foodMethodSteamed => 'Steamed';
+
+  @override
+  String get foodMethodFried => 'Fried';
+
+  @override
+  String get foodMethodRoasted => 'Roasted';
+
+  @override
+  String get foodMethodBaked => 'Baked slowly';
+
+  @override
+  String get foodMethodSimmered => 'Simmered';
+
+  @override
+  String get foodMethodClayPot => 'In a clay pot';
+
+  @override
+  String get foodMethodSunned => 'In the sun';
+
+  @override
+  String get foodMethodRaw => 'Without cooking';
+
+  @override
+  String get foodWinter => 'Winter';
+
+  @override
+  String get foodSummer => 'Summer';
+
+  @override
+  String get foodMonsoon => 'Monsoon';
+
+  @override
+  String get foodVeg => 'Vegetarian';
+
+  @override
+  String get foodNonVeg => 'Non-vegetarian';
+
+  @override
+  String get foodFactPart => 'Part of the meal';
+
+  @override
+  String get foodFactTaste => 'Taste';
+
+  @override
+  String get foodFactMethod => 'How it is cooked';
+
+  @override
+  String get foodFactRegion => 'Region';
+
+  @override
+  String get foodFactSeason => 'Season';
+
+  @override
+  String get foodFactDiet => 'Diet';
+
+  @override
+  String get foodFactOther => 'Also called';
+
+  @override
+  String get foodFactWhen => 'When it is eaten';
+
+  @override
+  String get foodWatchTitle => 'Watch it being made';
+
+  @override
+  String get foodIngredientsTitle => 'What goes in';
+
+  @override
+  String get foodIngredientsNote =>
+      'Every home has its own measure. Tap what you already have.';
+
+  @override
+  String get foodShopShare => 'Send what to buy as a list';
+
+  @override
+  String get foodStepsTitle => 'How it is made';
+
+  @override
+  String get foodCookAlong => 'Cook along';
+
+  @override
+  String get foodServedTitle => 'What goes with it';
+
+  @override
+  String get foodMoreLike => 'More like this';
+
+  @override
+  String get foodSectionCooks => 'The people who make it';
+
+  @override
+  String get foodTasted => 'I\'ve tasted it';
+
+  @override
+  String get foodTastedMark => 'Tasted it? Mark it';
+
+  @override
+  String get foodWant => 'Want to taste';
+
+  @override
+  String get foodWantOn => 'On my list';
+
+  @override
+  String get foodWantTitle => 'My tasting list';
+
+  @override
+  String get foodDabboTitle => 'Your masala dabbo';
+
+  @override
+  String get foodDabboBody =>
+      'Taste a dish and mark it. Each one fills a cup of your spice box.';
+
+  @override
+  String get foodDabboFull => 'Wonderful! Your spice box is full.';
+
+  @override
+  String get foodDabboCooked => 'Cooked';
+
+  @override
+  String get foodSlotBread => 'Bread';
+
+  @override
+  String get foodSlotFarsan => 'Farsan';
+
+  @override
+  String get foodSlotShaak => 'Shaak';
+
+  @override
+  String get foodSlotDalRice => 'Dal';
+
+  @override
+  String get foodSlotMithai => 'Sweet';
+
+  @override
+  String get foodSlotSide => 'Pickle';
+
+  @override
+  String get foodThaliTitle => 'Your thali';
+
+  @override
+  String get foodThaliIntro =>
+      'Tap an empty place on the thali and serve a dish.';
+
+  @override
+  String get foodThaliSurprise => 'Serve me';
+
+  @override
+  String get foodThaliClear => 'Clear the thali';
+
+  @override
+  String get foodThaliShare => 'Share the thali';
+
+  @override
+  String get foodThaliAnyRegion => 'All Gujarat';
+
+  @override
+  String get foodThaliRemove => 'Take off the thali';
+
+  @override
+  String get foodThaliPick => 'What shall we serve?';
+
+  @override
+  String get foodThaliNone => 'There is no dish for this place yet.';
+
+  @override
+  String get foodThaliOpen => 'Read about the dish';
+
+  @override
+  String get foodTipKadhi =>
+      'With kadhi, tradition pairs a milk sweet: doodhpak or shrikhand.';
+
+  @override
+  String get foodTipDal =>
+      'With dal, tradition pairs a sweet of wheat: lapsi or ladva.';
+
+  @override
+  String get foodTipSeason =>
+      'Something here belongs to another season. It is freshest in its own.';
+
+  @override
+  String get foodTipComplete =>
+      'The thali is laid. Wash your hands and sit down to eat.';
+
+  @override
+  String get foodCookStart => 'Start cooking';
+
+  @override
+  String get foodCookGather => 'First, gather everything';
+
+  @override
+  String get foodCookNext => 'Next';
+
+  @override
+  String get foodCookBack => 'Back';
+
+  @override
+  String get foodCookDone => 'It\'s ready!';
+
+  @override
+  String get foodCookDoneTitle => 'What an aroma!';
+
+  @override
+  String get foodCookDoneBody => 'The guest is god. Now serve it.';
+
+  @override
+  String get foodCookMark => 'I cooked this';
+
+  @override
+  String get foodCookMarked => 'Added to your spice box';
+
+  @override
+  String get foodCookNone => 'The method for this dish hasn\'t been added yet.';
+
+  @override
+  String get foodTimer => 'Timer';
+
+  @override
+  String get foodTimerStart => 'Start timer';
+
+  @override
+  String get foodTimerStop => 'Stop timer';
+
+  @override
+  String get foodTimerMore => 'One minute more';
+
+  @override
+  String get foodTimerLess => 'One minute less';
+
+  @override
+  String get foodTimerUp => 'Time\'s up! Check the flame.';
+
+  @override
+  String foodStat(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n dishes',
+      one: '1 dish',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String foodStatTasted(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n tasted',
+      one: '1 tasted',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String foodProgress(int total, int n) {
+    return 'You have tasted $n of $total dishes';
+  }
+
+  @override
+  String foodCookStep(int total, int n) {
+    return 'Step $n of $total';
+  }
+
+  @override
+  String foodTimerMinutes(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n minutes',
+      one: '1 minute',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String foodThaliCount(int total, int n) {
+    return '$n of $total places filled';
+  }
+
+  @override
+  String foodThaliShareText(String dishes) {
+    return 'My Gujarati thali:\n$dishes';
+  }
+
+  @override
+  String foodThaliPlace(String place) {
+    return '$place: empty';
+  }
 }

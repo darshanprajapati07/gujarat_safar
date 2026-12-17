@@ -3328,5 +3328,400 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get privacyYouTube =>
-      'નૃત્ય જેવા કેટલાક વિડિઓ YouTube પરથી આવે છે. તેનું ચિત્ર દેખાય ત્યારે તમારું IP સરનામું YouTube સુધી પહોંચે છે, અને વિડિઓ ચલાવો ત્યારે YouTubeની શરતો (youtube.com/t/terms) અને Googleની ગોપનીયતા નીતિ (policies.google.com/privacy) લાગુ પડે છે.';
+      'નૃત્ય અને રસોઈ જેવા કેટલાક વિડિઓ YouTube પરથી આવે છે. તેનું ચિત્ર દેખાય ત્યારે તમારું IP સરનામું YouTube સુધી પહોંચે છે, અને વિડિઓ ચલાવો ત્યારે YouTubeની શરતો (youtube.com/t/terms) અને Googleની ગોપનીયતા નીતિ (policies.google.com/privacy) લાગુ પડે છે.';
+
+  @override
+  String get foodHeroTitle => 'આવો, જમવા બેસો';
+
+  @override
+  String get foodHeroBody =>
+      'કાઠિયાવાડના રોટલાથી સુરતના જમણ સુધી, ગામેગામનો સ્વાદ એક ભાણામાં.';
+
+  @override
+  String get foodThaliButton => 'તમારી થાળી બનાવો';
+
+  @override
+  String get foodSearchHint => 'વાનગી, શહેર કે ઘરમાં પડેલી ચીજ શોધો';
+
+  @override
+  String get foodSearchClear => 'શોધ હટાવો';
+
+  @override
+  String get foodFeatured => 'આજનું ભાણું';
+
+  @override
+  String get foodSeasonWinter => 'શિયાળાનો સ્વાદ';
+
+  @override
+  String get foodSeasonSummer => 'ઉનાળાનો સ્વાદ';
+
+  @override
+  String get foodSeasonMonsoon => 'ચોમાસાનો સ્વાદ';
+
+  @override
+  String get foodSeasonBody => 'અત્યારે જ મળે, અત્યારે જ જામે.';
+
+  @override
+  String get foodRegionsTitle => 'કયા પ્રદેશમાં શું ખવાય';
+
+  @override
+  String get foodAll => 'બધી વાનગીઓ';
+
+  @override
+  String get foodFilterTaste => 'સ્વાદ';
+
+  @override
+  String get foodFilterSeason => 'ઋતુ';
+
+  @override
+  String get foodFilterCook => 'રીત સાથે';
+
+  @override
+  String get foodFilterVeg => 'શાકાહારી';
+
+  @override
+  String get foodNoMatch => 'આ પસંદગીમાં કોઈ વાનગી નથી.';
+
+  @override
+  String get foodDiscovered => 'પાસપોર્ટમાં નોંધાયેલી';
+
+  @override
+  String get foodEmptyTitle => 'રસોડું તૈયાર થઈ રહ્યું છે';
+
+  @override
+  String get foodEmptyBody =>
+      'અમારી ટીમ દરેક વાનગી વિશ્વસનીય સ્ત્રોત સાથે તપાસીને ઉમેરે છે.';
+
+  @override
+  String get foodEventsTitle => 'તહેવાર અને તેનો સ્વાદ';
+
+  @override
+  String get foodSuggestTitle => 'તમારા ગામની વાનગી ખૂટે છે?';
+
+  @override
+  String get foodSuggestBody =>
+      'ક્યાંની છે, ક્યારે બને છે, દાદી કેવી રીતે બનાવતાં: અમને જણાવો. અમારી ટીમ તપાસીને ઉમેરશે.';
+
+  @override
+  String get foodSuggestButton => 'વાનગી સૂચવો';
+
+  @override
+  String get foodTypeFarsan => 'ફરસાણ અને નાસ્તા';
+
+  @override
+  String get foodTypeBread => 'રોટલા, થેપલાં, ભાખરી';
+
+  @override
+  String get foodTypeShaak => 'શાક';
+
+  @override
+  String get foodTypeDalRice => 'દાળ, કઢી, ખીચડી';
+
+  @override
+  String get foodTypeMithai => 'મીઠાઈ';
+
+  @override
+  String get foodTypeSide => 'અથાણાં, ચટણી, પીણાં';
+
+  @override
+  String get foodTasteSweet => 'ગળ્યું';
+
+  @override
+  String get foodTasteHot => 'તીખું';
+
+  @override
+  String get foodTasteSour => 'ખાટું';
+
+  @override
+  String get foodTasteSalty => 'ખારું';
+
+  @override
+  String get foodMethodSteamed => 'બાફીને';
+
+  @override
+  String get foodMethodFried => 'તળીને';
+
+  @override
+  String get foodMethodRoasted => 'શેકીને';
+
+  @override
+  String get foodMethodBaked => 'ધીમા તાપે શેકીને';
+
+  @override
+  String get foodMethodSimmered => 'ચડવીને';
+
+  @override
+  String get foodMethodClayPot => 'માટલામાં';
+
+  @override
+  String get foodMethodSunned => 'તડકે મૂકીને';
+
+  @override
+  String get foodMethodRaw => 'રાંધ્યા વગર';
+
+  @override
+  String get foodWinter => 'શિયાળો';
+
+  @override
+  String get foodSummer => 'ઉનાળો';
+
+  @override
+  String get foodMonsoon => 'ચોમાસું';
+
+  @override
+  String get foodVeg => 'શાકાહારી';
+
+  @override
+  String get foodNonVeg => 'માંસાહારી';
+
+  @override
+  String get foodFactPart => 'ભાણામાં સ્થાન';
+
+  @override
+  String get foodFactTaste => 'સ્વાદ';
+
+  @override
+  String get foodFactMethod => 'કેવી રીતે બને';
+
+  @override
+  String get foodFactRegion => 'પ્રદેશ';
+
+  @override
+  String get foodFactSeason => 'ઋતુ';
+
+  @override
+  String get foodFactDiet => 'પ્રકાર';
+
+  @override
+  String get foodFactOther => 'બીજાં નામ';
+
+  @override
+  String get foodFactWhen => 'ક્યારે ખવાય';
+
+  @override
+  String get foodWatchTitle => 'બનતી જુઓ';
+
+  @override
+  String get foodIngredientsTitle => 'શું શું જોઈએ';
+
+  @override
+  String get foodIngredientsNote =>
+      'માપ દરેક ઘરનું જુદું હોય છે. તમારા ઘરમાં જે છે તેના પર ટેપ કરો.';
+
+  @override
+  String get foodShopShare => 'જે ખૂટે છે તેની યાદી મોકલો';
+
+  @override
+  String get foodStepsTitle => 'કેવી રીતે બને';
+
+  @override
+  String get foodCookAlong => 'સાથે રાંધો';
+
+  @override
+  String get foodServedTitle => 'સાથે શું ખવાય';
+
+  @override
+  String get foodMoreLike => 'આવી બીજી વાનગીઓ';
+
+  @override
+  String get foodSectionCooks => 'બનાવનારા';
+
+  @override
+  String get foodTasted => 'ચાખ્યું છે';
+
+  @override
+  String get foodTastedMark => 'ચાખ્યું? નોંધો';
+
+  @override
+  String get foodWant => 'ચાખવું છે';
+
+  @override
+  String get foodWantOn => 'યાદીમાં છે';
+
+  @override
+  String get foodWantTitle => 'ચાખવાની યાદી';
+
+  @override
+  String get foodDabboTitle => 'તમારો મસાલાનો ડબ્બો';
+
+  @override
+  String get foodDabboBody =>
+      'વાનગી ચાખો અને નોંધો. દરેક સ્વાદ સાથે એક વાટકી ભરાતી જશે.';
+
+  @override
+  String get foodDabboFull => 'વાહ! તમારો ડબ્બો છલોછલ ભરાઈ ગયો.';
+
+  @override
+  String get foodDabboCooked => 'રાંધેલું';
+
+  @override
+  String get foodSlotBread => 'રોટલા';
+
+  @override
+  String get foodSlotFarsan => 'ફરસાણ';
+
+  @override
+  String get foodSlotShaak => 'શાક';
+
+  @override
+  String get foodSlotDalRice => 'દાળ, કઢી';
+
+  @override
+  String get foodSlotMithai => 'મીઠાઈ';
+
+  @override
+  String get foodSlotSide => 'અથાણું';
+
+  @override
+  String get foodThaliTitle => 'તમારી થાળી';
+
+  @override
+  String get foodThaliIntro => 'થાળીની ખાલી જગ્યા પર ટેપ કરો અને વાનગી મૂકો.';
+
+  @override
+  String get foodThaliSurprise => 'મારા માટે પીરસો';
+
+  @override
+  String get foodThaliClear => 'થાળી ખાલી કરો';
+
+  @override
+  String get foodThaliShare => 'થાળી શેર કરો';
+
+  @override
+  String get foodThaliAnyRegion => 'આખું ગુજરાત';
+
+  @override
+  String get foodThaliRemove => 'થાળીમાંથી કાઢો';
+
+  @override
+  String get foodThaliPick => 'શું પીરસીએ?';
+
+  @override
+  String get foodThaliNone => 'અહીં મૂકવા માટે હજી કોઈ વાનગી નથી.';
+
+  @override
+  String get foodThaliOpen => 'વાનગી વિશે વાંચો';
+
+  @override
+  String get foodTipKadhi =>
+      'કઢી હોય ત્યારે દૂધની મીઠાઈ શોભે: દૂધપાક કે શ્રીખંડ.';
+
+  @override
+  String get foodTipDal => 'દાળવાળા જમણમાં ઘઉંની મીઠાઈ જામે: લાપસી કે લાડવા.';
+
+  @override
+  String get foodTipSeason =>
+      'થાળીમાં બીજી ઋતુની વાનગી પણ છે. તાજી તો તેની મોસમમાં જ મળે.';
+
+  @override
+  String get foodTipComplete => 'ભાણું તૈયાર! હવે હાથ ધોઈને જમવા બેસો.';
+
+  @override
+  String get foodCookStart => 'રાંધવાનું શરૂ કરો';
+
+  @override
+  String get foodCookGather => 'પહેલાં બધું ભેગું કરો';
+
+  @override
+  String get foodCookNext => 'આગળ';
+
+  @override
+  String get foodCookBack => 'પાછળ';
+
+  @override
+  String get foodCookDone => 'તૈયાર છે!';
+
+  @override
+  String get foodCookDoneTitle => 'વાહ, સુગંધ આવી ગઈ!';
+
+  @override
+  String get foodCookDoneBody => 'અતિથિ દેવો ભવ. હવે પીરસો.';
+
+  @override
+  String get foodCookMark => 'મેં આ રાંધ્યું';
+
+  @override
+  String get foodCookMarked => 'તમારા ડબ્બામાં ઉમેરાયું';
+
+  @override
+  String get foodCookNone => 'આ વાનગીની રીત હજી ઉમેરાઈ નથી.';
+
+  @override
+  String get foodTimer => 'ટાઈમર';
+
+  @override
+  String get foodTimerStart => 'ટાઈમર શરૂ કરો';
+
+  @override
+  String get foodTimerStop => 'ટાઈમર બંધ કરો';
+
+  @override
+  String get foodTimerMore => 'એક મિનિટ વધારો';
+
+  @override
+  String get foodTimerLess => 'એક મિનિટ ઘટાડો';
+
+  @override
+  String get foodTimerUp => 'સમય થઈ ગયો! આંચ જુઓ.';
+
+  @override
+  String foodStat(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વાનગીઓ',
+      one: '1 વાનગી',
+      zero: '$n વાનગીઓ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String foodStatTasted(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ચાખી',
+      one: '1 ચાખી',
+      zero: '$n ચાખી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String foodProgress(int total, int n) {
+    return 'તમે $totalમાંથી $n વાનગીઓ ચાખી';
+  }
+
+  @override
+  String foodCookStep(int total, int n) {
+    return '$totalમાંથી પગલું $n';
+  }
+
+  @override
+  String foodTimerMinutes(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n મિનિટ',
+      one: '1 મિનિટ',
+      zero: '$n મિનિટ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String foodThaliCount(int total, int n) {
+    return '$totalમાંથી $n જગ્યા ભરાઈ';
+  }
+
+  @override
+  String foodThaliShareText(String dishes) {
+    return 'મારી ગુજરાતી થાળી:\n$dishes';
+  }
+
+  @override
+  String foodThaliPlace(String place) {
+    return '$place: ખાલી';
+  }
 }
