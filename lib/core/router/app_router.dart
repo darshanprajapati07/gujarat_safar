@@ -24,6 +24,11 @@ import '../../features/explore/presentation/explore_screen.dart';
 import '../../features/explore/presentation/search_screen.dart';
 import '../../features/home/presentation/home_screen.dart';
 import '../../features/journey/presentation/journey_screen.dart';
+import '../../features/music/domain/music.dart';
+import '../../features/music/presentation/music_lists.dart';
+import '../../features/music/presentation/music_player_screen.dart';
+import '../../features/music/presentation/music_screen.dart';
+import '../../features/music/presentation/music_songs_screen.dart';
 import '../../features/onboarding/presentation/onboarding_screen.dart';
 import '../../features/products/presentation/product_detail_screen.dart';
 import '../../features/profile/presentation/about_screen.dart';
@@ -96,9 +101,60 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                     _tabSlidePage(state, const SearchScreen()),
               ),
               GoRoute(
+                path: AppRoutes.musicSegment,
+                pageBuilder: (BuildContext context, GoRouterState state) =>
+                    _tabSlidePage(state, const MusicScreen()),
+                routes: <RouteBase>[
+                  _musicPage('songs', (GoRouterState s) {
+                    final Map<String, String> q = s.uri.queryParameters;
+                    return MusicSongsScreen(
+                      search: q['search'] == '1',
+                      initial: MusicFilter(
+                        type: MusicType.values.asNameMap()[q['type']],
+                        region: Region.values.asNameMap()[q['region']],
+                        decade: int.tryParse(q['decade'] ?? ''),
+                        singerId: q['singer'],
+                        sort:
+                            MusicSort.values.asNameMap()[q['sort']] ??
+                            MusicSort.title,
+                      ),
+                    );
+                  }),
+                  _musicPage('singers', (_) => const MusicSingersScreen()),
+                  _musicPage('library', (_) => const MusicLibraryScreen()),
+                  _musicPage(
+                    'singer/:id',
+                    (GoRouterState s) =>
+                        SingerScreen(id: s.pathParameters['id']!),
+                  ),
+                  _musicPage(
+                    'playlist/:id',
+                    (GoRouterState s) =>
+                        MusicPlaylistScreen(id: s.pathParameters['id']!),
+                  ),
+                  _musicPage(
+                    'mine/:id',
+                    (GoRouterState s) =>
+                        MyPlaylistScreen(id: s.pathParameters['id']!),
+                  ),
+                  _musicPage(
+                    'shelf/:name',
+                    (GoRouterState s) => MusicShelfScreen(
+                      kind:
+                          MusicShelfKind.values.asNameMap()[s
+                              .pathParameters['name']] ??
+                          MusicShelfKind.liked,
+                    ),
+                  ),
+                ],
+              ),
+              GoRoute(
                 path: AppRoutes.categorySegment,
                 redirect: (BuildContext context, GoRouterState state) =>
-                    CultureCategory.values.asNameMap().containsKey(
+                    state.pathParameters['category'] ==
+                        CultureCategory.folkMusic.name
+                    ? AppRoutes.music
+                    : CultureCategory.values.asNameMap().containsKey(
                       state.pathParameters['category'],
                     )
                     ? null
@@ -170,6 +226,12 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
             ],
           ),
         ],
+      ),
+
+      GoRoute(
+        path: AppRoutes.musicPlayer,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _risePage(state, const MusicPlayerScreen()),
       ),
 
       // Top-level detail routes
@@ -365,6 +427,34 @@ CustomTransitionPage<void> _slidePage(GoRouterState state, Widget child) {
 /// slides, it carries its own cloth so the page below doesn't show through.
 CustomTransitionPage<void> _tabSlidePage(GoRouterState state, Widget child) =>
     _slidePage(state, GSTextileBackground(showPattern: true, child: child));
+
+GoRoute _musicPage(String path, Widget Function(GoRouterState state) page) =>
+    GoRoute(
+      path: path,
+      pageBuilder: (BuildContext context, GoRouterState state) =>
+          _tabSlidePage(state, page(state)),
+    );
+
+/// The music player rises from the mini player and sinks back into it.
+CustomTransitionPage<void> _risePage(GoRouterState state, Widget child) =>
+    CustomTransitionPage<void>(
+      key: state.pageKey,
+      child: child,
+      transitionDuration: AppMotion.page,
+      reverseTransitionDuration: AppMotion.page,
+      transitionsBuilder: (_, Animation<double> a, _, Widget child) =>
+          SlideTransition(
+            position: Tween<Offset>(begin: const Offset(0, 1), end: Offset.zero)
+                .animate(
+                  CurvedAnimation(
+                    parent: a,
+                    curve: AppMotion.curve,
+                    reverseCurve: AppMotion.curveIn,
+                  ),
+                ),
+            child: child,
+          ),
+    );
 
 /// Cross-fade, for one-way steps (onboarding, sign-in, entering the app).
 CustomTransitionPage<void> _fadePage(GoRouterState state, Widget child) {

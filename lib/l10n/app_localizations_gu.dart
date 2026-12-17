@@ -326,6 +326,7 @@ class AppLocalizationsGu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count પેઢી',
+      zero: '$count પેઢી',
     );
     return '$_temp0';
   }
@@ -336,6 +337,7 @@ class AppLocalizationsGu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count વર્ષનો અનુભવ',
+      zero: '$count વર્ષનો અનુભવ',
     );
     return '$_temp0';
   }
@@ -476,6 +478,7 @@ class AppLocalizationsGu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count વસ્તુ સાચવી',
+      zero: '$count વસ્તુ સાચવી',
     );
     return '$_temp0';
   }
@@ -892,6 +895,7 @@ class AppLocalizationsGu extends AppLocalizations {
       locale: localeName,
       other: '$count પરિણામ',
       one: '1 પરિણામ',
+      zero: '$count પરિણામ',
     );
     return '$_temp0';
   }
@@ -937,6 +941,7 @@ class AppLocalizationsGu extends AppLocalizations {
       locale: localeName,
       other: '$count દિવસ',
       one: '1 દિવસ',
+      zero: '$count દિવસ',
     );
     return '$_temp0';
   }
@@ -1047,6 +1052,7 @@ class AppLocalizationsGu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count દિવસ',
+      zero: '$count દિવસ',
     );
     return '$_temp0';
   }
@@ -1218,6 +1224,7 @@ class AppLocalizationsGu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count કારીગર',
+      zero: '$count કારીગર',
     );
     return '$_temp0';
   }
@@ -1561,7 +1568,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get privacyAccountBody =>
-      'સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.';
+      'સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો, યાત્રાઓ અને મારું સંગીત (ગમતાં અને હમણાં સાંભળેલાં ગીતો, ફૉલો કરેલા ગાયકો, યાદીઓ) પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.';
 
   @override
   String signupStepOf(int step, int total) {
@@ -2314,6 +2321,7 @@ class AppLocalizationsGu extends AppLocalizations {
       locale: localeName,
       other: '$n હસ્તકલા',
       one: '1 હસ્તકલા',
+      zero: '$n હસ્તકલા',
     );
     return '$_temp0';
   }
@@ -2325,6 +2333,7 @@ class AppLocalizationsGu extends AppLocalizations {
       locale: localeName,
       other: '$n કારીગરો',
       one: '1 કારીગર',
+      zero: '$n કારીગરો',
     );
     return '$_temp0';
   }
@@ -2336,6 +2345,7 @@ class AppLocalizationsGu extends AppLocalizations {
       locale: localeName,
       other: '$n ઉત્પાદનો',
       one: '1 ઉત્પાદન',
+      zero: '$n ઉત્પાદનો',
     );
     return '$_temp0';
   }
@@ -2380,6 +2390,7 @@ class AppLocalizationsGu extends AppLocalizations {
       locale: localeName,
       other: '$n કારીગરો',
       one: '1 કારીગર',
+      zero: '$n કારીગરો',
     );
     return '$_temp0';
   }
@@ -2431,6 +2442,7 @@ class AppLocalizationsGu extends AppLocalizations {
       locale: localeName,
       other: '$n ગીતો',
       one: '1 ગીત',
+      zero: '$n ગીતો',
     );
     return '$_temp0';
   }
@@ -2442,6 +2454,7 @@ class AppLocalizationsGu extends AppLocalizations {
       locale: localeName,
       other: '$n ગાયકો',
       one: '1 ગાયક',
+      zero: '$n ગાયકો',
     );
     return '$_temp0';
   }

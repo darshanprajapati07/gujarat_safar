@@ -1,7 +1,8 @@
 import { REGIONS, SCHEMAS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 
-const SHORT = new Set(['title', 'name', 'location', 'craft', 'craftCategory', 'price', 'languages', 'narrator']);
+const SHORT = new Set(['title', 'name', 'location', 'craft', 'craftCategory', 'price', 'languages', 'narrator',
+  'lyricist', 'composer', 'album', 'place', 'language']);
 
 /** Friendly names for every field. */
 const NAMES = {
@@ -23,6 +24,11 @@ const NAMES = {
   photos: 'Photos', videos: 'Videos', artisans: 'Artisans', durationSeconds: 'Length (seconds)',
   transcript: 'Transcript', related: 'Related items', eventType: 'Type', startDate: 'Starts',
   endDate: 'Ends', culture: 'Related traditions', intro: 'Introduction', tips: 'Tips from the team',
+  musicType: 'Kind of music', occasion: 'When it is heard', singers: 'Singers', lyricist: 'Lyricist',
+  composer: 'Composer', album: 'Album', releaseYear: 'Year released', recordingYear: 'Year recorded',
+  traditional: 'Traditional song', live: 'Live recording', place: 'Village or town', language: 'Language or dialect',
+  instruments: 'Instruments', lyrics: 'Lyrics', rightsNote: 'Permission to play it', downloadable: 'Users may download it',
+  isGroup: 'Group, not one person', tracks: 'Songs', event: 'Festival',
   day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
 };
 
@@ -48,12 +54,38 @@ const HINTS = {
   summary: 'One or two sentences shown on cards.',
   tips: 'Practical advice for the whole route. Optional.',
   day1: 'Stops in visiting order. Only published items (or items verified together with this route).',
+  rightsNote: 'Required to publish, and shown in the app. Why may we play this recording? e.g. "Recorded by our team, 12 March 2026, with the singer\'s written permission".',
+  downloadable: 'Tick only if the permission covers downloads, not just streaming.',
+  lyrics: 'Only if we may show the words. To make lines follow the song, start each with its time: [00:12.50] first line.',
+  releaseYear: 'Only if a source says so. Leave empty when unsure.',
+  recordingYear: 'When this recording was made.',
+  traditional: 'Tick when no single author is known.',
+  instruments: 'One per line: ગુજરાતી | English (English optional).',
+  durationSeconds: 'Filled in by itself when you upload or link a recording.',
+  event: 'In the three weeks before this festival the playlist moves to the top.',
+};
+
+/** Where a field means something different for one kind of item. */
+const BY_COL = {
+  tracks: {
+    names: { featured: 'Recommended by the team', about: 'Meaning and story', audioUrl: 'Recording', imageUrl: 'Cover photo', imageDescription: 'Cover photo description' },
+    hints: { audioUrl: 'An .mp3, .m4a or .ogg file. Only recordings we have permission to use.', featured: 'Marks a song the team recommends.' },
+  },
+  singers: { names: { featured: 'Show first' }, hints: { featured: 'Shows this singer first on the Music page.' } },
+  playlists: {
+    names: { featured: 'Show first', imageUrl: 'Cover photo', imageDescription: 'Cover photo description' },
+    hints: { featured: 'Shows this playlist before the others.', tracks: 'In playing order. Only published songs (or songs verified together with this playlist).' },
+  },
 };
 
 /** Which part of the form each field sits in. */
 const GROUPS = [
   ['Basics', ['category', 'eventType', 'featured', 'title', 'name', 'region', 'startDate', 'endDate',
-    'location', 'craft', 'craftCategory', 'availability', 'price', 'summary', 'yearsActive', 'generations']],
+    'location', 'craft', 'craftCategory', 'availability', 'price', 'summary', 'yearsActive', 'generations', 'musicType', 'isGroup',
+    'singers', 'tracks', 'occasion', 'event']],
+  ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
+  ['Song details', ['album', 'releaseYear', 'recordingYear', 'traditional', 'live', 'lyricist', 'composer',
+    'place', 'language', 'instruments', 'lyrics']],
   ['Route', ['day1', 'day2', 'day3', 'day4', 'day5', 'tips']],
   ['Writing', ['intro', 'about', 'description', 'history', 'howItsMade', 'significance', 'story',
     'familyTradition', 'howTheyLearned', 'body', 'materials', 'makingProcess', 'culturalBackground',
@@ -70,6 +102,7 @@ const GROUPS = [
 const KIND_NAME = {
   culture: 'tradition / place', artisan: 'artisan', product: 'product', story: 'story',
   video: 'video', place: 'place', event: 'festival', route: 'route',
+  singer: 'singer', track: 'song', playlist: 'playlist',
 };
 
 export const fieldLabel = (n) => NAMES[n] || n.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase());
@@ -172,12 +205,26 @@ function urlW(name, ctx) {
   const status = h('span', { class: 'hint' });
   const kind = name === 'videoUrl' ? 'video' : name === 'audioUrl' ? 'audio' : 'image';
   const pv = isImageField(name) ? preview() : null;
-  const setUrl = (u) => { input.value = u; if (pv) pv.show(u); };
-  input.addEventListener('change', () => pv && pv.show(input.value.trim()));
+  const player = kind === 'audio' ? h('audio', { class: 'preview hidden', controls: true, preload: 'metadata' }) : null;
+  if (player) {
+    player.onerror = () => player.classList.add('hidden');
+    player.onloadedmetadata = () => {
+      player.classList.remove('hidden');
+      if (Number.isFinite(player.duration)) ctx.onLength(Math.round(player.duration));
+    };
+  }
+  const show = (u) => {
+    if (pv) pv.show(u);
+    if (!player) return;
+    if (/^https:\/\//.test(u || '')) player.src = u;
+    else { player.removeAttribute('src'); player.classList.add('hidden'); }
+  };
+  const setUrl = (u) => { input.value = u; show(u); };
+  input.addEventListener('change', () => show(input.value.trim()));
   return {
     el: h('div', {},
-      h('div', { class: 'row' }, input, kind !== 'audio' && uploadButton(kind, ctx, setUrl, status)),
-      status, pv && pv.el),
+      h('div', { class: 'row' }, input, uploadButton(kind, ctx, setUrl, status)),
+      status, pv && pv.el, player),
     get: () => input.value.trim() || undefined,
     set: (v) => setUrl(v || ''),
   };
@@ -235,8 +282,10 @@ function imagesW(ctx) {
   };
 }
 
-function intW() {
-  const input = h('input', { type: 'number', min: '1', step: '1' });
+function intW(isYear) {
+  const input = h('input', isYear
+    ? { type: 'number', min: '1900', max: String(new Date().getFullYear()), step: '1', placeholder: 'e.g. 1998' }
+    : { type: 'number', min: '1', step: '1' });
   return {
     el: input,
     get: () => (input.value === '' ? undefined : Number(input.value)),
@@ -253,10 +302,10 @@ function dateW() {
   };
 }
 
-function boolW(name) {
+function boolW(name, text) {
   const box = h('input', { type: 'checkbox' });
   return {
-    el: h('label', { class: 'switch' }, box, h('span', {}, fieldLabel(name))),
+    el: h('label', { class: 'switch' }, box, h('span', {}, text || fieldLabel(name))),
     inlineLabel: true,
     get: () => (box.checked ? true : undefined),
     set: (v) => { box.checked = !!v; },
@@ -272,6 +321,13 @@ const OPTION_NAMES = {
   literature: 'Literature', festivals: 'Festivals', heritage: 'Heritage', places: 'Places',
   people: 'People', localProducts: 'Local products',
   available: 'Available', madeToOrder: 'Made to order', unavailable: 'Not available', unknown: 'Unknown',
+  garba: 'Garba · ગરબા', raas: 'Raas · રાસ', bhajan: 'Bhajan · ભજન', prabhatiya: 'Prabhatiya · પ્રભાતિયાં',
+  lagnaGeet: 'Wedding song · લગ્નગીત', halarda: 'Lullaby · હાલરડાં', dayro: 'Dayro · ડાયરો',
+  lokgeet: 'Folk song · લોકગીત', duhaChhand: 'Duha-chhand · દુહા-છંદ',
+  sugamSangeet: 'Sugam sangeet · સુગમ સંગીત', instrumental: 'Instrumental · વાદ્ય સંગીત', other: 'Other · અન્ય',
+  navratri: 'Navratri · નવરાત્રિ', wedding: 'Wedding · લગ્ન', uttarayan: 'Uttarayan · ઉત્તરાયણ', holi: 'Holi · હોળી',
+  janmashtami: 'Janmashtami · જન્માષ્ટમી', morning: 'Morning · સવાર', evening: 'Evening · સાંજ',
+  bedtime: 'Bedtime · સૂવાનો સમય',
 };
 
 function selectW(values) {
@@ -373,8 +429,8 @@ function make(name, type, ctx) {
       return { el: input, get: () => input.value.trim() || undefined, set: (v) => { input.value = v || ''; } };
     }
     if (type === 'url') return urlW(name, ctx);
-    if (type === 'int') return intW();
-    if (type === 'bool') return boolW(name);
+    if (type === 'int' || type === 'year') return intW(type === 'year');
+    if (type === 'bool') return boolW(name, ctx.label(name));
     if (type === 'date') return dateW();
     if (type === 'images') return imagesW(ctx);
   }
@@ -395,9 +451,17 @@ export function buildEditor(col, data, id, ctx) {
     idEl.value = id;
     idEl.disabled = true;
   }
+  const own = BY_COL[col] || {};
+  const label = (n) => (own.names && own.names[n]) || fieldLabel(n);
   const widgetCtx = {
+    label,
     upload: (kind, progress) => ctx.upload(kind, idEl.value || 'item', progress),
     options: ctx.options,
+    // A recording says how long it is; never overwrite what someone typed.
+    onLength: (seconds) => {
+      const length = fields.find(([n]) => n === 'durationSeconds');
+      if (length && length[1].get() === undefined) length[1].set(seconds);
+    },
   };
 
   const fields = [];
@@ -408,10 +472,12 @@ export function buildEditor(col, data, id, ctx) {
     fields.push([name, w]);
     placed.add(name);
     const required = (schema.required || []).includes(name)
+      || (schema.requiredToPublish || []).includes(name)
       || (name === 'references' && schema.needsReferences);
+    const hint = (own.hints && own.hints[name]) || HINTS[name] || w.hint;
     return h('div', { class: 'field' },
-      !w.inlineLabel && h('label', {}, fieldLabel(name), required && h('span', { class: 'req' }, ' *')),
-      (HINTS[name] || w.hint) && h('div', { class: 'hint' }, HINTS[name] || w.hint),
+      !w.inlineLabel && h('label', {}, label(name), required && h('span', { class: 'req' }, ' *')),
+      hint && h('div', { class: 'hint' }, hint),
       w.el);
   };
 
@@ -422,8 +488,9 @@ export function buildEditor(col, data, id, ctx) {
       h('div', { class: 'hint' }, 'Becomes the page address. Lowercase letters, digits and hyphens. Cannot be changed later.'),
       idEl)));
   const entries = Object.entries(schema.fields).filter(([n]) => n !== 'thumbUrl');
-  for (const [title, names] of GROUPS) {
-    const here = entries.filter(([n]) => names.includes(n));
+  for (const [title, names, only] of GROUPS) {
+    if (only && only !== col) continue;
+    const here = entries.filter(([n]) => names.includes(n) && !placed.has(n));
     if (!here.length) continue;
     sections.push(h('section', { class: 'fsec' }, h('h3', {}, title), ...here.map(([n, t]) => fieldEl(n, t))));
   }
@@ -442,7 +509,7 @@ export function buildEditor(col, data, id, ctx) {
           const v = w.get();
           if (v !== undefined) raw[name] = v;
         } catch (e) {
-          errors.push(`${fieldLabel(name)}: ${e.message}`);
+          errors.push(`${label(name)}: ${e.message}`);
         }
       }
       return { raw, errors };

@@ -17,3 +17,4 @@ tools/admin/node_modules/
 *serviceAccount*.json
 # Kotlin compiler session files
 .kotlin/
+/build/

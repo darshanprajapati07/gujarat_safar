@@ -1,6 +1,9 @@
 # Music: plan
 
-Status: **planned, not built.** The spec lists Music as the category "Folk Music"; today it is empty.
+Status: **built in the app and admin panel (17 December 2026); no songs yet.**
+Built: phases 1 and 2 (sections 2 to 5 below) and most of phase 3: region radio, songs by decade and instrument, festival playlists, songs for the time of day, more like this, downloads where allowed.
+Not built: music passport stamps, the "Did you know" card, "most liked" sorting (would need counting likes on a server).
+Still to check on a real phone: playing with the screen off, lock-screen controls, downloads.
 Rule that applies throughout (from the spec): **never invent facts.** Anything unknown stays empty.
 
 ## 1. Decision still open: where do the songs come from?
@@ -14,7 +17,7 @@ Usable sources:
 4. Links that open YouTube or Spotify. No copyright issue, but it plays outside the app.
 
 Recommendation: 1 to 3, with a **rights note on every track** (same rule as photos); 4 as a fallback.
-The team should collect a first batch of 10 to 15 rights-cleared tracks before the screens are built.
+The team should collect a first batch of 10 to 15 rights-cleared tracks. Until then the page says songs are coming.
 
 ## 2. Details saved for each song
 

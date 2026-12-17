@@ -160,12 +160,7 @@ class MusicPlayer extends Notifier<MusicState> implements MusicRemote {
   Future<void> playShuffled(List<Track> tracks, {String? source}) {
     final List<QueueEntry> queue = _entries(tracks);
     final List<int> order = <int>[for (final QueueEntry e in queue) e.key];
-    return _playQueue(
-      queue..shuffle(random),
-      0,
-      source: source,
-      order: order,
-    );
+    return _playQueue(queue..shuffle(random), 0, source: source, order: order);
   }
 
   List<QueueEntry> _entries(List<Track> tracks) => <QueueEntry>[

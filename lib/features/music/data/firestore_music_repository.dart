@@ -22,12 +22,13 @@ class FirestoreMusicRepository implements MusicRepository {
 
   @override
   Future<MusicCatalog> load() async {
-    final List<QuerySnapshot<Map<String, dynamic>>> r =
-        await Future.wait(<Future<QuerySnapshot<Map<String, dynamic>>>>[
-          _all('tracks', maxTracks),
-          _all('singers', 500),
-          _all('playlists', 100),
-        ]);
+    final List<QuerySnapshot<Map<String, dynamic>>> r = await Future.wait(
+      <Future<QuerySnapshot<Map<String, dynamic>>>>[
+        _all('tracks', maxTracks),
+        _all('singers', 500),
+        _all('playlists', 100),
+      ],
+    );
     return MusicCatalog(
       tracks: <Track>[
         for (final QueryDocumentSnapshot<Map<String, dynamic>> d in r[0].docs)
@@ -68,8 +69,7 @@ abstract final class MusicMappers {
       id: id,
       title: title,
       audioUrl: audio,
-      type:
-          MusicType.values.asNameMap()[d['musicType']] ?? MusicType.other,
+      type: MusicType.values.asNameMap()[d['musicType']] ?? MusicType.other,
       rightsNote: DocParsing.str(d['rightsNote']),
       featured: d['featured'] == true,
       occasion: _occasion(d['occasion']),

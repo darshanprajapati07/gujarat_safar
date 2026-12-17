@@ -123,13 +123,13 @@
   "artisanEmail": "ઈમેઇલ",
   "artisanWebsite": "વેબસાઇટ",
   "artisanContactFailed": "આ ખોલી શકાયું નથી",
-  "artisanGenerations": "{count, plural, other{{count} પેઢી}}",
+  "artisanGenerations": "{count, plural, =0{{count} પેઢી} other{{count} પેઢી}}",
   "@artisanGenerations": {
     "placeholders": {
       "count": { "type": "int" }
     }
   },
-  "artisanYears": "{count, plural, other{{count} વર્ષનો અનુભવ}}",
+  "artisanYears": "{count, plural, =0{{count} વર્ષનો અનુભવ} other{{count} વર્ષનો અનુભવ}}",
   "@artisanYears": {
     "placeholders": {
       "count": { "type": "int" }
@@ -182,7 +182,7 @@
   "journeyClearConfirm": "સાફ કરો",
   "journeyPrivacyNote": "તમારી સફર આ ફોનમાં સંગ્રહાય છે. સાઇન ઇન કરશો તો તેનો બેકઅપ પણ લેવાશે.",
   "savedTitle": "મારો ગુજરાત સંગ્રહ",
-  "savedCount": "{count, plural, other{{count} વસ્તુ સાચવી}}",
+  "savedCount": "{count, plural, =0{{count} વસ્તુ સાચવી} other{{count} વસ્તુ સાચવી}}",
   "@savedCount": {
     "placeholders": {
       "count": { "type": "int" }
@@ -321,7 +321,7 @@
   "searchFilterStories": "વાર્તાઓ અને વિડિઓ",
   "searchRecentTitle": "તાજેતરની શોધ",
   "searchRecentClear": "બધું સાફ કરો",
-  "searchResultCount": "{count, plural, =1{1 પરિણામ} other{{count} પરિણામ}}",
+  "searchResultCount": "{count, plural, =0{{count} પરિણામ} =1{1 પરિણામ} other{{count} પરિણામ}}",
 
   "eventsTitle": "ઉત્સવ કેલેન્ડર",
   "eventsSubtitle": "ગુજરાતભરના મેળા અને ઉત્સવો",
@@ -334,7 +334,7 @@
   "eventsTypeUtsav": "ઉત્સવ",
   "eventsAddToCalendar": "કેલેન્ડરમાં ઉમેરો",
   "eventsOpenFailed": "ખોલી શકાયું નહીં",
-  "eventsDays": "{count, plural, =1{1 દિવસ} other{{count} દિવસ}}",
+  "eventsDays": "{count, plural, =0{{count} દિવસ} =1{1 દિવસ} other{{count} દિવસ}}",
   "eventsStartsIn": "{count, plural, =0{આજથી શરૂ} =1{આવતીકાલથી શરૂ} other{{count} દિવસ પછી}}",
   "eventsEndsIn": "{count, plural, =0{આજે પૂરો} =1{આવતીકાલે પૂરો} other{{count} દિવસમાં પૂરો}}",
   "eventsRelated": "સંબંધિત સંસ્કૃતિ",
@@ -363,7 +363,7 @@
   "tripsEmptyBody": "યાત્રા બનાવો, પછી કોઈ પણ સ્થળ, કળા, કારીગર કે ઉત્સવના પાના પર “યાત્રામાં ઉમેરો” ટૅપ કરો.",
   "tripStops": "{count, plural, =0{હજી કોઈ સ્થળ નથી} other{{count} સ્થળ}}",
   "@tripStops": {"placeholders": {"count": {"type": "int"}}},
-  "tripDays": "{count, plural, other{{count} દિવસ}}",
+  "tripDays": "{count, plural, =0{{count} દિવસ} other{{count} દિવસ}}",
   "@tripDays": {"placeholders": {"count": {"type": "int"}}},
   "tripDay": "દિવસ {n}",
   "@tripDay": {"placeholders": {"n": {"type": "int"}}},
@@ -421,7 +421,7 @@
   "artisansEmptyTitle": "કારીગરોની માહિતી ઉમેરાઈ રહી છે",
   "artisansEmptyBody": "દરેક માહિતી કારીગરની સંમતિથી ઉમેરાય છે અને અમારી ટીમ ચકાસે છે.",
   "artisansNoMatch": "આ પસંદગી સાથે કોઈ કારીગર નથી.",
-  "artisansCount": "{count, plural, other{{count} કારીગર}}",
+  "artisansCount": "{count, plural, =0{{count} કારીગર} other{{count} કારીગર}}",
   "@artisansCount": {"placeholders": {"count": {"type": "int"}}},
 
   "listenTitle": "સાંભળો",
@@ -539,7 +539,7 @@
   "suggestDeleted": "સૂચન કાઢી નાખ્યું",
   "privacyItemOffline": "ઑફલાઇન માટે સાચવેલા પ્રદેશો, તેમના ફોટા સાથે",
   "privacyAccountTitle": "જો તમે સાઇન ઇન કરો",
-  "privacyAccountBody": "સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.",
+  "privacyAccountBody": "સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો, યાત્રાઓ અને મારું સંગીત (ગમતાં અને હમણાં સાંભળેલાં ગીતો, ફૉલો કરેલા ગાયકો, યાદીઓ) પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.",
   "signupStepOf": "પગલું {step} / {total}",
   "@signupStepOf": { "placeholders": { "step": { "type": "int" }, "total": { "type": "int" } } },
   "signupStepAccount": "ખાતું",
@@ -788,11 +788,11 @@
   "routeCheckTimes": "જતાં પહેલાં સમય અને ખુલવાના દિવસો તપાસી લો.",
   "craftsHeroTitle": "ગુજરાતની હસ્તકલા",
   "craftsHeroBody": "હાથના હુન્નર, પેઢીઓની પરંપરા: દરેક ટાંકો, દરેક છાપ એક વાર્તા કહે છે.",
-  "craftsStatCrafts": "{n, plural, =1{1 હસ્તકલા} other{{n} હસ્તકલા}}",
+  "craftsStatCrafts": "{n, plural, =0{{n} હસ્તકલા} =1{1 હસ્તકલા} other{{n} હસ્તકલા}}",
   "@craftsStatCrafts": { "placeholders": { "n": { "type": "int" } } },
-  "craftsStatMakers": "{n, plural, =1{1 કારીગર} other{{n} કારીગરો}}",
+  "craftsStatMakers": "{n, plural, =0{{n} કારીગરો} =1{1 કારીગર} other{{n} કારીગરો}}",
   "@craftsStatMakers": { "placeholders": { "n": { "type": "int" } } },
-  "craftsStatProducts": "{n, plural, =1{1 ઉત્પાદન} other{{n} ઉત્પાદનો}}",
+  "craftsStatProducts": "{n, plural, =0{{n} ઉત્પાદનો} =1{1 ઉત્પાદન} other{{n} ઉત્પાદનો}}",
   "@craftsStatProducts": { "placeholders": { "n": { "type": "int" } } },
   "craftsProgress": "તમે {total}માંથી {seen} હસ્તકલા શોધી",
   "@craftsProgress": { "placeholders": { "seen": { "type": "int" }, "total": { "type": "int" } } },
@@ -805,7 +805,7 @@
   "craftsAllChip": "બધું",
   "craftsNoMatch": "આ પસંદગીમાં કોઈ હસ્તકલા નથી.",
   "craftsDiscovered": "શોધ્યું",
-  "craftsMakersCount": "{n, plural, =1{1 કારીગર} other{{n} કારીગરો}}",
+  "craftsMakersCount": "{n, plural, =0{{n} કારીગરો} =1{1 કારીગર} other{{n} કારીગરો}}",
   "@craftsMakersCount": { "placeholders": { "n": { "type": "int" } } },
   "craftsMakersTitle": "કારીગરોને મળો",
   "craftsMakersBody": "આ હુન્નર જીવંત રાખનારા લોકો.",
@@ -819,9 +819,9 @@
   "craftsEmptyBody": "અમારી ટીમ દરેક હસ્તકલા વિશ્વસનીય સ્ત્રોત સાથે તપાસીને ઉમેરે છે. ત્યાં સુધી તમે જાણો છો તે હસ્તકલા સૂચવો.",
   "musicHeroTitle": "ગુજરાતનું સંગીત",
   "musicHeroBody": "ગરબાના તાલથી હાલરડાની હૂંફ સુધી: સાંભળો, ગાયકને ઓળખો, ગીતનો અર્થ જાણો.",
-  "musicStatSongs": "{n, plural, =1{1 ગીત} other{{n} ગીતો}}",
+  "musicStatSongs": "{n, plural, =0{{n} ગીતો} =1{1 ગીત} other{{n} ગીતો}}",
   "@musicStatSongs": { "placeholders": { "n": { "type": "int" } } },
-  "musicStatSingers": "{n, plural, =1{1 ગાયક} other{{n} ગાયકો}}",
+  "musicStatSingers": "{n, plural, =0{{n} ગાયકો} =1{1 ગાયક} other{{n} ગાયકો}}",
   "@musicStatSingers": { "placeholders": { "n": { "type": "int" } } },
   "musicShuffleAll": "બધું મિક્સ વગાડો",
   "musicPlayAll": "વગાડો",

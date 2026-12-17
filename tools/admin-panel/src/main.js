@@ -18,10 +18,12 @@ const LABELS = {
   regions: 'Region', culture: 'Place / tradition', artisans: 'Artisan',
   products: 'Product', stories: 'Story', videos: 'Video',
   events: 'Festival', routes: 'Trip route',
+  singers: 'Singer', tracks: 'Song', playlists: 'Playlist',
 };
 const KIND_OF = {
   culture: 'culture', artisans: 'artisan', products: 'product', stories: 'story',
   videos: 'video', events: 'event', routes: 'route',
+  singers: 'singer', tracks: 'track', playlists: 'playlist',
 };
 const STAGE = { unverified: 'Draft', inReview: 'In review', verified: 'Published' };
 const REGION_NAME = {
@@ -33,12 +35,17 @@ const REGION_GU = {
   eastGujarat: 'પૂર્વ ગુજરાત', saurashtra: 'સૌરાષ્ટ્ર', southGujarat: 'દક્ષિણ ગુજરાત',
 };
 const EVENT_TYPE = { festival: 'Festival', fair: 'Fair', utsav: 'Utsav' };
+const MUSIC_TYPE = {
+  garba: 'Garba', raas: 'Raas', bhajan: 'Bhajan', prabhatiya: 'Prabhatiya', lagnaGeet: 'Wedding song',
+  halarda: 'Lullaby', dayro: 'Dayro', lokgeet: 'Folk song', duhaChhand: 'Duha-chhand',
+  sugamSangeet: 'Sugam sangeet', instrumental: 'Instrumental', other: 'Other',
+};
 const ctx = { store: clientStore, now: () => new Date().toISOString() };
 const state = {
   user: null, role: null, selfVerify: false, view: 'home',
   rows: [], live: new Map(), selected: new Set(), edit: null, activity: [], msg: null,
   suggestions: [], suggestFilter: 'new', suggestKind: 'all',
-  filter: { type: 'all', stage: 'all', q: '' }, calendar: 'upcoming', loaded: false,
+  filter: { type: 'all', stage: 'all', q: '' }, calendar: 'upcoming', music: 'tracks', loaded: false,
 };
 
 const by = () => state.user.email;
@@ -286,6 +293,7 @@ function renderShell(content) {
     ['items', 'All content', 'list', review],
     ['events', 'Festival calendar', 'calendar'],
     ['routes', 'Trip routes', 'route'],
+    ['music', 'Music', 'music'],
     ['suggestions', 'Suggestions', 'chat', waiting],
     ...(state.role === 'verifier' ? [['contacts', 'Artisan contacts', 'person']] : []),
     ['activity', 'Activity log', 'history'],
@@ -331,6 +339,10 @@ function healthIssues() {
     }
     if (r.col === 'culture' && d.category === 'places' && !d.imageUrl) add(r, 'Place has no main photo.');
     if (r.col === 'artisans' && !d.region) add(r, 'Artisan has no region, so the region filter skips them.');
+    if (r.col === 'tracks') {
+      if (!d.rightsNote) add(r, 'Song has no permission note: it can\'t be published.');
+      if (!(d.singers || []).length) add(r, 'Song has no singer, so nobody finds it by singer.');
+    }
     if (r.col === 'events' && r.live && (d.endDate || d.startDate) < today()) add(r, 'Festival is over but still published: add next year\'s dates.');
   }
   return out;
@@ -538,6 +550,54 @@ function renderRoutes() {
       : h('div', { class: 'empty' }, 'No routes yet. Press "+ New route" to plan the first one.'));
 }
 
+/* ---------- music ---------- */
+function renderMusic() {
+  const tabs = { tracks: 'Songs', singers: 'Singers', playlists: 'Playlists' };
+  const col = state.music;
+  const of = (c) => state.rows.filter((r) => r.col === c);
+  const list = of(col);
+  const refId = (x) => (typeof x === 'string' ? x : x.id);
+  const nameOf = new Map(of('singers').map((r) => [r.id, r.title]));
+  const line = (r) => {
+    const d = r.data;
+    if (r.col === 'tracks') {
+      return [MUSIC_TYPE[d.musicType], (d.singers || []).map((s) => nameOf.get(refId(s)) || refId(s)).join(', '),
+        d.releaseYear, REGION_NAME[d.region]];
+    }
+    if (r.col === 'singers') {
+      const songs = of('tracks').filter((t) => (t.data.singers || []).some((s) => refId(s) === r.id)).length;
+      return [d.isGroup && 'Group', REGION_NAME[d.region], `${songs} song(s)`];
+    }
+    return [`${(d.tracks || []).length} song(s)`];
+  };
+  return h('div', {},
+    head('Music', 'Songs, singers and playlists for the Music page.',
+      h('button', { class: 'btn', onclick: () => openEditor('tracks', null) }, '+ Song'),
+      h('button', { class: 'btn ghost', onclick: () => openEditor('singers', null) }, '+ Singer'),
+      h('button', { class: 'btn ghost', onclick: () => openEditor('playlists', null) }, '+ Playlist')),
+    h('div', { class: 'card tip' },
+      h('strong', {}, 'Adding a song'),
+      h('ol', {},
+        h('li', {}, 'Get permission first: our own recording, the singer\'s written yes, or an open licence that allows it. Film songs and label recordings need the label\'s licence.'),
+        h('li', {}, 'Add the singer, then the song. Upload the recording and write why we may play it.'),
+        h('li', {}, 'Fill in only what a source confirms. An empty year is better than a wrong one.'),
+        h('li', {}, 'Submit both together; a verifier publishes them.'))),
+    h('div', { class: 'filters' }, ...Object.entries(tabs).map(([c, t]) => h('button', {
+      class: `fchip${col === c ? ' on' : ''}`,
+      onclick: () => { state.music = c; render(); },
+    }, t, h('span', {}, String(of(c).length))))),
+    bulkBar(),
+    list.length
+      ? h('div', { class: 'routegrid' }, ...list.map((r) => h('div', { class: 'routecard' },
+        h('div', { class: 'cover' }, imageOf(r.data) ? h('img', { src: imageOf(r.data), alt: '' }) : h('div', { class: 'ph' }, icon(r.col === 'singers' ? 'person' : 'music')),
+          h('div', { class: 'over' }, check(r))),
+        h('div', { class: 'body' },
+          h('div', { class: 'hint' }, line(r).filter(Boolean).join(' · ')),
+          h('div', { class: 'ttl' }, r.title),
+          h('div', { class: 'row' }, stagePill(r), livePill(r), h('span', { class: 'grow' }), editBtn(r))))))
+      : h('div', { class: 'empty' }, `No ${tabs[col].toLowerCase()} yet.`));
+}
+
 /* ---------- suggestions ---------- */
 const SUGGEST_KIND = {
   correction: 'Correction', place: 'New place', tradition: 'New craft / tradition',
@@ -736,7 +796,7 @@ function render() {
   }
   if (!state.loaded) return renderShell(h('div', { class: 'loading' }, h('div', { class: 'garba' }), 'Loading…'));
   const views = {
-    home: renderHome, items: renderItems, edit: renderEditor, events: renderEvents, routes: renderRoutes,
+    home: renderHome, items: renderItems, edit: renderEditor, events: renderEvents, routes: renderRoutes, music: renderMusic,
     suggestions: renderSuggestions, contacts: renderContacts, activity: renderActivity,
   };
   return renderShell((views[state.view] || renderHome)());

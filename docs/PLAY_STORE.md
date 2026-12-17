@@ -78,7 +78,7 @@ Answer as follows. It matches [the privacy policy](../tools/admin-panel/public/l
 | Personal info → Address (only the district, state or country, and city or village; no street address) | Yes | No | Optional (sign-up profile) | App functionality, personalization |
 | Personal info → Other info (age group, interests, app language, "About me") | Yes | No | Optional (sign-up profile) | App functionality, personalization |
 | App activity → Other user-generated content (suggestions) | Yes | No | Optional | App functionality |
-| App activity → Other actions (saved items, journey, visits, trips backup) | Yes | No | Optional (signed-in users) | App functionality |
+| App activity → Other actions (saved items, journey, visits, trips and music library backup: likes, recently played, followed singers, playlists) | Yes | No | Optional (signed-in users) | App functionality |
 | App activity → App interactions | Yes | No | Optional (only with consent) | Analytics (linked to a random app-instance ID, not the advertising ID) |
 | App info and performance → Crash logs, Diagnostics | Yes | No | Optional (only with consent) | App functionality (crash fixing) |
 
@@ -92,4 +92,5 @@ Not collected: precise or approximate device location (the app never reads GPS; 
 - **App access:** All features work without signing in; no special access needed for review. Reviewers can create their own account in the app (Profile → Create account).
 - **Content rating:** Reference questionnaire. No violence, sexual content, gambling or drugs; users can send text suggestions, which are reviewed by staff and never published automatically.
 - **Target audience:** 13+ is the simplest choice (13–15, 16–17, 18+). Choosing under 13 brings the Families policy and extra rules.
+- **Foreground service permissions:** the app uses `FOREGROUND_SERVICE_MEDIA_PLAYBACK`. Choose **Media playback**. Description: "Songs keep playing with the screen off or in another app, with controls in the notification and on the lock screen. The user starts playback by tapping a song and can stop it at any time." Google also asks for a short video: show tapping a song, locking the phone, then pausing from the lock screen.
 - **News app:** No. **Government app:** No. **Financial features:** None. **Health:** None.

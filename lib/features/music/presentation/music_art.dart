@@ -375,7 +375,8 @@ class _LampRing extends CustomPainter {
     final Offset c = size.center(Offset.zero);
     final double r = size.shortestSide / 2;
     final Paint on = Paint()..color = MotifColors.haldi;
-    final Paint glow = Paint()..color = MotifColors.haldi.withValues(alpha: 0.25);
+    final Paint glow = Paint()
+      ..color = MotifColors.haldi.withValues(alpha: 0.25);
     final Paint off = Paint()
       ..color = AppColors.warmWhite.withValues(alpha: 0.28);
     for (int i = 0; i < lamps; i++) {

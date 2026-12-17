@@ -162,8 +162,7 @@ class MusicLibraryController extends Notifier<MusicLibrary> {
         );
   }
 
-  Map<String, int> _toggled(Map<String, int> m, String id) =>
-      m.containsKey(id)
+  Map<String, int> _toggled(Map<String, int> m, String id) => m.containsKey(id)
       ? (Map<String, int>.of(m)..remove(id))
       : <String, int>{...m, id: _now};
 

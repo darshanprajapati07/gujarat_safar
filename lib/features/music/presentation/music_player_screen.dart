@@ -65,74 +65,70 @@ class MusicPlayerScreen extends ConsumerWidget {
             ),
           ),
           child: SafeArea(
-            child: GestureDetector(
-              // Pull down on the top bar to close, as in other players.
-              child: Column(
-                children: <Widget>[
-                  _TopBar(track: track, source: music.source),
-                  Expanded(
-                    child: ListView(
-                      padding: const EdgeInsets.only(bottom: AppSpacing.xxl),
-                      children: <Widget>[
-                        if (!track.type.isDevotional) const GSToran(height: 24),
-                        _Disc(music: music, track: track),
-                        _Title(track: track),
-                        if (music.failed) const _Failed(),
-                        const _SeekBar(),
-                        _Controls(music: music),
-                        _Tools(music: music, track: track),
-                        if (track.lyrics case final LocalizedText words)
-                          _LyricsCard(words: words, cloth: cloth),
-                        if (track.about case final LocalizedText about)
-                          _Card(
-                            title: l10n.musicMeaning,
-                            child: Text(
-                              about.resolve(Localizations.localeOf(context)),
-                              style: AppTextStyles.body.copyWith(color: _ink),
-                            ),
-                          ),
+            child: Column(
+              children: <Widget>[
+                _TopBar(track: track, source: music.source),
+                Expanded(
+                  child: ListView(
+                    padding: const EdgeInsets.only(bottom: AppSpacing.xxl),
+                    children: <Widget>[
+                      if (!track.type.isDevotional) const GSToran(height: 24),
+                      _Disc(music: music, track: track),
+                      _Title(track: track),
+                      if (music.failed) const _Failed(),
+                      const _SeekBar(),
+                      _Controls(music: music),
+                      _Tools(music: music, track: track),
+                      if (track.lyrics case final LocalizedText words)
+                        _LyricsCard(words: words, cloth: cloth),
+                      if (track.about case final LocalizedText about)
                         _Card(
-                          title: l10n.musicCredits,
-                          child: TrackDetails(
-                            track: track,
-                            labelColor: _soft,
-                            textColor: _ink,
+                          title: l10n.musicMeaning,
+                          child: Text(
+                            about.resolve(Localizations.localeOf(context)),
+                            style: AppTextStyles.body.copyWith(color: _ink),
                           ),
                         ),
-                        if (track.culture.isNotEmpty)
-                          _Card(
-                            title: l10n.musicRelated,
-                            child: Wrap(
-                              spacing: AppSpacing.xs,
-                              runSpacing: AppSpacing.xs,
-                              children: <Widget>[
-                                for (final FeaturedItem c in track.culture)
-                                  ActionChip(
-                                    label: Text(
-                                      c.title.resolve(
-                                        Localizations.localeOf(context),
-                                      ),
-                                    ),
-                                    onPressed: () => context.push(
-                                      AppRoutes.cultureItem(c.id),
+                      _Card(
+                        title: l10n.musicCredits,
+                        child: TrackDetails(
+                          track: track,
+                          labelColor: _soft,
+                          textColor: _ink,
+                        ),
+                      ),
+                      if (track.culture.isNotEmpty)
+                        _Card(
+                          title: l10n.musicRelated,
+                          child: Wrap(
+                            spacing: AppSpacing.xs,
+                            runSpacing: AppSpacing.xs,
+                            children: <Widget>[
+                              for (final FeaturedItem c in track.culture)
+                                ActionChip(
+                                  label: Text(
+                                    c.title.resolve(
+                                      Localizations.localeOf(context),
                                     ),
                                   ),
-                              ],
-                            ),
-                          ),
-                        if (similar.isNotEmpty) _Similar(tracks: similar),
-                        Padding(
-                          padding: const EdgeInsets.only(top: AppSpacing.xl),
-                          child: GSCraftBand(
-                            pattern: track.type.pattern,
-                            height: 18,
+                                  onPressed: () =>
+                                      context.push(AppRoutes.cultureItem(c.id)),
+                                ),
+                            ],
                           ),
                         ),
-                      ],
-                    ),
+                      if (similar.isNotEmpty) _Similar(tracks: similar),
+                      Padding(
+                        padding: const EdgeInsets.only(top: AppSpacing.xl),
+                        child: GSCraftBand(
+                          pattern: track.type.pattern,
+                          height: 18,
+                        ),
+                      ),
+                    ],
                   ),
-                ],
-              ),
+                ),
+              ],
             ),
           ),
         ),
@@ -141,6 +137,7 @@ class MusicPlayerScreen extends ConsumerWidget {
   }
 }
 
+/// Pulling down on it closes the player.
 class _TopBar extends StatelessWidget {
   const _TopBar({required this.track, this.source});
 
@@ -150,9 +147,8 @@ class _TopBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context);
-    void close() => context.canPop()
-        ? context.pop()
-        : context.go(AppRoutes.music);
+    void close() =>
+        context.canPop() ? context.pop() : context.go(AppRoutes.music);
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
       onVerticalDragEnd: (DragEndDetails d) {
@@ -836,40 +832,44 @@ class _Card extends StatelessWidget {
   final Color? color;
 
   @override
-  Widget build(BuildContext context) => Container(
-    margin: const EdgeInsets.fromLTRB(
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.fromLTRB(
       AppSpacing.md,
       AppSpacing.md,
       AppSpacing.md,
       0,
     ),
-    decoration: BoxDecoration(
+    child: Material(
       color: color ?? Colors.white.withValues(alpha: 0.09),
-      borderRadius: AppRadius.cardBorder,
-      border: Border.all(color: AppColors.gold.withValues(alpha: 0.35)),
-    ),
-    padding: const EdgeInsets.all(AppSpacing.md),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        Row(
+      shape: RoundedRectangleBorder(
+        borderRadius: AppRadius.cardBorder,
+        side: BorderSide(color: AppColors.gold.withValues(alpha: 0.35)),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.all(AppSpacing.md),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
-            const GSKairi(size: 16),
-            const SizedBox(width: AppSpacing.xs),
-            Expanded(
-              child: Semantics(
-                header: true,
-                child: Text(
-                  title,
-                  style: AppTextStyles.heritageH3.copyWith(color: _ink),
+            Row(
+              children: <Widget>[
+                const GSKairi(size: 16),
+                const SizedBox(width: AppSpacing.xs),
+                Expanded(
+                  child: Semantics(
+                    header: true,
+                    child: Text(
+                      title,
+                      style: AppTextStyles.heritageH3.copyWith(color: _ink),
+                    ),
+                  ),
                 ),
-              ),
+              ],
             ),
+            const SizedBox(height: AppSpacing.xs),
+            child,
           ],
         ),
-        const SizedBox(height: AppSpacing.xs),
-        child,
-      ],
+      ),
     ),
   );
 }
@@ -959,7 +959,8 @@ class _LyricsSheetState extends ConsumerState<_LyricsSheet> {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback(
-      (_) => _follow(lyricIndexAt(widget.lines, ref.read(musicPositionProvider))),
+      (_) =>
+          _follow(lyricIndexAt(widget.lines, ref.read(musicPositionProvider))),
     );
   }
 

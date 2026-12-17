@@ -35,7 +35,8 @@ class DeviceMusicEngine implements MusicEngine {
       final AudioSession session = await AudioSession.instance;
       await session.configure(const AudioSessionConfiguration.music());
       return await AudioService.init<_Handler>(
-        builder: () => _Handler(_remote, (MusicEngineEvent e) => _onEvent?.call(e)),
+        builder: () =>
+            _Handler(_remote, (MusicEngineEvent e) => _onEvent?.call(e)),
         config: const AudioServiceConfig(
           androidNotificationChannelId: 'com.gujaratsafar.music',
           androidNotificationChannelName: 'સંગીત / Music',

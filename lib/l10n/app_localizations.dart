@@ -695,13 +695,13 @@ abstract class AppLocalizations {
   /// No description provided for @artisanGenerations.
   ///
   /// In gu, this message translates to:
-  /// **'{count, plural, other{{count} પેઢી}}'**
+  /// **'{count, plural, =0{{count} પેઢી} other{{count} પેઢી}}'**
   String artisanGenerations(int count);
 
   /// No description provided for @artisanYears.
   ///
   /// In gu, this message translates to:
-  /// **'{count, plural, other{{count} વર્ષનો અનુભવ}}'**
+  /// **'{count, plural, =0{{count} વર્ષનો અનુભવ} other{{count} વર્ષનો અનુભવ}}'**
   String artisanYears(int count);
 
   /// No description provided for @productOverline.
@@ -953,7 +953,7 @@ abstract class AppLocalizations {
   /// No description provided for @savedCount.
   ///
   /// In gu, this message translates to:
-  /// **'{count, plural, other{{count} વસ્તુ સાચવી}}'**
+  /// **'{count, plural, =0{{count} વસ્તુ સાચવી} other{{count} વસ્તુ સાચવી}}'**
   String savedCount(int count);
 
   /// No description provided for @savedEmptyTitle.
@@ -1703,7 +1703,7 @@ abstract class AppLocalizations {
   /// No description provided for @searchResultCount.
   ///
   /// In gu, this message translates to:
-  /// **'{count, plural, =1{1 પરિણામ} other{{count} પરિણામ}}'**
+  /// **'{count, plural, =0{{count} પરિણામ} =1{1 પરિણામ} other{{count} પરિણામ}}'**
   String searchResultCount(num count);
 
   /// No description provided for @eventsTitle.
@@ -1775,7 +1775,7 @@ abstract class AppLocalizations {
   /// No description provided for @eventsDays.
   ///
   /// In gu, this message translates to:
-  /// **'{count, plural, =1{1 દિવસ} other{{count} દિવસ}}'**
+  /// **'{count, plural, =0{{count} દિવસ} =1{1 દિવસ} other{{count} દિવસ}}'**
   String eventsDays(num count);
 
   /// No description provided for @eventsStartsIn.
@@ -1913,7 +1913,7 @@ abstract class AppLocalizations {
   /// No description provided for @tripDays.
   ///
   /// In gu, this message translates to:
-  /// **'{count, plural, other{{count} દિવસ}}'**
+  /// **'{count, plural, =0{{count} દિવસ} other{{count} દિવસ}}'**
   String tripDays(int count);
 
   /// No description provided for @tripDay.
@@ -2207,7 +2207,7 @@ abstract class AppLocalizations {
   /// No description provided for @artisansCount.
   ///
   /// In gu, this message translates to:
-  /// **'{count, plural, other{{count} કારીગર}}'**
+  /// **'{count, plural, =0{{count} કારીગર} other{{count} કારીગર}}'**
   String artisansCount(int count);
 
   /// No description provided for @listenTitle.
@@ -2801,7 +2801,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyAccountBody.
   ///
   /// In gu, this message translates to:
-  /// **'સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.'**
+  /// **'સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો, યાત્રાઓ અને મારું સંગીત (ગમતાં અને હમણાં સાંભળેલાં ગીતો, ફૉલો કરેલા ગાયકો, યાદીઓ) પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.'**
   String get privacyAccountBody;
 
   /// No description provided for @signupStepOf.
@@ -4145,19 +4145,19 @@ abstract class AppLocalizations {
   /// No description provided for @craftsStatCrafts.
   ///
   /// In gu, this message translates to:
-  /// **'{n, plural, =1{1 હસ્તકલા} other{{n} હસ્તકલા}}'**
+  /// **'{n, plural, =0{{n} હસ્તકલા} =1{1 હસ્તકલા} other{{n} હસ્તકલા}}'**
   String craftsStatCrafts(int n);
 
   /// No description provided for @craftsStatMakers.
   ///
   /// In gu, this message translates to:
-  /// **'{n, plural, =1{1 કારીગર} other{{n} કારીગરો}}'**
+  /// **'{n, plural, =0{{n} કારીગરો} =1{1 કારીગર} other{{n} કારીગરો}}'**
   String craftsStatMakers(int n);
 
   /// No description provided for @craftsStatProducts.
   ///
   /// In gu, this message translates to:
-  /// **'{n, plural, =1{1 ઉત્પાદન} other{{n} ઉત્પાદનો}}'**
+  /// **'{n, plural, =0{{n} ઉત્પાદનો} =1{1 ઉત્પાદન} other{{n} ઉત્પાદનો}}'**
   String craftsStatProducts(int n);
 
   /// No description provided for @craftsProgress.
@@ -4223,7 +4223,7 @@ abstract class AppLocalizations {
   /// No description provided for @craftsMakersCount.
   ///
   /// In gu, this message translates to:
-  /// **'{n, plural, =1{1 કારીગર} other{{n} કારીગરો}}'**
+  /// **'{n, plural, =0{{n} કારીગરો} =1{1 કારીગર} other{{n} કારીગરો}}'**
   String craftsMakersCount(int n);
 
   /// No description provided for @craftsMakersTitle.
@@ -4301,13 +4301,13 @@ abstract class AppLocalizations {
   /// No description provided for @musicStatSongs.
   ///
   /// In gu, this message translates to:
-  /// **'{n, plural, =1{1 ગીત} other{{n} ગીતો}}'**
+  /// **'{n, plural, =0{{n} ગીતો} =1{1 ગીત} other{{n} ગીતો}}'**
   String musicStatSongs(int n);
 
   /// No description provided for @musicStatSingers.
   ///
   /// In gu, this message translates to:
-  /// **'{n, plural, =1{1 ગાયક} other{{n} ગાયકો}}'**
+  /// **'{n, plural, =0{{n} ગાયકો} =1{1 ગાયક} other{{n} ગાયકો}}'**
   String musicStatSingers(int n);
 
   /// No description provided for @musicShuffleAll.

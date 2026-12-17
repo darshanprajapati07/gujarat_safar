@@ -129,7 +129,7 @@ class TrackTile extends ConsumerWidget {
     required this.from,
     this.source,
     this.playlistId,
-    this.trailing,
+    this.longPressMenu = true,
   });
 
   final Track track;
@@ -138,7 +138,9 @@ class TrackTile extends ConsumerWidget {
 
   /// The user's own playlist this row is in, to offer removing it.
   final String? playlistId;
-  final Widget? trailing;
+
+  /// Off where a long press drags the row instead.
+  final bool longPressMenu;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -159,8 +161,9 @@ class TrackTile extends ConsumerWidget {
         onTap: () => ref
             .read(musicPlayerProvider.notifier)
             .toggleTrack(track, from, source: source),
-        onLongPress: () =>
-            showTrackMenu(context, track, playlistId: playlistId),
+        onLongPress: longPressMenu
+            ? () => showTrackMenu(context, track, playlistId: playlistId)
+            : null,
         child: Padding(
           padding: const EdgeInsets.only(
             left: AppSpacing.screenHorizontal,
@@ -232,14 +235,13 @@ class TrackTile extends ConsumerWidget {
                     ),
                   ),
                 ),
-              trailing ??
-                  IconButton(
-                    tooltip: l10n.musicMenu(title),
-                    icon: const Icon(Icons.more_vert_rounded),
-                    color: AppColors.mutedBrown,
-                    onPressed: () =>
-                        showTrackMenu(context, track, playlistId: playlistId),
-                  ),
+              IconButton(
+                tooltip: l10n.musicMenu(title),
+                icon: const Icon(Icons.more_vert_rounded),
+                color: AppColors.mutedBrown,
+                onPressed: () =>
+                    showTrackMenu(context, track, playlistId: playlistId),
+              ),
             ],
           ),
         ),
@@ -385,11 +387,7 @@ class _TrackMenu extends ConsumerWidget {
                         style: AppTextStyles.body,
                       ),
                     )
-                  : item(
-                      Icons.download_rounded,
-                      l10n.musicDownload,
-                      download,
-                    ),
+                  : item(Icons.download_rounded, l10n.musicDownload, download),
             for (final FeaturedItem s in track.singers)
               item(
                 Icons.person_outline_rounded,
@@ -669,7 +667,9 @@ Future<void> showAddToPlaylist(BuildContext page, Track track) async {
     builder: (BuildContext sheet) => Consumer(
       builder: (BuildContext context, WidgetRef ref, Widget? _) {
         final AppLocalizations l10n = AppLocalizations.of(context);
-        final List<MyPlaylist> lists = ref.watch(musicLibraryProvider).playlists;
+        final List<MyPlaylist> lists = ref
+            .watch(musicLibraryProvider)
+            .playlists;
 
         Future<void> add(MyPlaylist p) async {
           final AddToPlaylistResult r = await ref
