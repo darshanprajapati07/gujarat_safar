@@ -3,6 +3,7 @@ import 'dance_info.dart';
 import 'featured_item.dart';
 import 'localized_text.dart';
 import 'verification_status.dart';
+import 'watch_video.dart';
 
 /// One piece of cultural content: a craft, dance, food, festival and so on
 /// (spec section 21). Everything except [id] and [title] is optional, and the
@@ -25,6 +26,7 @@ class CultureItem {
     this.howItsMade,
     this.significance,
     this.videoUrl,
+    this.watchVideos = const <WatchVideo>[],
     this.makers = const <FeaturedItem>[],
     this.products = const <FeaturedItem>[],
     this.places = const <FeaturedItem>[],
@@ -63,6 +65,9 @@ class CultureItem {
 
   /// Rendered in Phase 10 ("Watch the process").
   final String? videoUrl;
+
+  /// Videos on YouTube, best first.
+  final List<WatchVideo> watchVideos;
 
   final List<FeaturedItem> makers;
   final List<FeaturedItem> products;

@@ -49,6 +49,9 @@ extension DanceHandsPresentation on DanceHands {
     DanceHands.cymbals => l10n.danceHandsCymbals,
     DanceHands.poles => l10n.danceHandsPoles,
     DanceHands.swords => l10n.danceHandsSwords,
+    DanceHands.pots => l10n.danceHandsPots,
+    DanceHands.scarves => l10n.danceHandsScarves,
+    DanceHands.props => l10n.danceHandsProps,
     DanceHands.empty => l10n.danceHandsEmpty,
   };
 }

@@ -10,6 +10,7 @@ import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
 import '../../../core/widgets/motifs/abhla.dart';
 import '../../../core/widgets/motifs/motif_colors.dart';
+import '../../../core/widgets/video/gs_youtube_player.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/culture_item.dart';
 import '../../../models/dance_info.dart';
@@ -20,15 +21,16 @@ import '../../music/domain/music.dart';
 import '../../music/presentation/music_widgets.dart';
 import '../application/dance_progress.dart';
 import '../application/dance_providers.dart';
+import '../domain/dance.dart';
+import 'dance_picture.dart';
 import 'dance_presentation.dart';
 import 'dance_widgets.dart';
 
 Widget _heading(String text) =>
     Semantics(header: true, child: Text(text, style: AppTextStyles.heritageH3));
 
-/// The parts of a culture page that only dances have, in reading order.
-/// Anything the team hasn't filled in is left out.
-List<Widget> danceSections(BuildContext context, CultureItem item) {
+/// Who, how, when and where at a glance; null when nothing is filled in.
+Widget? danceFacts(BuildContext context, CultureItem item) {
   final DanceInfo d = item.dance!;
   final Locale locale = Localizations.localeOf(context);
   final AppLocalizations l10n = AppLocalizations.of(context);
@@ -48,8 +50,14 @@ List<Widget> danceSections(BuildContext context, CultureItem item) {
     if (d.whenDanced case final LocalizedText v)
       (Icons.event_outlined, l10n.danceFactWhen, v.resolve(locale)),
   ];
+  return facts.isEmpty ? null : _Facts(facts: facts);
+}
+
+/// How it is danced: taal, steps, dress and instruments. Anything the team
+/// hasn't filled in is left out.
+List<Widget> danceSections(CultureItem item) {
+  final DanceInfo d = item.dance!;
   return <Widget>[
-    if (facts.isNotEmpty) _Facts(facts: facts),
     if (d.beats != null) _Taal(item: item),
     if (d.steps.isNotEmpty) _Steps(steps: d.steps),
     if (d.womenWear != null || d.menWear != null) _Wear(info: d),
@@ -399,6 +407,83 @@ class DanceLinks extends ConsumerWidget {
               child: DanceEventTile(event: e),
             ),
         ],
+      ],
+    );
+  }
+}
+
+/// Other dances of the same kind. Only when the list is already loaded: not
+/// worth a download of its own.
+class MoreDances extends ConsumerWidget {
+  const MoreDances({super.key, required this.item});
+
+  final CultureItem item;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    if (!ref.exists(dancesProvider)) return const SizedBox.shrink();
+    final List<Dance> all = ref.watch(dancesProvider).value ?? const <Dance>[];
+    final List<Dance> more = <Dance>[
+      for (final Dance d in all)
+        if (d.id != item.id && d.info.type == item.dance?.type) d,
+    ].take(8).toList();
+    if (more.isEmpty) return const SizedBox.shrink();
+    final Locale locale = Localizations.localeOf(context);
+    final double scale = MediaQuery.textScalerOf(context).scale(1);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        const SizedBox(height: AppSpacing.xxl),
+        _heading(AppLocalizations.of(context).danceMoreLike),
+        const SizedBox(height: AppSpacing.sm),
+        SizedBox(
+          height: 96 + 52 * scale,
+          child: ListView.separated(
+            scrollDirection: Axis.horizontal,
+            itemCount: more.length,
+            separatorBuilder: (_, _) => const SizedBox(width: AppSpacing.sm),
+            itemBuilder: (BuildContext context, int i) => SizedBox(
+              width: 150,
+              child: Semantics(
+                button: true,
+                child: InkWell(
+                  onTap: () => context.push(AppRoutes.cultureItem(more[i].id)),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: <Widget>[
+                      SizedBox(
+                        height: 90,
+                        child: ClipRRect(
+                          borderRadius: BorderRadius.circular(10),
+                          child: Stack(
+                            fit: StackFit.expand,
+                            children: <Widget>[
+                              DancePicture(dance: more[i], dancers: 5),
+                              if (more[i].hasVideo)
+                                const Align(
+                                  alignment: Alignment.center,
+                                  child: GSPlayBadge(size: 30),
+                                ),
+                            ],
+                          ),
+                        ),
+                      ),
+                      const SizedBox(height: AppSpacing.xxs),
+                      Text(
+                        more[i].title.resolve(locale),
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTextStyles.bodySmall.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
       ],
     );
   }

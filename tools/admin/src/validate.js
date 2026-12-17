@@ -187,6 +187,41 @@ function checkImage(v, path, errors) {
   return out;
 }
 
+/** The video id in any usual YouTube link (mirrors WatchVideo.idFrom in the app). */
+function youtubeId(v) {
+  const s = httpsUrl(v);
+  if (!s) return null;
+  const u = new URL(s);
+  const host = u.hostname.replace(/^(www|m)\./, '');
+  const path = u.pathname.split('/').filter(Boolean);
+  let id = null;
+  if (host === 'youtu.be') id = path[0];
+  else if (host === 'youtube.com' || host === 'youtube-nocookie.com') {
+    if (path[0] === 'watch') id = u.searchParams.get('v');
+    else if (['shorts', 'embed', 'live'].includes(path[0])) id = path[1];
+  }
+  return id && /^[A-Za-z0-9_-]{11}$/.test(id) ? id : null;
+}
+
+function checkYoutube(v, path, errors) {
+  if (!isObj(v)) {
+    errors.push(`${path}: must look like {"url": "https://www.youtube.com/watch?v=...", "by": "channel name"}`);
+    return undefined;
+  }
+  const extra = Object.keys(v).filter((k) => !['url', 'by', 'title'].includes(k));
+  if (extra.length) errors.push(`${path}: unknown key(s) ${extra.join(', ')}`);
+  const id = youtubeId(v.url);
+  if (!id) errors.push(`${path}.url: must be a link to one YouTube video`);
+  const by = typeof v.by === 'string' ? v.by.trim() : '';
+  if (!by || by.length > 200) errors.push(`${path}.by: the name of the YouTube channel is required`);
+  const out = { url: `https://www.youtube.com/watch?v=${id}`, by };
+  if (v.title !== undefined) {
+    const t = checkText(v.title, `${path}.title`, errors);
+    if (t) out.title = t;
+  }
+  return id && by ? out : undefined;
+}
+
 function checkField(type, v, path, errors) {
   if (typeof type === 'string') {
     switch (type) {
@@ -247,6 +282,8 @@ function checkField(type, v, path, errors) {
       }
       case 'images':
         return checkList(v, path, errors, (x, p) => checkImage(x, p, errors));
+      case 'youtube':
+        return checkList(v, path, errors, (x, p) => checkYoutube(x, p, errors));
       default:
         throw new Error(`schema bug: unknown type ${type}`);
     }

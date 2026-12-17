@@ -19,6 +19,7 @@ import '../culture_constants.dart';
 import '../../../core/widgets/gs_references.dart';
 import '../../../core/widgets/gs_text_section.dart';
 import '../../../core/widgets/video/gs_video_section.dart';
+import '../../../core/widgets/video/gs_youtube_player.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
 import '../../../core/utils/share_content.dart';
 import '../../journey/presentation/visited_button.dart';
@@ -226,12 +227,22 @@ class _Body extends StatelessWidget {
         if (items.isNotEmpty) GSFeaturedSection(title: title, items: items),
     ];
 
+    Widget watch(String title) => GSWatchSection(
+      title: title,
+      videos: item.watchVideos,
+      label: item.title.resolve(locale),
+    );
     final AudioTrack? listen = cultureTrack(context, item);
     final List<Widget> blocks = <Widget>[
+      // A dance is best understood by watching it.
+      if (isDance && item.watchVideos.isNotEmpty) watch(l10n.danceWatchTitle),
       if (listen != null) ListenCard(track: listen),
       if (isDance && textSections.isNotEmpty) textSections.first,
-      if (isDance) ...danceSections(context, item),
+      if (isDance) ?danceFacts(context, item),
       ...textSections.skip(isDance ? 1 : 0),
+      if (isDance) ...danceSections(item),
+      if (!isDance && item.watchVideos.isNotEmpty)
+        watch(item.isPlace ? l10n.placeWatchVideo : l10n.videoWatchProcess),
     ];
     final String? videoUrl = item.videoUrl;
     if (videoUrl != null && videoUrl.trim().isNotEmpty) {
@@ -345,7 +356,10 @@ class _Body extends StatelessWidget {
             const SizedBox(height: AppSpacing.xl),
             ..._spaced(blocks),
           ],
-          if (isDance) DanceLinks(danceId: item.id),
+          if (isDance) ...<Widget>[
+            DanceLinks(danceId: item.id),
+            MoreDances(item: item),
+          ],
         ],
       ),
     );

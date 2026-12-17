@@ -1093,5 +1093,20 @@
   "practiceSound": "અવાજ",
   "practiceSoundOn": "અવાજ ચાલુ કરો",
   "practiceSoundOff": "અવાજ બંધ કરો",
-  "practiceBuzz": "તાળી પર ફોન ધ્રૂજે"
+  "practiceBuzz": "તાળી પર ફોન ધ્રૂજે",
+  "videoCredit": "વિડિઓ: {by} · YouTube",
+  "@videoCredit": { "placeholders": { "by": { "type": "String" } } },
+  "videoOpenYouTube": "YouTube પર ખોલો",
+  "videoBlocked": "આ વિડિઓ અહીં ચાલી શકતો નથી. તેને YouTube પર જોઈ શકાશે.",
+  "videoMore": "બીજા વિડિઓ",
+  "danceWatchTitle": "નૃત્ય જુઓ",
+  "danceHasVideo": "વિડિઓ સાથે",
+  "danceGroupAll": "બધાં {n} જુઓ",
+  "@danceGroupAll": { "placeholders": { "n": { "type": "int" } } },
+  "danceGroupLess": "ઓછાં બતાવો",
+  "danceMoreLike": "આવાં બીજાં નૃત્યો",
+  "danceHandsPots": "ઘડો",
+  "danceHandsScarves": "રૂમાલ",
+  "danceHandsProps": "નૃત્યનાં સાધનો",
+  "privacyYouTube": "નૃત્ય જેવા કેટલાક વિડિઓ YouTube પરથી આવે છે. તેનું ચિત્ર દેખાય ત્યારે તમારું IP સરનામું YouTube સુધી પહોંચે છે, અને વિડિઓ ચલાવો ત્યારે YouTubeની શરતો (youtube.com/t/terms) અને Googleની ગોપનીયતા નીતિ (policies.google.com/privacy) લાગુ પડે છે."
 }

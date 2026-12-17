@@ -10,7 +10,17 @@ enum DanceFormation { circle, rows, pairs, seated, free }
 enum DancedBy { women, men, everyone }
 
 /// What the dancers do or hold with their hands.
-enum DanceHands { claps, sticks, cymbals, poles, swords, empty }
+enum DanceHands {
+  claps,
+  sticks,
+  cymbals,
+  poles,
+  swords,
+  pots,
+  scarves,
+  props,
+  empty,
+}
 
 enum DancePace { slow, medium, fast, rising }
 

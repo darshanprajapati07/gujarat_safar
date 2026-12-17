@@ -42,7 +42,7 @@ const MUSIC_OCCASIONS = [
 const DANCE_TYPES = ['garba', 'raas', 'adivasi', 'work', 'devotional', 'theatre', 'other'];
 const DANCE_FORMATIONS = ['circle', 'rows', 'pairs', 'seated', 'free'];
 const DANCED_BY = ['women', 'men', 'everyone'];
-const DANCE_HANDS = ['claps', 'sticks', 'cymbals', 'poles', 'swords', 'empty'];
+const DANCE_HANDS = ['claps', 'sticks', 'cymbals', 'poles', 'swords', 'pots', 'scarves', 'props', 'empty'];
 const DANCE_PACES = ['slow', 'medium', 'fast', 'rising'];
 const DANCE_FIELDS = [
   'danceType', 'formation', 'dancedBy', 'inHands', 'pace', 'danceRegion',
@@ -55,7 +55,8 @@ const refs = (...kinds) => ({ refs: kinds });
 const oneOf = (...values) => ({ oneOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
-// 'int', 'ints' (list), 'year' (1900 to this year), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]), oneOf, ref, refs.
+// 'int', 'ints' (list), 'year' (1900 to this year), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
+// 'youtube' ([{url, by, title?}]), oneOf, ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
   regions: {
@@ -91,6 +92,8 @@ const SCHEMAS = {
       howItsMade: 'text',
       significance: 'text',
       videoUrl: 'url',
+      // YouTube videos, played in YouTube's own player with the channel named.
+      watchVideos: 'youtube',
       // A recorded audio guide, and who narrates it.
       audioUrl: 'url',
       narrator: 'text',

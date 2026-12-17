@@ -3284,4 +3284,49 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get practiceBuzz => 'તાળી પર ફોન ધ્રૂજે';
+
+  @override
+  String videoCredit(String by) {
+    return 'વિડિઓ: $by · YouTube';
+  }
+
+  @override
+  String get videoOpenYouTube => 'YouTube પર ખોલો';
+
+  @override
+  String get videoBlocked =>
+      'આ વિડિઓ અહીં ચાલી શકતો નથી. તેને YouTube પર જોઈ શકાશે.';
+
+  @override
+  String get videoMore => 'બીજા વિડિઓ';
+
+  @override
+  String get danceWatchTitle => 'નૃત્ય જુઓ';
+
+  @override
+  String get danceHasVideo => 'વિડિઓ સાથે';
+
+  @override
+  String danceGroupAll(int n) {
+    return 'બધાં $n જુઓ';
+  }
+
+  @override
+  String get danceGroupLess => 'ઓછાં બતાવો';
+
+  @override
+  String get danceMoreLike => 'આવાં બીજાં નૃત્યો';
+
+  @override
+  String get danceHandsPots => 'ઘડો';
+
+  @override
+  String get danceHandsScarves => 'રૂમાલ';
+
+  @override
+  String get danceHandsProps => 'નૃત્યનાં સાધનો';
+
+  @override
+  String get privacyYouTube =>
+      'નૃત્ય જેવા કેટલાક વિડિઓ YouTube પરથી આવે છે. તેનું ચિત્ર દેખાય ત્યારે તમારું IP સરનામું YouTube સુધી પહોંચે છે, અને વિડિઓ ચલાવો ત્યારે YouTubeની શરતો (youtube.com/t/terms) અને Googleની ગોપનીયતા નીતિ (policies.google.com/privacy) લાગુ પડે છે.';
 }

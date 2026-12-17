@@ -977,5 +977,18 @@
   "practiceSound": "Sound",
   "practiceSoundOn": "Turn the sound on",
   "practiceSoundOff": "Turn the sound off",
-  "practiceBuzz": "Buzz on every clap"
+  "practiceBuzz": "Buzz on every clap",
+  "videoCredit": "Video: {by} · YouTube",
+  "videoOpenYouTube": "Open in YouTube",
+  "videoBlocked": "This video can't play here. You can watch it on YouTube.",
+  "videoMore": "More videos",
+  "danceWatchTitle": "Watch the dance",
+  "danceHasVideo": "With video",
+  "danceGroupAll": "See all {n}",
+  "danceGroupLess": "Show fewer",
+  "danceMoreLike": "More like this",
+  "danceHandsPots": "Pots",
+  "danceHandsScarves": "Handkerchiefs",
+  "danceHandsProps": "Props",
+  "privacyYouTube": "Some videos, such as those of dances, come from YouTube. When their picture is shown, your IP address reaches YouTube, and when you play one, YouTube's terms (youtube.com/t/terms) and Google's privacy policy (policies.google.com/privacy) apply."
 }

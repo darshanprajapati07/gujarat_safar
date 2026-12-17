@@ -105,6 +105,7 @@ abstract final class ContentMappers {
       howItsMade: DocParsing.text(d['howItsMade']),
       significance: DocParsing.text(d['significance']),
       videoUrl: DocParsing.videoUrl(d['videoUrl']),
+      watchVideos: DocParsing.watchVideos(d['watchVideos']),
       makers: DocParsing.featuredList(
         d['makers'],
         fallbackKind: FeaturedKind.artisan,

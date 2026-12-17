@@ -38,6 +38,11 @@ class PrivacyScreen extends StatelessWidget {
             l10n.privacyNetwork,
             style: AppTextStyles.body.copyWith(color: AppColors.mutedBrown),
           ),
+          const SizedBox(height: AppSpacing.sm),
+          Text(
+            l10n.privacyYouTube,
+            style: AppTextStyles.body.copyWith(color: AppColors.mutedBrown),
+          ),
           const SizedBox(height: AppSpacing.xl),
           Semantics(
             header: true,

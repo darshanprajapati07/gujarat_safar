@@ -3,6 +3,7 @@ import '../../models/featured_kind.dart';
 import '../../models/gallery_image.dart';
 import '../../models/localized_text.dart';
 import '../../models/verification_status.dart';
+import '../../models/watch_video.dart';
 import '../../core/utils/media_url.dart';
 
 abstract final class DocParsing {
@@ -26,6 +27,18 @@ abstract final class DocParsing {
   /// An https link that is a playable video file (see [MediaUrl]).
   static String? videoUrl(Object? v) =>
       MediaUrl.video(str(v))?.toString();
+
+  /// YouTube videos, leaving out any without a usable link or a credit.
+  static List<WatchVideo> watchVideos(Object? v) => <WatchVideo>[
+    if (v is List)
+      for (final Object? e in v)
+        if (e is Map)
+          if ((WatchVideo.idFrom(str(e['url'])), str(e['by'])) case (
+            final String id,
+            final String by,
+          ))
+            WatchVideo(youtubeId: id, by: by, title: text(e['title'])),
+  ];
 
   /// An https link that is a playable audio file (see [MediaUrl]).
   static String? audioUrl(Object? v) =>

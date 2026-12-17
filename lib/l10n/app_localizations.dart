@@ -5803,6 +5803,84 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'તાળી પર ફોન ધ્રૂજે'**
   String get practiceBuzz;
+
+  /// No description provided for @videoCredit.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિડિઓ: {by} · YouTube'**
+  String videoCredit(String by);
+
+  /// No description provided for @videoOpenYouTube.
+  ///
+  /// In gu, this message translates to:
+  /// **'YouTube પર ખોલો'**
+  String get videoOpenYouTube;
+
+  /// No description provided for @videoBlocked.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વિડિઓ અહીં ચાલી શકતો નથી. તેને YouTube પર જોઈ શકાશે.'**
+  String get videoBlocked;
+
+  /// No description provided for @videoMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજા વિડિઓ'**
+  String get videoMore;
+
+  /// No description provided for @danceWatchTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'નૃત્ય જુઓ'**
+  String get danceWatchTitle;
+
+  /// No description provided for @danceHasVideo.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિડિઓ સાથે'**
+  String get danceHasVideo;
+
+  /// No description provided for @danceGroupAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાં {n} જુઓ'**
+  String danceGroupAll(int n);
+
+  /// No description provided for @danceGroupLess.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓછાં બતાવો'**
+  String get danceGroupLess;
+
+  /// No description provided for @danceMoreLike.
+  ///
+  /// In gu, this message translates to:
+  /// **'આવાં બીજાં નૃત્યો'**
+  String get danceMoreLike;
+
+  /// No description provided for @danceHandsPots.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઘડો'**
+  String get danceHandsPots;
+
+  /// No description provided for @danceHandsScarves.
+  ///
+  /// In gu, this message translates to:
+  /// **'રૂમાલ'**
+  String get danceHandsScarves;
+
+  /// No description provided for @danceHandsProps.
+  ///
+  /// In gu, this message translates to:
+  /// **'નૃત્યનાં સાધનો'**
+  String get danceHandsProps;
+
+  /// No description provided for @privacyYouTube.
+  ///
+  /// In gu, this message translates to:
+  /// **'નૃત્ય જેવા કેટલાક વિડિઓ YouTube પરથી આવે છે. તેનું ચિત્ર દેખાય ત્યારે તમારું IP સરનામું YouTube સુધી પહોંચે છે, અને વિડિઓ ચલાવો ત્યારે YouTubeની શરતો (youtube.com/t/terms) અને Googleની ગોપનીયતા નીતિ (policies.google.com/privacy) લાગુ પડે છે.'**
+  String get privacyYouTube;
 }
 
 class _AppLocalizationsDelegate

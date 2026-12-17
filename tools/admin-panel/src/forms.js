@@ -11,7 +11,7 @@ const NAMES = {
   thumbUrl: 'Thumbnail', imageUrl: 'Main photo', imageDescription: 'Main photo description',
   photoUrl: 'Photo', photoDescription: 'Photo description', posterUrl: 'Poster image',
   location: 'Location', tags: 'Tags', about: 'About', history: 'History', howItsMade: "How it's made",
-  significance: 'Cultural significance', videoUrl: 'Video file', audioUrl: 'Audio narration',
+  significance: 'Cultural significance', videoUrl: 'Video file', watchVideos: 'YouTube videos', audioUrl: 'Audio narration',
   narrator: 'Narrator', makers: 'Artisans who make it', products: 'Products', places: 'Places',
   stories: 'Stories', references: 'Sources', bestTime: 'Best time to go', timings: 'Opening times',
   entry: 'Entry / tickets', howToReach: 'How to reach', mapQuery: 'Maps search text',
@@ -105,7 +105,7 @@ const GROUPS = [
     'familyTradition', 'howTheyLearned', 'body', 'materials', 'makingProcess', 'culturalBackground',
     'transcript', 'tags']],
   ['Photos, video and audio', ['imageUrl', 'imageDescription', 'photoUrl', 'photoDescription', 'posterUrl',
-    'images', 'gallery', 'photos', 'videoUrl', 'durationSeconds', 'audioUrl', 'narrator']],
+    'images', 'gallery', 'photos', 'watchVideos', 'videoUrl', 'durationSeconds', 'audioUrl', 'narrator']],
   ['Visiting', ['bestTime', 'timings', 'entry', 'howToReach', 'mapQuery', 'offersVisits', 'takesOrders',
     'shipsIndia', 'languages', 'visitNote']],
   ['Linked items', ['makers', 'artisan', 'craft', 'crafts', 'products', 'places', 'stories', 'videos',
@@ -338,6 +338,52 @@ function intW(isYear) {
   };
 }
 
+/** YouTube videos: the link, whose channel it is, and an optional title. */
+function youtubeW() {
+  const box = h('div', { class: 'images' });
+  const rows = [];
+  const add = (v = {}) => {
+    const url = h('input', { type: 'url', placeholder: 'https://www.youtube.com/watch?v=…' });
+    const by = h('input', { type: 'text', placeholder: 'Channel name, as on YouTube' });
+    const gu = h('input', { type: 'text', placeholder: 'શીર્ષક ગુજરાતીમાં (જરૂર હોય તો)' });
+    const en = h('input', { type: 'text', placeholder: 'Title in English' });
+    const row = { url, by, gu, en };
+    const el = h('div', { class: 'imgrow' }, h('div', {},
+      url, by,
+      h('div', { class: 'row' }, gu, en),
+      h('div', { class: 'row' }, h('button', {
+        type: 'button',
+        class: 'btn small ghost danger',
+        onclick: () => { rows.splice(rows.indexOf(row), 1); el.remove(); },
+      }, 'Remove'))));
+    url.value = v.url || '';
+    by.value = v.by || '';
+    gu.value = (v.title && v.title.gu) || '';
+    en.value = (v.title && v.title.en) || '';
+    rows.push(row);
+    box.append(el);
+  };
+  return {
+    el: h('div', {}, box, h('button', { type: 'button', class: 'btn small ghost', onclick: () => add() }, '+ Add a YouTube video')),
+    hint: 'Plays in YouTube’s own player. The best video first.',
+    get() {
+      const out = rows.filter((r) => [r.url, r.by, r.gu, r.en].some((i) => i.value.trim())).map((r) => {
+        const v = { url: r.url.value.trim(), by: r.by.value.trim() };
+        const gu = r.gu.value.trim();
+        const en = r.en.value.trim();
+        if (gu || en) v.title = en ? { gu, en } : { gu };
+        return v;
+      });
+      return out.length ? out : undefined;
+    },
+    set(list) {
+      rows.length = 0;
+      box.replaceChildren();
+      for (const v of list || []) add(v);
+    },
+  };
+}
+
 function intsW() {
   const input = h('input', { type: 'text', inputmode: 'numeric', placeholder: 'Numbers with commas' });
   return {
@@ -393,7 +439,8 @@ const OPTION_NAMES = {
   seated: 'Sitting · બેસીને', free: 'Freely · છૂટથી',
   women: 'Women · સ્ત્રીઓ', men: 'Men · પુરુષો', everyone: 'Women and men · સ્ત્રી-પુરુષ સૌ',
   claps: 'Claps · તાળી', sticks: 'Dandiya sticks · દાંડિયા', cymbals: 'Manjira · મંજીરા',
-  poles: 'Tippani rods · ટિપ્પણી', swords: 'Swords · તલવાર', empty: 'Nothing · ખાલી હાથ',
+  poles: 'Tippani rods · ટિપ્પણી', swords: 'Swords · તલવાર', pots: 'Pots · ઘડા',
+  scarves: 'Scarves · રૂમાલ', props: 'Other things · અન્ય વસ્તુઓ', empty: 'Nothing · ખાલી હાથ',
   slow: 'Slow · ધીમી', medium: 'Medium · મધ્યમ', fast: 'Fast · ઝડપી', rising: 'Slow, then faster · ધીમેથી ઝડપી',
 };
 
@@ -501,6 +548,7 @@ function make(name, type, ctx) {
     if (type === 'bool') return boolW(name, ctx.label(name));
     if (type === 'date') return dateW();
     if (type === 'images') return imagesW(ctx);
+    if (type === 'youtube') return youtubeW();
   }
   if (type.oneOf) return selectW(type.oneOf);
   return refW(type, ctx);

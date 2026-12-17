@@ -9,7 +9,6 @@ import '../../../core/theme/app_radius.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
 import '../../../core/widgets/gs_empty_state.dart';
-import '../../../core/widgets/gs_network_image.dart';
 import '../../../core/widgets/gs_section_header.dart';
 import '../../../core/widgets/motifs/abhla.dart';
 import '../../../core/widgets/motifs/craft_bands.dart';
@@ -17,6 +16,7 @@ import '../../../core/widgets/motifs/garba_loader.dart';
 import '../../../core/widgets/motifs/kite_refresh.dart';
 import '../../../core/widgets/motifs/motif_colors.dart';
 import '../../../core/widgets/motifs/toran.dart';
+import '../../../core/widgets/video/gs_youtube_player.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/culture_category.dart';
 import '../../../models/dance_info.dart';
@@ -32,6 +32,7 @@ import '../application/dance_progress.dart';
 import '../application/dance_providers.dart';
 import '../domain/dance.dart';
 import 'dance_art.dart';
+import 'dance_picture.dart';
 import 'dance_presentation.dart';
 import 'dance_widgets.dart';
 
@@ -194,6 +195,9 @@ class _Body extends ConsumerWidget {
                       ),
                     ],
                   )
+                // A long list is easier to take in kind by kind.
+                : filter.isEmpty && dances.length > 6
+                ? _Groups(dances: shown, seen: seen, learned: learned)
                 : _Grid(dances: shown, seen: seen, learned: learned),
           ),
           Padding(
@@ -357,40 +361,6 @@ class _Hero extends StatelessWidget {
   }
 }
 
-/// The photo if there is one, else the dance drawn from its details.
-class DancePicture extends StatelessWidget {
-  const DancePicture({
-    super.key,
-    required this.dance,
-    this.large = false,
-    this.dancers,
-  });
-
-  final Dance dance;
-  final bool large;
-  final int? dancers;
-
-  @override
-  Widget build(BuildContext context) {
-    final String? url = large
-        ? dance.item.imageUrl ?? dance.thumbUrl
-        : dance.image;
-    final Widget drawing = GSDanceScene(info: dance.info, dancers: dancers);
-    if (url == null) return drawing;
-    return Semantics(
-      image: true,
-      label: dance.item.imageDescription?.resolve(
-        Localizations.localeOf(context),
-      ),
-      child: GSNetworkImage(
-        url: url,
-        decodeWidth: large ? 1000 : 500,
-        placeholder: drawing,
-      ),
-    );
-  }
-}
-
 /// Large cards to swipe through.
 class _FeaturedShelf extends StatelessWidget {
   const _FeaturedShelf({required this.dances});
@@ -438,6 +408,11 @@ class _FeaturedShelf extends StatelessWidget {
                         ),
                       ),
                     ),
+                    if (d.hasVideo)
+                      const Align(
+                        alignment: Alignment(0, -0.25),
+                        child: GSPlayBadge(size: 52),
+                      ),
                     Positioned(
                       left: AppSpacing.md,
                       right: AppSpacing.md,
@@ -503,6 +478,8 @@ class _Filters extends StatelessWidget {
       for (final Region r in Region.values)
         if (dances.any((Dance d) => d.info.region == r)) r,
     ];
+    final int videos = dances.where((Dance d) => d.hasVideo).length;
+    final bool someVideo = videos > 0 && videos < dances.length;
     final Set<DancedBy> by = <DancedBy>{
       for (final Dance d in dances) ?d.info.dancedBy,
     };
@@ -531,13 +508,44 @@ class _Filters extends StatelessWidget {
               ],
             ),
           ),
-        if (regions.length > 1 || by.length > 1)
+        if (regions.length > 1 || by.length > 1 || someVideo)
           SizedBox(
             height: 48,
             child: ListView(
               scrollDirection: Axis.horizontal,
               padding: _side,
               children: <Widget>[
+                if (someVideo || filter.withVideo)
+                  Padding(
+                    padding: const EdgeInsets.only(right: AppSpacing.xs),
+                    child: FilterChip(
+                      avatar: Icon(
+                        Icons.play_circle_outline_rounded,
+                        size: 18,
+                        color: filter.withVideo
+                            ? AppColors.warmWhite
+                            : AppColors.maroon,
+                      ),
+                      label: Text(l10n.danceHasVideo),
+                      selected: filter.withVideo,
+                      showCheckmark: false,
+                      selectedColor: AppColors.green,
+                      backgroundColor: AppColors.warmWhite,
+                      side: BorderSide(
+                        color: filter.withVideo
+                            ? AppColors.green
+                            : AppColors.border,
+                      ),
+                      labelStyle: AppTextStyles.bodySmall.copyWith(
+                        color: filter.withVideo
+                            ? AppColors.warmWhite
+                            : AppColors.deepBrown,
+                        fontWeight: FontWeight.w600,
+                      ),
+                      onSelected: (bool on) =>
+                          onFilter(filter.copyWith(withVideo: on)),
+                    ),
+                  ),
                 if (regions.length > 1)
                   _Menu<Region>(
                     icon: Icons.map_outlined,
@@ -656,6 +664,91 @@ class _Menu<T extends Object> extends StatelessWidget {
   }
 }
 
+/// Every kind under its own heading: a few dances, and the rest on request.
+class _Groups extends StatefulWidget {
+  const _Groups({
+    required this.dances,
+    required this.seen,
+    required this.learned,
+  });
+
+  final List<Dance> dances;
+  final Set<String> seen;
+  final Set<String> learned;
+
+  @override
+  State<_Groups> createState() => _GroupsState();
+}
+
+class _GroupsState extends State<_Groups> {
+  static const int _few = 4;
+  final Set<DanceType> _open = <DanceType>{};
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        for (final MapEntry<DanceType, List<Dance>> g in groupDances(
+          widget.dances,
+        ).entries) ...<Widget>[
+          Padding(
+            padding: const EdgeInsets.only(
+              top: AppSpacing.sm,
+              bottom: AppSpacing.sm,
+            ),
+            child: Row(
+              children: <Widget>[
+                const GSAbhla(size: 16),
+                const SizedBox(width: AppSpacing.xs),
+                Expanded(
+                  child: Semantics(
+                    header: true,
+                    child: Text(
+                      g.key.label(l10n),
+                      style: AppTextStyles.heritageH3,
+                    ),
+                  ),
+                ),
+                Text(
+                  l10n.danceStat(g.value.length),
+                  style: AppTextStyles.caption.copyWith(
+                    color: AppColors.mutedBrown,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          _Grid(
+            dances: _open.contains(g.key)
+                ? g.value
+                : g.value.take(_few).toList(),
+            seen: widget.seen,
+            learned: widget.learned,
+          ),
+          if (g.value.length > _few)
+            Padding(
+              padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+              child: OutlinedButton(
+                onPressed: () => setState(
+                  () => _open.contains(g.key)
+                      ? _open.remove(g.key)
+                      : _open.add(g.key),
+                ),
+                child: Text(
+                  _open.contains(g.key)
+                      ? l10n.danceGroupLess
+                      : l10n.danceGroupAll(g.value.length),
+                ),
+              ),
+            ),
+        ],
+      ],
+    );
+  }
+}
+
 /// Two cards per row; one per row on very narrow screens or large text.
 class _Grid extends StatelessWidget {
   const _Grid({
@@ -751,6 +844,15 @@ class _DanceCard extends StatelessWidget {
                   fit: StackFit.expand,
                   children: <Widget>[
                     DancePicture(dance: dance, dancers: 6),
+                    if (dance.hasVideo)
+                      Positioned(
+                        left: AppSpacing.xs,
+                        bottom: AppSpacing.xs,
+                        child: Semantics(
+                          label: l10n.danceHasVideo,
+                          child: const GSPlayBadge(size: 30),
+                        ),
+                      ),
                     if (learned || seen)
                       Positioned(
                         top: AppSpacing.xs,

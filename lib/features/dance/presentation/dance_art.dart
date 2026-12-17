@@ -879,7 +879,16 @@ void paintDancer(
       Offset(h * 0.14, shoulder + h * 0.12),
       Offset(h * 0.17, shoulder + h * 0.02),
     ),
-    DanceHands.empty => (
+    // One hand steadies the pot on the head.
+    DanceHands.pots => (
+      Offset(-h * 0.24, shoulder + h * 0.05 * beat),
+      Offset(h * 0.1, shoulder - h * 0.19),
+    ),
+    DanceHands.scarves => (
+      Offset(-h * 0.2, shoulder - h * (0.1 + 0.05 * beat)),
+      Offset(h * 0.2, shoulder - h * (0.1 - 0.05 * beat)),
+    ),
+    DanceHands.empty || DanceHands.props => (
       Offset(-h * 0.22, shoulder + h * 0.05 * beat),
       Offset(h * 0.22, shoulder - h * 0.05 * beat),
     ),
@@ -953,7 +962,25 @@ void paintDancer(
         ),
         Paint()..color = const Color(0xFF4F3019),
       );
-    case DanceHands.claps || DanceHands.empty || null:
+    case DanceHands.scarves:
+      for (final Offset p in <Offset>[left, right]) {
+        final double sway = beat * h * 0.05;
+        canvas.drawPath(
+          Path()
+            ..moveTo(p.dx, p.dy)
+            ..quadraticBezierTo(
+              p.dx + h * 0.06 + sway,
+              p.dy + h * 0.03,
+              p.dx + h * 0.05 + sway,
+              p.dy + h * 0.14,
+            )
+            ..lineTo(p.dx - h * 0.05 + sway, p.dy + h * 0.12)
+            ..close(),
+          Paint()..color = MotifColors.haldi,
+        );
+      }
+    case DanceHands.pots:
+    case DanceHands.claps || DanceHands.empty || DanceHands.props || null:
       break;
   }
 
@@ -1050,6 +1077,22 @@ void paintDancer(
       false,
       fold,
     );
+  }
+  if (hands == DanceHands.pots) {
+    final Offset pot = head - Offset(0, r * 2);
+    canvas
+      ..drawOval(
+        Rect.fromCenter(center: pot, width: r * 2.3, height: r * 1.8),
+        Paint()..color = MotifColors.mud,
+      )
+      ..drawRect(
+        Rect.fromCenter(
+          center: pot - Offset(0, r * 0.95),
+          width: r * 1.2,
+          height: r * 0.3,
+        ),
+        Paint()..color = const Color(0xFF7E3F22),
+      );
   }
   canvas.restore();
 }

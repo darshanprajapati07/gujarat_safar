@@ -3358,4 +3358,49 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get practiceBuzz => 'Buzz on every clap';
+
+  @override
+  String videoCredit(String by) {
+    return 'Video: $by · YouTube';
+  }
+
+  @override
+  String get videoOpenYouTube => 'Open in YouTube';
+
+  @override
+  String get videoBlocked =>
+      'This video can\'t play here. You can watch it on YouTube.';
+
+  @override
+  String get videoMore => 'More videos';
+
+  @override
+  String get danceWatchTitle => 'Watch the dance';
+
+  @override
+  String get danceHasVideo => 'With video';
+
+  @override
+  String danceGroupAll(int n) {
+    return 'See all $n';
+  }
+
+  @override
+  String get danceGroupLess => 'Show fewer';
+
+  @override
+  String get danceMoreLike => 'More like this';
+
+  @override
+  String get danceHandsPots => 'Pots';
+
+  @override
+  String get danceHandsScarves => 'Handkerchiefs';
+
+  @override
+  String get danceHandsProps => 'Props';
+
+  @override
+  String get privacyYouTube =>
+      'Some videos, such as those of dances, come from YouTube. When their picture is shown, your IP address reaches YouTube, and when you play one, YouTube\'s terms (youtube.com/t/terms) and Google\'s privacy policy (policies.google.com/privacy) apply.';
 }
