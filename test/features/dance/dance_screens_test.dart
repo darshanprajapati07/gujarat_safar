@@ -31,12 +31,18 @@ import 'package:gujarat_safar/models/festival_event.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:gujarat_safar/models/region.dart';
 import 'package:gujarat_safar/models/verification_status.dart';
+import 'package:gujarat_safar/models/watch_video.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:webview_flutter/webview_flutter.dart';
 
 import '../../support/music_fakes.dart';
 
 // Made-up test data only.
-Dance _dance(String id, DanceInfo info) => Dance(
+Dance _dance(
+  String id,
+  DanceInfo info, {
+  List<WatchVideo> videos = const <WatchVideo>[],
+}) => Dance(
   item: CultureItem(
     id: id,
     title: guText('નૃત્ય $id'),
@@ -44,6 +50,7 @@ Dance _dance(String id, DanceInfo info) => Dance(
     category: CultureCategory.folkDance,
     about: guText('પરિચય $id'),
     dance: info,
+    watchVideos: videos,
   ),
 );
 
@@ -63,6 +70,14 @@ final List<Dance> _dances = <Dance>[
       menWear: guText('પોશાક'),
       instruments: <LocalizedText>[guText('વાદ્ય')],
     ),
+    videos: <WatchVideo>[
+      const WatchVideo(youtubeId: 'AAAAAAAAAAA', by: 'ચેનલ ૧'),
+      WatchVideo(
+        youtubeId: 'BBBBBBBBBBB',
+        by: 'ચેનલ ૨',
+        title: guText('બીજો વીડિયો'),
+      ),
+    ],
   ),
   _dance(
     'b',
@@ -99,9 +114,7 @@ class _Events implements EventsRepository {
       title: guText('મેળો'),
       startDate: DateTime(2027, 1, 5),
       status: VerificationStatus.verified,
-      culture: <FeaturedItem>[
-        FeaturedItem(id: 'a', title: guText('નૃત્ય a')),
-      ],
+      culture: <FeaturedItem>[FeaturedItem(id: 'a', title: guText('નૃત્ય a'))],
     ),
     FestivalEvent(
       id: 'e2',
@@ -272,6 +285,44 @@ void main() {
     expect(find.text('નૃત્ય b'), findsOneWidget);
   });
 
+  testWidgets('can show only dances with a video', (WidgetTester tester) async {
+    await pump(tester, '/');
+    await tester.tap(find.text(gu.danceHasVideo));
+    await tester.pumpAndSettle();
+    expect(find.text('નૃત્ય a'), findsOneWidget);
+    expect(find.text('નૃત્ય b'), findsNothing);
+  });
+
+  testWidgets('a long list is grouped by kind, and a group opens', (
+    WidgetTester tester,
+  ) async {
+    await pump(
+      tester,
+      '/',
+      dances: <Dance>[
+        for (int i = 1; i <= 9; i++)
+          _dance('w$i', const DanceInfo(type: DanceType.work)),
+        _dance('g', const DanceInfo(type: DanceType.garba)),
+      ],
+    );
+    expect(find.text('નૃત્ય w4'), findsOneWidget);
+    expect(find.text('નૃત્ય w5'), findsNothing);
+    await tester.tap(find.text(gu.danceGroupAll(9)));
+    await tester.pumpAndSettle();
+    expect(find.text('નૃત્ય w9'), findsOneWidget);
+  });
+
+  testWidgets('videos name their owner, and load nothing until asked', (
+    WidgetTester tester,
+  ) async {
+    await pump(tester, '/culture/a');
+    expect(find.text(gu.danceWatchTitle), findsOneWidget);
+    expect(find.text(gu.videoCredit('ચેનલ ૧')), findsOneWidget);
+    expect(find.text(gu.videoCredit('ચેનલ ૨')), findsOneWidget);
+    expect(find.text('બીજો વીડિયો'), findsOneWidget);
+    expect(find.byType(WebViewWidget), findsNothing);
+  });
+
   testWidgets('with no dances yet, practising is still offered', (
     WidgetTester tester,
   ) async {
@@ -298,42 +349,40 @@ void main() {
     await tester.tap(find.text(gu.danceKnowMark));
     await tester.pumpAndSettle();
     expect(find.text(gu.danceKnow), findsOneWidget);
-    expect(
-      container.read(danceProgressProvider).learned,
-      contains('a'),
-    );
+    expect(container.read(danceProgressProvider).learned, contains('a'));
   });
 
-  testWidgets("practice starts with the dance's own taal and follows the sound", (
-    WidgetTester tester,
-  ) async {
-    await pump(tester, AppRoutes.dancePractice('a'));
-    expect(find.text(gu.practiceBeats(6)), findsOneWidget);
-    expect(find.text(gu.practiceTempo(120)), findsOneWidget);
-    expect(find.bySemanticsLabel(gu.practiceBeatClap(4)), findsOneWidget);
+  testWidgets(
+    "practice starts with the dance's own taal and follows the sound",
+    (WidgetTester tester) async {
+      await pump(tester, AppRoutes.dancePractice('a'));
+      expect(find.text(gu.practiceBeats(6)), findsOneWidget);
+      expect(find.text(gu.practiceTempo(120)), findsOneWidget);
+      expect(find.bySemanticsLabel(gu.practiceBeatClap(4)), findsOneWidget);
 
-    await tester.tap(find.text(gu.practiceStart));
-    await tester.pump();
-    await tester.pump();
-    expect(engine.log, <String>['play 6']);
-    engine.position = const Duration(milliseconds: 1600);
-    await tester.pump(const Duration(milliseconds: 16));
-    expect(tester.widget<TaalRing>(find.byType(TaalRing)).beat, 4);
+      await tester.tap(find.text(gu.practiceStart));
+      await tester.pump();
+      await tester.pump();
+      expect(engine.log, <String>['play 6']);
+      engine.position = const Duration(milliseconds: 1600);
+      await tester.pump(const Duration(milliseconds: 16));
+      expect(tester.widget<TaalRing>(find.byType(TaalRing)).beat, 4);
 
-    // Moving a clap restarts the sound with it.
-    await tester.tap(find.byKey(const ValueKey<String>('beat-2')));
-    await tester.pump();
-    await tester.pump();
-    expect(engine.log, <String>['play 6', 'play 6']);
-    expect(find.bySemanticsLabel(gu.practiceBeatClap(2)), findsOneWidget);
+      // Moving a clap restarts the sound with it.
+      await tester.tap(find.byKey(const ValueKey<String>('beat-2')));
+      await tester.pump();
+      await tester.pump();
+      expect(engine.log, <String>['play 6', 'play 6']);
+      expect(find.bySemanticsLabel(gu.practiceBeatClap(2)), findsOneWidget);
 
-    // A phone call stops it.
-    engine.interrupted!();
-    await tester.pump();
-    expect(find.text(gu.practiceStart), findsOneWidget);
-    expect(tester.widget<TaalRing>(find.byType(TaalRing)).beat, isNull);
-    await tester.pumpAndSettle();
-  });
+      // A phone call stops it.
+      engine.interrupted!();
+      await tester.pump();
+      expect(find.text(gu.practiceStart), findsOneWidget);
+      expect(tester.widget<TaalRing>(find.byType(TaalRing)).beat, isNull);
+      await tester.pumpAndSettle();
+    },
+  );
 
   testWidgets('starting practice pauses a song', (WidgetTester tester) async {
     await pump(tester, AppRoutes.dancePractice());

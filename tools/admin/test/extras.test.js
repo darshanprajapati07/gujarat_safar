@@ -55,6 +55,20 @@ test('dance details are checked, and only dances can have them', () => {
   assert.ok(errs({ category: 'crafts', danceType: 'raas' }).some((e) => e.includes('only for category')));
 });
 
+test('YouTube videos need a real link and the name of their channel', () => {
+  const { validateDoc } = require('../src/validate');
+  const run = (watchVideos) =>
+    validateDoc('culture', 'a', { title: { gu: 'x' }, category: 'folkDance', watchVideos });
+  const ok = run([{ url: 'https://youtu.be/AAAAAAAAAAA?si=z', by: ' Channel ', title: { gu: 'y' } }]);
+  assert.deepEqual(ok.errors, []);
+  assert.equal(ok.clean.watchVideos[0].url, 'https://www.youtube.com/watch?v=AAAAAAAAAAA');
+  assert.equal(ok.clean.watchVideos[0].by, 'Channel');
+  assert.ok(run([{ url: 'https://youtu.be/AAAAAAAAAAA' }]).errors.some((e) => e.includes('.by')));
+  assert.ok(run([{ url: 'https://example.com/watch?v=AAAAAAAAAAA', by: 'C' }]).errors.some((e) => e.includes('.url')));
+  assert.ok(run([{ url: 'https://youtu.be/AAAAAAAAAAA', by: 'C', views: 1 }]).errors.some((e) => e.includes('views')));
+  assert.ok(run(['https://youtu.be/AAAAAAAAAAA']).errors.length);
+});
+
 test('the drafts in the repository are valid, with a source for each item', () => {
   const fs = require('node:fs');
   const path = require('node:path');

@@ -21,14 +21,17 @@ class Dance {
   bool get hasVideo => video != null || item.videoUrl != null;
 }
 
-/// Featured first, then in the order of the kinds, then by name.
+/// Featured first, then in the order of the kinds, those with a video before
+/// those without, then by name.
 List<Dance> sortDances(List<Dance> dances) =>
     List<Dance>.of(dances)..sort((Dance a, Dance b) {
       if (a.featured != b.featured) return a.featured ? -1 : 1;
       final int byType = (a.info.type ?? DanceType.other).index.compareTo(
         (b.info.type ?? DanceType.other).index,
       );
-      return byType != 0 ? byType : a.title.gu.compareTo(b.title.gu);
+      if (byType != 0) return byType;
+      if (a.hasVideo != b.hasVideo) return a.hasVideo ? -1 : 1;
+      return a.title.gu.compareTo(b.title.gu);
     });
 
 /// What the list is narrowed to. Every choice combines.

@@ -12,6 +12,7 @@ import 'package:gujarat_safar/models/culture_item.dart';
 import 'package:gujarat_safar/models/dance_info.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:gujarat_safar/models/region.dart';
+import 'package:gujarat_safar/models/watch_video.dart';
 import 'package:gujarat_safar/services/firebase/content_mappers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -22,16 +23,86 @@ Dance _dance(
   Region? region,
   DancedBy? by,
   bool featured = false,
+  bool video = false,
 }) => Dance(
   featured: featured,
   item: CultureItem(
     id: id,
     title: LocalizedText(gu: 'નૃત્ય $id'),
     dance: DanceInfo(type: type, region: region, dancedBy: by),
+    watchVideos: <WatchVideo>[
+      if (video) const WatchVideo(youtubeId: 'AAAAAAAAAAA', by: 'ચેનલ'),
+    ],
   ),
 );
 
 void main() {
+  group('YouTube videos', () {
+    test('the id is read from the usual links, and from nothing else', () {
+      for (final String ok in <String>[
+        'https://www.youtube.com/watch?v=AAAAAAAAAAA',
+        'https://m.youtube.com/watch?t=5&v=AAAAAAAAAAA',
+        'https://youtu.be/AAAAAAAAAAA?si=x',
+        'https://www.youtube.com/shorts/AAAAAAAAAAA',
+        ' https://www.youtube-nocookie.com/embed/AAAAAAAAAAA ',
+      ]) {
+        expect(WatchVideo.idFrom(ok), 'AAAAAAAAAAA', reason: ok);
+      }
+      for (final String? bad in <String?>[
+        null,
+        '',
+        'AAAAAAAAAAA',
+        'http://www.youtube.com/watch?v=AAAAAAAAAAA',
+        'https://example.com/watch?v=AAAAAAAAAAA',
+        'https://www.youtube.com/@channel',
+        "https://www.youtube.com/watch?v=AAAAAAAAAA'",
+        'https://www.youtube.com.example.com/watch?v=AAAAAAAAAAA',
+      ]) {
+        expect(WatchVideo.idFrom(bad), isNull, reason: '$bad');
+      }
+    });
+
+    test('one without a channel name or a usable link is left out', () {
+      final CultureItem item = ContentMappers.culture('a', <String, Object?>{
+        'title': <String, Object?>{'gu': 'નૃત્ય'},
+        'category': 'folkDance',
+        'watchVideos': <Object?>[
+          <String, Object?>{
+            'url': 'https://youtu.be/AAAAAAAAAAA',
+            'by': 'ચેનલ',
+          },
+          <String, Object?>{'url': 'https://youtu.be/BBBBBBBBBBB'},
+          <String, Object?>{'url': 'https://example.com', 'by': 'ચેનલ'},
+          7,
+        ],
+      })!;
+      expect(item.watchVideos.single.youtubeId, 'AAAAAAAAAAA');
+      expect(item.watchVideos.single.by, 'ચેનલ');
+    });
+  });
+
+  test('dances are grouped by kind, those without one under other', () {
+    final Map<DanceType, List<Dance>> g = groupDances(<Dance>[
+      _dance('a', type: DanceType.work),
+      _dance('b'),
+      _dance('c', type: DanceType.garba),
+      _dance('d', type: DanceType.work),
+    ]);
+    expect(g.keys, <DanceType>[
+      DanceType.garba,
+      DanceType.work,
+      DanceType.other,
+    ]);
+    expect(g[DanceType.work]!.map((Dance d) => d.id), <String>['a', 'd']);
+  });
+
+  test('can be narrowed to dances with a video', () {
+    const DanceFilter f = DanceFilter(withVideo: true);
+    expect(f.isEmpty, isFalse);
+    expect(f.matches(_dance('a', video: true)), isTrue);
+    expect(f.matches(_dance('b')), isFalse);
+  });
+
   group('reading a dance', () {
     Map<String, Object?> doc(Map<String, Object?> extra) => <String, Object?>{
       'title': <String, Object?>{'gu': 'નૃત્ય'},
@@ -72,8 +143,10 @@ void main() {
 
     test('other culture items are not dances', () {
       expect(
-        ContentMappers.culture('a', doc(<String, Object?>{'category': 'crafts'}))!
-            .dance,
+        ContentMappers.culture(
+          'a',
+          doc(<String, Object?>{'category': 'crafts'}),
+        )!.dance,
         isNull,
       );
     });
@@ -103,15 +176,11 @@ void main() {
     const DanceFilter women = DanceFilter(dancedBy: DancedBy.women);
     expect(women.matches(garba), isTrue);
     expect(women.matches(raas), isFalse);
-    final DanceFilter f = const DanceFilter(
-      type: DanceType.raas,
-    ).copyWith(region: () => Region.saurashtra);
+    final DanceFilter f = const DanceFilter(type: DanceType.raas)
+        .copyWith(region: () => Region.saurashtra);
     expect(f.matches(raas), isTrue);
     expect(f.matches(garba), isFalse);
-    expect(
-      f.copyWith(type: () => null, region: () => null).isEmpty,
-      isTrue,
-    );
+    expect(f.copyWith(type: () => null, region: () => null).isEmpty, isTrue);
   });
 
   group('taal', () {
@@ -191,25 +260,28 @@ void main() {
       ctl = c.read(danceProgressProvider.notifier);
     }
 
-    test('a minute a day lights one lamp; the tenth day starts again', () async {
-      await open(<String, Object>{});
-      DateTime now = DateTime(2026, 10, 1, 20);
-      ctl.clock = () => now;
-      expect(await ctl.practised(const Duration(seconds: 40)), isFalse);
-      expect(c.read(danceProgressProvider).litLamps, 0);
-      expect(await ctl.practised(const Duration(seconds: 25)), isTrue);
-      expect(await ctl.practised(const Duration(minutes: 5)), isFalse);
-      expect(c.read(danceProgressProvider).litLamps, 1);
-      for (int i = 0; i < 8; i++) {
+    test(
+      'a minute a day lights one lamp; the tenth day starts again',
+      () async {
+        await open(<String, Object>{});
+        DateTime now = DateTime(2026, 10, 1, 20);
+        ctl.clock = () => now;
+        expect(await ctl.practised(const Duration(seconds: 40)), isFalse);
+        expect(c.read(danceProgressProvider).litLamps, 0);
+        expect(await ctl.practised(const Duration(seconds: 25)), isTrue);
+        expect(await ctl.practised(const Duration(minutes: 5)), isFalse);
+        expect(c.read(danceProgressProvider).litLamps, 1);
+        for (int i = 0; i < 8; i++) {
+          now = now.add(const Duration(days: 1));
+          await ctl.practised(const Duration(minutes: 1));
+        }
+        expect(c.read(danceProgressProvider).litLamps, 9);
         now = now.add(const Duration(days: 1));
         await ctl.practised(const Duration(minutes: 1));
-      }
-      expect(c.read(danceProgressProvider).litLamps, 9);
-      now = now.add(const Duration(days: 1));
-      await ctl.practised(const Duration(minutes: 1));
-      expect(c.read(danceProgressProvider).litLamps, 1);
-      expect(c.read(danceProgressProvider).garlands, 1);
-    });
+        expect(c.read(danceProgressProvider).litLamps, 1);
+        expect(c.read(danceProgressProvider).garlands, 1);
+      },
+    );
 
     test('is kept on the phone, and two phones merge', () async {
       await open(<String, Object>{});

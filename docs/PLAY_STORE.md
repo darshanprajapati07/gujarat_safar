@@ -84,6 +84,8 @@ Answer as follows. It matches [the privacy policy](../tools/admin-panel/public/l
 
 Not collected: precise or approximate device location (the app never reads GPS; the place in the profile is typed by the user), contacts, photos, audio, messages, payment info, health, calendar, web history. Opening a place in Maps or adding a festival to Google Calendar hands over to those apps; the app itself reads none of that.
 
+**YouTube videos:** dance pages can play videos in YouTube's embedded player, which loads only after a tap. YouTube then handles the viewer's data under its own policy, and may show its own adverts in a video. The app itself sends YouTube nothing about the user. Before submitting, check Google's current guidance on whether an embedded player changes the answers here, or the "No ads" answer below.
+
 **Advertising ID:** in App content → Advertising ID, answer **No**. The app shows no ads, and the build removes the AD_ID permission that Firebase Analytics would otherwise add.
 
 ## Other App content forms

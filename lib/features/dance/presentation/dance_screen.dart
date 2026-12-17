@@ -726,6 +726,7 @@ class _GroupsState extends State<_Groups> {
                 : g.value.take(_few).toList(),
             seen: widget.seen,
             learned: widget.learned,
+            showType: false,
           ),
           if (g.value.length > _few)
             Padding(
@@ -755,11 +756,15 @@ class _Grid extends StatelessWidget {
     required this.dances,
     required this.seen,
     required this.learned,
+    this.showType = true,
   });
 
   final List<Dance> dances;
   final Set<String> seen;
   final Set<String> learned;
+
+  /// Off under a heading that already names the kind.
+  final bool showType;
 
   @override
   Widget build(BuildContext context) {
@@ -787,6 +792,7 @@ class _Grid extends StatelessWidget {
                                   width: w,
                                   seen: seen.contains(dances[k].id),
                                   learned: learned.contains(dances[k].id),
+                                  showType: showType,
                                 )
                               : null,
                         ),
@@ -808,12 +814,14 @@ class _DanceCard extends StatelessWidget {
     required this.width,
     required this.seen,
     required this.learned,
+    required this.showType,
   });
 
   final Dance dance;
   final double width;
   final bool seen;
   final bool learned;
+  final bool showType;
 
   @override
   Widget build(BuildContext context) {
@@ -881,7 +889,7 @@ class _DanceCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: <Widget>[
-                    if (info.type case final DanceType t)
+                    if (info.type case final DanceType t when showType)
                       Text(
                         t.label(l10n),
                         style: AppTextStyles.caption.copyWith(
