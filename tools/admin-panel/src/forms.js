@@ -1,4 +1,4 @@
-import { DANCE_FIELDS, REGIONS, SCHEMAS } from '../../admin/src/schema.js';
+import { DANCE_FIELDS, FOOD_FIELDS, REGIONS, SCHEMAS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 import { STORAGE_ON, libraryFiles } from './media.js';
 
@@ -35,6 +35,10 @@ const NAMES = {
   whenDanced: 'When it is danced', taalName: 'Name of the taal', beats: 'Beats in one round',
   clapBeats: 'Clapped beats', tempo: 'Speed (beats a minute)', steps: 'Steps, in order',
   womenWear: 'What women wear', menWear: 'What men wear',
+  foodType: 'Part of the meal', foodLook: 'Shape the app draws', foodColour: 'Colour the app draws',
+  tastes: 'Taste', cookMethod: 'How it is cooked', foodRegion: 'Region it comes from', foodSeason: 'Season',
+  foodDiet: 'Vegetarian or not', otherNames: 'Other names', whenEaten: 'When it is eaten',
+  servedWith: 'Eaten with', ingredients: 'Main ingredients', cookSteps: 'How to make it, in order',
   day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
 };
 
@@ -75,6 +79,14 @@ const HINTS = {
   clapBeats: 'Which beats have a clap or a strike: numbers with commas, counted from 1. Leave empty when unsure.',
   tempo: '40 to 240. The practice page starts at this speed.',
   steps: 'One step per line: ગુજરાતી | English (English optional). The app numbers them.',
+  foodLook: 'Used only until there is a photo.',
+  foodRegion: 'Leave empty for a dish of all Gujarat. Never guess: choose only what a source says.',
+  foodSeason: 'Leave empty when it is made all year.',
+  otherNames: 'Names used in other places or languages.',
+  whenEaten: 'Festival, time of day or occasion, as your source says.',
+  servedWith: 'One per line: ગુજરાતી | English (English optional).',
+  ingredients: 'One per line, without amounts: ગુજરાતી | English (English optional).',
+  cookSteps: 'One step per line, in your own words: ગુજરાતી | English (English optional). The app numbers them.',
   event: 'In the three weeks before this festival the playlist moves to the top.',
 };
 
@@ -97,6 +109,7 @@ const GROUPS = [
     'location', 'craft', 'craftCategory', 'availability', 'price', 'summary', 'yearsActive', 'generations', 'musicType', 'isGroup',
     'singers', 'tracks', 'occasion', 'event']],
   ['Dance details', DANCE_FIELDS, 'culture'],
+  ['Food details', FOOD_FIELDS, 'culture'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
   ['Song details', ['album', 'releaseYear', 'recordingYear', 'traditional', 'live', 'lyricist', 'composer',
     'place', 'language', 'instruments', 'lyrics']],
@@ -441,6 +454,15 @@ const OPTION_NAMES = {
   claps: 'Claps · તાળી', sticks: 'Dandiya sticks · દાંડિયા', cymbals: 'Manjira · મંજીરા',
   poles: 'Tippani rods · ટિપ્પણી', swords: 'Swords · તલવાર', pots: 'Pots · ઘડા',
   scarves: 'Scarves · રૂમાલ', props: 'Other things · અન્ય વસ્તુઓ', empty: 'Nothing · ખાલી હાથ',
+  farsan: 'Farsan and snacks · ફરસાણ', bread: 'Rotla and breads · રોટલા-રોટલી', shaak: 'Shaak · શાક',
+  dalRice: 'Dal, kadhi and khichdi · દાળ-કઢી-ખીચડી', mithai: 'Sweets · મીઠાઈ', side: 'Pickles, chutneys and drinks · અથાણાં-પીણાં',
+  sweet: 'Sweet · ગળ્યું', hot: 'Hot · તીખું', sour: 'Sour · ખાટું', salty: 'Salty · ખારું',
+  steamed: 'Steamed · બાફેલું', fried: 'Fried · તળેલું', roasted: 'Roasted · શેકેલું', baked: 'Baked · ભઠ્ઠીમાં',
+  simmered: 'Simmered · ચડવેલું', clayPot: 'In a clay pot · માટલામાં', sunned: 'In the sun · તડકે', raw: 'Not cooked · રાંધ્યા વગર',
+  winter: 'Winter · શિયાળો', summer: 'Summer · ઉનાળો', monsoon: 'Monsoon · ચોમાસું',
+  veg: 'Vegetarian · શાકાહારી', nonVeg: 'With meat or fish · માંસાહારી',
+  yellow: 'Yellow', golden: 'Golden', brown: 'Brown', dark: 'Dark', green: 'Green', red: 'Red',
+  white: 'White', orange: 'Orange', pink: 'Pink',
   slow: 'Slow · ધીમી', medium: 'Medium · મધ્યમ', fast: 'Fast · ઝડપી', rising: 'Slow, then faster · ધીમેથી ઝડપી',
 };
 
@@ -448,6 +470,19 @@ function selectW(values) {
   const sel = h('select', {}, h('option', { value: '' }, '— choose —'),
     ...values.map((v) => h('option', { value: v }, OPTION_NAMES[v] || v)));
   return { el: sel, get: () => sel.value || undefined, set: (v) => { sel.value = v || ''; } };
+}
+
+/** Tick any number of choices. */
+function manyW(values) {
+  const boxes = values.map((v) => [v, h('input', { type: 'checkbox' })]);
+  return {
+    el: h('div', {}, ...boxes.map(([v, b]) => h('label', { class: 'switch' }, b, h('span', {}, OPTION_NAMES[v] || v)))),
+    get() {
+      const on = boxes.filter(([, b]) => b.checked).map(([v]) => v);
+      return on.length ? on : undefined;
+    },
+    set(v) { for (const [k, b] of boxes) b.checked = (v || []).includes(k); },
+  };
 }
 
 let listSeq = 0;
@@ -551,6 +586,7 @@ function make(name, type, ctx) {
     if (type === 'youtube') return youtubeW();
   }
   if (type.oneOf) return selectW(type.oneOf);
+  if (type.manyOf) return manyW(type.manyOf);
   return refW(type, ctx);
 }
 
@@ -598,26 +634,28 @@ export function buildEditor(col, data, id, ctx) {
   };
 
   const sections = [];
-  let danceSec = null;
+  const only = []; // [section, its fields, the one category it is for]
   sections.push(h('section', { class: 'fsec' }, h('h3', {}, 'Address'),
     h('div', { class: 'field' },
       h('label', {}, 'ID', h('span', { class: 'req' }, ' *')),
       h('div', { class: 'hint' }, 'Becomes the page address. Lowercase letters, digits and hyphens. Cannot be changed later.'),
       idEl)));
   const entries = Object.entries(schema.fields).filter(([n]) => n !== 'thumbUrl');
-  for (const [title, names, only] of GROUPS) {
-    if (only && only !== col) continue;
+  for (const [title, names, onlyCol] of GROUPS) {
+    if (onlyCol && onlyCol !== col) continue;
     const here = entries.filter(([n]) => names.includes(n) && !placed.has(n));
     if (!here.length) continue;
     const sec = h('section', { class: 'fsec' }, h('h3', {}, title), ...here.map(([n, t]) => fieldEl(n, t)));
-    if (names === DANCE_FIELDS) danceSec = sec;
+    if (names === DANCE_FIELDS) only.push([sec, names, 'folkDance']);
+    if (names === FOOD_FIELDS) only.push([sec, names, 'food']);
     sections.push(sec);
   }
-  // Dance details only for dances: hidden ones are not saved.
+  // Dance details only for dances, food details only for food: hidden ones
+  // are not saved.
   const category = fields.find(([n]) => n === 'category');
-  const isDance = () => !!category && category[1].get() === 'folkDance';
-  if (danceSec) {
-    const show = () => { danceSec.hidden = !isDance(); };
+  const isFor = (cat) => !!category && category[1].get() === cat;
+  if (only.length) {
+    const show = () => { for (const [sec, , cat] of only) sec.hidden = !isFor(cat); };
     category[1].el.addEventListener('change', show);
     show();
   }
@@ -632,7 +670,7 @@ export function buildEditor(col, data, id, ctx) {
       const raw = { id: idEl.value.trim() };
       const errors = [];
       for (const [name, w] of fields) {
-        if (danceSec && DANCE_FIELDS.includes(name) && !isDance()) continue;
+        if (only.some(([, names, cat]) => names.includes(name) && !isFor(cat))) continue;
         try {
           const v = w.get();
           if (v !== undefined) raw[name] = v;

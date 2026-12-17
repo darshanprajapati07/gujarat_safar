@@ -2,6 +2,7 @@ import '../../models/artisan_contact.dart';
 import '../../models/artisan_item.dart';
 import '../../models/culture_item.dart';
 import '../../models/dance_info.dart';
+import '../../models/food_info.dart';
 import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
 import '../../models/localized_text.dart';
@@ -131,6 +132,30 @@ abstract final class ContentMappers {
       howToReach: DocParsing.text(d['howToReach']),
       mapQuery: DocParsing.str(d['mapQuery']),
       dance: d['category'] == CultureCategory.folkDance.name ? dance(d) : null,
+      food: d['category'] == CultureCategory.food.name ? food(d) : null,
+    );
+  }
+
+  static FoodInfo food(Doc d) {
+    final Object? tastes = d['tastes'];
+    return FoodInfo(
+      type: FoodType.values.asNameMap()[d['foodType']],
+      look: FoodLook.values.asNameMap()[d['foodLook']],
+      colour: FoodColour.values.asNameMap()[d['foodColour']],
+      tastes: <FoodTaste>[
+        if (tastes is List)
+          for (final FoodTaste t in FoodTaste.values)
+            if (tastes.contains(t.name)) t,
+      ],
+      method: FoodMethod.values.asNameMap()[d['cookMethod']],
+      region: Region.values.asNameMap()[d['foodRegion']],
+      season: FoodSeason.values.asNameMap()[d['foodSeason']],
+      diet: FoodDiet.values.asNameMap()[d['foodDiet']],
+      otherNames: DocParsing.text(d['otherNames']),
+      whenEaten: DocParsing.text(d['whenEaten']),
+      servedWith: DocParsing.texts(d['servedWith']),
+      ingredients: DocParsing.texts(d['ingredients']),
+      cookSteps: DocParsing.texts(d['cookSteps']),
     );
   }
 

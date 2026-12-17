@@ -1,6 +1,6 @@
 'use strict';
 
-const { SCHEMAS, REGIONS, DANCE_FIELDS } = require('./schema');
+const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS } = require('./schema');
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const MAX_TEXT = 20000;
@@ -293,8 +293,22 @@ function checkField(type, v, path, errors) {
     errors.push(`${path}: must be one of ${type.oneOf.join(', ')}`);
     return undefined;
   }
+  if (type.manyOf) {
+    return checkList(v, path, errors, (x, p) => {
+      if (type.manyOf.includes(x) && v.indexOf(x) === v.lastIndexOf(x)) return x;
+      errors.push(`${p}: must be one of ${type.manyOf.join(', ')}, each only once`);
+      return undefined;
+    });
+  }
   if (type.ref) return checkRef(v, type.ref, path, errors);
   return checkList(v, path, errors, (x, p) => checkRef(x, type.refs, p, errors));
+}
+
+/** A dish's extra details belong only on food. */
+function checkFood(clean, at, errors) {
+  if (clean.category === 'food') return;
+  const stray = FOOD_FIELDS.filter((f) => f in clean);
+  if (stray.length) errors.push(`${at}: ${stray.join(', ')} only for category "food"`);
 }
 
 /** A dance's extra details: only on dances, and a taal that adds up. */
@@ -352,6 +366,7 @@ function validateDoc(collection, id, raw) {
     errors.push(`${at}.endDate: must not be before startDate`);
   }
   if (collection === 'culture') checkDance(clean, at, errors);
+  if (collection === 'culture') checkFood(clean, at, errors);
   return { errors, clean };
 }
 

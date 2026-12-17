@@ -80,3 +80,13 @@ test('the drafts in the repository are valid, with a source for each item', () =
     for (const i of r.items) assert.ok(i.clean.references?.length, `${f}: ${i.key} has no source`);
   }
 });
+
+test('food details are checked, and only food can have them', () => {
+  const { validateDoc } = require('../src/validate');
+  const errs = (o) => validateDoc('culture', 'a', { title: { gu: 'x' }, category: 'food', ...o }).errors;
+  assert.deepEqual(errs({ foodType: 'farsan', foodLook: 'cubes', tastes: ['sour', 'hot'], cookSteps: [{ gu: 'y' }] }), []);
+  assert.ok(errs({ foodType: 'pizza' }).length);
+  assert.ok(errs({ tastes: ['sour', 'sour'] }).some((e) => e.includes('only once')));
+  assert.ok(errs({ tastes: 'sour' }).length);
+  assert.ok(errs({ category: 'crafts', foodType: 'bread' }).some((e) => e.includes('only for category')));
+});

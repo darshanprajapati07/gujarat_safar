@@ -50,13 +50,32 @@ const DANCE_FIELDS = [
   'steps', 'womenWear', 'menWear', 'instruments',
 ];
 
+// What makes a culture item a dish (lib/models/food_info.dart): keep the
+// names in step.
+const FOOD_TYPES = ['farsan', 'bread', 'shaak', 'dalRice', 'mithai', 'side'];
+const FOOD_LOOKS = [
+  'flatbread', 'thinBread', 'puffBread', 'crisp', 'cubes', 'rolls', 'pinwheels', 'slab',
+  'dumplings', 'sticks', 'strands', 'crumble', 'bun', 'parcel', 'curry', 'mash', 'grains',
+  'fudge', 'laddu', 'disc', 'coil', 'pudding', 'leafWrap', 'jar', 'glass', 'matlu',
+];
+const FOOD_COLOURS = ['yellow', 'golden', 'brown', 'dark', 'green', 'red', 'white', 'orange', 'pink'];
+const FOOD_TASTES = ['sweet', 'hot', 'sour', 'salty'];
+const FOOD_METHODS = ['steamed', 'fried', 'roasted', 'baked', 'simmered', 'clayPot', 'sunned', 'raw'];
+const FOOD_SEASONS = ['winter', 'summer', 'monsoon'];
+const FOOD_DIETS = ['veg', 'nonVeg'];
+const FOOD_FIELDS = [
+  'foodType', 'foodLook', 'foodColour', 'tastes', 'cookMethod', 'foodRegion', 'foodSeason',
+  'foodDiet', 'otherNames', 'whenEaten', 'servedWith', 'ingredients', 'cookSteps',
+];
+
 const ref = (...kinds) => ({ ref: kinds });
 const refs = (...kinds) => ({ refs: kinds });
 const oneOf = (...values) => ({ oneOf: values });
+const manyOf = (...values) => ({ manyOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
 // 'int', 'ints' (list), 'year' (1900 to this year), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
-// 'youtube' ([{url, by, title?}]), oneOf, ref, refs.
+// 'youtube' ([{url, by, title?}]), oneOf, manyOf (a list of choices), ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
   regions: {
@@ -126,6 +145,20 @@ const SCHEMAS = {
       womenWear: 'text',
       menWear: 'text',
       instruments: 'texts',
+      // Only for dishes (category 'food'): FOOD_FIELDS. All optional.
+      foodType: oneOf(...FOOD_TYPES),
+      foodLook: oneOf(...FOOD_LOOKS),
+      foodColour: oneOf(...FOOD_COLOURS),
+      tastes: manyOf(...FOOD_TASTES),
+      cookMethod: oneOf(...FOOD_METHODS),
+      foodRegion: oneOf(...REGIONS),
+      foodSeason: oneOf(...FOOD_SEASONS),
+      foodDiet: oneOf(...FOOD_DIETS),
+      otherNames: 'text',
+      whenEaten: 'text',
+      servedWith: 'texts',
+      ingredients: 'texts',
+      cookSteps: 'texts',
     },
   },
   artisans: {
@@ -392,5 +425,5 @@ function refFields(collection) {
 
 module.exports = {
   SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
-  KIND_COLLECTION, DANCE_FIELDS, refFields,
+  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, refFields,
 };

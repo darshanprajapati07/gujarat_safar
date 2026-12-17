@@ -1,6 +1,7 @@
 import 'culture_category.dart';
 import 'dance_info.dart';
 import 'featured_item.dart';
+import 'food_info.dart';
 import 'localized_text.dart';
 import 'verification_status.dart';
 import 'watch_video.dart';
@@ -40,6 +41,7 @@ class CultureItem {
     this.howToReach,
     this.mapQuery,
     this.dance,
+    this.food,
   });
 
   final String id;
@@ -94,6 +96,9 @@ class CultureItem {
 
   /// Set for dances only (category [CultureCategory.folkDance]).
   final DanceInfo? dance;
+
+  /// Set only for food.
+  final FoodInfo? food;
 
   bool get isPlace => category == CultureCategory.places;
 }
