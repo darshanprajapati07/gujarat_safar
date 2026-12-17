@@ -3,6 +3,7 @@ import '../../models/artisan_item.dart';
 import '../../models/culture_item.dart';
 import '../../models/dance_info.dart';
 import '../../models/food_info.dart';
+import '../../models/food_stall.dart';
 import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
 import '../../models/localized_text.dart';
@@ -154,8 +155,15 @@ abstract final class ContentMappers {
       otherNames: DocParsing.text(d['otherNames']),
       whenEaten: DocParsing.text(d['whenEaten']),
       servedWith: DocParsing.texts(d['servedWith']),
-      ingredients: DocParsing.texts(d['ingredients']),
+      ingredients: DocParsing.ingredients(d['ingredients']),
+      serves: DocParsing.positiveInt(d['serves']),
+      makes: DocParsing.text(d['makes']),
+      prepMinutes: DocParsing.positiveInt(d['prepMinutes']),
+      cookMinutes: DocParsing.positiveInt(d['cookMinutes']),
+      waitNote: DocParsing.text(d['waitNote']),
       cookSteps: DocParsing.texts(d['cookSteps']),
+      cookTips: DocParsing.texts(d['cookTips']),
+      recipeFrom: DocParsing.str(d['recipeFrom']),
     );
   }
 
@@ -332,6 +340,39 @@ abstract final class ContentMappers {
         d['culture'],
         fallbackKind: FeaturedKind.culture,
       ),
+      references: DocParsing.strings(d['references']),
+    );
+  }
+
+  static FoodStall? stall(String id, Doc d) {
+    final LocalizedText? name = DocParsing.text(d['name']);
+    if (name == null) return null;
+    return FoodStall(
+      id: id,
+      name: name,
+      status: DocParsing.status(d['status']),
+      featured: d['featured'] == true,
+      city: DocParsing.text(d['city']),
+      region: Region.values.asNameMap()[d['region']],
+      famousFor: DocParsing.text(d['famousFor']),
+      dishes: DocParsing.featuredList(
+        d['dishes'],
+        fallbackKind: FeaturedKind.culture,
+      ),
+      address: DocParsing.text(d['address']),
+      mapQuery: DocParsing.str(d['mapQuery']),
+      timings: DocParsing.text(d['timings']),
+      branches: DocParsing.text(d['branches']),
+      founder: DocParsing.text(d['founder']),
+      runBy: DocParsing.text(d['runBy']),
+      since: DocParsing.positiveInt(d['since']),
+      about: DocParsing.text(d['about']),
+      story: DocParsing.text(d['story']),
+      imageUrl: DocParsing.imageUrl(d['imageUrl']),
+      thumbUrl: DocParsing.imageUrl(d['thumbUrl']),
+      imageDescription: DocParsing.text(d['imageDescription']),
+      photos: DocParsing.images(d['photos']),
+      watchVideos: DocParsing.watchVideos(d['watchVideos']),
       references: DocParsing.strings(d['references']),
     );
   }

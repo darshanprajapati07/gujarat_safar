@@ -1,7 +1,7 @@
 import 'localized_text.dart';
 
 /// What a trip stop points at.
-enum TripStopKind { culture, artisan, event }
+enum TripStopKind { culture, artisan, event, stall }
 
 /// One stop in a trip: a snapshot of the item taken when it was added, so a
 /// trip shows (and opens Maps) without loading every item again.

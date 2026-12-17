@@ -20,6 +20,7 @@ class Food {
   WatchVideo? get video => item.watchVideos.firstOrNull;
   bool get hasVideo => video != null || item.videoUrl != null;
   bool get canCook => info.cookSteps.isNotEmpty;
+  bool get hasFullRecipe => info.fullRecipe;
 }
 
 /// Featured first, then in the order a meal is written down, then by name.
@@ -112,7 +113,7 @@ class FoodFilter {
             f.info.otherNames,
             f.info.whenEaten,
             ...f.item.tags,
-            ...f.info.ingredients,
+            ...f.info.ingredients.map((Ingredient i) => i.name),
             ...f.info.servedWith,
           ].nonNulls
           .map((LocalizedText t) => '${t.gu} ${t.en ?? ''}')

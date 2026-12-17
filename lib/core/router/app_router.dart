@@ -23,6 +23,8 @@ import '../../features/dance/presentation/dance_practice_screen.dart';
 import '../../features/dance/presentation/dance_screen.dart';
 import '../../features/food/presentation/cook_screen.dart';
 import '../../features/food/presentation/food_screen.dart';
+import '../../features/food/presentation/stall_screen.dart';
+import '../../features/food/presentation/stalls_screen.dart';
 import '../../features/explore/presentation/category_screen.dart';
 import '../../features/explore/presentation/explore_screen.dart';
 import '../../features/explore/presentation/search_screen.dart';
@@ -247,6 +249,17 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
         path: AppRoutes.foodCookRoute,
         pageBuilder: (BuildContext context, GoRouterState state) =>
             _slidePage(state, CookScreen(foodId: state.pathParameters['id']!)),
+      ),
+
+      GoRoute(
+        path: AppRoutes.stalls,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const StallsScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.stallRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, StallScreen(id: state.pathParameters['id']!)),
       ),
 
       // Top-level detail routes

@@ -26,6 +26,7 @@ String tripStopRoute(TripStop s) => switch (s.kind) {
   TripStopKind.culture => AppRoutes.cultureItem(s.id),
   TripStopKind.artisan => AppRoutes.artisanItem(s.id),
   TripStopKind.event => AppRoutes.eventItem(s.id),
+  TripStopKind.stall => AppRoutes.stallItem(s.id),
 };
 
 String tripStopKindLabel(AppLocalizations l10n, TripStop s) => switch (s.kind) {
@@ -33,6 +34,7 @@ String tripStopKindLabel(AppLocalizations l10n, TripStop s) => switch (s.kind) {
   TripStopKind.culture => l10n.journeyKindCulture,
   TripStopKind.artisan => l10n.artisanOverline,
   TripStopKind.event => l10n.tripKindEvent,
+  TripStopKind.stall => l10n.stallKind,
 };
 
 IconData tripStopIcon(TripStop s) => switch (s.kind) {
@@ -40,6 +42,7 @@ IconData tripStopIcon(TripStop s) => switch (s.kind) {
   TripStopKind.culture => Icons.palette_outlined,
   TripStopKind.artisan => Icons.handyman_outlined,
   TripStopKind.event => Icons.celebration_outlined,
+  TripStopKind.stall => Icons.storefront_outlined,
 };
 
 String _fmt(BuildContext context, String pattern, DateTime d) {

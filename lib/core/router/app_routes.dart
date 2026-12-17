@@ -51,6 +51,11 @@ abstract final class AppRoutes {
   static const String foodCookRoute = '/cook/:id';
   static String foodCook(String id) => '/cook/${Uri.encodeComponent(id)}';
 
+  // Famous food stalls, all and one
+  static const String stalls = '/stalls';
+  static const String stallRoute = '/stalls/:id';
+  static String stallItem(String id) => '/stalls/${Uri.encodeComponent(id)}';
+
   static const String musicSingers = '$music/singers';
   static const String musicLibrary = '$music/library';
   static String musicSinger(String id) =>

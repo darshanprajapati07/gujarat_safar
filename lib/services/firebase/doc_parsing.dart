@@ -1,5 +1,6 @@
 import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
+import '../../models/food_info.dart';
 import '../../models/gallery_image.dart';
 import '../../models/localized_text.dart';
 import '../../models/verification_status.dart';
@@ -53,6 +54,23 @@ abstract final class DocParsing {
   static List<LocalizedText> texts(Object? v) => v is List
       ? v.map(text).whereType<LocalizedText>().toList()
       : const <LocalizedText>[];
+
+  static double? _amount(Object? v) =>
+      (v is num && v.isFinite && v > 0) ? v.toDouble() : null;
+
+  static List<Ingredient> ingredients(Object? v) => <Ingredient>[
+    if (v is List)
+      for (final Object? e in v)
+        if (e is Map)
+          if (text(e) case final LocalizedText name)
+            Ingredient(
+              name,
+              qty: _amount(e['qty']),
+              qtyTo: _amount(e['qtyTo']),
+              unit: FoodUnit.values.asNameMap()[e['unit']],
+              part: text(e['part']),
+            ),
+  ];
 
   static List<String> strings(Object? v) => v is List
       ? v.map(str).whereType<String>().toList()

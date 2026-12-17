@@ -101,3 +101,21 @@ class ThaliController extends Notifier<Thali> {
     region: region,
   );
 }
+
+/// How many people a dish is being cooked for; null is as the recipe says.
+/// Shared by the dish page and the cook-along; not stored.
+final cookingForProvider = NotifierProvider.autoDispose
+    .family<CookingFor, int?, String>(CookingFor.new);
+
+class CookingFor extends Notifier<int?> {
+  CookingFor(this.foodId);
+
+  static const int max = 50;
+
+  final String foodId;
+
+  @override
+  int? build() => null;
+
+  void set(int people) => state = people.clamp(1, max);
+}

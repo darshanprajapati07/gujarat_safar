@@ -6,4 +6,5 @@ abstract final class FirestoreCollections {
   static const String products = 'products';
   static const String stories = 'stories';
   static const String videos = 'videos';
+  static const String stalls = 'stalls';
 }
