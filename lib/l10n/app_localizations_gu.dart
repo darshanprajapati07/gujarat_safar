@@ -2416,4 +2416,533 @@ class AppLocalizationsGu extends AppLocalizations {
   @override
   String get craftsEmptyBody =>
       'અમારી ટીમ દરેક હસ્તકલા વિશ્વસનીય સ્ત્રોત સાથે તપાસીને ઉમેરે છે. ત્યાં સુધી તમે જાણો છો તે હસ્તકલા સૂચવો.';
+
+  @override
+  String get musicHeroTitle => 'ગુજરાતનું સંગીત';
+
+  @override
+  String get musicHeroBody =>
+      'ગરબાના તાલથી હાલરડાની હૂંફ સુધી: સાંભળો, ગાયકને ઓળખો, ગીતનો અર્થ જાણો.';
+
+  @override
+  String musicStatSongs(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ગીતો',
+      one: '1 ગીત',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String musicStatSingers(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ગાયકો',
+      one: '1 ગાયક',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get musicShuffleAll => 'બધું મિક્સ વગાડો';
+
+  @override
+  String get musicPlayAll => 'વગાડો';
+
+  @override
+  String get musicShuffle => 'મિક્સ';
+
+  @override
+  String get musicSearchHint => 'ગીત, ગાયક, ગામ કે શબ્દો શોધો';
+
+  @override
+  String get musicLiked => 'ગમતાં ગીતો';
+
+  @override
+  String get musicLibrary => 'મારું સંગીત';
+
+  @override
+  String get musicDownloads => 'ડાઉનલોડ કરેલાં';
+
+  @override
+  String get musicAllSongs => 'બધાં ગીતો';
+
+  @override
+  String get musicRecent => 'હમણાં સાંભળેલું';
+
+  @override
+  String get musicHourMorning => 'સવારનાં ગીતો';
+
+  @override
+  String get musicHourEvening => 'સાંજનાં ગીતો';
+
+  @override
+  String get musicHourNight => 'સૂતા પહેલાં';
+
+  @override
+  String get musicPlaylists => 'ખાસ તૈયાર કરેલી યાદીઓ';
+
+  @override
+  String get musicSingers => 'ગાયકો';
+
+  @override
+  String get musicSeeAll => 'બધા જુઓ';
+
+  @override
+  String get musicNew => 'નવાં ઉમેરેલાં';
+
+  @override
+  String get musicRegions => 'પ્રદેશ રેડિયો';
+
+  @override
+  String get musicRegionsBody => 'એક પ્રદેશ પસંદ કરો અને ત્યાંનાં ગીતો સાંભળો.';
+
+  @override
+  String musicRegionPlay(String region) {
+    return '$region રેડિયો વગાડો';
+  }
+
+  @override
+  String get musicDecades => 'દાયકાઓની સફર';
+
+  @override
+  String musicDecade(String year) {
+    return '$yearનો દાયકો';
+  }
+
+  @override
+  String get musicReading => 'સંગીત વિશે જાણો';
+
+  @override
+  String get musicSuggestTitle => 'તમારા ગામનું કોઈ ગીત છે?';
+
+  @override
+  String get musicSuggestBody =>
+      'લોકગીત, ગાયક કે મંડળી વિશે જણાવો. પરવાનગી અને સ્ત્રોત તપાસીને અમારી ટીમ ઉમેરશે.';
+
+  @override
+  String get musicSuggestButton => 'ગીત સૂચવો';
+
+  @override
+  String get musicEmptyTitle => 'ગીતો ઉમેરાઈ રહ્યાં છે';
+
+  @override
+  String get musicEmptyBody =>
+      'અહીં એવાં જ ગીતો આવશે જેને વગાડવાની પરવાનગી છે, ગાયકના નામ અને સાચી માહિતી સાથે.';
+
+  @override
+  String get musicTypeGarba => 'ગરબા';
+
+  @override
+  String get musicTypeRaas => 'રાસ';
+
+  @override
+  String get musicTypeBhajan => 'ભજન';
+
+  @override
+  String get musicTypePrabhatiya => 'પ્રભાતિયાં';
+
+  @override
+  String get musicTypeLagnaGeet => 'લગ્નગીત';
+
+  @override
+  String get musicTypeHalarda => 'હાલરડાં';
+
+  @override
+  String get musicTypeDayro => 'ડાયરો';
+
+  @override
+  String get musicTypeLokgeet => 'લોકગીત';
+
+  @override
+  String get musicTypeDuhaChhand => 'દુહા-છંદ';
+
+  @override
+  String get musicTypeSugamSangeet => 'સુગમ સંગીત';
+
+  @override
+  String get musicTypeInstrumental => 'વાદ્ય સંગીત';
+
+  @override
+  String get musicTypeOther => 'અન્ય';
+
+  @override
+  String get musicOccasionNavratri => 'નવરાત્રિ';
+
+  @override
+  String get musicOccasionWedding => 'લગ્ન';
+
+  @override
+  String get musicOccasionUttarayan => 'ઉત્તરાયણ';
+
+  @override
+  String get musicOccasionHoli => 'હોળી';
+
+  @override
+  String get musicOccasionJanmashtami => 'જન્માષ્ટમી';
+
+  @override
+  String get musicOccasionMorning => 'સવાર';
+
+  @override
+  String get musicOccasionEvening => 'સાંજ';
+
+  @override
+  String get musicOccasionBedtime => 'સૂવાનો સમય';
+
+  @override
+  String get musicPlay => 'વગાડો';
+
+  @override
+  String get musicPause => 'થોભાવો';
+
+  @override
+  String get musicNext => 'આગળનું ગીત';
+
+  @override
+  String get musicPrevious => 'પાછલું ગીત';
+
+  @override
+  String get musicClose => 'સંગીત બંધ કરો';
+
+  @override
+  String get musicOpenPlayer => 'પ્લેયર ખોલો';
+
+  @override
+  String get musicNowPlaying => 'હમણાં વાગે છે';
+
+  @override
+  String musicPlayingFrom(String source) {
+    return '$sourceમાંથી';
+  }
+
+  @override
+  String get musicShuffleOn => 'મિક્સ ચાલુ';
+
+  @override
+  String get musicShuffleOff => 'મિક્સ બંધ';
+
+  @override
+  String get musicRepeatOff => 'ફરી વગાડવું બંધ';
+
+  @override
+  String get musicRepeatAll => 'બધાં ફરી વગાડો';
+
+  @override
+  String get musicRepeatOne => 'આ ગીત ફરી વગાડો';
+
+  @override
+  String get musicSpeed => 'ઝડપ';
+
+  @override
+  String get musicSpeedNote =>
+      'ગરબાનાં સ્ટેપ કે ગીતના શબ્દો શીખવા માટે ધીમું કરો.';
+
+  @override
+  String get musicSleep => 'સ્લીપ ટાઇમર';
+
+  @override
+  String musicSleepMinutes(int n) {
+    return '$n મિનિટ';
+  }
+
+  @override
+  String get musicSleepSong => 'આ ગીત પૂરું થાય ત્યારે';
+
+  @override
+  String get musicSleepOff => 'ટાઇમર બંધ કરો';
+
+  @override
+  String musicSleepSet(int n) {
+    return '$n મિનિટ પછી સંગીત બંધ થશે';
+  }
+
+  @override
+  String get musicSleepSongSet => 'આ ગીત પછી સંગીત બંધ થશે';
+
+  @override
+  String get musicLyrics => 'ગીતના શબ્દો';
+
+  @override
+  String get musicLyricsOpen => 'આખા શબ્દો જુઓ';
+
+  @override
+  String get musicLyricsSync => 'પંક્તિ પર ટૅપ કરો, ગીત ત્યાં પહોંચશે.';
+
+  @override
+  String get musicQueue => 'આગળ શું વાગશે';
+
+  @override
+  String get musicQueueEmpty =>
+      'આ છેલ્લું ગીત છે. કોઈ ગીતના મેનૂમાંથી \"કતારમાં ઉમેરો\" પસંદ કરો.';
+
+  @override
+  String get musicQueueRemove => 'કતારમાંથી કાઢો';
+
+  @override
+  String get musicMeaning => 'ગીતનો અર્થ અને વાર્તા';
+
+  @override
+  String get musicCredits => 'ગીતની વિગત';
+
+  @override
+  String get musicSimilar => 'આવાં જ બીજાં ગીતો';
+
+  @override
+  String get musicRelated => 'આ સાથે જોડાયેલું';
+
+  @override
+  String get musicFieldSinger => 'ગાયક';
+
+  @override
+  String get musicFieldType => 'પ્રકાર';
+
+  @override
+  String get musicFieldRegion => 'પ્રદેશ';
+
+  @override
+  String get musicFieldPlace => 'સ્થળ';
+
+  @override
+  String get musicFieldReleased => 'રજૂ થયું';
+
+  @override
+  String get musicFieldRecorded => 'રેકોર્ડિંગ';
+
+  @override
+  String get musicFieldOccasion => 'પ્રસંગ';
+
+  @override
+  String get musicFieldLyricist => 'ગીતકાર';
+
+  @override
+  String get musicFieldComposer => 'સંગીતકાર';
+
+  @override
+  String get musicFieldAlbum => 'આલ્બમ';
+
+  @override
+  String get musicFieldInstruments => 'વાદ્યો';
+
+  @override
+  String get musicFieldLanguage => 'ભાષા / બોલી';
+
+  @override
+  String get musicFieldLength => 'લંબાઈ';
+
+  @override
+  String get musicFieldKind => 'રચના';
+
+  @override
+  String get musicTraditional => 'પારંપરિક';
+
+  @override
+  String get musicLive => 'લાઇવ રેકોર્ડિંગ';
+
+  @override
+  String get musicFieldRights => 'પરવાનગી';
+
+  @override
+  String get musicFieldSources => 'સ્ત્રોત';
+
+  @override
+  String musicMenu(String title) {
+    return '$title: વધુ વિકલ્પો';
+  }
+
+  @override
+  String get musicPlayNext => 'આ પછી વગાડો';
+
+  @override
+  String get musicAddQueue => 'કતારમાં ઉમેરો';
+
+  @override
+  String get musicQueued => 'કતારમાં ઉમેર્યું';
+
+  @override
+  String get musicAddPlaylist => 'યાદીમાં ઉમેરો';
+
+  @override
+  String get musicRemovePlaylist => 'આ યાદીમાંથી કાઢો';
+
+  @override
+  String get musicLike => 'ગમે છે';
+
+  @override
+  String get musicUnlike => 'ગમતામાંથી કાઢો';
+
+  @override
+  String get musicDownload => 'ઇન્ટરનેટ વગર સાંભળવા ડાઉનલોડ કરો';
+
+  @override
+  String get musicDownloading => 'ડાઉનલોડ થાય છે…';
+
+  @override
+  String get musicDownloaded => 'ડાઉનલોડ થઈ ગયું';
+
+  @override
+  String get musicDownloadFailed => 'ડાઉનલોડ ન થયું. ઇન્ટરનેટ તપાસો.';
+
+  @override
+  String get musicDownloadRemove => 'ડાઉનલોડ દૂર કરો';
+
+  @override
+  String musicGoSinger(String name) {
+    return '$name જુઓ';
+  }
+
+  @override
+  String get musicShare => 'શેર કરો';
+
+  @override
+  String musicShareSinger(String name) {
+    return 'ગાયક: $name';
+  }
+
+  @override
+  String get musicFailed =>
+      'આ ગીત વાગ્યું નહીં. ઇન્ટરનેટ તપાસીને ફરી પ્રયત્ન કરો.';
+
+  @override
+  String get musicRetry => 'ફરી પ્રયત્ન કરો';
+
+  @override
+  String get musicNewPlaylist => 'નવી યાદી બનાવો';
+
+  @override
+  String get musicPlaylistName => 'યાદીનું નામ';
+
+  @override
+  String get musicPlaylistNameHint => 'દા.ત. ઘરના પ્રસંગનાં ગીતો';
+
+  @override
+  String get musicCreate => 'બનાવો';
+
+  @override
+  String get musicSave => 'સાચવો';
+
+  @override
+  String get musicCancel => 'રદ કરો';
+
+  @override
+  String get musicRename => 'નામ બદલો';
+
+  @override
+  String get musicDelete => 'યાદી કાઢી નાખો';
+
+  @override
+  String musicDeleteAsk(String title) {
+    return '\"$title\" યાદી કાઢી નાખવી છે? ગીતો એપમાં રહેશે.';
+  }
+
+  @override
+  String get musicDeleteYes => 'કાઢી નાખો';
+
+  @override
+  String musicAddedTo(String title) {
+    return '\"$title\"માં ઉમેર્યું';
+  }
+
+  @override
+  String musicAlreadyIn(String title) {
+    return 'આ ગીત \"$title\"માં છે જ';
+  }
+
+  @override
+  String get musicPlaylistFull => 'આ યાદી ભરાઈ ગઈ છે';
+
+  @override
+  String get musicPlaylistLimit => 'તમે 50 યાદી બનાવી શકો છો';
+
+  @override
+  String get musicMyPlaylists => 'મારી યાદીઓ';
+
+  @override
+  String get musicNoPlaylists =>
+      'હજી કોઈ યાદી નથી. મનગમતાં ગીતો ભેગાં કરીને પહેલી યાદી બનાવો.';
+
+  @override
+  String get musicLikedEmpty => 'ગીત પાસેના હૃદય પર ટૅપ કરો, તે અહીં સચવાશે.';
+
+  @override
+  String get musicRecentEmpty => 'તમે સાંભળેલાં ગીતો અહીં દેખાશે.';
+
+  @override
+  String get musicDownloadsEmpty =>
+      'જે ગીત ડાઉનલોડ થઈ શકે તેના મેનૂમાં ડાઉનલોડનો વિકલ્પ હોય છે.';
+
+  @override
+  String get musicPlaylistEmpty =>
+      'આ યાદી ખાલી છે. ગીતના મેનૂમાંથી \"યાદીમાં ઉમેરો\" પસંદ કરો.';
+
+  @override
+  String get musicFollow => 'ફૉલો કરો';
+
+  @override
+  String get musicFollowing => 'ફૉલો કરો છો';
+
+  @override
+  String get musicFollowedSingers => 'ફૉલો કરેલા ગાયકો';
+
+  @override
+  String get musicGroup => 'મંડળી / જૂથ';
+
+  @override
+  String get musicAboutSinger => 'પરિચય';
+
+  @override
+  String get musicNotFound => 'આ પાનું હવે ઉપલબ્ધ નથી.';
+
+  @override
+  String get musicFilter => 'ફિલ્ટર';
+
+  @override
+  String musicFilterCount(int n) {
+    return 'ફિલ્ટર ($n)';
+  }
+
+  @override
+  String get musicFilterClear => 'બધું સાફ કરો';
+
+  @override
+  String musicFilterShow(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ગીતો બતાવો',
+      one: '1 ગીત બતાવો',
+      zero: 'કોઈ ગીત નથી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get musicFilterFindSinger => 'ગાયકનું નામ લખો';
+
+  @override
+  String get musicFieldDecade => 'દાયકો';
+
+  @override
+  String get musicSort => 'ક્રમ';
+
+  @override
+  String get musicSortTitle => 'નામ પ્રમાણે';
+
+  @override
+  String get musicSortNewest => 'નવાં પહેલાં';
+
+  @override
+  String get musicSortOldest => 'જૂનાં પહેલાં';
+
+  @override
+  String get musicSortAdded => 'છેલ્લે ઉમેરેલાં';
+
+  @override
+  String get musicNoMatch => 'આ પસંદગીમાં કોઈ ગીત મળ્યું નહીં.';
+
+  @override
+  String get musicClearSearch => 'શોધ સાફ કરો';
 }

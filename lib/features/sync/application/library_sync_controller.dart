@@ -20,6 +20,7 @@ import '../../saved/application/saved_product_controller.dart';
 import '../../saved/application/saved_snapshots_controller.dart';
 import '../../saved/application/saved_story_controller.dart';
 import '../../saved/application/saved_video_controller.dart';
+import '../../music/application/music_library.dart';
 import '../../trips/application/trips_controller.dart';
 import '../data/library_remote.dart';
 import '../domain/library_snapshot.dart';
@@ -85,6 +86,7 @@ class LibrarySyncController extends Notifier<SyncStatus> {
         journeyProvider,
         visitedPlacesProvider,
         tripsProvider,
+        musicLibraryProvider,
       ];
 
   @override
@@ -235,7 +237,8 @@ class LibrarySyncController extends Notifier<SyncStatus> {
         ..invalidate(savedSnapshotsProvider)
         ..invalidate(journeyProvider)
         ..invalidate(visitedPlacesProvider)
-        ..invalidate(tripsProvider);
+        ..invalidate(tripsProvider)
+        ..invalidate(musicLibraryProvider);
       // Let the providers rebuild before listening for local changes again.
       for (final ProviderListenable<Object?> p in _libraryProviders) {
         ref.read(p);

@@ -3,7 +3,7 @@ import {
 } from 'firebase/storage';
 import { bucket, storage } from './fb.js';
 
-const MAX = { image: 10 * 1024 * 1024, video: 100 * 1024 * 1024 };
+const MAX = { image: 10 * 1024 * 1024, video: 100 * 1024 * 1024, audio: 30 * 1024 * 1024 };
 const DRAFT_URL =
   /^https:\/\/firebasestorage\.googleapis\.com\/v0\/b\/([^/]+)\/o\/(drafts(?:%2F|\/)[^?]+)\?alt=media$/i;
 
@@ -38,13 +38,17 @@ function pickFile(accept) {
 
 /** Uploads to the private drafts/ area. Returns its link, or null if cancelled. */
 export async function uploadDraft(kind, itemId, onProgress) {
-  const file = await pickFile(kind === 'video' ? 'video/mp4' : 'image/jpeg,image/png,image/webp');
+  const file = await pickFile(kind === 'video' ? 'video/mp4' : kind === 'audio' ? '.mp3,.m4a,.ogg' : 'image/jpeg,image/png,image/webp');
   if (!file) return null;
   let body = file;
   let ext = 'mp4';
   let type = 'video/mp4';
   if (kind === 'video') {
     if (file.type !== 'video/mp4') throw new Error('Videos must be .mp4 files');
+  } else if (kind === 'audio') {
+    ext = (/\.([a-z0-9]+)$/i.exec(file.name) || [])[1]?.toLowerCase();
+    type = { mp3: 'audio/mpeg', m4a: 'audio/mp4', ogg: 'audio/ogg' }[ext];
+    if (!type) throw new Error('Audio must be an .mp3, .m4a or .ogg file');
   } else {
     body = await resizeImage(file);
     ext = 'jpg';

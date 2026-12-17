@@ -7,6 +7,7 @@ import '../../../core/widgets/gs_bottom_navigation.dart';
 import '../../../core/widgets/gs_textile_background.dart';
 import '../../profile/presentation/consent_prompt_gate.dart';
 import '../../audio/presentation/listen_widgets.dart';
+import '../../music/presentation/music_widgets.dart';
 import '../../offline/presentation/offline_widgets.dart';
 
 // Hosts the five tabs. One textile background sits behind all of them, so
@@ -62,6 +63,7 @@ class AppShell extends StatelessWidget {
                   // Each shows only when needed.
                   const OfflineBanner(),
                   const MiniPlayer(),
+                  const MusicMiniPlayer(),
                   GSBottomNavigation(
                     selectedIndex: navigationShell.currentIndex,
                     onSelected: (int index) => navigationShell.goBranch(

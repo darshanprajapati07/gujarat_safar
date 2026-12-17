@@ -2504,4 +2504,533 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get craftsEmptyBody =>
       'Our team adds each craft after checking it with a reliable source. Meanwhile, suggest a craft you know.';
+
+  @override
+  String get musicHeroTitle => 'Music of Gujarat';
+
+  @override
+  String get musicHeroBody =>
+      'From the beat of garba to the warmth of a lullaby: listen, meet the singers, learn what the songs mean.';
+
+  @override
+  String musicStatSongs(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n songs',
+      one: '1 song',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String musicStatSingers(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n singers',
+      one: '1 singer',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get musicShuffleAll => 'Shuffle all';
+
+  @override
+  String get musicPlayAll => 'Play';
+
+  @override
+  String get musicShuffle => 'Shuffle';
+
+  @override
+  String get musicSearchHint => 'Search songs, singers, places or lyrics';
+
+  @override
+  String get musicLiked => 'Liked songs';
+
+  @override
+  String get musicLibrary => 'My music';
+
+  @override
+  String get musicDownloads => 'Downloaded';
+
+  @override
+  String get musicAllSongs => 'All songs';
+
+  @override
+  String get musicRecent => 'Recently played';
+
+  @override
+  String get musicHourMorning => 'Songs for the morning';
+
+  @override
+  String get musicHourEvening => 'Songs for the evening';
+
+  @override
+  String get musicHourNight => 'Before you sleep';
+
+  @override
+  String get musicPlaylists => 'Made for you by our team';
+
+  @override
+  String get musicSingers => 'Singers';
+
+  @override
+  String get musicSeeAll => 'See all';
+
+  @override
+  String get musicNew => 'Newly added';
+
+  @override
+  String get musicRegions => 'Region radio';
+
+  @override
+  String get musicRegionsBody => 'Pick a region and hear its songs.';
+
+  @override
+  String musicRegionPlay(String region) {
+    return 'Play $region radio';
+  }
+
+  @override
+  String get musicDecades => 'Through the decades';
+
+  @override
+  String musicDecade(String year) {
+    return '${year}s';
+  }
+
+  @override
+  String get musicReading => 'Read about the music';
+
+  @override
+  String get musicSuggestTitle => 'Does your village have a song?';
+
+  @override
+  String get musicSuggestBody =>
+      'Tell us about a folk song, singer or group. Our team adds it after checking permission and sources.';
+
+  @override
+  String get musicSuggestButton => 'Suggest a song';
+
+  @override
+  String get musicEmptyTitle => 'Songs are being added';
+
+  @override
+  String get musicEmptyBody =>
+      'Only songs we have permission to play will appear here, with the singer\'s name and checked details.';
+
+  @override
+  String get musicTypeGarba => 'Garba';
+
+  @override
+  String get musicTypeRaas => 'Raas';
+
+  @override
+  String get musicTypeBhajan => 'Bhajan';
+
+  @override
+  String get musicTypePrabhatiya => 'Prabhatiya';
+
+  @override
+  String get musicTypeLagnaGeet => 'Wedding songs';
+
+  @override
+  String get musicTypeHalarda => 'Lullabies';
+
+  @override
+  String get musicTypeDayro => 'Dayro';
+
+  @override
+  String get musicTypeLokgeet => 'Folk songs';
+
+  @override
+  String get musicTypeDuhaChhand => 'Duha-chhand';
+
+  @override
+  String get musicTypeSugamSangeet => 'Sugam sangeet';
+
+  @override
+  String get musicTypeInstrumental => 'Instrumental';
+
+  @override
+  String get musicTypeOther => 'Other';
+
+  @override
+  String get musicOccasionNavratri => 'Navratri';
+
+  @override
+  String get musicOccasionWedding => 'Wedding';
+
+  @override
+  String get musicOccasionUttarayan => 'Uttarayan';
+
+  @override
+  String get musicOccasionHoli => 'Holi';
+
+  @override
+  String get musicOccasionJanmashtami => 'Janmashtami';
+
+  @override
+  String get musicOccasionMorning => 'Morning';
+
+  @override
+  String get musicOccasionEvening => 'Evening';
+
+  @override
+  String get musicOccasionBedtime => 'Bedtime';
+
+  @override
+  String get musicPlay => 'Play';
+
+  @override
+  String get musicPause => 'Pause';
+
+  @override
+  String get musicNext => 'Next song';
+
+  @override
+  String get musicPrevious => 'Previous song';
+
+  @override
+  String get musicClose => 'Stop the music';
+
+  @override
+  String get musicOpenPlayer => 'Open the player';
+
+  @override
+  String get musicNowPlaying => 'Now playing';
+
+  @override
+  String musicPlayingFrom(String source) {
+    return 'From $source';
+  }
+
+  @override
+  String get musicShuffleOn => 'Shuffle on';
+
+  @override
+  String get musicShuffleOff => 'Shuffle off';
+
+  @override
+  String get musicRepeatOff => 'Repeat off';
+
+  @override
+  String get musicRepeatAll => 'Repeat all';
+
+  @override
+  String get musicRepeatOne => 'Repeat this song';
+
+  @override
+  String get musicSpeed => 'Speed';
+
+  @override
+  String get musicSpeedNote =>
+      'Slow it down to learn garba steps or the words.';
+
+  @override
+  String get musicSleep => 'Sleep timer';
+
+  @override
+  String musicSleepMinutes(int n) {
+    return '$n minutes';
+  }
+
+  @override
+  String get musicSleepSong => 'When this song ends';
+
+  @override
+  String get musicSleepOff => 'Turn the timer off';
+
+  @override
+  String musicSleepSet(int n) {
+    return 'Music stops in $n minutes';
+  }
+
+  @override
+  String get musicSleepSongSet => 'Music stops after this song';
+
+  @override
+  String get musicLyrics => 'Lyrics';
+
+  @override
+  String get musicLyricsOpen => 'See all the words';
+
+  @override
+  String get musicLyricsSync => 'Tap a line to jump there.';
+
+  @override
+  String get musicQueue => 'Up next';
+
+  @override
+  String get musicQueueEmpty =>
+      'This is the last song. Choose \"Add to queue\" from any song\'s menu.';
+
+  @override
+  String get musicQueueRemove => 'Remove from the queue';
+
+  @override
+  String get musicMeaning => 'Meaning and story';
+
+  @override
+  String get musicCredits => 'Song details';
+
+  @override
+  String get musicSimilar => 'More like this';
+
+  @override
+  String get musicRelated => 'Connected to this song';
+
+  @override
+  String get musicFieldSinger => 'Singer';
+
+  @override
+  String get musicFieldType => 'Type';
+
+  @override
+  String get musicFieldRegion => 'Region';
+
+  @override
+  String get musicFieldPlace => 'Place';
+
+  @override
+  String get musicFieldReleased => 'Released';
+
+  @override
+  String get musicFieldRecorded => 'Recorded';
+
+  @override
+  String get musicFieldOccasion => 'Occasion';
+
+  @override
+  String get musicFieldLyricist => 'Lyricist';
+
+  @override
+  String get musicFieldComposer => 'Composer';
+
+  @override
+  String get musicFieldAlbum => 'Album';
+
+  @override
+  String get musicFieldInstruments => 'Instruments';
+
+  @override
+  String get musicFieldLanguage => 'Language / dialect';
+
+  @override
+  String get musicFieldLength => 'Length';
+
+  @override
+  String get musicFieldKind => 'Origin';
+
+  @override
+  String get musicTraditional => 'Traditional';
+
+  @override
+  String get musicLive => 'Live recording';
+
+  @override
+  String get musicFieldRights => 'Permission';
+
+  @override
+  String get musicFieldSources => 'Sources';
+
+  @override
+  String musicMenu(String title) {
+    return 'More options for $title';
+  }
+
+  @override
+  String get musicPlayNext => 'Play next';
+
+  @override
+  String get musicAddQueue => 'Add to queue';
+
+  @override
+  String get musicQueued => 'Added to the queue';
+
+  @override
+  String get musicAddPlaylist => 'Add to a playlist';
+
+  @override
+  String get musicRemovePlaylist => 'Remove from this playlist';
+
+  @override
+  String get musicLike => 'Like';
+
+  @override
+  String get musicUnlike => 'Remove from liked';
+
+  @override
+  String get musicDownload => 'Download to play without internet';
+
+  @override
+  String get musicDownloading => 'Downloading…';
+
+  @override
+  String get musicDownloaded => 'Downloaded';
+
+  @override
+  String get musicDownloadFailed => 'The download failed. Check your internet.';
+
+  @override
+  String get musicDownloadRemove => 'Remove the download';
+
+  @override
+  String musicGoSinger(String name) {
+    return 'Go to $name';
+  }
+
+  @override
+  String get musicShare => 'Share';
+
+  @override
+  String musicShareSinger(String name) {
+    return 'Singer: $name';
+  }
+
+  @override
+  String get musicFailed =>
+      'This song didn\'t play. Check your internet and try again.';
+
+  @override
+  String get musicRetry => 'Try again';
+
+  @override
+  String get musicNewPlaylist => 'New playlist';
+
+  @override
+  String get musicPlaylistName => 'Playlist name';
+
+  @override
+  String get musicPlaylistNameHint => 'e.g. Songs for family occasions';
+
+  @override
+  String get musicCreate => 'Create';
+
+  @override
+  String get musicSave => 'Save';
+
+  @override
+  String get musicCancel => 'Cancel';
+
+  @override
+  String get musicRename => 'Rename';
+
+  @override
+  String get musicDelete => 'Delete the playlist';
+
+  @override
+  String musicDeleteAsk(String title) {
+    return 'Delete the playlist \"$title\"? The songs stay in the app.';
+  }
+
+  @override
+  String get musicDeleteYes => 'Delete';
+
+  @override
+  String musicAddedTo(String title) {
+    return 'Added to \"$title\"';
+  }
+
+  @override
+  String musicAlreadyIn(String title) {
+    return 'Already in \"$title\"';
+  }
+
+  @override
+  String get musicPlaylistFull => 'This playlist is full';
+
+  @override
+  String get musicPlaylistLimit => 'You can keep up to 50 playlists';
+
+  @override
+  String get musicMyPlaylists => 'My playlists';
+
+  @override
+  String get musicNoPlaylists =>
+      'No playlists yet. Gather songs you love into your first one.';
+
+  @override
+  String get musicLikedEmpty => 'Tap the heart on a song to keep it here.';
+
+  @override
+  String get musicRecentEmpty => 'Songs you listen to will appear here.';
+
+  @override
+  String get musicDownloadsEmpty =>
+      'Songs that may be downloaded have the option in their menu.';
+
+  @override
+  String get musicPlaylistEmpty =>
+      'This playlist is empty. Choose \"Add to a playlist\" from any song\'s menu.';
+
+  @override
+  String get musicFollow => 'Follow';
+
+  @override
+  String get musicFollowing => 'Following';
+
+  @override
+  String get musicFollowedSingers => 'Singers you follow';
+
+  @override
+  String get musicGroup => 'Group';
+
+  @override
+  String get musicAboutSinger => 'About';
+
+  @override
+  String get musicNotFound => 'This page is no longer available.';
+
+  @override
+  String get musicFilter => 'Filter';
+
+  @override
+  String musicFilterCount(int n) {
+    return 'Filter ($n)';
+  }
+
+  @override
+  String get musicFilterClear => 'Clear all';
+
+  @override
+  String musicFilterShow(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Show $n songs',
+      one: 'Show 1 song',
+      zero: 'No songs match',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get musicFilterFindSinger => 'Type a singer\'s name';
+
+  @override
+  String get musicFieldDecade => 'Decade';
+
+  @override
+  String get musicSort => 'Sort';
+
+  @override
+  String get musicSortTitle => 'By name';
+
+  @override
+  String get musicSortNewest => 'Newest first';
+
+  @override
+  String get musicSortOldest => 'Oldest first';
+
+  @override
+  String get musicSortAdded => 'Recently added';
+
+  @override
+  String get musicNoMatch => 'No song matches this choice.';
+
+  @override
+  String get musicClearSearch => 'Clear the search';
 }

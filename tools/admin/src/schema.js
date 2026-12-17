@@ -19,16 +19,30 @@ const KIND_COLLECTION = {
   video: 'videos',
   event: 'events',
   route: 'routes',
+  singer: 'singers',
+  track: 'tracks',
+  playlist: 'playlists',
 };
 
 const EVENT_TYPES = ['festival', 'fair', 'utsav'];
+
+// Kinds of Gujarati music, and when a song is usually heard. The app has a
+// label for each (lib/features/music/domain/music.dart): keep them in step.
+const MUSIC_TYPES = [
+  'garba', 'raas', 'bhajan', 'prabhatiya', 'lagnaGeet', 'halarda', 'dayro',
+  'lokgeet', 'duhaChhand', 'sugamSangeet', 'instrumental', 'other',
+];
+const MUSIC_OCCASIONS = [
+  'navratri', 'wedding', 'uttarayan', 'holi', 'janmashtami',
+  'morning', 'evening', 'bedtime',
+];
 
 const ref = (...kinds) => ({ ref: kinds });
 const refs = (...kinds) => ({ refs: kinds });
 const oneOf = (...values) => ({ oneOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
-// 'int', 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]), oneOf, ref, refs.
+// 'int', 'year' (1900 to this year), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]), oneOf, ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
   regions: {
@@ -250,6 +264,90 @@ const SCHEMAS = {
       tips: 'text',
     },
   },
+  // A singer, musician or group (mandali, dayro troupe, garba group).
+  singers: {
+    kind: 'singer',
+    titleField: 'name',
+    subtitleField: 'place',
+    required: ['name'],
+    needsReferences: true,
+    searchFields: ['name', 'place'],
+    mainImage: (d) => d.photoUrl,
+    hero: (d) => ({ url: d.photoUrl, description: d.photoDescription }),
+    fields: {
+      featured: 'bool',
+      name: 'text',
+      isGroup: 'bool',
+      region: oneOf(...REGIONS),
+      place: 'text',
+      thumbUrl: 'url',
+      photoUrl: 'url',
+      photoDescription: 'text',
+      about: 'text',
+      references: 'strs',
+    },
+  },
+  // One recording. Only recordings we may use: rightsNote says why, and is
+  // shown in the app's song credits.
+  tracks: {
+    kind: 'track',
+    titleField: 'title',
+    required: ['title', 'musicType'],
+    requiredToPublish: ['audioUrl', 'rightsNote'],
+    needsReferences: true,
+    searchFields: ['title', 'album', 'place', 'instruments'],
+    mainImage: (d) => d.imageUrl,
+    hero: (d) => ({ url: d.imageUrl, description: d.imageDescription }),
+    fields: {
+      featured: 'bool',
+      title: 'text',
+      musicType: oneOf(...MUSIC_TYPES),
+      occasion: oneOf(...MUSIC_OCCASIONS),
+      singers: refs('singer'),
+      lyricist: 'text',
+      composer: 'text',
+      album: 'text',
+      releaseYear: 'year',
+      recordingYear: 'year',
+      traditional: 'bool',
+      live: 'bool',
+      region: oneOf(...REGIONS),
+      place: 'text',
+      language: 'text',
+      instruments: 'texts',
+      thumbUrl: 'url',
+      imageUrl: 'url',
+      imageDescription: 'text',
+      audioUrl: 'url',
+      durationSeconds: 'int',
+      lyrics: 'text',
+      about: 'text',
+      culture: refs('culture'),
+      rightsNote: 'str',
+      downloadable: 'bool',
+      references: 'strs',
+    },
+  },
+  // A playlist made by the team, e.g. for Navratri.
+  playlists: {
+    kind: 'playlist',
+    titleField: 'title',
+    required: ['title', 'tracks'],
+    needsReferences: false,
+    mainImage: (d) => d.imageUrl,
+    hero: (d) => ({ url: d.imageUrl, description: d.imageDescription }),
+    fields: {
+      featured: 'bool',
+      title: 'text',
+      about: 'text',
+      occasion: oneOf(...MUSIC_OCCASIONS),
+      event: ref('event'),
+      tracks: refs('track'),
+      thumbUrl: 'url',
+      imageUrl: 'url',
+      imageDescription: 'text',
+    },
+  },
 };
 
 function refFields(collection) {
@@ -258,4 +356,7 @@ function refFields(collection) {
     .map(([name, t]) => ({ name, many: !!t.refs, kinds: t.refs || t.ref }));
 }
 
-module.exports = { SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, KIND_COLLECTION, refFields };
+module.exports = {
+  SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
+  KIND_COLLECTION, refFields,
+};

@@ -23,6 +23,9 @@ service cloud.firestore {
     match /videos/{id}   { allow read: if verified(); allow read: if isStaff(); allow write: if isVerifier(); }
     match /events/{id}   { allow read: if verified(); allow read: if isStaff(); allow write: if isVerifier(); }
     match /routes/{id}   { allow read: if verified(); allow read: if isStaff(); allow write: if isVerifier(); }
+    match /singers/{id}   { allow read: if verified(); allow read: if isStaff(); allow write: if isVerifier(); }
+    match /tracks/{id}    { allow read: if verified(); allow read: if isStaff(); allow write: if isVerifier(); }
+    match /playlists/{id} { allow read: if verified(); allow read: if isStaff(); allow write: if isVerifier(); }
 
     // Personal contact details: the public sees one document at a time, only
     // with consent and only while the artisan is verified. Verifiers manage them.
@@ -67,7 +70,7 @@ service cloud.firestore {
                'saved_culture_ids', 'saved_artisan_ids', 'saved_product_ids',
                'saved_story_ids', 'saved_video_ids',
                'saved_snapshots_v1', 'journey_log_v1', 'visited_places_v1',
-               'trips_v1'])
+               'trips_v1', 'music_library_v1'])
           && d.updatedAt == request.time;
       }
       allow read, delete: if owner();

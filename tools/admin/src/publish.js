@@ -29,6 +29,9 @@ function publishErrors(collection, id, clean) {
   if (s.needsReferences && !(clean.references && clean.references.length)) {
     errors.push(`${at}: at least one entry in "references" is required`);
   }
+  for (const f of s.requiredToPublish || []) {
+    if (!(f in clean)) errors.push(`${at}.${f}: required before publishing`);
+  }
   if (s.hero) {
     const h = s.hero(clean);
     if (h.url && !h.description) {

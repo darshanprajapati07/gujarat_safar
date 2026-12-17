@@ -221,6 +221,12 @@ function checkField(type, v, path, errors) {
         if (Number.isInteger(v) && v > 0 && v < 1e7) return v;
         errors.push(`${path}: must be a positive whole number`);
         return undefined;
+      case 'year': {
+        const now = new Date().getUTCFullYear();
+        if (Number.isInteger(v) && v >= 1900 && v <= now) return v;
+        errors.push(`${path}: must be a year from 1900 to ${now}`);
+        return undefined;
+      }
       case 'bool':
         if (typeof v === 'boolean') return v;
         errors.push(`${path}: must be true or false`);

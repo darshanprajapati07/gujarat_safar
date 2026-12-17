@@ -244,3 +244,34 @@ test('a route publishes only once its stops are published, with stop summaries',
   assert.equal(live.day1[1].title.gu, 'Maker One');
   assert.equal(live.day2[0].title.gu, 'Craft One');
 });
+
+test('a song needs a recording and a rights note to publish, and links its singer', async () => {
+  const ctx = ctxOf();
+  const song = {
+    id: 'song-one', title: t('Song One'), musicType: 'lokgeet',
+    singers: ['singer-one'], references: ['Field notes'], releaseYear: 1998,
+  };
+  const singer = { id: 'singer-one', name: t('Singer One'), references: ['Interview'] };
+  const keys = ['singers/singer-one', 'tracks/song-one'];
+  const put = async (s) => {
+    assert.deepEqual((await cmd.importBundle(ctx, { singers: [singer], tracks: [s] }, { apply: true, by: 'A' })).errors, []);
+    assert.deepEqual((await cmd.submit(ctx, keys, { apply: true, by: 'A' })).errors, []);
+    return cmd.verify(ctx, keys, { apply: true, by: 'B', note: 'checked' });
+  };
+  let r = await put(song);
+  assert.ok(r.errors.some((e) => e.includes('audioUrl')));
+  assert.ok(r.errors.some((e) => e.includes('rightsNote')));
+  r = await put({ ...song, audioUrl: 'https://example.com/a.mp3', rightsNote: 'Recorded by the team' });
+  assert.deepEqual(r.errors, []);
+  const live = await ctx.store.get('tracks', 'song-one');
+  assert.equal(live.singers[0].title.gu, 'Singer One');
+});
+
+test('song years are real past years', () => {
+  const song = (y) => ({ id: 's', title: t('S'), musicType: 'garba', releaseYear: y });
+  const now = new Date().getUTCFullYear();
+  assert.deepEqual(validateDoc('tracks', 's', song(now)).errors, []);
+  assert.ok(validateDoc('tracks', 's', song(now + 1)).errors.length);
+  assert.ok(validateDoc('tracks', 's', song(1800)).errors.length);
+  assert.ok(validateDoc('tracks', 's', { id: 's', title: t('S'), musicType: 'rock' }).errors.length);
+});

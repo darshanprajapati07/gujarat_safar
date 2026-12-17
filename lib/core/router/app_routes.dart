@@ -28,7 +28,49 @@ abstract final class AppRoutes {
 
   static const String exploreSearch = '$explore/$searchSegment';
   static String exploreCategory(CultureCategory category) =>
-      '$explore/category/${category.name}';
+      category == CultureCategory.folkMusic
+      ? music
+      : '$explore/category/${category.name}';
+
+  // Music: pages inside Explore, so the mini player stays in view, and the
+  // full player above everything.
+  static const String musicSegment = 'music';
+  static const String music = '$explore/$musicSegment';
+  static const String musicPlayer = '/music-player';
+  static const String musicSingers = '$music/singers';
+  static const String musicLibrary = '$music/library';
+  static String musicSinger(String id) =>
+      '$music/singer/${Uri.encodeComponent(id)}';
+  static String musicPlaylist(String id) =>
+      '$music/playlist/${Uri.encodeComponent(id)}';
+  static String musicMyPlaylist(String id) =>
+      '$music/mine/${Uri.encodeComponent(id)}';
+
+  /// "liked", "recent" or "downloads".
+  static String musicShelf(String name) => '$music/shelf/$name';
+
+  /// Every song, narrowed by any of these.
+  static String musicSongs({
+    String? type,
+    String? region,
+    String? decade,
+    String? singer,
+    String? sort,
+    bool search = false,
+  }) {
+    final Map<String, String> q = <String, String>{
+      'type': ?type,
+      'region': ?region,
+      'decade': ?decade,
+      'singer': ?singer,
+      'sort': ?sort,
+      if (search) 'search': '1',
+    };
+    return Uri(
+      path: '$music/songs',
+      queryParameters: q.isEmpty ? null : q,
+    ).toString();
+  }
   static String exploreRegion(Region region) =>
       '$explore/region/${region.name}';
 

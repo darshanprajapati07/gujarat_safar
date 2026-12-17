@@ -4285,6 +4285,948 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'અમારી ટીમ દરેક હસ્તકલા વિશ્વસનીય સ્ત્રોત સાથે તપાસીને ઉમેરે છે. ત્યાં સુધી તમે જાણો છો તે હસ્તકલા સૂચવો.'**
   String get craftsEmptyBody;
+
+  /// No description provided for @musicHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતનું સંગીત'**
+  String get musicHeroTitle;
+
+  /// No description provided for @musicHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગરબાના તાલથી હાલરડાની હૂંફ સુધી: સાંભળો, ગાયકને ઓળખો, ગીતનો અર્થ જાણો.'**
+  String get musicHeroBody;
+
+  /// No description provided for @musicStatSongs.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 ગીત} other{{n} ગીતો}}'**
+  String musicStatSongs(int n);
+
+  /// No description provided for @musicStatSingers.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 ગાયક} other{{n} ગાયકો}}'**
+  String musicStatSingers(int n);
+
+  /// No description provided for @musicShuffleAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું મિક્સ વગાડો'**
+  String get musicShuffleAll;
+
+  /// No description provided for @musicPlayAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'વગાડો'**
+  String get musicPlayAll;
+
+  /// No description provided for @musicShuffle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મિક્સ'**
+  String get musicShuffle;
+
+  /// No description provided for @musicSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીત, ગાયક, ગામ કે શબ્દો શોધો'**
+  String get musicSearchHint;
+
+  /// No description provided for @musicLiked.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગમતાં ગીતો'**
+  String get musicLiked;
+
+  /// No description provided for @musicLibrary.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારું સંગીત'**
+  String get musicLibrary;
+
+  /// No description provided for @musicDownloads.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાઉનલોડ કરેલાં'**
+  String get musicDownloads;
+
+  /// No description provided for @musicAllSongs.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાં ગીતો'**
+  String get musicAllSongs;
+
+  /// No description provided for @musicRecent.
+  ///
+  /// In gu, this message translates to:
+  /// **'હમણાં સાંભળેલું'**
+  String get musicRecent;
+
+  /// No description provided for @musicHourMorning.
+  ///
+  /// In gu, this message translates to:
+  /// **'સવારનાં ગીતો'**
+  String get musicHourMorning;
+
+  /// No description provided for @musicHourEvening.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાંજનાં ગીતો'**
+  String get musicHourEvening;
+
+  /// No description provided for @musicHourNight.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂતા પહેલાં'**
+  String get musicHourNight;
+
+  /// No description provided for @musicPlaylists.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાસ તૈયાર કરેલી યાદીઓ'**
+  String get musicPlaylists;
+
+  /// No description provided for @musicSingers.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગાયકો'**
+  String get musicSingers;
+
+  /// No description provided for @musicSeeAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા જુઓ'**
+  String get musicSeeAll;
+
+  /// No description provided for @musicNew.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવાં ઉમેરેલાં'**
+  String get musicNew;
+
+  /// No description provided for @musicRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ રેડિયો'**
+  String get musicRegions;
+
+  /// No description provided for @musicRegionsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક પ્રદેશ પસંદ કરો અને ત્યાંનાં ગીતો સાંભળો.'**
+  String get musicRegionsBody;
+
+  /// No description provided for @musicRegionPlay.
+  ///
+  /// In gu, this message translates to:
+  /// **'{region} રેડિયો વગાડો'**
+  String musicRegionPlay(String region);
+
+  /// No description provided for @musicDecades.
+  ///
+  /// In gu, this message translates to:
+  /// **'દાયકાઓની સફર'**
+  String get musicDecades;
+
+  /// No description provided for @musicDecade.
+  ///
+  /// In gu, this message translates to:
+  /// **'{year}નો દાયકો'**
+  String musicDecade(String year);
+
+  /// No description provided for @musicReading.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંગીત વિશે જાણો'**
+  String get musicReading;
+
+  /// No description provided for @musicSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ગામનું કોઈ ગીત છે?'**
+  String get musicSuggestTitle;
+
+  /// No description provided for @musicSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકગીત, ગાયક કે મંડળી વિશે જણાવો. પરવાનગી અને સ્ત્રોત તપાસીને અમારી ટીમ ઉમેરશે.'**
+  String get musicSuggestBody;
+
+  /// No description provided for @musicSuggestButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીત સૂચવો'**
+  String get musicSuggestButton;
+
+  /// No description provided for @musicEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીતો ઉમેરાઈ રહ્યાં છે'**
+  String get musicEmptyTitle;
+
+  /// No description provided for @musicEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીં એવાં જ ગીતો આવશે જેને વગાડવાની પરવાનગી છે, ગાયકના નામ અને સાચી માહિતી સાથે.'**
+  String get musicEmptyBody;
+
+  /// No description provided for @musicTypeGarba.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગરબા'**
+  String get musicTypeGarba;
+
+  /// No description provided for @musicTypeRaas.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાસ'**
+  String get musicTypeRaas;
+
+  /// No description provided for @musicTypeBhajan.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભજન'**
+  String get musicTypeBhajan;
+
+  /// No description provided for @musicTypePrabhatiya.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રભાતિયાં'**
+  String get musicTypePrabhatiya;
+
+  /// No description provided for @musicTypeLagnaGeet.
+  ///
+  /// In gu, this message translates to:
+  /// **'લગ્નગીત'**
+  String get musicTypeLagnaGeet;
+
+  /// No description provided for @musicTypeHalarda.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાલરડાં'**
+  String get musicTypeHalarda;
+
+  /// No description provided for @musicTypeDayro.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાયરો'**
+  String get musicTypeDayro;
+
+  /// No description provided for @musicTypeLokgeet.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકગીત'**
+  String get musicTypeLokgeet;
+
+  /// No description provided for @musicTypeDuhaChhand.
+  ///
+  /// In gu, this message translates to:
+  /// **'દુહા-છંદ'**
+  String get musicTypeDuhaChhand;
+
+  /// No description provided for @musicTypeSugamSangeet.
+  ///
+  /// In gu, this message translates to:
+  /// **'સુગમ સંગીત'**
+  String get musicTypeSugamSangeet;
+
+  /// No description provided for @musicTypeInstrumental.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાદ્ય સંગીત'**
+  String get musicTypeInstrumental;
+
+  /// No description provided for @musicTypeOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'અન્ય'**
+  String get musicTypeOther;
+
+  /// No description provided for @musicOccasionNavratri.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવરાત્રિ'**
+  String get musicOccasionNavratri;
+
+  /// No description provided for @musicOccasionWedding.
+  ///
+  /// In gu, this message translates to:
+  /// **'લગ્ન'**
+  String get musicOccasionWedding;
+
+  /// No description provided for @musicOccasionUttarayan.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉત્તરાયણ'**
+  String get musicOccasionUttarayan;
+
+  /// No description provided for @musicOccasionHoli.
+  ///
+  /// In gu, this message translates to:
+  /// **'હોળી'**
+  String get musicOccasionHoli;
+
+  /// No description provided for @musicOccasionJanmashtami.
+  ///
+  /// In gu, this message translates to:
+  /// **'જન્માષ્ટમી'**
+  String get musicOccasionJanmashtami;
+
+  /// No description provided for @musicOccasionMorning.
+  ///
+  /// In gu, this message translates to:
+  /// **'સવાર'**
+  String get musicOccasionMorning;
+
+  /// No description provided for @musicOccasionEvening.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાંજ'**
+  String get musicOccasionEvening;
+
+  /// No description provided for @musicOccasionBedtime.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂવાનો સમય'**
+  String get musicOccasionBedtime;
+
+  /// No description provided for @musicPlay.
+  ///
+  /// In gu, this message translates to:
+  /// **'વગાડો'**
+  String get musicPlay;
+
+  /// No description provided for @musicPause.
+  ///
+  /// In gu, this message translates to:
+  /// **'થોભાવો'**
+  String get musicPause;
+
+  /// No description provided for @musicNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળનું ગીત'**
+  String get musicNext;
+
+  /// No description provided for @musicPrevious.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાછલું ગીત'**
+  String get musicPrevious;
+
+  /// No description provided for @musicClose.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંગીત બંધ કરો'**
+  String get musicClose;
+
+  /// No description provided for @musicOpenPlayer.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્લેયર ખોલો'**
+  String get musicOpenPlayer;
+
+  /// No description provided for @musicNowPlaying.
+  ///
+  /// In gu, this message translates to:
+  /// **'હમણાં વાગે છે'**
+  String get musicNowPlaying;
+
+  /// No description provided for @musicPlayingFrom.
+  ///
+  /// In gu, this message translates to:
+  /// **'{source}માંથી'**
+  String musicPlayingFrom(String source);
+
+  /// No description provided for @musicShuffleOn.
+  ///
+  /// In gu, this message translates to:
+  /// **'મિક્સ ચાલુ'**
+  String get musicShuffleOn;
+
+  /// No description provided for @musicShuffleOff.
+  ///
+  /// In gu, this message translates to:
+  /// **'મિક્સ બંધ'**
+  String get musicShuffleOff;
+
+  /// No description provided for @musicRepeatOff.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી વગાડવું બંધ'**
+  String get musicRepeatOff;
+
+  /// No description provided for @musicRepeatAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાં ફરી વગાડો'**
+  String get musicRepeatAll;
+
+  /// No description provided for @musicRepeatOne.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ગીત ફરી વગાડો'**
+  String get musicRepeatOne;
+
+  /// No description provided for @musicSpeed.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઝડપ'**
+  String get musicSpeed;
+
+  /// No description provided for @musicSpeedNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગરબાનાં સ્ટેપ કે ગીતના શબ્દો શીખવા માટે ધીમું કરો.'**
+  String get musicSpeedNote;
+
+  /// No description provided for @musicSleep.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્લીપ ટાઇમર'**
+  String get musicSleep;
+
+  /// No description provided for @musicSleepMinutes.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n} મિનિટ'**
+  String musicSleepMinutes(int n);
+
+  /// No description provided for @musicSleepSong.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ગીત પૂરું થાય ત્યારે'**
+  String get musicSleepSong;
+
+  /// No description provided for @musicSleepOff.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટાઇમર બંધ કરો'**
+  String get musicSleepOff;
+
+  /// No description provided for @musicSleepSet.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n} મિનિટ પછી સંગીત બંધ થશે'**
+  String musicSleepSet(int n);
+
+  /// No description provided for @musicSleepSongSet.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ગીત પછી સંગીત બંધ થશે'**
+  String get musicSleepSongSet;
+
+  /// No description provided for @musicLyrics.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીતના શબ્દો'**
+  String get musicLyrics;
+
+  /// No description provided for @musicLyricsOpen.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખા શબ્દો જુઓ'**
+  String get musicLyricsOpen;
+
+  /// No description provided for @musicLyricsSync.
+  ///
+  /// In gu, this message translates to:
+  /// **'પંક્તિ પર ટૅપ કરો, ગીત ત્યાં પહોંચશે.'**
+  String get musicLyricsSync;
+
+  /// No description provided for @musicQueue.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ શું વાગશે'**
+  String get musicQueue;
+
+  /// No description provided for @musicQueueEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ છેલ્લું ગીત છે. કોઈ ગીતના મેનૂમાંથી \"કતારમાં ઉમેરો\" પસંદ કરો.'**
+  String get musicQueueEmpty;
+
+  /// No description provided for @musicQueueRemove.
+  ///
+  /// In gu, this message translates to:
+  /// **'કતારમાંથી કાઢો'**
+  String get musicQueueRemove;
+
+  /// No description provided for @musicMeaning.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીતનો અર્થ અને વાર્તા'**
+  String get musicMeaning;
+
+  /// No description provided for @musicCredits.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીતની વિગત'**
+  String get musicCredits;
+
+  /// No description provided for @musicSimilar.
+  ///
+  /// In gu, this message translates to:
+  /// **'આવાં જ બીજાં ગીતો'**
+  String get musicSimilar;
+
+  /// No description provided for @musicRelated.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ સાથે જોડાયેલું'**
+  String get musicRelated;
+
+  /// No description provided for @musicFieldSinger.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગાયક'**
+  String get musicFieldSinger;
+
+  /// No description provided for @musicFieldType.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકાર'**
+  String get musicFieldType;
+
+  /// No description provided for @musicFieldRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get musicFieldRegion;
+
+  /// No description provided for @musicFieldPlace.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળ'**
+  String get musicFieldPlace;
+
+  /// No description provided for @musicFieldReleased.
+  ///
+  /// In gu, this message translates to:
+  /// **'રજૂ થયું'**
+  String get musicFieldReleased;
+
+  /// No description provided for @musicFieldRecorded.
+  ///
+  /// In gu, this message translates to:
+  /// **'રેકોર્ડિંગ'**
+  String get musicFieldRecorded;
+
+  /// No description provided for @musicFieldOccasion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રસંગ'**
+  String get musicFieldOccasion;
+
+  /// No description provided for @musicFieldLyricist.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીતકાર'**
+  String get musicFieldLyricist;
+
+  /// No description provided for @musicFieldComposer.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંગીતકાર'**
+  String get musicFieldComposer;
+
+  /// No description provided for @musicFieldAlbum.
+  ///
+  /// In gu, this message translates to:
+  /// **'આલ્બમ'**
+  String get musicFieldAlbum;
+
+  /// No description provided for @musicFieldInstruments.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાદ્યો'**
+  String get musicFieldInstruments;
+
+  /// No description provided for @musicFieldLanguage.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભાષા / બોલી'**
+  String get musicFieldLanguage;
+
+  /// No description provided for @musicFieldLength.
+  ///
+  /// In gu, this message translates to:
+  /// **'લંબાઈ'**
+  String get musicFieldLength;
+
+  /// No description provided for @musicFieldKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'રચના'**
+  String get musicFieldKind;
+
+  /// No description provided for @musicTraditional.
+  ///
+  /// In gu, this message translates to:
+  /// **'પારંપરિક'**
+  String get musicTraditional;
+
+  /// No description provided for @musicLive.
+  ///
+  /// In gu, this message translates to:
+  /// **'લાઇવ રેકોર્ડિંગ'**
+  String get musicLive;
+
+  /// No description provided for @musicFieldRights.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરવાનગી'**
+  String get musicFieldRights;
+
+  /// No description provided for @musicFieldSources.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્ત્રોત'**
+  String get musicFieldSources;
+
+  /// No description provided for @musicMenu.
+  ///
+  /// In gu, this message translates to:
+  /// **'{title}: વધુ વિકલ્પો'**
+  String musicMenu(String title);
+
+  /// No description provided for @musicPlayNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પછી વગાડો'**
+  String get musicPlayNext;
+
+  /// No description provided for @musicAddQueue.
+  ///
+  /// In gu, this message translates to:
+  /// **'કતારમાં ઉમેરો'**
+  String get musicAddQueue;
+
+  /// No description provided for @musicQueued.
+  ///
+  /// In gu, this message translates to:
+  /// **'કતારમાં ઉમેર્યું'**
+  String get musicQueued;
+
+  /// No description provided for @musicAddPlaylist.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદીમાં ઉમેરો'**
+  String get musicAddPlaylist;
+
+  /// No description provided for @musicRemovePlaylist.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાદીમાંથી કાઢો'**
+  String get musicRemovePlaylist;
+
+  /// No description provided for @musicLike.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગમે છે'**
+  String get musicLike;
+
+  /// No description provided for @musicUnlike.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગમતામાંથી કાઢો'**
+  String get musicUnlike;
+
+  /// No description provided for @musicDownload.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઇન્ટરનેટ વગર સાંભળવા ડાઉનલોડ કરો'**
+  String get musicDownload;
+
+  /// No description provided for @musicDownloading.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાઉનલોડ થાય છે…'**
+  String get musicDownloading;
+
+  /// No description provided for @musicDownloaded.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાઉનલોડ થઈ ગયું'**
+  String get musicDownloaded;
+
+  /// No description provided for @musicDownloadFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાઉનલોડ ન થયું. ઇન્ટરનેટ તપાસો.'**
+  String get musicDownloadFailed;
+
+  /// No description provided for @musicDownloadRemove.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાઉનલોડ દૂર કરો'**
+  String get musicDownloadRemove;
+
+  /// No description provided for @musicGoSinger.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name} જુઓ'**
+  String musicGoSinger(String name);
+
+  /// No description provided for @musicShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'શેર કરો'**
+  String get musicShare;
+
+  /// No description provided for @musicShareSinger.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગાયક: {name}'**
+  String musicShareSinger(String name);
+
+  /// No description provided for @musicFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ગીત વાગ્યું નહીં. ઇન્ટરનેટ તપાસીને ફરી પ્રયત્ન કરો.'**
+  String get musicFailed;
+
+  /// No description provided for @musicRetry.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી પ્રયત્ન કરો'**
+  String get musicRetry;
+
+  /// No description provided for @musicNewPlaylist.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવી યાદી બનાવો'**
+  String get musicNewPlaylist;
+
+  /// No description provided for @musicPlaylistName.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદીનું નામ'**
+  String get musicPlaylistName;
+
+  /// No description provided for @musicPlaylistNameHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'દા.ત. ઘરના પ્રસંગનાં ગીતો'**
+  String get musicPlaylistNameHint;
+
+  /// No description provided for @musicCreate.
+  ///
+  /// In gu, this message translates to:
+  /// **'બનાવો'**
+  String get musicCreate;
+
+  /// No description provided for @musicSave.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવો'**
+  String get musicSave;
+
+  /// No description provided for @musicCancel.
+  ///
+  /// In gu, this message translates to:
+  /// **'રદ કરો'**
+  String get musicCancel;
+
+  /// No description provided for @musicRename.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ બદલો'**
+  String get musicRename;
+
+  /// No description provided for @musicDelete.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદી કાઢી નાખો'**
+  String get musicDelete;
+
+  /// No description provided for @musicDeleteAsk.
+  ///
+  /// In gu, this message translates to:
+  /// **'\"{title}\" યાદી કાઢી નાખવી છે? ગીતો એપમાં રહેશે.'**
+  String musicDeleteAsk(String title);
+
+  /// No description provided for @musicDeleteYes.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાઢી નાખો'**
+  String get musicDeleteYes;
+
+  /// No description provided for @musicAddedTo.
+  ///
+  /// In gu, this message translates to:
+  /// **'\"{title}\"માં ઉમેર્યું'**
+  String musicAddedTo(String title);
+
+  /// No description provided for @musicAlreadyIn.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ગીત \"{title}\"માં છે જ'**
+  String musicAlreadyIn(String title);
+
+  /// No description provided for @musicPlaylistFull.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાદી ભરાઈ ગઈ છે'**
+  String get musicPlaylistFull;
+
+  /// No description provided for @musicPlaylistLimit.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે 50 યાદી બનાવી શકો છો'**
+  String get musicPlaylistLimit;
+
+  /// No description provided for @musicMyPlaylists.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી યાદીઓ'**
+  String get musicMyPlaylists;
+
+  /// No description provided for @musicNoPlaylists.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી કોઈ યાદી નથી. મનગમતાં ગીતો ભેગાં કરીને પહેલી યાદી બનાવો.'**
+  String get musicNoPlaylists;
+
+  /// No description provided for @musicLikedEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીત પાસેના હૃદય પર ટૅપ કરો, તે અહીં સચવાશે.'**
+  String get musicLikedEmpty;
+
+  /// No description provided for @musicRecentEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે સાંભળેલાં ગીતો અહીં દેખાશે.'**
+  String get musicRecentEmpty;
+
+  /// No description provided for @musicDownloadsEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'જે ગીત ડાઉનલોડ થઈ શકે તેના મેનૂમાં ડાઉનલોડનો વિકલ્પ હોય છે.'**
+  String get musicDownloadsEmpty;
+
+  /// No description provided for @musicPlaylistEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાદી ખાલી છે. ગીતના મેનૂમાંથી \"યાદીમાં ઉમેરો\" પસંદ કરો.'**
+  String get musicPlaylistEmpty;
+
+  /// No description provided for @musicFollow.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફૉલો કરો'**
+  String get musicFollow;
+
+  /// No description provided for @musicFollowing.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફૉલો કરો છો'**
+  String get musicFollowing;
+
+  /// No description provided for @musicFollowedSingers.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફૉલો કરેલા ગાયકો'**
+  String get musicFollowedSingers;
+
+  /// No description provided for @musicGroup.
+  ///
+  /// In gu, this message translates to:
+  /// **'મંડળી / જૂથ'**
+  String get musicGroup;
+
+  /// No description provided for @musicAboutSinger.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરિચય'**
+  String get musicAboutSinger;
+
+  /// No description provided for @musicNotFound.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પાનું હવે ઉપલબ્ધ નથી.'**
+  String get musicNotFound;
+
+  /// No description provided for @musicFilter.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફિલ્ટર'**
+  String get musicFilter;
+
+  /// No description provided for @musicFilterCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફિલ્ટર ({n})'**
+  String musicFilterCount(int n);
+
+  /// No description provided for @musicFilterClear.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું સાફ કરો'**
+  String get musicFilterClear;
+
+  /// No description provided for @musicFilterShow.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{કોઈ ગીત નથી} =1{1 ગીત બતાવો} other{{n} ગીતો બતાવો}}'**
+  String musicFilterShow(int n);
+
+  /// No description provided for @musicFilterFindSinger.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગાયકનું નામ લખો'**
+  String get musicFilterFindSinger;
+
+  /// No description provided for @musicFieldDecade.
+  ///
+  /// In gu, this message translates to:
+  /// **'દાયકો'**
+  String get musicFieldDecade;
+
+  /// No description provided for @musicSort.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્રમ'**
+  String get musicSort;
+
+  /// No description provided for @musicSortTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ પ્રમાણે'**
+  String get musicSortTitle;
+
+  /// No description provided for @musicSortNewest.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવાં પહેલાં'**
+  String get musicSortNewest;
+
+  /// No description provided for @musicSortOldest.
+  ///
+  /// In gu, this message translates to:
+  /// **'જૂનાં પહેલાં'**
+  String get musicSortOldest;
+
+  /// No description provided for @musicSortAdded.
+  ///
+  /// In gu, this message translates to:
+  /// **'છેલ્લે ઉમેરેલાં'**
+  String get musicSortAdded;
+
+  /// No description provided for @musicNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ ગીત મળ્યું નહીં.'**
+  String get musicNoMatch;
+
+  /// No description provided for @musicClearSearch.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધ સાફ કરો'**
+  String get musicClearSearch;
 }
 
 class _AppLocalizationsDelegate

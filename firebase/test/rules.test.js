@@ -299,3 +299,23 @@ test('profiles: updates keep the sign-up dates', async () => {
   await assertFails(updateDoc(ref, { createdAt: serverTimestamp(), updatedAt: serverTimestamp() }));
   await assertFails(updateDoc(ref, { acceptedTermsAt: new Date(0), updatedAt: serverTimestamp() }));
 });
+
+test('music: public reads verified only; only verifiers write', async () => {
+  for (const col of ['singers', 'tracks', 'playlists']) {
+    await env.withSecurityRulesDisabled(async (ctx) => {
+      await setDoc(doc(ctx.firestore(), `${col}/v`), { status: 'verified' });
+      await setDoc(doc(ctx.firestore(), `${col}/u`), { status: 'unverified' });
+    });
+    await assertSucceeds(getDoc(doc(anon(), `${col}/v`)));
+    await assertFails(getDoc(doc(anon(), `${col}/u`)));
+    await assertSucceeds(getDocs(query(collection(anon(), col), where('status', '==', 'verified'))));
+    await assertFails(getDocs(collection(anon(), col)));
+    await assertFails(setDoc(doc(asUser('alice'), `${col}/x`), { status: 'verified' }));
+    await assertFails(setDoc(doc(asRole('editor'), `${col}/x`), { status: 'verified' }));
+    await assertSucceeds(setDoc(doc(asRole('verifier'), `${col}/x`), { status: 'verified' }));
+  }
+});
+
+test('the music library can be backed up', async () => {
+  await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup({ music_library_v1: '[]' })));
+});
