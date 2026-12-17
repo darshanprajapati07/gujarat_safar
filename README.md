@@ -24,7 +24,7 @@ The full product, design-system and development specification lives in
 | App | Flutter (Dart SDK ^3.13), Material 3, single codebase for Android + iOS |
 | State | `flutter_riverpod` |
 | Routing | `go_router` (all paths in `lib/core/router/app_routes.dart`) |
-| Backend | Firebase: Auth, Cloud Firestore, Storage, Analytics, Crashlytics |
+| Backend | Firebase: Auth, Cloud Firestore, Hosting (admin panel, songs and photos), Analytics, Crashlytics |
 | Languages | Gujarati (default) + English via `flutter_localizations` / ARB files |
 | Media | `cached_network_image`, `video_player` |
 | Admin | Node.js CLI (`tools/admin`) + web admin panel (`tools/admin-panel`, Firebase Hosting) |
@@ -58,6 +58,7 @@ lib/
 └── dev/                         debug-only previews and test content (never shipped as real data)
 
 assets/       fonts (Noto Sans / Noto Sans Gujarati / Noto Serif Gujarati), logo, category icons, region photos
+tools/media/  adds songs and photos to the media site (free Firebase Hosting); see its README
 firebase/     firestore.rules, storage.rules, indexes, rules tests (emulator)
 tools/admin/        Node CLI for importing / verifying / publishing content
 tools/admin-panel/  browser admin panel (built with esbuild, deployed to Firebase Hosting)
@@ -94,8 +95,8 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | Suggestions | ✅ Signed-in users suggest a correction (link at the bottom of every place, craft, artisan, product, story and event page) or a place, tradition or artisan to add (Explore card). Stored in `suggestions/` (rules: own only, fixed shape, 10–2000 chars, https source); reviewed in the admin panel's Suggestions tab (status + note shown back to the sender in Profile → My suggestions). Never published automatically; deleted with the account |
 | Handicrafts | ✅ Explore → Handicrafts has its own page: toran banner with live counts (crafts, makers, products), discovery progress linked to the passport, craft spotlight, tag filter chips from the crafts' own tags, photo grid with discovered ✓, Meet the makers, Buy directly from artisans (no commission) and Suggest a craft |
 | Trip routes | ✅ Ready-made routes written by the team (`routes/`, up to 5 days of published places, traditions and artisans), verified like other content. Shown on region pages and in My trips; "Add to my trips" copies one into the user's own trips |
-| Music | ✅ Explore → Folk Music is a full music app: home with shelves (songs for the hour, team playlists, singers, region radio, decades, instruments), search with filters by singer, type, region, occasion, instrument and decade, singer pages, full player (mirror-work disc, garba-dot progress, lyrics that can follow the song, queue, shuffle, repeat, speed, sleep timer), mini player, background and lock-screen controls (just_audio + audio_service), likes, follows, playlists and recently played backed up to the account, downloads only where the permission allows. Every song needs a permission note to be published. **No songs are published yet**; see [docs/MUSIC_PLAN.md](docs/MUSIC_PLAN.md) |
-| Admin panel | ✅ Gujarati look (toran, Baloo Bhai 2). Overview (stat tiles, to-do, coverage by region, content health), All content (type chips, search, stage filter, thumbnails), Festival calendar (by month, empty months shown), Trip routes, Music (songs, singers, playlists; audio upload), Suggestions (status/kind filters, start a draft from a suggestion), artisan contacts, activity log. Grouped editor with photo previews and name-search link chips |
+| Music | ✅ Explore → Folk Music is a full music app: home with shelves (songs for the hour, team playlists, singers, region radio, decades, instruments), search with filters by singer, type, region, occasion, instrument and decade, singer pages, full player (mirror-work disc, garba-dot progress, lyrics that can follow the song, queue, shuffle, repeat, speed, sleep timer), mini player, background and lock-screen controls (just_audio + audio_service), likes, follows, playlists and recently played backed up to the account, downloads only where the permission allows; songs played twice are kept on the phone for a while to save data. Every song needs a permission note to be published. **No songs are published yet**; see [docs/MUSIC_PLAN.md](docs/MUSIC_PLAN.md) |
+| Admin panel | ✅ Gujarati look (toran, Baloo Bhai 2). Overview (stat tiles, to-do, coverage by region, content health), All content (type chips, search, stage filter, thumbnails), Festival calendar (by month, empty months shown), Trip routes, Music (songs, singers, playlists; recordings chosen from the media library), Suggestions (status/kind filters, start a draft from a suggestion), artisan contacts, activity log. Grouped editor with photo previews and name-search link chips |
 | 7 Culture · 8 Artisan · 9 Product detail | ✅ done |
 | 10 Video / Stories | ✅ done |
 | 11 Journey (visual travel diary) | ✅ done: records discovered items; “I've been here” on place pages builds a dated diary of visited places; hand-stitched Gujarat journey map (outline hand-traced, approximate, not to scale; the six regions are cloth pieces) colours explored regions, stitches a thread in the order they were explored, and shows a knot per visited place |
@@ -105,7 +106,7 @@ fallback) → `application/` (Riverpod providers/controllers) → `presentation/
 | 14 Firebase integration | ✅ done (Firestore repos, auth screens, consent-gated analytics) |
 | 15 Admin / content management | ✅ CLI + web panel, review workflow (unverified → inReview → published) |
 | 16 Performance | ✅ assets resized to display size (29 MB → 7.7 MB), cached + down-sampled network images, Firestore offline cache |
-| 17 Testing | ✅ 302 unit/widget tests + 25 admin tests + 27 rules tests passing, rules tests, integration test |
+| 17 Testing | ✅ 308 unit/widget tests + 25 admin tests + 8 media tests + 27 rules tests passing, rules tests, integration test |
 | 18 Android release | 🔄 version 1.0.0, app bundle builds, OS backup off, no ad-ID permissions, privacy policy + account-deletion web pages (`tools/admin-panel/public/legal/`), store listing and Data safety answers in [docs/PLAY_STORE.md](docs/PLAY_STORE.md). Pending: upload key, Play Console account, contact email, screenshots — see [docs/RELEASE_ANDROID.md](docs/RELEASE_ANDROID.md) |
 | 19 iOS release | ⏳ next (needs a Mac + Apple developer account) |
 

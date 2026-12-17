@@ -3,7 +3,8 @@
 Status: **built in the app and admin panel (17 December 2026); no songs yet.**
 Built: phases 1 and 2 (sections 2 to 5 below) and most of phase 3: region radio, songs by decade and instrument, festival playlists, songs for the time of day, more like this, downloads where allowed.
 Not built: music passport stamps, the "Did you know" card, "most liked" sorting (would need counting likes on a server).
-Still to check on a real phone: playing with the screen off, lock-screen controls, downloads.
+Checked on a phone (17 December 2026) with sample tunes: playing, skipping ahead, background, screen off, media buttons, downloads, a broken link.
+Recordings are kept in the media library: [tools/media](../tools/media/README.md).
 Rule that applies throughout (from the spec): **never invent facts.** Anything unknown stays empty.
 
 ## 1. Decision still open: where do the songs come from?
@@ -97,7 +98,7 @@ The team confirms the final list of types, occasions and shelf names.
 - Admin panel: a Music section with Singers and Tracks tabs, with the same draft, review and publish steps as other content. Checks such as: release year not in the future; no publishing without a source and rights note.
 - Security rules: everyone reads published tracks and singers; only verifiers publish.
 - A background audio player with lock-screen controls.
-- Storage and cost: audio is large, so Firebase Storage use grows; check the billing plan before launch.
+- Storage: Firebase Storage needs the paid plan, so recordings live on a second Firebase Hosting site (free limits in [tools/media](../tools/media/README.md)).
 - Filtering uses fields stored on each track so it stays fast.
 
 ## 8. Suggested order

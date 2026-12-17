@@ -11,6 +11,7 @@ const entry = (path, body) => ({ path, kind: 'audio', bytes: body.length, sha256
 const A = 'audio/a-1.mp3';
 const B = 'audio/b-2.mp3';
 const reply = (status, body = Buffer.alloc(0)) => ({
+  headers: new Headers({ 'access-control-allow-origin': '*', 'cache-control': 'public, immutable' }),
   status, ok: status >= 200 && status < 300, json: async () => JSON.parse(body.toString()), arrayBuffer: async () => new Uint8Array(body).buffer,
 });
 const tmp = async (t) => { const d = await mkdtemp(join(tmpdir(), 'gs-media-')); t.after(() => rm(d, { recursive: true })); return d; };

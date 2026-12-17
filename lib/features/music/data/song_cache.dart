@@ -4,19 +4,47 @@ import 'dart:io';
 import 'package:crypto/crypto.dart';
 import 'package:path_provider/path_provider.dart';
 
-/// Songs already played on this phone, kept for a while so playing one
-/// again doesn't fetch it again. The phone may clear it at any time.
+/// Songs played more than once on this phone, kept so that playing them
+/// again doesn't fetch them again. The phone may clear this at any time.
 /// Downloads the user asked for are kept elsewhere (music_downloads.dart).
+///
+/// Saving runs beside playback, never inside it: if it fails, the song
+/// still plays from the internet.
 class SongCache {
-  SongCache({Future<Directory> Function()? root, this.maxBytes = 300 << 20})
-    : _root = root ?? getTemporaryDirectory;
+  SongCache({
+    Future<Directory> Function()? root,
+    Stream<List<int>> Function(Uri url)? fetch,
+    this.maxBytes = 300 << 20,
+  }) : _root = root ?? getTemporaryDirectory,
+       _fetch = fetch ?? _get;
 
   final Future<Directory> Function() _root;
+  final Stream<List<int>> Function(Uri url) _fetch;
   final int maxBytes;
   Future<Directory>? _dir;
+  final Set<String> _saving = <String>{};
 
-  /// Links being saved by this run of the app: one writer per file.
-  final Set<String> _writing = <String>{};
+  /// The file at [url]; fails unless all of it arrives.
+  static Stream<List<int>> _get(Uri url) async* {
+    final HttpClient client = HttpClient()
+      ..connectionTimeout = const Duration(seconds: 20);
+    try {
+      final HttpClientResponse r = await (await client.getUrl(url)).close();
+      if (r.statusCode != 200) throw HttpException('${r.statusCode}');
+      int got = 0;
+      await for (final List<int> part in r.timeout(
+        const Duration(seconds: 30),
+      )) {
+        got += part.length;
+        yield part;
+      }
+      if (r.contentLength >= 0 && got != r.contentLength) {
+        throw const HttpException('cut short');
+      }
+    } finally {
+      client.close(force: true);
+    }
+  }
 
   Future<Directory> _open() => _dir ??= () async {
     final Directory d = Directory('${(await _root()).path}/gs_song_cache');
@@ -28,45 +56,61 @@ class SongCache {
     return d;
   }();
 
-  Future<File> _file(String url) async =>
-      File('${(await _open()).path}/${sha256.convert(utf8.encode(url))}');
+  Future<String> _path(String url, String ext) async =>
+      '${(await _open()).path}/${sha256.convert(utf8.encode(url))}.$ext';
 
   /// The whole song, if it is here.
   Future<File?> saved(String url) async {
-    final File f = await _file(url);
+    final File f = File(await _path(url, 'song'));
     if (!f.existsSync()) return null;
     await f.setLastModified(DateTime.now());
     return f;
   }
 
-  /// Where to save [url] while it plays, or null if an earlier play of the
-  /// same song is still being saved.
-  Future<File?> reserve(String url) async {
-    final File f = await _file(url);
-    if (_writing.contains(url) && File('${f.path}.part').existsSync()) {
-      return null;
+  /// Notes that [url] was played from the internet; saves it if it was
+  /// also played before.
+  Future<void> played(String url) async {
+    final File seen = File(await _path(url, 'seen'));
+    if (!seen.existsSync()) {
+      await seen.create();
+      return;
     }
-    await trim();
-    _writing.add(url);
-    return f;
+    final File song = File(await _path(url, 'song'));
+    if (song.existsSync() || !_saving.add(url)) return;
+    final File part = File(await _path(url, 'part'));
+    try {
+      final RandomAccessFile out = await part.open(mode: FileMode.write);
+      try {
+        await for (final List<int> bytes in _fetch(Uri.parse(url))) {
+          await out.writeFrom(bytes);
+        }
+      } finally {
+        await out.close();
+      }
+      await part.rename(song.path);
+      await _trim();
+    } finally {
+      if (part.existsSync()) await part.delete();
+      _saving.remove(url);
+    }
+  }
+
+  /// Forgets a saved song that would not play.
+  Future<void> drop(String url) async {
+    final File f = File(await _path(url, 'song'));
+    if (f.existsSync()) await f.delete();
   }
 
   /// Removes the songs not played for longest until the rest fit.
-  Future<void> trim() async {
-    final List<(File, FileStat)> files = <(File, FileStat)>[];
-    await for (final FileSystemEntity f in (await _open()).list()) {
-      if (f is File && !f.path.contains('.', f.path.lastIndexOf('/') + 1)) {
-        files.add((f, await f.stat()));
-      }
-    }
-    files.sort((a, b) => b.$2.modified.compareTo(a.$2.modified));
+  Future<void> _trim() async {
+    final List<(File, FileStat)> files = <(File, FileStat)>[
+      await for (final FileSystemEntity f in (await _open()).list())
+        if (f is File && f.path.endsWith('.song')) (f, await f.stat()),
+    ]..sort((a, b) => b.$2.modified.compareTo(a.$2.modified));
     int total = 0;
     for (final (File f, FileStat s) in files) {
       total += s.size;
-      if (total <= maxBytes) continue;
-      await f.delete();
-      final File mime = File('${f.path}.mime');
-      if (mime.existsSync()) await mime.delete();
+      if (total > maxBytes) await f.delete();
     }
   }
 }

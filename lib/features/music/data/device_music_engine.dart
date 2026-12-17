@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'dart:io';
 
 import 'package:audio_service/audio_service.dart';
 import 'package:audio_session/audio_session.dart';
@@ -65,6 +64,8 @@ class DeviceMusicEngine implements MusicEngine {
     final int mine = ++_generation;
     try {
       final _Handler h = await _ready();
+      final Uri online = Uri.parse(track.audioUrl);
+      final String? path = localPath ?? await _saved(track.audioUrl);
       if (mine != _generation) return;
       await h.load(
         MediaItem(
@@ -74,13 +75,15 @@ class DeviceMusicEngine implements MusicEngine {
           duration: track.duration,
           artUri: track.imageUrl == null ? null : Uri.parse(track.imageUrl!),
         ),
-        localPath == null
-            ? await _source(track.audioUrl)
-            : AudioSource.uri(Uri.file(localPath)),
+        path == null ? online : Uri.file(path),
         speed,
-        online: localPath == null ? Uri.parse(track.audioUrl) : null,
+        online: path == null ? null : online,
+        onBadFile: () => unawaited(_cache.drop(track.audioUrl)),
         isCurrent: () => mine == _generation,
       );
+      if (path == null) {
+        unawaited(_remember(track.audioUrl, () => mine == _generation));
+      }
     } catch (e) {
       // A newer song replaced this one while it was loading: not a fault.
       if (mine != _generation || e is PlayerInterruptedException) return;
@@ -89,24 +92,25 @@ class DeviceMusicEngine implements MusicEngine {
     }
   }
 
-  /// The copy kept from an earlier play; else a stream that keeps one.
-  /// Saving is a bonus: any trouble with it means plain streaming.
-  Future<AudioSource> _source(String url) async {
-    final Uri uri = Uri.parse(url);
-    if (Platform.isAndroid) {
-      try {
-        final File? saved = await _cache.saved(url);
-        if (saved != null) return AudioSource.uri(Uri.file(saved.path));
-        final File? keepIn = await _cache.reserve(url);
-        if (keepIn != null) {
-          // ignore: experimental_member_use
-          return LockCachingAudioSource(uri, cacheFile: keepIn);
-        }
-      } on FileSystemException catch (e) {
-        debugPrint('Song cache unavailable: $e');
-      }
+  /// The copy kept from earlier plays, or null to stream.
+  Future<String?> _saved(String url) async {
+    try {
+      return (await _cache.saved(url))?.path;
+    } catch (e) {
+      debugPrint('Song cache unavailable: $e');
+      return null;
     }
-    return AudioSource.uri(uri);
+  }
+
+  /// Once a song has settled in, lets the cache know it was streamed.
+  Future<void> _remember(String url, bool Function() isCurrent) async {
+    await Future<void>.delayed(const Duration(seconds: 20));
+    if (!isCurrent()) return;
+    try {
+      await _cache.played(url);
+    } catch (e) {
+      debugPrint('Song not saved: $e');
+    }
   }
 
   Future<void> _with(Future<void> Function(_Handler h) act) async {
@@ -191,11 +195,11 @@ class _Handler extends BaseAudioHandler with SeekHandler {
   /// "ready but not playing" then, which must not look like a pause.
   bool _starting = false;
 
-  /// Where to stream from directly if the first way of playing fails.
+  /// Where to stream from if a file on the phone will not play.
   Uri? _online;
 
-  /// Playback broke off: go on from the same place, streaming directly,
-  /// once. If that fails too, say so.
+  /// Playback broke off. A file on the phone: go on from the same place,
+  /// streaming, once. Otherwise say so.
   Future<void> _recover(Object error) async {
     final Uri? online = _online;
     _online = null;
@@ -203,7 +207,7 @@ class _Handler extends BaseAudioHandler with SeekHandler {
       _emit(const MusicEngineEvent(failed: true));
       return;
     }
-    debugPrint('Music: streaming directly after $error');
+    debugPrint('Music: streaming instead after $error');
     final String? id = mediaItem.value?.id;
     final Duration at = player.position;
     final bool playing = player.playing;
@@ -224,21 +228,23 @@ class _Handler extends BaseAudioHandler with SeekHandler {
 
   Future<void> load(
     MediaItem item,
-    AudioSource source,
+    Uri source,
     double speed, {
     required Uri? online,
+    required void Function() onBadFile,
     required bool Function() isCurrent,
   }) async {
     mediaItem.add(item);
     _starting = true;
     _online = null;
     try {
-      await player.setAudioSource(source);
+      await player.setAudioSource(AudioSource.uri(source));
       _online = online;
     } on PlayerInterruptedException {
       rethrow;
     } catch (_) {
       if (online == null || !isCurrent()) rethrow;
+      onBadFile();
       await player.setAudioSource(AudioSource.uri(online));
     }
     if (!isCurrent()) return;

@@ -1,8 +1,11 @@
 import 'dart:async';
 import 'dart:convert';
 
+import 'package:file/file.dart' as f;
+import 'package:file/local.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:path_provider/path_provider.dart';
 
 import '../../../core/storage/shared_preferences_provider.dart';
 import '../domain/music.dart';
@@ -16,11 +19,29 @@ abstract interface class MusicFiles {
   Future<void> remove(String url);
 }
 
+/// The app's own files, not its cache folder: the phone empties that when
+/// space runs low, and downloads must stay until the user removes them.
+class _KeptFiles implements FileSystem {
+  Future<f.Directory>? _dir;
+
+  @override
+  Future<f.File> createFile(String name) async {
+    final f.Directory d = await (_dir ??= () async {
+      final String base = (await getApplicationSupportDirectory()).path;
+      return const LocalFileSystem()
+          .directory('$base/gs_music')
+          .create(recursive: true);
+    }());
+    return d.childFile(name);
+  }
+}
+
 /// The app's private storage, with no expiry: songs stay until removed.
 class DeviceMusicFiles implements MusicFiles {
   static final CacheManager _files = CacheManager(
     Config(
-      'gs_music_v1',
+      'gs_music_v2',
+      fileSystem: _KeptFiles(),
       stalePeriod: const Duration(days: 3650),
       maxNrOfCacheObjects: 2000,
     ),

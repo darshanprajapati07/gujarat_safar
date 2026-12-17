@@ -15,8 +15,7 @@ const ORIGINALS = join(ROOT, 'media/originals');
 const mb = (n) => `${(n / 1048576).toFixed(1)} MB`;
 
 function deploy() {
-  const r = spawnSync('firebase', ['deploy', '--only', 'hosting', '--config', 'firebase.media.json', '--project', 'gujarat-safar'],
-    { cwd: ROOT, stdio: 'inherit', shell: true });
+  const r = spawnSync('firebase deploy --only hosting --config firebase.media.json --project gujarat-safar', { cwd: ROOT, stdio: 'inherit', shell: true });
   if (r.status !== 0) throw new Error('Publishing failed. What was live before is still live. Run this again to retry.');
 }
 

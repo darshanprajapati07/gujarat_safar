@@ -73,9 +73,12 @@ export async function completeFiles(dir, lib, site, fetcher = fetch) {
 /** Reads each file back from the live site, whole and in part (the player needs parts to skip ahead). */
 export async function verifyLive(lib, paths, site, fetcher = fetch) {
   const problems = [];
+  const list = await fetcher(`${site}/library.json`);
+  if (list.headers.get('access-control-allow-origin') !== '*') problems.push('the admin panel is not allowed to read the list');
   for (const f of lib.files.filter((x) => paths.includes(x.path))) {
     const r = await fetcher(`${site}/${f.path}`);
     if (!r.ok) { problems.push(`${f.path}: the site answered ${r.status}`); continue; }
+    if (!/immutable/.test(r.headers.get('cache-control') || '')) problems.push(`${f.path}: phones are not told to keep it`);
     if (sha256(Buffer.from(await r.arrayBuffer())) !== f.sha256) problems.push(`${f.path}: not the same file`);
     if (f.kind === 'audio') {
       const part = await fetcher(`${site}/${f.path}`, { headers: { Range: 'bytes=10-19' } });
