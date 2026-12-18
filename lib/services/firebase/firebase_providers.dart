@@ -5,5 +5,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 /// so every feature falls back to its empty repository.
 final firebaseAvailableProvider = Provider<bool>((ref) => false);
 
-final firestoreProvider =
-Provider<FirebaseFirestore>((ref) => FirebaseFirestore.instance);
+final firestoreProvider = Provider<FirebaseFirestore>(
+  (ref) => FirebaseFirestore.instance,
+);

@@ -7,7 +7,16 @@ enum FoodType { farsan, bread, shaak, dalRice, mithai, side }
 
 enum FoodTaste { sweet, hot, sour, salty }
 
-enum FoodMethod { steamed, fried, roasted, baked, simmered, clayPot, sunned, raw }
+enum FoodMethod {
+  steamed,
+  fried,
+  roasted,
+  baked,
+  simmered,
+  clayPot,
+  sunned,
+  raw,
+}
 
 enum FoodSeason { winter, summer, monsoon }
 

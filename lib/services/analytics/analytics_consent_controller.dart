@@ -7,9 +7,9 @@ import 'collection_switch.dart';
 /// The user's choice about usage statistics and crash reports.
 /// `null` = not asked yet, which counts as "no".
 final analyticsConsentProvider =
-NotifierProvider<AnalyticsConsentController, bool?>(
-  AnalyticsConsentController.new,
-);
+    NotifierProvider<AnalyticsConsentController, bool?>(
+      AnalyticsConsentController.new,
+    );
 
 class AnalyticsConsentController extends Notifier<bool?> {
   static const String storageKey = 'analytics_consent';

@@ -3577,7 +3577,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get foodWatchTitle => 'Watch it being made';
 
   @override
-  String get foodIngredientsTitle => 'What goes in';
+  String get foodIngredientsTitle => 'Ingredients';
 
   @override
   String get foodIngredientsNote =>
@@ -3799,4 +3799,212 @@ class AppLocalizationsEn extends AppLocalizations {
   String foodThaliPlace(String place) {
     return '$place: empty';
   }
+
+  @override
+  String get foodMeasureNote =>
+      'Measures are as the recipe gives them. Adjust salt and chilli to taste. Tap an ingredient you already have to tick it.';
+
+  @override
+  String get foodToTaste => 'to taste';
+
+  @override
+  String get foodHowMany => 'Cooking for how many?';
+
+  @override
+  String get foodHowMuch => 'How many times the recipe?';
+
+  @override
+  String get foodFewer => 'Fewer';
+
+  @override
+  String get foodMore => 'More';
+
+  @override
+  String get foodTipsTitle => 'Kitchen tips';
+
+  @override
+  String foodRecipeFrom(String name) {
+    return 'Measures: $name';
+  }
+
+  @override
+  String foodPrepTime(int n) {
+    return 'Prep $n min';
+  }
+
+  @override
+  String foodCookTime(int n) {
+    return 'Cook $n min';
+  }
+
+  @override
+  String foodMakes(String what) {
+    return 'Makes $what';
+  }
+
+  @override
+  String foodPeople(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n people',
+      one: '1 person',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String foodTimes(int n) {
+    return '$n×';
+  }
+
+  @override
+  String get foodUnitCup => 'cup';
+
+  @override
+  String get foodUnitTbsp => 'tbsp';
+
+  @override
+  String get foodUnitTsp => 'tsp';
+
+  @override
+  String get foodUnitG => 'g';
+
+  @override
+  String get foodUnitKg => 'kg';
+
+  @override
+  String get foodUnitMl => 'ml';
+
+  @override
+  String get foodUnitL => 'L';
+
+  @override
+  String get foodUnitPiece => '';
+
+  @override
+  String get foodUnitPinch => 'pinch';
+
+  @override
+  String get foodUnitClove => 'cloves';
+
+  @override
+  String get foodUnitInch => 'inch';
+
+  @override
+  String get foodUnitHandful => 'handful';
+
+  @override
+  String get foodUnitSprig => 'sprigs';
+
+  @override
+  String get foodUnitLeaf => 'leaves';
+
+  @override
+  String get foodRecipesTitle => 'Make it at home';
+
+  @override
+  String get foodRecipesBody =>
+      'Recipes with full measures, steps and a video.';
+
+  @override
+  String get foodRecipesButton => 'Recipes';
+
+  @override
+  String get foodFullRecipe => 'Full recipe';
+
+  @override
+  String get stallsButton => 'Famous stalls';
+
+  @override
+  String get stallKind => 'Food stall';
+
+  @override
+  String get stallsTitle => 'Famous places to eat';
+
+  @override
+  String get stallsBody =>
+      'Carts and shops running for decades, where Gujarat comes for its favourite food.';
+
+  @override
+  String get stallsHomeTitle => 'Where the taste was born';
+
+  @override
+  String get stallsEmptyTitle => 'Stalls are being added';
+
+  @override
+  String get stallsSearchHint => 'Search a stall, a town or a dish';
+
+  @override
+  String get stallsNoMatch => 'No stall matches this choice.';
+
+  @override
+  String get stallDishFilter => 'Dish';
+
+  @override
+  String get stallWhereTitle => 'Where to eat it';
+
+  @override
+  String get stallAllShort => 'All stalls';
+
+  @override
+  String stallSince(String year) {
+    return 'since $year';
+  }
+
+  @override
+  String get stallSinceLabel => 'Started';
+
+  @override
+  String stallYears(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n years',
+      one: '1 year',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get stallAddress => 'Address';
+
+  @override
+  String get stallFounder => 'Started by';
+
+  @override
+  String get stallRunBy => 'Run today by';
+
+  @override
+  String get stallBranches => 'Branches';
+
+  @override
+  String get stallFamous => 'What to eat here';
+
+  @override
+  String get stallDirections => 'Directions';
+
+  @override
+  String get stallNote =>
+      'Timings and details can change. Check before you go.';
+
+  @override
+  String get stallStory => 'The story of the shop';
+
+  @override
+  String get stallDishes => 'Dishes served here';
+
+  @override
+  String get stallWatch => 'Watch the stall';
+
+  @override
+  String get stallPhotos => 'Photos';
+
+  @override
+  String stallNearby(String city) {
+    return 'More stalls in $city';
+  }
+
+  @override
+  String get stallSuggest => 'A famous stall missing? Tell us';
 }

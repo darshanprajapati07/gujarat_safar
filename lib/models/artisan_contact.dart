@@ -11,6 +11,10 @@ class ArtisanContact {
   final String? email;
   final String? website;
 
-  bool get hasAny => <String?>[phone, whatsapp, email, website]
-      .any((String? v) => v != null && v.trim().isNotEmpty);
+  bool get hasAny => <String?>[
+    phone,
+    whatsapp,
+    email,
+    website,
+  ].any((String? v) => v != null && v.trim().isNotEmpty);
 }

@@ -18,13 +18,13 @@ class VisitedPlace {
   final DateTime visitedOn;
 
   Map<String, Object?> toJson() => <String, Object?>{
-        'id': id,
-        'gu': title.gu,
-        if (title.en != null) 'en': title.en,
-        if (location != null) 'locGu': location!.gu,
-        if (location?.en != null) 'locEn': location!.en,
-        'on': visitedOn.millisecondsSinceEpoch,
-      };
+    'id': id,
+    'gu': title.gu,
+    if (title.en != null) 'en': title.en,
+    if (location != null) 'locGu': location!.gu,
+    if (location?.en != null) 'locEn': location!.en,
+    'on': visitedOn.millisecondsSinceEpoch,
+  };
 
   /// Returns `null` for anything malformed, so bad stored data is dropped.
   static VisitedPlace? tryFromJson(Object? json) {

@@ -8,7 +8,6 @@ import '../../../core/theme/app_motion.dart';
 import '../../../core/theme/app_radius.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
-import '../../../core/utils/share_content.dart';
 import '../../../core/widgets/motifs/motif_colors.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/culture_item.dart';
@@ -22,6 +21,9 @@ import '../application/food_providers.dart';
 import '../domain/food.dart';
 import 'food_presentation.dart';
 import 'food_widgets.dart';
+import 'recipe_card.dart';
+
+export 'recipe_card.dart' show IngredientList;
 
 Widget _heading(String text) =>
     Semantics(header: true, child: Text(text, style: AppTextStyles.heritageH3));
@@ -69,6 +71,7 @@ List<Widget> foodSections(CultureItem item) {
   return <Widget>[
     if (f.ingredients.isNotEmpty) IngredientList(item: item),
     if (f.cookSteps.isNotEmpty) _Steps(item: item),
+    if (f.cookTips.isNotEmpty) RecipeTips(tips: f.cookTips),
     if (f.servedWith.isNotEmpty) _ServedWith(names: f.servedWith),
   ];
 }
@@ -136,83 +139,6 @@ class _Facts extends StatelessWidget {
             );
           },
         ),
-      ],
-    );
-  }
-}
-
-/// Tick off what is in the house, send the rest as a shopping list.
-class IngredientList extends ConsumerWidget {
-  const IngredientList({super.key, required this.item, this.title = true});
-
-  final CultureItem item;
-
-  /// Off where the page already has a title of its own.
-  final bool title;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final AppLocalizations l10n = AppLocalizations.of(context);
-    final Locale locale = Localizations.localeOf(context);
-    final List<LocalizedText> all = item.food!.ingredients;
-    final Set<int> have = ref.watch(gatheredProvider(item.id));
-    final List<String> missing = <String>[
-      for (int i = 0; i < all.length; i++)
-        if (!have.contains(i)) all[i].resolve(locale),
-    ];
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: <Widget>[
-        if (title) ...<Widget>[
-          _heading(l10n.foodIngredientsTitle),
-          const SizedBox(height: AppSpacing.xxs),
-        ],
-        Text(
-          l10n.foodIngredientsNote,
-          style: AppTextStyles.bodySmall.copyWith(color: AppColors.mutedBrown),
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        Wrap(
-          spacing: AppSpacing.xs,
-          runSpacing: AppSpacing.xxs,
-          children: <Widget>[
-            for (int i = 0; i < all.length; i++)
-              FilterChip(
-                label: Text(all[i].resolve(locale)),
-                selected: have.contains(i),
-                onSelected: (_) =>
-                    ref.read(gatheredProvider(item.id).notifier).toggle(i),
-                checkmarkColor: AppColors.warmWhite,
-                selectedColor: AppColors.green,
-                backgroundColor: AppColors.warmWhite,
-                side: BorderSide(
-                  color: have.contains(i) ? AppColors.green : AppColors.border,
-                ),
-                labelStyle: AppTextStyles.body.copyWith(
-                  color: have.contains(i)
-                      ? AppColors.warmWhite
-                      : AppColors.deepBrown,
-                ),
-              ),
-          ],
-        ),
-        if (missing.isNotEmpty)
-          Align(
-            alignment: AlignmentDirectional.centerStart,
-            child: Builder(
-              builder: (BuildContext anchor) => TextButton.icon(
-                onPressed: () => shareContent(
-                  anchor,
-                  subject: item.title.resolve(locale),
-                  text:
-                      '${item.title.resolve(locale)}\n'
-                      '${missing.map((String m) => '▢ $m').join('\n')}',
-                ),
-                icon: const Icon(Icons.shopping_basket_outlined),
-                label: Text(l10n.foodShopShare),
-              ),
-            ),
-          ),
       ],
     );
   }

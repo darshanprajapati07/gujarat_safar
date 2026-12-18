@@ -31,6 +31,9 @@ import '../../explore/presentation/region_presentation.dart';
 import '../../suggestions/domain/suggestion.dart';
 import '../application/food_diary.dart';
 import '../application/food_providers.dart';
+import '../application/stall_providers.dart';
+import '../../../models/food_stall.dart';
+import 'stall_widgets.dart';
 import '../domain/food.dart';
 import 'food_art.dart';
 import 'food_presentation.dart';
@@ -130,6 +133,12 @@ class _FoodScreenState extends ConsumerState<FoodScreen> {
       for (final Food f in foods)
         if (f.featured) f,
     ].take(8).toList();
+    final List<FoodStall> stalls =
+        ref.watch(stallsProvider).value ?? const <FoodStall>[];
+    final List<Food> recipes = <Food>[
+      for (final Food f in foods)
+        if (f.hasFullRecipe) f,
+    ];
     final List<Food> want = <Food>[
       for (final Food f in foods)
         if (diary.has(FoodMark.want, f.id)) f,
@@ -158,6 +167,13 @@ class _FoodScreenState extends ConsumerState<FoodScreen> {
               .where((Food f) => diary.has(FoodMark.tasted, f.id))
               .length,
           onThali: foods.isEmpty ? null : () => _scrollTo(_thaliKey),
+          onRecipes: recipes.isEmpty
+              ? null
+              : () {
+                  _setFilter(_filter.copyWith(canCook: true));
+                  _scrollTo(_listKey);
+                },
+          onStalls: () => context.push(AppRoutes.stalls),
         ),
         if (foods.isEmpty)
           Padding(
@@ -174,6 +190,44 @@ class _FoodScreenState extends ConsumerState<FoodScreen> {
             padding: _side.copyWith(top: AppSpacing.lg),
             child: ThaliBuilder(foods: foods),
           ),
+          if (stalls.isNotEmpty) ...<Widget>[
+            Padding(
+              padding: const EdgeInsets.fromLTRB(
+                AppSpacing.screenHorizontal,
+                AppSpacing.xl,
+                AppSpacing.screenHorizontal,
+                AppSpacing.xxs,
+              ),
+              child: GSSectionHeader(
+                title: l10n.stallsHomeTitle,
+                actionLabel: l10n.homeSeeAll,
+                onAction: () => context.push(AppRoutes.stalls),
+              ),
+            ),
+            Padding(
+              padding: _side.copyWith(bottom: AppSpacing.sm),
+              child: Text(
+                l10n.stallsBody,
+                style: AppTextStyles.bodySmall.copyWith(
+                  color: AppColors.mutedBrown,
+                ),
+              ),
+            ),
+            StallShelf(stalls: stalls.take(10).toList(), padding: _side),
+          ],
+          if (recipes.isNotEmpty) ...<Widget>[
+            section(l10n.foodRecipesTitle),
+            Padding(
+              padding: _side.copyWith(bottom: AppSpacing.sm),
+              child: Text(
+                l10n.foodRecipesBody,
+                style: AppTextStyles.bodySmall.copyWith(
+                  color: AppColors.mutedBrown,
+                ),
+              ),
+            ),
+            FoodShelf(foods: recipes.take(12).toList(), padding: _side),
+          ],
           if (events.isNotEmpty) ...<Widget>[
             section(l10n.foodEventsTitle),
             for (final FestivalEvent e in events.take(3))
@@ -299,11 +353,15 @@ class _Hero extends StatelessWidget {
     required this.dishes,
     required this.tasted,
     required this.onThali,
+    this.onRecipes,
+    this.onStalls,
   });
 
   final int dishes;
   final int tasted;
   final VoidCallback? onThali;
+  final VoidCallback? onRecipes;
+  final VoidCallback? onStalls;
 
   @override
   Widget build(BuildContext context) {
@@ -378,6 +436,26 @@ class _Hero extends StatelessWidget {
                         onPressed: onThali,
                         icon: const Icon(Icons.restaurant_menu_rounded),
                         label: Text(l10n.foodThaliButton),
+                      ),
+                    if (onRecipes != null)
+                      OutlinedButton.icon(
+                        style: OutlinedButton.styleFrom(
+                          foregroundColor: AppColors.warmWhite,
+                          side: const BorderSide(color: MotifColors.haldi),
+                        ),
+                        onPressed: onRecipes,
+                        icon: const Icon(Icons.menu_book_outlined),
+                        label: Text(l10n.foodRecipesButton),
+                      ),
+                    if (onStalls != null)
+                      OutlinedButton.icon(
+                        style: OutlinedButton.styleFrom(
+                          foregroundColor: AppColors.warmWhite,
+                          side: const BorderSide(color: MotifColors.haldi),
+                        ),
+                        onPressed: onStalls,
+                        icon: const Icon(Icons.storefront_outlined),
+                        label: Text(l10n.stallsButton),
                       ),
                     if (counts.isNotEmpty)
                       Text(

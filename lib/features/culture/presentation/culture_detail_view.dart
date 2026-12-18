@@ -1,4 +1,9 @@
 import 'package:flutter/material.dart';
+
+import '../../../models/food_stall.dart';
+import '../../food/application/stall_providers.dart';
+import '../../food/presentation/stall_widgets.dart' show WhereToEat;
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/widgets/gs_network_image.dart';
@@ -169,7 +174,7 @@ class _HeroPlaceholder extends StatelessWidget {
   }
 }
 
-class _Body extends StatelessWidget {
+class _Body extends ConsumerWidget {
   const _Body({required this.item, required this.banner});
 
   final CultureItem item;
@@ -183,7 +188,7 @@ class _Body extends StatelessWidget {
   ];
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final Locale locale = Localizations.localeOf(context);
     final Widget? topBanner = banner;
@@ -197,6 +202,9 @@ class _Body extends StatelessWidget {
     final String? location = text(item.location);
     final bool isDance = item.dance != null;
     final bool isFood = item.food != null;
+    final List<FoodStall> stalls = isFood
+        ? ref.watch(stallsOfFoodProvider(item.id)).value ?? const <FoodStall>[]
+        : const <FoodStall>[];
     final bool isDraft = !ContentPolicy.isPublishable(item.status);
 
     final List<(String, String?)> texts = <(String, String?)>[
@@ -252,6 +260,7 @@ class _Body extends StatelessWidget {
       // The kitchen comes before the history book.
       if (isFood) ...foodSections(item),
       if (isFood && item.watchVideos.isNotEmpty) watch(l10n.foodWatchTitle),
+      if (isFood && stalls.isNotEmpty) WhereToEat(stalls: stalls),
       ...textSections.skip(isDance || isFood ? 1 : 0),
       if (isDance) ...danceSections(item),
       if (!isDance && !isFood && item.watchVideos.isNotEmpty)

@@ -6221,7 +6221,7 @@ abstract class AppLocalizations {
   /// No description provided for @foodIngredientsTitle.
   ///
   /// In gu, this message translates to:
-  /// **'શું શું જોઈએ'**
+  /// **'સામગ્રી'**
   String get foodIngredientsTitle;
 
   /// No description provided for @foodIngredientsNote.
@@ -6583,6 +6583,354 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'{place}: ખાલી'**
   String foodThaliPlace(String place);
+
+  /// No description provided for @foodMeasureNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'માપ રેસીપી પ્રમાણે છે. સ્વાદ પ્રમાણે મીઠું-મરચું ઓછુંવત્તું કરો. આંકડા પર ટૅપ કરી જે ઘરમાં છે તે ટિક કરો.'**
+  String get foodMeasureNote;
+
+  /// No description provided for @foodToTaste.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્વાદ મુજબ'**
+  String get foodToTaste;
+
+  /// No description provided for @foodHowMany.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેટલા જણ માટે?'**
+  String get foodHowMany;
+
+  /// No description provided for @foodHowMuch.
+  ///
+  /// In gu, this message translates to:
+  /// **'રેસીપી કેટલા ગણી?'**
+  String get foodHowMuch;
+
+  /// No description provided for @foodFewer.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓછું'**
+  String get foodFewer;
+
+  /// No description provided for @foodMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'વધારે'**
+  String get foodMore;
+
+  /// No description provided for @foodTipsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'રસોડાની ટીપ્સ'**
+  String get foodTipsTitle;
+
+  /// No description provided for @foodRecipeFrom.
+  ///
+  /// In gu, this message translates to:
+  /// **'માપ: {name}'**
+  String foodRecipeFrom(String name);
+
+  /// No description provided for @foodPrepTime.
+  ///
+  /// In gu, this message translates to:
+  /// **'તૈયારી {n} મિનિટ'**
+  String foodPrepTime(int n);
+
+  /// No description provided for @foodCookTime.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાંધવું {n} મિનિટ'**
+  String foodCookTime(int n);
+
+  /// No description provided for @foodMakes.
+  ///
+  /// In gu, this message translates to:
+  /// **'બને: {what}'**
+  String foodMakes(String what);
+
+  /// No description provided for @foodPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{0 જણ} =1{1 જણ} other{{n} જણ}}'**
+  String foodPeople(int n);
+
+  /// No description provided for @foodTimes.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n}×'**
+  String foodTimes(int n);
+
+  /// No description provided for @foodUnitCup.
+  ///
+  /// In gu, this message translates to:
+  /// **'કપ'**
+  String get foodUnitCup;
+
+  /// No description provided for @foodUnitTbsp.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોટી ચમચી'**
+  String get foodUnitTbsp;
+
+  /// No description provided for @foodUnitTsp.
+  ///
+  /// In gu, this message translates to:
+  /// **'નાની ચમચી'**
+  String get foodUnitTsp;
+
+  /// No description provided for @foodUnitG.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગ્રામ'**
+  String get foodUnitG;
+
+  /// No description provided for @foodUnitKg.
+  ///
+  /// In gu, this message translates to:
+  /// **'કિલો'**
+  String get foodUnitKg;
+
+  /// No description provided for @foodUnitMl.
+  ///
+  /// In gu, this message translates to:
+  /// **'મિલી'**
+  String get foodUnitMl;
+
+  /// No description provided for @foodUnitL.
+  ///
+  /// In gu, this message translates to:
+  /// **'લિટર'**
+  String get foodUnitL;
+
+  /// No description provided for @foodUnitPiece.
+  ///
+  /// In gu, this message translates to:
+  /// **'નંગ'**
+  String get foodUnitPiece;
+
+  /// No description provided for @foodUnitPinch.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચપટી'**
+  String get foodUnitPinch;
+
+  /// No description provided for @foodUnitClove.
+  ///
+  /// In gu, this message translates to:
+  /// **'કળી'**
+  String get foodUnitClove;
+
+  /// No description provided for @foodUnitInch.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઇંચ'**
+  String get foodUnitInch;
+
+  /// No description provided for @foodUnitHandful.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુઠ્ઠી'**
+  String get foodUnitHandful;
+
+  /// No description provided for @foodUnitSprig.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાળખી'**
+  String get foodUnitSprig;
+
+  /// No description provided for @foodUnitLeaf.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાન'**
+  String get foodUnitLeaf;
+
+  /// No description provided for @foodRecipesTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઘરે બનાવો'**
+  String get foodRecipesTitle;
+
+  /// No description provided for @foodRecipesBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂરા માપ, પગલાં અને વીડિયો સાથેની રેસીપી.'**
+  String get foodRecipesBody;
+
+  /// No description provided for @foodRecipesButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'રેસીપી'**
+  String get foodRecipesButton;
+
+  /// No description provided for @foodFullRecipe.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂરી રેસીપી'**
+  String get foodFullRecipe;
+
+  /// No description provided for @stallsButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રખ્યાત દુકાનો'**
+  String get stallsButton;
+
+  /// No description provided for @stallKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાણીપીણીની દુકાન'**
+  String get stallKind;
+
+  /// No description provided for @stallsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રખ્યાત ખાણીપીણી'**
+  String get stallsTitle;
+
+  /// No description provided for @stallsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દાયકાઓથી ચાલતી લારીઓ અને દુકાનો, જ્યાં ગુજરાત પોતાનું મનપસંદ ખાવા આવે છે.'**
+  String get stallsBody;
+
+  /// No description provided for @stallsHomeTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'જ્યાં સ્વાદ જન્મ્યો'**
+  String get stallsHomeTitle;
+
+  /// No description provided for @stallsEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'દુકાનો હજી ઉમેરાઈ રહી છે'**
+  String get stallsEmptyTitle;
+
+  /// No description provided for @stallsSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'દુકાન, શહેર કે વાનગી શોધો'**
+  String get stallsSearchHint;
+
+  /// No description provided for @stallsNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ દુકાન નથી.'**
+  String get stallsNoMatch;
+
+  /// No description provided for @stallDishFilter.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાનગી'**
+  String get stallDishFilter;
+
+  /// No description provided for @stallWhereTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાં ખાવું'**
+  String get stallWhereTitle;
+
+  /// No description provided for @stallAllShort.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધી દુકાનો'**
+  String get stallAllShort;
+
+  /// No description provided for @stallSince.
+  ///
+  /// In gu, this message translates to:
+  /// **'{year} થી'**
+  String stallSince(String year);
+
+  /// No description provided for @stallSinceLabel.
+  ///
+  /// In gu, this message translates to:
+  /// **'શરૂઆત'**
+  String get stallSinceLabel;
+
+  /// No description provided for @stallYears.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{} =1{1 વર્ષ} other{{n} વર્ષ}}'**
+  String stallYears(int n);
+
+  /// No description provided for @stallAddress.
+  ///
+  /// In gu, this message translates to:
+  /// **'સરનામું'**
+  String get stallAddress;
+
+  /// No description provided for @stallFounder.
+  ///
+  /// In gu, this message translates to:
+  /// **'શરૂ કરનાર'**
+  String get stallFounder;
+
+  /// No description provided for @stallRunBy.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજે ચલાવે છે'**
+  String get stallRunBy;
+
+  /// No description provided for @stallBranches.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાખાઓ'**
+  String get stallBranches;
+
+  /// No description provided for @stallFamous.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીં શું ખાવું'**
+  String get stallFamous;
+
+  /// No description provided for @stallDirections.
+  ///
+  /// In gu, this message translates to:
+  /// **'રસ્તો બતાવો'**
+  String get stallDirections;
+
+  /// No description provided for @stallNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'સમય અને વિગતો બદલાઈ શકે છે. જતાં પહેલાં ખાતરી કરી લેજો.'**
+  String get stallNote;
+
+  /// No description provided for @stallStory.
+  ///
+  /// In gu, this message translates to:
+  /// **'દુકાનની વાત'**
+  String get stallStory;
+
+  /// No description provided for @stallDishes.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીંની વાનગીઓ'**
+  String get stallDishes;
+
+  /// No description provided for @stallWatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'દુકાનનો વીડિયો'**
+  String get stallWatch;
+
+  /// No description provided for @stallPhotos.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોટા'**
+  String get stallPhotos;
+
+  /// No description provided for @stallNearby.
+  ///
+  /// In gu, this message translates to:
+  /// **'{city}માં બીજી દુકાનો'**
+  String stallNearby(String city);
+
+  /// No description provided for @stallSuggest.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ પ્રખ્યાત દુકાન બાકી છે? જણાવો'**
+  String get stallSuggest;
 }
 
 class _AppLocalizationsDelegate

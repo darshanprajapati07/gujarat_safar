@@ -22,12 +22,10 @@ abstract final class DocParsing {
   }
 
   /// An https link that is an image, not a web page (see [MediaUrl]).
-  static String? imageUrl(Object? v) =>
-      MediaUrl.image(str(v))?.toString();
+  static String? imageUrl(Object? v) => MediaUrl.image(str(v))?.toString();
 
   /// An https link that is a playable video file (see [MediaUrl]).
-  static String? videoUrl(Object? v) =>
-      MediaUrl.video(str(v))?.toString();
+  static String? videoUrl(Object? v) => MediaUrl.video(str(v))?.toString();
 
   /// YouTube videos, leaving out any without a usable link or a credit.
   static List<WatchVideo> watchVideos(Object? v) => <WatchVideo>[
@@ -42,8 +40,7 @@ abstract final class DocParsing {
   ];
 
   /// An https link that is a playable audio file (see [MediaUrl]).
-  static String? audioUrl(Object? v) =>
-      MediaUrl.audio(str(v))?.toString();
+  static String? audioUrl(Object? v) => MediaUrl.audio(str(v))?.toString();
 
   static LocalizedText? text(Object? v) {
     if (v is! Map) return null;
@@ -72,9 +69,8 @@ abstract final class DocParsing {
             ),
   ];
 
-  static List<String> strings(Object? v) => v is List
-      ? v.map(str).whereType<String>().toList()
-      : const <String>[];
+  static List<String> strings(Object? v) =>
+      v is List ? v.map(str).whereType<String>().toList() : const <String>[];
 
   /// Anything unrecognised is `unverified`, which the app then hides.
   static VerificationStatus status(Object? v) =>
@@ -96,10 +92,12 @@ abstract final class DocParsing {
       id: id,
       title: title,
       subtitle: text(v['subtitle']) ?? text(v['location']) ?? text(v['craft']),
-      imageUrl: imageUrl(v['imageUrl']) ??
+      imageUrl:
+          imageUrl(v['imageUrl']) ??
           imageUrl(v['thumbUrl']) ??
           imageUrl(v['photoUrl']),
-      kind: (kindName == null
+      kind:
+          (kindName == null
               ? null
               : FeaturedKind.values.asNameMap()[kindName]) ??
           fallbackKind,
@@ -109,13 +107,12 @@ abstract final class DocParsing {
   static List<FeaturedItem> featuredList(
     Object? v, {
     FeaturedKind? fallbackKind,
-  }) =>
-      v is List
-          ? v
-              .map((Object? e) => featured(e, fallbackKind: fallbackKind))
-              .whereType<FeaturedItem>()
-              .toList()
-          : const <FeaturedItem>[];
+  }) => v is List
+      ? v
+            .map((Object? e) => featured(e, fallbackKind: fallbackKind))
+            .whereType<FeaturedItem>()
+            .toList()
+      : const <FeaturedItem>[];
 
   static GalleryImage? image(Object? v) {
     if (v is! Map) return null;

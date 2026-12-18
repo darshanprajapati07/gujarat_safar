@@ -29,8 +29,8 @@ class RegionInfo {
 
   bool get hasContent =>
       intro != null ||
-          places.isNotEmpty ||
-          crafts.isNotEmpty ||
-          artisans.isNotEmpty ||
-          stories.isNotEmpty;
+      places.isNotEmpty ||
+      crafts.isNotEmpty ||
+      artisans.isNotEmpty ||
+      stories.isNotEmpty;
 }

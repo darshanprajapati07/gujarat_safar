@@ -63,8 +63,7 @@ class FestivalEvent {
   bool isPast(DateTime now) => day(now).isAfter(lastDay);
 
   /// Days from [now] until it starts (0 = today; negative once started).
-  int daysUntilStart(DateTime now) =>
-      startDate.difference(day(now)).inDays;
+  int daysUntilStart(DateTime now) => startDate.difference(day(now)).inDays;
 
   int daysUntilEnd(DateTime now) => lastDay.difference(day(now)).inDays;
 

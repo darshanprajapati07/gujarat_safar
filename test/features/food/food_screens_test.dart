@@ -45,9 +45,14 @@ final List<Food> _foods = <Food>[
           region: look.index.isEven ? Region.kutch : null,
           season: look.index == 0 ? FoodSeason.winter : null,
           diet: look.index == 1 ? FoodDiet.nonVeg : FoodDiet.veg,
-          ingredients: const <LocalizedText>[
-            LocalizedText(gu: 'લોટ'),
-            LocalizedText(gu: 'ગોળ'),
+          serves: look.index.isEven ? 4 : null,
+          ingredients: <Ingredient>[
+            Ingredient(
+              const LocalizedText(gu: 'લોટ'),
+              qty: look.index.isEven ? 1.5 : null,
+              unit: FoodUnit.cup,
+            ),
+            const Ingredient(LocalizedText(gu: 'ગોળ')),
           ],
           cookSteps: const <LocalizedText>[
             LocalizedText(gu: 'પહેલું પગલું'),
@@ -222,17 +227,20 @@ void main() {
     await tester.tap(find.text('લોટ'));
     await tester.pumpAndSettle();
     expect(c.read(gatheredProvider(_foods.first.id)), <int>{0});
+    // Measured for 4; cooking for 3 takes three quarters.
+    expect(find.text('1½ ${l10n.foodUnitCup}'), findsOneWidget);
+    expect(find.text(l10n.foodToTaste), findsOneWidget);
+    await tester.tap(find.byTooltip(l10n.foodFewer));
+    await tester.pumpAndSettle();
+    expect(find.text(l10n.foodPeople(3)), findsOneWidget);
+    expect(find.text('1⅛ ${l10n.foodUnitCup}'), findsOneWidget);
 
     await tester.tap(find.text(l10n.foodCookAlong));
     await tester.pumpAndSettle();
     expect(find.text(l10n.foodCookGather), findsOneWidget);
-    // What was ticked on the page is ticked here too.
-    expect(
-      tester
-          .widget<FilterChip>(find.widgetWithText(FilterChip, 'લોટ').last)
-          .selected,
-      isTrue,
-    );
+    // What was ticked and chosen on the page holds here too.
+    expect(find.text('1⅛ ${l10n.foodUnitCup}'), findsOneWidget);
+    expect(c.read(gatheredProvider(_foods.first.id)), <int>{0});
   });
 
   testWidgets('cooks step by step to the end', (WidgetTester tester) async {

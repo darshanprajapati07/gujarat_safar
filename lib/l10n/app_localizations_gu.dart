@@ -3502,7 +3502,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get foodWatchTitle => 'બનતી જુઓ';
 
   @override
-  String get foodIngredientsTitle => 'શું શું જોઈએ';
+  String get foodIngredientsTitle => 'સામગ્રી';
 
   @override
   String get foodIngredientsNote =>
@@ -3724,4 +3724,213 @@ class AppLocalizationsGu extends AppLocalizations {
   String foodThaliPlace(String place) {
     return '$place: ખાલી';
   }
+
+  @override
+  String get foodMeasureNote =>
+      'માપ રેસીપી પ્રમાણે છે. સ્વાદ પ્રમાણે મીઠું-મરચું ઓછુંવત્તું કરો. આંકડા પર ટૅપ કરી જે ઘરમાં છે તે ટિક કરો.';
+
+  @override
+  String get foodToTaste => 'સ્વાદ મુજબ';
+
+  @override
+  String get foodHowMany => 'કેટલા જણ માટે?';
+
+  @override
+  String get foodHowMuch => 'રેસીપી કેટલા ગણી?';
+
+  @override
+  String get foodFewer => 'ઓછું';
+
+  @override
+  String get foodMore => 'વધારે';
+
+  @override
+  String get foodTipsTitle => 'રસોડાની ટીપ્સ';
+
+  @override
+  String foodRecipeFrom(String name) {
+    return 'માપ: $name';
+  }
+
+  @override
+  String foodPrepTime(int n) {
+    return 'તૈયારી $n મિનિટ';
+  }
+
+  @override
+  String foodCookTime(int n) {
+    return 'રાંધવું $n મિનિટ';
+  }
+
+  @override
+  String foodMakes(String what) {
+    return 'બને: $what';
+  }
+
+  @override
+  String foodPeople(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n જણ',
+      one: '1 જણ',
+      zero: '0 જણ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String foodTimes(int n) {
+    return '$n×';
+  }
+
+  @override
+  String get foodUnitCup => 'કપ';
+
+  @override
+  String get foodUnitTbsp => 'મોટી ચમચી';
+
+  @override
+  String get foodUnitTsp => 'નાની ચમચી';
+
+  @override
+  String get foodUnitG => 'ગ્રામ';
+
+  @override
+  String get foodUnitKg => 'કિલો';
+
+  @override
+  String get foodUnitMl => 'મિલી';
+
+  @override
+  String get foodUnitL => 'લિટર';
+
+  @override
+  String get foodUnitPiece => 'નંગ';
+
+  @override
+  String get foodUnitPinch => 'ચપટી';
+
+  @override
+  String get foodUnitClove => 'કળી';
+
+  @override
+  String get foodUnitInch => 'ઇંચ';
+
+  @override
+  String get foodUnitHandful => 'મુઠ્ઠી';
+
+  @override
+  String get foodUnitSprig => 'ડાળખી';
+
+  @override
+  String get foodUnitLeaf => 'પાન';
+
+  @override
+  String get foodRecipesTitle => 'ઘરે બનાવો';
+
+  @override
+  String get foodRecipesBody => 'પૂરા માપ, પગલાં અને વીડિયો સાથેની રેસીપી.';
+
+  @override
+  String get foodRecipesButton => 'રેસીપી';
+
+  @override
+  String get foodFullRecipe => 'પૂરી રેસીપી';
+
+  @override
+  String get stallsButton => 'પ્રખ્યાત દુકાનો';
+
+  @override
+  String get stallKind => 'ખાણીપીણીની દુકાન';
+
+  @override
+  String get stallsTitle => 'પ્રખ્યાત ખાણીપીણી';
+
+  @override
+  String get stallsBody =>
+      'દાયકાઓથી ચાલતી લારીઓ અને દુકાનો, જ્યાં ગુજરાત પોતાનું મનપસંદ ખાવા આવે છે.';
+
+  @override
+  String get stallsHomeTitle => 'જ્યાં સ્વાદ જન્મ્યો';
+
+  @override
+  String get stallsEmptyTitle => 'દુકાનો હજી ઉમેરાઈ રહી છે';
+
+  @override
+  String get stallsSearchHint => 'દુકાન, શહેર કે વાનગી શોધો';
+
+  @override
+  String get stallsNoMatch => 'આ પસંદગીમાં કોઈ દુકાન નથી.';
+
+  @override
+  String get stallDishFilter => 'વાનગી';
+
+  @override
+  String get stallWhereTitle => 'ક્યાં ખાવું';
+
+  @override
+  String get stallAllShort => 'બધી દુકાનો';
+
+  @override
+  String stallSince(String year) {
+    return '$year થી';
+  }
+
+  @override
+  String get stallSinceLabel => 'શરૂઆત';
+
+  @override
+  String stallYears(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વર્ષ',
+      one: '1 વર્ષ',
+      zero: '',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get stallAddress => 'સરનામું';
+
+  @override
+  String get stallFounder => 'શરૂ કરનાર';
+
+  @override
+  String get stallRunBy => 'આજે ચલાવે છે';
+
+  @override
+  String get stallBranches => 'શાખાઓ';
+
+  @override
+  String get stallFamous => 'અહીં શું ખાવું';
+
+  @override
+  String get stallDirections => 'રસ્તો બતાવો';
+
+  @override
+  String get stallNote =>
+      'સમય અને વિગતો બદલાઈ શકે છે. જતાં પહેલાં ખાતરી કરી લેજો.';
+
+  @override
+  String get stallStory => 'દુકાનની વાત';
+
+  @override
+  String get stallDishes => 'અહીંની વાનગીઓ';
+
+  @override
+  String get stallWatch => 'દુકાનનો વીડિયો';
+
+  @override
+  String get stallPhotos => 'ફોટા';
+
+  @override
+  String stallNearby(String city) {
+    return '$cityમાં બીજી દુકાનો';
+  }
+
+  @override
+  String get stallSuggest => 'કોઈ પ્રખ્યાત દુકાન બાકી છે? જણાવો';
 }

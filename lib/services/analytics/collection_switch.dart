@@ -12,5 +12,5 @@ abstract final class CollectionSwitch {
 
 /// A provider so tests can replace the real Firebase call.
 final collectionSwitchProvider = Provider<Future<void> Function(bool enabled)>(
-      (ref) => CollectionSwitch.apply,
+  (ref) => CollectionSwitch.apply,
 );

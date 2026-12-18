@@ -46,7 +46,7 @@ void main() {
       expect(f.tastes, <FoodTaste>[FoodTaste.sweet]);
       expect(f.method, isNull);
       expect(f.region, Region.kutch);
-      expect(f.ingredients.single.en, 'Jaggery');
+      expect(f.ingredients.single.name.en, 'Jaggery');
     });
 
     test('only food gets food details', () {
@@ -82,8 +82,8 @@ void main() {
         tastes: <FoodTaste>[FoodTaste.sour],
         season: FoodSeason.summer,
         diet: FoodDiet.veg,
-        ingredients: <LocalizedText>[
-          LocalizedText(gu: 'કેરી', en: 'Raw mango'),
+        ingredients: <Ingredient>[
+          Ingredient(LocalizedText(gu: 'કેરી', en: 'Raw mango')),
         ],
         cookSteps: <LocalizedText>[LocalizedText(gu: 'પગલું')],
       ),
