@@ -34,11 +34,10 @@ class StallPicture extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final Locale locale = Localizations.localeOf(context);
-    // Only when the dishes are already loaded: not worth a download here.
+    // One shared, cached load of the dishes, so each cart shows its own.
     final Map<String, FoodInfo> known = <String, FoodInfo>{
-      if (ref.exists(foodsProvider))
-        for (final Food f in ref.watch(foodsProvider).value ?? const <Food>[])
-          f.id: f.info,
+      for (final Food f in ref.watch(foodsProvider).value ?? const <Food>[])
+        f.id: f.info,
     };
     final Widget drawn = GSStallScene(
       name: stall.name.resolve(locale),

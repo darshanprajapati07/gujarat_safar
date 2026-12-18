@@ -1,0 +1,891 @@
+{
+  "_about": "Famous food stalls and shops of Gujarat, researched 17-18 Dec 2026. Drafts only: check each with a visit or a call before publishing. Facts come from the sources in references; founders and families are named only where a published source names them, and no phone numbers are kept. Addresses mostly come from food-channel video descriptions and listings, so confirm them. Please check with care: Induben Khakhrawala's start is 1965 in The Better India but 1955 in Knocksense; Jamnadas Ghariwala gives 1899 but one directory says 1897; Chandravilas is \"around 1900\"; Duliram's age is given differently in different videos, so since is left empty; Lachhubhai's main shop is placed at Ghogha Circle by two videos but a listing puts it at Rupani Circle; Mahakali's 1989 start rests on one article; Jagdish Farshan's lilo chevdo rests on a food channel and its own product pages, not on a written history. The original Mandvi dabeli shop of Keshavji Gabha Chudasama is not listed, because no source gave its name and address with certainty. Videos belong to the channels named; each allowed playing in other apps when checked but was not watched to the end: watch each before publishing.",
+  "stalls": [
+    {
+      "id": "das-khaman",
+      "name": {
+        "gu": "દાસ ખમણ",
+        "en": "Das Khaman"
+      },
+      "city": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "region": "centralGujarat",
+      "famousFor": {
+        "gu": "ખમણ",
+        "en": "Khaman"
+      },
+      "dishes": [
+        "khaman"
+      ],
+      "address": {
+        "gu": "ભદ્ર, મ્યુનિસિપલ કચેરીની સામે, અમદાવાદ",
+        "en": "Bhadra, opposite the Municipal Corporation office, Ahmedabad"
+      },
+      "branches": {
+        "gu": "અમદાવાદમાં બીજી શાખાઓ પણ છે, જેમ કે સાઉથ બોપલ",
+        "en": "More outlets in Ahmedabad, such as South Bopal"
+      },
+      "founder": {
+        "gu": "પીતાંબરદાસ કાનજીભાઈ ઠક્કર",
+        "en": "Pitambardas Kanjibhai Thakkar"
+      },
+      "runBy": {
+        "gu": "પરિવારની ચોથી પેઢી",
+        "en": "The family's fourth generation"
+      },
+      "about": {
+        "gu": "1922થી ભદ્રમાં ખમણ વેચતી દુકાન. સામે આવેલી મ્યુનિસિપલ કચેરીના કર્મચારીઓ તેના પહેલા ગ્રાહકોમાં હતા.",
+        "en": "A khaman shop in Bhadra since 1922. Staff from the municipal office across the road were among its first regulars."
+      },
+      "story": {
+        "gu": "બીજા શહેરમાં ખમણની દુકાને કામ કર્યા પછી પીતાંબરદાસ ઠક્કર અમદાવાદ આવ્યા અને પોતાની દુકાન શરૂ કરી. લોકો તેમના ખમણને \"દાસકાકાનાં ખમણ\" કહેતા.",
+        "en": "Pitambardas Thakkar came to Ahmedabad after working at a khaman shop in another city, and opened his own. People called his khaman \"Das Kaka na khaman\"."
+      },
+      "featured": true,
+      "since": 1922,
+      "mapQuery": "Das Khaman Bhadra Ahmedabad",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=XmZbmbbMh44",
+          "by": "DAS - Since 1922 The House of Khaman",
+          "title": {
+            "gu": "દાસ ખમણ, 1922થી",
+            "en": "Das Khaman, since 1922"
+          }
+        }
+      ],
+      "references": [
+        "i-Discover Asia heritage walk - https://walks.i-discoverasia.com/walks/bhadra/locations/das-khaman",
+        "Das Khaman - http://www.daskhaman.com",
+        "DAS - Since 1922 The House of Khaman (YouTube) - https://www.youtube.com/watch?v=wdU7lMcTiDU"
+      ]
+    },
+    {
+      "id": "raipur-bhajiya-house",
+      "name": {
+        "gu": "રાયપુર ભજિયા હાઉસ",
+        "en": "Raipur Bhajiya House"
+      },
+      "city": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "region": "centralGujarat",
+      "famousFor": {
+        "gu": "ભજિયાં: બટાકાવડાં, મિક્સ ભજિયાં, નાયલોન ખમણ અને પાતરાં",
+        "en": "Bhajiya: batata vada, mixed bhajiya, nylon khaman and patra"
+      },
+      "dishes": [
+        "patra"
+      ],
+      "address": {
+        "gu": "રાયપુર, જૂનું અમદાવાદ",
+        "en": "Raipur, old Ahmedabad"
+      },
+      "founder": {
+        "gu": "સોમાભાઈ મોતીલાલ પટેલ",
+        "en": "Somabhai Motilal Patel"
+      },
+      "runBy": {
+        "gu": "પટેલ પરિવારના બે ભાઈઓ, જેમાંના એક મહેન્દ્ર પટેલ",
+        "en": "Two Patel brothers, one of them Mahendra Patel"
+      },
+      "about": {
+        "gu": "1933થી જૂના શહેરમાં ભજિયાં તળતી દુકાન. આજે પણ ભજિયાં ચૂલા પર બને છે.",
+        "en": "A bhajiya shop in the old city since 1933. The bhajiya are still fried over a chula."
+      },
+      "story": {
+        "gu": "સોમાભાઈ પટેલે વડના ઝાડ નીચે ભજિયાં વેચવાનું શરૂ કર્યું અને પછી દુકાન ભાડે લીધી. એક અહેવાલ મુજબ ભાડું પક્ષીઓના ચણ રૂપે નક્કી થયું હતું, અને પરિવાર આજે પણ દુકાન પાછળ પક્ષીઓને ચણ નાખે છે.",
+        "en": "Somabhai Patel began selling bhajiya under a banyan tree before leasing the shop. One report says the rent was set as feed for the birds, and the family still feeds birds behind the shop."
+      },
+      "featured": true,
+      "since": 1933,
+      "mapQuery": "Raipur Bhajiya House Ahmedabad",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=uxQ5NkoUABI",
+          "by": "The Foodie Nation",
+          "title": {
+            "gu": "રાયપુરનાં હેરિટેજ ભજિયાં",
+            "en": "The heritage bhajiya of Raipur"
+          }
+        }
+      ],
+      "references": [
+        "Knocksense - https://www.knocksense.com/ahmedabad/check-out-the-interesting-story-of-ahmedabads-raipur-bhajiya-house-and-its-heritage-bhajiyas",
+        "i-Discover Asia heritage walk - https://walks.i-discoverasia.com/walks/khadia/locations/raipur-bhajiya-house"
+      ]
+    },
+    {
+      "id": "chandravilas",
+      "name": {
+        "gu": "ચંદ્રવિલાસ",
+        "en": "Chandravilas"
+      },
+      "city": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "region": "centralGujarat",
+      "famousFor": {
+        "gu": "ફાફડા-જલેબી અને ગુજરાતી થાળી",
+        "en": "Fafda-jalebi and the Gujarati thali"
+      },
+      "dishes": [
+        "fafda"
+      ],
+      "address": {
+        "gu": "ગાંધી રોડ, રતન પોળ પાસે, ખાડિયા, અમદાવાદ",
+        "en": "Gandhi Road, near Ratan Pol, Khadia, Ahmedabad"
+      },
+      "founder": {
+        "gu": "ચીમનલાલ હેમરાજ જોશી",
+        "en": "Chimanlal Hemraj Joshi"
+      },
+      "about": {
+        "gu": "લગભગ 1900માં ચાની લારીથી શરૂ થયેલું ભોજનાલય. અમદાવાદમાં થાળી પીરસવાની શરૂઆતનું શ્રેય તેને અપાય છે, અને ગાંધીજી તથા સરદાર પટેલ અહીં જમી ગયા હતા.",
+        "en": "An eating house that began as a tea stall around 1900. It is credited with bringing the thali to Ahmedabad, and Gandhi and Sardar Patel ate here."
+      },
+      "since": 1900,
+      "mapQuery": "Chandravilas Gandhi Road Ahmedabad",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=mDh8RQGP6bg",
+          "by": "Hyperpure by Zomato",
+          "title": {
+            "gu": "ચંદ્રવિલાસનાં ફાફડા-જલેબીની વાત",
+            "en": "The fafda-jalebi story of Chandravilas"
+          }
+        }
+      ],
+      "references": [
+        "Knocksense - https://www.knocksense.com/ahmedabad/since-1900-how-this-heritage-ahmedabad-restaurant-has-turned-fafda-jalebi-into-a-cultural-staple",
+        "Knocksense - https://www.knocksense.com/ahmedabad/chandravillas-a-journey-celebrating-123-years-of-introducing-gujarati-thali-to-ahmedabad",
+        "i-Discover Asia heritage walk - https://i-discoverasia.com/walks/khadia/locations/chandravillas"
+      ]
+    },
+    {
+      "id": "induben-khakhrawala",
+      "name": {
+        "gu": "ઈન્દુબેન ખાખરાવાળા",
+        "en": "Induben Khakhrawala"
+      },
+      "city": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "region": "centralGujarat",
+      "famousFor": {
+        "gu": "ખાખરા, સોથી વધુ જાતના",
+        "en": "Khakhra, in over a hundred kinds"
+      },
+      "dishes": [
+        "khakhra"
+      ],
+      "address": {
+        "gu": "સ્વસ્તિક સોસાયટી ચાર રસ્તા, નવરંગપુરા (મીઠાખળી), અમદાવાદ",
+        "en": "Swastik Society cross roads, Navrangpura (Mithakhali), Ahmedabad"
+      },
+      "branches": {
+        "gu": "ભારતભરમાં અનેક દુકાનો",
+        "en": "Many stores across India"
+      },
+      "founder": {
+        "gu": "ઈન્દુબેન ઝવેરી",
+        "en": "Induben Jhaveri"
+      },
+      "runBy": {
+        "gu": "તેમના પૌત્ર અંકિત ઝવેરી, ત્રીજી પેઢી",
+        "en": "Her grandson Ankit Jhaveri, the third generation"
+      },
+      "about": {
+        "gu": "એક ગૃહિણીએ ઘરના એક ઓરડામાંથી શરૂ કરેલો ખાખરાનો ધંધો, જે આજે દેશવિદેશમાં જાય છે.",
+        "en": "A khakhra business a homemaker began in one room of her house, now sold across India and abroad."
+      },
+      "story": {
+        "gu": "ઈન્દુબેન ઝવેરી ઘરે એકલાં રોજ પાંચ કિલો સુધી ખાખરા બનાવતાં. 1970માં તેઓ કામ મીઠાખળીમાં લઈ ગયાં.",
+        "en": "Induben Jhaveri made up to 5 kg of khakhra a day at home, by herself. In 1970 she moved the work to Mithakhali."
+      },
+      "since": 1965,
+      "mapQuery": "Induben Khakhrawala Navrangpura Ahmedabad",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=QeC_fO0fFsc",
+          "by": "Unadvised Traveller",
+          "title": {
+            "gu": "ઈન્દુબેન ખાખરાવાળા",
+            "en": "Induben Khakhrawala"
+          }
+        }
+      ],
+      "references": [
+        "The Better India - https://www.thebetterindia.com/297756/induben-jhaveri-khakhrawala-iconic-brands-gujarat-homemaker-woman-entrepreneur",
+        "Knocksense - https://www.knocksense.com/ahmedabad/induben-khakhrawala-amdavadis-staple-for-its-170-types-of-khakhras-namkeens-sweets-more",
+        "Indian Vlogs (YouTube) - https://www.youtube.com/watch?v=WaVNqhDpuTU"
+      ]
+    },
+    {
+      "id": "jamnadas-ghariwala",
+      "name": {
+        "gu": "શાહ જમનાદાસ સી. ઘારીવાળા",
+        "en": "Shah Jamnadas C. Ghariwala"
+      },
+      "city": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "region": "southGujarat",
+      "famousFor": {
+        "gu": "ઘારી",
+        "en": "Ghari"
+      },
+      "dishes": [
+        "surti-ghari"
+      ],
+      "address": {
+        "gu": "11/47, ચૌટા બજાર, સુરત 395003",
+        "en": "11/47 Chauta Bazar, Surat 395003"
+      },
+      "branches": {
+        "gu": "આનંદ મહાલ રોડ અને વરાછા",
+        "en": "Anand Mahal Road and Varachha"
+      },
+      "about": {
+        "gu": "ચૌટા બજારની ઘારીની જૂની દુકાન, જે પોતાને 1899થી ચાલતી ગણાવે છે. ચંદની પડવે અહીં ઘારી લેવા લાઇન લાગે છે.",
+        "en": "An old ghari shop in Chauta Bazar that gives 1899 as its start. People queue here for ghari at Chandni Padvo."
+      },
+      "featured": true,
+      "since": 1899,
+      "mapQuery": "Shah Jamnadas C Ghariwala Chauta Bazar Surat",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=qq1YqAUi3Ks",
+          "by": "Foodie Incarnate",
+          "title": {
+            "gu": "જમનાદાસની ઘારી કેવી રીતે બને છે",
+            "en": "How the ghari is made at Jamnadas"
+          }
+        }
+      ],
+      "references": [
+        "Maps of India business directory - https://business.mapsofindia.com/food-industry/confectionery/shah-jamnadas-c-ghariwala.html",
+        "Yappe - https://yappe.in/gujarat/surat/shah-jamnadas-c-ghariwala/2166514",
+        "Prateik Jagtap (YouTube) - https://www.youtube.com/watch?v=MeHRRUP2HbE"
+      ]
+    },
+    {
+      "id": "gopal-locho",
+      "name": {
+        "gu": "ગોપાલ લોચો",
+        "en": "Gopal Locho"
+      },
+      "city": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "region": "southGujarat",
+      "famousFor": {
+        "gu": "લોચો, માખણ અને ચીઝ સાથે પણ",
+        "en": "Locho, also with butter and cheese"
+      },
+      "dishes": [
+        "surti-locho"
+      ],
+      "address": {
+        "gu": "ખરાડી શેરી, મછરપુરા, સુરત",
+        "en": "Kharadi Sheri, Manchharpura, Surat"
+      },
+      "branches": {
+        "gu": "વરાછા",
+        "en": "Varachha"
+      },
+      "about": {
+        "gu": "સુરતની જાણીતી લોચાની દુકાન, જ્યાં લોચો માખણમાં ઉછાળીને ઉપર ચીઝ સાથે પણ પીરસાય છે.",
+        "en": "A well-known Surat locho shop, where locho also comes tossed in butter and topped with cheese."
+      },
+      "mapQuery": "Gopal Locho Manchharpura Surat",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=A3UFmwHgE3g",
+          "by": "Check In Surat",
+          "title": {
+            "gu": "ગોપાલ લોચો",
+            "en": "Gopal Locho"
+          }
+        }
+      ],
+      "references": [
+        "Roads & Kingdoms - https://roadsandkingdoms.com/2017/gopal-locho-khaman-house/",
+        "Yappe - https://yappe.in/gujarat/surat/gopal-locho/40445"
+      ]
+    },
+    {
+      "id": "jani-locho",
+      "name": {
+        "gu": "જાની લોચો એન્ડ ખમણ હાઉસ",
+        "en": "Jani Locho & Khaman House"
+      },
+      "city": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "region": "southGujarat",
+      "famousFor": {
+        "gu": "લોચો, અનેક સ્વાદમાં",
+        "en": "Locho, in many flavours"
+      },
+      "dishes": [
+        "surti-locho",
+        "khaman"
+      ],
+      "address": {
+        "gu": "પાર્લે પોઇન્ટ, સિટી લાઇટ, અઠવા, સુરત",
+        "en": "Parle Point, City Light, Athwa, Surat"
+      },
+      "about": {
+        "gu": "સાદા લોચા સાથે શેઝવાન, તંદૂરી અને પેરી-પેરી જેવા નવા સ્વાદના લોચા માટે જાણીતી દુકાન.",
+        "en": "Known for plain locho and for newer flavours such as Schezwan, tandoori and peri-peri."
+      },
+      "mapQuery": "Jani Locho House Parle Point Surat",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=LkZrMFwJCug",
+          "by": "Kabhi Khaya kya",
+          "title": {
+            "gu": "સુરતનો જાની લોચો",
+            "en": "Jani Locho of Surat"
+          }
+        }
+      ],
+      "references": [
+        "Slurrp - https://slurrp.com/article/locho-in-surat-history-types-and-5-must-visit-spots-1693924454702",
+        "Curly Tales - https://curlytales.com/watch/anushka-rathod-made-kamiya-jani-blind-taste-famous-lochos-in-surat-to-pick-her-favourite/"
+      ]
+    },
+    {
+      "id": "khalid-aloo-puri",
+      "name": {
+        "gu": "ખાલિદભાઈની આલુપુરી",
+        "en": "Khalidbhai's Aloo Puri"
+      },
+      "city": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "region": "southGujarat",
+      "famousFor": {
+        "gu": "રાંદેરી આલુપુરી",
+        "en": "Randeri aloo puri"
+      },
+      "address": {
+        "gu": "એમ.એમ.પી. શાળા સામે, ત્રણ બત્તી, પારસીવાડ રોડ, રાંદેર, સુરત",
+        "en": "Opposite MMP School, Teen Batti, Parsiwad Road, Rander, Surat"
+      },
+      "about": {
+        "gu": "રાંદેરની જાણીતી આલુપુરીની લારી. આલુપુરીની શરૂઆત અહીં થઈ કે નહીં તે વિશે મતભેદ છે.",
+        "en": "A well-known aloo puri stall in Rander. Whether aloo puri began here is disputed."
+      },
+      "mapQuery": "Khalid Aloo Puri Rander Surat",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=CSm74UZ6Bso",
+          "by": "Aamchi Mumbai",
+          "title": {
+            "gu": "સુરતની જાણીતી આલુપુરી",
+            "en": "The famous aloo puri of Surat"
+          }
+        }
+      ],
+      "references": [
+        "Yappe - https://yappe.in/gujarat/surat/khalid-aloopuri/399907",
+        "Spicing Your Life - https://www.spicingyourlife.com/randeri-aloo-puri/"
+      ]
+    },
+    {
+      "id": "mahakali-sev-usal",
+      "name": {
+        "gu": "મહાકાળી સેવ ઉસળ",
+        "en": "Mahakali Sev Usal"
+      },
+      "city": {
+        "gu": "વડોદરા",
+        "en": "Vadodara"
+      },
+      "region": "centralGujarat",
+      "famousFor": {
+        "gu": "સેવ ઉસળ, વીસથી વધુ જાતની",
+        "en": "Sev usal, in over twenty kinds"
+      },
+      "dishes": [
+        "sev-usal"
+      ],
+      "address": {
+        "gu": "પ્રથમેશ પ્લાઝા, પેલેસ રોડ, કીર્તિ સ્તંભ પાછળ, વડોદરા",
+        "en": "Prathmesh Plaza, Palace Road, behind Kirti Stambh, Vadodara"
+      },
+      "founder": {
+        "gu": "બે ભાઈઓ",
+        "en": "Two brothers"
+      },
+      "about": {
+        "gu": "બે ભાઈઓએ 1989માં લારીથી શરૂ કરેલી સેવ ઉસળની દુકાન, જે આજે રેસ્ટોરન્ટ છે. બટર અને ચીઝ સેવ ઉસળ પણ મળે છે.",
+        "en": "A sev usal stall two brothers started in 1989, now a restaurant. It also serves butter and cheese sev usal."
+      },
+      "featured": true,
+      "since": 1989,
+      "mapQuery": "Mahakali Sev Usal Kirti Stambh Vadodara",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=4i0MKyzxqdg",
+          "by": "Foodie Incarnate",
+          "title": {
+            "gu": "વડોદરાનું જય મહાકાળી સેવ ઉસળ",
+            "en": "Jay Mahakali Sev Usal of Vadodara"
+          }
+        }
+      ],
+      "references": [
+        "Curly Tales - https://curlytales.com/this-place-serves-over-20-varieties-of-sev-usal-in-vadodara",
+        "kamlesh Modi (YouTube) - https://www.youtube.com/watch?v=hNbAnKtsTPQ"
+      ]
+    },
+    {
+      "id": "jagdish-farshan",
+      "name": {
+        "gu": "જગદીશ ફરસાણ",
+        "en": "Jagdish Farshan"
+      },
+      "city": {
+        "gu": "વડોદરા",
+        "en": "Vadodara"
+      },
+      "region": "centralGujarat",
+      "famousFor": {
+        "gu": "લીલો ચેવડો અને ભાખરવડી",
+        "en": "Lilo chevdo and bhakharwadi"
+      },
+      "dishes": [
+        "lilo-chevdo"
+      ],
+      "branches": {
+        "gu": "ગુજરાતમાં 25થી વધુ દુકાનો, એરપોર્ટ પર પણ",
+        "en": "Over 25 shops in Gujarat, including airports"
+      },
+      "founder": {
+        "gu": "રાજા રતનલાલ કેશવલાલ કંદોઈ",
+        "en": "Raja Ratanlal Keshavlal Kandoi"
+      },
+      "runBy": {
+        "gu": "કંદોઈ પરિવારની ચોથી પેઢી; મેનેજિંગ ડિરેક્ટર આકાશ કંદોઈ",
+        "en": "The Kandoi family's fourth generation; managing director Aakash Kandoi"
+      },
+      "about": {
+        "gu": "1938માં વડોદરાના એક નાના ઘરમાંથી શરૂ થયેલું ફરસાણનું નામ, જે આજે ગુજરાતભરમાં જાણીતું છે.",
+        "en": "A farsan name that began in 1938 from a small home in Vadodara and is now known across Gujarat."
+      },
+      "featured": true,
+      "since": 1938,
+      "mapQuery": "Jagdish Farshan Vadodara",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=HYGq8fW-9jk",
+          "by": "HISTORY TV18",
+          "title": {
+            "gu": "વડોદરાનું જગદીશ ફરસાણ",
+            "en": "The iconic Jagdish Farshan of Vadodara"
+          }
+        }
+      ],
+      "references": [
+        "Jagdish Farshan - https://jagdishfarshan.com/blogs/news/legacy-of-the-brand-since-1938",
+        "Global Indian - https://www.globalindian.com/story/cover-story/aakash-kandoi-jagdish-farshan-global-journey/",
+        "Inc42 - https://inc42.com/company/jagdish-farshan/",
+        "Tapan Foodie (YouTube) - https://www.youtube.com/watch?v=Ao0x1QNYq4Y"
+      ]
+    },
+    {
+      "id": "duliram-pendawala",
+      "name": {
+        "gu": "દુલીરામ પેંડાવાળા",
+        "en": "Duliram Pendawala"
+      },
+      "city": {
+        "gu": "વડોદરા",
+        "en": "Vadodara"
+      },
+      "region": "centralGujarat",
+      "famousFor": {
+        "gu": "મથુરાના પેંડા",
+        "en": "Mathura-style penda"
+      },
+      "dishes": [
+        "deshi-penda"
+      ],
+      "address": {
+        "gu": "રાવપુરા ટાવર પાસે, વડોદરા",
+        "en": "Near Raopura Tower, Vadodara"
+      },
+      "about": {
+        "gu": "રાવપુરાની પેંડાની જૂની દુકાન. તેના પેંડા પર બનેલા અહેવાલો દુકાનને દોઢસો વર્ષથી વધુ જૂની ગણાવે છે.",
+        "en": "An old penda shop in Raopura. Reports on it put the shop at more than 150 years old."
+      },
+      "mapQuery": "Duliram Pendawala Raopura Vadodara",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=_aHY6_HIFVQ",
+          "by": "Foodie Incarnate",
+          "title": {
+            "gu": "દુલીરામના પેંડા કેવી રીતે બને છે",
+            "en": "How the Duliram penda is made"
+          }
+        }
+      ],
+      "references": [
+        "Divya Bhaskar (YouTube) - https://www.youtube.com/watch?v=HKF7Vnq3oMk",
+        "jigarPatel Vlogs (YouTube) - https://www.youtube.com/watch?v=v7T5PdpLIds"
+      ]
+    },
+    {
+      "id": "pyarelal-kachori",
+      "name": {
+        "gu": "પ્યારેલાલ કચોરીવાળા",
+        "en": "Pyarelal Kachoriwala"
+      },
+      "city": {
+        "gu": "વડોદરા",
+        "en": "Vadodara"
+      },
+      "region": "centralGujarat",
+      "famousFor": {
+        "gu": "ભેળ કચોરી",
+        "en": "Bhel kachori"
+      },
+      "address": {
+        "gu": "મુનશીની ગલી, ન્યાય મંદિર પાસે, વડોદરા",
+        "en": "Munshi's Lane, near Nyay Mandir, Vadodara"
+      },
+      "about": {
+        "gu": "ન્યાય મંદિર પાસેની જાણીતી કચોરીની દુકાન, જ્યાં કચોરી ભેળની જેમ ચટણીઓ અને સેવ સાથે પીરસાય છે.",
+        "en": "A well-known kachori shop near Nyay Mandir, where kachori is served like bhel, with chutneys and sev."
+      },
+      "mapQuery": "Pyarelal Kachori Nyay Mandir Vadodara",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=il945kKvIb4",
+          "by": "INDIA EAT MANIA",
+          "title": {
+            "gu": "વડોદરાની પ્યારેલાલની ભેળ કચોરી",
+            "en": "Pyarelal's bhel kachori, Vadodara"
+          }
+        }
+      ],
+      "references": [
+        "Krimesh Mehta (YouTube) - https://www.youtube.com/watch?v=FqKa-35uFkA",
+        "Veggie Paaji (YouTube) - https://www.youtube.com/watch?v=QE0U3699zcc"
+      ]
+    },
+    {
+      "id": "lachhubhai-pav-gathiya",
+      "name": {
+        "gu": "લચ્છુભાઈના પાઉં ગાંઠિયા",
+        "en": "Lachhubhai's Pav Gathiya"
+      },
+      "city": {
+        "gu": "ભાવનગર",
+        "en": "Bhavnagar"
+      },
+      "region": "saurashtra",
+      "famousFor": {
+        "gu": "પાઉં ગાંઠિયા",
+        "en": "Pav gathiya"
+      },
+      "dishes": [
+        "bhavnagari-gathiya"
+      ],
+      "address": {
+        "gu": "ઘોઘા સર્કલ, આંબાવાડી, કૃષ્ણનગર, ભાવનગર",
+        "en": "Ghogha Circle, Ambawadi, Krishnanagar, Bhavnagar"
+      },
+      "branches": {
+        "gu": "મહિલા કૉલેજ સર્કલ, મેઘાણી સર્કલ અને રૂપાણી સર્કલ",
+        "en": "Mahila College Circle, Meghani Circle and Rupani Circle"
+      },
+      "runBy": {
+        "gu": "પરિવારની ત્રીજી પેઢી",
+        "en": "The family's third generation"
+      },
+      "about": {
+        "gu": "પાઉંમાં તીખા ગાંઠિયા અને ડુંગળીની ચટણી ભરીને બનતા ભાવનગરના પાઉં ગાંઠિયા માટે જાણીતું નામ.",
+        "en": "A well-known name for Bhavnagar's pav gathiya: spicy gathiya and onion chutney in a soft bun."
+      },
+      "featured": true,
+      "mapQuery": "Lachhubhai Pav Gathiya Bhavnagar",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=SNoXnVyKFdE",
+          "by": "Kabhi Khaya kya",
+          "title": {
+            "gu": "લચ્છુભાઈના પાઉં ગાંઠિયા",
+            "en": "Lachhubhai's pav gathiya"
+          }
+        }
+      ],
+      "references": [
+        "District - https://www.district.in/dining/bhavnagar/lachhubhai-ganthiyawala-ganga-general-bakery-store-bhavnagar-locality",
+        "Wanderlog - https://wanderlog.com/place/details/10939080",
+        "jigarPatel Vlogs (YouTube) - https://www.youtube.com/watch?v=mqC7d_zfnYo"
+      ]
+    },
+    {
+      "id": "jay-siyaram-pendawala",
+      "name": {
+        "gu": "જય સીયારામ પેંડાવાળા",
+        "en": "Jay Siyaram Pendawala"
+      },
+      "city": {
+        "gu": "રાજકોટ",
+        "en": "Rajkot"
+      },
+      "region": "saurashtra",
+      "famousFor": {
+        "gu": "કેસર પેંડા અને શ્રીખંડ",
+        "en": "Kesar penda and shrikhand"
+      },
+      "dishes": [
+        "deshi-penda",
+        "shrikhand"
+      ],
+      "address": {
+        "gu": "યાજ્ઞિક રોડ, રાજકોટ",
+        "en": "Yagnik Road, Rajkot"
+      },
+      "about": {
+        "gu": "રાજકોટના પેંડાનું જાણીતું નામ; ખાસ કરીને કેસર પેંડા.",
+        "en": "A well-known name for Rajkot penda, the kesar penda above all."
+      },
+      "mapQuery": "Jay Siyaram Pendawala Yagnik Road Rajkot",
+      "references": [
+        "Outlook Traveller - https://www.outlookindia.com/traveller/things-to-do-in-rajkot",
+        "Three Best Rated - https://threebestrated.in/jaysiyaram-pendawala-sweet-shops-rajkot-gj-ZJloO"
+      ]
+    },
+    {
+      "id": "rasikbhai-chevdawala",
+      "name": {
+        "gu": "રસિકભાઈ ચેવડાવાળા",
+        "en": "Rasikbhai Chevdawala"
+      },
+      "city": {
+        "gu": "રાજકોટ",
+        "en": "Rajkot"
+      },
+      "region": "saurashtra",
+      "famousFor": {
+        "gu": "રાજકોટની લીલી ચટણી અને ચેવડો",
+        "en": "Rajkot green chutney and chevdo"
+      },
+      "dishes": [
+        "rajkot-ni-chatni"
+      ],
+      "address": {
+        "gu": "શ્યામ સુંદર, કોટેચા ચોક, કાલાવડ રોડ, રાજકોટ",
+        "en": "Shyam Sundar, Kotecha Chowk, Kalawad Road, Rajkot"
+      },
+      "branches": {
+        "gu": "રાજકોટ અને બીજાં શહેરોમાં અનેક દુકાનો",
+        "en": "Many shops in Rajkot and other cities"
+      },
+      "about": {
+        "gu": "રાજકોટની લીલી ચટણી માટે જાણીતું નામ; અહીં રોજ મોટા પ્રમાણમાં ચટણી બને છે.",
+        "en": "A well-known name for Rajkot's green chutney, made here in large batches every day."
+      },
+      "mapQuery": "Rasikbhai Chevdawala Kalawad Road Rajkot",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=bOZdQQAIIos",
+          "by": "Kabhi Khaya kya",
+          "title": {
+            "gu": "રાજકોટની રસિકભાઈની ચટણી",
+            "en": "Rasikbhai's chutney, Rajkot"
+          }
+        }
+      ],
+      "references": [
+        "Wanderlog - https://wanderlog.com/place/details/2678369/rasikbhai-chevdawala"
+      ]
+    },
+    {
+      "id": "gordhanbhai-chevdawala",
+      "name": {
+        "gu": "મધુભાઈ ગોરધનભાઈ ચેવડાવાળા",
+        "en": "Madhubhai Gordhanbhai Chevdawala"
+      },
+      "city": {
+        "gu": "રાજકોટ",
+        "en": "Rajkot"
+      },
+      "region": "saurashtra",
+      "famousFor": {
+        "gu": "ચેવડો અને લીલી ચટણી",
+        "en": "Chevdo and green chutney"
+      },
+      "dishes": [
+        "rajkot-ni-chatni"
+      ],
+      "about": {
+        "gu": "રાજકોટનો ચેવડો અને \"ગોરધનભાઈની ચટણી\" નામે જાણીતી લીલી ચટણી.",
+        "en": "Rajkot chevdo, and the green chutney known as \"Gordhanbhai's chutney\"."
+      },
+      "mapQuery": "Gordhanbhai Chevdawala Rajkot",
+      "references": [
+        "Outlook Traveller - https://www.outlookindia.com/traveller/cuisine/indias-culinary-heritage-gujarati-cuisine/",
+        "Silver Spoon Hiru's Kitchen (YouTube) - https://www.youtube.com/watch?v=0nEdjiWSOAU"
+      ]
+    },
+    {
+      "id": "dilipbhai-ghughra",
+      "name": {
+        "gu": "દિલીપભાઈના ઘૂઘરા",
+        "en": "Dilipbhai's Ghughra"
+      },
+      "city": {
+        "gu": "જામનગર",
+        "en": "Jamnagar"
+      },
+      "region": "saurashtra",
+      "famousFor": {
+        "gu": "તીખા ઘૂઘરા અને ચટણી",
+        "en": "Tikha ghughra and chutney"
+      },
+      "dishes": [
+        "jamnagari-tikha-ghughra"
+      ],
+      "address": {
+        "gu": "જૂનો સોની બજાર રોડ, ચાંદી બજાર, જામનગર",
+        "en": "Old Soni Bazaar Road, Chandi Bazaar, Jamnagar"
+      },
+      "about": {
+        "gu": "જામનગરની ઘૂઘરાની સૌથી જૂની દુકાનોમાંની એક, તેની ચટણી માટે ખાસ જાણીતી.",
+        "en": "One of the oldest ghughra shops in Jamnagar, known above all for its chutney."
+      },
+      "featured": true,
+      "mapQuery": "Dilipbhai Ghughra Chandi Bazaar Jamnagar",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=D9xLlQAC3Sg",
+          "by": "Kabhi Khaya kya",
+          "title": {
+            "gu": "દિલીપભાઈના ઘૂઘરા",
+            "en": "Dilipbhai's ghughra"
+          }
+        }
+      ],
+      "references": [
+        "Yappe - https://yappe.in/gujarat/jamnagar/dilipbhai-ghughara-wala/77317",
+        "kamlesh Modi (YouTube) - https://www.youtube.com/watch?v=I9cr-xoQI38"
+      ]
+    },
+    {
+      "id": "jain-vijay-farsan",
+      "name": {
+        "gu": "જૈન વિજય ફરસાણ માર્ટ",
+        "en": "Jain Vijay Farsan Mart"
+      },
+      "city": {
+        "gu": "જામનગર",
+        "en": "Jamnagar"
+      },
+      "region": "saurashtra",
+      "famousFor": {
+        "gu": "સૂકી (ડ્રાયફ્રૂટ) કચોરી",
+        "en": "Dry fruit kachori"
+      },
+      "address": {
+        "gu": "ઓશવાળ કૉલોની, સુમેર ક્લબ રોડ, જામનગર",
+        "en": "Oshwal Colony, Summair Club Road, Jamnagar"
+      },
+      "about": {
+        "gu": "જામનગરની સૂકી કચોરી માટે જાણીતી ફરસાણની દુકાન; અહીં રોજ મોટા પ્રમાણમાં કચોરી બને છે.",
+        "en": "A farsan shop known for Jamnagar's dry kachori, made here in large batches every day."
+      },
+      "mapQuery": "Jain Vijay Farsan Mart Jamnagar",
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=I0ULFiv7iZ8",
+          "by": "Kabhi Khaya kya",
+          "title": {
+            "gu": "જૈન વિજયની સૂકી કચોરી",
+            "en": "Jain Vijay's dry kachori"
+          }
+        }
+      ],
+      "references": [
+        "Wanderlog - https://wanderlog.com/place/details/10187146/jain-vijay-farsan-mart",
+        "INDIA EAT MANIA (YouTube) - https://www.youtube.com/watch?v=Agx4WGI-j70"
+      ]
+    },
+    {
+      "id": "hj-vyas-mithaiwala",
+      "name": {
+        "gu": "એચ. જે. વ્યાસ મીઠાઈવાળા",
+        "en": "H. J. Vyas Mithaiwala"
+      },
+      "city": {
+        "gu": "જામનગર",
+        "en": "Jamnagar"
+      },
+      "region": "saurashtra",
+      "famousFor": {
+        "gu": "સૂકી કચોરી અને મીઠાઈ",
+        "en": "Dry kachori and sweets"
+      },
+      "address": {
+        "gu": "સેન્ટ્રલ બેંક રોડ, જામનગર",
+        "en": "Central Bank Road, Jamnagar"
+      },
+      "about": {
+        "gu": "જામનગરની હજી ચાલતી સૌથી જૂની મીઠાઈની દુકાનોમાંની એક.",
+        "en": "One of the oldest sweet shops in Jamnagar still in business."
+      },
+      "mapQuery": "H J Vyas Mithaiwala Jamnagar",
+      "references": [
+        "Yappe - https://yappe.in/gujarat/jamnagar/h-j-vyas/519486",
+        "Tripoto - https://www.tripoto.com/jamnagar/trips/jamnagar-in-a-jiffy-9096"
+      ]
+    },
+    {
+      "id": "mandvi-double-roti-vala",
+      "name": {
+        "gu": "માંડવી ડબલ રોટીવાળા",
+        "en": "Mandvi Double Roti Vala"
+      },
+      "city": {
+        "gu": "ભુજ",
+        "en": "Bhuj"
+      },
+      "region": "kutch",
+      "famousFor": {
+        "gu": "દાબેલી (ડબલ રોટી)",
+        "en": "Dabeli (double roti)"
+      },
+      "dishes": [
+        "kutchi-dabeli"
+      ],
+      "address": {
+        "gu": "જૂના બસ સ્ટેશનની બહાર, ભુજ",
+        "en": "Outside the old bus station, Bhuj"
+      },
+      "about": {
+        "gu": "ભુજની જાણીતી દાબેલીની લારી. કચ્છમાં દાબેલીને \"ડબલ રોટી\" પણ કહે છે, અને માંડવી ઉપરાંત ભુજ પણ દાબેલી માટે જાણીતું છે.",
+        "en": "A well-known dabeli stall in Bhuj. In Kutch dabeli is also called \"double roti\", and Bhuj is known for it as well as Mandvi."
+      },
+      "mapQuery": "Mandvi Double Roti Vala Bhuj",
+      "references": [
+        "Wanderlog - https://wanderlog.com/place/details/11686397/mandvi-double-roti-vala",
+        "Kachchh district - https://kachchh.nic.in/?p=27626"
+      ]
+    }
+  ]
+}
