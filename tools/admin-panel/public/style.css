@@ -187,6 +187,10 @@ table.items { width: 100%; border-collapse: collapse; }
   background: var(--dmaroon); color: #fff; padding: 8px 10px 8px 16px; border-radius: 12px; box-shadow: 0 6px 20px rgba(0, 0, 0, .18);
 }
 .bulk.show { display: flex; }
+.selbar { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; padding: 6px 2px; }
+.selall { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.selall input, input.selall-box { width: 18px; height: 18px; accent-color: var(--dmaroon); cursor: pointer; }
+.bulk .btn.small.ghost { padding: 4px 10px; }
 .bulk .btn.ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .35); }
 .bulk .btn { background: var(--gold); color: var(--dmaroon); }
 .bulk .btn.danger { color: #ffd0cc; }

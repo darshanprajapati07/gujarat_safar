@@ -7,6 +7,7 @@ import { clientStore } from './clientStore.js';
 import { h } from './dom.js';
 import { buildEditor } from './forms.js';
 import { icon } from './icons.js';
+import { selectionState, setAll } from './select.mjs';
 import { findDraftMedia, promote, replaceUrls, uploadDraft } from './media.js';
 import { SCHEMAS, REGIONS } from '../../admin/src/schema.js';
 import { mediaProblem } from '../../admin/src/validate.js';
@@ -244,14 +245,38 @@ const head = (title, sub, ...actions) => h('div', { class: 'pagehead' },
   h('div', {}, h('h1', {}, title), sub && h('p', { class: 'sub' }, sub)),
   h('div', { class: 'actions' }, ...actions));
 
-function bulkBar() {
+/**
+ * "Select all" ticks every item the list is showing now, so filter first
+ * (say, to Drafts) and then select them all. Ticking it again clears them.
+ */
+function selectAllBox(rows, { label = true } = {}) {
+  const keys = rows.map((r) => r.key);
+  const look = selectionState(state.selected, keys);
+  const box = h('input', {
+    type: 'checkbox',
+    class: 'selall-box',
+    'aria-label': `Select all ${keys.length} shown`,
+    checked: look.checked,
+    disabled: keys.length === 0,
+    onchange: (e) => { setAll(state.selected, keys, e.target.checked); render(); },
+  });
+  box.indeterminate = look.indeterminate;
+  box.dataset.keys = JSON.stringify(keys);
+  return label ? h('label', { class: 'selall' }, box, ` Select all (${keys.length})`) : box;
+}
+
+function bulkBar(rows = []) {
   const verifier = state.role === 'verifier';
-  return h('div', { class: 'bulk', id: 'bulk' },
-    h('span', { id: 'bulkcount' }, ''),
-    h('span', { class: 'grow' }),
-    h('button', { class: 'btn ghost', onclick: () => act('submit') }, 'Submit for review'),
-    verifier && h('button', { class: 'btn', onclick: () => act('verify') }, '✓ Verify & publish'),
-    verifier && h('button', { class: 'btn ghost danger', onclick: () => act('unpublish') }, 'Unpublish'));
+  return h('div', { class: 'bulkwrap' },
+    rows.length > 0 && h('div', { class: 'selbar' }, selectAllBox(rows),
+      h('span', { class: 'hint' }, 'Ticks every item shown below. Use the filters first to narrow it down.')),
+    h('div', { class: 'bulk', id: 'bulk' },
+      h('span', { id: 'bulkcount' }, ''),
+      h('button', { class: 'btn small ghost', onclick: () => { state.selected.clear(); render(); } }, 'Clear'),
+      h('span', { class: 'grow' }),
+      h('button', { class: 'btn ghost', onclick: () => act('submit') }, 'Submit for review'),
+      verifier && h('button', { class: 'btn', onclick: () => act('verify') }, '✓ Verify & publish'),
+      verifier && h('button', { class: 'btn ghost danger', onclick: () => act('unpublish') }, 'Unpublish')));
 }
 function paintBulk() {
   const bar = document.getElementById('bulk');
@@ -259,6 +284,12 @@ function paintBulk() {
   const n = state.selected.size;
   bar.classList.toggle('show', n > 0);
   document.getElementById('bulkcount').textContent = `${n} selected`;
+  // Keep each "Select all" box in step with single ticks.
+  for (const b of document.querySelectorAll('input.selall-box')) {
+    const look = selectionState(state.selected, JSON.parse(b.dataset.keys || '[]'));
+    b.checked = look.checked;
+    b.indeterminate = look.indeterminate;
+  }
 }
 
 /* ---------- login ---------- */
@@ -454,10 +485,10 @@ function renderItems() {
       ...COLLECTIONS.filter((c) => counts[c]).map((c) => chip(c, LABELS[c], counts[c]))),
     h('div', { class: 'toolbar' }, search, stage, h('span', { class: 'grow' }),
       h('button', { class: 'btn ghost', onclick: refresh }, '↻ Refresh')),
-    bulkBar(),
+    bulkBar(list),
     list.length
       ? h('div', { class: 'scroll' }, h('table', { class: 'items' },
-        h('thead', {}, h('tr', {}, ...['', '', 'Title', 'Type', 'Stage', 'In the app', 'Updated', ''].map((t) => h('th', {}, t)))),
+        h('thead', {}, h('tr', {}, h('th', {}, selectAllBox(list, { label: false })), ...['', 'Title', 'Type', 'Stage', 'In the app', 'Updated', ''].map((t) => h('th', {}, t)))),
         h('tbody', {}, ...list.map((r) => h('tr', {},
           h('td', {}, check(r)),
           h('td', {}, thumb(imageOf(r.data))),
@@ -505,7 +536,7 @@ function renderEvents() {
       h('button', { class: 'btn', onclick: () => openEditor('events', null) }, '+ New festival')),
     h('div', { class: 'toolbar' }, h('div', { class: 'segs' }, seg('upcoming', 'Upcoming'), seg('past', 'Past'), seg('all', 'All')),
       h('span', { class: 'grow' }), h('span', { class: 'hint' }, `${all.filter((r) => r.live).length} live · ${all.filter((r) => !r.live).length} not yet in the app`)),
-    bulkBar(),
+    bulkBar(list),
     ...months.map((ym) => h('section', { class: 'month' },
       h('h2', {}, monthName(ym)),
       groups.get(ym).length
@@ -539,7 +570,7 @@ function renderRoutes() {
         h('li', {}, 'Add stops to Day 1, Day 2… in visiting order (up to 5 days). Start typing a name to find it.'),
         h('li', {}, 'Submit, then a verifier publishes it. Its stops must already be published, or be verified in the same batch.'),
         h('li', {}, 'It appears on that region\'s page and in My trips. Users get their own copy to change.'))),
-    bulkBar(),
+    bulkBar(list),
     list.length
       ? h('div', { class: 'routegrid' }, ...list.map((r) => {
         const days = daysOf(r.data);
@@ -592,7 +623,7 @@ function renderMusic() {
       class: `fchip${col === c ? ' on' : ''}`,
       onclick: () => { state.music = c; render(); },
     }, t, h('span', {}, String(of(c).length))))),
-    bulkBar(),
+    bulkBar(list),
     list.length
       ? h('div', { class: 'routegrid' }, ...list.map((r) => h('div', { class: 'routecard' },
         h('div', { class: 'cover' }, imageOf(r.data) ? h('img', { src: imageOf(r.data), alt: '' }) : h('div', { class: 'ph' }, icon(r.col === 'singers' ? 'person' : 'music')),
@@ -639,7 +670,7 @@ function renderFood() {
       class: `fchip${tab === c ? ' on' : ''}`,
       onclick: () => { state.food = c; render(); },
     }, t, h('span', {}, String((c === 'dishes' ? dishes : stalls).length))))),
-    bulkBar(),
+    bulkBar(list),
     list.length
       ? h('div', { class: 'routegrid' }, ...list.map((r) => h('div', { class: 'routecard' },
         h('div', { class: 'cover' }, imageOf(r.data) ? h('img', { src: imageOf(r.data), alt: '' }) : h('div', { class: 'ph' }, icon('food')),
