@@ -26,6 +26,7 @@ class LibrarySnapshot {
     'music_library_v1': <String>['kind', 'id'],
     'dance_progress_v1': <String>['kind', 'id'],
     'food_progress_v1': <String>['kind', 'id'],
+    'literature_shelf_v1': <String>['kind', 'id'],
   };
 
   static const int journeyMax = 500;

@@ -324,6 +324,10 @@ test('dishes tasted can be backed up', async () => {
   await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup({ food_progress_v1: '[]' })));
 });
 
+test('the literature shelf can be backed up', async () => {
+  await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup({ literature_shelf_v1: '[]' })));
+});
+
 test('the music library can be backed up', async () => {
   await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup({ music_library_v1: '[]' })));
 });

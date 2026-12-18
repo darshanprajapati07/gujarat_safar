@@ -329,7 +329,7 @@ abstract class AppLocalizations {
   /// No description provided for @catLiterature.
   ///
   /// In gu, this message translates to:
-  /// **'લોકસાહિત્ય'**
+  /// **'સાહિત્ય'**
   String get catLiterature;
 
   /// No description provided for @catFestivals.
@@ -6931,6 +6931,960 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'કોઈ પ્રખ્યાત દુકાન બાકી છે? જણાવો'**
   String get stallSuggest;
+
+  /// No description provided for @litEraPragNarsinh.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રાગ્-નરસિંહ યુગ'**
+  String get litEraPragNarsinh;
+
+  /// No description provided for @litEraBhakti.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભક્તિ યુગ'**
+  String get litEraBhakti;
+
+  /// No description provided for @litEraSudharak.
+  ///
+  /// In gu, this message translates to:
+  /// **'સુધારક યુગ'**
+  String get litEraSudharak;
+
+  /// No description provided for @litEraPandit.
+  ///
+  /// In gu, this message translates to:
+  /// **'પંડિત યુગ'**
+  String get litEraPandit;
+
+  /// No description provided for @litEraGandhi.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગાંધી યુગ'**
+  String get litEraGandhi;
+
+  /// No description provided for @litEraAnuGandhi.
+  ///
+  /// In gu, this message translates to:
+  /// **'અનુગાંધી યુગ'**
+  String get litEraAnuGandhi;
+
+  /// No description provided for @litEraAdhunik.
+  ///
+  /// In gu, this message translates to:
+  /// **'આધુનિક યુગ'**
+  String get litEraAdhunik;
+
+  /// No description provided for @litEraAnuAdhunik.
+  ///
+  /// In gu, this message translates to:
+  /// **'અનુઆધુનિક યુગ'**
+  String get litEraAnuAdhunik;
+
+  /// No description provided for @litEraAlsoPragNarsinh.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાસ અને ફાગુનો સમય'**
+  String get litEraAlsoPragNarsinh;
+
+  /// No description provided for @litEraAlsoBhakti.
+  ///
+  /// In gu, this message translates to:
+  /// **'નરસિંહ યુગ'**
+  String get litEraAlsoBhakti;
+
+  /// No description provided for @litEraAlsoSudharak.
+  ///
+  /// In gu, this message translates to:
+  /// **'નર્મદ યુગ'**
+  String get litEraAlsoSudharak;
+
+  /// No description provided for @litEraAlsoPandit.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગોવર્ધન યુગ'**
+  String get litEraAlsoPandit;
+
+  /// No description provided for @litEraAlsoGandhi.
+  ///
+  /// In gu, this message translates to:
+  /// **'સત્ય અને સાદગી'**
+  String get litEraAlsoGandhi;
+
+  /// No description provided for @litEraAlsoAnuGandhi.
+  ///
+  /// In gu, this message translates to:
+  /// **'કવિતાનો યુગ'**
+  String get litEraAlsoAnuGandhi;
+
+  /// No description provided for @litEraAlsoAdhunik.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવા પ્રયોગો'**
+  String get litEraAlsoAdhunik;
+
+  /// No description provided for @litEraAlsoAnuAdhunik.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજનો અવાજ'**
+  String get litEraAlsoAnuAdhunik;
+
+  /// No description provided for @litYears.
+  ///
+  /// In gu, this message translates to:
+  /// **'{from}–{to}'**
+  String litYears(int from, int to);
+
+  /// No description provided for @litYearsSince.
+  ///
+  /// In gu, this message translates to:
+  /// **'{from}થી આજ સુધી'**
+  String litYearsSince(int from);
+
+  /// No description provided for @litKindWriter.
+  ///
+  /// In gu, this message translates to:
+  /// **'સર્જક'**
+  String get litKindWriter;
+
+  /// No description provided for @litKindWork.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃતિ'**
+  String get litKindWork;
+
+  /// No description provided for @litKindForm.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્વરૂપ'**
+  String get litKindForm;
+
+  /// No description provided for @litKindEra.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુગ'**
+  String get litKindEra;
+
+  /// No description provided for @litKindAward.
+  ///
+  /// In gu, this message translates to:
+  /// **'સન્માન'**
+  String get litKindAward;
+
+  /// No description provided for @litKindInstitution.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંસ્થા'**
+  String get litKindInstitution;
+
+  /// No description provided for @litFamilyVerse.
+  ///
+  /// In gu, this message translates to:
+  /// **'પદ્ય'**
+  String get litFamilyVerse;
+
+  /// No description provided for @litFamilyFiction.
+  ///
+  /// In gu, this message translates to:
+  /// **'કથા'**
+  String get litFamilyFiction;
+
+  /// No description provided for @litFamilyStage.
+  ///
+  /// In gu, this message translates to:
+  /// **'રંગભૂમિ'**
+  String get litFamilyStage;
+
+  /// No description provided for @litFamilyProse.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગદ્ય'**
+  String get litFamilyProse;
+
+  /// No description provided for @litFamilyFolk.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોક અને બાળ'**
+  String get litFamilyFolk;
+
+  /// No description provided for @litFamilyScholarship.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોશ અને વિદ્યા'**
+  String get litFamilyScholarship;
+
+  /// No description provided for @litFormPad.
+  ///
+  /// In gu, this message translates to:
+  /// **'પદ'**
+  String get litFormPad;
+
+  /// No description provided for @litFormBhajan.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભજન'**
+  String get litFormBhajan;
+
+  /// No description provided for @litFormPrabhatiyu.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રભાતિયું'**
+  String get litFormPrabhatiyu;
+
+  /// No description provided for @litFormGarbi.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગરબી'**
+  String get litFormGarbi;
+
+  /// No description provided for @litFormAkhyan.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખ્યાન'**
+  String get litFormAkhyan;
+
+  /// No description provided for @litFormRas.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાસ'**
+  String get litFormRas;
+
+  /// No description provided for @litFormPhagu.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફાગુ'**
+  String get litFormPhagu;
+
+  /// No description provided for @litFormChhappa.
+  ///
+  /// In gu, this message translates to:
+  /// **'છપ્પા'**
+  String get litFormChhappa;
+
+  /// No description provided for @litFormDuho.
+  ///
+  /// In gu, this message translates to:
+  /// **'દુહો'**
+  String get litFormDuho;
+
+  /// No description provided for @litFormKhandkavya.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખંડકાવ્ય'**
+  String get litFormKhandkavya;
+
+  /// No description provided for @litFormSonnet.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૉનેટ'**
+  String get litFormSonnet;
+
+  /// No description provided for @litFormGeet.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીત'**
+  String get litFormGeet;
+
+  /// No description provided for @litFormGhazal.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગઝલ'**
+  String get litFormGhazal;
+
+  /// No description provided for @litFormKavita.
+  ///
+  /// In gu, this message translates to:
+  /// **'કવિતા'**
+  String get litFormKavita;
+
+  /// No description provided for @litFormNovel.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવલકથા'**
+  String get litFormNovel;
+
+  /// No description provided for @litFormShortStory.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટૂંકી વાર્તા'**
+  String get litFormShortStory;
+
+  /// No description provided for @litFormPlay.
+  ///
+  /// In gu, this message translates to:
+  /// **'નાટક'**
+  String get litFormPlay;
+
+  /// No description provided for @litFormBhavai.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભવાઈ'**
+  String get litFormBhavai;
+
+  /// No description provided for @litFormEssay.
+  ///
+  /// In gu, this message translates to:
+  /// **'નિબંધ'**
+  String get litFormEssay;
+
+  /// No description provided for @litFormHumour.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાસ્ય'**
+  String get litFormHumour;
+
+  /// No description provided for @litFormAutobiography.
+  ///
+  /// In gu, this message translates to:
+  /// **'આત્મકથા'**
+  String get litFormAutobiography;
+
+  /// No description provided for @litFormBiography.
+  ///
+  /// In gu, this message translates to:
+  /// **'જીવનચરિત્ર'**
+  String get litFormBiography;
+
+  /// No description provided for @litFormCriticism.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિવેચન'**
+  String get litFormCriticism;
+
+  /// No description provided for @litFormChildren.
+  ///
+  /// In gu, this message translates to:
+  /// **'બાળસાહિત્ય'**
+  String get litFormChildren;
+
+  /// No description provided for @litFormFolk.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકસાહિત્ય'**
+  String get litFormFolk;
+
+  /// No description provided for @litFormTravel.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રવાસ'**
+  String get litFormTravel;
+
+  /// No description provided for @litFormDictionary.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોશ'**
+  String get litFormDictionary;
+
+  /// No description provided for @litFormGrammar.
+  ///
+  /// In gu, this message translates to:
+  /// **'વ્યાકરણ'**
+  String get litFormGrammar;
+
+  /// No description provided for @litFormJournalism.
+  ///
+  /// In gu, this message translates to:
+  /// **'પત્રકારત્વ'**
+  String get litFormJournalism;
+
+  /// No description provided for @litFormTranslation.
+  ///
+  /// In gu, this message translates to:
+  /// **'અનુવાદ'**
+  String get litFormTranslation;
+
+  /// No description provided for @litHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતી સાહિત્ય'**
+  String get litHeroTitle;
+
+  /// No description provided for @litHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજાર વર્ષની કલમ: જૈન સાધુઓના રાસથી નરસિંહનાં પ્રભાતિયાં, સરસ્વતીચંદ્ર અને આજની ગઝલ સુધી.'**
+  String get litHeroBody;
+
+  /// No description provided for @litStatWriters.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} સર્જકો} =1{1 સર્જક} other{{n} સર્જકો}}'**
+  String litStatWriters(int n);
+
+  /// No description provided for @litStatWorks.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} કૃતિઓ} =1{1 કૃતિ} other{{n} કૃતિઓ}}'**
+  String litStatWorks(int n);
+
+  /// No description provided for @litWriters.
+  ///
+  /// In gu, this message translates to:
+  /// **'સર્જકો'**
+  String get litWriters;
+
+  /// No description provided for @litWorks.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃતિઓ'**
+  String get litWorks;
+
+  /// No description provided for @litQuiz.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણે લખ્યું?'**
+  String get litQuiz;
+
+  /// No description provided for @litEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાહિત્યનાં પાનાં હજી ખૂલી રહ્યાં છે'**
+  String get litEmptyTitle;
+
+  /// No description provided for @litEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'સર્જકો અને કૃતિઓ ચકાસાઈને અહીં આવશે.'**
+  String get litEmptyBody;
+
+  /// No description provided for @litLineTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજની પંક્તિ'**
+  String get litLineTitle;
+
+  /// No description provided for @litLineMeaning.
+  ///
+  /// In gu, this message translates to:
+  /// **'અર્થ'**
+  String get litLineMeaning;
+
+  /// No description provided for @litLineBy.
+  ///
+  /// In gu, this message translates to:
+  /// **'— {name}'**
+  String litLineBy(String name);
+
+  /// No description provided for @litLineShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'{line}\n— {name}\n\nગુજરાત સફર'**
+  String litLineShare(String line, String name);
+
+  /// No description provided for @litJourneyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાહિત્યની સફર'**
+  String get litJourneyTitle;
+
+  /// No description provided for @litJourneyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુગ પસંદ કરો: તે સમયના સર્જકો અને કૃતિઓ જુઓ.'**
+  String get litJourneyBody;
+
+  /// No description provided for @litEraOpen.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યુગ વિશે વાંચો'**
+  String get litEraOpen;
+
+  /// No description provided for @litEraEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યુગના સર્જકો હજી ઉમેરાઈ રહ્યા છે.'**
+  String get litEraEmpty;
+
+  /// No description provided for @litClassicsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'અમર કૃતિઓ'**
+  String get litClassicsTitle;
+
+  /// No description provided for @litFirstsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેલું કોણ?'**
+  String get litFirstsTitle;
+
+  /// No description provided for @litFirstsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતી સાહિત્યમાં જે પહેલી વાર બન્યું.'**
+  String get litFirstsBody;
+
+  /// No description provided for @litFormsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાહિત્યનાં સ્વરૂપો'**
+  String get litFormsTitle;
+
+  /// No description provided for @litFormsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'પદ, આખ્યાન, ગઝલ, નવલકથા: દરેક સ્વરૂપની પોતાની રીત.'**
+  String get litFormsBody;
+
+  /// No description provided for @litAwardsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાહિત્યનાં સન્માન'**
+  String get litAwardsTitle;
+
+  /// No description provided for @litInstitutionsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાહિત્ય સંસ્થાઓ'**
+  String get litInstitutionsTitle;
+
+  /// No description provided for @litQuizCardTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણે લખ્યું?'**
+  String get litQuizCardTitle;
+
+  /// No description provided for @litQuizCardBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃતિ, પંક્તિ કે ઉપનામ પરથી સર્જક ઓળખો.'**
+  String get litQuizCardBody;
+
+  /// No description provided for @litQuizStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'રમો'**
+  String get litQuizStart;
+
+  /// No description provided for @litShelfTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી છાજલી'**
+  String get litShelfTitle;
+
+  /// No description provided for @litShelfRead.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} વાંચી} =1{1 વાંચી} other{{n} વાંચી}}'**
+  String litShelfRead(int n);
+
+  /// No description provided for @litShelfToRead.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} વાંચવી છે} =1{1 વાંચવી છે} other{{n} વાંચવી છે}}'**
+  String litShelfToRead(int n);
+
+  /// No description provided for @litShelfLoved.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} પ્રિય સર્જકો} =1{1 પ્રિય સર્જક} other{{n} પ્રિય સર્જકો}}'**
+  String litShelfLoved(int n);
+
+  /// No description provided for @litShelfEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃતિ પર \"વાંચવી છે\" દબાવો: તે અહીં રહેશે.'**
+  String get litShelfEmpty;
+
+  /// No description provided for @litMarkRead.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાંચી'**
+  String get litMarkRead;
+
+  /// No description provided for @litMarkToRead.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાંચવી છે'**
+  String get litMarkToRead;
+
+  /// No description provided for @litMarkLoved.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રિય'**
+  String get litMarkLoved;
+
+  /// No description provided for @litSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ, ઉપનામ, કૃતિ કે ગામ શોધો'**
+  String get litSearchHint;
+
+  /// No description provided for @litSearchClear.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધ સાફ કરો'**
+  String get litSearchClear;
+
+  /// No description provided for @litNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ શોધ સાથે કંઈ મળ્યું નહીં.'**
+  String get litNoMatch;
+
+  /// No description provided for @litAllAges.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા યુગ'**
+  String get litAllAges;
+
+  /// No description provided for @litFilterAge.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુગ'**
+  String get litFilterAge;
+
+  /// No description provided for @litFilterForm.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્વરૂપ'**
+  String get litFilterForm;
+
+  /// No description provided for @litIndex.
+  ///
+  /// In gu, this message translates to:
+  /// **'અક્ષર પ્રમાણે'**
+  String get litIndex;
+
+  /// No description provided for @litIndexLetter.
+  ///
+  /// In gu, this message translates to:
+  /// **'{letter}થી શરૂ થતાં નામ'**
+  String litIndexLetter(String letter);
+
+  /// No description provided for @litUndated.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુગ નક્કી નથી'**
+  String get litUndated;
+
+  /// No description provided for @litFactsPen.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉપનામ'**
+  String get litFactsPen;
+
+  /// No description provided for @litFactsLife.
+  ///
+  /// In gu, this message translates to:
+  /// **'જીવન'**
+  String get litFactsLife;
+
+  /// No description provided for @litFactsBorn.
+  ///
+  /// In gu, this message translates to:
+  /// **'જન્મ'**
+  String get litFactsBorn;
+
+  /// No description provided for @litFactsAge.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુગ'**
+  String get litFactsAge;
+
+  /// No description provided for @litFactsForms.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્વરૂપો'**
+  String get litFactsForms;
+
+  /// No description provided for @litFactsBy.
+  ///
+  /// In gu, this message translates to:
+  /// **'સર્જક'**
+  String get litFactsBy;
+
+  /// No description provided for @litFactsYear.
+  ///
+  /// In gu, this message translates to:
+  /// **'વર્ષ'**
+  String get litFactsYear;
+
+  /// No description provided for @litFactsForm.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્વરૂપ'**
+  String get litFactsForm;
+
+  /// No description provided for @litFactsSince.
+  ///
+  /// In gu, this message translates to:
+  /// **'શરૂઆત'**
+  String get litFactsSince;
+
+  /// No description provided for @litFactsFounded.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થાપના'**
+  String get litFactsFounded;
+
+  /// No description provided for @litFactsPlace.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળ'**
+  String get litFactsPlace;
+
+  /// No description provided for @litLifeSpan.
+  ///
+  /// In gu, this message translates to:
+  /// **'{born}–{died}'**
+  String litLifeSpan(int born, int died);
+
+  /// No description provided for @litLifeBorn.
+  ///
+  /// In gu, this message translates to:
+  /// **'જન્મ {born}'**
+  String litLifeBorn(int born);
+
+  /// No description provided for @litLifeDied.
+  ///
+  /// In gu, this message translates to:
+  /// **'અવસાન {died}'**
+  String litLifeDied(int died);
+
+  /// No description provided for @litFirstBadge.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેલી વાર'**
+  String get litFirstBadge;
+
+  /// No description provided for @litLinesTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદગાર પંક્તિઓ'**
+  String get litLinesTitle;
+
+  /// No description provided for @litWorksTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃતિઓ'**
+  String get litWorksTitle;
+
+  /// No description provided for @litKnownWorks.
+  ///
+  /// In gu, this message translates to:
+  /// **'જાણીતી કૃતિઓ'**
+  String get litKnownWorks;
+
+  /// No description provided for @litLifeLineTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'જીવનરેખા'**
+  String get litLifeLineTitle;
+
+  /// No description provided for @litLifeLineBorn.
+  ///
+  /// In gu, this message translates to:
+  /// **'જન્મ'**
+  String get litLifeLineBorn;
+
+  /// No description provided for @litLifeLineDied.
+  ///
+  /// In gu, this message translates to:
+  /// **'અવસાન'**
+  String get litLifeLineDied;
+
+  /// No description provided for @litAwardsOf.
+  ///
+  /// In gu, this message translates to:
+  /// **'સન્માન'**
+  String get litAwardsOf;
+
+  /// No description provided for @litReadOnline.
+  ///
+  /// In gu, this message translates to:
+  /// **'મફત ઓનલાઇન વાંચો'**
+  String get litReadOnline;
+
+  /// No description provided for @litReadOnlineNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'પુસ્તક બહારની વેબસાઇટ પર ખૂલશે.'**
+  String get litReadOnlineNote;
+
+  /// No description provided for @litSameAge.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યુગના બીજા સર્જકો'**
+  String get litSameAge;
+
+  /// No description provided for @litEraWriters.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યુગના સર્જકો'**
+  String get litEraWriters;
+
+  /// No description provided for @litEraWorks.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યુગની કૃતિઓ'**
+  String get litEraWorks;
+
+  /// No description provided for @litFormExamples.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ સ્વરૂપમાં'**
+  String get litFormExamples;
+
+  /// No description provided for @litPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'જોડાયેલા સર્જકો'**
+  String get litPeople;
+
+  /// No description provided for @litOpenWriter.
+  ///
+  /// In gu, this message translates to:
+  /// **'સર્જક વિશે'**
+  String get litOpenWriter;
+
+  /// No description provided for @litQuizTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણે લખ્યું?'**
+  String get litQuizTitle;
+
+  /// No description provided for @litQuizAskWork.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ કૃતિ કોણે લખી?'**
+  String get litQuizAskWork;
+
+  /// No description provided for @litQuizAskLine.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પંક્તિ કોની?'**
+  String get litQuizAskLine;
+
+  /// No description provided for @litQuizAskPen.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ઉપનામ કોનું?'**
+  String get litQuizAskPen;
+
+  /// No description provided for @litQuizProgress.
+  ///
+  /// In gu, this message translates to:
+  /// **'{total}માંથી {n}'**
+  String litQuizProgress(int n, int total);
+
+  /// No description provided for @litQuizRight.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચું!'**
+  String get litQuizRight;
+
+  /// No description provided for @litQuizWrong.
+  ///
+  /// In gu, this message translates to:
+  /// **'જવાબ: {name}'**
+  String litQuizWrong(String name);
+
+  /// No description provided for @litQuizNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ'**
+  String get litQuizNext;
+
+  /// No description provided for @litQuizDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂરું!'**
+  String get litQuizDone;
+
+  /// No description provided for @litQuizScore.
+  ///
+  /// In gu, this message translates to:
+  /// **'{total}માંથી {n} સાચા'**
+  String litQuizScore(int n, int total);
+
+  /// No description provided for @litQuizAgain.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી રમો'**
+  String get litQuizAgain;
+
+  /// No description provided for @litQuizTooFew.
+  ///
+  /// In gu, this message translates to:
+  /// **'રમત માટે હજી પૂરતા સર્જકો નથી.'**
+  String get litQuizTooFew;
+
+  /// No description provided for @litQuizOpen.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃતિ વિશે વાંચો'**
+  String get litQuizOpen;
+
+  /// No description provided for @litQuizPraiseHigh.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાહ! તમે સાચા સાહિત્યરસિક છો.'**
+  String get litQuizPraiseHigh;
+
+  /// No description provided for @litQuizPraiseMid.
+  ///
+  /// In gu, this message translates to:
+  /// **'સરસ! થોડું વધુ વાંચીએ.'**
+  String get litQuizPraiseMid;
+
+  /// No description provided for @litQuizPraiseLow.
+  ///
+  /// In gu, this message translates to:
+  /// **'શરૂઆત થઈ ગઈ: સર્જકોને મળો અને ફરી રમો.'**
+  String get litQuizPraiseLow;
+
+  /// No description provided for @litSuggest.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ સર્જક કે કૃતિ બાકી છે? જણાવો'**
+  String get litSuggest;
+
+  /// No description provided for @litShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'શેર કરો'**
+  String get litShare;
+
+  /// No description provided for @litReadFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'લિંક ખોલી ન શકાઈ'**
+  String get litReadFailed;
+
+  /// No description provided for @litSeeAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું જુઓ'**
+  String get litSeeAll;
+
+  /// No description provided for @litAllWriters.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા સર્જકો'**
+  String get litAllWriters;
+
+  /// No description provided for @litAllWorks.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધી કૃતિઓ'**
+  String get litAllWorks;
+
+  /// No description provided for @litSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ સર્જક કે કૃતિ બાકી છે?'**
+  String get litSuggestTitle;
+
+  /// No description provided for @litSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ગામના કવિ, લોકગીત કે પુસ્તક વિશે જણાવો: ચકાસીને ઉમેરીશું.'**
+  String get litSuggestBody;
+
+  /// No description provided for @litSuggestButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂચવો'**
+  String get litSuggestButton;
 }
 
 class _AppLocalizationsDelegate

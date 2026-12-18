@@ -39,6 +39,7 @@ import '../../dance/presentation/dance_art.dart';
 import '../../dance/presentation/dance_detail_sections.dart';
 import '../../food/presentation/food_art.dart';
 import '../../food/presentation/food_detail_sections.dart';
+import '../../literature/presentation/literature_detail_sections.dart';
 
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
@@ -146,6 +147,8 @@ class _Hero extends StatelessWidget {
         ? GSDanceScene(info: item.dance!, animate: url == null)
         : item.food != null
         ? GSDishScene(info: item.food!, animate: url == null)
+        : item.literature != null
+        ? GSLitHeroArt(item: item)
         : const _HeroPlaceholder();
     final Widget image = url == null
         ? placeholder
@@ -202,6 +205,7 @@ class _Body extends ConsumerWidget {
     final String? location = text(item.location);
     final bool isDance = item.dance != null;
     final bool isFood = item.food != null;
+    final bool isLit = item.literature != null;
     final List<FoodStall> stalls = isFood
         ? ref.watch(stallsOfFoodProvider(item.id)).value ?? const <FoodStall>[]
         : const <FoodStall>[];
@@ -254,14 +258,17 @@ class _Body extends ConsumerWidget {
       // A dance is best understood by watching it.
       if (isDance && item.watchVideos.isNotEmpty) watch(l10n.danceWatchTitle),
       if (listen != null) ListenCard(track: listen),
-      if ((isDance || isFood) && textSections.isNotEmpty) textSections.first,
+      if ((isDance || isFood || isLit) && textSections.isNotEmpty)
+        textSections.first,
+      if (isLit) ?litFacts(context, item),
       if (isDance) ?danceFacts(context, item),
       if (isFood) ?foodFacts(context, item),
       // The kitchen comes before the history book.
       if (isFood) ...foodSections(item),
       if (isFood && item.watchVideos.isNotEmpty) watch(l10n.foodWatchTitle),
       if (isFood && stalls.isNotEmpty) WhereToEat(stalls: stalls),
-      ...textSections.skip(isDance || isFood ? 1 : 0),
+      if (isLit) ...litSections(item),
+      ...textSections.skip(isDance || isFood || isLit ? 1 : 0),
       if (isDance) ...danceSections(item),
       if (!isDance && !isFood && item.watchVideos.isNotEmpty)
         watch(item.isPlace ? l10n.placeWatchVideo : l10n.videoWatchProcess),
@@ -360,6 +367,10 @@ class _Body extends ConsumerWidget {
           if (isFood) ...<Widget>[
             const SizedBox(height: AppSpacing.md),
             FoodMarkButtons(foodId: item.id),
+          ],
+          if (isLit) ...<Widget>[
+            const SizedBox(height: AppSpacing.md),
+            LitTopBar(item: item),
           ],
           if (item.tags.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.md),

@@ -22,9 +22,13 @@ import '../../features/crafts/presentation/crafts_screen.dart';
 import '../../features/dance/presentation/dance_practice_screen.dart';
 import '../../features/dance/presentation/dance_screen.dart';
 import '../../features/food/presentation/cook_screen.dart';
+import '../../models/literature_info.dart';
 import '../../features/food/presentation/food_screen.dart';
 import '../../features/food/presentation/stall_screen.dart';
 import '../../features/food/presentation/stalls_screen.dart';
+import '../../features/literature/presentation/literature_list_screen.dart';
+import '../../features/literature/presentation/literature_quiz_screen.dart';
+import '../../features/literature/presentation/literature_screen.dart';
 import '../../features/explore/presentation/category_screen.dart';
 import '../../features/explore/presentation/explore_screen.dart';
 import '../../features/explore/presentation/search_screen.dart';
@@ -172,6 +176,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                       CultureCategory.crafts => const CraftsScreen(),
                       CultureCategory.folkDance => const DanceScreen(),
                       CultureCategory.food => const FoodScreen(),
+                      CultureCategory.literature => const LiteratureScreen(),
                       final CultureCategory c => CategoryScreen(category: c),
                     }),
               ),
@@ -260,6 +265,22 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
         path: AppRoutes.stallRoute,
         pageBuilder: (BuildContext context, GoRouterState state) =>
             _slidePage(state, StallScreen(id: state.pathParameters['id']!)),
+      ),
+      GoRoute(
+        path: AppRoutes.literatureListRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          LiteratureListScreen(
+            kind:
+                LitKind.values.asNameMap()[state.pathParameters['kind']] ??
+                LitKind.writer,
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.literatureQuiz,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const LiteratureQuizScreen()),
       ),
 
       // Top-level detail routes

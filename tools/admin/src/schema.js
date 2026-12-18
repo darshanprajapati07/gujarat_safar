@@ -69,6 +69,22 @@ const FOOD_FIELDS = [
   'foodDiet', 'otherNames', 'whenEaten', 'servedWith', 'ingredients', 'serves', 'makes',
   'prepMinutes', 'cookMinutes', 'waitNote', 'cookSteps', 'cookTips', 'recipeFrom',
 ];
+// What makes a culture item literature (lib/models/literature_info.dart):
+// keep the names in step.
+const LIT_KINDS = ['writer', 'work', 'form', 'era', 'award', 'institution'];
+const LIT_ERAS = [
+  'pragNarsinh', 'bhakti', 'sudharak', 'pandit', 'gandhi', 'anuGandhi', 'adhunik', 'anuAdhunik',
+];
+const LIT_FORMS = [
+  'pad', 'bhajan', 'prabhatiyu', 'garbi', 'akhyan', 'ras', 'phagu', 'chhappa', 'duho',
+  'khandkavya', 'sonnet', 'geet', 'ghazal', 'kavita', 'novel', 'shortStory', 'play', 'bhavai',
+  'essay', 'humour', 'autobiography', 'biography', 'criticism', 'children', 'folk', 'travel',
+  'dictionary', 'grammar', 'journalism', 'translation',
+];
+const LIT_FIELDS = [
+  'litKind', 'litEra', 'litForms', 'penName', 'bornYear', 'diedYear', 'lifeNote', 'litYear',
+  'litAuthor', 'litPeople', 'notableWorks', 'awards', 'firstOf', 'lines', 'readUrl',
+];
 // How an ingredient is measured (lib/models/food_info.dart): keep in step.
 const UNITS = [
   'cup', 'tbsp', 'tsp', 'g', 'kg', 'ml', 'l', 'piece', 'pinch', 'clove', 'inch', 'handful',
@@ -81,7 +97,7 @@ const oneOf = (...values) => ({ oneOf: values });
 const manyOf = (...values) => ({ manyOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
-// 'int', 'ints' (list), 'year' (1900 to this year), 'founded' (a year from 1500), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
+// 'int', 'ints' (list), 'year' (1900 to this year), 'histYear' (500 to this year), 'founded' (a year from 1500), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
 // 'youtube' ([{url, by, title?}]), 'amounts' ([{gu, en?, qty?, qtyTo?, unit?, part?}]), oneOf, manyOf (a list of choices), ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
@@ -174,6 +190,25 @@ const SCHEMAS = {
       cookTips: 'texts',
       // Whose measures these are: "Name - https://...".
       recipeFrom: 'str',
+      // Only for literature (category 'literature'): LIT_FIELDS. All optional.
+      litKind: oneOf(...LIT_KINDS),
+      litEra: oneOf(...LIT_ERAS),
+      litForms: manyOf(...LIT_FORMS),
+      penName: 'text',
+      // Years; old ones are often uncertain, so say so in lifeNote.
+      bornYear: 'histYear',
+      diedYear: 'histYear',
+      lifeNote: 'text',
+      // When a work came out, an award began or an institution was founded.
+      litYear: 'histYear',
+      litAuthor: ref('culture'),
+      litPeople: refs('culture'),
+      notableWorks: 'texts',
+      awards: 'texts',
+      firstOf: 'text',
+      // Famous lines (gu) and their meaning (en). Only text free to quote.
+      lines: 'texts',
+      readUrl: 'url',
     },
   },
   artisans: {
@@ -476,5 +511,5 @@ function refFields(collection) {
 
 module.exports = {
   SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
-  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, UNITS, refFields,
+  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, UNITS, refFields,
 };

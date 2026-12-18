@@ -2,6 +2,7 @@ import 'culture_category.dart';
 import 'dance_info.dart';
 import 'featured_item.dart';
 import 'food_info.dart';
+import 'literature_info.dart';
 import 'localized_text.dart';
 import 'verification_status.dart';
 import 'watch_video.dart';
@@ -42,6 +43,7 @@ class CultureItem {
     this.mapQuery,
     this.dance,
     this.food,
+    this.literature,
   });
 
   final String id;
@@ -99,6 +101,9 @@ class CultureItem {
 
   /// Set only for food.
   final FoodInfo? food;
+
+  /// Set only for literature: writers, works, forms, ages, awards.
+  final LiteratureInfo? literature;
 
   bool get isPlace => category == CultureCategory.places;
 }

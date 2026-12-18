@@ -131,7 +131,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get catFood => 'Food';
 
   @override
-  String get catLiterature => 'Folk literature';
+  String get catLiterature => 'Literature';
 
   @override
   String get catFestivals => 'Festivals';
@@ -4007,4 +4007,553 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get stallSuggest => 'A famous stall missing? Tell us';
+
+  @override
+  String get litEraPragNarsinh => 'Before Narsinh';
+
+  @override
+  String get litEraBhakti => 'Age of Bhakti';
+
+  @override
+  String get litEraSudharak => 'Age of Reform';
+
+  @override
+  String get litEraPandit => 'Age of Scholars';
+
+  @override
+  String get litEraGandhi => 'Gandhi Age';
+
+  @override
+  String get litEraAnuGandhi => 'After Gandhi';
+
+  @override
+  String get litEraAdhunik => 'Modern Age';
+
+  @override
+  String get litEraAnuAdhunik => 'Postmodern Age';
+
+  @override
+  String get litEraAlsoPragNarsinh => 'Rasa and phagu';
+
+  @override
+  String get litEraAlsoBhakti => 'Narsinh\'s age';
+
+  @override
+  String get litEraAlsoSudharak => 'Narmad\'s age';
+
+  @override
+  String get litEraAlsoPandit => 'Govardhan\'s age';
+
+  @override
+  String get litEraAlsoGandhi => 'Truth and simplicity';
+
+  @override
+  String get litEraAlsoAnuGandhi => 'An age of poetry';
+
+  @override
+  String get litEraAlsoAdhunik => 'New experiments';
+
+  @override
+  String get litEraAlsoAnuAdhunik => 'Today\'s voices';
+
+  @override
+  String litYears(int from, int to) {
+    return '$from–$to';
+  }
+
+  @override
+  String litYearsSince(int from) {
+    return '$from to today';
+  }
+
+  @override
+  String get litKindWriter => 'Writer';
+
+  @override
+  String get litKindWork => 'Work';
+
+  @override
+  String get litKindForm => 'Form';
+
+  @override
+  String get litKindEra => 'Age';
+
+  @override
+  String get litKindAward => 'Award';
+
+  @override
+  String get litKindInstitution => 'Institution';
+
+  @override
+  String get litFamilyVerse => 'Verse';
+
+  @override
+  String get litFamilyFiction => 'Fiction';
+
+  @override
+  String get litFamilyStage => 'Stage';
+
+  @override
+  String get litFamilyProse => 'Prose';
+
+  @override
+  String get litFamilyFolk => 'Folk and children';
+
+  @override
+  String get litFamilyScholarship => 'Scholarship';
+
+  @override
+  String get litFormPad => 'Pada';
+
+  @override
+  String get litFormBhajan => 'Bhajan';
+
+  @override
+  String get litFormPrabhatiyu => 'Prabhatiyu';
+
+  @override
+  String get litFormGarbi => 'Garbi';
+
+  @override
+  String get litFormAkhyan => 'Akhyan';
+
+  @override
+  String get litFormRas => 'Rasa';
+
+  @override
+  String get litFormPhagu => 'Phagu';
+
+  @override
+  String get litFormChhappa => 'Chhappa';
+
+  @override
+  String get litFormDuho => 'Duho';
+
+  @override
+  String get litFormKhandkavya => 'Khandkavya';
+
+  @override
+  String get litFormSonnet => 'Sonnet';
+
+  @override
+  String get litFormGeet => 'Geet';
+
+  @override
+  String get litFormGhazal => 'Ghazal';
+
+  @override
+  String get litFormKavita => 'Poetry';
+
+  @override
+  String get litFormNovel => 'Novel';
+
+  @override
+  String get litFormShortStory => 'Short story';
+
+  @override
+  String get litFormPlay => 'Play';
+
+  @override
+  String get litFormBhavai => 'Bhavai';
+
+  @override
+  String get litFormEssay => 'Essay';
+
+  @override
+  String get litFormHumour => 'Humour';
+
+  @override
+  String get litFormAutobiography => 'Autobiography';
+
+  @override
+  String get litFormBiography => 'Biography';
+
+  @override
+  String get litFormCriticism => 'Criticism';
+
+  @override
+  String get litFormChildren => 'Children\'s literature';
+
+  @override
+  String get litFormFolk => 'Folk literature';
+
+  @override
+  String get litFormTravel => 'Travel writing';
+
+  @override
+  String get litFormDictionary => 'Dictionary';
+
+  @override
+  String get litFormGrammar => 'Grammar';
+
+  @override
+  String get litFormJournalism => 'Journalism';
+
+  @override
+  String get litFormTranslation => 'Translation';
+
+  @override
+  String get litHeroTitle => 'Gujarati literature';
+
+  @override
+  String get litHeroBody =>
+      'A thousand years of the pen: from the rasas of Jain monks to Narsinh\'s dawn songs, Saraswatichandra and today\'s ghazals.';
+
+  @override
+  String litStatWriters(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n writers',
+      one: '1 writer',
+      zero: '$n writers',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String litStatWorks(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n works',
+      one: '1 work',
+      zero: '$n works',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get litWriters => 'Writers';
+
+  @override
+  String get litWorks => 'Works';
+
+  @override
+  String get litQuiz => 'Who wrote it?';
+
+  @override
+  String get litEmptyTitle => 'The pages are still being turned';
+
+  @override
+  String get litEmptyBody =>
+      'Writers and works appear here once they are checked.';
+
+  @override
+  String get litLineTitle => 'Line of the day';
+
+  @override
+  String get litLineMeaning => 'Meaning';
+
+  @override
+  String litLineBy(String name) {
+    return '— $name';
+  }
+
+  @override
+  String litLineShare(String line, String name) {
+    return '$line\n— $name\n\nGujarat Safar';
+  }
+
+  @override
+  String get litJourneyTitle => 'A journey through the ages';
+
+  @override
+  String get litJourneyBody => 'Pick an age to meet its writers and works.';
+
+  @override
+  String get litEraOpen => 'Read about this age';
+
+  @override
+  String get litEraEmpty => 'Writers of this age are still being added.';
+
+  @override
+  String get litClassicsTitle => 'Classics';
+
+  @override
+  String get litFirstsTitle => 'Firsts';
+
+  @override
+  String get litFirstsBody => 'Things that happened first in Gujarati writing.';
+
+  @override
+  String get litFormsTitle => 'Forms of writing';
+
+  @override
+  String get litFormsBody =>
+      'Pada, akhyan, ghazal, novel: each form has its own ways.';
+
+  @override
+  String get litAwardsTitle => 'Literary awards';
+
+  @override
+  String get litInstitutionsTitle => 'Literary institutions';
+
+  @override
+  String get litQuizCardTitle => 'Who wrote it?';
+
+  @override
+  String get litQuizCardBody =>
+      'Name the writer from a work, a line or a pen name.';
+
+  @override
+  String get litQuizStart => 'Play';
+
+  @override
+  String get litShelfTitle => 'My shelf';
+
+  @override
+  String litShelfRead(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n read',
+      one: '1 read',
+      zero: '$n read',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String litShelfToRead(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n to read',
+      one: '1 to read',
+      zero: '$n to read',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String litShelfLoved(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n favourite writers',
+      one: '1 favourite writer',
+      zero: '$n favourite writers',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get litShelfEmpty => 'Tap \"To read\" on a work and it waits here.';
+
+  @override
+  String get litMarkRead => 'Read';
+
+  @override
+  String get litMarkToRead => 'To read';
+
+  @override
+  String get litMarkLoved => 'Favourite';
+
+  @override
+  String get litSearchHint => 'Search a name, pen name, work or town';
+
+  @override
+  String get litSearchClear => 'Clear search';
+
+  @override
+  String get litNoMatch => 'Nothing matches this search.';
+
+  @override
+  String get litAllAges => 'All ages';
+
+  @override
+  String get litFilterAge => 'Age';
+
+  @override
+  String get litFilterForm => 'Form';
+
+  @override
+  String get litIndex => 'By letter';
+
+  @override
+  String litIndexLetter(String letter) {
+    return 'Names starting with $letter';
+  }
+
+  @override
+  String get litUndated => 'Age not set';
+
+  @override
+  String get litFactsPen => 'Pen name';
+
+  @override
+  String get litFactsLife => 'Life';
+
+  @override
+  String get litFactsBorn => 'Born';
+
+  @override
+  String get litFactsAge => 'Age';
+
+  @override
+  String get litFactsForms => 'Wrote';
+
+  @override
+  String get litFactsBy => 'Written by';
+
+  @override
+  String get litFactsYear => 'Year';
+
+  @override
+  String get litFactsForm => 'Form';
+
+  @override
+  String get litFactsSince => 'Since';
+
+  @override
+  String get litFactsFounded => 'Founded';
+
+  @override
+  String get litFactsPlace => 'Place';
+
+  @override
+  String litLifeSpan(int born, int died) {
+    return '$born–$died';
+  }
+
+  @override
+  String litLifeBorn(int born) {
+    return 'born $born';
+  }
+
+  @override
+  String litLifeDied(int died) {
+    return 'died $died';
+  }
+
+  @override
+  String get litFirstBadge => 'A first';
+
+  @override
+  String get litLinesTitle => 'Lines to remember';
+
+  @override
+  String get litWorksTitle => 'Works';
+
+  @override
+  String get litKnownWorks => 'Known works';
+
+  @override
+  String get litLifeLineTitle => 'Life line';
+
+  @override
+  String get litLifeLineBorn => 'Born';
+
+  @override
+  String get litLifeLineDied => 'Died';
+
+  @override
+  String get litAwardsOf => 'Honours';
+
+  @override
+  String get litReadOnline => 'Read free online';
+
+  @override
+  String get litReadOnlineNote => 'Opens on another website.';
+
+  @override
+  String get litSameAge => 'Others of this age';
+
+  @override
+  String get litEraWriters => 'Writers of this age';
+
+  @override
+  String get litEraWorks => 'Works of this age';
+
+  @override
+  String get litFormExamples => 'In this form';
+
+  @override
+  String get litPeople => 'Writers linked';
+
+  @override
+  String get litOpenWriter => 'About the writer';
+
+  @override
+  String get litQuizTitle => 'Who wrote it?';
+
+  @override
+  String get litQuizAskWork => 'Who wrote this?';
+
+  @override
+  String get litQuizAskLine => 'Whose line is this?';
+
+  @override
+  String get litQuizAskPen => 'Whose pen name is this?';
+
+  @override
+  String litQuizProgress(int n, int total) {
+    return '$n of $total';
+  }
+
+  @override
+  String get litQuizRight => 'Right!';
+
+  @override
+  String litQuizWrong(String name) {
+    return 'Answer: $name';
+  }
+
+  @override
+  String get litQuizNext => 'Next';
+
+  @override
+  String get litQuizDone => 'Done!';
+
+  @override
+  String litQuizScore(int n, int total) {
+    return '$n of $total right';
+  }
+
+  @override
+  String get litQuizAgain => 'Play again';
+
+  @override
+  String get litQuizTooFew => 'Not enough writers yet to play.';
+
+  @override
+  String get litQuizOpen => 'Read about the work';
+
+  @override
+  String get litQuizPraiseHigh => 'Wonderful! You know your literature.';
+
+  @override
+  String get litQuizPraiseMid => 'Good! A little more reading.';
+
+  @override
+  String get litQuizPraiseLow => 'A start: meet the writers and play again.';
+
+  @override
+  String get litSuggest => 'Missing a writer or work? Tell us';
+
+  @override
+  String get litShare => 'Share';
+
+  @override
+  String get litReadFailed => 'Couldn\'t open the link';
+
+  @override
+  String get litSeeAll => 'See all';
+
+  @override
+  String get litAllWriters => 'All writers';
+
+  @override
+  String get litAllWorks => 'All works';
+
+  @override
+  String get litSuggestTitle => 'Missing a writer or a book?';
+
+  @override
+  String get litSuggestBody =>
+      'Tell us about a poet, folk song or book from your town: we check it and add it.';
+
+  @override
+  String get litSuggestButton => 'Suggest';
 }

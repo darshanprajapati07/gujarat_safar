@@ -3,6 +3,7 @@ import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
 import '../../models/region.dart';
 import '../../features/suggestions/domain/suggestion.dart';
+import '../../models/literature_info.dart';
 
 /// Route paths. Add new screens here, never as string literals in widgets.
 abstract final class AppRoutes {
@@ -55,6 +56,11 @@ abstract final class AppRoutes {
   static const String stalls = '/stalls';
   static const String stallRoute = '/stalls/:id';
   static String stallItem(String id) => '/stalls/${Uri.encodeComponent(id)}';
+
+  // Literature: every writer or work, and the "who wrote it?" quiz.
+  static const String literatureListRoute = '/literature/list/:kind';
+  static String literatureList(LitKind kind) => '/literature/list/${kind.name}';
+  static const String literatureQuiz = '/literature/quiz';
 
   static const String musicSingers = '$music/singers';
   static const String musicLibrary = '$music/library';

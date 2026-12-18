@@ -4,6 +4,7 @@ import '../../models/culture_item.dart';
 import '../../models/dance_info.dart';
 import '../../models/food_info.dart';
 import '../../models/food_stall.dart';
+import '../../models/literature_info.dart';
 import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
 import '../../models/localized_text.dart';
@@ -134,6 +135,43 @@ abstract final class ContentMappers {
       mapQuery: DocParsing.str(d['mapQuery']),
       dance: d['category'] == CultureCategory.folkDance.name ? dance(d) : null,
       food: d['category'] == CultureCategory.food.name ? food(d) : null,
+      literature: d['category'] == CultureCategory.literature.name
+          ? literature(d)
+          : null,
+    );
+  }
+
+  static LiteratureInfo literature(Doc d) {
+    final Object? forms = d['litForms'];
+    final int? born = DocParsing.positiveInt(d['bornYear']);
+    final int? died = DocParsing.positiveInt(d['diedYear']);
+    return LiteratureInfo(
+      kind: LitKind.values.asNameMap()[d['litKind']],
+      era: LitEra.values.asNameMap()[d['litEra']],
+      forms: <LitForm>[
+        if (forms is List)
+          for (final Object? f in forms)
+            if (LitForm.values.asNameMap()[f] case final LitForm form) form,
+      ],
+      penName: DocParsing.text(d['penName']),
+      born: born,
+      // A death before the birth is a typing slip: show neither as a span.
+      died: born != null && died != null && died < born ? null : died,
+      lifeNote: DocParsing.text(d['lifeNote']),
+      year: DocParsing.positiveInt(d['litYear']),
+      author: DocParsing.featured(
+        d['litAuthor'],
+        fallbackKind: FeaturedKind.culture,
+      ),
+      people: DocParsing.featuredList(
+        d['litPeople'],
+        fallbackKind: FeaturedKind.culture,
+      ),
+      notableWorks: DocParsing.texts(d['notableWorks']),
+      awards: DocParsing.texts(d['awards']),
+      firstOf: DocParsing.text(d['firstOf']),
+      lines: DocParsing.texts(d['lines']),
+      readUrl: DocParsing.httpsUrl(d['readUrl']),
     );
   }
 

@@ -1,6 +1,6 @@
 'use strict';
 
-const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, UNITS } = require('./schema');
+const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, UNITS } = require('./schema');
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const MAX_TEXT = 20000;
@@ -299,6 +299,12 @@ function checkField(type, v, path, errors) {
         errors.push(`${path}: must be a year from 1900 to ${now}`);
         return undefined;
       }
+      case 'histYear': {
+        const now = new Date().getUTCFullYear();
+        if (Number.isInteger(v) && v >= 500 && v <= now) return v;
+        errors.push(`${path}: must be a year from 500 to ${now}`);
+        return undefined;
+      }
       case 'founded': {
         const now = new Date().getUTCFullYear();
         if (Number.isInteger(v) && v >= 1500 && v <= now) return v;
@@ -348,6 +354,24 @@ function checkFood(clean, at, errors) {
   if (clean.category === 'food') return;
   const stray = FOOD_FIELDS.filter((f) => f in clean);
   if (stray.length) errors.push(`${at}: ${stray.join(', ')} only for category "food"`);
+}
+
+/** Literature details: only on literature, with years in order. */
+function checkLit(clean, at, errors) {
+  if (clean.category !== 'literature') {
+    const stray = LIT_FIELDS.filter((f) => f in clean);
+    if (stray.length) errors.push(`${at}: ${stray.join(', ')} only for category "literature"`);
+    return;
+  }
+  if (clean.bornYear && clean.diedYear && clean.diedYear < clean.bornYear) {
+    errors.push(`${at}.diedYear: must not be before bornYear`);
+  }
+  if (clean.diedYear && clean.bornYear && clean.diedYear - clean.bornYear > 120) {
+    errors.push(`${at}.diedYear: more than 120 years after bornYear`);
+  }
+  if (clean.litAuthor && clean.litKind !== 'work') {
+    errors.push(`${at}.litAuthor: only for works (litKind "work")`);
+  }
 }
 
 /** A dance's extra details: only on dances, and a taal that adds up. */
@@ -406,6 +430,7 @@ function validateDoc(collection, id, raw) {
   }
   if (collection === 'culture') checkDance(clean, at, errors);
   if (collection === 'culture') checkFood(clean, at, errors);
+  if (collection === 'culture') checkLit(clean, at, errors);
   return { errors, clean };
 }
 

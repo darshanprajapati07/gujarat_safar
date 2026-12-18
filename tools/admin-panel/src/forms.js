@@ -1,4 +1,4 @@
-import { DANCE_FIELDS, FOOD_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
+import { DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 import { STORAGE_ON, libraryFiles } from './media.js';
 
@@ -41,6 +41,10 @@ const NAMES = {
   servedWith: 'Eaten with', ingredients: 'Ingredients', cookSteps: 'How to make it, in order',
   serves: 'Serves (people)', makes: 'Makes', prepMinutes: 'Preparing (minutes)', cookMinutes: 'Cooking (minutes)',
   waitNote: 'Soaking or resting', cookTips: 'Tips', recipeFrom: 'Whose measures',
+  litKind: 'What this is', litEra: 'Age of literature', litForms: 'Forms', penName: 'Pen name',
+  bornYear: 'Born (year)', diedYear: 'Died (year)', lifeNote: 'About the dates', litYear: 'Year',
+  litAuthor: 'Written by', litPeople: 'Writers linked', notableWorks: 'Known works', awards: 'Awards',
+  firstOf: 'A first in Gujarati', lines: 'Famous lines', readUrl: 'Read it free online',
   city: 'Town or city', famousFor: 'Famous for', dishes: 'Dishes to eat here', address: 'Address', branches: 'Branches',
   founder: 'Who started it', runBy: 'Who runs it today', since: 'Since (year)',
   day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
@@ -95,6 +99,16 @@ const HINTS = {
   waitNote: 'e.g. "Soak 4 hours, ferment overnight". Not counted in the minutes.',
   cookTips: 'One per line: ગુજરાતી | English (English optional).',
   recipeFrom: 'Name and link of the recipe the amounts come from, e.g. "Hebbar\'s Kitchen - https://…". Shown in the app.',
+  litKind: 'Writer, work, form, age of literature, award or institution: decides how the app shows it.',
+  litForms: 'For a writer, what they wrote. For a work, its form first. For a form page, the form it describes.',
+  lifeNote: 'Say in words when dates are uncertain or disputed, e.g. "c. 1414–1481; sources differ".',
+  litYear: 'When the work came out, the award began or the institution was founded.',
+  litAuthor: 'Only for works: the writer\'s page.',
+  litPeople: 'For an age, form, award or institution: the writers it is linked to.',
+  notableWorks: 'One per line, with the year, e.g. "સરસ્વતીચંદ્ર (1887–1901) | Saraswatichandra".',
+  firstOf: 'Only if sources call it a first, e.g. "the first original Gujarati novel".',
+  lines: 'Gujarati line, then its meaning in English. Only from works free to quote (writer died 60+ years ago).',
+  readUrl: 'A free and lawful full text, e.g. Gujarati Wikisource.',
   famousFor: 'Required to publish. One short line, e.g. "Vati dal khaman".',
   dishes: 'The stall then appears on the pages of these dishes.',
   address: 'As a public source gives it.',
@@ -131,6 +145,7 @@ const GROUPS = [
   ['The stall', ['dishes', 'address', 'mapQuery', 'timings', 'branches', 'founder', 'runBy', 'since'], 'stalls'],
   ['Dance details', DANCE_FIELDS, 'culture'],
   ['Food details', FOOD_FIELDS, 'culture'],
+  ['Literature details', LIT_FIELDS, 'culture'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
   ['Song details', ['album', 'releaseYear', 'recordingYear', 'traditional', 'live', 'lyricist', 'composer',
     'place', 'language', 'instruments', 'lyrics']],
@@ -656,6 +671,7 @@ function make(name, type, ctx) {
     if (type === 'url') return urlW(name, ctx);
     if (type === 'int' || type === 'year') return intW(type === 'year');
     if (type === 'founded') return intW(true, 1500);
+    if (type === 'histYear') return intW(true, 500);
     if (type === 'amounts') return amountsW();
     if (type === 'ints') return intsW();
     if (type === 'bool') return boolW(name, ctx.label(name));
@@ -726,6 +742,7 @@ export function buildEditor(col, data, id, ctx) {
     const sec = h('section', { class: 'fsec' }, h('h3', {}, title), ...here.map(([n, t]) => fieldEl(n, t)));
     if (names === DANCE_FIELDS) only.push([sec, names, 'folkDance']);
     if (names === FOOD_FIELDS) only.push([sec, names, 'food']);
+    if (names === LIT_FIELDS) only.push([sec, names, 'literature']);
     sections.push(sec);
   }
   // Dance details only for dances, food details only for food: hidden ones

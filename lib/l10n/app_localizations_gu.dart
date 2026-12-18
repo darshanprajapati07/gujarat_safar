@@ -131,7 +131,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get catFood => 'ખાણીપીણી';
 
   @override
-  String get catLiterature => 'લોકસાહિત્ય';
+  String get catLiterature => 'સાહિત્ય';
 
   @override
   String get catFestivals => 'તહેવારો';
@@ -3933,4 +3933,551 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get stallSuggest => 'કોઈ પ્રખ્યાત દુકાન બાકી છે? જણાવો';
+
+  @override
+  String get litEraPragNarsinh => 'પ્રાગ્-નરસિંહ યુગ';
+
+  @override
+  String get litEraBhakti => 'ભક્તિ યુગ';
+
+  @override
+  String get litEraSudharak => 'સુધારક યુગ';
+
+  @override
+  String get litEraPandit => 'પંડિત યુગ';
+
+  @override
+  String get litEraGandhi => 'ગાંધી યુગ';
+
+  @override
+  String get litEraAnuGandhi => 'અનુગાંધી યુગ';
+
+  @override
+  String get litEraAdhunik => 'આધુનિક યુગ';
+
+  @override
+  String get litEraAnuAdhunik => 'અનુઆધુનિક યુગ';
+
+  @override
+  String get litEraAlsoPragNarsinh => 'રાસ અને ફાગુનો સમય';
+
+  @override
+  String get litEraAlsoBhakti => 'નરસિંહ યુગ';
+
+  @override
+  String get litEraAlsoSudharak => 'નર્મદ યુગ';
+
+  @override
+  String get litEraAlsoPandit => 'ગોવર્ધન યુગ';
+
+  @override
+  String get litEraAlsoGandhi => 'સત્ય અને સાદગી';
+
+  @override
+  String get litEraAlsoAnuGandhi => 'કવિતાનો યુગ';
+
+  @override
+  String get litEraAlsoAdhunik => 'નવા પ્રયોગો';
+
+  @override
+  String get litEraAlsoAnuAdhunik => 'આજનો અવાજ';
+
+  @override
+  String litYears(int from, int to) {
+    return '$from–$to';
+  }
+
+  @override
+  String litYearsSince(int from) {
+    return '$fromથી આજ સુધી';
+  }
+
+  @override
+  String get litKindWriter => 'સર્જક';
+
+  @override
+  String get litKindWork => 'કૃતિ';
+
+  @override
+  String get litKindForm => 'સ્વરૂપ';
+
+  @override
+  String get litKindEra => 'યુગ';
+
+  @override
+  String get litKindAward => 'સન્માન';
+
+  @override
+  String get litKindInstitution => 'સંસ્થા';
+
+  @override
+  String get litFamilyVerse => 'પદ્ય';
+
+  @override
+  String get litFamilyFiction => 'કથા';
+
+  @override
+  String get litFamilyStage => 'રંગભૂમિ';
+
+  @override
+  String get litFamilyProse => 'ગદ્ય';
+
+  @override
+  String get litFamilyFolk => 'લોક અને બાળ';
+
+  @override
+  String get litFamilyScholarship => 'કોશ અને વિદ્યા';
+
+  @override
+  String get litFormPad => 'પદ';
+
+  @override
+  String get litFormBhajan => 'ભજન';
+
+  @override
+  String get litFormPrabhatiyu => 'પ્રભાતિયું';
+
+  @override
+  String get litFormGarbi => 'ગરબી';
+
+  @override
+  String get litFormAkhyan => 'આખ્યાન';
+
+  @override
+  String get litFormRas => 'રાસ';
+
+  @override
+  String get litFormPhagu => 'ફાગુ';
+
+  @override
+  String get litFormChhappa => 'છપ્પા';
+
+  @override
+  String get litFormDuho => 'દુહો';
+
+  @override
+  String get litFormKhandkavya => 'ખંડકાવ્ય';
+
+  @override
+  String get litFormSonnet => 'સૉનેટ';
+
+  @override
+  String get litFormGeet => 'ગીત';
+
+  @override
+  String get litFormGhazal => 'ગઝલ';
+
+  @override
+  String get litFormKavita => 'કવિતા';
+
+  @override
+  String get litFormNovel => 'નવલકથા';
+
+  @override
+  String get litFormShortStory => 'ટૂંકી વાર્તા';
+
+  @override
+  String get litFormPlay => 'નાટક';
+
+  @override
+  String get litFormBhavai => 'ભવાઈ';
+
+  @override
+  String get litFormEssay => 'નિબંધ';
+
+  @override
+  String get litFormHumour => 'હાસ્ય';
+
+  @override
+  String get litFormAutobiography => 'આત્મકથા';
+
+  @override
+  String get litFormBiography => 'જીવનચરિત્ર';
+
+  @override
+  String get litFormCriticism => 'વિવેચન';
+
+  @override
+  String get litFormChildren => 'બાળસાહિત્ય';
+
+  @override
+  String get litFormFolk => 'લોકસાહિત્ય';
+
+  @override
+  String get litFormTravel => 'પ્રવાસ';
+
+  @override
+  String get litFormDictionary => 'કોશ';
+
+  @override
+  String get litFormGrammar => 'વ્યાકરણ';
+
+  @override
+  String get litFormJournalism => 'પત્રકારત્વ';
+
+  @override
+  String get litFormTranslation => 'અનુવાદ';
+
+  @override
+  String get litHeroTitle => 'ગુજરાતી સાહિત્ય';
+
+  @override
+  String get litHeroBody =>
+      'હજાર વર્ષની કલમ: જૈન સાધુઓના રાસથી નરસિંહનાં પ્રભાતિયાં, સરસ્વતીચંદ્ર અને આજની ગઝલ સુધી.';
+
+  @override
+  String litStatWriters(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n સર્જકો',
+      one: '1 સર્જક',
+      zero: '$n સર્જકો',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String litStatWorks(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n કૃતિઓ',
+      one: '1 કૃતિ',
+      zero: '$n કૃતિઓ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get litWriters => 'સર્જકો';
+
+  @override
+  String get litWorks => 'કૃતિઓ';
+
+  @override
+  String get litQuiz => 'કોણે લખ્યું?';
+
+  @override
+  String get litEmptyTitle => 'સાહિત્યનાં પાનાં હજી ખૂલી રહ્યાં છે';
+
+  @override
+  String get litEmptyBody => 'સર્જકો અને કૃતિઓ ચકાસાઈને અહીં આવશે.';
+
+  @override
+  String get litLineTitle => 'આજની પંક્તિ';
+
+  @override
+  String get litLineMeaning => 'અર્થ';
+
+  @override
+  String litLineBy(String name) {
+    return '— $name';
+  }
+
+  @override
+  String litLineShare(String line, String name) {
+    return '$line\n— $name\n\nગુજરાત સફર';
+  }
+
+  @override
+  String get litJourneyTitle => 'સાહિત્યની સફર';
+
+  @override
+  String get litJourneyBody => 'યુગ પસંદ કરો: તે સમયના સર્જકો અને કૃતિઓ જુઓ.';
+
+  @override
+  String get litEraOpen => 'આ યુગ વિશે વાંચો';
+
+  @override
+  String get litEraEmpty => 'આ યુગના સર્જકો હજી ઉમેરાઈ રહ્યા છે.';
+
+  @override
+  String get litClassicsTitle => 'અમર કૃતિઓ';
+
+  @override
+  String get litFirstsTitle => 'પહેલું કોણ?';
+
+  @override
+  String get litFirstsBody => 'ગુજરાતી સાહિત્યમાં જે પહેલી વાર બન્યું.';
+
+  @override
+  String get litFormsTitle => 'સાહિત્યનાં સ્વરૂપો';
+
+  @override
+  String get litFormsBody =>
+      'પદ, આખ્યાન, ગઝલ, નવલકથા: દરેક સ્વરૂપની પોતાની રીત.';
+
+  @override
+  String get litAwardsTitle => 'સાહિત્યનાં સન્માન';
+
+  @override
+  String get litInstitutionsTitle => 'સાહિત્ય સંસ્થાઓ';
+
+  @override
+  String get litQuizCardTitle => 'કોણે લખ્યું?';
+
+  @override
+  String get litQuizCardBody => 'કૃતિ, પંક્તિ કે ઉપનામ પરથી સર્જક ઓળખો.';
+
+  @override
+  String get litQuizStart => 'રમો';
+
+  @override
+  String get litShelfTitle => 'મારી છાજલી';
+
+  @override
+  String litShelfRead(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વાંચી',
+      one: '1 વાંચી',
+      zero: '$n વાંચી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String litShelfToRead(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વાંચવી છે',
+      one: '1 વાંચવી છે',
+      zero: '$n વાંચવી છે',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String litShelfLoved(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n પ્રિય સર્જકો',
+      one: '1 પ્રિય સર્જક',
+      zero: '$n પ્રિય સર્જકો',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get litShelfEmpty => 'કૃતિ પર \"વાંચવી છે\" દબાવો: તે અહીં રહેશે.';
+
+  @override
+  String get litMarkRead => 'વાંચી';
+
+  @override
+  String get litMarkToRead => 'વાંચવી છે';
+
+  @override
+  String get litMarkLoved => 'પ્રિય';
+
+  @override
+  String get litSearchHint => 'નામ, ઉપનામ, કૃતિ કે ગામ શોધો';
+
+  @override
+  String get litSearchClear => 'શોધ સાફ કરો';
+
+  @override
+  String get litNoMatch => 'આ શોધ સાથે કંઈ મળ્યું નહીં.';
+
+  @override
+  String get litAllAges => 'બધા યુગ';
+
+  @override
+  String get litFilterAge => 'યુગ';
+
+  @override
+  String get litFilterForm => 'સ્વરૂપ';
+
+  @override
+  String get litIndex => 'અક્ષર પ્રમાણે';
+
+  @override
+  String litIndexLetter(String letter) {
+    return '$letterથી શરૂ થતાં નામ';
+  }
+
+  @override
+  String get litUndated => 'યુગ નક્કી નથી';
+
+  @override
+  String get litFactsPen => 'ઉપનામ';
+
+  @override
+  String get litFactsLife => 'જીવન';
+
+  @override
+  String get litFactsBorn => 'જન્મ';
+
+  @override
+  String get litFactsAge => 'યુગ';
+
+  @override
+  String get litFactsForms => 'સ્વરૂપો';
+
+  @override
+  String get litFactsBy => 'સર્જક';
+
+  @override
+  String get litFactsYear => 'વર્ષ';
+
+  @override
+  String get litFactsForm => 'સ્વરૂપ';
+
+  @override
+  String get litFactsSince => 'શરૂઆત';
+
+  @override
+  String get litFactsFounded => 'સ્થાપના';
+
+  @override
+  String get litFactsPlace => 'સ્થળ';
+
+  @override
+  String litLifeSpan(int born, int died) {
+    return '$born–$died';
+  }
+
+  @override
+  String litLifeBorn(int born) {
+    return 'જન્મ $born';
+  }
+
+  @override
+  String litLifeDied(int died) {
+    return 'અવસાન $died';
+  }
+
+  @override
+  String get litFirstBadge => 'પહેલી વાર';
+
+  @override
+  String get litLinesTitle => 'યાદગાર પંક્તિઓ';
+
+  @override
+  String get litWorksTitle => 'કૃતિઓ';
+
+  @override
+  String get litKnownWorks => 'જાણીતી કૃતિઓ';
+
+  @override
+  String get litLifeLineTitle => 'જીવનરેખા';
+
+  @override
+  String get litLifeLineBorn => 'જન્મ';
+
+  @override
+  String get litLifeLineDied => 'અવસાન';
+
+  @override
+  String get litAwardsOf => 'સન્માન';
+
+  @override
+  String get litReadOnline => 'મફત ઓનલાઇન વાંચો';
+
+  @override
+  String get litReadOnlineNote => 'પુસ્તક બહારની વેબસાઇટ પર ખૂલશે.';
+
+  @override
+  String get litSameAge => 'આ યુગના બીજા સર્જકો';
+
+  @override
+  String get litEraWriters => 'આ યુગના સર્જકો';
+
+  @override
+  String get litEraWorks => 'આ યુગની કૃતિઓ';
+
+  @override
+  String get litFormExamples => 'આ સ્વરૂપમાં';
+
+  @override
+  String get litPeople => 'જોડાયેલા સર્જકો';
+
+  @override
+  String get litOpenWriter => 'સર્જક વિશે';
+
+  @override
+  String get litQuizTitle => 'કોણે લખ્યું?';
+
+  @override
+  String get litQuizAskWork => 'આ કૃતિ કોણે લખી?';
+
+  @override
+  String get litQuizAskLine => 'આ પંક્તિ કોની?';
+
+  @override
+  String get litQuizAskPen => 'આ ઉપનામ કોનું?';
+
+  @override
+  String litQuizProgress(int n, int total) {
+    return '$totalમાંથી $n';
+  }
+
+  @override
+  String get litQuizRight => 'સાચું!';
+
+  @override
+  String litQuizWrong(String name) {
+    return 'જવાબ: $name';
+  }
+
+  @override
+  String get litQuizNext => 'આગળ';
+
+  @override
+  String get litQuizDone => 'પૂરું!';
+
+  @override
+  String litQuizScore(int n, int total) {
+    return '$totalમાંથી $n સાચા';
+  }
+
+  @override
+  String get litQuizAgain => 'ફરી રમો';
+
+  @override
+  String get litQuizTooFew => 'રમત માટે હજી પૂરતા સર્જકો નથી.';
+
+  @override
+  String get litQuizOpen => 'કૃતિ વિશે વાંચો';
+
+  @override
+  String get litQuizPraiseHigh => 'વાહ! તમે સાચા સાહિત્યરસિક છો.';
+
+  @override
+  String get litQuizPraiseMid => 'સરસ! થોડું વધુ વાંચીએ.';
+
+  @override
+  String get litQuizPraiseLow => 'શરૂઆત થઈ ગઈ: સર્જકોને મળો અને ફરી રમો.';
+
+  @override
+  String get litSuggest => 'કોઈ સર્જક કે કૃતિ બાકી છે? જણાવો';
+
+  @override
+  String get litShare => 'શેર કરો';
+
+  @override
+  String get litReadFailed => 'લિંક ખોલી ન શકાઈ';
+
+  @override
+  String get litSeeAll => 'બધું જુઓ';
+
+  @override
+  String get litAllWriters => 'બધા સર્જકો';
+
+  @override
+  String get litAllWorks => 'બધી કૃતિઓ';
+
+  @override
+  String get litSuggestTitle => 'કોઈ સર્જક કે કૃતિ બાકી છે?';
+
+  @override
+  String get litSuggestBody =>
+      'તમારા ગામના કવિ, લોકગીત કે પુસ્તક વિશે જણાવો: ચકાસીને ઉમેરીશું.';
+
+  @override
+  String get litSuggestButton => 'સૂચવો';
 }
