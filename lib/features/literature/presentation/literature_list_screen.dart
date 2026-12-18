@@ -179,13 +179,11 @@ class _LiteratureListScreenState extends ConsumerState<LiteratureListScreen> {
             ),
           )
         else if (grouped)
-          for (final MapEntry<LitEra?, List<LitEntry>> g
-              in groupByEra(shown).entries) ...<Widget>[
+          for (final MapEntry<LitEra?, List<LitEntry>> g in groupByEra(
+            shown,
+          ).entries) ...<Widget>[
             Padding(
-              padding: side.copyWith(
-                top: AppSpacing.md,
-                bottom: AppSpacing.xs,
-              ),
+              padding: side.copyWith(top: AppSpacing.md, bottom: AppSpacing.xs),
               child: Row(
                 children: <Widget>[
                   Container(
@@ -220,11 +218,17 @@ class _LiteratureListScreenState extends ConsumerState<LiteratureListScreen> {
               ),
             ),
             for (final LitEntry e in g.value)
-              Padding(padding: side, child: LitTile(entry: e)),
+              Padding(
+                padding: side,
+                child: LitTile(entry: e),
+              ),
           ]
         else
           for (final LitEntry e in shown)
-            Padding(padding: side, child: LitTile(entry: e)),
+            Padding(
+              padding: side,
+              child: LitTile(entry: e),
+            ),
       ],
     );
   }

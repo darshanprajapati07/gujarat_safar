@@ -199,17 +199,18 @@ class LitQuote {
 
 List<LitQuote> allQuotes(List<LitEntry> all) => <LitQuote>[
   for (final LitEntry e in all)
-    for (final LocalizedText l in e.info.lines)
-      LitQuote(line: l, writer: e),
+    for (final LocalizedText l in e.info.lines) LitQuote(line: l, writer: e),
 ];
 
 /// The same line all day, a different one the next.
 LitQuote? quoteOfDay(List<LitEntry> all, DateTime day) {
   final List<LitQuote> quotes = allQuotes(all);
   if (quotes.isEmpty) return null;
-  final int n = DateTime.utc(day.year, day.month, day.day)
-      .difference(DateTime.utc(2024))
-      .inDays;
+  final int n = DateTime.utc(
+    day.year,
+    day.month,
+    day.day,
+  ).difference(DateTime.utc(2024)).inDays;
   return quotes[n % quotes.length];
 }
 
@@ -284,13 +285,17 @@ List<QuizQuestion> buildQuiz(
             (QuizAsk.saidLine, l, w, null),
         for (final LitEntry w in writers)
           // Only a pen name that differs from the name asked is a question.
-          if (w.info.penName case final LocalizedText p
-              when p.gu != w.title.gu)
+          if (w.info.penName case final LocalizedText p when p.gu != w.title.gu)
             (QuizAsk.penName, p, w, null),
       ]..shuffle(random);
   final List<QuizQuestion> out = <QuizQuestion>[];
   final Set<String> used = <String>{};
-  for (final (QuizAsk ask, LocalizedText subject, LitEntry answer, LitEntry? work)
+  for (final (
+        QuizAsk ask,
+        LocalizedText subject,
+        LitEntry answer,
+        LitEntry? work,
+      )
       in pool) {
     if (out.length >= count) break;
     // Don't ask the same thing twice in one round.

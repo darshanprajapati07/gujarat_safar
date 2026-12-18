@@ -31,9 +31,8 @@ extension LitEraPresentation on LitEra {
     LitEra.anuAdhunik => l10n.litEraAlsoAnuAdhunik,
   };
 
-  String years(AppLocalizations l10n) => to == null
-      ? l10n.litYearsSince(from)
-      : l10n.litYears(from, to!);
+  String years(AppLocalizations l10n) =>
+      to == null ? l10n.litYearsSince(from) : l10n.litYears(from, to!);
 
   Color get ink => switch (this) {
     LitEra.pragNarsinh => const Color(0xFF8A5530),

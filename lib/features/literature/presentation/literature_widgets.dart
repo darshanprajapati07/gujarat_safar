@@ -207,7 +207,9 @@ class WriterShelf extends StatelessWidget {
   Widget build(BuildContext context) {
     final Locale locale = Localizations.localeOf(context);
     final AppLocalizations l10n = AppLocalizations.of(context);
-    final double scale = MediaQuery.textScalerOf(context).scale(1).clamp(1, 1.6);
+    final double scale = MediaQuery.textScalerOf(context)
+        .scale(1)
+        .clamp(1, 1.6);
     return SizedBox(
       height: 150 * scale,
       child: ListView.separated(
@@ -348,7 +350,9 @@ class EraJourney extends StatelessWidget {
         if (e.kind == LitKind.writer) e,
     ];
     final LitEntry? page = eraPage(all, chosen);
-    final double scale = MediaQuery.textScalerOf(context).scale(1).clamp(1, 1.5);
+    final double scale = MediaQuery.textScalerOf(context)
+        .scale(1)
+        .clamp(1, 1.5);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[

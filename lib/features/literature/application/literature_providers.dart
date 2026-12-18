@@ -98,11 +98,10 @@ class LiteratureShelfController extends Notifier<LiteratureShelf> {
 
   Future<void> set(ShelfMark mark, String id, {required bool on}) async {
     if (state.has(mark, id) == on) return;
-    final Map<ShelfMark, Map<String, int>> next =
-        <ShelfMark, Map<String, int>>{
-          for (final ShelfMark m in ShelfMark.values)
-            m: Map<String, int>.of(state.marks[m] ?? const <String, int>{}),
-        };
+    final Map<ShelfMark, Map<String, int>> next = <ShelfMark, Map<String, int>>{
+      for (final ShelfMark m in ShelfMark.values)
+        m: Map<String, int>.of(state.marks[m] ?? const <String, int>{}),
+    };
     if (on) {
       next[mark]![id] = clock().millisecondsSinceEpoch;
       if (mark == ShelfMark.read) next[ShelfMark.toRead]!.remove(id);

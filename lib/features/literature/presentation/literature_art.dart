@@ -19,7 +19,16 @@ const Color _flame = Color(0xFFFFC34D);
 /// Letters that rise from the open book. Vowels and consonants from across
 /// the varnamala.
 const List<String> _risingLetters = <String>[
-  'ક', 'અ', 'ગ', 'મ', 'સ', 'ર', 'ન', 'શ', 'ભ', 'ઋ',
+  'ક',
+  'અ',
+  'ગ',
+  'મ',
+  'સ',
+  'ર',
+  'ન',
+  'શ',
+  'ભ',
+  'ઋ',
 ];
 
 /// The hero of the literature page: an open book on a carved folding stand
@@ -55,8 +64,7 @@ class _GSPothiSceneState extends State<GSPothiScene>
   }
 
   void _sync() {
-    final bool run =
-        widget.animate && !MediaQuery.disableAnimationsOf(context);
+    final bool run = widget.animate && !MediaQuery.disableAnimationsOf(context);
     if (run && !_c.isAnimating) {
       _c.repeat();
     } else if (!run) {
@@ -78,8 +86,10 @@ class _GSPothiSceneState extends State<GSPothiScene>
       child: RepaintBoundary(
         child: AnimatedBuilder(
           animation: _c,
-          builder: (BuildContext context, _) =>
-              CustomPaint(painter: _PothiPainter(_c.value), size: Size.infinite),
+          builder: (BuildContext context, _) => CustomPaint(
+            painter: _PothiPainter(_c.value),
+            size: Size.infinite,
+          ),
         ),
       ),
     );
@@ -127,7 +137,9 @@ class _PothiPainter extends CustomPainter {
     _window(canvas, Offset(w * 0.5, h * 0.06), w * 0.34, h * 0.56);
     final Offset lamp = Offset(w * 0.2, h * 0.7);
     final double flicker =
-        1 + 0.07 * math.sin(t * math.pi * 2 * 23) + 0.04 * math.sin(t * math.pi * 2 * 37);
+        1 +
+        0.07 * math.sin(t * math.pi * 2 * 23) +
+        0.04 * math.sin(t * math.pi * 2 * 37);
     // Lamplight over everything.
     canvas.drawCircle(
       lamp,
@@ -209,7 +221,8 @@ class _PothiPainter extends CustomPainter {
       Rect.fromLTRB(0, top, size.width, top + 3),
       Paint()..color = AppColors.gold.withValues(alpha: 0.8),
     );
-    final Paint dot = Paint()..color = const Color(0xFFF2D08A).withValues(alpha: 0.7);
+    final Paint dot = Paint()
+      ..color = const Color(0xFFF2D08A).withValues(alpha: 0.7);
     for (double y = top + 10; y < size.height; y += 10) {
       final double shift = ((y - top) ~/ 10).isEven ? 0 : 7;
       for (double x = shift; x < size.width; x += 14) {
@@ -334,10 +347,13 @@ class _PothiPainter extends CustomPainter {
   void _rising(Canvas canvas, Offset spine, double pageW, double h) {
     for (int i = 0; i < 7; i++) {
       final double life = (t * 3 + i / 7) % 1.0;
-      final String s = _risingLetters[(i + (t * 3).floor() * 3) % _risingLetters.length];
+      final String s =
+          _risingLetters[(i + (t * 3).floor() * 3) % _risingLetters.length];
       final double y = spine.dy - pageW * 0.85 - life * h * 0.42;
       final double x =
-          spine.dx + (i - 3) * pageW * 0.22 + math.sin((life + i) * math.pi * 2) * 8;
+          spine.dx +
+          (i - 3) * pageW * 0.22 +
+          math.sin((life + i) * math.pi * 2) * 8;
       final double alpha = math.sin(life * math.pi).clamp(0.0, 1.0);
       final TextPainter tp = _letter(s, 13 + (i % 3) * 3.0);
       canvas.saveLayer(
@@ -353,14 +369,23 @@ class _PothiPainter extends CustomPainter {
   void _diya(Canvas canvas, Offset at, double h, double flicker) {
     final double s = h * 0.07;
     canvas.drawOval(
-      Rect.fromCenter(center: at.translate(0, s * 1.1), width: s * 4, height: s * 0.9),
+      Rect.fromCenter(
+        center: at.translate(0, s * 1.1),
+        width: s * 4,
+        height: s * 0.9,
+      ),
       Paint()..color = AppColors.gold,
     );
     canvas.drawPath(
       Path()
         ..moveTo(at.dx - s * 1.5, at.dy)
         ..quadraticBezierTo(at.dx, at.dy + s * 1.6, at.dx + s * 1.5, at.dy)
-        ..quadraticBezierTo(at.dx + s * 1.9, at.dy - s * 0.3, at.dx + s * 2.0, at.dy - s * 0.4)
+        ..quadraticBezierTo(
+          at.dx + s * 1.9,
+          at.dy - s * 0.3,
+          at.dx + s * 2.0,
+          at.dy - s * 0.4,
+        )
         ..lineTo(at.dx - s * 1.5, at.dy)
         ..close(),
       Paint()..color = AppColors.terracotta,
@@ -372,23 +397,44 @@ class _PothiPainter extends CustomPainter {
       wick.translate(0, -fh * 0.5),
       fh * 1.1,
       Paint()
-        ..shader = RadialGradient(
-          colors: <Color>[
-            _flame.withValues(alpha: 0.55),
-            _flame.withValues(alpha: 0),
-          ],
-        ).createShader(Rect.fromCircle(center: wick.translate(0, -fh * 0.5), radius: fh * 1.1)),
+        ..shader =
+            RadialGradient(
+              colors: <Color>[
+                _flame.withValues(alpha: 0.55),
+                _flame.withValues(alpha: 0),
+              ],
+            ).createShader(
+              Rect.fromCircle(
+                center: wick.translate(0, -fh * 0.5),
+                radius: fh * 1.1,
+              ),
+            ),
     );
     final Path flame = Path()
       ..moveTo(wick.dx - s * 0.35, wick.dy)
-      ..quadraticBezierTo(wick.dx - s * 0.4, wick.dy - fh * 0.6, wick.dx + sway, wick.dy - fh)
-      ..quadraticBezierTo(wick.dx + s * 0.4, wick.dy - fh * 0.6, wick.dx + s * 0.35, wick.dy)
+      ..quadraticBezierTo(
+        wick.dx - s * 0.4,
+        wick.dy - fh * 0.6,
+        wick.dx + sway,
+        wick.dy - fh,
+      )
+      ..quadraticBezierTo(
+        wick.dx + s * 0.4,
+        wick.dy - fh * 0.6,
+        wick.dx + s * 0.35,
+        wick.dy,
+      )
       ..close();
     canvas.drawPath(flame, Paint()..color = _flame);
     canvas.drawPath(
       Path()
         ..moveTo(wick.dx - s * 0.15, wick.dy)
-        ..quadraticBezierTo(wick.dx, wick.dy - fh * 0.55, wick.dx + s * 0.15, wick.dy)
+        ..quadraticBezierTo(
+          wick.dx,
+          wick.dy - fh * 0.55,
+          wick.dx + s * 0.15,
+          wick.dy,
+        )
         ..close(),
       Paint()..color = Colors.white.withValues(alpha: 0.9),
     );
@@ -417,21 +463,48 @@ class _PothiPainter extends CustomPainter {
     }
     // The eye of the feather.
     final Offset eye = Offset(0, -h * 0.47);
-    canvas.drawOval(Rect.fromCenter(center: eye, width: s * 1.5, height: s * 2), Paint()..color = const Color(0xFF1F8A70));
-    canvas.drawOval(Rect.fromCenter(center: eye.translate(0, 1), width: s, height: s * 1.35), Paint()..color = AppColors.gold);
-    canvas.drawOval(Rect.fromCenter(center: eye.translate(0, 2), width: s * 0.55, height: s * 0.8), Paint()..color = const Color(0xFF1B3F8B));
+    canvas.drawOval(
+      Rect.fromCenter(center: eye, width: s * 1.5, height: s * 2),
+      Paint()..color = const Color(0xFF1F8A70),
+    );
+    canvas.drawOval(
+      Rect.fromCenter(center: eye.translate(0, 1), width: s, height: s * 1.35),
+      Paint()..color = AppColors.gold,
+    );
+    canvas.drawOval(
+      Rect.fromCenter(
+        center: eye.translate(0, 2),
+        width: s * 0.55,
+        height: s * 0.8,
+      ),
+      Paint()..color = const Color(0xFF1B3F8B),
+    );
     canvas.restore();
     canvas.drawPath(
       Path()
         ..moveTo(at.dx - s, at.dy + s)
-        ..quadraticBezierTo(at.dx - s * 1.3, at.dy - s * 0.4, at.dx - s * 0.5, at.dy - s * 0.6)
+        ..quadraticBezierTo(
+          at.dx - s * 1.3,
+          at.dy - s * 0.4,
+          at.dx - s * 0.5,
+          at.dy - s * 0.6,
+        )
         ..lineTo(at.dx + s * 0.5, at.dy - s * 0.6)
-        ..quadraticBezierTo(at.dx + s * 1.3, at.dy - s * 0.4, at.dx + s, at.dy + s)
+        ..quadraticBezierTo(
+          at.dx + s * 1.3,
+          at.dy - s * 0.4,
+          at.dx + s,
+          at.dy + s,
+        )
         ..close(),
       Paint()..color = const Color(0xFF22252E),
     );
     canvas.drawRect(
-      Rect.fromCenter(center: at.translate(0, -s * 0.65), width: s * 1.1, height: 3),
+      Rect.fromCenter(
+        center: at.translate(0, -s * 0.65),
+        width: s * 1.1,
+        height: 3,
+      ),
       Paint()..color = AppColors.gold,
     );
   }
@@ -548,8 +621,7 @@ class GSBookCover extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final double height = width * 1.42;
-    final Color cloth =
-        entry.info.form?.family.cloth ?? LitFamily.verse.cloth;
+    final Color cloth = entry.info.form?.family.cloth ?? LitFamily.verse.cloth;
     final String title = entry.title.gu;
     final String? by = entry.info.author?.title.gu;
     final double scale = width / 120;
@@ -558,7 +630,9 @@ class GSBookCover extends StatelessWidget {
         width: width,
         height: height,
         child: CustomPaint(
-          painter: _manuscript ? const _PothiCoverPainter() : _BookPainter(cloth),
+          painter: _manuscript
+              ? const _PothiCoverPainter()
+              : _BookPainter(cloth),
           child: !showTitle
               ? null
               : Padding(
@@ -579,11 +653,9 @@ class GSBookCover extends StatelessWidget {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: <Widget>[
                       Flexible(
-                        child: Text(
-                          title,
-                          textAlign: TextAlign.center,
+                        child: _CoverTitle(
+                          title: title,
                           maxLines: _manuscript ? 2 : 4,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(
                             fontFamily: AppFontFamilies.serifGujarati,
                             fontWeight: FontWeight.w700,
@@ -606,7 +678,8 @@ class GSBookCover extends StatelessWidget {
                             fontFamily: AppFontFamilies.sansGujarati,
                             fontSize: 10 * scale,
                             height: 1.4,
-                            color: const Color(0xFFF7E3A1).withValues(alpha: 0.85),
+                            color: const Color(0xFFF7E3A1)
+                                .withValues(alpha: 0.85),
                           ),
                         ),
                       ],
@@ -701,7 +774,8 @@ class _PothiCoverPainter extends CustomPainter {
       const Radius.circular(6),
     );
     canvas.drawRRect(cloth, Paint()..color = const Color(0xFFA3202E));
-    final Paint dot = Paint()..color = const Color(0xFFF6D79A).withValues(alpha: 0.75);
+    final Paint dot = Paint()
+      ..color = const Color(0xFFF6D79A).withValues(alpha: 0.75);
     for (double y = 8; y < size.height; y += 11) {
       final double shift = (y ~/ 11).isEven ? 6 : 0;
       for (double x = 6 + shift; x < size.width; x += 12) {
@@ -723,7 +797,12 @@ class _PothiCoverPainter extends CustomPainter {
       );
       canvas.drawRRect(
         leaf,
-        Paint()..color = Color.lerp(const Color(0xFFE9CF95), const Color(0xFFC6A462), i / 3)!,
+        Paint()
+          ..color = Color.lerp(
+            const Color(0xFFE9CF95),
+            const Color(0xFFC6A462),
+            i / 3,
+          )!,
       );
     }
     final RRect face = RRect.fromRectAndRadius(
@@ -744,11 +823,54 @@ class _PothiCoverPainter extends CustomPainter {
       ..strokeWidth = 1.4;
     for (final double f in <double>[0.22, 0.78]) {
       final Offset o = Offset(size.width * f, top + lh / 2);
-      canvas.drawLine(o.translate(0, -lh / 2 - 6), o.translate(0, lh / 2 + 6), string);
+      canvas.drawLine(
+        o.translate(0, -lh / 2 - 6),
+        o.translate(0, lh / 2 + 6),
+        string,
+      );
       canvas.drawCircle(o, 2.4, hole);
     }
   }
 
   @override
   bool shouldRepaint(_PothiCoverPainter old) => false;
+}
+
+/// A cover title that never breaks inside a word: Gujarati has no hyphens,
+/// so "ઓખાહરણ" split as "ઓખાહર / ણ" reads wrong. A title with no more words
+/// than lines puts one word on each line and shrinks to fit; a longer one
+/// wraps between words as usual.
+class _CoverTitle extends StatelessWidget {
+  const _CoverTitle({
+    required this.title,
+    required this.maxLines,
+    required this.style,
+  });
+
+  final String title;
+  final int maxLines;
+  final TextStyle style;
+
+  @override
+  Widget build(BuildContext context) {
+    final List<String> words = title.trim().split(RegExp(r'\s+'));
+    if (words.length <= maxLines) {
+      return FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Text(
+          words.join('\n'),
+          textAlign: TextAlign.center,
+          softWrap: false,
+          style: style,
+        ),
+      );
+    }
+    return Text(
+      title,
+      textAlign: TextAlign.center,
+      maxLines: maxLines,
+      overflow: TextOverflow.ellipsis,
+      style: style,
+    );
+  }
 }

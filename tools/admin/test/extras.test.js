@@ -119,3 +119,34 @@ test('food details are checked, and only food can have them', () => {
   assert.ok(errs({ tastes: 'sour' }).length);
   assert.ok(errs({ category: 'crafts', foodType: 'bread' }).some((e) => e.includes('only for category')));
 });
+
+test('literature details belong to literature, with sensible years', () => {
+  const { validateDoc } = require('../src/validate');
+  const run = (o, category = 'literature') =>
+    validateDoc('culture', 'a', { title: { gu: 'x' }, category, ...o }).errors;
+  assert.deepEqual(run({ litKind: 'writer', litEra: 'bhakti', litForms: ['pad'], bornYear: 1414, diedYear: 1488 }), []);
+  assert.deepEqual(run({ litKind: 'work', litAuthor: 'narsinh', litYear: 1866, firstOf: { gu: 'પહેલી' } }), []);
+  assert.ok(run({ litKind: 'writer' }, 'crafts').length);
+  assert.ok(run({ litKind: 'poet' }).length);
+  assert.ok(run({ litEra: 'golden' }).length);
+  assert.ok(run({ litForms: ['limerick'] }).length);
+  assert.ok(run({ bornYear: 1900, diedYear: 1850 }).length);
+  assert.ok(run({ bornYear: 1800, diedYear: 1990 }).length);
+  assert.ok(run({ bornYear: 100 }).length);
+  assert.ok(run({ litKind: 'writer', litAuthor: 'someone' }).length);
+});
+
+test('literature drafts link only to entries in the same file', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const { culture } = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'drafts', 'literature.json'), 'utf8'));
+  const ids = new Set(culture.map((e) => e.id));
+  for (const e of culture) {
+    for (const r of [e.litAuthor, ...(e.litPeople ?? [])].filter(Boolean)) assert.ok(ids.has(r), `${e.id} -> ${r}`);
+    if (e.lines?.length) assert.ok(e.references.some((u) => u.startsWith('https://gu.wikisource.org/')), `${e.id}: lines need a Wikisource source`);
+    if (e.diedYear) assert.ok(e.diedYear < 1966 || !e.lines?.length, `${e.id}: quoted lines must be out of copyright`);
+  }
+  for (const era of ['pragNarsinh', 'bhakti', 'sudharak', 'pandit', 'gandhi', 'anuGandhi', 'adhunik', 'anuAdhunik']) {
+    assert.ok(culture.some((e) => e.litKind === 'era' && e.litEra === era), `no page for ${era}`);
+  }
+});

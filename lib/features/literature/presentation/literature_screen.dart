@@ -94,44 +94,39 @@ class _LiteratureScreenState extends ConsumerState<LiteratureScreen> {
     final List<LitEntry> shelfWriters = <LitEntry>[
       ...writers.where((LitEntry w) => w.featured),
       for (final LitEra e in LitEra.values)
-        ...writers
-            .where((LitEntry w) => w.era == e && !w.featured)
-            .take(2),
+        ...writers.where((LitEntry w) => w.era == e && !w.featured).take(2),
     ].take(14).toList();
     final List<LitEntry> classics = <LitEntry>[
       ...works.where((LitEntry w) => w.featured),
       ...works.where((LitEntry w) => !w.featured),
     ].take(14).toList();
 
-    Widget section(
-      String title, {
-      String? body,
-      VoidCallback? onAll,
-    }) => Padding(
-      padding: const EdgeInsets.fromLTRB(
-        AppSpacing.screenHorizontal,
-        AppSpacing.xl,
-        AppSpacing.screenHorizontal,
-        AppSpacing.xs,
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: <Widget>[
-          GSSectionHeader(
-            title: title,
-            actionLabel: onAll == null ? null : l10n.litSeeAll,
-            onAction: onAll,
+    Widget section(String title, {String? body, VoidCallback? onAll}) =>
+        Padding(
+          padding: const EdgeInsets.fromLTRB(
+            AppSpacing.screenHorizontal,
+            AppSpacing.xl,
+            AppSpacing.screenHorizontal,
+            AppSpacing.xs,
           ),
-          if (body != null)
-            Text(
-              body,
-              style: AppTextStyles.bodySmall.copyWith(
-                color: AppColors.mutedBrown,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              GSSectionHeader(
+                title: title,
+                actionLabel: onAll == null ? null : l10n.litSeeAll,
+                onAction: onAll,
               ),
-            ),
-        ],
-      ),
-    );
+              if (body != null)
+                Text(
+                  body,
+                  style: AppTextStyles.bodySmall.copyWith(
+                    color: AppColors.mutedBrown,
+                  ),
+                ),
+            ],
+          ),
+        );
 
     return ListView(
       physics: const AlwaysScrollableScrollPhysics(),
@@ -195,7 +190,10 @@ class _LiteratureScreenState extends ConsumerState<LiteratureScreen> {
           ],
           if (forms.isNotEmpty) ...<Widget>[
             section(l10n.litFormsTitle, body: l10n.litFormsBody),
-            Padding(padding: _side, child: _FormGrid(forms: forms)),
+            Padding(
+              padding: _side,
+              child: _FormGrid(forms: forms),
+            ),
           ],
           if (writers.length >= 4)
             Padding(
@@ -205,12 +203,18 @@ class _LiteratureScreenState extends ConsumerState<LiteratureScreen> {
           if (awards.isNotEmpty) ...<Widget>[
             section(l10n.litAwardsTitle),
             for (final LitEntry a in awards)
-              Padding(padding: _side, child: LitTile(entry: a)),
+              Padding(
+                padding: _side,
+                child: LitTile(entry: a),
+              ),
           ],
           if (institutions.isNotEmpty) ...<Widget>[
             section(l10n.litInstitutionsTitle),
             for (final LitEntry a in institutions)
-              Padding(padding: _side, child: LitTile(entry: a)),
+              Padding(
+                padding: _side,
+                child: LitTile(entry: a),
+              ),
           ],
           section(l10n.litShelfTitle),
           Padding(
@@ -392,7 +396,10 @@ class _FormGrid extends StatelessWidget {
           runSpacing: AppSpacing.xs,
           children: <Widget>[
             for (final LitEntry f in sorted)
-              SizedBox(width: w, child: FormTile(entry: f)),
+              SizedBox(
+                width: w,
+                child: FormTile(entry: f),
+              ),
           ],
         );
       },

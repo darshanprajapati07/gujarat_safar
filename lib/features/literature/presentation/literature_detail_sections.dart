@@ -118,7 +118,7 @@ Widget? litFacts(BuildContext context, CultureItem item) {
           ),
         if (i.era case final LitEra era)
           (
-            Icons.timeline_rounded,
+            Icons.history_edu_rounded,
             l10n.litFactsAge,
             '${era.title(l10n)} (${era.years(l10n)})',
             null,
@@ -155,7 +155,12 @@ class _Facts extends StatelessWidget {
               spacing: AppSpacing.xs,
               runSpacing: AppSpacing.xs,
               children: <Widget>[
-                for (final (IconData icon, String name, String value, VoidCallback? tap)
+                for (final (
+                      IconData icon,
+                      String name,
+                      String value,
+                      VoidCallback? tap,
+                    )
                     in facts)
                   SizedBox(
                     width: value.length > 26 ? c.maxWidth : w,
@@ -302,9 +307,7 @@ class _Lines extends StatelessWidget {
             decoration: const BoxDecoration(
               color: Color(0xFFFBF1DA),
               borderRadius: AppRadius.cardBorder,
-              border: Border(
-                left: BorderSide(color: AppColors.gold, width: 4),
-              ),
+              border: Border(left: BorderSide(color: AppColors.gold, width: 4)),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -389,7 +392,10 @@ class _Related extends ConsumerWidget {
 
     final List<Widget> blocks = <Widget>[
       if (works.isNotEmpty)
-        _Block(title: l10n.litWorksTitle, child: BookShelf(works: works)),
+        _Block(
+          title: l10n.litWorksTitle,
+          child: BookShelf(works: works),
+        ),
       if (i.notableWorks.isNotEmpty)
         _Block(
           title: works.isEmpty ? l10n.litWorksTitle : l10n.litKnownWorks,
@@ -401,7 +407,10 @@ class _Related extends ConsumerWidget {
           ),
         ),
       if (life.isNotEmpty)
-        _Block(title: l10n.litLifeLineTitle, child: _LifeLine(events: life)),
+        _Block(
+          title: l10n.litLifeLineTitle,
+          child: _LifeLine(events: life),
+        ),
       if (i.awards.isNotEmpty)
         _Block(
           title: l10n.litAwardsOf,
@@ -419,7 +428,10 @@ class _Related extends ConsumerWidget {
           child: WriterShelf(writers: eraWriters),
         ),
       if (eraWorks.isNotEmpty)
-        _Block(title: l10n.litEraWorks, child: BookShelf(works: eraWorks)),
+        _Block(
+          title: l10n.litEraWorks,
+          child: BookShelf(works: eraWorks),
+        ),
       if (examples.isNotEmpty)
         _Block(
           title: l10n.litFormExamples,
@@ -430,9 +442,15 @@ class _Related extends ConsumerWidget {
           ),
         ),
       if (people.isNotEmpty)
-        _Block(title: l10n.litPeople, child: WriterShelf(writers: people)),
+        _Block(
+          title: l10n.litPeople,
+          child: WriterShelf(writers: people),
+        ),
       if (sameAge.isNotEmpty)
-        _Block(title: l10n.litSameAge, child: WriterShelf(writers: sameAge)),
+        _Block(
+          title: l10n.litSameAge,
+          child: WriterShelf(writers: sameAge),
+        ),
     ];
     if (blocks.isEmpty) return const SizedBox.shrink();
     return Column(
@@ -542,8 +560,7 @@ class _LifeLine extends StatelessWidget {
                             ),
                           )
                         : InkWell(
-                            onTap: () =>
-                                openLit(context, events[k].work!.id),
+                            onTap: () => openLit(context, events[k].work!.id),
                             child: Text(
                               events[k].work!.title.resolve(locale),
                               style: AppTextStyles.title.copyWith(

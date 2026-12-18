@@ -1,0 +1,5493 @@
+{
+  "_about": "Gujarati literature, researched 18 Dec 2026: the eight ages, writers, classic works, forms, awards and institutions. Drafts only: a verifier who knows Gujarati literature must check each one before publishing. Sources: English and Gujarati Wikipedia (the \"Gujarati literature\" article follows Dhirubhai Thaker's Gujarati Sahityani Vikasrekha), Gujarati Wikisource for every quoted line and read-online link, and the award lists of the Sahitya Akademi, Ranjitram and Narmad medals. Quoted lines are only from poets who died more than 60 years ago, copied word for word from Wikisource; the English is our own plain meaning. Points to check: Narsinh Mehta's years are traditional (1414-1488); Premanand's birth year is disputed (1636 used); Amrut Ghayal born 1915 or 1916; Chandravadan Mehta died 1991 (some say 1992); Hemachandra's and Akho's dates are approximate; Bhalan is given as 1434-1514 in one source with no exact dates elsewhere, so no years are set. No portraits are used.",
+  "culture": [
+    {
+      "id": "yug-prag-narsinh",
+      "category": "literature",
+      "title": {
+        "gu": "પ્રાગ્-નરસિંહ યુગ",
+        "en": "Before Narsinh (1000–1450)"
+      },
+      "about": {
+        "gu": "ગુજરાતી સાહિત્યનાં સૌથી જૂનાં લખાણ જૈન સાધુઓનાં છે: રાસ, ફાગુ અને વિલાસ જેવાં લાંબાં કાવ્યો. રાસમાં વીરતા, પ્રેમ અને કથા; ફાગુમાં વસંતનો આનંદ. આ હસ્તપ્રતો આજે પાટણ, અમદાવાદ, જેસલમેર અને ખંભાતના જૈન ભંડારોમાં સચવાયેલી છે.",
+        "en": "The oldest Gujarati writings are by Jain monks: long poems called rasa, phagu and vilasa. A rasa tells of heroism, love or a story; a phagu celebrates spring. The manuscripts are kept today in the Jain libraries of Patan, Ahmedabad, Jaisalmer and Khambhat."
+      },
+      "history": {
+        "gu": "સોલંકી રાજા સિદ્ધરાજ જયસિંહના સમયમાં આચાર્ય હેમચંદ્રે પ્રાકૃત અને અપભ્રંશનું વ્યાકરણ લખ્યું, જે ગુજરાતી ભાષાનો પાયો ગણાય છે. શાલિભદ્રસૂરિનો \"ભરતેશ્વર બાહુબલિ રાસ\" (1185) અને અજાણ્યા કવિનું \"વસંતવિલાસ\" ફાગુ આ યુગની જાણીતી કૃતિઓ છે. અસાઇત ઠાકરે ભવાઈના આશરે 360 વેશ લખ્યા એમ મનાય છે, અને તરુણપ્રભનું \"બાલાવબોધ\" (1355) ગુજરાતી ગદ્યનું સૌથી જૂનું લખાણ ગણાય છે.",
+        "en": "Under the Solanki king Jayasimha Siddharaja, Acharya Hemachandra wrote a grammar of Prakrit and Apabhramsha that is seen as the cornerstone of the Gujarati language. Shalibhadra Suri's Bharateshvara Bahubali Rasa (1185) and the Vasantavilas phagu by an unknown poet are well-known works of the age. Asait Thakar is credited with about 360 vesha (plays) of Bhavai, and Tarunaprabha's Balavabodha (1355) is counted as the earliest Gujarati prose."
+      },
+      "litKind": "era",
+      "litEra": "pragNarsinh",
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Hemachandra",
+        "https://en.wikipedia.org/wiki/Rasa_(literary_form)",
+        "https://en.wikipedia.org/wiki/Phagu"
+      ]
+    },
+    {
+      "id": "yug-bhakti",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "ભક્તિ યુગ",
+        "en": "Age of Bhakti (1450–1850)"
+      },
+      "about": {
+        "gu": "પંદરમી સદીમાં ભક્તિ આંદોલને ગુજરાતી કવિતાને લોકોના હોઠે મૂકી. નરસિંહ મહેતા આ યુગના સૌથી મોટા કવિ છે. આ કવિતા ગાવા માટે હતી: પદ, પ્રભાતિયાં, ગરબી, આખ્યાન અને છપ્પા.",
+        "en": "In the fifteenth century the Bhakti movement put Gujarati poetry on everyone's lips. Narsinh Mehta is the greatest poet of the age. This was poetry to be sung: pada, prabhatiya, garbi, akhyan and chhappa."
+      },
+      "history": {
+        "gu": "ભક્તિની બે ધારા હતી. સગુણ ભક્તિમાં કૃષ્ણ કે રામ જેવા રૂપની ભક્તિ: નરસિંહ, મીરાં અને દયારામ. નિર્ગુણ ભક્તિમાં રૂપ વગરના ઈશ્વરની વાત: અખો અને બીજા જ્ઞાની કવિઓ. ભાલણે આખ્યાનની પરંપરા શરૂ કરી, પ્રેમાનંદે તેને શિખરે પહોંચાડી અને શામળે લોકવાર્તાઓ પદ્યમાં કહી. દયારામના અવસાન સાથે મધ્યકાળ પૂરો થયો ગણાય છે.",
+        "en": "Bhakti ran in two streams. Sagun bhakti worshipped God in a form such as Krishna or Rama: Narsinh, Mira and Dayaram. Nirgun bhakti spoke of a God without form: Akho and other poets of knowledge. Bhalan began the akhyan tradition, Premanand took it to its height and Shamal retold folk tales in verse. Dayaram's death is taken as the end of the medieval age."
+      },
+      "litKind": "era",
+      "litEra": "bhakti",
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Narsinh_Mehta",
+        "https://en.wikipedia.org/wiki/Akhyana"
+      ]
+    },
+    {
+      "id": "yug-sudharak",
+      "category": "literature",
+      "title": {
+        "gu": "સુધારક યુગ",
+        "en": "Age of Reform (1850–1885)"
+      },
+      "about": {
+        "gu": "છાપખાનાં, અંગ્રેજી શિક્ષણ અને છાપાંએ નવો સમય આણ્યો. કવિઓ ભક્તિથી આગળ વધીને સમાજ, દેશ, પ્રકૃતિ અને પ્રેમ વિશે લખવા લાગ્યા, અને બાળલગ્ન, જ્ઞાતિનાં બંધનો અને વહેમ સામે અવાજ ઉઠાવ્યો.",
+        "en": "Printing presses, English education and newspapers brought a new age. Poets moved beyond devotion to write about society, the nation, nature and love, and spoke out against child marriage, caste rules and superstition."
+      },
+      "history": {
+        "gu": "દલપતરામ અને નર્મદ અર્વાચીન ગુજરાતી સાહિત્યના પ્રણેતા ગણાય છે. નર્મદે પહેલો ગુજરાતી શબ્દકોશ \"નર્મકોશ\" અને પહેલી આત્મકથા \"મારી હકીકત\" આપી. નંદશંકર મહેતાની \"કરણ ઘેલો\" (1866) પહેલી મૌલિક ગુજરાતી નવલકથા છે. નવલરામ પંડ્યાએ વિવેચનનો પાયો નાખ્યો અને રણછોડભાઈ દવેએ ગુજરાતી નાટકને ઘાટ આપ્યો.",
+        "en": "Dalpatram and Narmad are seen as the pioneers of modern Gujarati literature. Narmad gave Gujarati its first dictionary, Narmakosh, and its first autobiography, Mari Hakikat. Nandshankar Mehta's Karan Ghelo (1866) is the first original Gujarati novel. Navalram Pandya laid the foundation of criticism, and Ranchhodbhai Dave shaped Gujarati drama."
+      },
+      "litKind": "era",
+      "litEra": "sudharak",
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Narmad",
+        "https://en.wikipedia.org/wiki/Dalpatram"
+      ]
+    },
+    {
+      "id": "yug-pandit",
+      "category": "literature",
+      "title": {
+        "gu": "પંડિત યુગ",
+        "en": "Age of Scholars (1885–1915)"
+      },
+      "about": {
+        "gu": "\"પંડિત\" એટલે વિદ્વાન. આ યુગના લેખકો સાહિત્યને ગંભીર કળા માનતા. વિવેચક ધીરુભાઈ ઠાકરે તેને ગુજરાતી સાહિત્યનો સુવર્ણયુગ કહ્યો છે: કવિતા, નાટક, નિબંધ અને જીવનચરિત્ર શિખરે પહોંચ્યાં.",
+        "en": "\"Pandit\" means a scholar. The writers of this age saw literature as a serious art. The critic Dhirubhai Thaker called it the golden age of Gujarati literature, when poetry, drama, the essay and biography reached their height."
+      },
+      "history": {
+        "gu": "ગોવર્ધનરામ ત્રિપાઠીની \"સરસ્વતીચંદ્ર\" આ યુગની સૌથી મોટી કૃતિ છે. નરસિંહરાવ દિવેટિયાની \"કુસુમમાળા\", કાન્તનું \"પૂર્વાલાપ\", કલાપીની કવિતા, બળવંતરાય ઠાકોરનું \"ભણકાર\" અને ન્હાનાલાલની ડોલનશૈલી આ સમયની દેન છે. મણિલાલ દ્વિવેદી, રમણભાઈ નીલકંઠ અને આનંદશંકર ધ્રુવ જેવા ચિંતકો પણ આ યુગના.",
+        "en": "Govardhanram Tripathi's Saraswatichandra is the great work of the age. Narsinhrao Divetia's Kusumamala, Kant's Purvalap, the poetry of Kalapi, Balwantray Thakore's Bhanakar and Nanalal's rhythmic prose all belong to this time, as do thinkers such as Manilal Dwivedi, Ramanbhai Nilkanth and Anandshankar Dhruv."
+      },
+      "litKind": "era",
+      "litEra": "pandit",
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Govardhanram_Tripathi",
+        "https://en.wikipedia.org/wiki/Saraswatichandra_(novel)"
+      ]
+    },
+    {
+      "id": "yug-gandhi",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "ગાંધી યુગ",
+        "en": "Gandhi Age (1915–1945)"
+      },
+      "about": {
+        "gu": "1915માં ગાંધીજી દક્ષિણ આફ્રિકાથી પાછા આવ્યા અને ગુજરાતનું સાહિત્ય બદલાઈ ગયું. સાદી ભાષા, સત્ય અને સમાજની સેવા કેન્દ્રમાં આવ્યાં. \"નવજીવન\" અને ગુજરાત વિદ્યાપીઠ સાહિત્યનાં કેન્દ્ર બન્યાં.",
+        "en": "Gandhi returned from South Africa in 1915 and Gujarati writing changed. Plain language, truth and service to society moved to the centre. His weekly Navajivan and the Gujarat Vidyapith became the hubs of literary life."
+      },
+      "history": {
+        "gu": "નવલકથા, ટૂંકી વાર્તા, ડાયરી, પત્રો, નાટક, નિબંધ, જીવનચરિત્ર અને પ્રવાસ: ગદ્યનું પૂર આવ્યું. ગાંધીજીની આત્મકથા, કનૈયાલાલ મુનશીની ઐતિહાસિક નવલકથાઓ, ઝવેરચંદ મેઘાણીનું લોકસાહિત્ય, ધૂમકેતુની વાર્તાઓ, કાકા કાલેલકરના નિબંધો અને જ્યોતીન્દ્ર દવેનું હાસ્ય આ યુગનાં. ઉમાશંકર જોશી અને સુન્દરમ્ જેવા કવિઓએ સમાજ અને સ્વાતંત્ર્યની લડતને કવિતામાં મૂકી.",
+        "en": "Novels, short stories, diaries, letters, plays, essays, biographies and travel writing poured out. Gandhi's autobiography, K. M. Munshi's historical novels, Jhaverchand Meghani's folk literature, Dhumketu's stories, Kaka Kalelkar's essays and Jyotindra Dave's humour all belong here. Poets such as Umashankar Joshi and Sundaram put society and the freedom struggle into verse."
+      },
+      "litKind": "era",
+      "litEra": "gandhi",
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+        "https://en.wikipedia.org/wiki/Gujarat_Vidyapith"
+      ]
+    },
+    {
+      "id": "yug-anu-gandhi",
+      "category": "literature",
+      "title": {
+        "gu": "અનુગાંધી યુગ",
+        "en": "After Gandhi (1940–1955)"
+      },
+      "about": {
+        "gu": "ગાંધી યુગ પછીનાં વર્ષોમાં કવિતાનું પ્રભુત્વ રહ્યું. કવિઓ સૌંદર્ય, પ્રકૃતિ, શહેર અને મનની વાત કરવા લાગ્યા.",
+        "en": "In the years after the Gandhi age, poetry dominated. Poets turned to beauty, nature, the city and the inner life."
+      },
+      "history": {
+        "gu": "નિરંજન ભગત, રાજેન્દ્ર શાહ, વેણીભાઈ પુરોહિત, પ્રહલાદ પારેખ અને બાલમુકુન્દ દવે આ યુગના મુખ્ય કવિઓ છે. રાજેન્દ્ર શાહને 2001નો જ્ઞાનપીઠ પુરસ્કાર મળ્યો; નિર્ણાયકોએ તેમની કવિતામાં કબીર અને નરસિંહ જેવા મધ્યકાળના સંતોનો રહસ્યમય સૂર જોયો.",
+        "en": "Niranjan Bhagat, Rajendra Shah, Venibhai Purohit, Prahlad Parekh and Balmukund Dave are the main poets of the age. Rajendra Shah received the Jnanpith Award for 2001; the judges heard in his poetry the mystical note of medieval saints such as Kabir and Narsinh Mehta."
+      },
+      "litKind": "era",
+      "litEra": "anuGandhi",
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Rajendra_Shah_(author)",
+        "https://en.wikipedia.org/wiki/Niranjan_Bhagat"
+      ]
+    },
+    {
+      "id": "yug-adhunik",
+      "category": "literature",
+      "title": {
+        "gu": "આધુનિક યુગ",
+        "en": "Modern Age (1955–1985)"
+      },
+      "about": {
+        "gu": "સ્વાતંત્ર્ય પછીના સાહિત્યે જૂનાં પ્રતીકો છોડીને નવા પ્રયોગ કર્યા. કવિતા વધુ અંગત બની; અસ્તિત્વવાદ અને પરાવાસ્તવવાદની અસર દેખાઈ.",
+        "en": "After independence, writing left old images behind and experimented. Poetry turned more personal, and existentialism and surrealism left their mark."
+      },
+      "history": {
+        "gu": "સુરેશ જોષીએ આધુનિકતાની ચળવળ દોરી. ચિનુ મોદી, આદિલ મન્સુરી, મનોજ ખંડેરિયા, ગુલામમોહમ્મદ શેખ અને હરીન્દ્ર દવે જેવા કવિઓ, અને ચંદ્રકાંત બક્ષી, મધુ રાય, રઘુવીર ચૌધરી અને ધીરુબેન પટેલ જેવા ગદ્યકારો આ યુગના. છાપાં અને સામયિકોમાં હપ્તાવાર છપાતી હરકિસન મહેતા, અશ્વિની ભટ્ટ અને દિનકર જોશીની નવલકથાઓ ઘેર ઘેર પહોંચી.",
+        "en": "Suresh Joshi led the modernist movement. Poets such as Chinu Modi, Adil Mansuri, Manoj Khanderia, Gulam Mohammed Sheikh and Harindra Dave, and prose writers such as Chandrakant Bakshi, Madhu Rye, Raghuveer Chaudhari and Dhiruben Patel belong to it. Serialised in newspapers and magazines, the novels of Harkisan Mehta, Ashwinee Bhatt and Dinkar Joshi reached every home."
+      },
+      "litKind": "era",
+      "litEra": "adhunik",
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Suresh_Joshi"
+      ]
+    },
+    {
+      "id": "yug-anu-adhunik",
+      "category": "literature",
+      "title": {
+        "gu": "અનુઆધુનિક યુગ",
+        "en": "Postmodern Age (1985 onwards)"
+      },
+      "about": {
+        "gu": "આજના યુગમાં કથનની નવી તાજગી આવી, અને દલિત સાહિત્ય તથા નારીવાદી સાહિત્ય મહત્ત્વના પ્રવાહ બન્યા. ગઝલ અને ગીત આજે પણ ખૂબ લખાય અને ગવાય છે.",
+        "en": "Our own age has brought fresh ways of telling, and Dalit literature and feminist writing have become major streams. Ghazal and geet are still written and sung widely."
+      },
+      "history": {
+        "gu": "ધ્રુવ ભટ્ટ, ભગવતીકુમાર શર્મા, વિનેશ અંતાણી અને બિંદુ ભટ્ટની નવલકથાઓ; નીરવ પટેલનું દલિત સાહિત્ય; અને નવી પેઢીના અનેક ગઝલકારો આ યુગને ઘડે છે.",
+        "en": "The novels of Dhruv Bhatt, Bhagwatikumar Sharma, Vinesh Antani and Bindu Bhatt, the Dalit poetry of Neerav Patel, and a new generation of ghazal poets shape this age."
+      },
+      "litKind": "era",
+      "litEra": "anuAdhunik",
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Neerav_Patel"
+      ]
+    },
+    {
+      "id": "hemchandra",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "હેમચંદ્રાચાર્ય",
+        "en": "Hemachandra"
+      },
+      "location": {
+        "gu": "ધંધુકા",
+        "en": "Dhandhuka"
+      },
+      "about": {
+        "gu": "જૈન આચાર્ય, કવિ, વ્યાકરણકાર અને કોશકાર. સમકાલીનો તેમને \"કલિકાલસર્વજ્ઞ\" (પોતાના સમયનું સર્વ જ્ઞાન ધરાવનાર) કહેતા. ગુજરાતી ભાષાના પિતા ગણાય છે. રાજા સિદ્ધરાજ જયસિંહ માટે લખેલું તેમનું વ્યાકરણ \"સિદ્ધહેમ શબ્દાનુશાસન\" આજે પણ પ્રખ્યાત છે.",
+        "en": "A Jain acharya, poet, grammarian and lexicographer. His contemporaries called him \"Kalikalasarvajna\", the knower of all knowledge of his time. He is regarded as the father of the Gujarati language. His grammar Siddha-Hema-Shabdanushasana, written for King Jayasimha Siddharaja, is still famous."
+      },
+      "litKind": "writer",
+      "litEra": "pragNarsinh",
+      "litForms": [
+        "grammar",
+        "dictionary"
+      ],
+      "bornYear": 1088,
+      "diedYear": 1173,
+      "lifeNote": {
+        "gu": "બંને વર્ષ આશરે છે; અવસાન 1172 કે 1173માં.",
+        "en": "Both years are approximate; he died in 1172 or 1173."
+      },
+      "notableWorks": [
+        {
+          "gu": "સિદ્ધહેમ શબ્દાનુશાસન",
+          "en": "Siddha-Hema-Shabdanushasana"
+        },
+        {
+          "gu": "ત્રિષષ્ટિ શલાકા પુરુષ ચરિત્ર",
+          "en": "Trishashti Shalaka Purusha Charitra"
+        },
+        {
+          "gu": "યોગશાસ્ત્ર",
+          "en": "Yogaśāstra"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Hemachandra",
+        "https://gu.wikipedia.org/wiki/હેમચંદ્રાચાર્ય"
+      ]
+    },
+    {
+      "id": "asait-thakar",
+      "category": "literature",
+      "title": {
+        "gu": "અસાઇત ઠાકર",
+        "en": "Asait Thakar"
+      },
+      "about": {
+        "gu": "ચૌદમી સદીના કવિ અને ભવાઈના પિતા ગણાય છે. ભવાઈના આશરે 360 વેશ તેમણે લખ્યા એમ મનાય છે.",
+        "en": "A fourteenth-century poet, regarded as the father of Bhavai folk theatre. He is credited with about 360 vesha (plays) of Bhavai."
+      },
+      "litKind": "writer",
+      "litEra": "pragNarsinh",
+      "litForms": [
+        "bhavai",
+        "play"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Asait_Thakar",
+        "https://gu.wikipedia.org/wiki/અસાઇત_ઠાકર"
+      ]
+    },
+    {
+      "id": "narsinh-mehta",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "નરસિંહ મહેતા",
+        "en": "Narsinh Mehta"
+      },
+      "location": {
+        "gu": "તળાજા (જૂનાગઢમાં જીવન)",
+        "en": "Talaja (lived in Junagadh)"
+      },
+      "about": {
+        "gu": "ગુજરાતી ભાષાના \"આદિકવિ\", પહેલા કવિ. કૃષ્ણભક્ત નરસિંહનાં ભજનો પાંચસો વર્ષથી ગુજરાત અને રાજસ્થાનમાં ગવાય છે. તેમનું \"વૈષ્ણવ જન તો તેને રે કહીએ\" મહાત્મા ગાંધીનું પ્રિય ભજન હતું અને ગાંધીજીની પ્રાર્થનાસભામાં રોજ ગવાતું.",
+        "en": "The \"Adi Kavi\", the first poet of the Gujarati language. A devotee of Krishna, his bhajans have been sung in Gujarat and Rajasthan for over five centuries. His \"Vaishnav Jan To\" was Mahatma Gandhi's favourite hymn and was sung daily at his prayer meetings."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "pad",
+        "prabhatiyu",
+        "bhajan"
+      ],
+      "penName": {
+        "gu": "નરસૈયો",
+        "en": "Narsaiyo"
+      },
+      "bornYear": 1414,
+      "diedYear": 1488,
+      "lifeNote": {
+        "gu": "આ વર્ષો પરંપરાગત છે; કેટલાક વિદ્વાનો જુદાં વર્ષ આપે છે.",
+        "en": "These years are traditional; some scholars give other dates."
+      },
+      "notableWorks": [
+        {
+          "gu": "વૈષ્ણવ જન તો",
+          "en": "Vaishnav Jan To"
+        },
+        {
+          "gu": "શામળદાસનો વિવાહ",
+          "en": "Shamaldas no Vivah"
+        },
+        {
+          "gu": "કુંવરબાઈનું મામેરું",
+          "en": "Kunvarbai nu Mameru"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Narsinh_Mehta",
+        "https://gu.wikipedia.org/wiki/નરસિંહ_મહેતા",
+        "https://gu.wikisource.org/wiki/%E0%AA%85%E0%AA%96%E0%AA%BF%E0%AA%B2_%E0%AA%AC%E0%AB%8D%E0%AA%B0%E0%AA%B9%E0%AB%8D%E0%AA%AE%E0%AA%BE%E0%AA%82%E0%AA%A1%E0%AA%AE%E0%AA%BE%E0%AA%82_%E0%AA%8F%E0%AA%95_%E0%AA%A4%E0%AB%81%E0%AA%82_%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AB%80_%E0%AA%B9%E0%AA%B0%E0%AA%BF",
+        "https://gu.wikisource.org/wiki/%E0%AA%9C%E0%AA%BE%E0%AA%97%E0%AA%A8%E0%AB%87_%E0%AA%9C%E0%AA%BE%E0%AA%A6%E0%AA%B5%E0%AA%BE"
+      ],
+      "lines": [
+        {
+          "gu": "અખિલ બ્રહ્માંડમાં એક તું શ્રીહરિ, જૂજવે રૂપે અનંત ભાસે;",
+          "en": "In all the universe You alone, Shri Hari, shine endless in many forms."
+        },
+        {
+          "gu": "જાગને જાદવા કૃષ્ણ ગોવાળિયા, તુજ વિના ધેનમાં કોણ જાશે ?",
+          "en": "Wake up, Yadava, Krishna the cowherd: without you, who will take the cows to graze?"
+        }
+      ]
+    },
+    {
+      "id": "mirabai",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "મીરાંબાઈ",
+        "en": "Mirabai"
+      },
+      "location": {
+        "gu": "મેડતા (રાજસ્થાન)",
+        "en": "Merta (Rajasthan)"
+      },
+      "about": {
+        "gu": "સોળમી સદીનાં કૃષ્ણભક્ત સંત-કવયિત્રી. રાજસ્થાનમાં જન્મ્યાં, પણ તેમનાં પદ ગુજરાતી, રાજસ્થાની અને વ્રજમાં ગવાય છે. જીવનનાં છેલ્લાં વર્ષો તેમણે દ્વારકા કે વૃંદાવનમાં ગાળ્યાં. ગુજરાતી સાહિત્ય તેમને નરસિંહ અને દયારામ સાથે ભક્તિયુગનાં મુખ્ય સર્જક ગણે છે.",
+        "en": "A sixteenth-century poet-saint devoted to Krishna. Born in Rajasthan, her padas are sung in Gujarati, Rajasthani and Braj. She spent her last years in Dwarka or Vrindavan. Gujarati literature counts her with Narsinh and Dayaram among the great makers of the Bhakti age."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "pad",
+        "bhajan"
+      ],
+      "bornYear": 1498,
+      "diedYear": 1546,
+      "lifeNote": {
+        "gu": "વર્ષો આશરે છે.",
+        "en": "The years are approximate."
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Meera",
+        "https://gu.wikipedia.org/wiki/મીરાંબાઈ"
+      ]
+    },
+    {
+      "id": "bhalan",
+      "category": "literature",
+      "title": {
+        "gu": "ભાલણ",
+        "en": "Bhalan"
+      },
+      "location": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "about": {
+        "gu": "પાટણના કવિ અને સંસ્કૃતના વિદ્વાન. ગુજરાતી આખ્યાનના પિતા ગણાય છે. બાણભટ્ટની \"કાદંબરી\"નો ગુજરાતીમાં અનુવાદ કર્યો.",
+        "en": "A poet and Sanskrit scholar from Patan, regarded as the father of the Gujarati akhyan. He rendered Banabhatta's Kadambari into Gujarati."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "akhyan",
+        "pad",
+        "translation"
+      ],
+      "lifeNote": {
+        "gu": "પંદરમી સદી; ચોક્કસ વર્ષો જાણીતાં નથી.",
+        "en": "Fifteenth century; exact years are not known."
+      },
+      "notableWorks": [
+        {
+          "gu": "કાદંબરી (અનુવાદ)",
+          "en": "Kadambari"
+        },
+        {
+          "gu": "નળાખ્યાન",
+          "en": "Nalakhyan"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Bhalan",
+        "https://gu.wikipedia.org/wiki/ભાલણ"
+      ]
+    },
+    {
+      "id": "akho",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "અખો",
+        "en": "Akho"
+      },
+      "location": {
+        "gu": "જેતલપુર; અમદાવાદમાં જીવન",
+        "en": "Jetalpur; lived in Ahmedabad"
+      },
+      "about": {
+        "gu": "અખા રહિયાદાસ સોની. છ પંક્તિના વ્યંગ-કાવ્ય \"છપ્પા\" માટે જાણીતા. અંધશ્રદ્ધા, દંભ અને ખોટા ગુરુઓ પર તીખો કટાક્ષ કરનાર જ્ઞાની કવિ. તેમની કેટલીક પંક્તિઓ ગુજરાતીમાં કહેવત બની ગઈ છે.",
+        "en": "Akha Rahiyadas Soni. Known for chhappa, satirical poems of six lines. A poet of knowledge who mocked blind faith, hypocrisy and false gurus; some of his lines have become proverbs in Gujarati."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "chhappa"
+      ],
+      "bornYear": 1591,
+      "diedYear": 1656,
+      "lifeNote": {
+        "gu": "વર્ષો આશરે છે. અમદાવાદમાં સોનીનો ધંધો કરતા.",
+        "en": "The years are approximate. He worked as a goldsmith in Ahmedabad."
+      },
+      "notableWorks": [
+        {
+          "gu": "અખેગીતા",
+          "en": "Akhegita"
+        },
+        {
+          "gu": "છપ્પા",
+          "en": "Chhappa"
+        },
+        {
+          "gu": "અનુભવબિંદુ",
+          "en": "Anubhav Bindu"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Akho",
+        "https://gu.wikipedia.org/wiki/અખા_ભગત"
+      ]
+    },
+    {
+      "id": "premanand",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "પ્રેમાનંદ",
+        "en": "Premanand"
+      },
+      "location": {
+        "gu": "વડોદરા",
+        "en": "Vadodara"
+      },
+      "about": {
+        "gu": "માણભટ્ટ: માણ (તાંબાનો ઘડો) વગાડતાં ગામેગામ કથા કહેનાર કવિ. ગુજરાતી આખ્યાનને શિખરે પહોંચાડ્યું. પુરાણની કથાઓને ગુજરાતી ઘરના રંગ, રીતરિવાજ અને રમૂજ સાથે કહી.",
+        "en": "A maanbhatt: a storyteller who went from village to village telling stories to the beat of the maan, a copper pot. He took the Gujarati akhyan to its height, retelling Puranic stories with the colour, customs and humour of a Gujarati home."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "akhyan"
+      ],
+      "penName": {
+        "gu": "મહાકવિ પ્રેમાનંદ",
+        "en": "Mahakavi Premanand"
+      },
+      "bornYear": 1636,
+      "diedYear": 1714,
+      "lifeNote": {
+        "gu": "જન્મવર્ષ વિશે મતભેદ છે; સામાન્ય રીતે 1636 આપવામાં આવે છે.",
+        "en": "His birth year is disputed; 1636 is the usual date."
+      },
+      "notableWorks": [
+        {
+          "gu": "ઓખાહરણ",
+          "en": "Okhaharan"
+        },
+        {
+          "gu": "નળાખ્યાન",
+          "en": "Nalakhyan"
+        },
+        {
+          "gu": "સુદામાચરિત",
+          "en": "Sudama Charit"
+        },
+        {
+          "gu": "મામેરું",
+          "en": "Mameru"
+        },
+        {
+          "gu": "અભિમન્યુ આખ્યાન",
+          "en": "Abhimanyu Akhyana"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Premanand_Bhatt",
+        "https://gu.wikipedia.org/wiki/પ્રેમાનંદ"
+      ]
+    },
+    {
+      "id": "shamal",
+      "category": "literature",
+      "title": {
+        "gu": "શામળ ભટ્ટ",
+        "en": "Shamal Bhatt"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "લોકવાર્તાઓને પદ્યમાં કહેનાર કવિ. \"સિંહાસન બત્રીસી\" અને \"મદનમોહના\" જેવી પદ્યવાર્તાઓ માટે જાણીતા.",
+        "en": "A poet who retold folk tales in verse, known for verse stories such as Sinhasan Batrisi and Madanmohana."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "akhyan",
+        "folk"
+      ],
+      "bornYear": 1718,
+      "diedYear": 1765,
+      "lifeNote": {
+        "gu": "વર્ષો આશરે છે.",
+        "en": "The years are approximate."
+      },
+      "notableWorks": [
+        {
+          "gu": "સિંહાસન બત્રીસી",
+          "en": "Simhasan Batrishi"
+        },
+        {
+          "gu": "મદનમોહના",
+          "en": "Madanmohana"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Shamal_Bhatt",
+        "https://gu.wikipedia.org/wiki/શામળ_ભટ્ટ"
+      ]
+    },
+    {
+      "id": "dayaram",
+      "category": "literature",
+      "title": {
+        "gu": "દયારામ",
+        "en": "Dayaram"
+      },
+      "location": {
+        "gu": "ચાણોદ; ડભોઈમાં જીવન",
+        "en": "Chanod; lived in Dabhoi"
+      },
+      "about": {
+        "gu": "મધ્યકાળના છેલ્લા મોટા કવિ. પુષ્ટિમાર્ગના અનુયાયી દયારામ \"ગરબી\" માટે જાણીતા છે: કૃષ્ણ અને ગોપીઓના પ્રેમનાં મીઠાં ગીત. નરસિંહ અને મીરાં સાથે ભક્તિયુગના મુખ્ય કવિ ગણાય છે.",
+        "en": "The last great poet of the medieval age. A follower of Pushtimarg, Dayaram is known for the garbi, sweet lyrics of the love of Krishna and the gopis. He is counted with Narsinh and Mira among the main poets of the Bhakti age."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "garbi",
+        "pad"
+      ],
+      "bornYear": 1777,
+      "diedYear": 1853,
+      "notableWorks": [
+        {
+          "gu": "ગરબી",
+          "en": "Garbi"
+        },
+        {
+          "gu": "રસિકવલ્લભ",
+          "en": "Rasikavallabha"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Dayaram",
+        "https://gu.wikipedia.org/wiki/દયારામ",
+        "https://gu.wikisource.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%AE_%E0%AA%B0%E0%AA%82%E0%AA%97_%E0%AA%B8%E0%AA%AE%E0%AB%80%E0%AA%AA%E0%AB%87_%E0%AA%A8_%E0%AA%9C%E0%AA%BE%E0%AA%B5%E0%AB%81%E0%AA%82"
+      ],
+      "lines": [
+        {
+          "gu": "શ્યામ રંગ સમીપે ન જાવું, મારે આજથકી શ્યામરંગ.",
+          "en": "From today I will not go near the colour dark, the colour of Shyam. (A gopi's playful vow.)"
+        }
+      ]
+    },
+    {
+      "id": "gangasati",
+      "category": "literature",
+      "title": {
+        "gu": "ગંગાસતી",
+        "en": "Gangasati"
+      },
+      "location": {
+        "gu": "સૌરાષ્ટ્ર",
+        "en": "Saurashtra"
+      },
+      "about": {
+        "gu": "સૌરાષ્ટ્રનાં સંત-કવયિત્રી. પુત્રવધૂ પાનબાઈને ઉદ્દેશીને ગાયેલાં તેમનાં ભજનો આજે પણ ડાયરા અને સંતવાણીમાં ગવાય છે.",
+        "en": "A poet-saint of Saurashtra. Her bhajans, sung to her daughter-in-law Panbai, are still sung at dayro and santvani gatherings."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "bhajan"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gangasati",
+        "https://gu.wikipedia.org/wiki/ગંગાસતી",
+        "https://gu.wikisource.org/wiki/%E0%AA%AE%E0%AB%87%E0%AA%B0%E0%AB%81_%E0%AA%A4%E0%AB%8B_%E0%AA%A1%E0%AA%97%E0%AB%87_%E0%AA%9C%E0%AB%87%E0%AA%A8%E0%AA%BE%E0%AA%82_%E0%AA%AE%E0%AA%A8_%E0%AA%A8%E0%AA%BE_%E0%AA%A1%E0%AA%97%E0%AB%87"
+      ],
+      "lines": [
+        {
+          "gu": "મેરુ તો ડગે જેનાં મન નવ ડગે, પાનબાઈ",
+          "en": "Mount Meru may shake, Panbai, but not those whose minds stay steady."
+        }
+      ]
+    },
+    {
+      "id": "brahmanand",
+      "category": "literature",
+      "title": {
+        "gu": "બ્રહ્માનંદ સ્વામી",
+        "en": "Brahmanand Swami"
+      },
+      "about": {
+        "gu": "સ્વામિનારાયણ સંપ્રદાયના સંત અને સ્વામિનારાયણના \"અષ્ટ કવિ\"માંના એક. તેમનાં કીર્તનો સંપ્રદાયમાં આજે પણ ગવાય છે.",
+        "en": "A saint of the Swaminarayan Sampraday and one of Swaminarayan's eight poets (Ashta Kavi). His kirtans are still sung in the tradition."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "pad",
+        "bhajan"
+      ],
+      "bornYear": 1772,
+      "diedYear": 1832,
+      "references": [
+        "https://en.wikipedia.org/wiki/Brahmanand_Swami",
+        "https://gu.wikipedia.org/wiki/બ્રહ્માનંદ_સ્વામી"
+      ]
+    },
+    {
+      "id": "dalpatram",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "દલપતરામ",
+        "en": "Dalpatram"
+      },
+      "location": {
+        "gu": "વઢવાણ",
+        "en": "Wadhwan"
+      },
+      "about": {
+        "gu": "ઓગણીસમી સદીના કવિ અને સમાજસુધારક. અમદાવાદમાં વહેમ, જ્ઞાતિનાં બંધન અને બાળલગ્ન સામે લેખો લખ્યા, અને \"વેનચરિત્ર\"માં વિધવા-પુનર્લગ્નની વાત કરી. ફાર્બસ સાથે ગુજરાત વર્નાક્યુલર સોસાયટી સ્થાપી. કવિ ન્હાનાલાલના પિતા.",
+        "en": "A nineteenth-century poet and social reformer. In Ahmedabad he wrote against superstition, caste rules and child marriage, and took up widow remarriage in his poem Vencharitra. With Forbes he founded the Gujarat Vernacular Society. He was the father of the poet Nanalal."
+      },
+      "litKind": "writer",
+      "litEra": "sudharak",
+      "litForms": [
+        "kavita",
+        "essay",
+        "play"
+      ],
+      "bornYear": 1820,
+      "diedYear": 1898,
+      "notableWorks": [
+        {
+          "gu": "બાપાની પીંપર",
+          "en": "Bapani Piparu"
+        },
+        {
+          "gu": "વેનચરિત્ર",
+          "en": "Vencharitra"
+        },
+        {
+          "gu": "મિથ્યાભિમાન",
+          "en": "Mithyabhiman"
+        },
+        {
+          "gu": "હરિલીલામૃત",
+          "en": "Hari Lila Amrut"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Dalpatram",
+        "https://gu.wikipedia.org/wiki/દલપતરામ",
+        "https://gu.wikisource.org/wiki/%E0%AA%85%E0%AA%A8%E0%AB%8D%E0%AA%AF%E0%AB%8B%E0%AA%95%E0%AB%8D%E0%AA%A4%E0%AA%BF"
+      ],
+      "lines": [
+        {
+          "gu": "ઊંટ કહે: આ સમામાં, વાંકાં અંગવાળાં ભૂંડા;",
+          "en": "The camel says: in this world, those with crooked limbs are a sorry lot."
+        },
+        {
+          "gu": "\"અન્યનું તો એક વાંકું, આપનાં અઢાર છે.\"",
+          "en": "The jackal replies: \"Others have one crooked part; you have eighteen.\""
+        }
+      ]
+    },
+    {
+      "id": "narmad",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "નર્મદ",
+        "en": "Narmad"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "નર્મદાશંકર લાલશંકર દવે. અર્વાચીન ગુજરાતી સાહિત્યના સ્થાપક ગણાય છે. શિક્ષકની નોકરી છોડી માત્ર કલમ પર જીવ્યા. પહેલો ગુજરાતી શબ્દકોશ, પહેલી આત્મકથા અને \"ડાંડિયો\" સામયિક આપ્યાં. તેમનું \"જય જય ગરવી ગુજરાત\" ગુજરાતનું ગૌરવગીત છે.",
+        "en": "Narmadashankar Lalshankar Dave, regarded as the founder of modern Gujarati literature. He gave up teaching to live by his pen. He gave Gujarati its first dictionary, its first autobiography and the journal Dandiyo. His \"Jai Jai Garavi Gujarat\" (1873) is the anthem of Gujarati pride."
+      },
+      "litKind": "writer",
+      "litEra": "sudharak",
+      "litForms": [
+        "kavita",
+        "essay",
+        "dictionary",
+        "autobiography",
+        "journalism"
+      ],
+      "penName": {
+        "gu": "નર્મદ",
+        "en": "Narmad"
+      },
+      "bornYear": 1833,
+      "diedYear": 1886,
+      "notableWorks": [
+        {
+          "gu": "નર્મકોશ",
+          "en": "Narmakosh"
+        },
+        {
+          "gu": "મારી હકીકત",
+          "en": "Mari Hakikat"
+        },
+        {
+          "gu": "જય જય ગરવી ગુજરાત",
+          "en": "Jai Jai Garavi Gujarat"
+        },
+        {
+          "gu": "ડાંડિયો",
+          "en": "Dandiyo"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Narmad",
+        "https://gu.wikipedia.org/wiki/નર્મદ",
+        "https://gu.wikisource.org/wiki/%E0%AA%9C%E0%AA%AF%21_%E0%AA%9C%E0%AA%AF%21_%E0%AA%97%E0%AA%B0%E0%AA%B5%E0%AB%80_%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4%21"
+      ],
+      "lines": [
+        {
+          "gu": "જય! જય! ગરવી ગુજરાત! દીપે અરુણું પ્રભાત",
+          "en": "Victory, victory to proud Gujarat! The red dawn shines."
+        }
+      ]
+    },
+    {
+      "id": "navalram",
+      "category": "literature",
+      "title": {
+        "gu": "નવલરામ પંડ્યા",
+        "en": "Navalram Pandya"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "વિવેચક, નાટ્યકાર, કવિ અને શિક્ષણકાર. પહેલા હાસ્યકાર, પહેલા ઐતિહાસિક નાટ્યકાર અને પહેલા વિવેચક ગણાય છે. મણિલાલ દ્વિવેદી અને ગોવર્ધનરામ જેવા નવા લેખકોને આવકારનાર.",
+        "en": "A critic, playwright, poet and educationist, counted as the first humorist, the first historical dramatist and the first critic of Gujarati. He was the first to welcome new writers such as Manilal Dwivedi and Govardhanram Tripathi."
+      },
+      "litKind": "writer",
+      "litEra": "sudharak",
+      "litForms": [
+        "criticism",
+        "play",
+        "essay"
+      ],
+      "bornYear": 1836,
+      "diedYear": 1888,
+      "notableWorks": [
+        {
+          "gu": "ભટનું ભોપાળું",
+          "en": "Bhatnu Bhopalu"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Navalram_Pandya",
+        "https://gu.wikipedia.org/wiki/નવલરામ_પંડ્યા"
+      ]
+    },
+    {
+      "id": "nandshankar",
+      "category": "literature",
+      "title": {
+        "gu": "નંદશંકર મહેતા",
+        "en": "Nandshankar Mehta"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "લેખક અને સમાજસુધારક. પહેલી મૌલિક ગુજરાતી નવલકથા \"કરણ ઘેલો\" (1866)ના લેખક.",
+        "en": "A writer and social reformer, author of Karan Ghelo (1866), the first original Gujarati novel."
+      },
+      "litKind": "writer",
+      "litEra": "sudharak",
+      "litForms": [
+        "novel"
+      ],
+      "bornYear": 1835,
+      "diedYear": 1905,
+      "notableWorks": [
+        {
+          "gu": "કરણ ઘેલો",
+          "en": "Karan Ghelo"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Nandshankar_Mehta",
+        "https://gu.wikipedia.org/wiki/નંદશંકર_મહેતા"
+      ]
+    },
+    {
+      "id": "mahipatram",
+      "category": "literature",
+      "title": {
+        "gu": "મહીપતરામ નીલકંઠ",
+        "en": "Mahipatram Nilkanth"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "શિક્ષણકાર, સમાજસુધારક, નવલકથાકાર અને જીવનચરિત્રકાર. \"સાસુ વહુની લડાઈ\" (1866) તેમની જાણીતી નવલકથા છે. રમણભાઈ નીલકંઠના પિતા.",
+        "en": "An educationist, reformer, novelist and biographer. Sasu Vahu ni Ladai (1866) is his well-known novel. He was the father of Ramanbhai Nilkanth."
+      },
+      "litKind": "writer",
+      "litEra": "sudharak",
+      "litForms": [
+        "novel",
+        "biography",
+        "travel"
+      ],
+      "bornYear": 1829,
+      "diedYear": 1891,
+      "notableWorks": [
+        {
+          "gu": "સાસુ વહુની લડાઈ",
+          "en": "Sasu Vahu ni Ladai"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Mahipatram_Rupram_Nilkanth",
+        "https://gu.wikipedia.org/wiki/મહીપતરામ_રૂપરામ_નીલકંઠ"
+      ]
+    },
+    {
+      "id": "ranchhodbhai-dave",
+      "category": "literature",
+      "title": {
+        "gu": "રણછોડભાઈ દવે",
+        "en": "Ranchhodbhai Dave"
+      },
+      "location": {
+        "gu": "મહુધા",
+        "en": "Mahudha"
+      },
+      "about": {
+        "gu": "નાટ્યકાર, નિર્માતા અને અનુવાદક. અર્વાચીન ગુજરાતી રંગભૂમિ અને નાટકના પિતા ગણાય છે.",
+        "en": "A playwright, producer and translator, regarded as the father of modern Gujarati theatre and drama."
+      },
+      "litKind": "writer",
+      "litEra": "sudharak",
+      "litForms": [
+        "play",
+        "translation"
+      ],
+      "bornYear": 1837,
+      "diedYear": 1923,
+      "notableWorks": [
+        {
+          "gu": "લલિતાદુઃખદર્શક",
+          "en": "Lalita Dukhdarshak"
+        },
+        {
+          "gu": "જયકુમારી વિજય",
+          "en": "Jaykumari Vijay"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ranchhodlal_Udayaram_Dave",
+        "https://gu.wikipedia.org/wiki/રણછોડભાઈ_દવે"
+      ]
+    },
+    {
+      "id": "govardhanram",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "ગોવર્ધનરામ ત્રિપાઠી",
+        "en": "Govardhanram Tripathi"
+      },
+      "location": {
+        "gu": "નડિયાદ",
+        "en": "Nadiad"
+      },
+      "about": {
+        "gu": "ચાર ભાગની નવલકથા \"સરસ્વતીચંદ્ર\"ના લેખક, જે ગુજરાતી સાહિત્યની સર્વોત્તમ કૃતિઓમાં ગણાય છે. તેમાં ઓગણીસમી સદીના ગુજરાતનું જીવન, કુટુંબ, રાજકારણ અને ધર્મ ઝીલાયાં છે.",
+        "en": "Author of the four-volume novel Saraswatichandra, counted among the masterpieces of Gujarati literature. It captures the life, families, politics and faith of nineteenth-century Gujarat."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "novel",
+        "essay"
+      ],
+      "bornYear": 1855,
+      "diedYear": 1907,
+      "notableWorks": [
+        {
+          "gu": "સરસ્વતીચંદ્ર",
+          "en": "Saraswatichandra"
+        },
+        {
+          "gu": "સ્નેહમુદ્રા",
+          "en": "Snehamudra"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Govardhanram_Tripathi",
+        "https://gu.wikipedia.org/wiki/ગોવર્ધનરામ_ત્રિપાઠી"
+      ]
+    },
+    {
+      "id": "manilal-dwivedi",
+      "category": "literature",
+      "title": {
+        "gu": "મણિલાલ દ્વિવેદી",
+        "en": "Manilal Dwivedi"
+      },
+      "location": {
+        "gu": "નડિયાદ",
+        "en": "Nadiad"
+      },
+      "about": {
+        "gu": "લેખક, તત્ત્વચિંતક અને સમાજચિંતક. સમાજસુધારાની ચર્ચામાં ભારતીય પરંપરાનો પક્ષ લીધો. તેમનું નાટક \"કાન્તા\" અને આત્મકથા જાણીતાં છે.",
+        "en": "A writer, philosopher and social thinker who argued for Indian tradition in the reform debates. His play Kanta and his autobiography are well known."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "essay",
+        "play",
+        "autobiography"
+      ],
+      "bornYear": 1858,
+      "diedYear": 1898,
+      "notableWorks": [
+        {
+          "gu": "કાન્તા",
+          "en": "Kanta"
+        },
+        {
+          "gu": "આત્મવૃત્તાંત",
+          "en": "Atmavrittanta"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Manilal_Dwivedi",
+        "https://gu.wikipedia.org/wiki/મણિલાલ_દ્વિવેદી"
+      ]
+    },
+    {
+      "id": "narsinhrao",
+      "category": "literature",
+      "title": {
+        "gu": "નરસિંહરાવ દિવેટિયા",
+        "en": "Narsinhrao Divetia"
+      },
+      "about": {
+        "gu": "કવિ, ભાષાવિજ્ઞાની અને વિવેચક. તેમના \"કુસુમમાળા\" (1887) સંગ્રહે ગુજરાતી કવિતાને નવો વળાંક આપ્યો. \"સ્મરણસંહિતા\" પુત્રના અવસાન પર લખાયેલી શોકકવિતા છે.",
+        "en": "A poet, linguist and critic. His collection Kusumamala (1887) gave Gujarati poetry a new turn. His Smaran-Sanhita is an elegy."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "kavita",
+        "criticism"
+      ],
+      "bornYear": 1859,
+      "diedYear": 1937,
+      "notableWorks": [
+        {
+          "gu": "કુસુમમાળા",
+          "en": "Kusumamala"
+        },
+        {
+          "gu": "સ્મરણસંહિતા",
+          "en": "Smaran Samhita"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Narsinhrao_Divetia",
+        "https://gu.wikipedia.org/wiki/નરસિંહરાવ_દિવેટિયા",
+        "https://gu.wikisource.org/wiki/%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AB%87%E0%AA%AE%E0%AA%B3_%E0%AA%9C%E0%AB%8D%E0%AA%AF%E0%AB%8B%E0%AA%A4%E0%AA%BF"
+      ],
+      "lines": [
+        {
+          "gu": "પ્રેમળ જ્યોતિ તારો દાખવી મુજ જીવનપંથ ઉજાળ,",
+          "en": "Show me your loving light, and light up the path of my life."
+        }
+      ]
+    },
+    {
+      "id": "kalapi",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "કલાપી",
+        "en": "Kalapi"
+      },
+      "location": {
+        "gu": "લાઠી",
+        "en": "Lathi"
+      },
+      "about": {
+        "gu": "સુરસિંહજી તખ્તસિંહજી ગોહિલ, લાઠી રાજ્યના ઠાકોર. માત્ર છવ્વીસ વર્ષ જીવ્યા, પણ પોતાના દર્દ અને પ્રેમની કવિતાથી અમર થયા.",
+        "en": "Sursinhji Takhtasinhji Gohil, the Thakor (prince) of Lathi. He lived only twenty-six years, yet his poems of pain and love made him immortal."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "kavita",
+        "ghazal"
+      ],
+      "penName": {
+        "gu": "કલાપી",
+        "en": "Kalapi"
+      },
+      "bornYear": 1874,
+      "diedYear": 1900,
+      "notableWorks": [
+        {
+          "gu": "કલાપીનો કેકારવ",
+          "en": "Kalapino Kekarav"
+        },
+        {
+          "gu": "હમીરજી ગોહેલ",
+          "en": "Hamirji Gohel"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Kalapi",
+        "https://gu.wikipedia.org/wiki/કલાપી"
+      ]
+    },
+    {
+      "id": "kant",
+      "category": "literature",
+      "title": {
+        "gu": "મણિશંકર ભટ્ટ",
+        "en": "Manishankar Bhatt"
+      },
+      "location": {
+        "gu": "ચાવંડ",
+        "en": "Chavand"
+      },
+      "about": {
+        "gu": "કવિ, નાટ્યકાર અને નિબંધકાર, \"કાન્ત\" ઉપનામે જાણીતા. ખંડકાવ્યના પ્રણેતા: કથાના એક પ્રસંગને કહેતું ગુજરાતી કાવ્યસ્વરૂપ. તેમનો \"પૂર્વાલાપ\" (1923) ગુજરાતી કવિતાનું સીમાચિહ્ન છે.",
+        "en": "A poet, playwright and essayist known as Kant. He pioneered the khandkavya, a Gujarati form that tells one episode of a story. His Purvalap (1923) is a landmark of Gujarati poetry."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "khandkavya",
+        "kavita",
+        "play"
+      ],
+      "penName": {
+        "gu": "કાન્ત",
+        "en": "Kant"
+      },
+      "bornYear": 1867,
+      "diedYear": 1923,
+      "notableWorks": [
+        {
+          "gu": "પૂર્વાલાપ",
+          "en": "Purvalap"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Kavi_Kant",
+        "https://gu.wikipedia.org/wiki/મણિશંકર_રત્નજી_ભટ્ટ"
+      ]
+    },
+    {
+      "id": "bk-thakore",
+      "category": "literature",
+      "title": {
+        "gu": "બળવંતરાય ઠાકોર",
+        "en": "Balwantray Thakore"
+      },
+      "location": {
+        "gu": "પોરબંદર (ઉછેર ભરૂચમાં)",
+        "en": "Porbandar (raised in Bharuch)"
+      },
+      "about": {
+        "gu": "બ. ક. ઠાકોર. કવિતાના શિક્ષક અને પંડિત યુગના મોટા પ્રણેતા. ગુજરાતીમાં સોનેટને ઘાટ આપ્યો અને વિચારપ્રધાન કવિતાનો આગ્રહ રાખ્યો.",
+        "en": "B. K. Thakore, a teacher of poetry and a great pioneer of the Pandit age. He shaped the sonnet in Gujarati and championed poetry of thought."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "sonnet",
+        "kavita",
+        "criticism"
+      ],
+      "bornYear": 1869,
+      "diedYear": 1952,
+      "notableWorks": [
+        {
+          "gu": "ભણકાર",
+          "en": "Bhankaar"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Balwantray_Thakore",
+        "https://gu.wikipedia.org/wiki/બળવંતરાય_ઠાકોર"
+      ]
+    },
+    {
+      "id": "nanalal",
+      "category": "literature",
+      "title": {
+        "gu": "ન્હાનાલાલ",
+        "en": "Nanalal"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "કવિ દલપતરામના પુત્ર. છંદમુક્ત \"ડોલનશૈલી\" માટે જાણીતા. તેમનાં ગીતો અને નાટકો, જેવાં કે \"જયા અને જયંત\", ગુજરાતી સાહિત્યમાં વિશેષ સ્થાન ધરાવે છે.",
+        "en": "The son of the poet Dalpatram, known for his rhythmic free style, \"dolan shaili\". His songs and plays, such as Jaya ane Jayant, hold a special place in Gujarati literature."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "kavita",
+        "play",
+        "geet"
+      ],
+      "bornYear": 1877,
+      "diedYear": 1946,
+      "notableWorks": [
+        {
+          "gu": "જયા અને જયંત",
+          "en": "Jaya ane Jayant"
+        },
+        {
+          "gu": "ઇન્દુકુમાર",
+          "en": "Indukumar"
+        },
+        {
+          "gu": "કુરુક્ષેત્ર",
+          "en": "Kurukshetra"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Nhanalal",
+        "https://gu.wikipedia.org/wiki/ન્હાનાલાલ",
+        "https://gu.wikisource.org/wiki/%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AA%AD%E0%AB%8B_%E0%AA%85%E0%AA%82%E0%AA%A4%E0%AA%B0%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%AE%E0%AB%80"
+      ],
+      "lines": [
+        {
+          "gu": "પ્રભો અંતર્યામી, જીવન જીવના દીનશરણા",
+          "en": "O Lord who dwells within, life of all life, shelter of the humble."
+        }
+      ]
+    },
+    {
+      "id": "ramanbhai-nilkanth",
+      "category": "literature",
+      "title": {
+        "gu": "રમણભાઈ નીલકંઠ",
+        "en": "Ramanbhai Nilkanth"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, નિબંધકાર અને વિવેચક. તેમની \"ભદ્રંભદ્ર\" (1900) ભાષાના આડંબર પર વ્યંગ કરતી હાસ્ય-નવલકથા છે. તેમના નામે હાસ્ય માટે \"રમણલાલ નીલકંઠ હાસ્ય પારિતોષિક\" અપાય છે.",
+        "en": "A novelist, essayist and critic. His Bhadrambhadra (1900) is a comic novel mocking pompous language. A prize for humour is named after him."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "novel",
+        "humour",
+        "criticism"
+      ],
+      "bornYear": 1868,
+      "diedYear": 1928,
+      "notableWorks": [
+        {
+          "gu": "ભદ્રંભદ્ર",
+          "en": "Bhadrambhadra"
+        },
+        {
+          "gu": "રાઈનો પર્વત",
+          "en": "Raino Parvat"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ramanbhai_Nilkanth",
+        "https://gu.wikipedia.org/wiki/રમણભાઈ_નીલકંઠ"
+      ]
+    },
+    {
+      "id": "anandshankar",
+      "category": "literature",
+      "title": {
+        "gu": "આનંદશંકર ધ્રુવ",
+        "en": "Anandshankar Dhruv"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "વિદ્વાન, લેખક, શિક્ષણકાર અને તંત્રી. ગુજરાતમાં તેઓ \"આચાર્ય\" તરીકે ઓળખાય છે. ધર્મ અને તત્ત્વજ્ઞાન પર લખ્યું; થોડો સમય મણિલાલ દ્વિવેદીએ સ્થાપેલા \"સુદર્શન\" સામયિકનું સંપાદન કર્યું.",
+        "en": "A scholar, writer, educationist and editor, revered in Gujarat as \"Acharya\". He wrote on religion and philosophy and for a time edited Sudarshan, the magazine founded by Manilal Dwivedi."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "essay",
+        "criticism",
+        "journalism"
+      ],
+      "penName": {
+        "gu": "આચાર્ય",
+        "en": "Acharya"
+      },
+      "bornYear": 1869,
+      "diedYear": 1942,
+      "notableWorks": [
+        {
+          "gu": "હિન્દુ ધર્મની બાળપોથી",
+          "en": "Hindu Dharma Ni Balpothi"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Anandshankar_Dhruv",
+        "https://gu.wikipedia.org/wiki/આનંદશંકર_ધ્રુવ"
+      ]
+    },
+    {
+      "id": "balashankar",
+      "category": "literature",
+      "title": {
+        "gu": "બાલાશંકર કંથારિયા",
+        "en": "Balashankar Kantharia"
+      },
+      "location": {
+        "gu": "નડિયાદ",
+        "en": "Nadiad"
+      },
+      "about": {
+        "gu": "ફારસી શૈલીની ગઝલને ગુજરાતીમાં લાવનાર કવિ; અર્વાચીન ગુજરાતી કવિતા અને ગઝલના સ્થાપક ગણાય છે. તેમની ગઝલ \"ગુજારે જે શિરે તારે\" ગુજરાતી ગઝલની અમર રચનાઓમાં ગણાય છે.",
+        "en": "The poet credited with bringing the Persian-style ghazal into Gujarati, considered a founder of modern Gujarati poetry and the ghazal. His ghazal \"Gujare Je Shire Tare\" is counted among the immortal Gujarati ghazals."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "ghazal",
+        "kavita"
+      ],
+      "bornYear": 1858,
+      "diedYear": 1898,
+      "references": [
+        "https://en.wikipedia.org/wiki/Balashankar_Kantharia",
+        "https://gu.wikipedia.org/wiki/બાલાશંકર_કંથારીયા",
+        "https://gu.wikisource.org/wiki/%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%BE%E0%AA%B0%E0%AB%87_%E0%AA%9C%E0%AB%87_%E0%AA%B6%E0%AA%BF%E0%AA%B0%E0%AB%87_%E0%AA%A4%E0%AA%BE%E0%AA%B0%E0%AB%87"
+      ],
+      "lines": [
+        {
+          "gu": "ગુજારે જે શિરે તારે જગતનો નાથ તે સ્હેજે",
+          "en": "Whatever the Lord of the world brings upon you, bear it with ease."
+        }
+      ]
+    },
+    {
+      "id": "botadkar",
+      "category": "literature",
+      "title": {
+        "gu": "દામોદર બોટાદકર",
+        "en": "Damodar Botadkar"
+      },
+      "location": {
+        "gu": "બોટાદ",
+        "en": "Botad"
+      },
+      "about": {
+        "gu": "વીસમી સદીના આરંભના કવિ. ઘર, કુટુંબ અને માતાના પ્રેમનાં ગીતો માટે જાણીતા. \"જનનીની જોડ સખી! નહીં જડે રે લોલ\" ગુજરાતી ઘરોમાં ગવાતું ગીત છે.",
+        "en": "A poet of the early twentieth century, known for songs of home, family and a mother's love. \"Jananini Jod Sakhi Nahi Jade Re Lol\" is sung in Gujarati homes."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "kavita",
+        "geet"
+      ],
+      "bornYear": 1870,
+      "diedYear": 1924,
+      "notableWorks": [
+        {
+          "gu": "રાસતરંગિણી",
+          "en": "Rastarangini"
+        },
+        {
+          "gu": "કલ્લોલિની",
+          "en": "Kallolini"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Damodar_Botadkar",
+        "https://gu.wikipedia.org/wiki/દામોદર_બોટાદકર",
+        "https://gu.wikisource.org/wiki/%E0%AA%B0%E0%AA%BE%E0%AA%B8%E0%AA%A4%E0%AA%B0%E0%AA%82%E0%AA%97%E0%AA%BF%E0%AA%A3%E0%AB%80/%E0%AA%9C%E0%AA%A8%E0%AA%A8%E0%AB%80"
+      ],
+      "lines": [
+        {
+          "gu": "મીઠા મધુ ને મીઠા મેહુલા રે લોલ, એથી મીઠી તે મોરી માત રે.",
+          "en": "Sweet is honey and sweet is the rain, but sweeter still is my mother."
+        },
+        {
+          "gu": "જનનીની જોડ સખિ ! નહિ જડે રે લોલ.",
+          "en": "Friend, you will never find another like a mother."
+        }
+      ]
+    },
+    {
+      "id": "khabardar",
+      "category": "literature",
+      "title": {
+        "gu": "અરદેશર ખબરદાર",
+        "en": "Ardeshar Khabardar"
+      },
+      "location": {
+        "gu": "દમણ",
+        "en": "Daman"
+      },
+      "about": {
+        "gu": "પારસી કવિ. મુખ્યત્વે ગુજરાતીમાં, પણ અંગ્રેજી અને મરાઠીમાં પણ લખ્યું. તેમની પંક્તિ \"જ્યાં જ્યાં વસે એક ગુજરાતી, ત્યાં ત્યાં સદાકાળ ગુજરાત\" વિશ્વભરના ગુજરાતીઓની ઓળખ બની છે.",
+        "en": "A Parsi poet who wrote mainly in Gujarati, and also in English and Marathi. His line \"Wherever a Gujarati lives, there Gujarat lives for ever\" has become the motto of Gujaratis around the world."
+      },
+      "litKind": "writer",
+      "litEra": "pandit",
+      "litForms": [
+        "kavita",
+        "geet"
+      ],
+      "penName": {
+        "gu": "અદલ",
+        "en": "Adal"
+      },
+      "bornYear": 1881,
+      "diedYear": 1953,
+      "notableWorks": [
+        {
+          "gu": "રાષ્ટ્રિકા",
+          "en": "Rashtrika"
+        },
+        {
+          "gu": "કલિકા",
+          "en": "Kalika"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ardeshir_Khabardar",
+        "https://gu.wikipedia.org/wiki/અરદેશર_ખબરદાર",
+        "https://gu.wikisource.org/wiki/%E0%AA%B0%E0%AA%BE%E0%AA%B7%E0%AB%8D%E0%AA%9F%E0%AB%8D%E0%AA%B0%E0%AA%BF%E0%AA%95%E0%AA%BE/%E0%AA%B8%E0%AA%A6%E0%AA%BE%E0%AA%95%E0%AA%BE%E0%AA%B2_%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4"
+      ],
+      "lines": [
+        {
+          "gu": "જ્યાં જ્યાં વસે એક ગુજરાતી, ત્યાં ત્યાં સદાકાળ ગુજરાત !",
+          "en": "Wherever a Gujarati lives, there Gujarat lives for ever!"
+        }
+      ]
+    },
+    {
+      "id": "gandhi",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "મહાત્મા ગાંધી",
+        "en": "Mahatma Gandhi"
+      },
+      "location": {
+        "gu": "પોરબંદર",
+        "en": "Porbandar"
+      },
+      "about": {
+        "gu": "દેશની આઝાદીના નેતા ગાંધીજીએ પોતાની આત્મકથા ગુજરાતીમાં લખી: \"સત્યના પ્રયોગો\". \"નવજીવન\" સાપ્તાહિક ચલાવ્યું અને ગુજરાત વિદ્યાપીઠ સ્થાપી. તેમની સાદી, સ્પષ્ટ ભાષાએ ગુજરાતી ગદ્યને નવો ઘાટ આપ્યો; એક આખો યુગ તેમના નામે ઓળખાય છે.",
+        "en": "The leader of India's freedom struggle wrote his autobiography in Gujarati: The Story of My Experiments with Truth. He ran the weekly Navajivan and founded the Gujarat Vidyapith. His plain, clear language reshaped Gujarati prose, and a whole literary age bears his name."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "autobiography",
+        "essay",
+        "journalism"
+      ],
+      "penName": {
+        "gu": "બાપુ",
+        "en": "Bapu"
+      },
+      "bornYear": 1869,
+      "diedYear": 1948,
+      "notableWorks": [
+        {
+          "gu": "સત્યના પ્રયોગો",
+          "en": "The Story of My Experiments with Truth"
+        },
+        {
+          "gu": "હિંદ સ્વરાજ",
+          "en": "Hind Swaraj"
+        },
+        {
+          "gu": "દક્ષિણ આફ્રિકાના સત્યાગ્રહનો ઇતિહાસ",
+          "en": "Satyagraha in South Africa"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+        "https://gu.wikipedia.org/wiki/મહાત્મા_ગાંધી"
+      ]
+    },
+    {
+      "id": "km-munshi",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "કનૈયાલાલ મુનશી",
+        "en": "K. M. Munshi"
+      },
+      "location": {
+        "gu": "ભરૂચ",
+        "en": "Bharuch"
+      },
+      "about": {
+        "gu": "વકીલ, સ્વાતંત્ર્યસેનાની, રાજનેતા અને લેખક. પાટણના સોલંકી યુગની ઐતિહાસિક નવલકથાઓ માટે જાણીતા. તેમણે ભારતીય વિદ્યા ભવન સ્થાપ્યું.",
+        "en": "A lawyer, freedom fighter, politician and writer, known for his historical novels of the Solanki age of Patan. He founded the Bharatiya Vidya Bhavan."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel",
+        "play",
+        "autobiography"
+      ],
+      "penName": {
+        "gu": "ઘનશ્યામ વ્યાસ",
+        "en": "Ghanshyam Vyas"
+      },
+      "bornYear": 1887,
+      "diedYear": 1971,
+      "notableWorks": [
+        {
+          "gu": "પાટણની પ્રભુતા",
+          "en": "Patan ni Prabhuta"
+        },
+        {
+          "gu": "ગુજરાતનો નાથ",
+          "en": "Gujarat no Nath"
+        },
+        {
+          "gu": "રાજાધિરાજ",
+          "en": "Rajadhiraj"
+        },
+        {
+          "gu": "પૃથિવીવલ્લભ",
+          "en": "Prithivivallabh"
+        },
+        {
+          "gu": "જય સોમનાથ",
+          "en": "Jay Somnath"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/K._M._Munshi",
+        "https://gu.wikipedia.org/wiki/કનૈયાલાલ_મુનશી"
+      ]
+    },
+    {
+      "id": "jhaverchand-meghani",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "ઝવેરચંદ મેઘાણી",
+        "en": "Jhaverchand Meghani"
+      },
+      "location": {
+        "gu": "ચોટીલા",
+        "en": "Chotila"
+      },
+      "about": {
+        "gu": "કવિ, લેખક, સમાજસુધારક અને સ્વાતંત્ર્યસેનાની. ગાંધીજીએ તેમને \"રાષ્ટ્રીય શાયર\" કહ્યા. સૌરાષ્ટ્રનાં ગામડાં ખૂંદીને લોકકથાઓ, દુહા અને લોકગીતો ભેગાં કર્યાં. 1928માં પહેલો રણજિતરામ સુવર્ણચંદ્રક તેમને મળ્યો.",
+        "en": "A poet, writer, social reformer and freedom fighter whom Gandhi called the \"national poet\". He walked the villages of Saurashtra collecting folk tales, duha and folk songs. He received the first Ranjitram Suvarna Chandrak in 1928."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "folk",
+        "novel",
+        "geet",
+        "shortStory",
+        "journalism"
+      ],
+      "penName": {
+        "gu": "રાષ્ટ્રીય શાયર",
+        "en": "Rashtriya Shayar"
+      },
+      "bornYear": 1896,
+      "diedYear": 1947,
+      "notableWorks": [
+        {
+          "gu": "સૌરાષ્ટ્રની રસધાર",
+          "en": "Saurashtra ni Rasdhar"
+        },
+        {
+          "gu": "સોરઠી બહારવટિયા",
+          "en": "Sorathi Baharvatiya"
+        },
+        {
+          "gu": "વેવિશાળ",
+          "en": "Vevishal"
+        },
+        {
+          "gu": "સિંધુડો",
+          "en": "Sindhudo"
+        },
+        {
+          "gu": "યુગવંદના",
+          "en": "Yugvandana"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1928)",
+          "en": "Ranjitram Suvarna Chandrak (1928)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Jhaverchand_Meghani",
+        "https://gu.wikipedia.org/wiki/ઝવેરચંદ_મેઘાણી",
+        "https://gu.wikisource.org/wiki/%E0%AA%B8%E0%AA%BF%E0%AA%82%E0%AA%A7%E0%AB%81%E0%AA%A1%E0%AB%8B/%E0%AA%95%E0%AA%B8%E0%AB%81%E0%AA%82%E0%AA%AC%E0%AB%80%E0%AA%A8%E0%AB%8B_%E0%AA%B0%E0%AA%82%E0%AA%97"
+      ],
+      "lines": [
+        {
+          "gu": "લાગ્યો કસુંબીનો રંગ ! રાજ, મને લાગ્યો કસુંબીનો રંગ !",
+          "en": "I am dyed in kasumbi, the red of courage and sacrifice!"
+        }
+      ]
+    },
+    {
+      "id": "kaka-kalelkar",
+      "category": "literature",
+      "title": {
+        "gu": "કાકાસાહેબ કાલેલકર",
+        "en": "Kaka Kalelkar"
+      },
+      "location": {
+        "gu": "સાતારા",
+        "en": "Satara"
+      },
+      "about": {
+        "gu": "દત્તાત્રેય બાળકૃષ્ણ કાલેલકર. ગાંધીજીના નિકટના સાથી, સ્વાતંત્ર્યસેનાની અને સમાજસુધારક. મરાઠીભાષી હોવા છતાં ગુજરાતી ગદ્યના ઉત્તમ નિબંધકાર અને પ્રવાસલેખક બન્યા. 1965માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "Dattatreya Balkrishna Kalelkar, a close associate of Gandhi, freedom fighter and reformer. A Marathi speaker by birth, he became one of the finest essayists and travel writers of Gujarati prose. Sahitya Akademi Award 1965."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "essay",
+        "travel"
+      ],
+      "bornYear": 1885,
+      "diedYear": 1981,
+      "notableWorks": [
+        {
+          "gu": "હિમાલયનો પ્રવાસ",
+          "en": "Himalayano Pravas"
+        },
+        {
+          "gu": "જીવનવ્યવસ્થા",
+          "en": "Jeevan-Vyavastha"
+        },
+        {
+          "gu": "સ્મરણયાત્રા",
+          "en": "Smaranyatra"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1965)",
+          "en": "Sahitya Akademi Award (1965)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Kaka_Kalelkar",
+        "https://gu.wikipedia.org/wiki/કાકાસાહેબ_કાલેલકર"
+      ]
+    },
+    {
+      "id": "umashankar-joshi",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "ઉમાશંકર જોશી",
+        "en": "Umashankar Joshi"
+      },
+      "location": {
+        "gu": "બામણા (ભિલોડા)",
+        "en": "Bamna (Bhiloda)"
+      },
+      "about": {
+        "gu": "કવિ, વિદ્વાન અને લેખક. \"વિશ્વશાંતિ\"થી શરૂ થયેલી તેમની કવિતામાં ગાંધીવિચાર અને માનવતા છે. \"નિશીથ\" માટે 1967માં જ્ઞાનપીઠ પુરસ્કાર મેળવનાર પહેલા ગુજરાતી. \"સંસ્કૃતિ\" સામયિકના તંત્રી.",
+        "en": "A poet, scholar and writer. His poetry, beginning with Vishwashanti, carries Gandhian thought and humanity. The first Gujarati to win the Jnanpith Award, in 1967, for Nishith. He edited the journal Sanskriti."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "kavita",
+        "play",
+        "essay",
+        "criticism"
+      ],
+      "bornYear": 1911,
+      "diedYear": 1988,
+      "notableWorks": [
+        {
+          "gu": "વિશ્વશાંતિ",
+          "en": "Vishwashanti"
+        },
+        {
+          "gu": "ગંગોત્રી",
+          "en": "Gangotri"
+        },
+        {
+          "gu": "નિશીથ",
+          "en": "Nishith"
+        },
+        {
+          "gu": "પ્રાચીના",
+          "en": "Pracheena"
+        },
+        {
+          "gu": "સંસ્કૃતિ",
+          "en": "Sanskriti"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "જ્ઞાનપીઠ પુરસ્કાર (1967)",
+          "en": "Jnanpith Award (1967)"
+        },
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1939)",
+          "en": "Ranjitram Suvarna Chandrak (1939)"
+        },
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1973)",
+          "en": "Sahitya Akademi Award (1973)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Umashankar_Joshi",
+        "https://gu.wikipedia.org/wiki/ઉમાશંકર_જોશી"
+      ]
+    },
+    {
+      "id": "sundaram",
+      "category": "literature",
+      "title": {
+        "gu": "ત્રિભુવનદાસ લુહાર",
+        "en": "Tribhuvandas Luhar"
+      },
+      "location": {
+        "gu": "મિયાં માતર (ભરૂચ)",
+        "en": "Miya Matar (Bharuch)"
+      },
+      "about": {
+        "gu": "કવિ, વાર્તાકાર, વિવેચક અને અનુવાદક, \"સુન્દરમ્\" ઉપનામે જાણીતા. ગાંધી યુગની કવિતામાં સમાજના દુઃખી માણસનો અવાજ લાવ્યા; પછીથી શ્રી અરવિંદના આશ્રમમાં રહ્યા. 1968માં \"અવલોકના\" માટે સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A poet, story writer, critic and translator known as Sundaram. He brought the voice of the suffering common man into the poetry of the Gandhi age, and later lived at Sri Aurobindo's ashram. Sahitya Akademi Award 1968 for Avalokana."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "kavita",
+        "shortStory",
+        "criticism",
+        "translation"
+      ],
+      "penName": {
+        "gu": "સુન્દરમ્",
+        "en": "Sundaram"
+      },
+      "bornYear": 1908,
+      "diedYear": 1991,
+      "notableWorks": [
+        {
+          "gu": "કાવ્યમંગલા",
+          "en": "Kavyamangala"
+        },
+        {
+          "gu": "યાત્રા",
+          "en": "Yatra"
+        },
+        {
+          "gu": "અવલોકના",
+          "en": "Avalokana"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1934)",
+          "en": "Ranjitram Suvarna Chandrak (1934)"
+        },
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1968)",
+          "en": "Sahitya Akademi Award (1968)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Tribhuvandas_Luhar",
+        "https://gu.wikipedia.org/wiki/સુન્દરમ્"
+      ]
+    },
+    {
+      "id": "dhumketu",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "ગૌરીશંકર જોશી",
+        "en": "Gaurishankar Joshi"
+      },
+      "location": {
+        "gu": "વીરપુર",
+        "en": "Virpur"
+      },
+      "about": {
+        "gu": "ગુજરાતી ટૂંકી વાર્તાના પ્રણેતા. ચોવીસ વાર્તાસંગ્રહ અને અનેક નવલકથાઓ આપી. તેમની વાર્તા \"પોસ્ટઑફિસ\"નો અલી ડોસો, દીકરીના પત્રની રાહ જોતો, ગુજરાતી વાચકોના મનમાં કાયમ માટે વસ્યો છે.",
+        "en": "A pioneer of the Gujarati short story, with twenty-four story collections and many novels. Old Ali of his story \"The Letter\" (Post Office), waiting for a letter from his daughter, lives on in every Gujarati reader's mind."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "shortStory",
+        "novel"
+      ],
+      "penName": {
+        "gu": "ધૂમકેતુ",
+        "en": "Dhumketu"
+      },
+      "bornYear": 1892,
+      "diedYear": 1965,
+      "notableWorks": [
+        {
+          "gu": "તણખા",
+          "en": "Tankha"
+        },
+        {
+          "gu": "પોસ્ટ ઑફિસ",
+          "en": "Post Office"
+        },
+        {
+          "gu": "ચૌલાદેવી",
+          "en": "Chaula Devi"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Dhumketu_(writer)",
+        "https://gu.wikipedia.org/wiki/ધૂમકેતુ"
+      ]
+    },
+    {
+      "id": "pannalal-patel",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "પન્નાલાલ પટેલ",
+        "en": "Pannalal Patel"
+      },
+      "location": {
+        "gu": "ડુંગરપુર (રાજસ્થાન)",
+        "en": "Dungarpur (Rajasthan)"
+      },
+      "about": {
+        "gu": "ગામડાના જીવનના સૌથી મોટા કથાકાર. વીસથી વધુ વાર્તાસંગ્રહ અને સામાજિક નવલકથાઓ. 1985માં જ્ઞાનપીઠ પુરસ્કાર મળ્યો.",
+        "en": "The great storyteller of village life, with more than twenty story collections and many social novels. He received the Jnanpith Award in 1985."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel",
+        "shortStory"
+      ],
+      "bornYear": 1912,
+      "diedYear": 1989,
+      "notableWorks": [
+        {
+          "gu": "માનવીની ભવાઈ",
+          "en": "Manvini Bhavai"
+        },
+        {
+          "gu": "મળેલા જીવ",
+          "en": "Malela Jeev"
+        },
+        {
+          "gu": "વળામણાં",
+          "en": "Valamana"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "જ્ઞાનપીઠ પુરસ્કાર (1985)",
+          "en": "Jnanpith Award (1985)"
+        },
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1950)",
+          "en": "Ranjitram Suvarna Chandrak (1950)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Pannalal_Patel",
+        "https://gu.wikipedia.org/wiki/પન્નાલાલ_પટેલ"
+      ]
+    },
+    {
+      "id": "ramnarayan-pathak",
+      "category": "literature",
+      "title": {
+        "gu": "રામનારાયણ પાઠક",
+        "en": "Ramnarayan Pathak"
+      },
+      "location": {
+        "gu": "ગણોલ (ધોળકા)",
+        "en": "Ganol (Dholka)"
+      },
+      "about": {
+        "gu": "કવિ, વાર્તાકાર, નિબંધકાર અને વિવેચક, ગાંધીવિચારથી ઘડાયેલા. છંદશાસ્ત્ર પરનો તેમનો ગ્રંથ \"બૃહત્ પિંગળ\" 1956માં સાહિત્ય અકાદમી પુરસ્કાર પામ્યો.",
+        "en": "A poet, story writer, essayist and critic shaped by Gandhian thought. His treatise on prosody, Brihat Pingal, received the Sahitya Akademi Award in 1956."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "criticism",
+        "shortStory",
+        "kavita"
+      ],
+      "penName": {
+        "gu": "દ્વિરેફ",
+        "en": "Dwiref"
+      },
+      "bornYear": 1887,
+      "diedYear": 1955,
+      "notableWorks": [
+        {
+          "gu": "બૃહત્ પિંગળ",
+          "en": "Brihat Pingal"
+        },
+        {
+          "gu": "દ્વિરેફની વાતો",
+          "en": "Dwirefni Vato"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1956)",
+          "en": "Sahitya Akademi Award (1956)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ramnarayan_V._Pathak",
+        "https://gu.wikipedia.org/wiki/રામનારાયણ_વિ._પાઠક"
+      ]
+    },
+    {
+      "id": "jyotindra-dave",
+      "category": "literature",
+      "title": {
+        "gu": "જ્યોતીન્દ્ર દવે",
+        "en": "Jyotindra Dave"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "ગુજરાતી સાહિત્યના સૌથી મોટા હાસ્યલેખક ગણાય છે. \"રંગતરંગ\" માટે પહેલો નર્મદ સુવર્ણચંદ્રક મળ્યો.",
+        "en": "Regarded as the greatest humorist of Gujarati literature. He received the first Narmad Suvarna Chandrak, for Rangtarang."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "humour",
+        "essay"
+      ],
+      "bornYear": 1901,
+      "diedYear": 1980,
+      "notableWorks": [
+        {
+          "gu": "રંગતરંગ",
+          "en": "Rangatarang"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1941)",
+          "en": "Ranjitram Suvarna Chandrak (1941)"
+        },
+        {
+          "gu": "નર્મદ સુવર્ણચંદ્રક (પહેલો)",
+          "en": "Narmad Suvarna Chandrak (the first)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Jyotindra_Dave",
+        "https://gu.wikipedia.org/wiki/જ્યોતીન્દ્ર_દવે"
+      ]
+    },
+    {
+      "id": "chandravadan-mehta",
+      "category": "literature",
+      "title": {
+        "gu": "ચંદ્રવદન મહેતા",
+        "en": "Chandravadan Mehta"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "\"ચં. ચી.\" તરીકે જાણીતા નાટ્યકાર, નાટ્યવિવેચક, કવિ, પ્રવાસલેખક અને પ્રસારણકર્તા. ગુજરાતી રંગભૂમિને આધુનિક બનાવવામાં મોટો ફાળો.",
+        "en": "Known as \"Chan. Chi.\", a playwright, theatre critic, poet, travel writer and broadcaster who did much to make Gujarati theatre modern."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "play",
+        "travel",
+        "autobiography",
+        "kavita"
+      ],
+      "bornYear": 1901,
+      "diedYear": 1991,
+      "lifeNote": {
+        "gu": "કેટલાક સ્રોત અવસાનવર્ષ 1992 આપે છે.",
+        "en": "Some sources give 1992 as the year of death."
+      },
+      "notableWorks": [
+        {
+          "gu": "આગગાડી",
+          "en": "Aagagadi"
+        },
+        {
+          "gu": "નાટ્ય ગઠરિયાં",
+          "en": "Natya Gathariyan"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1971)",
+          "en": "Sahitya Akademi Award (1971)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Chandravadan_Mehta",
+        "https://gu.wikipedia.org/wiki/ચંદ્રવદન_મહેતા"
+      ]
+    },
+    {
+      "id": "darshak",
+      "category": "literature",
+      "title": {
+        "gu": "મનુભાઈ પંચોળી",
+        "en": "Manubhai Pancholi"
+      },
+      "location": {
+        "gu": "સુરેન્દ્રનગર જિલ્લો",
+        "en": "Surendranagar district"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, શિક્ષણકાર અને સ્વાતંત્ર્યસેનાની, \"દર્શક\" ઉપનામે જાણીતા. \"ઝેર તો પીધાં છે જાણી જાણી\" અને \"સૉક્રેટીસ\" જેવી નવલકથાઓ માટે જાણીતા.",
+        "en": "A novelist, educationist and freedom fighter known as Darshak, author of novels such as Jher To Pidha Chhe Jani Jani and Socrates."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel",
+        "essay"
+      ],
+      "penName": {
+        "gu": "દર્શક",
+        "en": "Darshak"
+      },
+      "bornYear": 1914,
+      "diedYear": 2001,
+      "notableWorks": [
+        {
+          "gu": "ઝેર તો પીધાં છે જાણી જાણી",
+          "en": "Jher To Pidha Chhe Jani Jani"
+        },
+        {
+          "gu": "સૉક્રેટીસ",
+          "en": "Socrates"
+        },
+        {
+          "gu": "દીપનિર્વાણ",
+          "en": "Deep Nirvan"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1975)",
+          "en": "Sahitya Akademi Award (1975)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Manubhai_Pancholi",
+        "https://gu.wikipedia.org/wiki/મનુભાઈ_પંચોળી"
+      ]
+    },
+    {
+      "id": "gijubhai-badheka",
+      "category": "literature",
+      "title": {
+        "gu": "ગિજુભાઈ બધેકા",
+        "en": "Gijubhai Badheka"
+      },
+      "location": {
+        "gu": "સૌરાષ્ટ્ર (ઉછેર ભાવનગરમાં)",
+        "en": "Saurashtra (raised in Bhavnagar)"
+      },
+      "about": {
+        "gu": "બાળકેળવણીના પ્રણેતા અને બાળસાહિત્યકાર. ભારતમાં મોન્ટેસરી પદ્ધતિ લાવનારામાંના એક. 1920માં \"બાલમંદિર\" નામની પૂર્વ-પ્રાથમિક શાળા સ્થાપી. બાળકો સાથે માનથી વર્તવાનો આગ્રહ રાખ્યો; લોકો તેમને \"મૂછાળી મા\" (મૂછોવાળી મા) કહેતા.",
+        "en": "A pioneer of children's education and a children's writer, who helped bring Montessori methods to India and in 1920 founded the Bal Mandir pre-primary school. He insisted that children be treated with respect; people called him \"Moochhali Maa\", the mother with a moustache."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "children"
+      ],
+      "penName": {
+        "gu": "મૂછાળી મા",
+        "en": "Moochhali Maa"
+      },
+      "bornYear": 1885,
+      "diedYear": 1939,
+      "notableWorks": [
+        {
+          "gu": "દિવાસ્વપ્ન",
+          "en": "Divaswapna"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1929)",
+          "en": "Ranjitram Suvarna Chandrak (1929)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gijubhai_Badheka",
+        "https://gu.wikipedia.org/wiki/ગિજુભાઈ_બધેકા"
+      ]
+    },
+    {
+      "id": "ishwar-petlikar",
+      "category": "literature",
+      "title": {
+        "gu": "ઈશ્વર પેટલીકર",
+        "en": "Ishwar Petlikar"
+      },
+      "location": {
+        "gu": "પેટલી (વસો)",
+        "en": "Petli (Vaso)"
+      },
+      "about": {
+        "gu": "ગામડાંમાં ઊછરેલા લેખક અને પત્રકાર. ગ્રામજીવન અને સમાજના પ્રશ્નોની નવલકથાઓ લખી; \"જનમટીપ\" તેમની જાણીતી નવલકથા છે.",
+        "en": "A writer and journalist raised in Gujarat's villages, who wrote novels of rural life and social questions; Janmatip is his best known."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "journalism"
+      ],
+      "bornYear": 1916,
+      "diedYear": 1983,
+      "notableWorks": [
+        {
+          "gu": "જનમટીપ",
+          "en": "Janamtip"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1961)",
+          "en": "Ranjitram Suvarna Chandrak (1961)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ishwar_Petlikar",
+        "https://gu.wikipedia.org/wiki/ઈશ્વર_પેટલીકર"
+      ]
+    },
+    {
+      "id": "gunvantrai-acharya",
+      "category": "literature",
+      "title": {
+        "gu": "ગુણવંતરાય આચાર્ય",
+        "en": "Gunvantrai Acharya"
+      },
+      "location": {
+        "gu": "જેતલસર",
+        "en": "Jetalsar"
+      },
+      "about": {
+        "gu": "નવલકથાકાર અને પત્રકાર. દરિયાખેડુઓ સાથેના અનુભવથી સાહસકથાઓ અને ઐતિહાસિક નવલકથાઓ લખી, જેમ કે \"દરિયાલાલ\".",
+        "en": "A novelist and journalist. His time with seafarers gave him adventure stories and historical novels such as Dariyalal."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel",
+        "journalism"
+      ],
+      "bornYear": 1900,
+      "diedYear": 1965,
+      "notableWorks": [
+        {
+          "gu": "દરિયાલાલ",
+          "en": "Dariyalal"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1945)",
+          "en": "Ranjitram Suvarna Chandrak (1945)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gunvantrai_Acharya",
+        "https://gu.wikipedia.org/wiki/ગુણવંતરાય_આચાર્ય"
+      ]
+    },
+    {
+      "id": "chunilal-madia",
+      "category": "literature",
+      "title": {
+        "gu": "ચુનીલાલ મડિયા",
+        "en": "Chunilal Madia"
+      },
+      "location": {
+        "gu": "ધોરાજી",
+        "en": "Dhoraji"
+      },
+      "about": {
+        "gu": "સૌરાષ્ટ્રના ગ્રામજીવનની નવલકથાઓ અને વાર્તાઓ માટે જાણીતા. \"લીલુડી ધરતી\" તેમની જાણીતી નવલકથા છે.",
+        "en": "Known for novels and stories of village life in Saurashtra; Liludi Dharti is his best-known novel."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "play"
+      ],
+      "bornYear": 1922,
+      "diedYear": 1968,
+      "notableWorks": [
+        {
+          "gu": "લીલુડી ધરતી",
+          "en": "Liludi Dharti"
+        },
+        {
+          "gu": "વેળા વેળાની છાંયડી",
+          "en": "Vela Velani Chhanyadi"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1957)",
+          "en": "Ranjitram Suvarna Chandrak (1957)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Chunilal_Madia",
+        "https://gu.wikipedia.org/wiki/ચુનીલાલ_મડિયા"
+      ]
+    },
+    {
+      "id": "rajendra-shah",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "રાજેન્દ્ર શાહ",
+        "en": "Rajendra Shah"
+      },
+      "location": {
+        "gu": "કપડવંજ",
+        "en": "Kapadvanj"
+      },
+      "about": {
+        "gu": "વીસથી વધુ કાવ્યસંગ્રહો અને ગીતોના કવિ: પ્રકૃતિનું સૌંદર્ય અને રોજિંદું જીવન. 2001નો જ્ઞાનપીઠ પુરસ્કાર; નિર્ણાયકોએ તેમની કવિતામાં કબીર અને નરસિંહનો રહસ્યમય સૂર જોયો.",
+        "en": "A poet of more than twenty collections of poems and songs on the beauty of nature and everyday life. Jnanpith Award for 2001; the judges heard in him the mystical note of Kabir and Narsinh."
+      },
+      "litKind": "writer",
+      "litEra": "anuGandhi",
+      "litForms": [
+        "geet",
+        "kavita",
+        "sonnet"
+      ],
+      "bornYear": 1913,
+      "diedYear": 2010,
+      "notableWorks": [
+        {
+          "gu": "શાંત કોલાહલ",
+          "en": "Shant Kolahal"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "જ્ઞાનપીઠ પુરસ્કાર (2001)",
+          "en": "Jnanpith Award (2001)"
+        },
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1963)",
+          "en": "Sahitya Akademi Award (1963)"
+        },
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1956)",
+          "en": "Ranjitram Suvarna Chandrak (1956)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Rajendra_Shah_(author)",
+        "https://gu.wikipedia.org/wiki/રાજેન્દ્ર_શાહ"
+      ]
+    },
+    {
+      "id": "niranjan-bhagat",
+      "category": "literature",
+      "title": {
+        "gu": "નિરંજન ભગત",
+        "en": "Niranjan Bhagat"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "કવિ, વિવેચક અને અનુવાદક. શહેરી જીવનની કવિતા માટે જાણીતા; \"છંદોલય\" તેમનો જાણીતો સંગ્રહ છે. 1999માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A poet, critic and translator known for poems of city life; Chhandolay is his best-known collection. Sahitya Akademi Award 1999."
+      },
+      "litKind": "writer",
+      "litEra": "anuGandhi",
+      "litForms": [
+        "kavita",
+        "criticism",
+        "translation"
+      ],
+      "bornYear": 1926,
+      "diedYear": 2018,
+      "notableWorks": [
+        {
+          "gu": "છંદોલય",
+          "en": "Chhandolay"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1999)",
+          "en": "Sahitya Akademi Award (1999)"
+        },
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1969)",
+          "en": "Ranjitram Suvarna Chandrak (1969)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Niranjan_Bhagat",
+        "https://gu.wikipedia.org/wiki/નિરંજન_ભગત"
+      ]
+    },
+    {
+      "id": "prahlad-parekh",
+      "category": "literature",
+      "title": {
+        "gu": "પ્રહલાદ પારેખ",
+        "en": "Prahlad Parekh"
+      },
+      "location": {
+        "gu": "ભાવનગર",
+        "en": "Bhavnagar"
+      },
+      "about": {
+        "gu": "કવિ અને અનુવાદક, જેમની કવિતાએ આધુનિક ગુજરાતી કવિતાના ઉદયમાં ફાળો આપ્યો. \"બારી બહાર\" તેમનો જાણીતો સંગ્રહ છે.",
+        "en": "A poet and translator whose work helped the rise of modern Gujarati poetry; Bari Bahar is his well-known collection."
+      },
+      "litKind": "writer",
+      "litEra": "anuGandhi",
+      "litForms": [
+        "kavita",
+        "geet"
+      ],
+      "bornYear": 1911,
+      "diedYear": 1962,
+      "notableWorks": [
+        {
+          "gu": "બારી બહાર",
+          "en": "Bari Bahar"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Prahlad_Parekh",
+        "https://gu.wikipedia.org/wiki/પ્રહલાદ_જેઠાલાલ_પારેખ"
+      ]
+    },
+    {
+      "id": "balmukund-dave",
+      "category": "literature",
+      "title": {
+        "gu": "બાલમુકુન્દ દવે",
+        "en": "Balmukund Dave"
+      },
+      "location": {
+        "gu": "મસ્તુપુરા",
+        "en": "Mastupura"
+      },
+      "about": {
+        "gu": "કવિ અને પત્રકાર. ઘર અને સંબંધોની કોમળ કવિતા માટે જાણીતા.",
+        "en": "A poet and journalist known for tender poems of home and relationships."
+      },
+      "litKind": "writer",
+      "litEra": "anuGandhi",
+      "litForms": [
+        "kavita",
+        "geet"
+      ],
+      "bornYear": 1916,
+      "diedYear": 1993,
+      "notableWorks": [
+        {
+          "gu": "પરિક્રમા",
+          "en": "Parikrama"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Balmukund_Dave",
+        "https://gu.wikipedia.org/wiki/બાલમુકુન્દ_દવે"
+      ]
+    },
+    {
+      "id": "venibhai-purohit",
+      "category": "literature",
+      "title": {
+        "gu": "વેણીભાઈ પુરોહિત",
+        "en": "Venibhai Purohit"
+      },
+      "location": {
+        "gu": "જામખંભાળિયા",
+        "en": "Jamkhambhaliya"
+      },
+      "about": {
+        "gu": "કવિ, ગીતકાર, વાર્તાકાર અને પત્રકાર.",
+        "en": "A poet, lyricist, short story writer and journalist."
+      },
+      "litKind": "writer",
+      "litEra": "anuGandhi",
+      "litForms": [
+        "geet",
+        "kavita",
+        "shortStory"
+      ],
+      "bornYear": 1916,
+      "diedYear": 1980,
+      "references": [
+        "https://en.wikipedia.org/wiki/Venibhai_Purohit",
+        "https://gu.wikipedia.org/wiki/વેણીભાઈ_પુરોહિત"
+      ]
+    },
+    {
+      "id": "suresh-joshi",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "સુરેશ જોષી",
+        "en": "Suresh Joshi"
+      },
+      "location": {
+        "gu": "વાલોડ",
+        "en": "Valod"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, વાર્તાકાર, વિવેચક, કવિ, અનુવાદક અને સંપાદક. ગુજરાતી સાહિત્યમાં આધુનિકતાની ચળવળના નેતા. 1983નો સાહિત્ય અકાદમી પુરસ્કાર તેમણે સ્વીકાર્યો નહોતો.",
+        "en": "A novelist, story writer, critic, poet, translator and editor who led the modernist movement in Gujarati literature. He declined the Sahitya Akademi Award of 1983."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "shortStory",
+        "criticism",
+        "kavita",
+        "essay"
+      ],
+      "bornYear": 1921,
+      "diedYear": 1986,
+      "notableWorks": [
+        {
+          "gu": "ગૃહપ્રવેશ",
+          "en": "Grihapravesh"
+        },
+        {
+          "gu": "જનાન્તિકે",
+          "en": "Janantike"
+        },
+        {
+          "gu": "ચિન્તયામિ મનસા",
+          "en": "Chintayami Manasa"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1971)",
+          "en": "Ranjitram Suvarna Chandrak (1971)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Suresh_Joshi",
+        "https://gu.wikipedia.org/wiki/સુરેશ_જોષી"
+      ]
+    },
+    {
+      "id": "chandrakant-bakshi",
+      "category": "literature",
+      "title": {
+        "gu": "ચંદ્રકાંત બક્ષી",
+        "en": "Chandrakant Bakshi"
+      },
+      "location": {
+        "gu": "પાલનપુર",
+        "en": "Palanpur"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, વાર્તાકાર અને કટારલેખક, મુંબઈના શેરિફ પણ રહ્યા. પોતાની બેધડક શૈલી અને નવા વિષયો માટે જાણીતા; વાચકો તેમને \"બક્ષીબાબુ\" કહેતા.",
+        "en": "A novelist, story writer and columnist, once Sheriff of Mumbai. Known for his bold style and new subjects; readers called him \"Bakshibabu\"."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "journalism"
+      ],
+      "bornYear": 1932,
+      "diedYear": 2006,
+      "notableWorks": [
+        {
+          "gu": "પેરેલિસિસ",
+          "en": "Paralysis"
+        },
+        {
+          "gu": "અયનવૃત્ત",
+          "en": "Ayanvritta"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Chandrakant_Bakshi",
+        "https://gu.wikipedia.org/wiki/ચંદ્રકાંત_બક્ષી"
+      ]
+    },
+    {
+      "id": "raghuveer-chaudhari",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "રઘુવીર ચૌધરી",
+        "en": "Raghuveer Chaudhari"
+      },
+      "location": {
+        "gu": "બાપુપુરા (માણસા)",
+        "en": "Bapupura (Mansa)"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, કવિ અને વિવેચક; ગુજરાત યુનિવર્સિટીમાં અધ્યાપક. \"અમૃતા\" અને \"ઉપરવાસ કથાત્રયી\" માટે જાણીતા. 2015નો જ્ઞાનપીઠ પુરસ્કાર.",
+        "en": "A novelist, poet and critic who taught at Gujarat University, known for Amrita and the Uparvas trilogy. Jnanpith Award for 2015."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel",
+        "kavita",
+        "criticism"
+      ],
+      "bornYear": 1938,
+      "notableWorks": [
+        {
+          "gu": "અમૃતા",
+          "en": "Amrita"
+        },
+        {
+          "gu": "ઉપરવાસ કથાત્રયી",
+          "en": "Uparvas"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "જ્ઞાનપીઠ પુરસ્કાર (2015)",
+          "en": "Jnanpith Award (2015)"
+        },
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1977)",
+          "en": "Sahitya Akademi Award (1977)"
+        },
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1975)",
+          "en": "Ranjitram Suvarna Chandrak (1975)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Raghuveer_Chaudhari",
+        "https://gu.wikipedia.org/wiki/રઘુવીર_ચૌધરી"
+      ]
+    },
+    {
+      "id": "harindra-dave",
+      "category": "literature",
+      "title": {
+        "gu": "હરીન્દ્ર દવે",
+        "en": "Harindra Dave"
+      },
+      "location": {
+        "gu": "ખંભરા (અંજાર, કચ્છ)",
+        "en": "Khambhra (Anjar, Kutch)"
+      },
+      "about": {
+        "gu": "કવિ, નવલકથાકાર, નાટ્યકાર અને પત્રકાર. કૃષ્ણ અને રાધાનાં તેમનાં ગીતો ખૂબ ગવાય છે. \"હયાતી\" માટે 1978માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A poet, novelist, playwright and journalist whose songs of Krishna and Radha are widely sung. Sahitya Akademi Award 1978 for Hayati."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "geet",
+        "ghazal",
+        "novel",
+        "journalism"
+      ],
+      "bornYear": 1930,
+      "diedYear": 1995,
+      "notableWorks": [
+        {
+          "gu": "હયાતી",
+          "en": "Hayati"
+        },
+        {
+          "gu": "માધવ ક્યાંય નથી",
+          "en": "Madhav Kyany Nathi"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "સાહિત્ય અકાદમી પુરસ્કાર (1978)",
+          "en": "Sahitya Akademi Award (1978)"
+        },
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1982)",
+          "en": "Ranjitram Suvarna Chandrak (1982)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Harindra_Dave",
+        "https://gu.wikipedia.org/wiki/હરીન્દ્ર_દવે"
+      ]
+    },
+    {
+      "id": "chinu-modi",
+      "category": "literature",
+      "title": {
+        "gu": "ચિનુ મોદી",
+        "en": "Chinu Modi"
+      },
+      "location": {
+        "gu": "વિજાપુર",
+        "en": "Vijapur"
+      },
+      "about": {
+        "gu": "કવિ, નવલકથાકાર, વાર્તાકાર અને વિવેચક, \"ઇર્શાદ\" ઉપનામે ગઝલ લખનાર. 2013માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A poet, novelist, story writer and critic who wrote ghazals as Irshad. Sahitya Akademi Award 2013."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "ghazal",
+        "kavita",
+        "novel"
+      ],
+      "penName": {
+        "gu": "ઇર્શાદ",
+        "en": "Irshad"
+      },
+      "bornYear": 1939,
+      "diedYear": 2017,
+      "references": [
+        "https://en.wikipedia.org/wiki/Chinu_Modi",
+        "https://gu.wikipedia.org/wiki/ચિનુ_મોદી"
+      ]
+    },
+    {
+      "id": "labhshankar-thakar",
+      "category": "literature",
+      "title": {
+        "gu": "લાભશંકર ઠાકર",
+        "en": "Labhshankar Thakar"
+      },
+      "location": {
+        "gu": "સેડલા (દસાડા)",
+        "en": "Sedla (Dasada)"
+      },
+      "about": {
+        "gu": "આધુનિક કવિ, નાટ્યકાર અને વાર્તાકાર; આયુર્વેદના વૈદ્ય પણ. પ્રયોગશીલ કવિતા અને \"એબ્સર્ડ\" નાટકો માટે જાણીતા.",
+        "en": "A modernist poet, playwright and story writer who also practised Ayurveda, known for experimental poetry and absurdist plays."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "kavita",
+        "play"
+      ],
+      "penName": {
+        "gu": "લઘરો",
+        "en": "Lagharo"
+      },
+      "bornYear": 1935,
+      "diedYear": 2016,
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1981)",
+          "en": "Ranjitram Suvarna Chandrak (1981)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Labhshankar_Thakar",
+        "https://gu.wikipedia.org/wiki/લાભશંકર_ઠાકર"
+      ]
+    },
+    {
+      "id": "madhu-rye",
+      "category": "literature",
+      "title": {
+        "gu": "મધુ રાય",
+        "en": "Madhu Rye"
+      },
+      "location": {
+        "gu": "જામખંભાળિયા",
+        "en": "Jamkhambhaliya"
+      },
+      "about": {
+        "gu": "મધુસૂદન ઠાકર. કલકત્તામાં ભણ્યા, 1960ના દાયકામાં લખવાનું શરૂ કર્યું અને વાર્તાઓ તથા નાટકો માટે જાણીતા થયા. \"કુમારની અગાસી\" જાણીતું નાટક છે.",
+        "en": "Madhusudan Thaker. Educated in Calcutta, he began writing in the 1960s and became known for his stories and plays; Kumarni Agashi is a well-known play."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "play",
+        "novel",
+        "shortStory"
+      ],
+      "bornYear": 1942,
+      "notableWorks": [
+        {
+          "gu": "કુમારની અગાસી",
+          "en": "Kumar Ni Agashi"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1999)",
+          "en": "Ranjitram Suvarna Chandrak (1999)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Madhu_Rye",
+        "https://gu.wikipedia.org/wiki/મધુ_રાય"
+      ]
+    },
+    {
+      "id": "dhiruben-patel",
+      "category": "literature",
+      "title": {
+        "gu": "ધીરુબેન પટેલ",
+        "en": "Dhiruben Patel"
+      },
+      "location": {
+        "gu": "વડોદરા",
+        "en": "Vadodara"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, નાટ્યકાર અને અનુવાદક. \"આગંતુક\" માટે 2001માં સાહિત્ય અકાદમી પુરસ્કાર. ગુજરાત સાહિત્ય સભાનાં પ્રમુખ રહ્યાં.",
+        "en": "A novelist, playwright and translator. Sahitya Akademi Award 2001 for Agantuk. She served as president of the Gujarat Sahitya Sabha."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel",
+        "play",
+        "translation",
+        "children"
+      ],
+      "bornYear": 1926,
+      "diedYear": 2023,
+      "notableWorks": [
+        {
+          "gu": "આગંતુક",
+          "en": "Agantuk"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1980)",
+          "en": "Ranjitram Suvarna Chandrak (1980)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Dhiruben_Patel",
+        "https://gu.wikipedia.org/wiki/ધીરુબેન_પટેલ"
+      ]
+    },
+    {
+      "id": "gulam-sheikh",
+      "category": "literature",
+      "title": {
+        "gu": "ગુલામમોહમ્મદ શેખ",
+        "en": "Gulam Mohammed Sheikh"
+      },
+      "location": {
+        "gu": "સુરેન્દ્રનગર",
+        "en": "Surendranagar"
+      },
+      "about": {
+        "gu": "ચિત્રકાર, કવિ અને કળા-વિવેચક. તેમનો કાવ્યસંગ્રહ \"અથવા\" આધુનિક ગુજરાતી કવિતાનો મહત્ત્વનો સંગ્રહ છે. 1983માં પદ્મશ્રી અને 2014માં પદ્મભૂષણ.",
+        "en": "A painter, poet and art critic. His collection Athwa (1974) is an important book of modern Gujarati poetry. Padma Shri 1983, Padma Bhushan 2014."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "kavita",
+        "essay"
+      ],
+      "bornYear": 1937,
+      "notableWorks": [
+        {
+          "gu": "અથવા",
+          "en": "Athwa"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gulam_Mohammed_Sheikh",
+        "https://gu.wikipedia.org/wiki/ગુલામમોહમ્મદ_શેખ"
+      ]
+    },
+    {
+      "id": "adil-mansuri",
+      "category": "literature",
+      "title": {
+        "gu": "આદિલ મન્સુરી",
+        "en": "Adil Mansuri"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "ફરીદ મોહમ્મદ મન્સુરી. આધુનિક ગુજરાતી ગઝલ અને નાટકના ઘડવૈયા; ગુજરાતી, હિન્દી અને ઉર્દૂમાં લખ્યું અને સુલેખનકાર પણ હતા.",
+        "en": "Farid Mohammed Mansuri, a shaper of the modern Gujarati ghazal and of plays. He wrote in Gujarati, Hindi and Urdu and was also a calligrapher."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "ghazal",
+        "play"
+      ],
+      "penName": {
+        "gu": "આદિલ",
+        "en": "Adil"
+      },
+      "bornYear": 1936,
+      "diedYear": 2008,
+      "notableWorks": [
+        {
+          "gu": "વળાંક",
+          "en": "Valank"
+        },
+        {
+          "gu": "પગરવ",
+          "en": "Pagarav"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Adil_Mansuri",
+        "https://gu.wikipedia.org/wiki/આદિલ_મન્સુરી"
+      ]
+    },
+    {
+      "id": "ramesh-parekh",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "રમેશ પારેખ",
+        "en": "Ramesh Parekh"
+      },
+      "location": {
+        "gu": "અમરેલી",
+        "en": "Amreli"
+      },
+      "about": {
+        "gu": "આધુનિક ગુજરાતી કવિતાના સૌથી લોકપ્રિય કવિઓમાંના એક અને ગીતકાર. \"મીરાં\" અને \"સોનલ\" ગીતો માટે જાણીતા. \"વિતાન સુદ બીજ\" માટે 1994માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "One of the most popular poets of modern Gujarati poetry, and a lyricist known for his Mira and Sonal songs. Sahitya Akademi Award 1994 for Vitan Sud Beej."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "geet",
+        "ghazal",
+        "kavita",
+        "children"
+      ],
+      "bornYear": 1940,
+      "diedYear": 2006,
+      "notableWorks": [
+        {
+          "gu": "ક્યાં",
+          "en": "Kyan"
+        },
+        {
+          "gu": "ખડિંગ",
+          "en": "Khading"
+        },
+        {
+          "gu": "વિતાન સુદ બીજ",
+          "en": "Vitan Sud Beej"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1986)",
+          "en": "Ranjitram Suvarna Chandrak (1986)"
+        },
+        {
+          "gu": "નર્મદ સુવર્ણચંદ્રક",
+          "en": "Narmad Suvarna Chandrak"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ramesh_Parekh",
+        "https://gu.wikipedia.org/wiki/રમેશ_પારેખ"
+      ]
+    },
+    {
+      "id": "ravji-patel",
+      "category": "literature",
+      "title": {
+        "gu": "રાવજી પટેલ",
+        "en": "Ravji Patel"
+      },
+      "location": {
+        "gu": "વલ્લવપુરા",
+        "en": "Vallavpura"
+      },
+      "about": {
+        "gu": "આધુનિક કવિ, વાર્તાકાર અને નવલકથાકાર. માત્ર અઠ્ઠાવીસ વર્ષ જીવ્યા; \"અશ્રુઘર\" નવલકથા અને \"અંગત\" કાવ્યસંગ્રહ જાણીતાં છે.",
+        "en": "A modernist poet, story writer and novelist who lived only twenty-eight years; the novel Ashrughar and the collection Angat are well known."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "kavita",
+        "novel",
+        "shortStory"
+      ],
+      "bornYear": 1939,
+      "diedYear": 1968,
+      "notableWorks": [
+        {
+          "gu": "અશ્રુઘર",
+          "en": "Ashrughar"
+        },
+        {
+          "gu": "અંગત",
+          "en": "Angat"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ravji_Patel",
+        "https://gu.wikipedia.org/wiki/રાવજી_પટેલ"
+      ]
+    },
+    {
+      "id": "kundanika-kapadia",
+      "category": "literature",
+      "title": {
+        "gu": "કુન્દનિકા કાપડીઆ",
+        "en": "Kundanika Kapadia"
+      },
+      "location": {
+        "gu": "લીંબડી",
+        "en": "Limbdi"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, વાર્તાકાર અને નિબંધકાર. સ્ત્રીના સ્વાતંત્ર્યની નવલકથા \"સાત પગલાં આકાશમાં\" માટે 1985માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A novelist, story writer and essayist. Sahitya Akademi Award 1985 for Saat Pagala Aakashma, a novel of a woman's freedom."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "essay"
+      ],
+      "bornYear": 1927,
+      "diedYear": 2020,
+      "notableWorks": [
+        {
+          "gu": "સાત પગલાં આકાશમાં",
+          "en": "Saat Pagala Aakashma"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Kundanika_Kapadia",
+        "https://gu.wikipedia.org/wiki/કુન્દનિકા_કાપડીઆ"
+      ]
+    },
+    {
+      "id": "vinod-bhatt",
+      "category": "literature",
+      "title": {
+        "gu": "વિનોદ ભટ્ટ",
+        "en": "Vinod Bhatt"
+      },
+      "location": {
+        "gu": "નાંદોલ (દહેગામ)",
+        "en": "Nandol (Dahegam)"
+      },
+      "about": {
+        "gu": "હાસ્યનિબંધકાર અને જીવનચરિત્રકાર. છાપાંની હાસ્ય-કટારોથી ઘેર ઘેર જાણીતા થયા.",
+        "en": "A humour essayist and biographer whose newspaper columns made him a household name."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "humour",
+        "biography"
+      ],
+      "bornYear": 1938,
+      "diedYear": 2018,
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1989)",
+          "en": "Ranjitram Suvarna Chandrak (1989)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Vinod_Bhatt",
+        "https://gu.wikipedia.org/wiki/વિનોદ_ભટ્ટ"
+      ]
+    },
+    {
+      "id": "harkisan-mehta",
+      "category": "literature",
+      "title": {
+        "gu": "હરકિસન મહેતા",
+        "en": "Harkisan Mehta"
+      },
+      "location": {
+        "gu": "મહુવા",
+        "en": "Mahuva"
+      },
+      "about": {
+        "gu": "લેખક અને પત્રકાર, \"ચિત્રલેખા\" સાપ્તાહિકના તંત્રી. તેમાં હપ્તાવાર છપાયેલી તેમની નવલકથાઓ ખૂબ વંચાઈ.",
+        "en": "A writer and journalist, editor of the weekly Chitralekha, where his serialised novels were widely read."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel",
+        "journalism"
+      ],
+      "bornYear": 1928,
+      "diedYear": 1998,
+      "notableWorks": [
+        {
+          "gu": "અમીરઅલી ઠગના પીળા રૂમાલની ગાંઠ",
+          "en": "Amirali Thugna Pila Roomalni Ganth"
+        },
+        {
+          "gu": "જગ્ગા ડાકુનાં વેરનાં વળામણાં",
+          "en": "Jagga Dakuna Verna Valamana"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Harkisan_Mehta",
+        "https://gu.wikipedia.org/wiki/હરકિસન_મહેતા"
+      ]
+    },
+    {
+      "id": "dinkar-joshi",
+      "category": "literature",
+      "title": {
+        "gu": "દિનકર જોશી",
+        "en": "Dinkar Joshi"
+      },
+      "location": {
+        "gu": "ભંડારિયા",
+        "en": "Bhandaria"
+      },
+      "about": {
+        "gu": "160થી વધુ પુસ્તકોના લેખક: નવલકથાઓ, વાર્તાઓ, નિબંધો અને કટારો. મહાભારત પરની નવલકથાઓ જાણીતી છે.",
+        "en": "The author of more than 160 books, including novels, stories, essays and columns; his novels on the Mahabharata are well known."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel",
+        "essay",
+        "journalism"
+      ],
+      "bornYear": 1937,
+      "notableWorks": [
+        {
+          "gu": "પ્રકાશનો પડછાયો",
+          "en": "Prakashno Padchhayo"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Dinkar_Joshi",
+        "https://gu.wikipedia.org/wiki/દિનકર_જોષી"
+      ]
+    },
+    {
+      "id": "ashwinee-bhatt",
+      "category": "literature",
+      "title": {
+        "gu": "અશ્વિની ભટ્ટ",
+        "en": "Ashwinee Bhatt"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "સાહસ અને રહસ્યની લાંબી નવલકથાઓ માટે જાણીતા લોકપ્રિય નવલકથાકાર.",
+        "en": "A popular novelist known for long novels of adventure and suspense."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel"
+      ],
+      "bornYear": 1936,
+      "diedYear": 2012,
+      "notableWorks": [
+        {
+          "gu": "આશકા માંડલ",
+          "en": "Aashka Maandal"
+        },
+        {
+          "gu": "ઓથાર",
+          "en": "Othaar"
+        },
+        {
+          "gu": "ફાંસલો",
+          "en": "Faanslo"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ashwinee_Bhatt",
+        "https://gu.wikipedia.org/wiki/અશ્વિની_ભટ્ટ"
+      ]
+    },
+    {
+      "id": "saroj-pathak",
+      "category": "literature",
+      "title": {
+        "gu": "સરોજ પાઠક",
+        "en": "Saroj Pathak"
+      },
+      "location": {
+        "gu": "જખૌ (અબડાસા)",
+        "en": "Jakhau (Abdasa)"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, વાર્તાકાર અને નિબંધકાર. સ્ત્રીના મનના ઊંડાણની વાર્તાઓ માટે જાણીતાં.",
+        "en": "A novelist, story writer and essayist known for stories that look deep into women's inner lives."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "essay"
+      ],
+      "bornYear": 1929,
+      "diedYear": 1989,
+      "references": [
+        "https://en.wikipedia.org/wiki/Saroj_Pathak",
+        "https://gu.wikipedia.org/wiki/સરોજ_પાઠક"
+      ]
+    },
+    {
+      "id": "shayda",
+      "category": "literature",
+      "title": {
+        "gu": "હરજી લવજી દામાણી",
+        "en": "Harji Lavji Damani"
+      },
+      "about": {
+        "gu": "\"શયદા\" ઉપનામે જાણીતા કવિ, નવલકથાકાર અને નાટ્યકાર. ગુજરાતી ગઝલને સ્થાપનાર તરીકે \"ગઝલ સમ્રાટ\" કહેવાય છે.",
+        "en": "Known as Shayda, a poet, novelist and playwright. Called the \"Ghazal Samrat\", the emperor of the ghazal, for establishing the Gujarati ghazal."
+      },
+      "litKind": "writer",
+      "litEra": "gandhi",
+      "litForms": [
+        "ghazal",
+        "novel"
+      ],
+      "penName": {
+        "gu": "શયદા",
+        "en": "Shayda"
+      },
+      "bornYear": 1892,
+      "diedYear": 1962,
+      "references": [
+        "https://en.wikipedia.org/wiki/Shayda",
+        "https://gu.wikipedia.org/wiki/હરજી_લવજી_દામાણી"
+      ]
+    },
+    {
+      "id": "amrut-ghayal",
+      "category": "literature",
+      "title": {
+        "gu": "અમૃતલાલ ભટ્ટ",
+        "en": "Amrutlal Bhatt"
+      },
+      "location": {
+        "gu": "સરધાર",
+        "en": "Sardhar"
+      },
+      "about": {
+        "gu": "\"ઘાયલ\" ઉપનામે જાણીતા ગુજરાતી ગઝલના મોટા શાયર.",
+        "en": "Known as Ghayal, one of the great poets of the Gujarati ghazal."
+      },
+      "litKind": "writer",
+      "litEra": "anuGandhi",
+      "litForms": [
+        "ghazal"
+      ],
+      "penName": {
+        "gu": "ઘાયલ",
+        "en": "Ghayal"
+      },
+      "bornYear": 1916,
+      "diedYear": 2002,
+      "lifeNote": {
+        "gu": "જન્મવર્ષ માટે 1915 અને 1916 બંને મળે છે.",
+        "en": "Sources give both 1915 and 1916 as his birth year."
+      },
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1993)",
+          "en": "Ranjitram Suvarna Chandrak (1993)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Amrut_Ghayal",
+        "https://gu.wikipedia.org/wiki/અમૃત_ઘાયલ"
+      ]
+    },
+    {
+      "id": "manoj-khanderia",
+      "category": "literature",
+      "title": {
+        "gu": "મનોજ ખંડેરિયા",
+        "en": "Manoj Khanderia"
+      },
+      "location": {
+        "gu": "જૂનાગઢ",
+        "en": "Junagadh"
+      },
+      "about": {
+        "gu": "આધુનિક ગુજરાતી ગઝલના જાણીતા કવિ.",
+        "en": "A well-known poet of the modern Gujarati ghazal."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "ghazal",
+        "geet"
+      ],
+      "bornYear": 1943,
+      "diedYear": 2003,
+      "references": [
+        "https://en.wikipedia.org/wiki/Manoj_Khanderia",
+        "https://gu.wikipedia.org/wiki/મનોજ_ખંડેરિયા"
+      ]
+    },
+    {
+      "id": "dhruv-bhatt",
+      "category": "literature",
+      "title": {
+        "gu": "ધ્રુવ ભટ્ટ",
+        "en": "Dhruv Bhatt"
+      },
+      "about": {
+        "gu": "નવલકથાકાર અને કવિ. ગુજરાતની ધરતી, દરિયો અને જંગલનાં લોકોની નવલકથાઓ માટે જાણીતા. \"અકૂપાર\" માટે 2002માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A novelist and poet known for novels of Gujarat's land, sea and forest people. Sahitya Akademi Award 2002 for Akoopar."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "novel",
+        "geet"
+      ],
+      "bornYear": 1947,
+      "notableWorks": [
+        {
+          "gu": "અકૂપાર",
+          "en": "Akoopar"
+        },
+        {
+          "gu": "સમુદ્રાન્તિકે",
+          "en": "Samudrantike"
+        },
+        {
+          "gu": "તત્ત્વમસિ",
+          "en": "Tattvamasi"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Dhruv_Bhatt",
+        "https://gu.wikipedia.org/wiki/ધ્રુવ_ભટ્ટ"
+      ]
+    },
+    {
+      "id": "bhagwatikumar-sharma",
+      "category": "literature",
+      "title": {
+        "gu": "ભગવતીકુમાર શર્મા",
+        "en": "Bhagwatikumar Sharma"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "લેખક અને પત્રકાર; વર્ષો સુધી એક દૈનિકના તંત્રી. નવલકથા, વાર્તા, કવિતા, નિબંધ અને વિવેચન લખ્યાં. \"અસૂર્યલોક\" માટે 1988માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A writer and journalist who edited a daily for many years, and wrote novels, stories, poetry, essays and criticism. Sahitya Akademi Award 1988 for Asuryalok."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "ghazal",
+        "journalism"
+      ],
+      "bornYear": 1934,
+      "diedYear": 2018,
+      "notableWorks": [
+        {
+          "gu": "અસૂર્યલોક",
+          "en": "Asuryalok"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1984)",
+          "en": "Ranjitram Suvarna Chandrak (1984)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Bhagwatikumar_Sharma",
+        "https://gu.wikipedia.org/wiki/ભગવતીકુમાર_શર્મા"
+      ]
+    },
+    {
+      "id": "joseph-macwan",
+      "category": "literature",
+      "title": {
+        "gu": "જોસેફ મેકવાન",
+        "en": "Joseph Macwan"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, વાર્તાકાર અને નિબંધકાર. નવલકથા \"આંગળિયાત\" (1986) માટે 1989માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A novelist, story writer and essayist. Sahitya Akademi Award 1989 for his novel Angaliyat (1986)."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "essay"
+      ],
+      "bornYear": 1936,
+      "diedYear": 2010,
+      "notableWorks": [
+        {
+          "gu": "આંગળિયાત",
+          "en": "Angaliyat"
+        },
+        {
+          "gu": "વ્યથાનાં વીતક",
+          "en": "Vyathana Vitak"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Joseph_Macwan",
+        "https://gu.wikipedia.org/wiki/જોસેફ_મેકવાન"
+      ]
+    },
+    {
+      "id": "neerav-patel",
+      "category": "literature",
+      "title": {
+        "gu": "નીરવ પટેલ",
+        "en": "Neerav Patel"
+      },
+      "location": {
+        "gu": "ભુવલડી (દસક્રોઈ)",
+        "en": "Bhuvaldi (Daskroi)"
+      },
+      "about": {
+        "gu": "ગુજરાતી અને અંગ્રેજીના કવિ, અનુવાદક અને સંપાદક; ગુજરાતી દલિત સાહિત્યના મુખ્ય અવાજ.",
+        "en": "A poet, translator and editor in Gujarati and English, and a leading voice of Gujarati Dalit literature."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "kavita",
+        "translation"
+      ],
+      "bornYear": 1950,
+      "diedYear": 2019,
+      "notableWorks": [
+        {
+          "gu": "બહિષ્કૃત ફૂલો",
+          "en": "Bahishkrut Phoolo"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Neerav_Patel",
+        "https://gu.wikipedia.org/wiki/નીરવ_પટેલ"
+      ]
+    },
+    {
+      "id": "varsha-adalja",
+      "category": "literature",
+      "title": {
+        "gu": "વર્ષા અડાલજા",
+        "en": "Varsha Adalja"
+      },
+      "location": {
+        "gu": "મુંબઈ",
+        "en": "Mumbai"
+      },
+      "about": {
+        "gu": "નારીવાદી નવલકથાકાર અને નાટ્યકાર. \"અણસાર\" માટે 1995માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A feminist novelist and playwright. Sahitya Akademi Award 1995 for Ansar."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "novel",
+        "play"
+      ],
+      "bornYear": 1940,
+      "notableWorks": [
+        {
+          "gu": "અણસાર",
+          "en": "Ansar"
+        }
+      ],
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (2005)",
+          "en": "Ranjitram Suvarna Chandrak (2005)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Varsha_Adalja",
+        "https://gu.wikipedia.org/wiki/વર્ષા_અડાલજા"
+      ]
+    },
+    {
+      "id": "himanshi-shelat",
+      "category": "literature",
+      "title": {
+        "gu": "હિમાંશી શેલત",
+        "en": "Himanshi Shelat"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "વાર્તાકાર. વાર્તાસંગ્રહ \"અંધારી ગલીમાં સફેદ ટપકાં\" માટે 1996માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A short story writer. Sahitya Akademi Award 1996 for the collection Andhari Galima Safed Tapakan."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "shortStory"
+      ],
+      "bornYear": 1947,
+      "notableWorks": [
+        {
+          "gu": "અંધારી ગલીમાં સફેદ ટપકાં",
+          "en": "Andhari Galima Safed Tapakan"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Himanshi_Shelat",
+        "https://gu.wikipedia.org/wiki/હિમાંશી_શેલત"
+      ]
+    },
+    {
+      "id": "vinesh-antani",
+      "category": "literature",
+      "title": {
+        "gu": "વિનેશ અંતાણી",
+        "en": "Vinesh Antani"
+      },
+      "location": {
+        "gu": "માંડવી (કચ્છ)",
+        "en": "Mandvi (Kutch)"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, વાર્તાકાર, નિબંધકાર અને અનુવાદક. \"ધુંધભરી ખીણ\" માટે 2000માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A novelist, story writer, essayist and translator. Sahitya Akademi Award 2000 for Dhundhabhari Khin."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "essay"
+      ],
+      "bornYear": 1946,
+      "notableWorks": [
+        {
+          "gu": "ધુંધભરી ખીણ",
+          "en": "Dhundhabhari Khin"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Vinesh_Antani",
+        "https://gu.wikipedia.org/wiki/વિનેશ_અંતાણી"
+      ]
+    },
+    {
+      "id": "bindu-bhatt",
+      "category": "literature",
+      "title": {
+        "gu": "બિંદુ ભટ્ટ",
+        "en": "Bindu Bhatt"
+      },
+      "about": {
+        "gu": "નવલકથાકાર, વાર્તાકાર, વિવેચક અને અનુવાદક. \"અખેપાતર\" માટે 2003નો સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A novelist, story writer, critic and translator. Sahitya Akademi Award for 2003 for Akhepatar."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "criticism"
+      ],
+      "bornYear": 1954,
+      "notableWorks": [
+        {
+          "gu": "અખેપાતર",
+          "en": "Akhepatar"
+        },
+        {
+          "gu": "મીરા યાજ્ઞિકની ડાયરી",
+          "en": "Mira Yagnikni Dayari"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Bindu_Bhatt",
+        "https://gu.wikipedia.org/wiki/બિંદુ_ભટ્ટ"
+      ]
+    },
+    {
+      "id": "anil-joshi",
+      "category": "literature",
+      "title": {
+        "gu": "અનિલ જોશી",
+        "en": "Anil Joshi"
+      },
+      "location": {
+        "gu": "ગોંડલ",
+        "en": "Gondal"
+      },
+      "about": {
+        "gu": "કવિ અને નિબંધકાર; આધુનિક ગુજરાતી ગીતને નવો રંગ આપનાર. નિબંધસંગ્રહ \"સ્ટેચ્યૂ\" માટે 1990માં સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A poet and essayist who gave the modern Gujarati geet a new colour. Sahitya Akademi Award 1990 for his essay collection Statue."
+      },
+      "litKind": "writer",
+      "litEra": "adhunik",
+      "litForms": [
+        "geet",
+        "essay"
+      ],
+      "bornYear": 1940,
+      "diedYear": 2025,
+      "notableWorks": [
+        {
+          "gu": "કદાચ",
+          "en": "Kadach"
+        },
+        {
+          "gu": "સ્ટેચ્યૂ",
+          "en": "Statue"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Anil_Joshi_(poet)",
+        "https://gu.wikipedia.org/wiki/અનિલ_જોશી"
+      ]
+    },
+    {
+      "id": "gunvant-shah",
+      "category": "literature",
+      "title": {
+        "gu": "ગુણવંત શાહ",
+        "en": "Gunvant Shah"
+      },
+      "location": {
+        "gu": "રાંદેર (સુરત)",
+        "en": "Rander (Surat)"
+      },
+      "about": {
+        "gu": "નિબંધકાર, શિક્ષણકાર, કટારલેખક અને ચિંતક. તેમના નિબંધો અને કટારો બહોળા વાચકવર્ગ સુધી પહોંચ્યાં છે.",
+        "en": "An essayist, educationist, columnist and thinker whose essays and columns reach a wide readership."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "essay",
+        "journalism"
+      ],
+      "bornYear": 1937,
+      "awards": [
+        {
+          "gu": "રણજિતરામ સુવર્ણચંદ્રક (1997)",
+          "en": "Ranjitram Suvarna Chandrak (1997)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gunvant_Shah",
+        "https://gu.wikipedia.org/wiki/ગુણવંત_શાહ"
+      ]
+    },
+    {
+      "id": "kaajal-oza-vaidya",
+      "category": "literature",
+      "title": {
+        "gu": "કાજલ ઓઝા-વૈદ્ય",
+        "en": "Kaajal Oza Vaidya"
+      },
+      "location": {
+        "gu": "મુંબઈ",
+        "en": "Mumbai"
+      },
+      "about": {
+        "gu": "લેખિકા, પટકથાલેખિકા, રેડિયો વક્તા અને પત્રકાર. 56થી વધુ પુસ્તકો: નવલકથા, વાર્તા અને નિબંધ.",
+        "en": "A writer, screenwriter, radio voice and journalist with more than 56 books of novels, stories and essays."
+      },
+      "litKind": "writer",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "novel",
+        "shortStory",
+        "journalism"
+      ],
+      "bornYear": 1966,
+      "references": [
+        "https://en.wikipedia.org/wiki/Kaajal_Oza_Vaidya",
+        "https://gu.wikipedia.org/wiki/કાજલ_ઓઝા-વૈદ્ય"
+      ]
+    },
+    {
+      "id": "bhojo-bhagat",
+      "category": "literature",
+      "title": {
+        "gu": "ભોજા ભગત",
+        "en": "Bhoja Bhagat"
+      },
+      "about": {
+        "gu": "કબીરપંથી સંત-કવિ. સંસારની માયા પર ચાબુક જેવા તીખા ભજનો, \"ચાબખા\", માટે જાણીતા. \"પ્રાણિયા ભજી લે ને કિરતાર\" તેમનો જાણીતો ચાબખો છે.",
+        "en": "A saint poet in the line of Kabir, known for his chabkha, bhajans that lash out at worldly illusion like a whip. \"Praniya Bhaji Le Ne Kirtar\" is his best-known chabkho."
+      },
+      "litKind": "writer",
+      "litEra": "bhakti",
+      "litForms": [
+        "bhajan",
+        "pad"
+      ],
+      "penName": {
+        "gu": "ભોજો",
+        "en": "Bhojo"
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://gu.wikisource.org/wiki/%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%A3%E0%AA%BF%E0%AA%AF%E0%AA%BE_%E0%AA%AD%E0%AA%9C%E0%AB%80_%E0%AA%B2%E0%AB%87%E0%AA%A8%E0%AB%87_%E0%AA%95%E0%AA%BF%E0%AA%B0%E0%AA%A4%E0%AA%BE%E0%AA%B0"
+      ],
+      "lines": [
+        {
+          "gu": "પ્રાણિયા ભજી લે ને કિરતાર, આ તો સ્વપ્નું છે સંસાર.",
+          "en": "O soul, worship the Creator: this world is only a dream."
+        }
+      ]
+    },
+    {
+      "id": "siddha-hema",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "સિદ્ધહેમ શબ્દાનુશાસન",
+        "en": "Siddha-Hema-Shabdanushasana"
+      },
+      "about": {
+        "gu": "આચાર્ય હેમચંદ્રે રાજા સિદ્ધરાજ જયસિંહ માટે લખેલું પ્રાકૃત અને અપભ્રંશનું વ્યાકરણ. નામમાં લેખક અને રાજા બંનેનાં નામ છે. ગુજરાતી ભાષાનો પાયો ગણાય છે. રાજા એટલા રાજી થયા કે ગ્રંથને હાથીની પીઠે મૂકીને પાટણની શેરીઓમાં ફેરવ્યો.",
+        "en": "A grammar of Prakrit and Apabhramsha that Acharya Hemachandra wrote for King Jayasimha Siddharaja; its name joins the names of the writer and the king. It is seen as the cornerstone of the Gujarati language. The king was so pleased that he had the book carried on an elephant through the streets of Patan."
+      },
+      "litKind": "work",
+      "litEra": "pragNarsinh",
+      "litForms": [
+        "grammar"
+      ],
+      "litAuthor": "hemchandra",
+      "references": [
+        "https://en.wikipedia.org/wiki/Hemachandra",
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "bharateshvara-bahubali-rasa",
+      "category": "literature",
+      "title": {
+        "gu": "ભરતેશ્વર બાહુબલિ રાસ",
+        "en": "Bharateshvara Bahubali Rasa"
+      },
+      "about": {
+        "gu": "જૈન સાધુ શાલિભદ્રસૂરિનો રાસ. ભરત અને બાહુબલિ ભાઈઓની કથા કહેતું આ કાવ્ય ગુજરાતી રાસ-પરંપરાની જાણીતી શરૂઆતની કૃતિ છે.",
+        "en": "A rasa by the Jain monk Shalibhadra Suri, telling the story of the brothers Bharata and Bahubali. It is a well-known early work of the Gujarati rasa tradition."
+      },
+      "litKind": "work",
+      "litEra": "pragNarsinh",
+      "litForms": [
+        "ras"
+      ],
+      "litYear": 1185,
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Rasa_(literary_form)"
+      ]
+    },
+    {
+      "id": "vasantavilas",
+      "category": "literature",
+      "title": {
+        "gu": "વસંતવિલાસ",
+        "en": "Vasantavilas"
+      },
+      "about": {
+        "gu": "અજાણ્યા કવિનું ફાગુ કાવ્ય, આશરે 1350નું. વસંત ઋતુના આનંદ અને પ્રેમનું વર્ણન કરે છે.",
+        "en": "A phagu poem by an unknown poet, from about 1350, celebrating the joy and love of spring."
+      },
+      "litKind": "work",
+      "litEra": "pragNarsinh",
+      "litForms": [
+        "phagu"
+      ],
+      "litYear": 1350,
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Phagu"
+      ]
+    },
+    {
+      "id": "balavabodha",
+      "category": "literature",
+      "title": {
+        "gu": "બાલાવબોધ",
+        "en": "Balavabodha"
+      },
+      "about": {
+        "gu": "તરુણપ્રભનો ધાર્મિક ગ્રંથ (1355). ગુજરાતી ગદ્યનું સૌથી જૂનું જાણીતું લખાણ.",
+        "en": "A religious work by Tarunaprabha (1355), the earliest known work of Gujarati prose."
+      },
+      "litKind": "work",
+      "litEra": "pragNarsinh",
+      "litForms": [
+        "essay"
+      ],
+      "litYear": 1355,
+      "firstOf": {
+        "gu": "ગુજરાતી ગદ્યનું સૌથી જૂનું લખાણ",
+        "en": "The earliest Gujarati prose"
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "kunvarbai-nu-mameru",
+      "category": "literature",
+      "title": {
+        "gu": "કુંવરબાઈનું મામેરું",
+        "en": "Kunvarbai nu Mameru"
+      },
+      "about": {
+        "gu": "દીકરી કુંવરબાઈના સીમંત વખતે મામેરું કરવાનો રિવાજ હતો, પણ નરસિંહ અત્યંત ગરીબ હતા. ભક્ત નરસિંહની લાજ રાખવા ભગવાન પોતે મામેરું લઈ આવે છે, એવી કથા. પછીથી પ્રેમાનંદે પણ આ કથા પર આખ્યાન લખ્યું.",
+        "en": "At his daughter Kunvarbai's pregnancy, custom asked for gifts from her father's side, the mameru, but Narsinh was desperately poor. In the story, God himself brings the gifts to keep his devotee's honour. Premanand later wrote an akhyan on the same story."
+      },
+      "litKind": "work",
+      "litEra": "bhakti",
+      "litForms": [
+        "pad"
+      ],
+      "litAuthor": "narsinh-mehta",
+      "references": [
+        "https://en.wikipedia.org/wiki/Narsinh_Mehta",
+        "https://gu.wikipedia.org/wiki/નરસિંહ_મહેતા"
+      ]
+    },
+    {
+      "id": "akhegita",
+      "category": "literature",
+      "title": {
+        "gu": "અખેગીતા",
+        "en": "Akhe-gita"
+      },
+      "about": {
+        "gu": "અખાની સૌથી મહત્ત્વની કૃતિ ગણાય છે: કડવાંમાં ગૂંથાયેલું વેદાંત-કાવ્ય. માયા, અજ્ઞાન અને જ્ઞાનની વાત સાદી ભાષામાં કરે છે.",
+        "en": "Counted as Akho's most important work: a poem of Vedanta in kadavu stanzas, speaking of illusion, ignorance and knowledge in plain words."
+      },
+      "litKind": "work",
+      "litEra": "bhakti",
+      "litForms": [
+        "chhappa"
+      ],
+      "litAuthor": "akho",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%85%E0%AA%96%E0%AB%87%E0%AA%97%E0%AB%80%E0%AA%A4%E0%AA%BE",
+      "references": [
+        "https://en.wikipedia.org/wiki/Akho",
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://gu.wikisource.org/wiki/%E0%AA%85%E0%AA%96%E0%AB%87%E0%AA%97%E0%AB%80%E0%AA%A4%E0%AA%BE"
+      ]
+    },
+    {
+      "id": "okhaharan",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "ઓખાહરણ",
+        "en": "Okhaharan"
+      },
+      "about": {
+        "gu": "બાણાસુરની દીકરી ઓખા અને કૃષ્ણના પૌત્ર અનિરુદ્ધના પ્રેમની કથા. ચૈત્ર મહિનામાં ગુજરાતનાં ગામોમાં ઓખાહરણ ગાવાનું ખાસ મહત્ત્વ છે.",
+        "en": "The love story of Okha, daughter of the demon king Banasura, and Aniruddha, grandson of Krishna. Singing Okhaharan in the month of Chaitra holds a special place in Gujarat's villages."
+      },
+      "litKind": "work",
+      "litEra": "bhakti",
+      "litForms": [
+        "akhyan"
+      ],
+      "litAuthor": "premanand",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%93%E0%AA%96%E0%AA%BE%E0%AA%B9%E0%AA%B0%E0%AA%A3",
+      "references": [
+        "https://en.wikipedia.org/wiki/Premanand_Bhatt",
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://gu.wikisource.org/wiki/%E0%AA%93%E0%AA%96%E0%AA%BE%E0%AA%B9%E0%AA%B0%E0%AA%A3"
+      ]
+    },
+    {
+      "id": "nalakhyan",
+      "category": "literature",
+      "title": {
+        "gu": "નળાખ્યાન",
+        "en": "Nalakhyan"
+      },
+      "about": {
+        "gu": "રાજા નળ અને દમયંતીની કથા. ભાલણે પણ નળાખ્યાન લખ્યું હતું; પ્રેમાનંદનું નળાખ્યાન ગુજરાતી આખ્યાનની શ્રેષ્ઠ કૃતિઓમાં ગણાય છે.",
+        "en": "The story of King Nala and Damayanti. Bhalan also wrote a Nalakhyan; Premanand's is counted among the finest Gujarati akhyans."
+      },
+      "litKind": "work",
+      "litEra": "bhakti",
+      "litForms": [
+        "akhyan"
+      ],
+      "litAuthor": "premanand",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%A8%E0%AA%B3%E0%AA%BE%E0%AA%96%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%A8",
+      "references": [
+        "https://en.wikipedia.org/wiki/Premanand_Bhatt",
+        "https://en.wikipedia.org/wiki/Bhalan",
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://gu.wikisource.org/wiki/%E0%AA%A8%E0%AA%B3%E0%AA%BE%E0%AA%96%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%A8"
+      ]
+    },
+    {
+      "id": "dabestan",
+      "category": "literature",
+      "title": {
+        "gu": "દબેસ્તાન-એ-મઝાહેબ (ગુજરાતી)",
+        "en": "Dabestan-e Mazaheb (Gujarati)"
+      },
+      "about": {
+        "gu": "પારસી પુરોહિત ફરદુનજી મર્ઝબાને ફારસી ગ્રંથ \"દબેસ્તાન-એ-મઝાહેબ\"નો ગુજરાતી અનુવાદ 1815માં તૈયાર કરીને છાપ્યો. તે પહેલું છપાયેલું ગુજરાતી પુસ્તક છે.",
+        "en": "The Parsi priest Fardunjee Marzban prepared and printed a Gujarati translation of the Persian book Dabestan-e Mazaheb in 1815, the first Gujarati book to be printed."
+      },
+      "litKind": "work",
+      "litEra": "bhakti",
+      "litForms": [
+        "translation"
+      ],
+      "litYear": 1815,
+      "firstOf": {
+        "gu": "પહેલું છપાયેલું ગુજરાતી પુસ્તક",
+        "en": "The first printed Gujarati book"
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Fardunjee_Marzban"
+      ]
+    },
+    {
+      "id": "bapani-piparu",
+      "category": "literature",
+      "title": {
+        "gu": "બાપાની પીંપર",
+        "en": "Bapani Piparu"
+      },
+      "about": {
+        "gu": "દલપતરામનું 1845નું કાવ્ય, જે પહેલું અર્વાચીન ગુજરાતી કાવ્ય ગણાય છે.",
+        "en": "Dalpatram's poem of 1845, counted as the first modern Gujarati poem."
+      },
+      "litKind": "work",
+      "litEra": "sudharak",
+      "litForms": [
+        "kavita"
+      ],
+      "litYear": 1845,
+      "litAuthor": "dalpatram",
+      "firstOf": {
+        "gu": "પહેલું અર્વાચીન ગુજરાતી કાવ્ય",
+        "en": "The first modern Gujarati poem"
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Dalpatram"
+      ]
+    },
+    {
+      "id": "karan-ghelo",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "કરણ ઘેલો",
+        "en": "Karan Ghelo"
+      },
+      "about": {
+        "gu": "ગુજરાતના છેલ્લા રાજપૂત રાજા કરણ વાઘેલા (આશરે 1296–1304)ની ઐતિહાસિક કથા. નંદશંકરે 1863માં લખવાનું શરૂ કર્યું અને 1866માં પૂરી કરી. આ તેમની એકમાત્ર નવલકથા છે.",
+        "en": "A historical story of Karan Vaghela, the last Rajput ruler of Gujarat (c. 1296–1304). Nandshankar began it in 1863 and finished it in 1866; it is his only novel."
+      },
+      "litKind": "work",
+      "litEra": "sudharak",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1866,
+      "litAuthor": "nandshankar",
+      "firstOf": {
+        "gu": "પહેલી મૌલિક ગુજરાતી નવલકથા",
+        "en": "The first original Gujarati novel"
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Nandshankar_Mehta",
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Karan_Ghelo"
+      ]
+    },
+    {
+      "id": "sasu-vahu-ni-ladai",
+      "category": "literature",
+      "title": {
+        "gu": "સાસુ વહુની લડાઈ",
+        "en": "Sasu Vahu ni Ladai"
+      },
+      "about": {
+        "gu": "કુટુંબજીવનની હળવી રમૂજ સાથેની નવલકથા, ગુજરાતી સાહિત્યની ઐતિહાસિક રીતે મહત્ત્વની શરૂઆતની નવલકથાઓમાંની એક.",
+        "en": "A novel of family life told with mild humour, one of the historically important early Gujarati novels."
+      },
+      "litKind": "work",
+      "litEra": "sudharak",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1866,
+      "litAuthor": "mahipatram",
+      "references": [
+        "https://en.wikipedia.org/wiki/Mahipatram_Rupram_Nilkanth",
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "lalita-dukh-darshak",
+      "category": "literature",
+      "title": {
+        "gu": "લલિતાદુઃખદર્શક",
+        "en": "Lalita Dukh Darshak"
+      },
+      "about": {
+        "gu": "રણછોડભાઈ દવેનું નાટક, ગુજરાતીની પહેલી આધુનિક પ્રેમકથા ગણાય છે; તેની નાયિકા ભણેલી સ્ત્રી છે. ગુજરાતમાં ખૂબ લોકપ્રિય બન્યું.",
+        "en": "Ranchhodbhai Dave's play, considered the first modern love story in Gujarati, with an educated woman at its centre. It became very popular in Gujarat."
+      },
+      "litKind": "work",
+      "litEra": "sudharak",
+      "litForms": [
+        "play"
+      ],
+      "litYear": 1866,
+      "litAuthor": "ranchhodbhai-dave",
+      "references": [
+        "https://en.wikipedia.org/wiki/Ranchhodlal_Udayaram_Dave",
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "mari-hakikat",
+      "category": "literature",
+      "title": {
+        "gu": "મારી હકીકત",
+        "en": "Mari Hakikat"
+      },
+      "about": {
+        "gu": "નર્મદે 1866માં લખેલી આત્મકથા, તેમના અવસાન પછી પ્રકાશિત થઈ. ગુજરાતી સાહિત્યની પહેલી આત્મકથા.",
+        "en": "The autobiography Narmad wrote in 1866, published after his death: the first autobiography in Gujarati literature."
+      },
+      "litKind": "work",
+      "litEra": "sudharak",
+      "litForms": [
+        "autobiography"
+      ],
+      "litYear": 1866,
+      "litAuthor": "narmad",
+      "firstOf": {
+        "gu": "પહેલી ગુજરાતી આત્મકથા",
+        "en": "The first Gujarati autobiography"
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Narmad",
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "narmakosh",
+      "category": "literature",
+      "title": {
+        "gu": "નર્મકોશ",
+        "en": "Narmakosh"
+      },
+      "about": {
+        "gu": "નર્મદે રચેલો અને સંપાદિત કરેલો પહેલો ગુજરાતી શબ્દકોશ. તેની પ્રસ્તાવનામાં \"જય જય ગરવી ગુજરાત\" કાવ્ય છે.",
+        "en": "The first Gujarati dictionary, composed and compiled by Narmad. \"Jai Jai Garavi Gujarat\" appears in its preface."
+      },
+      "litKind": "work",
+      "litEra": "sudharak",
+      "litForms": [
+        "dictionary"
+      ],
+      "litYear": 1873,
+      "litAuthor": "narmad",
+      "firstOf": {
+        "gu": "પહેલો ગુજરાતી શબ્દકોશ",
+        "en": "The first Gujarati dictionary"
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Narmad",
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "jai-jai-garavi-gujarat",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "જય! જય! ગરવી ગુજરાત!",
+        "en": "Jai Jai Garavi Gujarat"
+      },
+      "about": {
+        "gu": "ગુજરાતનું ગૌરવગીત. તેમાં અંબા, કાળી, સોમનાથ અને દ્વારકેશ, અને તાપી, નર્મદા અને મહી નદીઓ સાથે ગુજરાતનાં સાંસ્કૃતિક પ્રતીકો ગર્વથી ગણાવ્યાં છે. આજે તે ગુજરાતના રાજ્યગીત તરીકે ગવાય છે.",
+        "en": "The song of Gujarat's pride. It names with pride the cultural symbols of Gujarat: Amba, Kali, Somnath and Dwarkesh, and the rivers Tapi, Narmada and Mahi. Today it is sung as Gujarat's state song."
+      },
+      "litKind": "work",
+      "litEra": "sudharak",
+      "litForms": [
+        "kavita"
+      ],
+      "litYear": 1873,
+      "litAuthor": "narmad",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%9C%E0%AA%AF%21_%E0%AA%9C%E0%AA%AF%21_%E0%AA%97%E0%AA%B0%E0%AA%B5%E0%AB%80_%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4%21",
+      "references": [
+        "https://en.wikipedia.org/wiki/Narmad",
+        "https://gu.wikisource.org/wiki/%E0%AA%9C%E0%AA%AF%21_%E0%AA%9C%E0%AA%AF%21_%E0%AA%97%E0%AA%B0%E0%AA%B5%E0%AB%80_%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4%21"
+      ]
+    },
+    {
+      "id": "saraswatichandra",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "સરસ્વતીચંદ્ર",
+        "en": "Saraswatichandra"
+      },
+      "about": {
+        "gu": "ચાર ભાગની મહાનવલકથા: પહેલો ભાગ 1887માં, પછીના 1892, 1898 અને 1901માં. ગુજરાતી સાહિત્યની સર્વોત્તમ કૃતિઓમાંની એક. નાયક સરસ્વતીચંદ્ર અને કુમુદની કથા દ્વારા ઓગણીસમી સદીનું ગુજરાત જીવંત થાય છે.",
+        "en": "A great novel in four volumes: the first in 1887, the others in 1892, 1898 and 1901. One of the masterpieces of Gujarati literature, bringing nineteenth-century Gujarat to life through the story of Saraswatichandra and Kumud."
+      },
+      "litKind": "work",
+      "litEra": "pandit",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1887,
+      "litAuthor": "govardhanram",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%B8%E0%AA%B0%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%A4%E0%AB%80%E0%AA%9A%E0%AA%82%E0%AA%A6%E0%AB%8D%E0%AA%B0_%E0%AA%AD%E0%AA%BE%E0%AA%97_%E0%AB%A7",
+      "references": [
+        "https://en.wikipedia.org/wiki/Govardhanram_Tripathi",
+        "https://en.wikipedia.org/wiki/Saraswatichandra_(novel)",
+        "https://gu.wikisource.org/wiki/%E0%AA%B8%E0%AA%B0%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%A4%E0%AB%80%E0%AA%9A%E0%AA%82%E0%AA%A6%E0%AB%8D%E0%AA%B0_%E0%AA%AD%E0%AA%BE%E0%AA%97_%E0%AB%A7"
+      ]
+    },
+    {
+      "id": "kusumamala",
+      "category": "literature",
+      "title": {
+        "gu": "કુસુમમાળા",
+        "en": "Kusumamala"
+      },
+      "about": {
+        "gu": "નરસિંહરાવ દિવેટિયાનો પહેલો કાવ્યસંગ્રહ, જેણે ગુજરાતી કવિતાને પશ્ચિમી ઢબનો નવો વળાંક આપ્યો.",
+        "en": "Narsinhrao Divetia's first collection of poems, which gave Gujarati poetry a new turn in the western style."
+      },
+      "litKind": "work",
+      "litEra": "pandit",
+      "litForms": [
+        "kavita"
+      ],
+      "litYear": 1887,
+      "litAuthor": "narsinhrao",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%95%E0%AB%81%E0%AA%B8%E0%AB%81%E0%AA%AE%E0%AA%AE%E0%AA%BE%E0%AA%B3%E0%AA%BE",
+      "references": [
+        "https://en.wikipedia.org/wiki/Narsinhrao_Divetia",
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://gu.wikisource.org/wiki/%E0%AA%95%E0%AB%81%E0%AA%B8%E0%AB%81%E0%AA%AE%E0%AA%AE%E0%AA%BE%E0%AA%B3%E0%AA%BE"
+      ]
+    },
+    {
+      "id": "bhadrambhadra",
+      "category": "literature",
+      "title": {
+        "gu": "ભદ્રંભદ્ર",
+        "en": "Bhadrambhadra"
+      },
+      "about": {
+        "gu": "ભાષાના આડંબર અને દંભી સમાજ પર વ્યંગ કરતી હાસ્ય-નવલકથા. તેના નાયક ભદ્રંભદ્રનું નામ ગુજરાતીમાં કહેવત જેવું બની ગયું છે.",
+        "en": "A comic novel mocking pompous language and puritan society. Its hero Bhadrambhadra has become a byword in Gujarati."
+      },
+      "litKind": "work",
+      "litEra": "pandit",
+      "litForms": [
+        "humour"
+      ],
+      "litYear": 1900,
+      "litAuthor": "ramanbhai-nilkanth",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%AD%E0%AA%A6%E0%AB%8D%E0%AA%B0%E0%AA%82%E0%AA%AD%E0%AA%A6%E0%AB%8D%E0%AA%B0",
+      "references": [
+        "https://en.wikipedia.org/wiki/Ramanbhai_Nilkanth",
+        "https://gu.wikisource.org/wiki/%E0%AA%AD%E0%AA%A6%E0%AB%8D%E0%AA%B0%E0%AA%82%E0%AA%AD%E0%AA%A6%E0%AB%8D%E0%AA%B0"
+      ]
+    },
+    {
+      "id": "kalapino-kekarav",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "કલાપીનો કેકારવ",
+        "en": "Kalapino Kekarav"
+      },
+      "about": {
+        "gu": "કલાપીની કવિતાનો સંગ્રહ, તેમના અવસાન પછી 1903માં કવિ કાન્તે સંપાદિત કર્યો. પ્રેમ, વિરહ અને દર્દની કવિતા માટે આજે પણ વંચાય છે.",
+        "en": "The collected poems of Kalapi, edited after his death by the poet Kant in 1903, still read for their poems of love, longing and pain."
+      },
+      "litKind": "work",
+      "litEra": "pandit",
+      "litForms": [
+        "kavita"
+      ],
+      "litYear": 1903,
+      "litAuthor": "kalapi",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%95%E0%AA%B2%E0%AA%BE%E0%AA%AA%E0%AB%80%E0%AA%A8%E0%AB%8B_%E0%AA%95%E0%AB%87%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%B5",
+      "references": [
+        "https://gu.wikipedia.org/wiki/કલાપી",
+        "https://en.wikipedia.org/wiki/Kalapi",
+        "https://gu.wikisource.org/wiki/%E0%AA%95%E0%AA%B2%E0%AA%BE%E0%AA%AA%E0%AB%80%E0%AA%A8%E0%AB%8B_%E0%AA%95%E0%AB%87%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%B5"
+      ]
+    },
+    {
+      "id": "hind-swaraj",
+      "category": "literature",
+      "title": {
+        "gu": "હિંદ સ્વરાજ",
+        "en": "Hind Swaraj"
+      },
+      "about": {
+        "gu": "ગાંધીજીનાં શરૂઆતનાં લખાણોમાંનું એક, 1909માં ગુજરાતીમાં પ્રકાશિત. ભારતની આઝાદીની લડતની વૈચારિક રૂપરેખા બન્યું.",
+        "en": "One of Gandhi's earliest writings, published in Gujarati in 1909. It became the intellectual blueprint of India's freedom struggle."
+      },
+      "litKind": "work",
+      "litEra": "pandit",
+      "litForms": [
+        "essay"
+      ],
+      "litYear": 1909,
+      "litAuthor": "gandhi",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%B9%E0%AA%BF%E0%AA%82%E0%AA%A6_%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%B0%E0%AA%BE%E0%AA%9C",
+      "references": [
+        "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+        "https://en.wikipedia.org/wiki/Hind_Swaraj",
+        "https://gu.wikisource.org/wiki/%E0%AA%B9%E0%AA%BF%E0%AA%82%E0%AA%A6_%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%B0%E0%AA%BE%E0%AA%9C"
+      ]
+    },
+    {
+      "id": "satyana-prayogo",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "સત્યના પ્રયોગો",
+        "en": "The Story of My Experiments with Truth"
+      },
+      "about": {
+        "gu": "ગાંધીજીની આત્મકથા, મૂળ ગુજરાતીમાં લખાયેલી. સત્ય અને અહિંસાના તેમના પ્રયોગોની સાદી, પ્રામાણિક કથા. વિશ્વની અનેક ભાષાઓમાં અનુવાદ થયો છે.",
+        "en": "Gandhi's autobiography, written in Gujarati: a plain and honest account of his experiments with truth and non-violence, translated into many languages of the world."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "autobiography"
+      ],
+      "litAuthor": "gandhi",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%B8%E0%AA%A4%E0%AB%8D%E0%AA%AF%E0%AA%A8%E0%AA%BE_%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AA%AF%E0%AB%8B%E0%AA%97%E0%AB%8B_%E0%AA%85%E0%AA%A5%E0%AA%B5%E0%AA%BE_%E0%AA%86%E0%AA%A4%E0%AB%8D%E0%AA%AE%E0%AA%95%E0%AA%A5%E0%AA%BE",
+      "references": [
+        "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+        "https://en.wikipedia.org/wiki/The_Story_of_My_Experiments_with_Truth",
+        "https://gu.wikisource.org/wiki/%E0%AA%B8%E0%AA%A4%E0%AB%8D%E0%AA%AF%E0%AA%A8%E0%AA%BE_%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AA%AF%E0%AB%8B%E0%AA%97%E0%AB%8B_%E0%AA%85%E0%AA%A5%E0%AA%B5%E0%AA%BE_%E0%AA%86%E0%AA%A4%E0%AB%8D%E0%AA%AE%E0%AA%95%E0%AA%A5%E0%AA%BE"
+      ]
+    },
+    {
+      "id": "saurashtra-ni-rasdhar",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "સૌરાષ્ટ્રની રસધાર",
+        "en": "Saurashtra ni Rasdhar"
+      },
+      "about": {
+        "gu": "મેઘાણીએ સૌરાષ્ટ્રનાં ગામડાંમાંથી ભેગી કરેલી શૌર્ય, પ્રેમ અને ખાનદાનીની લોકકથાઓ, અનેક ભાગમાં. ગુજરાતી લોકસાહિત્યનો ખજાનો.",
+        "en": "Folk tales of courage, love and honour that Meghani gathered from the villages of Saurashtra, in several volumes: a treasure of Gujarati folk literature."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "folk"
+      ],
+      "litAuthor": "jhaverchand-meghani",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%B8%E0%AB%8C%E0%AA%B0%E0%AA%BE%E0%AA%B7%E0%AB%8D%E0%AA%9F%E0%AB%8D%E0%AA%B0%E0%AA%A8%E0%AB%80_%E0%AA%B0%E0%AA%B8%E0%AA%A7%E0%AA%BE%E0%AA%B0_%E0%AB%A7",
+      "references": [
+        "https://en.wikipedia.org/wiki/Jhaverchand_Meghani",
+        "https://gu.wikipedia.org/wiki/ઝવેરચંદ_મેઘાણી",
+        "https://gu.wikisource.org/wiki/%E0%AA%B8%E0%AB%8C%E0%AA%B0%E0%AA%BE%E0%AA%B7%E0%AB%8D%E0%AA%9F%E0%AB%8D%E0%AA%B0%E0%AA%A8%E0%AB%80_%E0%AA%B0%E0%AA%B8%E0%AA%A7%E0%AA%BE%E0%AA%B0_%E0%AB%A7"
+      ]
+    },
+    {
+      "id": "sindhudo",
+      "category": "literature",
+      "title": {
+        "gu": "સિંધુડો",
+        "en": "Sindhudo"
+      },
+      "about": {
+        "gu": "યુવાનોને આઝાદીની લડત માટે પ્રેરતાં ગીતોનો સંગ્રહ. આ પુસ્તક લખવા બદલ અંગ્રેજ સરકારે મેઘાણીને બે વર્ષની જેલની સજા કરી હતી. \"કસુંબીનો રંગ\" અને \"કોઈનો લાડકવાયો\" તેમાં છે.",
+        "en": "A collection of songs to inspire the young in the freedom struggle. The British government sentenced Meghani to two years in jail for writing it. \"Kasumbino Rang\" and \"Koino Ladakvayo\" are in it."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "geet"
+      ],
+      "litAuthor": "jhaverchand-meghani",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%B8%E0%AA%BF%E0%AA%82%E0%AA%A7%E0%AB%81%E0%AA%A1%E0%AB%8B",
+      "references": [
+        "https://en.wikipedia.org/wiki/Jhaverchand_Meghani",
+        "https://gu.wikisource.org/wiki/%E0%AA%B8%E0%AA%BF%E0%AA%82%E0%AA%A7%E0%AB%81%E0%AA%A1%E0%AB%8B"
+      ]
+    },
+    {
+      "id": "vevishal",
+      "category": "literature",
+      "title": {
+        "gu": "વેવિશાળ",
+        "en": "Vevishal"
+      },
+      "about": {
+        "gu": "ઝવેરચંદ મેઘાણીની સામાજિક નવલકથા.",
+        "en": "A social novel by Jhaverchand Meghani."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel"
+      ],
+      "litAuthor": "jhaverchand-meghani",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%B5%E0%AB%87%E0%AA%B5%E0%AA%BF%E0%AA%B6%E0%AA%BE%E0%AA%B3",
+      "references": [
+        "https://gu.wikipedia.org/wiki/ઝવેરચંદ_મેઘાણી",
+        "https://gu.wikisource.org/wiki/%E0%AA%B5%E0%AB%87%E0%AA%B5%E0%AA%BF%E0%AA%B6%E0%AA%BE%E0%AA%B3"
+      ]
+    },
+    {
+      "id": "tankha",
+      "category": "literature",
+      "title": {
+        "gu": "તણખા",
+        "en": "Tankha"
+      },
+      "about": {
+        "gu": "ધૂમકેતુની વાર્તાઓનો સંગ્રહ, પહેલો ભાગ 1926માં. \"તણખા\"ના ચાર ભાગ ગુજરાતી સાહિત્યનું સીમાચિહ્ન ગણાય છે; \"પોસ્ટ ઑફિસ\" વાર્તા તેમાં છે.",
+        "en": "Dhumketu's story collection, the first volume in 1926. The four volumes of Tankha are seen as a milestone of Gujarati literature; \"Post Office\" is among them."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "shortStory"
+      ],
+      "litYear": 1926,
+      "litAuthor": "dhumketu",
+      "references": [
+        "https://en.wikipedia.org/wiki/Dhumketu_(writer)"
+      ]
+    },
+    {
+      "id": "divaswapna",
+      "category": "literature",
+      "title": {
+        "gu": "દિવાસ્વપ્ન",
+        "en": "Divaswapna"
+      },
+      "about": {
+        "gu": "ગિજુભાઈનું જાણીતું પુસ્તક, જે વાર્તા રૂપે તેમની શિક્ષણપદ્ધતિ સમજાવે છે.",
+        "en": "Gijubhai's best-known book, which explains his method of teaching in the form of a story."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "children"
+      ],
+      "litAuthor": "gijubhai-badheka",
+      "readUrl": "https://gu.wikisource.org/wiki/%E0%AA%A6%E0%AA%BF%E0%AA%B5%E0%AA%BE%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%AA%E0%AB%8D%E0%AA%A8",
+      "references": [
+        "https://en.wikipedia.org/wiki/Gijubhai_Badheka",
+        "https://gu.wikisource.org/wiki/%E0%AA%A6%E0%AA%BF%E0%AA%B5%E0%AA%BE%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%AA%E0%AB%8D%E0%AA%A8"
+      ]
+    },
+    {
+      "id": "gangotri",
+      "category": "literature",
+      "title": {
+        "gu": "ગંગોત્રી",
+        "en": "Gangotri"
+      },
+      "about": {
+        "gu": "1932થી 1934 વચ્ચે લખાયેલાં ઉમાશંકર જોશીનાં કાવ્યોનો સંગ્રહ, જેણે તેમને ગુજરાતી સાહિત્યમાં સ્થાપિત કવિ બનાવ્યા.",
+        "en": "A collection of Umashankar Joshi's poems written in 1932–34, which established him as a poet in Gujarati literature."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "kavita"
+      ],
+      "litYear": 1934,
+      "litAuthor": "umashankar-joshi",
+      "references": [
+        "https://en.wikipedia.org/wiki/Umashankar_Joshi"
+      ]
+    },
+    {
+      "id": "patan-ni-prabhuta",
+      "category": "literature",
+      "title": {
+        "gu": "પાટણની પ્રભુતા",
+        "en": "Patan ni Prabhuta"
+      },
+      "about": {
+        "gu": "મુનશીની પાટણ-ત્રયીની પહેલી નવલકથા. ત્રયીની બીજી બે: \"ગુજરાતનો નાથ\" અને \"રાજાધિરાજ\". સોલંકી યુગના પાટણની શૌર્ય અને રાજકારણની કથા.",
+        "en": "The first novel of Munshi's Patan trilogy, followed by Gujarat no Nath and Rajadhiraj: tales of courage and politics in Patan of the Solanki age."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel"
+      ],
+      "litAuthor": "km-munshi",
+      "references": [
+        "https://en.wikipedia.org/wiki/K._M._Munshi",
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "gujarat-no-nath",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "ગુજરાતનો નાથ",
+        "en": "Gujarat no Nath"
+      },
+      "about": {
+        "gu": "પાટણ-ત્રયીની બીજી નવલકથા, \"ગુજરાતનો સ્વામી\". મુનશીની સૌથી વધુ વંચાતી કૃતિઓમાંની એક.",
+        "en": "The second novel of the Patan trilogy, \"The Lord and Master of Gujarat\", among Munshi's most read works."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel"
+      ],
+      "litAuthor": "km-munshi",
+      "references": [
+        "https://en.wikipedia.org/wiki/K._M._Munshi"
+      ]
+    },
+    {
+      "id": "prithivivallabh",
+      "category": "literature",
+      "title": {
+        "gu": "પૃથિવીવલ્લભ",
+        "en": "Prithivivallabh"
+      },
+      "about": {
+        "gu": "મુનશીની 1921ની ઐતિહાસિક નવલકથા, માળવાના ઇતિહાસ પર આધારિત, રાજા મુંજની કથા.",
+        "en": "Munshi's historical novel of 1921, the story of King Munja of Malwa."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1921,
+      "litAuthor": "km-munshi",
+      "references": [
+        "https://en.wikipedia.org/wiki/Prithivivallabh_(novel)",
+        "https://en.wikipedia.org/wiki/K._M._Munshi"
+      ]
+    },
+    {
+      "id": "malela-jeev",
+      "category": "literature",
+      "title": {
+        "gu": "મળેલા જીવ",
+        "en": "Malela Jeev"
+      },
+      "about": {
+        "gu": "જુદી જુદી જ્ઞાતિમાં જન્મેલાં કાનજી અને જીવીના અધૂરા પ્રેમની કથા. પન્નાલાલની શ્રેષ્ઠ નવલકથાઓમાંની એક.",
+        "en": "The story of the unfulfilled love of Kanji and Jivi, born into different castes. One of Pannalal's finest novels."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1941,
+      "litAuthor": "pannalal-patel",
+      "references": [
+        "https://en.wikipedia.org/wiki/Pannalal_Patel"
+      ]
+    },
+    {
+      "id": "manvini-bhavai",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "માનવીની ભવાઈ",
+        "en": "Manvini Bhavai"
+      },
+      "about": {
+        "gu": "ગ્રામજીવનની પન્નાલાલ પટેલની પ્રખ્યાત નવલકથા.",
+        "en": "Pannalal Patel's celebrated novel of village life."
+      },
+      "litKind": "work",
+      "litEra": "gandhi",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1947,
+      "litAuthor": "pannalal-patel",
+      "references": [
+        "https://en.wikipedia.org/wiki/Pannalal_Patel",
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "jher-to-pidha",
+      "category": "literature",
+      "title": {
+        "gu": "ઝેર તો પીધાં છે જાણી જાણી",
+        "en": "Jher To Pidha Chhe Jani Jani"
+      },
+      "about": {
+        "gu": "દર્શકની 1952ની નવલકથા. \"સૉક્રેટીસ\" સાથે તેમની ક્લાસિક કૃતિ ગણાય છે.",
+        "en": "Darshak's novel of 1952. With Socrates it is regarded as his classic."
+      },
+      "litKind": "work",
+      "litEra": "anuGandhi",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1952,
+      "litAuthor": "darshak",
+      "references": [
+        "https://en.wikipedia.org/wiki/Manubhai_Pancholi"
+      ]
+    },
+    {
+      "id": "liludi-dharti",
+      "category": "literature",
+      "title": {
+        "gu": "લીલુડી ધરતી",
+        "en": "Liludi Dharti"
+      },
+      "about": {
+        "gu": "સૌરાષ્ટ્રના ગામડાના જીવનની ચુનીલાલ મડિયાની જાણીતી નવલકથા.",
+        "en": "Chunilal Madia's well-known novel of village life in Saurashtra."
+      },
+      "litKind": "work",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1957,
+      "litAuthor": "chunilal-madia",
+      "references": [
+        "https://en.wikipedia.org/wiki/Chunilal_Madia"
+      ]
+    },
+    {
+      "id": "saat-pagala-aakashma",
+      "category": "literature",
+      "title": {
+        "gu": "સાત પગલાં આકાશમાં",
+        "en": "Saat Pagala Aakashma"
+      },
+      "about": {
+        "gu": "સ્ત્રીના સ્વાતંત્ર્ય અને સ્વમાનની નવલકથા (\"આકાશમાં સાત પગલાં\"). 1985નો સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "A novel of a woman's freedom and self-respect (\"Seven Steps in the Sky\"). Sahitya Akademi Award 1985."
+      },
+      "litKind": "work",
+      "litEra": "adhunik",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1984,
+      "litAuthor": "kundanika-kapadia",
+      "references": [
+        "https://en.wikipedia.org/wiki/Kundanika_Kapadia"
+      ]
+    },
+    {
+      "id": "angaliyat",
+      "category": "literature",
+      "title": {
+        "gu": "આંગળિયાત",
+        "en": "Angaliyat"
+      },
+      "about": {
+        "gu": "જોસેફ મેકવાનની નવલકથા, 1989નો સાહિત્ય અકાદમી પુરસ્કાર.",
+        "en": "Joseph Macwan's novel, winner of the 1989 Sahitya Akademi Award."
+      },
+      "litKind": "work",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 1986,
+      "litAuthor": "joseph-macwan",
+      "references": [
+        "https://en.wikipedia.org/wiki/Joseph_Macwan"
+      ]
+    },
+    {
+      "id": "akoopar",
+      "category": "literature",
+      "title": {
+        "gu": "અકૂપાર",
+        "en": "Akoopar"
+      },
+      "about": {
+        "gu": "ધ્રુવ ભટ્ટની નવલકથા.",
+        "en": "A novel by Dhruv Bhatt."
+      },
+      "litKind": "work",
+      "litEra": "anuAdhunik",
+      "litForms": [
+        "novel"
+      ],
+      "litYear": 2011,
+      "litAuthor": "dhruv-bhatt",
+      "references": [
+        "https://en.wikipedia.org/wiki/Dhruv_Bhatt"
+      ]
+    },
+    {
+      "id": "jnanpith",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "જ્ઞાનપીઠ પુરસ્કાર",
+        "en": "Jnanpith Award"
+      },
+      "about": {
+        "gu": "ભારતીય જ્ઞાનપીઠ દ્વારા અપાતો ભારતનો સૌથી જૂનો અને સૌથી મોટો સાહિત્ય પુરસ્કાર. 1961માં સ્થપાયો. ચાર ગુજરાતી સર્જકોને તે મળ્યો છે.",
+        "en": "The oldest and highest literary award in India, given by the Bharatiya Jnanpith. It was instituted in 1961. Four Gujarati writers have received it."
+      },
+      "litKind": "award",
+      "litYear": 1961,
+      "litPeople": [
+        "umashankar-joshi",
+        "pannalal-patel",
+        "rajendra-shah",
+        "raghuveer-chaudhari"
+      ],
+      "notableWorks": [
+        {
+          "gu": "1967: ઉમાશંકર જોશી (\"નિશીથ\" માટે)",
+          "en": "1967: Umashankar Joshi (for Nishith)"
+        },
+        {
+          "gu": "1985: પન્નાલાલ પટેલ",
+          "en": "1985: Pannalal Patel"
+        },
+        {
+          "gu": "2001: રાજેન્દ્ર શાહ",
+          "en": "2001: Rajendra Shah"
+        },
+        {
+          "gu": "2015: રઘુવીર ચૌધરી",
+          "en": "2015: Raghuveer Chaudhari"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Jnanpith_Award",
+        "https://en.wikipedia.org/wiki/Raghuveer_Chaudhari",
+        "https://en.wikipedia.org/wiki/Rajendra_Shah_(author)",
+        "https://en.wikipedia.org/wiki/Pannalal_Patel"
+      ]
+    },
+    {
+      "id": "ranjitram-chandrak",
+      "category": "literature",
+      "title": {
+        "gu": "રણજિતરામ સુવર્ણચંદ્રક",
+        "en": "Ranjitram Suvarna Chandrak"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "ગુજરાત સાહિત્ય સભાએ સ્થાપેલો આ ચંદ્રક ગુજરાતી સાહિત્યનું સૌથી મોટું સન્માન ગણાય છે. લેખક રણજિતરામ મહેતાના નામે છે. 1928થી અપાય છે; 2015 પછી અપાયો નથી.",
+        "en": "Founded by the Gujarat Sahitya Sabha, this gold medal is considered the highest honour in Gujarati literature. It is named after the writer Ranjitram Mehta. It has been given since 1928, and not since 2015."
+      },
+      "litKind": "award",
+      "litYear": 1928,
+      "litPeople": [
+        "jhaverchand-meghani",
+        "gijubhai-badheka",
+        "sundaram",
+        "umashankar-joshi",
+        "jyotindra-dave",
+        "pannalal-patel",
+        "rajendra-shah",
+        "suresh-joshi",
+        "raghuveer-chaudhari",
+        "ramesh-parekh"
+      ],
+      "notableWorks": [
+        {
+          "gu": "1928: ઝવેરચંદ મેઘાણી (પહેલો ચંદ્રક)",
+          "en": "1928: Jhaverchand Meghani (the first)"
+        },
+        {
+          "gu": "1929: ગિજુભાઈ બધેકા",
+          "en": "1929: Gijubhai Badheka"
+        },
+        {
+          "gu": "1934: સુન્દરમ્",
+          "en": "1934: Sundaram"
+        },
+        {
+          "gu": "1939: ઉમાશંકર જોશી",
+          "en": "1939: Umashankar Joshi"
+        },
+        {
+          "gu": "1950: પન્નાલાલ પટેલ",
+          "en": "1950: Pannalal Patel"
+        },
+        {
+          "gu": "1971: સુરેશ જોષી",
+          "en": "1971: Suresh Joshi"
+        },
+        {
+          "gu": "1986: રમેશ પારેખ",
+          "en": "1986: Ramesh Parekh"
+        },
+        {
+          "gu": "2015: કુમારપાળ દેસાઈ (છેલ્લો)",
+          "en": "2015: Kumarpal Desai (the last so far)"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ranjitram_Suvarna_Chandrak"
+      ]
+    },
+    {
+      "id": "narmad-chandrak",
+      "category": "literature",
+      "title": {
+        "gu": "નર્મદ સુવર્ણચંદ્રક",
+        "en": "Narmad Suvarna Chandrak"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "કવિ નર્મદની યાદમાં સુરતની નર્મદ સાહિત્ય સભા આ ચંદ્રક આપે છે: ગુજરાતીમાં લખાયેલા સૌથી ઉત્તમ પુસ્તક માટે.",
+        "en": "Given by the Narmad Sahitya Sabha of Surat in memory of the poet Narmad, for the most outstanding book written in Gujarati."
+      },
+      "litKind": "award",
+      "litYear": 1940,
+      "litPeople": [
+        "jyotindra-dave",
+        "umashankar-joshi",
+        "sundaram",
+        "dhumketu",
+        "niranjan-bhagat",
+        "suresh-joshi",
+        "rajendra-shah",
+        "ramesh-parekh"
+      ],
+      "notableWorks": [
+        {
+          "gu": "પહેલો: જ્યોતીન્દ્ર દવે, \"રંગતરંગ\"",
+          "en": "The first: Jyotindra Dave, Rangtarang"
+        },
+        {
+          "gu": "ઉમાશંકર જોશી, \"પ્રાચીના\"",
+          "en": "Umashankar Joshi, Prachina"
+        },
+        {
+          "gu": "સુન્દરમ્, \"યાત્રા\"",
+          "en": "Sundaram, Yatra"
+        },
+        {
+          "gu": "નિરંજન ભગત, \"છંદોલય\"",
+          "en": "Niranjan Bhagat, Chhandolay"
+        },
+        {
+          "gu": "રમેશ પારેખ, \"ખડિંગ\"",
+          "en": "Ramesh Parekh, Khading"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Narmad_Suvarna_Chandrak"
+      ]
+    },
+    {
+      "id": "sahitya-akademi-gujarati",
+      "category": "literature",
+      "title": {
+        "gu": "સાહિત્ય અકાદમી પુરસ્કાર (ગુજરાતી)",
+        "en": "Sahitya Akademi Award for Gujarati"
+      },
+      "about": {
+        "gu": "ભારતની રાષ્ટ્રીય સાહિત્ય અકાદમી દર વર્ષે દરેક ભાષાના ઉત્તમ પુસ્તકને આ પુરસ્કાર આપે છે. ગુજરાતી માટે 1955થી અપાય છે.",
+        "en": "India's national academy of letters gives this award each year to an outstanding book in each language. It has been given for Gujarati since 1955."
+      },
+      "history": {
+        "gu": "1969માં સ્વામી આનંદ, 1983માં સુરેશ જોષી અને 2009માં શિરીષ પંચાલે આ પુરસ્કાર સ્વીકાર્યો નહોતો.",
+        "en": "Swami Anand in 1969, Suresh Joshi in 1983 and Shirish Panchal in 2009 declined the award."
+      },
+      "litKind": "award",
+      "litYear": 1955,
+      "litPeople": [
+        "ramnarayan-pathak",
+        "rajendra-shah",
+        "kaka-kalelkar",
+        "sundaram",
+        "umashankar-joshi",
+        "darshak",
+        "raghuveer-chaudhari",
+        "harindra-dave",
+        "joseph-macwan",
+        "niranjan-bhagat"
+      ],
+      "notableWorks": [
+        {
+          "gu": "1955: મહાદેવ દેસાઈ, \"મહાદેવભાઈની ડાયરી\" (પહેલો)",
+          "en": "1955: Mahadev Desai, Mahadev Bhaini Diary (the first)"
+        },
+        {
+          "gu": "1963: રાજેન્દ્ર શાહ, \"શાંત કોલાહલ\"",
+          "en": "1963: Rajendra Shah, Shant Kolahal"
+        },
+        {
+          "gu": "1973: ઉમાશંકર જોશી, \"કવિની શ્રદ્ધા\"",
+          "en": "1973: Umashankar Joshi, Kavini Shraddha"
+        },
+        {
+          "gu": "1975: દર્શક, \"સૉક્રેટીસ\"",
+          "en": "1975: Darshak, Socrates"
+        },
+        {
+          "gu": "1977: રઘુવીર ચૌધરી, \"ઉપરવાસ કથાત્રયી\"",
+          "en": "1977: Raghuveer Chaudhari, Uparvas trilogy"
+        },
+        {
+          "gu": "1978: હરીન્દ્ર દવે, \"હયાતી\"",
+          "en": "1978: Harindra Dave, Hayati"
+        },
+        {
+          "gu": "1989: જોસેફ મેકવાન, \"આંગળિયાત\"",
+          "en": "1989: Joseph Macwan, Angaliyat"
+        }
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/List_of_Sahitya_Akademi_Award_winners_for_Gujarati",
+        "https://en.wikipedia.org/wiki/Sahitya_Akademi_Award"
+      ]
+    },
+    {
+      "id": "kumar-chandrak",
+      "category": "literature",
+      "title": {
+        "gu": "કુમાર સુવર્ણચંદ્રક",
+        "en": "Kumar Suvarna Chandrak"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "અમદાવાદનું કુમાર ટ્રસ્ટ 1944થી આ ચંદ્રક આપે છે: \"કુમાર\" સામયિકમાં લખનાર ગુજરાતી લેખકને, તેના પ્રદાન માટે. 1950માં ચંદ્રવદન મહેતાએ તે સ્વીકાર્યો નહોતો.",
+        "en": "Given since 1944 by the Kumar Trust of Ahmedabad to a Gujarati writer for their contributions to Kumar magazine. In 1950 Chandravadan Mehta declined it."
+      },
+      "litKind": "award",
+      "litYear": 1944,
+      "references": [
+        "https://en.wikipedia.org/wiki/Kumar_Suvarna_Chandrak",
+        "https://en.wikipedia.org/wiki/Kumar_(magazine)"
+      ]
+    },
+    {
+      "id": "gujarat-vidya-sabha",
+      "category": "literature",
+      "title": {
+        "gu": "ગુજરાત વિદ્યાસભા",
+        "en": "Gujarat Vidya Sabha"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "અંગ્રેજ અધિકારી એલેક્ઝાન્ડર કિન્લોક ફાર્બસે કવિ દલપતરામ સાથે 1848માં \"ગુજરાત વર્નાક્યુલર સોસાયટી\" સ્થાપી: ગુજરાતી સાહિત્ય અને શિક્ષણ માટે, અને હસ્તપ્રતો તથા પુસ્તકો ભેગાં કરવા. સંસ્થાનાં સો વર્ષે તેનું નામ ગુજરાત વિદ્યાસભા થયું.",
+        "en": "The British administrator Alexander Kinloch Forbes founded the Gujarat Vernacular Society in 1848 with the poet Dalpatram, to promote Gujarati literature and education and to collect manuscripts and books. It took the name Gujarat Vidya Sabha at its centenary."
+      },
+      "litKind": "institution",
+      "litYear": 1848,
+      "litPeople": [
+        "dalpatram"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarat_Vidhya_Sabha",
+        "https://en.wikipedia.org/wiki/Alexander_Kinloch_Forbes"
+      ]
+    },
+    {
+      "id": "farbas-gujarati-sabha",
+      "category": "literature",
+      "title": {
+        "gu": "ફાર્બસ ગુજરાતી સભા",
+        "en": "Farbas Gujarati Sabha"
+      },
+      "location": {
+        "gu": "મુંબઈ",
+        "en": "Mumbai"
+      },
+      "about": {
+        "gu": "એલેક્ઝાન્ડર ફાર્બસે 1865માં મુંબઈમાં \"ગુજરાતી સભા\" સ્થાપી. તે જ વર્ષે ફાર્બસનું અવસાન થતાં સભાએ તેમનું નામ લીધું. તે ગુજરાતી ભાષા, સાહિત્ય અને ઇતિહાસની જાળવણી માટે કામ કરે છે.",
+        "en": "Alexander Forbes founded the Gujarati Sabha in Bombay in 1865. He died the same year, and the society took his name. It works to preserve Gujarati language, literature and history."
+      },
+      "litKind": "institution",
+      "litYear": 1865,
+      "references": [
+        "https://en.wikipedia.org/wiki/Farbas_Gujarati_Sabha",
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "gujarati-sahitya-parishad",
+      "category": "literature",
+      "featured": true,
+      "title": {
+        "gu": "ગુજરાતી સાહિત્ય પરિષદ",
+        "en": "Gujarati Sahitya Parishad"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "રણજિતરામ મહેતાએ સ્થાપેલી આ પરિષદનો હેતુ સમાજના દરેક વર્ગને ગમે તેવું સાહિત્ય સર્જવાનો અને લોકોમાં સાહિત્યની રુચિ કેળવવાનો છે. મહાત્મા ગાંધી અને કનૈયાલાલ મુનશી જેવા તેના પ્રમુખ રહ્યા છે. આશ્રમ રોડ પરનું તેનું મથક \"ગોવર્ધન ભવન\" કહેવાય છે.",
+        "en": "Founded by Ranjitram Mehta, the Parishad aims to create literature for every part of society and to nurture a love of reading. Mahatma Gandhi and K. M. Munshi are among its presidents. Its home on Ashram Road is called Govardhan Bhavan."
+      },
+      "litKind": "institution",
+      "litYear": 1905,
+      "litPeople": [
+        "gandhi",
+        "km-munshi",
+        "ramnarayan-pathak"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_Sahitya_Parishad"
+      ]
+    },
+    {
+      "id": "gujarat-vidyapith",
+      "category": "literature",
+      "title": {
+        "gu": "ગુજરાત વિદ્યાપીઠ",
+        "en": "Gujarat Vidyapith"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "મહાત્મા ગાંધીએ 1920માં સ્થાપેલી વિદ્યાપીઠ. ગાંધી યુગમાં તે ગુજરાતી સાહિત્યની પ્રવૃત્તિઓનું કેન્દ્ર હતી. 1963થી તે ડીમ્ડ યુનિવર્સિટી છે.",
+        "en": "Founded by Mahatma Gandhi in 1920. In the Gandhi age it was the centre of Gujarati literary life. It has been a deemed university since 1963."
+      },
+      "litKind": "institution",
+      "litYear": 1920,
+      "litPeople": [
+        "gandhi",
+        "kaka-kalelkar"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarat_Vidyapith",
+        "https://en.wikipedia.org/wiki/Gujarati_literature"
+      ]
+    },
+    {
+      "id": "gujarat-sahitya-akademi",
+      "category": "literature",
+      "title": {
+        "gu": "ગુજરાત સાહિત્ય અકાદમી",
+        "en": "Gujarat Sahitya Akademi"
+      },
+      "location": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "about": {
+        "gu": "ગુજરાતમાં બોલાતી ભાષાઓ અને તેના સાહિત્યના વિકાસ માટેની સરકારી સંસ્થા, 1981માં સ્થપાઈ. ગુજરાતી ઉપરાંત હિન્દી, સંસ્કૃત, કચ્છી, સિંધી અને ઉર્દૂ માટે પણ કામ કરે છે.",
+        "en": "A government institution for the languages spoken in Gujarat and their literature, set up in 1981. Besides Gujarati it works for Hindi, Sanskrit, Kutchi, Sindhi and Urdu."
+      },
+      "litKind": "institution",
+      "litYear": 1981,
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarat_Sahitya_Akademi"
+      ]
+    },
+    {
+      "id": "navajivan",
+      "category": "literature",
+      "title": {
+        "gu": "નવજીવન ટ્રસ્ટ",
+        "en": "Navajivan Trust"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "મહાત્મા ગાંધીએ 1929માં સ્થાપેલું પ્રકાશન ગૃહ, જેણે ગુજરાતી, અંગ્રેજી, હિન્દી અને બીજી ભાષાઓમાં 800થી વધુ પુસ્તકો છાપ્યાં છે. \"નવજીવન\" નામે ગાંધીજીનું ગુજરાતી સાપ્તાહિક 1919થી 1931 સુધી અમદાવાદથી નીકળતું.",
+        "en": "A publishing house founded by Mahatma Gandhi in 1929, which has published more than 800 titles in Gujarati, English, Hindi and other languages. Navajivan was also Gandhi's Gujarati weekly, published from Ahmedabad from 1919 to 1931."
+      },
+      "litKind": "institution",
+      "litYear": 1929,
+      "litPeople": [
+        "gandhi"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Navajivan_Trust"
+      ]
+    },
+    {
+      "id": "kumar-magazine",
+      "category": "literature",
+      "title": {
+        "gu": "કુમાર (સામયિક)",
+        "en": "Kumar (magazine)"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "ચિત્રકાર અને લેખક રવિશંકર રાવળે 1924માં શરૂ કરેલું ગુજરાતી સાહિત્ય સામયિક. \"કુમાર ચંદ્રક\" તેના લેખકોને અપાય છે.",
+        "en": "A Gujarati literary magazine started in 1924 by the artist and writer Ravishankar Raval. The Kumar medal is given to its writers."
+      },
+      "litKind": "institution",
+      "litYear": 1924,
+      "references": [
+        "https://en.wikipedia.org/wiki/Kumar_(magazine)"
+      ]
+    },
+    {
+      "id": "form-ras",
+      "category": "literature",
+      "title": {
+        "gu": "રાસ",
+        "en": "Rasa"
+      },
+      "about": {
+        "gu": "ગુજરાતી સાહિત્યનું સૌથી જૂનું સ્વરૂપ: વીરતા, પ્રેમ કે ધર્મની કથા કહેતું લાંબું કાવ્ય, મોટે ભાગે જૈન સાધુઓએ રચેલું.",
+        "en": "The oldest form in Gujarati literature: a long poem telling of heroism, love or faith, mostly composed by Jain monks."
+      },
+      "litKind": "form",
+      "litEra": "pragNarsinh",
+      "litForms": [
+        "ras"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Rasa_(literary_form)"
+      ]
+    },
+    {
+      "id": "form-phagu",
+      "category": "literature",
+      "title": {
+        "gu": "ફાગુ",
+        "en": "Phagu"
+      },
+      "about": {
+        "gu": "વસંત ઋતુના આનંદનું કાવ્ય. \"વસંતવિલાસ\" તેનું જાણીતું ઉદાહરણ છે.",
+        "en": "A poem celebrating the joy of spring. Vasantavilas is a well-known example."
+      },
+      "litKind": "form",
+      "litEra": "pragNarsinh",
+      "litForms": [
+        "phagu"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Phagu"
+      ]
+    },
+    {
+      "id": "form-bhavai",
+      "category": "literature",
+      "title": {
+        "gu": "ભવાઈ",
+        "en": "Bhavai"
+      },
+      "about": {
+        "gu": "ગુજરાતનું લોકનાટ્ય. તેના એક એક નાટકને \"વેશ\" કહે છે. ભવાઈના આશરે 360 વેશ અસાઇત ઠાકરે લખ્યા એમ મનાય છે.",
+        "en": "The folk theatre of Gujarat. Each of its plays is called a vesha; Asait Thakar is credited with about 360 of them."
+      },
+      "litKind": "form",
+      "litEra": "pragNarsinh",
+      "litForms": [
+        "bhavai"
+      ],
+      "litPeople": [
+        "asait-thakar"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Bhavai"
+      ]
+    },
+    {
+      "id": "form-pad",
+      "category": "literature",
+      "title": {
+        "gu": "પદ",
+        "en": "Pada"
+      },
+      "about": {
+        "gu": "ગાવા માટેનું ટૂંકું ભક્તિકાવ્ય. છેલ્લી પંક્તિમાં કવિ પોતાનું નામ મૂકે છે, જેમ કે \"ભણે નરસૈંયો\".",
+        "en": "A short devotional song. In its last line the poet signs their own name, as in \"says Narsaiyo\"."
+      },
+      "litKind": "form",
+      "litEra": "bhakti",
+      "litForms": [
+        "pad"
+      ],
+      "litPeople": [
+        "narsinh-mehta",
+        "mirabai"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Narsinh_Mehta"
+      ]
+    },
+    {
+      "id": "form-prabhatiyu",
+      "category": "literature",
+      "title": {
+        "gu": "પ્રભાતિયું",
+        "en": "Prabhatiyu"
+      },
+      "about": {
+        "gu": "પરોઢિયે ગવાતું ભક્તિગીત. નરસિંહ મહેતાનું \"જાગને જાદવા\" જાણીતું પ્રભાતિયું છે.",
+        "en": "A devotional song sung at dawn. Narsinh Mehta's \"Jagne Jadava\" is a well-known prabhatiyu."
+      },
+      "litKind": "form",
+      "litEra": "bhakti",
+      "litForms": [
+        "prabhatiyu"
+      ],
+      "litPeople": [
+        "narsinh-mehta"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Narsinh_Mehta",
+        "https://gu.wikisource.org/wiki/જાગને_જાદવા"
+      ]
+    },
+    {
+      "id": "form-akhyan",
+      "category": "literature",
+      "title": {
+        "gu": "આખ્યાન",
+        "en": "Akhyan"
+      },
+      "about": {
+        "gu": "પુરાણ કે મહાભારતની કથાને કડવાંમાં ગાઈને કહેવાની કળા. ભાલણે તેની શરૂઆત કરી અને પ્રેમાનંદે તેને શિખરે પહોંચાડી.",
+        "en": "The art of singing a story from the Puranas or the Mahabharata in stanzas called kadavu. Bhalan began it and Premanand took it to its height."
+      },
+      "litKind": "form",
+      "litEra": "bhakti",
+      "litForms": [
+        "akhyan"
+      ],
+      "litPeople": [
+        "bhalan",
+        "premanand"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Akhyana",
+        "https://en.wikipedia.org/wiki/Premanand_Bhatt"
+      ]
+    },
+    {
+      "id": "form-chhappa",
+      "category": "literature",
+      "title": {
+        "gu": "છપ્પો",
+        "en": "Chhappa"
+      },
+      "about": {
+        "gu": "છ પંક્તિનું વ્યંગ-કાવ્ય. અખાએ દંભ અને અંધશ્રદ્ધા પર કટાક્ષ કરવા છપ્પા લખ્યા.",
+        "en": "A satirical poem of six lines. Akho wrote chhappa to mock hypocrisy and blind faith."
+      },
+      "litKind": "form",
+      "litEra": "bhakti",
+      "litForms": [
+        "chhappa"
+      ],
+      "litPeople": [
+        "akho"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Akho"
+      ]
+    },
+    {
+      "id": "form-garbi",
+      "category": "literature",
+      "title": {
+        "gu": "ગરબી",
+        "en": "Garbi"
+      },
+      "about": {
+        "gu": "ગાવા અને ગરબે ઘૂમવા માટેનું ઊર્મિગીત. દયારામની ગરબીઓ ખાસ જાણીતી છે.",
+        "en": "A lyric song for singing and dancing in a circle. Dayaram's garbis are especially loved."
+      },
+      "litKind": "form",
+      "litEra": "bhakti",
+      "litForms": [
+        "garbi"
+      ],
+      "litPeople": [
+        "dayaram"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Dayaram"
+      ]
+    },
+    {
+      "id": "form-bhajan",
+      "category": "literature",
+      "title": {
+        "gu": "ભજન",
+        "en": "Bhajan"
+      },
+      "about": {
+        "gu": "સંતવાણી: ડાયરા અને સત્સંગમાં ગવાતાં ભક્તિગીતો. ગંગાસતી અને ભોજા ભગતનાં ભજનો આજે પણ ગવાય છે.",
+        "en": "Santvani: devotional songs sung at dayro and satsang gatherings. The bhajans of Gangasati and Bhoja Bhagat are still sung."
+      },
+      "litKind": "form",
+      "litEra": "bhakti",
+      "litForms": [
+        "bhajan"
+      ],
+      "litPeople": [
+        "gangasati",
+        "bhojo-bhagat",
+        "brahmanand"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Gangasati"
+      ]
+    },
+    {
+      "id": "form-khandkavya",
+      "category": "literature",
+      "title": {
+        "gu": "ખંડકાવ્ય",
+        "en": "Khandkavya"
+      },
+      "about": {
+        "gu": "કથાના એક પ્રસંગને કહેતું કાવ્ય. કવિ કાન્ત તેના પ્રણેતા ગણાય છે.",
+        "en": "A poem that tells a single episode of a story. Kavi Kant is regarded as its pioneer."
+      },
+      "litKind": "form",
+      "litEra": "pandit",
+      "litForms": [
+        "khandkavya"
+      ],
+      "litPeople": [
+        "kant"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Kavi_Kant"
+      ]
+    },
+    {
+      "id": "form-sonnet",
+      "category": "literature",
+      "title": {
+        "gu": "સૉનેટ",
+        "en": "Sonnet"
+      },
+      "about": {
+        "gu": "ચૌદ પંક્તિનું પશ્ચિમી કાવ્યસ્વરૂપ, જેને બ. ક. ઠાકોરે ગુજરાતીમાં ઘાટ આપ્યો.",
+        "en": "The western poem of fourteen lines, shaped in Gujarati by B. K. Thakore."
+      },
+      "litKind": "form",
+      "litEra": "pandit",
+      "litForms": [
+        "sonnet"
+      ],
+      "litPeople": [
+        "bk-thakore",
+        "rajendra-shah"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Balwantray_Thakore"
+      ]
+    },
+    {
+      "id": "form-ghazal",
+      "category": "literature",
+      "title": {
+        "gu": "ગઝલ",
+        "en": "Ghazal"
+      },
+      "about": {
+        "gu": "ફારસી-ઉર્દૂમાંથી આવેલું સ્વરૂપ: દરેક શેર પોતાનામાં પૂરો. બાલાશંકરે શરૂઆત કરી, \"શયદા\"એ તેને સ્થાપી, અને આદિલ મન્સુરી જેવા કવિઓએ આધુનિક બનાવી.",
+        "en": "A form that came from Persian and Urdu, in which every couplet stands on its own. Balashankar began it, Shayda established it, and poets such as Adil Mansuri made it modern."
+      },
+      "litKind": "form",
+      "litEra": "pandit",
+      "litForms": [
+        "ghazal"
+      ],
+      "litPeople": [
+        "balashankar",
+        "shayda",
+        "amrut-ghayal",
+        "adil-mansuri",
+        "manoj-khanderia",
+        "chinu-modi"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Shayda",
+        "https://en.wikipedia.org/wiki/Balashankar_Kantharia",
+        "https://en.wikipedia.org/wiki/Adil_Mansuri"
+      ]
+    },
+    {
+      "id": "form-geet",
+      "category": "literature",
+      "title": {
+        "gu": "ગીત",
+        "en": "Geet"
+      },
+      "about": {
+        "gu": "ગાઈ શકાય તેવું ઊર્મિકાવ્ય. રાજેન્દ્ર શાહ, હરીન્દ્ર દવે, રમેશ પારેખ અને અનિલ જોશીનાં ગીતો ઘેર ઘેર ગવાય છે.",
+        "en": "A lyric poem made to be sung. The songs of Rajendra Shah, Harindra Dave, Ramesh Parekh and Anil Joshi are sung in every home."
+      },
+      "litKind": "form",
+      "litEra": "anuGandhi",
+      "litForms": [
+        "geet"
+      ],
+      "litPeople": [
+        "rajendra-shah",
+        "harindra-dave",
+        "ramesh-parekh",
+        "anil-joshi"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ramesh_Parekh",
+        "https://en.wikipedia.org/wiki/Rajendra_Shah_(author)"
+      ]
+    },
+    {
+      "id": "form-novel",
+      "category": "literature",
+      "title": {
+        "gu": "નવલકથા",
+        "en": "Novel"
+      },
+      "about": {
+        "gu": "\"કરણ ઘેલો\" (1866)થી શરૂ થયેલી ગુજરાતી નવલકથા \"સરસ્વતીચંદ્ર\", મુનશીની ઐતિહાસિક કથાઓ અને પન્નાલાલની ગ્રામકથાઓ સુધી ખીલી.",
+        "en": "The Gujarati novel began with Karan Ghelo (1866) and flowered in Saraswatichandra, Munshi's historical tales and Pannalal's stories of the village."
+      },
+      "litKind": "form",
+      "litEra": "sudharak",
+      "litForms": [
+        "novel"
+      ],
+      "litPeople": [
+        "nandshankar",
+        "govardhanram",
+        "km-munshi",
+        "pannalal-patel",
+        "darshak"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Karan_Ghelo"
+      ]
+    },
+    {
+      "id": "form-short-story",
+      "category": "literature",
+      "title": {
+        "gu": "ટૂંકી વાર્તા",
+        "en": "Short story"
+      },
+      "about": {
+        "gu": "એક પ્રસંગ કે એક પાત્રની ટૂંકી કથા. ધૂમકેતુ ગુજરાતી ટૂંકી વાર્તાના પ્રણેતા ગણાય છે.",
+        "en": "A short tale of one moment or one person. Dhumketu is regarded as a pioneer of the Gujarati short story."
+      },
+      "litKind": "form",
+      "litEra": "gandhi",
+      "litForms": [
+        "shortStory"
+      ],
+      "litPeople": [
+        "dhumketu",
+        "ramnarayan-pathak",
+        "suresh-joshi",
+        "himanshi-shelat"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Dhumketu_(writer)"
+      ]
+    },
+    {
+      "id": "form-play",
+      "category": "literature",
+      "title": {
+        "gu": "નાટક",
+        "en": "Play"
+      },
+      "about": {
+        "gu": "રણછોડભાઈ દવેએ અર્વાચીન ગુજરાતી નાટકને ઘાટ આપ્યો; ચંદ્રવદન મહેતા અને મધુ રાય જેવા નાટ્યકારોએ તેને નવી દિશા આપી.",
+        "en": "Ranchhodbhai Dave shaped modern Gujarati drama; playwrights such as Chandravadan Mehta and Madhu Rye gave it new directions."
+      },
+      "litKind": "form",
+      "litEra": "sudharak",
+      "litForms": [
+        "play"
+      ],
+      "litPeople": [
+        "ranchhodbhai-dave",
+        "chandravadan-mehta",
+        "madhu-rye"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Ranchhodlal_Udayaram_Dave",
+        "https://en.wikipedia.org/wiki/Chandravadan_Mehta"
+      ]
+    },
+    {
+      "id": "form-essay",
+      "category": "literature",
+      "title": {
+        "gu": "નિબંધ",
+        "en": "Essay"
+      },
+      "about": {
+        "gu": "ગદ્યમાં વિચાર અને અનુભવની વાત. નર્મદે ગુજરાતી નિબંધની શરૂઆત કરી; કાકા કાલેલકર તેના મોટા કલાકાર.",
+        "en": "Thought and experience in prose. Narmad began the Gujarati essay; Kaka Kalelkar was one of its great artists."
+      },
+      "litKind": "form",
+      "litEra": "sudharak",
+      "litForms": [
+        "essay"
+      ],
+      "litPeople": [
+        "narmad",
+        "kaka-kalelkar",
+        "gunvant-shah"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gujarati_literature",
+        "https://en.wikipedia.org/wiki/Narmad",
+        "https://en.wikipedia.org/wiki/Kaka_Kalelkar"
+      ]
+    },
+    {
+      "id": "form-humour",
+      "category": "literature",
+      "title": {
+        "gu": "હાસ્યલેખ",
+        "en": "Humour"
+      },
+      "about": {
+        "gu": "હસાવતાં હસાવતાં વિચાર કરાવતું ગદ્ય. જ્યોતીન્દ્ર દવે અને વિનોદ ભટ્ટ તેના જાણીતા લેખકો.",
+        "en": "Prose that makes you think while it makes you laugh. Jyotindra Dave and Vinod Bhatt are its best-known writers."
+      },
+      "litKind": "form",
+      "litEra": "gandhi",
+      "litForms": [
+        "humour"
+      ],
+      "litPeople": [
+        "jyotindra-dave",
+        "vinod-bhatt",
+        "ramanbhai-nilkanth"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Jyotindra_Dave",
+        "https://en.wikipedia.org/wiki/Vinod_Bhatt"
+      ]
+    },
+    {
+      "id": "form-autobiography",
+      "category": "literature",
+      "title": {
+        "gu": "આત્મકથા",
+        "en": "Autobiography"
+      },
+      "about": {
+        "gu": "નર્મદની \"મારી હકીકત\" પહેલી ગુજરાતી આત્મકથા છે; ગાંધીજીની \"સત્યના પ્રયોગો\" વિશ્વભરમાં વંચાય છે.",
+        "en": "Narmad's Mari Hakikat is the first Gujarati autobiography; Gandhi's Experiments with Truth is read all over the world."
+      },
+      "litKind": "form",
+      "litEra": "sudharak",
+      "litForms": [
+        "autobiography"
+      ],
+      "litPeople": [
+        "narmad",
+        "gandhi",
+        "manilal-dwivedi"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Narmad",
+        "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+      ]
+    },
+    {
+      "id": "form-folk",
+      "category": "literature",
+      "title": {
+        "gu": "લોકસાહિત્ય",
+        "en": "Folk literature"
+      },
+      "about": {
+        "gu": "લોકોના કંઠે સચવાયેલું સાહિત્ય: લોકકથા, દુહા, લોકગીત અને હાલરડાં. ઝવેરચંદ મેઘાણીએ ગામેગામ ફરીને તેને ભેગું કર્યું.",
+        "en": "Literature kept alive by people's voices: folk tales, duha, folk songs and lullabies. Jhaverchand Meghani went from village to village gathering it."
+      },
+      "litKind": "form",
+      "litEra": "gandhi",
+      "litForms": [
+        "folk"
+      ],
+      "litPeople": [
+        "jhaverchand-meghani"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Jhaverchand_Meghani"
+      ]
+    },
+    {
+      "id": "form-children",
+      "category": "literature",
+      "title": {
+        "gu": "બાળસાહિત્ય",
+        "en": "Children's literature"
+      },
+      "about": {
+        "gu": "બાળકો માટેની વાર્તા, કવિતા અને જોડકણાં. ગિજુભાઈ બધેકાએ બાળકેળવણી અને બાળસાહિત્યને નવી દિશા આપી.",
+        "en": "Stories, poems and rhymes for children. Gijubhai Badheka gave children's education and writing a new direction."
+      },
+      "litKind": "form",
+      "litEra": "gandhi",
+      "litForms": [
+        "children"
+      ],
+      "litPeople": [
+        "gijubhai-badheka"
+      ],
+      "references": [
+        "https://en.wikipedia.org/wiki/Gijubhai_Badheka"
+      ]
+    }
+  ]
+}

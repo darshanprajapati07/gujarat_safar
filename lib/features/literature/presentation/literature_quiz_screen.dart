@@ -295,7 +295,9 @@ class _Choice extends StatelessWidget {
         side: BorderSide(color: edge, width: 1.5),
       ),
       child: InkWell(
-        customBorder: const RoundedRectangleBorder(borderRadius: AppRadius.cardBorder),
+        customBorder: const RoundedRectangleBorder(
+          borderRadius: AppRadius.cardBorder,
+        ),
         onTap: state == _ChoiceState.open ? onTap : null,
         child: Padding(
           padding: const EdgeInsets.all(AppSpacing.sm),
@@ -319,7 +321,11 @@ class _Choice extends StatelessWidget {
 }
 
 class _Done extends StatelessWidget {
-  const _Done({required this.right, required this.total, required this.onAgain});
+  const _Done({
+    required this.right,
+    required this.total,
+    required this.onAgain,
+  });
 
   final int right;
   final int total;
