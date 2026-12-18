@@ -1,4 +1,4 @@
-import { DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
+import { DANCE_FIELDS, FEST_FIELDS, FOOD_FIELDS, LIT_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 import { STORAGE_ON, libraryFiles } from './media.js';
 
@@ -45,6 +45,12 @@ const NAMES = {
   bornYear: 'Born (year)', diedYear: 'Died (year)', lifeNote: 'About the dates', litYear: 'Year',
   litAuthor: 'Written by', litPeople: 'Writers linked', notableWorks: 'Known works', awards: 'Awards',
   firstOf: 'A first in Gujarati', lines: 'Famous lines', readUrl: 'Read it free online',
+  festKind: 'What kind of day', festCalendar: 'Calendar', festMonth: 'Gujarati month', festPaksha: 'Half of the month',
+  festTithi: 'Tithi (1 to 15)', festDays: 'How many days', festGregMonths: 'English months (1 to 12)',
+  festWhen: 'When, in words', festFaiths: 'Faiths', festPeople: 'Who keeps it', festRegions: 'Regions',
+  festAllGujarat: 'Kept all over Gujarat', festPlaces: 'Where to see it', festRituals: 'What people do, in order',
+  festFoods: 'Festival food', festLinks: 'Dishes, dances and festivals linked', festGreeting: 'Greeting',
+  festWords: 'Words to know', festTips: 'Tips for visitors', festMotif: 'Picture on the card',
   city: 'Town or city', famousFor: 'Famous for', dishes: 'Dishes to eat here', address: 'Address', branches: 'Branches',
   founder: 'Who started it', runBy: 'Who runs it today', since: 'Since (year)',
   day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
@@ -105,6 +111,14 @@ const HINTS = {
   litYear: 'When the work came out, the award began or the institution was founded.',
   litAuthor: 'Only for works: the writer\'s page.',
   litPeople: 'For an age, form, award or institution: the writers it is linked to.',
+  festMonth: 'Amant months: the Gujarati year starts on Kartak sud 1, the day after Diwali. Leave empty for festivals on English, Hijri or Parsi dates.',
+  festTithi: 'Day of the half-month: sud 15 is the full moon (punam), vad 15 the new moon (amas).',
+  festGregMonths: 'Roughly when it falls, as month numbers, e.g. "10, 11" for Diwali. Used to sort the year.',
+  festWhen: 'Only when the tithi does not say it all, e.g. "third day after Holi" or "1 to 13 January".',
+  festAllGujarat: 'On for festivals kept everywhere; then leave Regions empty.',
+  festRituals: 'One per line: ગુજરાતી | English. Shown as steps.',
+  festLinks: 'Food and dance pages, or other festivals, by their ids.',
+  festWords: 'One per line, e.g. "માંજો — દોરી | manjo: kite string".',
   notableWorks: 'One per line, with the year, e.g. "સરસ્વતીચંદ્ર (1887–1901) | Saraswatichandra".',
   firstOf: 'Only if sources call it a first, e.g. "the first original Gujarati novel".',
   lines: 'Gujarati line, then its meaning in English. Only from works free to quote (writer died 60+ years ago).',
@@ -146,6 +160,7 @@ const GROUPS = [
   ['Dance details', DANCE_FIELDS, 'culture'],
   ['Food details', FOOD_FIELDS, 'culture'],
   ['Literature details', LIT_FIELDS, 'culture'],
+  ['Festival details', FEST_FIELDS, 'culture'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
   ['Song details', ['album', 'releaseYear', 'recordingYear', 'traditional', 'live', 'lyricist', 'composer',
     'place', 'language', 'instruments', 'lyrics']],
@@ -529,6 +544,19 @@ const OPTION_NAMES = {
   crafts: 'Crafts', folkMusic: 'Folk music', folkDance: 'Folk dance', food: 'Food',
   literature: 'Literature', festivals: 'Festivals', heritage: 'Heritage', places: 'Places',
   people: 'People', localProducts: 'Local products',
+  parv: 'Festival day · પર્વ', vrat: 'Vow · વ્રત', mela: 'Fair · મેળો',
+  lunar: 'Gujarati (tithi) · તિથિ', solar: 'Sun (fixed date) · સૂર્ય', gregorian: 'English date · અંગ્રેજી તારીખ',
+  hijri: 'Hijri · હિજરી', parsi: 'Parsi · પારસી',
+  kartak: 'Kartak · કારતક', magshar: 'Magshar · માગશર', posh: 'Posh · પોષ', maha: 'Maha · મહા',
+  fagan: 'Fagan · ફાગણ', chaitra: 'Chaitra · ચૈત્ર', vaishakh: 'Vaishakh · વૈશાખ', jeth: 'Jeth · જેઠ',
+  ashadh: 'Ashadh · અષાઢ', shravan: 'Shravan · શ્રાવણ', bhadarvo: 'Bhadarvo · ભાદરવો', aso: 'Aso · આસો',
+  sud: 'Sud (bright half) · સુદ', vad: 'Vad (dark half) · વદ',
+  hindu: 'Hindu · હિંદુ', jain: 'Jain · જૈન', muslim: 'Muslim · મુસ્લિમ', christian: 'Christian · ખ્રિસ્તી',
+  sikh: 'Sikh · શીખ',
+  kite: 'Kite · પતંગ', diya: 'Lamp · દીવો', colours: 'Colours · રંગ', chariot: 'Chariot · રથ',
+  rakhi: 'Rakhi · રાખડી', moon: 'Moon · ચંદ્ર', lotus: 'Lotus · કમળ', crescent: 'Crescent · બીજનો ચાંદ',
+  flame: 'Flame · જ્યોત', star: 'Star · તારો', matki: 'Pot · મટકી', drum: 'Drum · ઢોલ', sun: 'Sun · સૂર્ય',
+  toran: 'Toran · તોરણ',
   available: 'Available', madeToOrder: 'Made to order', unavailable: 'Not available', unknown: 'Unknown',
   garba: 'Garba · ગરબા', raas: 'Raas · રાસ', bhajan: 'Bhajan · ભજન', prabhatiya: 'Prabhatiya · પ્રભાતિયાં',
   lagnaGeet: 'Wedding song · લગ્નગીત', halarda: 'Lullaby · હાલરડાં', dayro: 'Dayro · ડાયરો',
@@ -743,6 +771,7 @@ export function buildEditor(col, data, id, ctx) {
     if (names === DANCE_FIELDS) only.push([sec, names, 'folkDance']);
     if (names === FOOD_FIELDS) only.push([sec, names, 'food']);
     if (names === LIT_FIELDS) only.push([sec, names, 'literature']);
+    if (names === FEST_FIELDS) only.push([sec, names, 'festivals']);
     sections.push(sec);
   }
   // Dance details only for dances, food details only for food: hidden ones

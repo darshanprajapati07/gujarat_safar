@@ -4556,4 +4556,348 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get litSuggestButton => 'Suggest';
+
+  @override
+  String get festHeroTitle => 'Festivals of Gujarat';
+
+  @override
+  String get festHeroBody =>
+      'A festival for every tithi: kites to garba, chariots to village fairs, the whole Gujarati year on one page.';
+
+  @override
+  String festStatCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n festivals',
+      one: '1 festival',
+      zero: '$n festivals',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String festStatFairs(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n fairs',
+      one: '1 fair',
+      zero: '$n fairs',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get festNextTitle => 'Coming up';
+
+  @override
+  String get festNowTitle => 'Around this time';
+
+  @override
+  String festNowBody(String month) {
+    return 'Festivals that usually fall in $month';
+  }
+
+  @override
+  String get festYearTitle => 'The Gujarati year';
+
+  @override
+  String get festYearBody =>
+      'The year starts on Kartak sud 1, the day after Diwali: twelve months, six seasons. Pick a month.';
+
+  @override
+  String get festMonthEmpty => 'No festivals added for this month yet.';
+
+  @override
+  String get festBigTitle => 'The great festivals';
+
+  @override
+  String get festFairsTitle => 'Folk fairs';
+
+  @override
+  String get festFairsBody =>
+      'Fairs at temples, riversides and village edges, region by region.';
+
+  @override
+  String get festVratsTitle => 'Vows and fasts';
+
+  @override
+  String get festUtsavsTitle => 'Utsavs: music, dance and travel';
+
+  @override
+  String get festFaithsTitle => 'Festivals of every faith';
+
+  @override
+  String get festFaithsBody =>
+      'Gujarat is home to many faiths and communities.';
+
+  @override
+  String get festCalendarTitle => 'Calendar with dates';
+
+  @override
+  String get festCalendarBody =>
+      'A tithi falls on a different English date each year. Official dates go into the calendar as they are announced.';
+
+  @override
+  String get festCalendarButton => 'Open the calendar';
+
+  @override
+  String get festAll => 'All festivals';
+
+  @override
+  String get festSeeAll => 'See all';
+
+  @override
+  String get festEmptyTitle => 'The festival pages are being prepared';
+
+  @override
+  String get festEmptyBody =>
+      'Every festival is checked against its sources before it appears. Look again soon.';
+
+  @override
+  String get festSearchHint => 'Search a festival, fair or place';
+
+  @override
+  String get festNoMatch => 'No festival matches this choice.';
+
+  @override
+  String get festFilterAll => 'All';
+
+  @override
+  String get festMonthAll => 'Every month';
+
+  @override
+  String get festOtherDates => 'On English, Hijri or Parsi dates';
+
+  @override
+  String get festKindParv => 'Festival';
+
+  @override
+  String get festKindVrat => 'Vow';
+
+  @override
+  String get festKindMela => 'Fair';
+
+  @override
+  String get festKindUtsav => 'Utsav';
+
+  @override
+  String get festMonthKartak => 'Kartak';
+
+  @override
+  String get festMonthMagshar => 'Magshar';
+
+  @override
+  String get festMonthPosh => 'Posh';
+
+  @override
+  String get festMonthMaha => 'Maha';
+
+  @override
+  String get festMonthFagan => 'Fagan';
+
+  @override
+  String get festMonthChaitra => 'Chaitra';
+
+  @override
+  String get festMonthVaishakh => 'Vaishakh';
+
+  @override
+  String get festMonthJeth => 'Jeth';
+
+  @override
+  String get festMonthAshadh => 'Ashadh';
+
+  @override
+  String get festMonthShravan => 'Shravan';
+
+  @override
+  String get festMonthBhadarvo => 'Bhadarvo';
+
+  @override
+  String get festMonthAso => 'Aso';
+
+  @override
+  String get festSud => 'sud';
+
+  @override
+  String get festVad => 'vad';
+
+  @override
+  String get festPunam => 'full moon';
+
+  @override
+  String get festAmas => 'new moon';
+
+  @override
+  String get festRituVasant => 'Vasant, spring';
+
+  @override
+  String get festRituGrishma => 'Grishma, summer';
+
+  @override
+  String get festRituVarsha => 'Varsha, monsoon';
+
+  @override
+  String get festRituSharad => 'Sharad, autumn';
+
+  @override
+  String get festRituHemant => 'Hemant, early winter';
+
+  @override
+  String get festRituShishir => 'Shishir, late winter';
+
+  @override
+  String get festFaithHindu => 'Hindu';
+
+  @override
+  String get festFaithJain => 'Jain';
+
+  @override
+  String get festFaithMuslim => 'Muslim';
+
+  @override
+  String get festFaithParsi => 'Parsi';
+
+  @override
+  String get festFaithChristian => 'Christian';
+
+  @override
+  String get festFaithSikh => 'Sikh';
+
+  @override
+  String get festCalLunar => 'Gujarati calendar (tithi)';
+
+  @override
+  String get festCalSolar => 'The sun\'s path (Makar Sankranti)';
+
+  @override
+  String get festCalGregorian => 'English date';
+
+  @override
+  String get festCalHijri => 'Hijri calendar';
+
+  @override
+  String get festCalParsi => 'Parsi calendar';
+
+  @override
+  String get festFactsTitle => 'At a glance';
+
+  @override
+  String get festFactWhen => 'Tithi';
+
+  @override
+  String get festFactWhenWords => 'When';
+
+  @override
+  String get festFactDays => 'How long';
+
+  @override
+  String get festFactSeason => 'Season';
+
+  @override
+  String get festFactRoughly => 'Usually in';
+
+  @override
+  String get festFactCalendar => 'Calendar';
+
+  @override
+  String get festFactFaith => 'Faith';
+
+  @override
+  String get festFactWhere => 'Where';
+
+  @override
+  String get festFactWho => 'Who keeps it';
+
+  @override
+  String get festAllGujarat => 'All of Gujarat';
+
+  @override
+  String get festDateMoves =>
+      'It follows the tithi, so its English date changes every year.';
+
+  @override
+  String get festThisYear => 'The next date';
+
+  @override
+  String get festNoDateYet =>
+      'The next official date isn\'t added yet: look up the tithi in a panchang.';
+
+  @override
+  String get festRituals => 'How it is kept';
+
+  @override
+  String get festFoods => 'Festival food';
+
+  @override
+  String get festPlaces => 'Where to see it';
+
+  @override
+  String get festGreeting => 'The greeting';
+
+  @override
+  String get festGreetingShare => 'Send the greeting';
+
+  @override
+  String get festWords => 'Words to know';
+
+  @override
+  String get festTips => 'Before you go';
+
+  @override
+  String get festLinks => 'Goes with it';
+
+  @override
+  String get festSameMonth => 'More in the same month';
+
+  @override
+  String get festSuggestTitle => 'Is a festival or fair missing?';
+
+  @override
+  String get festSuggestBody =>
+      'Tell us about your village fair, vow or festival: we will check it and add it.';
+
+  @override
+  String get festSuggestButton => 'Suggest';
+
+  @override
+  String get festQuizTitle => 'Which month?';
+
+  @override
+  String get festQuizBody => 'See the festival, name its Gujarati month.';
+
+  @override
+  String get festQuizStart => 'Play';
+
+  @override
+  String festQuizQuestion(String name) {
+    return 'In which Gujarati month is $name?';
+  }
+
+  @override
+  String get festQuizRight => 'Right!';
+
+  @override
+  String festQuizWrong(String month) {
+    return 'It falls in $month.';
+  }
+
+  @override
+  String get festQuizNext => 'Next';
+
+  @override
+  String festQuizScore(int right, int total) {
+    return '$right of $total right';
+  }
+
+  @override
+  String get festQuizAgain => 'Play again';
+
+  @override
+  String get festQuizDone => 'Well done: you know your Gujarati calendar.';
+
+  @override
+  String get festNowMark => 'Now';
 }

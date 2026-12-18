@@ -26,6 +26,10 @@ import '../../models/literature_info.dart';
 import '../../features/food/presentation/food_screen.dart';
 import '../../features/food/presentation/stall_screen.dart';
 import '../../features/food/presentation/stalls_screen.dart';
+import '../../features/festivals/presentation/festival_list_screen.dart';
+import '../../features/festivals/presentation/festival_quiz_screen.dart';
+import '../../features/festivals/presentation/festivals_screen.dart';
+import '../../models/festival_info.dart';
 import '../../features/literature/presentation/literature_list_screen.dart';
 import '../../features/literature/presentation/literature_quiz_screen.dart';
 import '../../features/literature/presentation/literature_screen.dart';
@@ -177,6 +181,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                       CultureCategory.folkDance => const DanceScreen(),
                       CultureCategory.food => const FoodScreen(),
                       CultureCategory.literature => const LiteratureScreen(),
+                      CultureCategory.festivals => const FestivalsScreen(),
                       final CultureCategory c => CategoryScreen(category: c),
                     }),
               ),
@@ -276,6 +281,21 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                 LitKind.writer,
           ),
         ),
+      ),
+      GoRoute(
+        path: AppRoutes.festivalListRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          FestivalListScreen(
+            kind: FestKind.values
+                .asNameMap()[state.uri.queryParameters['kind']],
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.festivalQuiz,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const FestivalQuizScreen()),
       ),
       GoRoute(
         path: AppRoutes.literatureQuiz,

@@ -1,6 +1,6 @@
 'use strict';
 
-const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, UNITS } = require('./schema');
+const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, UNITS } = require('./schema');
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const MAX_TEXT = 20000;
@@ -374,6 +374,34 @@ function checkLit(clean, at, errors) {
   }
 }
 
+/** Festival details: only on festivals, with a tithi that exists. */
+function checkFest(clean, at, errors) {
+  if (clean.category !== 'festivals') {
+    const stray = FEST_FIELDS.filter((f) => f in clean);
+    if (stray.length) errors.push(`${at}: ${stray.join(', ')} only for category "festivals"`);
+    return;
+  }
+  if (clean.festTithi !== undefined && (clean.festTithi < 1 || clean.festTithi > 15)) {
+    errors.push(`${at}.festTithi: must be 1 to 15`);
+  }
+  if (clean.festTithi !== undefined && !(clean.festMonth && clean.festPaksha)) {
+    errors.push(`${at}.festTithi: needs festMonth and festPaksha`);
+  }
+  if (clean.festPaksha && !clean.festMonth) errors.push(`${at}.festPaksha: needs festMonth`);
+  if (clean.festDays !== undefined && (clean.festDays < 1 || clean.festDays > 160)) {
+    errors.push(`${at}.festDays: must be 1 to 160`);
+  }
+  if ((clean.festGregMonths || []).some((m) => m < 1 || m > 12)) {
+    errors.push(`${at}.festGregMonths: months are 1 to 12`);
+  }
+  if (clean.festMonth && ['gregorian', 'hijri', 'parsi'].includes(clean.festCalendar)) {
+    errors.push(`${at}.festMonth: only for the Gujarati calendar (festCalendar "lunar")`);
+  }
+  if (clean.festAllGujarat && (clean.festRegions || []).length) {
+    errors.push(`${at}.festRegions: leave empty when festAllGujarat is true`);
+  }
+}
+
 /** A dance's extra details: only on dances, and a taal that adds up. */
 function checkDance(clean, at, errors) {
   if (clean.category !== 'folkDance') {
@@ -431,6 +459,7 @@ function validateDoc(collection, id, raw) {
   if (collection === 'culture') checkDance(clean, at, errors);
   if (collection === 'culture') checkFood(clean, at, errors);
   if (collection === 'culture') checkLit(clean, at, errors);
+  if (collection === 'culture') checkFest(clean, at, errors);
   return { errors, clean };
 }
 

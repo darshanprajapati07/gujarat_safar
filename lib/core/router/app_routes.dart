@@ -3,6 +3,7 @@ import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
 import '../../models/region.dart';
 import '../../features/suggestions/domain/suggestion.dart';
+import '../../models/festival_info.dart';
 import '../../models/literature_info.dart';
 
 /// Route paths. Add new screens here, never as string literals in widgets.
@@ -61,6 +62,14 @@ abstract final class AppRoutes {
   static const String literatureListRoute = '/literature/list/:kind';
   static String literatureList(LitKind kind) => '/literature/list/${kind.name}';
   static const String literatureQuiz = '/literature/quiz';
+
+  // Festivals: every one (optionally of one kind), and the month quiz.
+  static const String festivalListRoute = '/festivals/list';
+  static String festivalList({FestKind? kind}) => Uri(
+    path: festivalListRoute,
+    queryParameters: kind == null ? null : <String, String>{'kind': kind.name},
+  ).toString();
+  static const String festivalQuiz = '/festivals/quiz';
 
   static const String musicSingers = '$music/singers';
   static const String musicLibrary = '$music/library';

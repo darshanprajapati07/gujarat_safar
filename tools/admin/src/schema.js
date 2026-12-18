@@ -85,6 +85,27 @@ const LIT_FIELDS = [
   'litKind', 'litEra', 'litForms', 'penName', 'bornYear', 'diedYear', 'lifeNote', 'litYear',
   'litAuthor', 'litPeople', 'notableWorks', 'awards', 'firstOf', 'lines', 'readUrl',
 ];
+// What makes a culture item a festival (lib/models/festival_info.dart):
+// keep the names in step. Months are amant: the Gujarati year starts on
+// Kartak sud 1, the day after Diwali.
+const FEST_KINDS = ['parv', 'vrat', 'mela', 'utsav'];
+const FEST_CALENDARS = ['lunar', 'solar', 'gregorian', 'hijri', 'parsi'];
+const GUJ_MONTHS = [
+  'kartak', 'magshar', 'posh', 'maha', 'fagan', 'chaitra',
+  'vaishakh', 'jeth', 'ashadh', 'shravan', 'bhadarvo', 'aso',
+];
+const PAKSHAS = ['sud', 'vad'];
+const FAITHS = ['hindu', 'jain', 'muslim', 'parsi', 'christian', 'sikh'];
+const FEST_MOTIFS = [
+  'kite', 'diya', 'garba', 'colours', 'chariot', 'rakhi', 'moon', 'fair', 'lotus', 'crescent',
+  'flame', 'star', 'matki', 'drum', 'sun', 'toran',
+];
+const FEST_FIELDS = [
+  'festKind', 'festCalendar', 'festMonth', 'festPaksha', 'festTithi', 'festDays',
+  'festGregMonths', 'festWhen', 'festFaiths', 'festPeople', 'festRegions', 'festAllGujarat',
+  'festPlaces', 'festRituals', 'festFoods', 'festLinks', 'festGreeting', 'festWords',
+  'festTips', 'festMotif',
+];
 // How an ingredient is measured (lib/models/food_info.dart): keep in step.
 const UNITS = [
   'cup', 'tbsp', 'tsp', 'g', 'kg', 'ml', 'l', 'piece', 'pinch', 'clove', 'inch', 'handful',
@@ -209,6 +230,31 @@ const SCHEMAS = {
       // Famous lines (gu) and their meaning (en). Only text free to quote.
       lines: 'texts',
       readUrl: 'url',
+      // Only for festivals (category 'festivals'): FEST_FIELDS. All optional.
+      festKind: oneOf(...FEST_KINDS),
+      festCalendar: oneOf(...FEST_CALENDARS),
+      // The tithi: month, sud (bright half) or vad (dark half), and day 1 to
+      // 15 (sud 15 is the full moon, vad 15 the new moon).
+      festMonth: oneOf(...GUJ_MONTHS),
+      festPaksha: oneOf(...PAKSHAS),
+      festTithi: 'int',
+      festDays: 'int',
+      // Roughly when it falls in the English calendar: months 1 to 12.
+      festGregMonths: 'ints',
+      festWhen: 'text',
+      festFaiths: manyOf(...FAITHS),
+      festPeople: 'text',
+      festRegions: manyOf(...REGIONS),
+      festAllGujarat: 'bool',
+      festPlaces: 'texts',
+      festRituals: 'texts',
+      festFoods: 'texts',
+      // Dishes, dances and other festivals to show with it.
+      festLinks: refs('culture'),
+      festGreeting: 'text',
+      festWords: 'texts',
+      festTips: 'texts',
+      festMotif: oneOf(...FEST_MOTIFS),
     },
   },
   artisans: {
@@ -511,5 +557,5 @@ function refFields(collection) {
 
 module.exports = {
   SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
-  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, UNITS, refFields,
+  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, GUJ_MONTHS, UNITS, refFields,
 };

@@ -7885,6 +7885,624 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'સૂચવો'**
   String get litSuggestButton;
+
+  /// No description provided for @festHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતના તહેવારો'**
+  String get festHeroTitle;
+
+  /// No description provided for @festHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તિથિએ તિથિએ ઉત્સવ: પતંગથી ગરબા, રથથી લોકમેળા સુધી — ગુજરાતનું આખું વર્ષ એક જ પાને.'**
+  String get festHeroBody;
+
+  /// No description provided for @festStatCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} તહેવાર} =1{1 તહેવાર} other{{n} તહેવાર}}'**
+  String festStatCount(int n);
+
+  /// No description provided for @festStatFairs.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} મેળા} =1{1 મેળો} other{{n} મેળા}}'**
+  String festStatFairs(int n);
+
+  /// No description provided for @festNextTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ આવી રહ્યું છે'**
+  String get festNextTitle;
+
+  /// No description provided for @festNowTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ દિવસોના તહેવારો'**
+  String get festNowTitle;
+
+  /// No description provided for @festNowBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'{month}માં સામાન્ય રીતે આવતા તહેવારો'**
+  String festNowBody(String month);
+
+  /// No description provided for @festYearTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતી વર્ષનું ચક્ર'**
+  String get festYearTitle;
+
+  /// No description provided for @festYearBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'વર્ષ કારતક સુદ એકમે, દિવાળીના બીજા દિવસે, શરૂ થાય છે. બાર મહિના, છ ઋતુ: મહિનો પસંદ કરો.'**
+  String get festYearBody;
+
+  /// No description provided for @festMonthEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મહિનાના તહેવારો હજી ઉમેરાયા નથી.'**
+  String get festMonthEmpty;
+
+  /// No description provided for @festBigTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોટા તહેવારો'**
+  String get festBigTitle;
+
+  /// No description provided for @festFairsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકમેળા'**
+  String get festFairsTitle;
+
+  /// No description provided for @festFairsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'મંદિરે, નદીકાંઠે અને ગામને પાદરે ભરાતા મેળા, પ્રદેશ પ્રમાણે.'**
+  String get festFairsBody;
+
+  /// No description provided for @festVratsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વ્રત અને ઉપવાસ'**
+  String get festVratsTitle;
+
+  /// No description provided for @festUtsavsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉત્સવ અને મહોત્સવ'**
+  String get festUtsavsTitle;
+
+  /// No description provided for @festFaithsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા ધર્મોના તહેવારો'**
+  String get festFaithsTitle;
+
+  /// No description provided for @festFaithsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત અનેક ધર્મો અને સમાજોનું ઘર છે.'**
+  String get festFaithsBody;
+
+  /// No description provided for @festCalendarTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તારીખો સાથેનું કેલેન્ડર'**
+  String get festCalendarTitle;
+
+  /// No description provided for @festCalendarBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તિથિ દર વર્ષે અંગ્રેજી તારીખ બદલે છે. સત્તાવાર તારીખો જાહેર થાય એટલે કેલેન્ડરમાં મુકાય છે.'**
+  String get festCalendarBody;
+
+  /// No description provided for @festCalendarButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેલેન્ડર ખોલો'**
+  String get festCalendarButton;
+
+  /// No description provided for @festAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા તહેવારો'**
+  String get festAll;
+
+  /// No description provided for @festSeeAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું જુઓ'**
+  String get festSeeAll;
+
+  /// No description provided for @festEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તહેવારોનાં પાનાં તૈયાર થઈ રહ્યાં છે'**
+  String get festEmptyTitle;
+
+  /// No description provided for @festEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક તહેવાર સ્રોત સાથે ચકાસીને ઉમેરાય છે. થોડા સમય પછી ફરી જુઓ.'**
+  String get festEmptyBody;
+
+  /// No description provided for @festSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'તહેવાર, મેળો કે સ્થળ શોધો'**
+  String get festSearchHint;
+
+  /// No description provided for @festNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ તહેવાર નથી.'**
+  String get festNoMatch;
+
+  /// No description provided for @festFilterAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા'**
+  String get festFilterAll;
+
+  /// No description provided for @festMonthAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા મહિના'**
+  String get festMonthAll;
+
+  /// No description provided for @festOtherDates.
+  ///
+  /// In gu, this message translates to:
+  /// **'અંગ્રેજી, હિજરી કે પારસી તારીખે'**
+  String get festOtherDates;
+
+  /// No description provided for @festKindParv.
+  ///
+  /// In gu, this message translates to:
+  /// **'પર્વ'**
+  String get festKindParv;
+
+  /// No description provided for @festKindVrat.
+  ///
+  /// In gu, this message translates to:
+  /// **'વ્રત'**
+  String get festKindVrat;
+
+  /// No description provided for @festKindMela.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેળો'**
+  String get festKindMela;
+
+  /// No description provided for @festKindUtsav.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉત્સવ'**
+  String get festKindUtsav;
+
+  /// No description provided for @festMonthKartak.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારતક'**
+  String get festMonthKartak;
+
+  /// No description provided for @festMonthMagshar.
+  ///
+  /// In gu, this message translates to:
+  /// **'માગશર'**
+  String get festMonthMagshar;
+
+  /// No description provided for @festMonthPosh.
+  ///
+  /// In gu, this message translates to:
+  /// **'પોષ'**
+  String get festMonthPosh;
+
+  /// No description provided for @festMonthMaha.
+  ///
+  /// In gu, this message translates to:
+  /// **'મહા'**
+  String get festMonthMaha;
+
+  /// No description provided for @festMonthFagan.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફાગણ'**
+  String get festMonthFagan;
+
+  /// No description provided for @festMonthChaitra.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચૈત્ર'**
+  String get festMonthChaitra;
+
+  /// No description provided for @festMonthVaishakh.
+  ///
+  /// In gu, this message translates to:
+  /// **'વૈશાખ'**
+  String get festMonthVaishakh;
+
+  /// No description provided for @festMonthJeth.
+  ///
+  /// In gu, this message translates to:
+  /// **'જેઠ'**
+  String get festMonthJeth;
+
+  /// No description provided for @festMonthAshadh.
+  ///
+  /// In gu, this message translates to:
+  /// **'અષાઢ'**
+  String get festMonthAshadh;
+
+  /// No description provided for @festMonthShravan.
+  ///
+  /// In gu, this message translates to:
+  /// **'શ્રાવણ'**
+  String get festMonthShravan;
+
+  /// No description provided for @festMonthBhadarvo.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભાદરવો'**
+  String get festMonthBhadarvo;
+
+  /// No description provided for @festMonthAso.
+  ///
+  /// In gu, this message translates to:
+  /// **'આસો'**
+  String get festMonthAso;
+
+  /// No description provided for @festSud.
+  ///
+  /// In gu, this message translates to:
+  /// **'સુદ'**
+  String get festSud;
+
+  /// No description provided for @festVad.
+  ///
+  /// In gu, this message translates to:
+  /// **'વદ'**
+  String get festVad;
+
+  /// No description provided for @festPunam.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂનમ'**
+  String get festPunam;
+
+  /// No description provided for @festAmas.
+  ///
+  /// In gu, this message translates to:
+  /// **'અમાસ'**
+  String get festAmas;
+
+  /// No description provided for @festRituVasant.
+  ///
+  /// In gu, this message translates to:
+  /// **'વસંત'**
+  String get festRituVasant;
+
+  /// No description provided for @festRituGrishma.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગ્રીષ્મ'**
+  String get festRituGrishma;
+
+  /// No description provided for @festRituVarsha.
+  ///
+  /// In gu, this message translates to:
+  /// **'વર્ષા'**
+  String get festRituVarsha;
+
+  /// No description provided for @festRituSharad.
+  ///
+  /// In gu, this message translates to:
+  /// **'શરદ'**
+  String get festRituSharad;
+
+  /// No description provided for @festRituHemant.
+  ///
+  /// In gu, this message translates to:
+  /// **'હેમંત'**
+  String get festRituHemant;
+
+  /// No description provided for @festRituShishir.
+  ///
+  /// In gu, this message translates to:
+  /// **'શિશિર'**
+  String get festRituShishir;
+
+  /// No description provided for @festFaithHindu.
+  ///
+  /// In gu, this message translates to:
+  /// **'હિંદુ'**
+  String get festFaithHindu;
+
+  /// No description provided for @festFaithJain.
+  ///
+  /// In gu, this message translates to:
+  /// **'જૈન'**
+  String get festFaithJain;
+
+  /// No description provided for @festFaithMuslim.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુસ્લિમ'**
+  String get festFaithMuslim;
+
+  /// No description provided for @festFaithParsi.
+  ///
+  /// In gu, this message translates to:
+  /// **'પારસી'**
+  String get festFaithParsi;
+
+  /// No description provided for @festFaithChristian.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખ્રિસ્તી'**
+  String get festFaithChristian;
+
+  /// No description provided for @festFaithSikh.
+  ///
+  /// In gu, this message translates to:
+  /// **'શીખ'**
+  String get festFaithSikh;
+
+  /// No description provided for @festCalLunar.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતી પંચાંગ (તિથિ)'**
+  String get festCalLunar;
+
+  /// No description provided for @festCalSolar.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂર્યની ગતિ (મકર સંક્રાંતિ)'**
+  String get festCalSolar;
+
+  /// No description provided for @festCalGregorian.
+  ///
+  /// In gu, this message translates to:
+  /// **'અંગ્રેજી તારીખ'**
+  String get festCalGregorian;
+
+  /// No description provided for @festCalHijri.
+  ///
+  /// In gu, this message translates to:
+  /// **'હિજરી કેલેન્ડર'**
+  String get festCalHijri;
+
+  /// No description provided for @festCalParsi.
+  ///
+  /// In gu, this message translates to:
+  /// **'પારસી કેલેન્ડર'**
+  String get festCalParsi;
+
+  /// No description provided for @festFactsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક નજરે'**
+  String get festFactsTitle;
+
+  /// No description provided for @festFactWhen.
+  ///
+  /// In gu, this message translates to:
+  /// **'તિથિ'**
+  String get festFactWhen;
+
+  /// No description provided for @festFactWhenWords.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યારે'**
+  String get festFactWhenWords;
+
+  /// No description provided for @festFactDays.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેટલા દિવસ'**
+  String get festFactDays;
+
+  /// No description provided for @festFactSeason.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઋતુ'**
+  String get festFactSeason;
+
+  /// No description provided for @festFactRoughly.
+  ///
+  /// In gu, this message translates to:
+  /// **'સામાન્ય રીતે'**
+  String get festFactRoughly;
+
+  /// No description provided for @festFactCalendar.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેલેન્ડર'**
+  String get festFactCalendar;
+
+  /// No description provided for @festFactFaith.
+  ///
+  /// In gu, this message translates to:
+  /// **'ધર્મ'**
+  String get festFactFaith;
+
+  /// No description provided for @festFactWhere.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાં'**
+  String get festFactWhere;
+
+  /// No description provided for @festFactWho.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણ ઊજવે'**
+  String get festFactWho;
+
+  /// No description provided for @festAllGujarat.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખું ગુજરાત'**
+  String get festAllGujarat;
+
+  /// No description provided for @festDateMoves.
+  ///
+  /// In gu, this message translates to:
+  /// **'તિથિ પ્રમાણે ઊજવાય, એટલે અંગ્રેજી તારીખ દર વર્ષે બદલાય છે.'**
+  String get festDateMoves;
+
+  /// No description provided for @festThisYear.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વખતની તારીખ'**
+  String get festThisYear;
+
+  /// No description provided for @festNoDateYet.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વખતની સત્તાવાર તારીખ હજી ઉમેરાઈ નથી. તિથિ માટે પંચાંગ જુઓ.'**
+  String get festNoDateYet;
+
+  /// No description provided for @festRituals.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેવી રીતે ઊજવાય'**
+  String get festRituals;
+
+  /// No description provided for @festFoods.
+  ///
+  /// In gu, this message translates to:
+  /// **'તહેવારનું ભોજન'**
+  String get festFoods;
+
+  /// No description provided for @festPlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાં જોવું'**
+  String get festPlaces;
+
+  /// No description provided for @festGreeting.
+  ///
+  /// In gu, this message translates to:
+  /// **'શુભેચ્છા'**
+  String get festGreeting;
+
+  /// No description provided for @festGreetingShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'શુભેચ્છા મોકલો'**
+  String get festGreetingShare;
+
+  /// No description provided for @festWords.
+  ///
+  /// In gu, this message translates to:
+  /// **'તહેવારના શબ્દો'**
+  String get festWords;
+
+  /// No description provided for @festTips.
+  ///
+  /// In gu, this message translates to:
+  /// **'જતાં પહેલાં'**
+  String get festTips;
+
+  /// No description provided for @festLinks.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાથે જોડાયેલું'**
+  String get festLinks;
+
+  /// No description provided for @festSameMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'એ જ મહિનાના બીજા તહેવારો'**
+  String get festSameMonth;
+
+  /// No description provided for @festSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ તહેવાર કે મેળો બાકી છે?'**
+  String get festSuggestTitle;
+
+  /// No description provided for @festSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ગામનો મેળો, વ્રત કે ઉત્સવ જણાવો: ચકાસીને ઉમેરીશું.'**
+  String get festSuggestBody;
+
+  /// No description provided for @festSuggestButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂચવો'**
+  String get festSuggestButton;
+
+  /// No description provided for @festQuizTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કયા મહિને?'**
+  String get festQuizTitle;
+
+  /// No description provided for @festQuizBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તહેવાર જુઓ, ગુજરાતી મહિનો ઓળખો.'**
+  String get festQuizBody;
+
+  /// No description provided for @festQuizStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'રમો'**
+  String get festQuizStart;
+
+  /// No description provided for @festQuizQuestion.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name} કયા ગુજરાતી મહિનામાં આવે?'**
+  String festQuizQuestion(String name);
+
+  /// No description provided for @festQuizRight.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચું!'**
+  String get festQuizRight;
+
+  /// No description provided for @festQuizWrong.
+  ///
+  /// In gu, this message translates to:
+  /// **'એ તો {month}માં આવે.'**
+  String festQuizWrong(String month);
+
+  /// No description provided for @festQuizNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ'**
+  String get festQuizNext;
+
+  /// No description provided for @festQuizScore.
+  ///
+  /// In gu, this message translates to:
+  /// **'{right} / {total} સાચા'**
+  String festQuizScore(int right, int total);
+
+  /// No description provided for @festQuizAgain.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી રમો'**
+  String get festQuizAgain;
+
+  /// No description provided for @festQuizDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાબાશ! હવે તમે ગુજરાતી પંચાંગ જાણો છો.'**
+  String get festQuizDone;
+
+  /// No description provided for @festNowMark.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાલ'**
+  String get festNowMark;
 }
 
 class _AppLocalizationsDelegate

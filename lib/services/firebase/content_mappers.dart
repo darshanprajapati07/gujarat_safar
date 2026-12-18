@@ -4,6 +4,7 @@ import '../../models/culture_item.dart';
 import '../../models/dance_info.dart';
 import '../../models/food_info.dart';
 import '../../models/food_stall.dart';
+import '../../models/festival_info.dart';
 import '../../models/literature_info.dart';
 import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
@@ -138,6 +139,53 @@ abstract final class ContentMappers {
       literature: d['category'] == CultureCategory.literature.name
           ? literature(d)
           : null,
+      festival: d['category'] == CultureCategory.festivals.name
+          ? festival(d)
+          : null,
+    );
+  }
+
+  static List<T> _names<T extends Enum>(Object? v, List<T> values) {
+    final Map<String, T> byName = values.asNameMap();
+    return <T>[
+      if (v is List)
+        for (final Object? x in v)
+          if (byName[x] case final T value) value,
+    ];
+  }
+
+  static FestivalInfo festival(Doc d) {
+    final int? tithi = DocParsing.positiveInt(d['festTithi']);
+    final Object? greg = d['festGregMonths'];
+    return FestivalInfo(
+      kind: FestKind.values.asNameMap()[d['festKind']],
+      calendar: FestCalendar.values.asNameMap()[d['festCalendar']],
+      month: GujMonth.values.asNameMap()[d['festMonth']],
+      paksha: Paksha.values.asNameMap()[d['festPaksha']],
+      // A tithi past 15 is a typing slip: better no day than a wrong one.
+      tithi: tithi != null && tithi <= 15 ? tithi : null,
+      days: DocParsing.positiveInt(d['festDays']),
+      gregMonths: <int>[
+        if (greg is List)
+          for (final Object? m in greg)
+            if (m is int && m >= 1 && m <= 12) m,
+      ],
+      whenNote: DocParsing.text(d['festWhen']),
+      faiths: _names(d['festFaiths'], Faith.values),
+      people: DocParsing.text(d['festPeople']),
+      regions: _names(d['festRegions'], Region.values),
+      allGujarat: d['festAllGujarat'] == true,
+      places: DocParsing.texts(d['festPlaces']),
+      rituals: DocParsing.texts(d['festRituals']),
+      foods: DocParsing.texts(d['festFoods']),
+      links: DocParsing.featuredList(
+        d['festLinks'],
+        fallbackKind: FeaturedKind.culture,
+      ),
+      greeting: DocParsing.text(d['festGreeting']),
+      words: DocParsing.texts(d['festWords']),
+      tips: DocParsing.texts(d['festTips']),
+      motif: FestMotif.values.asNameMap()[d['festMotif']],
     );
   }
 

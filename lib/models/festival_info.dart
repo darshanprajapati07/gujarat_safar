@@ -33,7 +33,7 @@ enum FestCalendar {
   /// The Islamic (Hijri) calendar, which moves about 11 days a year.
   hijri,
 
-  /// The Parsi (Shahenshahi) calendar.
+  /// The Parsi calendar.
   parsi,
 }
 

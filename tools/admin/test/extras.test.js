@@ -150,3 +150,45 @@ test('literature drafts link only to entries in the same file', () => {
     assert.ok(culture.some((e) => e.litKind === 'era' && e.litEra === era), `no page for ${era}`);
   }
 });
+
+test('festival details belong to festivals, with a tithi that exists', () => {
+  const { validateDoc } = require('../src/validate');
+  const run = (o, category = 'festivals') =>
+    validateDoc('culture', 'a', { title: { gu: 'x' }, category, ...o }).errors;
+  assert.deepEqual(run({ festKind: 'parv', festMonth: 'aso', festPaksha: 'sud', festTithi: 1, festDays: 9, festGregMonths: [9, 10], festAllGujarat: true, festMotif: 'garba' }), []);
+  assert.deepEqual(run({ festKind: 'utsav', festCalendar: 'gregorian', festGregMonths: [1], festRegions: ['kutch'] }), []);
+  assert.ok(run({ festKind: 'parv' }, 'food').length);
+  assert.ok(run({ festKind: 'party' }).length);
+  assert.ok(run({ festMonth: 'january' }).length);
+  assert.ok(run({ festMonth: 'aso', festPaksha: 'sud', festTithi: 16 }).length);
+  assert.ok(run({ festTithi: 5 }).length);
+  assert.ok(run({ festPaksha: 'sud' }).length);
+  assert.ok(run({ festGregMonths: [13] }).length);
+  assert.ok(run({ festCalendar: 'hijri', festMonth: 'aso' }).length);
+  assert.ok(run({ festAllGujarat: true, festRegions: ['kutch'] }).length);
+  assert.ok(run({ festFaiths: ['pagan'] }).length);
+});
+
+test('festival drafts link to dishes, dances and festivals that exist, and cover the whole year', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const dir = path.join(__dirname, '..', 'drafts');
+  const all = new Set();
+  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
+    for (const e of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).culture ?? []) all.add(e.id);
+  }
+  const { culture } = JSON.parse(fs.readFileSync(path.join(dir, 'festivals.json'), 'utf8'));
+  for (const e of culture) {
+    assert.equal(e.category, 'festivals', e.id);
+    for (const l of e.festLinks ?? []) assert.ok(all.has(l), `${e.id} -> ${l}`);
+    assert.ok(e.festMonth || e.festGregMonths?.length || e.festWhen, `${e.id}: no date at all`);
+  }
+  const { GUJ_MONTHS } = require('../src/schema');
+  for (const m of GUJ_MONTHS) {
+    if (m === 'magshar' || m === 'posh') continue; // winter is the time of the utsavs
+    assert.ok(culture.some((e) => e.festMonth === m), `no festival in ${m}`);
+  }
+  for (const f of ['hindu', 'jain', 'muslim', 'parsi', 'christian', 'sikh']) {
+    assert.ok(culture.some((e) => (e.festFaiths ?? ['hindu']).includes(f)), `no festival for ${f}`);
+  }
+});

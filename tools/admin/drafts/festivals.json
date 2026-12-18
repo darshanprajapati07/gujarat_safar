@@ -1,0 +1,3834 @@
+{
+  "_about": "Festivals of Gujarat: unverified research drafts. Every claim comes from the pages in each entry's references; dates are given as Gujarati tithis (amant months), with no fixed English date unless the festival has one. A verifier must check them before publishing.",
+  "culture": [
+    {
+      "id": "navratri",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "નવરાત્રી",
+        "en": "Navratri"
+      },
+      "about": {
+        "gu": "આસો સુદ એકમથી નોમ સુધીની નવ રાત શક્તિની આરાધના થાય છે, અને ગામેગામ, શેરીએ શેરીએ ગરબા રમાય છે. ગુજરાત ટુરિઝમ કહે છે કે નવ રાત નાચતું હોય એવું ગુજરાત એકમાત્ર રાજ્ય છે.",
+        "en": "For nine nights, from Aso sud 1 to 9, Gujarat worships Shakti, the Goddess, and every village and neighbourhood dances garba. Gujarat Tourism calls it the only state that breaks into a nine-night dance festival."
+      },
+      "history": {
+        "gu": "\"ગરબો\" મૂળ તો કાણાંવાળી માટલી છે, જેમાં દીવો મૂકાય છે; એની આસપાસ ગવાતાં ગીતો અને ગોળ ફરતું નૃત્ય પણ ગરબા કહેવાયાં. ગુજરાતમાં શરદ નવરાત્રી ઉત્સવ તરીકે અને ચૈત્રી નવરાત્રી વ્રત-તપ માટે વધુ જાણીતી છે.",
+        "en": "A garbo is first of all a clay pot pierced with holes, with a lamp inside; the songs sung around it and the circle dance took its name. In Gujarat the autumn Navratri is the great festival, while Chaitra Navratri is kept more for vows and fasting."
+      },
+      "significance": {
+        "gu": "નવ રાત દેવીનાં નવ સ્વરૂપોની પૂજા થાય છે. ગુજરાત ટુરિઝમ પ્રમાણે નવ રાતને ત્રણ-ત્રણના ભાગમાં વહેંચાય છે: પહેલી ત્રણ દુર્ગાની, પછીની ત્રણ લક્ષ્મીની અને છેલ્લી ત્રણ સરસ્વતીની. ચોમાસાના પાકની ખુશી પણ એમાં છે.",
+        "en": "Each night honours one of the nine forms of the Goddess. Gujarat Tourism describes the nights in three sets: the first three for Durga, the next for Lakshmi, the last for Saraswati. It also celebrates fertility and the monsoon harvest."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "aso",
+      "festPaksha": "sud",
+      "festTithi": 1,
+      "festDays": 9,
+      "festGregMonths": [
+        9,
+        10
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "વડોદરા — પરંપરાગતથી આધુનિક સુધી ગરબાની બધી શૈલીઓ એક જ શહેરમાં.",
+          "en": "Vadodara: every style of garba, traditional to modern, in one city."
+        },
+        {
+          "gu": "અંબાજી અને બીજાં માતાજીનાં ધામો — મેળા અને ગરબા.",
+          "en": "Ambaji and other shrines of the Goddess: fairs and garba."
+        },
+        {
+          "gu": "માતાનો મઢ, કચ્છ — કચ્છનાં આશાપુરા માતાનું ધામ.",
+          "en": "Mata no Madh, Kutch: the shrine of Ashapura Mata, guardian goddess of Kutch."
+        }
+      ],
+      "festRituals": [
+        {
+          "gu": "પહેલે દિવસે ઘટસ્થાપન: ઘરની પવિત્ર જગ્યાએ કાણાંવાળો ગરબો મૂકી નવ દિવસ દીવો અખંડ રાખવો.",
+          "en": "On the first day, ghatsthapan: a holed clay garbo is set in a sacred corner of the home, its lamp kept burning for nine days."
+        },
+        {
+          "gu": "શેરી કે સોસાયટી માતાજીનો નાનો માંડવો ઊભો કરે; ગરબામાં સોપારી, શ્રીફળ અને ચાંદીનો સિક્કો મૂકાય.",
+          "en": "Each community sets up a small shrine of the Goddess; a betel nut, a coconut and a silver coin go into the garbo."
+        },
+        {
+          "gu": "ધાન્ય વાવેલી તાજી માટીનો ઢગલો — ફળદ્રુપતા અને ચોમાસાના પાકનું પ્રતીક.",
+          "en": "A mound of fresh soil sown with grain stands for fertility and the monsoon harvest."
+        },
+        {
+          "gu": "રોજ રાત્રે આરતી, પછી માતાજીના માંડવા ફરતે ગરબા અને દાંડિયા રાસ.",
+          "en": "Every night: aarti, then garba and dandiya raas in circles around the shrine."
+        },
+        {
+          "gu": "ઘણા પરિવારો નવરાત્રીમાં પોતાનાં કુળદેવીનાં દર્શને જાય છે.",
+          "en": "Many families visit the temple of their kuldevi, the family goddess."
+        },
+        {
+          "gu": "આઠમ કે નોમે કુમારિકાઓને જમાડાય છે.",
+          "en": "On the eighth or ninth day, young girls are fed as the Goddess."
+        }
+      ],
+      "festWords": [
+        {
+          "gu": "ગરબો — દીવો મૂકેલી કાણાંવાળી માટલી",
+          "en": "garbo: the holed clay pot with a lamp inside"
+        },
+        {
+          "gu": "નોરતું — નવરાત્રીની એક રાત",
+          "en": "nortu: one night of Navratri"
+        },
+        {
+          "gu": "ઘટસ્થાપન — પહેલે દિવસે ગરબાની સ્થાપના",
+          "en": "ghatsthapan: setting up the garbo on the first day"
+        },
+        {
+          "gu": "ચણિયા-ચોળી, કેડિયું — ગરબાનો પરંપરાગત પહેરવેશ",
+          "en": "chaniya choli, kediyu: the traditional garba clothes for women and men"
+        }
+      ],
+      "festTips": [
+        {
+          "gu": "ગરબા મોડી રાત સુધી ચાલે છે; આરામદાયક પગરખાં અને પાણી સાથે રાખો.",
+          "en": "Garba goes on late into the night: wear comfortable footwear and carry water."
+        },
+        {
+          "gu": "ગરબા ગોળમાં ફરે છે — કુંડાળું તોડ્યા વિના બહારના વર્તુળમાં જોડાવ.",
+          "en": "The circle keeps moving: join on the outer ring without breaking it."
+        }
+      ],
+      "festLinks": [
+        "garba",
+        "dandiya-raas",
+        "garbi",
+        "rasda",
+        "jag-nritya",
+        "gheriya"
+      ],
+      "festMotif": "garba",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/navratri-festival.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Navaratri",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A8%E0%AA%B5%E0%AA%B0%E0%AA%BE%E0%AA%A4%E0%AB%8D%E0%AA%B0%E0%AA%BF",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AA%B0%E0%AA%AC%E0%AA%BE",
+        "Wikipedia - https://en.wikipedia.org/wiki/Garba_%28dance%29"
+      ]
+    },
+    {
+      "id": "dashera",
+      "category": "festivals",
+      "title": {
+        "gu": "દશેરા",
+        "en": "Dussehra"
+      },
+      "about": {
+        "gu": "નવરાત્રી પૂરી થયા પછી આસો સુદ દસમે દશેરા, એટલે કે વિજયા દશમી. ગુજરાતમાં આ દિવસ ફાફડા-જલેબીનો દિવસ પણ છે.",
+        "en": "Dussehra, or Vijaya Dashami, follows Navratri on Aso sud 10. In Gujarat it is also the day of fafda and jalebi."
+      },
+      "significance": {
+        "gu": "લંકાના રાજા રાવણ પર ભગવાન રામના વિજયની યાદમાં ઉજવાય છે — અસત્ય પર સત્યનો વિજય.",
+        "en": "It marks Lord Rama's victory over Ravana, king of Lanka: good over evil."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "aso",
+      "festPaksha": "sud",
+      "festTithi": 10,
+      "festGregMonths": [
+        9,
+        10
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "નવરાત્રીના નવ દિવસ પછી વિજયની ઉજવણી.",
+          "en": "A day of victory after the nine nights of Navratri."
+        },
+        {
+          "gu": "સવારથી ફરસાણની દુકાને ફાફડા-જલેબીની લાઇન.",
+          "en": "From early morning, queues at the farsan shops for fafda and jalebi."
+        }
+      ],
+      "festFoods": [
+        {
+          "gu": "ફાફડા અને જલેબી — ખારું અને ગળ્યું સાથે",
+          "en": "Fafda and jalebi: salty and sweet together"
+        },
+        {
+          "gu": "ફાફડા સાથે ચટણી, તળેલાં લીલાં મરચાં અને પપૈયાનો સંભારો",
+          "en": "With fafda: chutney, fried green chillies and papaya sambharo"
+        }
+      ],
+      "festTips": [
+        {
+          "gu": "તહેવારના દિવસે ફાફડાની દુકાને સવારે ચાર વાગ્યાથી લાઇન લાગે છે — વહેલા જાવ.",
+          "en": "On festival days fafda shops can have queues from 4 am: go early."
+        }
+      ],
+      "festLinks": [
+        "fafda"
+      ],
+      "festMotif": "flame",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AA%B6%E0%AB%87%E0%AA%B0%E0%AA%BE",
+        "Wikipedia - https://en.wikipedia.org/wiki/Vijayadashami",
+        "Wikipedia - https://en.wikipedia.org/wiki/Fafda",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%B8%E0%AB%8B_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%A6"
+      ]
+    },
+    {
+      "id": "sharad-punam",
+      "category": "festivals",
+      "title": {
+        "gu": "શરદ પૂનમ",
+        "en": "Sharad Purnima"
+      },
+      "about": {
+        "gu": "આસો સુદ પૂનમનો ચંદ્ર વર્ષનો સૌથી ખીલેલો મનાય છે. શરદોત્સવમાં દૂધ-પૌંઆ ખવાય છે અને ચાંદનીમાં મોડી રાત સુધી રાસ લેવાય છે.",
+        "en": "The full moon of Aso is the brightest of the year. At Sharadotsav people eat dudh-pauva, rice flakes in sweet milk, and dance raas in the moonlight late into the night."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "aso",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festGregMonths": [
+        10
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "સુરત — ચાંદની પડવો અને ઘારી.",
+          "en": "Surat: Chandani Padvo and ghari."
+        }
+      ],
+      "festRituals": [
+        {
+          "gu": "ચાંદનીમાં ગરબા અને રાસ.",
+          "en": "Garba and raas under the full moon."
+        },
+        {
+          "gu": "દૂધમાં ચોખાના પૌંઆ અને સાકર નાખી ખાવાનો રિવાજ.",
+          "en": "The custom of eating rice flakes with sugar in milk."
+        },
+        {
+          "gu": "સુરતમાં બીજે દિવસે, ચાંદની પડવે, ઘારી અને ભૂસું ખવાય છે.",
+          "en": "In Surat the next day, Chandani Padvo, is for ghari and bhusu."
+        }
+      ],
+      "festFoods": [
+        {
+          "gu": "દૂધ-પૌંઆ",
+          "en": "Dudh-pauva: rice flakes in sweetened milk"
+        },
+        {
+          "gu": "સુરતી ઘારી (ચાંદની પડવે)",
+          "en": "Surti ghari, on Chandani Padvo"
+        }
+      ],
+      "festLinks": [
+        "surti-ghari",
+        "dandiya-raas",
+        "rasda"
+      ],
+      "festMotif": "moon",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AA%B0%E0%AA%A6_%E0%AA%AA%E0%AB%82%E0%AA%B0%E0%AB%8D%E0%AA%A3%E0%AA%BF%E0%AA%AE%E0%AA%BE",
+        "Wikipedia - https://en.wikipedia.org/wiki/Sharada_Purnima",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%B8%E0%AB%8B_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "DeshGujarat - https://deshgujarat.com/2024/10/18/chandi-padvo-celebration-in-surat-today-surtis-consume-ghari-bhusu-worth-crores-of-rupees-on-this-day/"
+      ]
+    },
+    {
+      "id": "vagh-baras",
+      "category": "festivals",
+      "title": {
+        "gu": "વાઘ બારસ",
+        "en": "Vagh Baras"
+      },
+      "about": {
+        "gu": "આસો વદ બારસ — ગુજરાતી પંચાંગમાં ધનતેરસની આગલો દિવસ.",
+        "en": "Aso vad 12, the day before Dhanteras in the Gujarati calendar."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "aso",
+      "festPaksha": "vad",
+      "festTithi": 12,
+      "festGregMonths": [
+        10,
+        11
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "દક્ષિણ ગુજરાતનાં ધોડિયા ગામોમાં ખાસ રીતે",
+        "en": "Kept in its own way in Dhodia villages of South Gujarat"
+      },
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "કેટલાંક ધોડિયા ગામોમાં પુરુષો શરીરે વાઘના પટ્ટા ચીતરે, બીજા ઢોર બને; વાઘ ઢોરની પાછળ દોડે અને રમત પછી આખું ગામ સાથે જમે.",
+          "en": "In some Dhodia villages men paint themselves with tiger stripes and others play the cattle; the tiger chases the herd, and the village eats together after the game."
+        },
+        {
+          "gu": "દિવાળીના પાંચ દિવસ ધોડિયા સમાજ ઘેરિયા નૃત્ય કરે છે.",
+          "en": "Through the five days of Diwali, the Dhodia dance the gheriya."
+        }
+      ],
+      "festLinks": [
+        "dera-nritya",
+        "gheriya"
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%B8%E0%AB%8B",
+        "Wikipedia - https://en.wikipedia.org/wiki/Dhodia_people"
+      ]
+    },
+    {
+      "id": "dhanteras",
+      "category": "festivals",
+      "title": {
+        "gu": "ધનતેરસ",
+        "en": "Dhanteras"
+      },
+      "about": {
+        "gu": "આસો વદ તેરસ, દિવાળીના બે દિવસ પહેલાં. ઘર, દુકાન અને ઓફિસ દીવાથી ઝળહળે છે.",
+        "en": "Aso vad 13, two days before Diwali. Homes, shops and offices are lit with lamps."
+      },
+      "significance": {
+        "gu": "ધનની પૂજાનો દિવસ: ધન-ધાન્ય સમૃદ્ધિના દેવ કુબેર અને લક્ષ્મીજીની પૂજા.",
+        "en": "A day to worship wealth: Lakshmi and Kubera, god of riches."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "aso",
+      "festPaksha": "vad",
+      "festTithi": 13,
+      "festGregMonths": [
+        10,
+        11
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ઘર આગળ રંગોળી, જેમાં લક્ષ્મીજીનાં પગલાં ખાસ દોરાય.",
+          "en": "Rangoli at the door, with Lakshmi's footprints drawn in."
+        },
+        {
+          "gu": "નવું ધન, ખાસ તો સોનું-ચાંદી ખરીદવું શુકનવંતું.",
+          "en": "Buying something new, above all gold or silver, is lucky."
+        },
+        {
+          "gu": "ધનની અને કુબેરની પૂજા.",
+          "en": "Worship of wealth and of Kubera."
+        }
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A7%E0%AA%A8%E0%AA%A4%E0%AB%87%E0%AA%B0%E0%AA%B6",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%B8%E0%AB%8B_%E0%AA%B5%E0%AA%A6_%E0%AB%A7%E0%AB%A9",
+        "Wikipedia - https://en.wikipedia.org/wiki/Dhanteras"
+      ]
+    },
+    {
+      "id": "kali-chaudas",
+      "category": "festivals",
+      "title": {
+        "gu": "કાળી ચૌદસ",
+        "en": "Kali Chaudas"
+      },
+      "about": {
+        "gu": "દિવાળીની આગલી રાત, આસો વદ ચૌદસ. બીજાં રાજ્યોમાં એને નરક ચતુર્દશી કહે છે.",
+        "en": "The night before Diwali, Aso vad 14. Elsewhere it is called Naraka Chaturdashi."
+      },
+      "history": {
+        "gu": "હિંદુ ગ્રંથો પ્રમાણે આ દિવસે કૃષ્ણ અને સત્યભામાએ નરકાસુરનો વધ કર્યો હતો.",
+        "en": "Hindu texts tell that Krishna and Satyabhama killed the demon Narakasura on this day."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "aso",
+      "festPaksha": "vad",
+      "festTithi": 14,
+      "festGregMonths": [
+        10,
+        11
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festFoods": [
+        {
+          "gu": "દૂધપાક",
+          "en": "Doodhpak"
+        }
+      ],
+      "festLinks": [
+        "doodhpak",
+        "gheriya"
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%B8%E0%AB%8B_%E0%AA%B5%E0%AA%A6_%E0%AB%A7%E0%AB%AA",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AA%BF%E0%AA%B5%E0%AA%BE%E0%AA%B3%E0%AB%80",
+        "Wikipedia - https://en.wikipedia.org/wiki/Naraka_Chaturdashi",
+        "theroute2roots.com - https://www.theroute2roots.com/tis-the-season-desai-vada-doodh-paak-and-puri/"
+      ]
+    },
+    {
+      "id": "diwali",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "દિવાળી",
+        "en": "Diwali"
+      },
+      "about": {
+        "gu": "આસો વદ અમાસ — ગુજરાતી વર્ષનો છેલ્લો દિવસ. કોડિયામાં દીવા, આંગણે રંગોળી અને વેપારીઓનું ચોપડા પૂજન.",
+        "en": "Aso vad amas, the last day of the Gujarati year: clay lamps, rangoli at every door, and the merchants' worship of their account books."
+      },
+      "history": {
+        "gu": "ગુજરાત જેવાં પશ્ચિમનાં રાજ્યોમાં દિવાળી વર્ષનો અંત અને નવા વર્ષનો આરંભ છે. વેપારી સમુદાયો દિવાળીએ નવું નાણાકીય વર્ષ શરૂ કરી નવા ચોપડા ખોલે છે; હિસાબ-કિતાબના દેવ કુબેર અને લક્ષ્મીની પૂજા થાય છે.",
+        "en": "In western states such as Gujarat, Diwali closes the old year and opens the new. Merchant communities start their financial year and open new account books, worshipping Lakshmi and Kubera, the god of bookkeeping and wealth."
+      },
+      "significance": {
+        "gu": "માટીના કોડિયામાં રૂની દિવેટ મૂકી પ્રગટાવાતો દીવો — માનવીની અંદરના દુર્ગુણો પર સદ્ગુણોના વિજયનું પ્રતીક.",
+        "en": "The clay lamp with its cotton wick stands for the victory of good over the faults within us."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "aso",
+      "festPaksha": "vad",
+      "festTithi": 15,
+      "festGregMonths": [
+        10,
+        11
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ઘરમાં અને આંગણે દીવા, આગળ રંગોળી.",
+          "en": "Lamps through the house and courtyard, rangoli at the door."
+        },
+        {
+          "gu": "ચોપડા પૂજન — નવા ચોપડાની પૂજા.",
+          "en": "Chopda pujan: worship of the new account books."
+        },
+        {
+          "gu": "નવાં કપડાં, મીઠાઈ અને ફરસાણની આપ-લે.",
+          "en": "New clothes, and sweets and farsan shared with everyone."
+        },
+        {
+          "gu": "આતશબાજી.",
+          "en": "Fireworks."
+        }
+      ],
+      "festFoods": [
+        {
+          "gu": "ચોળાફળી",
+          "en": "Chorafali"
+        },
+        {
+          "gu": "મગસ",
+          "en": "Magas"
+        },
+        {
+          "gu": "ઘૂઘરા",
+          "en": "Ghughra"
+        }
+      ],
+      "festWords": [
+        {
+          "gu": "ચોપડા પૂજન — હિસાબના ચોપડાની પૂજા",
+          "en": "chopda pujan: worship of the account books"
+        },
+        {
+          "gu": "કોડિયું — માટીનો નાનો દીવો",
+          "en": "kodiyu: a small clay lamp"
+        }
+      ],
+      "festLinks": [
+        "chorafali",
+        "magas",
+        "ghughra",
+        "bestu-varas",
+        "adivasi-talwar",
+        "vasava-nritya"
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AA%BF%E0%AA%B5%E0%AA%BE%E0%AA%B3%E0%AB%80",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%B8%E0%AB%8B_%E0%AA%B5%E0%AA%A6_%E0%AB%A6%29%29",
+        "Wikipedia - https://en.wikipedia.org/wiki/Diwali",
+        "Wikipedia - https://en.wikipedia.org/wiki/Sal_Mubarak",
+        "Wikipedia - https://en.wikipedia.org/wiki/Gujarati_cuisine"
+      ]
+    },
+    {
+      "id": "bestu-varas",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "બેસતું વર્ષ",
+        "en": "Bestu Varas, Gujarati New Year"
+      },
+      "about": {
+        "gu": "દિવાળી પછીનો દિવસ, કારતક સુદ એકમ — ગુજરાતી નવું વર્ષ. મહિનાનો પહેલો દિવસ \"બેસતો મહિનો\" કહેવાય, એમ વર્ષનો પહેલો દિવસ બેસતું વર્ષ.",
+        "en": "The day after Diwali, Kartak sud 1, is the Gujarati New Year. Just as a month's first day is \"besto mahino\", the year's first day is Bestu Varas."
+      },
+      "history": {
+        "gu": "જૈન પરંપરામાં દિવાળી પછીનો દિવસ ભગવાન મહાવીરના નિર્વાણથી ગણાતા વીર નિર્વાણ સંવતનો આરંભ છે. ગુજરાતમાં આ નવા વર્ષના વ્યાપક સ્વીકારનો શ્રેય જૈન આચાર્ય હેમચંદ્રને અપાય છે.",
+        "en": "For Jains it begins the Vira Nirvana Samvat, counted from Mahavira's nirvana. Historians credit the Jain scholar Hemachandra with spreading this New Year in Gujarat."
+      },
+      "significance": {
+        "gu": "આ દિવસથી વિક્રમ સંવત અને જૈન વીર સંવતનું નવું વર્ષ શરૂ થાય છે. ગુજરાતીઓ માટે એ સાંસ્કૃતિક અને નાણાકીય, બંને રીતે નવું વર્ષ છે.",
+        "en": "Both the Vikram Samvat and the Jain Vir Samvat start a new year today. For Gujaratis it is a new year in culture and in business alike."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 1,
+      "festGregMonths": [
+        10,
+        11
+      ],
+      "festFaiths": [
+        "hindu",
+        "jain"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "આટલાદરા, વડોદરા — ૨૦૧૯ની દિવાળીએ અહીંના બીએપીએસ મંદિરે ૩૫૦૦થી વધુ શાકાહારી વાનગીઓનો અન્નકૂટ ધરાવાયો, જે ગિનેસ વિશ્વ વિક્રમ બન્યો.",
+          "en": "Atladra, Vadodara: at Diwali 2019 the BAPS temple here offered an annakut of over 3,500 vegetarian dishes, a Guinness world record."
+        }
+      ],
+      "festRituals": [
+        {
+          "gu": "નવાં કપડાં પહેરી વડીલોને પગે લાગી આશીર્વાદ લેવા.",
+          "en": "New clothes, and touching elders' feet for their blessings."
+        },
+        {
+          "gu": "મંદિરે દર્શન; મંદિરોમાં અન્નકૂટ.",
+          "en": "Temple visits; temples offer the annakut, a mountain of food."
+        },
+        {
+          "gu": "મીઠાઈ અને શુભેચ્છાની આપ-લે, ઘરે ઘરે મળવા જવું.",
+          "en": "Sweets and wishes exchanged, visits from house to house."
+        }
+      ],
+      "festWords": [
+        {
+          "gu": "અન્નકૂટ — ભગવાનને ધરાવાતો વાનગીઓનો ઢગલો",
+          "en": "annakut: a mountain of dishes offered to God"
+        }
+      ],
+      "festGreeting": {
+        "gu": "સાલ મુબારક! નૂતન વર્ષાભિનંદન!",
+        "en": "Saal Mubarak! Nutan Varshabhinandan! (A blessed new year!)"
+      },
+      "festMotif": "toran",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AC%E0%AB%87%E0%AA%B8%E0%AA%A4%E0%AB%81_%E0%AA%B5%E0%AA%B0%E0%AB%8D%E0%AA%B7",
+        "Wikipedia - https://en.wikipedia.org/wiki/Sal_Mubarak",
+        "Wikipedia - https://en.wikipedia.org/wiki/Balipratipada",
+        "Wikipedia - https://en.wikipedia.org/wiki/Diwali",
+        "Wikipedia - https://en.wikipedia.org/wiki/Govardhan_Puja",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7",
+        "Wikipedia - https://en.wikipedia.org/wiki/Govardhan_Puja"
+      ]
+    },
+    {
+      "id": "bhai-bij",
+      "category": "festivals",
+      "title": {
+        "gu": "ભાઈબીજ",
+        "en": "Bhai Bij"
+      },
+      "about": {
+        "gu": "કારતક સુદ બીજ. ગુજરાતમાં બહેન ભાઈને પોતાને ઘેર જમવા નોતરે છે.",
+        "en": "Kartak sud 2. In Gujarat a sister invites her brother home for a meal."
+      },
+      "history": {
+        "gu": "કથા પ્રમાણે યમુના યમરાજનાં બહેન છે, અને આ દિવસે યમરાજ બહેન યમુનાને ઘેર જમવા ગયા હતા.",
+        "en": "In the old story Yamuna is the sister of Yama, god of death, and on this day Yama went to her home to eat."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 2,
+      "festGregMonths": [
+        10,
+        11
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "બહેન ભાઈના લાંબા આયુષ્ય અને સુખ માટે પ્રાર્થના કરે.",
+          "en": "The sister prays for her brother's long and happy life."
+        },
+        {
+          "gu": "ભાઈ બહેનને ત્યાં જમે અને ભેટ આપે.",
+          "en": "The brother eats at her home and gives her a gift."
+        }
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AA%BE%E0%AA%88%E0%AA%AC%E0%AB%80%E0%AA%9C",
+        "Wikipedia - https://en.wikipedia.org/wiki/Bhai_Dooj"
+      ]
+    },
+    {
+      "id": "labh-pancham",
+      "category": "festivals",
+      "title": {
+        "gu": "લાભ પાંચમ",
+        "en": "Labh Pancham"
+      },
+      "about": {
+        "gu": "કારતક સુદ પાંચમ. દિવાળીની રજાઓ પછી ગુજરાતના વેપારીઓ આ દિવસે મુહૂર્ત કરીને દુકાન-ધંધો ફરી શરૂ કરે છે.",
+        "en": "Kartak sud 5. After the Diwali holidays, Gujarat's shopkeepers reopen their business on this day with an auspicious start, the muhurat."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 5,
+      "festGregMonths": [
+        10,
+        11
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festWords": [
+        {
+          "gu": "મુહૂર્ત — શુભ ઘડીએ કામની શરૂઆત",
+          "en": "muhurat: starting work at an auspicious moment"
+        }
+      ],
+      "festMotif": "toran",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B2%E0%AA%BE%E0%AA%AD%E0%AA%AA%E0%AA%BE%E0%AA%82%E0%AA%9A%E0%AA%AE",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%AB",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AA%BF%E0%AA%B5%E0%AA%BE%E0%AA%B3%E0%AB%80"
+      ]
+    },
+    {
+      "id": "jalaram-jayanti",
+      "category": "festivals",
+      "title": {
+        "gu": "જલારામ જયંતી",
+        "en": "Jalaram Jayanti"
+      },
+      "location": {
+        "gu": "વીરપુર, રાજકોટ જિલ્લો",
+        "en": "Virpur, Rajkot district"
+      },
+      "about": {
+        "gu": "સંત જલારામ બાપાનો જન્મદિવસ, કારતક સુદ સાતમ. તેમનો જન્મ સંવત ૧૮૫૬ (ઈ.સ. ૧૭૯૯)માં વીરપુરમાં થયો હતો.",
+        "en": "The birthday of the saint Jalaram Bapa, Kartak sud 7. He was born at Virpur in Samvat 1856 (1799)."
+      },
+      "significance": {
+        "gu": "જલારામ બાપા ભગવાન રામના ભક્ત હતા અને જીવનભર યાત્રાળુઓ, સંતો અને સાધુઓની સેવામાં રહ્યા.",
+        "en": "Jalaram Bapa was a devotee of Rama who spent his life serving pilgrims, saints and wandering monks."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 7,
+      "festGregMonths": [
+        10,
+        11
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "વીરપુર — જલારામ મંદિરનું અન્નક્ષેત્ર જે આવે તેને પ્રસાદ તરીકે જમાડે છે; મંદિરે દાન લેવાનું પણ બંધ કર્યું છે.",
+          "en": "Virpur: the Jalaram temple kitchen feeds everyone who comes, free, as prasad; the temple trust no longer accepts donations."
+        }
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%AD",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9C%E0%AA%B2%E0%AA%BE%E0%AA%B0%E0%AA%BE%E0%AA%AE_%E0%AA%AC%E0%AA%BE%E0%AA%AA%E0%AA%BE",
+        "Wikipedia - https://en.wikipedia.org/wiki/Jalaram_Bapa",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AB%80%E0%AA%B0%E0%AA%AA%E0%AB%81%E0%AA%B0_%28%E0%AA%B0%E0%AA%BE%E0%AA%9C%E0%AA%95%E0%AB%8B%E0%AA%9F%29"
+      ]
+    },
+    {
+      "id": "dev-uthi-agiyaras",
+      "category": "festivals",
+      "title": {
+        "gu": "દેવઊઠી અગિયારસ અને તુલસીવિવાહ",
+        "en": "Dev Uthi Agiyaras and Tulsi Vivah"
+      },
+      "about": {
+        "gu": "કારતક સુદ અગિયારસ, પ્રબોધિની એકાદશી: દેવ ઊઠે છે, ચાતુર્માસ પૂરો થાય છે અને તુલસીવિવાહ ઉજવાય છે.",
+        "en": "Kartak sud 11, Prabodhini Ekadashi: the gods awake, the four months of Chaturmas end, and Tulsi Vivah is celebrated."
+      },
+      "significance": {
+        "gu": "અષાઢ સુદ અગિયારસે (દેવપોઢી) વિષ્ણુ ચાર મહિના પોઢે છે; આ દિવસે જાગે છે. તુલસીવિવાહમાં લક્ષ્મીના પ્રતીક તુલસી અને વિષ્ણુ/કૃષ્ણ/શાલિગ્રામના લગ્ન થાય છે.",
+        "en": "Vishnu sleeps for four months from Ashadh sud 11 and wakes today. At Tulsi Vivah, the tulsi plant, a form of Lakshmi, is married to Vishnu as Krishna or the shaligram stone."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 11,
+      "festGregMonths": [
+        11
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ઘરઆંગણાના તુલસી ક્યારાનાં લગ્ન.",
+          "en": "The tulsi plant in the courtyard is married with full ceremony."
+        },
+        {
+          "gu": "ચાતુર્માસ પૂરો થતાં લગ્નની મોસમ ફરી ખૂલે છે.",
+          "en": "With Chaturmas over, the wedding season opens again."
+        }
+      ],
+      "festLinks": [
+        "lili-parikrama",
+        "vautha-melo"
+      ],
+      "festMotif": "toran",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%A7",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A4%E0%AB%81%E0%AA%B2%E0%AA%B8%E0%AB%80%E0%AA%B5%E0%AA%BF%E0%AA%B5%E0%AA%BE%E0%AA%B9",
+        "Wikipedia - https://en.wikipedia.org/wiki/Tulasi_Vivaha",
+        "Wikipedia - https://en.wikipedia.org/wiki/Prabodhini_Ekadashi",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%B7%E0%AA%BE%E0%AA%A2_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%A7"
+      ]
+    },
+    {
+      "id": "lili-parikrama",
+      "category": "festivals",
+      "title": {
+        "gu": "ગિરનારની લીલી પરિક્રમા",
+        "en": "Girnar Lili Parikrama"
+      },
+      "location": {
+        "gu": "ગિરનાર, જૂનાગઢ",
+        "en": "Girnar, Junagadh"
+      },
+      "about": {
+        "gu": "દેવઊઠી અગિયારસથી દેવદિવાળી સુધી લાખો યાત્રાળુઓ પગપાળા ગિરનારની જંગલવાટે ફરે છે. લોકભાષામાં એને \"પરકમ્મા\" કે \"લીલી પરકમ્મા\" કહે છે.",
+        "en": "From Dev Uthi Agiyaras to Dev Diwali, lakhs of pilgrims walk the forest path around Mount Girnar. People call it the \"parkamma\", the green parkamma."
+      },
+      "history": {
+        "gu": "પરિક્રમા ક્યારથી શરૂ થઈ એનો પાકો સમય મળતો નથી. પહેલાં ફક્ત સાધુ-સંતો કોઈ સરસામાન વિના ભજન કરતાં કરતાં ફરતા.",
+        "en": "No one knows when it began. In the past only sadhus walked it, carrying nothing, singing bhajans on the way."
+      },
+      "significance": {
+        "gu": "ગિરનાર સંતો-સતીઓની ભૂમિ છે. પરિક્રમામાં જુદા પ્રાંત, રીતરિવાજ અને પહેરવેશના લોકો એક સાથે ચાલે છે.",
+        "en": "Girnar is a land of saints. The walk brings together people of every region, custom and dress."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 11,
+      "festGregMonths": [
+        11
+      ],
+      "festWhen": {
+        "gu": "કારતક સુદ અગિયારસથી દેવદિવાળી (પૂનમ) સુધી.",
+        "en": "From Kartak sud 11 to Dev Diwali, the full moon."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festRegions": [
+        "saurashtra"
+      ],
+      "festRituals": [
+        {
+          "gu": "ભવનાથ તળેટીથી ચાલવાનું શરૂ; જંગલમાં રાતવાસો.",
+          "en": "The walk starts at Bhavnath, at the foot of the hill; nights are spent in the forest."
+        },
+        {
+          "gu": "રસ્તે ભજન અને અન્નક્ષેત્રો.",
+          "en": "Bhajans and free kitchens along the way."
+        }
+      ],
+      "festTips": [
+        {
+          "gu": "લગભગ ૩૨ કિમીનો જંગલનો રસ્તો છે; ગુજરાતમાં ૮ લાખથી વધુ લોકો આ પરિક્રમા કરે છે. સારા બૂટ અને હળવો સામાન રાખો.",
+          "en": "The forest path is about 32 km, and more than 800,000 pilgrims walk it: wear good shoes and travel light."
+        }
+      ],
+      "festMotif": "fair",
+      "mapQuery": "Girnar Taleti Bhavnath Junagadh",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AA%BF%E0%AA%B0%E0%AA%A8%E0%AA%BE%E0%AA%B0",
+        "Wikipedia - https://en.wikipedia.org/wiki/Prabodhini_Ekadashi",
+        "Wikipedia - https://en.wikipedia.org/wiki/Bhavnath"
+      ]
+    },
+    {
+      "id": "vautha-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "વૌઠાનો મેળો",
+        "en": "Vautha Fair"
+      },
+      "location": {
+        "gu": "વૌઠા, ધોળકા તાલુકો, અમદાવાદ જિલ્લો",
+        "en": "Vautha, Dholka taluka, Ahmedabad district"
+      },
+      "about": {
+        "gu": "કારતક સુદ અગિયારસથી દેવદિવાળી સુધી ભરાતો, અમદાવાદ જિલ્લાનો સૌથી મોટો મેળો — \"સપ્તસંગમ\" પર.",
+        "en": "The largest fair of Ahmedabad district, from Kartak sud 11 to Dev Diwali, at the \"Saptasangam\"."
+      },
+      "history": {
+        "gu": "\"સાત નદીનો સંગમ\" ખરેખર તો સાબરમતી અને વાત્રકનો સંગમ છે; પણ એમાં આગળ હાથમતી, ખારી, મેશ્વો, માઝમ અને શેઢી ભળેલી છે, એટલે સાત.",
+        "en": "The \"meeting of seven rivers\" is really the Sabarmati meeting the Vatrak, but they carry the Hathmati, Khari, Meshwo, Mazam and Shedhi, so seven."
+      },
+      "significance": {
+        "gu": "કારતકી પૂનમે સપ્તસંગમમાં સ્નાન પવિત્ર ગણાય છે. કથા છે કે શિવપુત્ર કાર્તિક સ્વામી કારતકી પૂનમે અહીં સ્નાન કરવા આવે છે; અહીં તેમની ચરણપાદુકા પૂજાય છે.",
+        "en": "Bathing at the confluence on Kartak Purnima is held sacred. Legend says Kartik Swami, Shiva's son, comes to bathe here on that day, and his footprints are worshipped."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 11,
+      "festDays": 5,
+      "festGregMonths": [
+        11
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festRegions": [
+        "centralGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "સપ્તસંગમમાં સ્નાન.",
+          "en": "A bath at the Saptasangam."
+        },
+        {
+          "gu": "ગધેડાં અને ઊંટનું બજાર: વણજારા સમાજ ૪૦૦૦થી વધુ ગધેડાં વેચવા લાવે છે, ગળે-પીઠે લાલ, ગુલાબી, કેસરી રંગ ચીતરીને.",
+          "en": "A donkey and camel market: the Vanzara community brings more than 4,000 donkeys, painted red, pink and orange on the neck and back."
+        },
+        {
+          "gu": "મદારી, જાદુગર, નટ, ભવાઈ અને ચકડોળ; રાત્રે ભજન મંડળી.",
+          "en": "Snake charmers, magicians, rope dancers, bhavai and rides; bhajan groups at night."
+        },
+        {
+          "gu": "ભાલ અને નળકાંઠાના લોકો બે-ત્રણ દિવસ પડાવ નાખે છે.",
+          "en": "Families from the Bhal and Nalkantha areas camp for two or three days."
+        }
+      ],
+      "festMotif": "fair",
+      "mapQuery": "Vautha Dholka",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AB%8C%E0%AA%A0%E0%AA%BE%E0%AA%A8%E0%AB%8B_%E0%AA%AE%E0%AB%87%E0%AA%B3%E0%AB%8B",
+        "Wikipedia - https://en.wikipedia.org/wiki/Vautha_fair",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95"
+      ]
+    },
+    {
+      "id": "dev-diwali",
+      "category": "festivals",
+      "title": {
+        "gu": "દેવદિવાળી",
+        "en": "Dev Diwali"
+      },
+      "about": {
+        "gu": "કારતક સુદ પૂનમ — દેવોની દિવાળી, દિવાળી પર્વની પૂર્ણાહુતિ. દિવાળીની જેમ અગિયારસથી પૂનમ સુધી પાંચ દિવસ ઉજવાય છે.",
+        "en": "Kartak Purnima, the Diwali of the gods and the close of the Diwali season, kept like Diwali over five days from the 11th to the full moon."
+      },
+      "significance": {
+        "gu": "માણસો વિશેષ ઉજવણી કરતા નથી, પણ ધાર્મિક મહત્ત્વ ઘણું છે; મંદિરોમાં છપ્પન ભોગ અન્નકૂટ ધરાવાય છે.",
+        "en": "People do not celebrate it loudly, but it is a holy day: temples offer the chhappan bhog annakut of 56 dishes."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festGregMonths": [
+        11
+      ],
+      "festFaiths": [
+        "hindu",
+        "jain",
+        "sikh"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "શામળાજી — કારતકી પૂનમનો મોટો મેળો.",
+          "en": "Shamlaji: the great Kartak Purnima fair."
+        },
+        {
+          "gu": "શુક્લતીર્થ, ભરૂચ — નર્મદા કાંઠે જાત્રા.",
+          "en": "Shuklatirth, Bharuch: a pilgrimage on the Narmada."
+        },
+        {
+          "gu": "પાલીતાણા — જૈન યાત્રા શેત્રુંજય પર.",
+          "en": "Palitana: the Jain yatra up Shatrunjaya."
+        },
+        {
+          "gu": "વૌઠા — મેળાનો છેલ્લો દિવસ.",
+          "en": "Vautha: the last day of the fair."
+        }
+      ],
+      "festRituals": [
+        {
+          "gu": "મંદિરોમાં છપ્પન ભોગ.",
+          "en": "Offerings of 56 dishes in temples."
+        },
+        {
+          "gu": "આ જ દિવસે ગુરુ નાનક જયંતી.",
+          "en": "Guru Nanak Jayanti falls on the same day."
+        }
+      ],
+      "festLinks": [
+        "shamlaji-melo",
+        "palitana-kartiki-yatra",
+        "vautha-melo",
+        "ashva-nritya"
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AB%87%E0%AA%B5%E0%AA%A6%E0%AA%BF%E0%AA%B5%E0%AA%BE%E0%AA%B3%E0%AB%80",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "Wikipedia - https://en.wikipedia.org/wiki/Kartika_Purnima"
+      ]
+    },
+    {
+      "id": "shamlaji-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "શામળાજીનો મેળો",
+        "en": "Shamlaji Fair"
+      },
+      "location": {
+        "gu": "શામળાજી, ભિલોડા તાલુકો, અરવલ્લી જિલ્લો",
+        "en": "Shamlaji, Bhiloda taluka, Aravalli district"
+      },
+      "about": {
+        "gu": "અરવલ્લીના પ્રાચીન યાત્રાધામ શામળાજીમાં ભરાતો વિશાળ મેળો, જેમાં આદિવાસીઓ મોટી સંખ્યામાં આવે છે.",
+        "en": "A huge fair at the ancient pilgrimage town of Shamlaji in the Aravallis, drawing Adivasis in large numbers."
+      },
+      "history": {
+        "gu": "મેળા વિશેનું લોકગીત ખૂબ જાણીતું છે: \"શામળાજીના મેળે રે રણઝણિયું વાગે!\"",
+        "en": "A well-known folk song is about this fair: \"Shamlaji na mele re ranjhaniyu vage!\", at the Shamlaji fair the anklets ring."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 11,
+      "festGregMonths": [
+        11,
+        12
+      ],
+      "festWhen": {
+        "gu": "દેવઊઠી અગિયારસે શરૂ, કારતકી પૂનમે સૌથી મોટો; લગભગ ત્રણ અઠવાડિયાં ચાલે.",
+        "en": "Starts on Dev Uthi Agiyaras, biggest on Kartak Purnima, and runs about three weeks."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "આદિવાસીઓ મોટી સંખ્યામાં",
+        "en": "Large numbers of Adivasis"
+      },
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "મેશ્વો નદીમાં સ્નાનનું વિશેષ મહત્ત્વ.",
+          "en": "Bathing in the Meshwo river is especially meritorious."
+        },
+        {
+          "gu": "શામળિયા ભગવાનનાં દર્શન.",
+          "en": "Darshan of Shamaliya, the dark Lord, at the temple."
+        }
+      ],
+      "festMotif": "fair",
+      "mapQuery": "Shamlaji temple",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AA%BE%E0%AA%AE%E0%AA%B3%E0%AA%BE%E0%AA%9C%E0%AB%80",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "Wikipedia - https://en.wikipedia.org/wiki/Shamlaji"
+      ]
+    },
+    {
+      "id": "palitana-kartiki-yatra",
+      "category": "festivals",
+      "title": {
+        "gu": "પાલીતાણાની કારતકી પૂનમ યાત્રા",
+        "en": "Palitana Kartak Purnima Yatra"
+      },
+      "location": {
+        "gu": "શેત્રુંજય પર્વત, પાલીતાણા, ભાવનગર જિલ્લો",
+        "en": "Shatrunjaya hill, Palitana, Bhavnagar district"
+      },
+      "about": {
+        "gu": "કારતકી પૂનમે હજારો જૈન યાત્રાળુઓ પાલીતાણાના શેત્રુંજય પર્વતની તળેટીમાં ભેગા થાય છે અને શુભ યાત્રા કરે છે.",
+        "en": "On Kartak Purnima thousands of Jain pilgrims gather at the foot of Shatrunjaya at Palitana for the auspicious yatra."
+      },
+      "significance": {
+        "gu": "શેત્રુંજય જૈનોનું સૌથી પવિત્ર તીર્થ ગણાય છે: પહેલા તીર્થંકર ઋષભદેવે અહીં ઉપદેશ આપ્યો હતો. પર્વત પર ૮૬૫ જેટલાં મંદિરો છે.",
+        "en": "Shatrunjaya is held the holiest Jain pilgrimage: Rishabha, the first Tirthankara, preached on its summit. Some 865 temples crown the hill."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festGregMonths": [
+        11
+      ],
+      "festFaiths": [
+        "jain"
+      ],
+      "festRegions": [
+        "saurashtra"
+      ],
+      "festTips": [
+        {
+          "gu": "મંદિરો પર્વતની ટોચે છે; ચઢાણ વહેલી સવારે શરૂ કરવું સારું.",
+          "en": "The temples are at the top of the hill: start the climb early in the morning."
+        }
+      ],
+      "festMotif": "lotus",
+      "mapQuery": "Palitana Shatrunjaya",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Kartika_Purnima",
+        "Wikipedia - https://en.wikipedia.org/wiki/Palitana_temples",
+        "Wikipedia - https://en.wikipedia.org/wiki/Shatrunjaya"
+      ]
+    },
+    {
+      "id": "guru-nanak-jayanti",
+      "category": "festivals",
+      "title": {
+        "gu": "ગુરુ નાનક જયંતી",
+        "en": "Guru Nanak Jayanti"
+      },
+      "about": {
+        "gu": "શીખ ધર્મના પ્રથમ ગુરુ, ગુરુ નાનકદેવનો પ્રકાશ પર્વ, કારતક સુદ પૂનમ — દેવદિવાળીના દિવસે.",
+        "en": "The birth festival of Guru Nanak, first Guru of the Sikhs, on Kartak Purnima, the same day as Dev Diwali."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festGregMonths": [
+        11
+      ],
+      "festFaiths": [
+        "sikh"
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95",
+        "Wikipedia - https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab"
+      ]
+    },
+    {
+      "id": "uttarayan",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "ઉત્તરાયણ",
+        "en": "Uttarayan"
+      },
+      "about": {
+        "gu": "સૂર્ય મકર રાશિમાં પ્રવેશે એ દિવસે ગુજરાતનું આખું આકાશ પતંગોથી ભરાઈ જાય છે — સવાર પડતાં પહેલાંથી મોડી રાત સુધી. કામકાજ બંધ, સૌ ધાબે.",
+        "en": "When the sun enters Capricorn, Gujarat's sky fills with kites from before dawn until long after dark. Work stops and everyone goes up to the rooftops."
+      },
+      "history": {
+        "gu": "પતંગ ભારતમાં કદાચ પર્શિયાથી આવેલા વેપારીઓ સાથે કે ચીનથી આવેલા બૌદ્ધ યાત્રીઓ સાથે આવ્યો. ગુજરાતમાં હિંદુ અને મુસ્લિમ સંસ્કૃતિ ઊંડે ભળી છે, અને હિંદુ તહેવાર ઉજવવા પતંગ ઉડાડવાની રીત ત્યાંથી જ આવી હશે. આ પરંપરા ક્યારથી શરૂ થઈ એ કોઈ ચોક્કસ જાણતું નથી.",
+        "en": "Kites probably reached India with Muslim traders from Persia or Buddhist pilgrims from China. In Gujarat Hindu and Muslim cultures blended deeply, which is likely how kites came to celebrate a Hindu festival. No one knows exactly when it began."
+      },
+      "significance": {
+        "gu": "ઉત્તરાયણ એટલે \"ઉત્તરમાં ગમન\": સૂર્ય ઉત્તર તરફ ખસવાનું શરૂ કરે, શિયાળો ઉનાળા તરફ વળે. મકરસંક્રાંતિ કૃષક તહેવાર પણ છે — પાકની લણણી સાથે જોડાયેલો. દાનનો મહિમા છે.",
+        "en": "Uttarayan means \"the northward journey\": the sun begins to move north and winter turns towards summer. Makar Sankranti is also a harvest festival, and a day for giving."
+      },
+      "festKind": "parv",
+      "festCalendar": "solar",
+      "festDays": 2,
+      "festGregMonths": [
+        1
+      ],
+      "festWhen": {
+        "gu": "મકરસંક્રાંતિ, સામાન્ય રીતે ૧૪ જાન્યુઆરી; બીજો દિવસ વાસી ઉત્તરાયણ. ગુજરાતમાં બે દિવસની જાહેર રજા.",
+        "en": "Makar Sankranti, usually 14 January, with Vasi Uttarayan the next day: a two-day public holiday in Gujarat."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "અમદાવાદ — ગુજરાતની \"પતંગ રાજધાની\"; જૂના શહેરનું પતંગ બજાર અને સાબરમતી રિવરફ્રન્ટ.",
+          "en": "Ahmedabad, Gujarat's kite capital: the Patang Bazaar of the old city and the Sabarmati Riverfront."
+        },
+        {
+          "gu": "સુરત, વડોદરા, રાજકોટ, નડિયાદ, ડાકોર — જ્યાં જુઓ ત્યાં પતંગ.",
+          "en": "Surat, Vadodara, Rajkot, Nadiad, Dakor: kites everywhere."
+        }
+      ],
+      "festRituals": [
+        {
+          "gu": "સવારે પાંચ વાગ્યાથી ધાબે ચઢી પવન પ્રમાણે પતંગ ચગાવવા અને પડોશીના પેચ કાપવા.",
+          "en": "Up on the roof from 5 am to fly in the dawn wind and cut the neighbours' kites."
+        },
+        {
+          "gu": "રાત્રે સફેદ પતંગ અને ટુક્કલ — પતંગ સાથે બાંધેલાં કાગળનાં ફાનસ.",
+          "en": "At night: white kites and tukkals, paper lanterns tied in a line to the kite string."
+        },
+        {
+          "gu": "તલ અને છડેલા ધાન્યની મીઠાઈ બનાવી દાન કરવું; ઘઉંની ઘૂઘરી ગાયોને ખવડાવવી.",
+          "en": "Sweets of sesame and husked grain are made and given away; boiled wheat (ghughri) is fed to cows."
+        },
+        {
+          "gu": "ઘઉં, બાજરી કે જુવાર છડીને ખીચડો બનાવી બહેન-દીકરીને જમાડવો પુણ્યનું કામ મનાય છે.",
+          "en": "Feeding sisters and daughters khichdo of husked wheat, millet or sorghum is held to bring merit."
+        }
+      ],
+      "festFoods": [
+        {
+          "gu": "ઊંધિયું",
+          "en": "Undhiyu"
+        },
+        {
+          "gu": "ખીચડો",
+          "en": "Khichdo"
+        },
+        {
+          "gu": "તલ સાંકળી (તલ-ગોળ) અને ચીકી",
+          "en": "Tal sankli (sesame and jaggery) and chikki"
+        },
+        {
+          "gu": "લાડુ અને સુરતી જાંબુ",
+          "en": "Laddoos and Surti jamun"
+        }
+      ],
+      "festWords": [
+        {
+          "gu": "\"કાપ્યો છે!\" \"એ કાટ્ટા!\" — પેચ કાપ્યાની બૂમ",
+          "en": "\"Kapyo chhe!\", \"E katta!\": the cry when you cut a kite"
+        },
+        {
+          "gu": "\"લપેટ લપેટ\" — હારેલાને ચીડવવાની બૂમ",
+          "en": "\"Lapet lapet!\": the teasing cry, roll up your string"
+        },
+        {
+          "gu": "માંજો — ગુંદર અને કાચ પાયેલી ધારદાર દોરી",
+          "en": "manjo: kite string coated with glue and powdered glass"
+        },
+        {
+          "gu": "ફિરકી — દોરી વીંટવાની ચરખી",
+          "en": "firki: the spool for the string"
+        },
+        {
+          "gu": "ટુક્કલ — પતંગ સાથે ઉડાડાતું કાગળનું ફાનસ",
+          "en": "tukkal: a paper lantern flown on the kite string"
+        },
+        {
+          "gu": "વાસી ખીહર / વાસી ઉત્તરાયણ — બીજો દિવસ",
+          "en": "vasi khihar, vasi Uttarayan: the second day"
+        }
+      ],
+      "festTips": [
+        {
+          "gu": "ઉત્તરાયણના અઠવાડિયા પહેલાં અમદાવાદનું પતંગ બજાર ચોવીસ કલાક ખુલ્લું રહે છે.",
+          "en": "In the week before, Ahmedabad's kite market stays open 24 hours."
+        },
+        {
+          "gu": "માંજો ધારદાર હોય છે: ટુ-વ્હીલર પર ગળે રક્ષણ રાખો, અને પક્ષીઓનું ધ્યાન રાખો.",
+          "en": "Manjo is sharp: protect your neck on a two-wheeler, and watch out for birds."
+        }
+      ],
+      "festLinks": [
+        "undhiyu",
+        "tikho-khichdo",
+        "kite-festival",
+        "uttarardh-mahotsav"
+      ],
+      "festMotif": "kite",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/international-kite-festival.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/International_Kite_Festival_in_Gujarat_%E2%80%93_Uttarayan",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%95%E0%AA%B0_%E0%AA%B8%E0%AA%82%E0%AA%95%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%82%E0%AA%A4%E0%AA%BF",
+        "Wikipedia - https://en.wikipedia.org/wiki/Makar_Sankranti",
+        "Wikipedia - https://en.wikipedia.org/wiki/Uttarayana",
+        "Gujarat Tourism, Gujarati cuisine - https://gujarattourism.com/gujarati-cuisines/undhiyu.html"
+      ]
+    },
+    {
+      "id": "kite-festival",
+      "category": "festivals",
+      "title": {
+        "gu": "આંતરરાષ્ટ્રીય પતંગ મહોત્સવ",
+        "en": "International Kite Festival"
+      },
+      "location": {
+        "gu": "સાબરમતી રિવરફ્રન્ટ, અમદાવાદ",
+        "en": "Sabarmati Riverfront, Ahmedabad"
+      },
+      "about": {
+        "gu": "ગુજરાત સરકાર ઉત્તરાયણને આંતરરાષ્ટ્રીય ઉત્સવ તરીકે ઊજવે છે, જેમાં દુનિયાભરના પતંગબાજો આવે છે. ૨૦૧૨માં ૪૨ દેશોના પતંગબાજો આવ્યા હતા.",
+        "en": "The Government of Gujarat hosts Uttarayan as an international event, with kite flyers from around the world; 42 countries took part in 2012."
+      },
+      "history": {
+        "gu": "૨૦૨૬માં ઉત્સવ ૧૦ જાન્યુઆરીથી રાજકોટ, સુરત અને ધોળાવીરાથી શરૂ થઈ શિવરાજપુર, એકતાનગર અને વડનગર થઈ અમદાવાદ પહોંચ્યો, જ્યાં સાબરમતી રિવરફ્રન્ટ મુખ્ય સ્થળ રહ્યું.",
+        "en": "In 2026 it began on 10 January in Rajkot, Surat and Dholavira, moved through Shivrajpur, Ektanagar and Vadnagar, and centred on the Sabarmati Riverfront in Ahmedabad."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festGregMonths": [
+        1
+      ],
+      "festWhen": {
+        "gu": "ઉત્તરાયણ પહેલાંના દિવસોમાં; તારીખો ગુજરાત ટુરિઝમ દર વર્ષે જાહેર કરે છે.",
+        "en": "In the days before Uttarayan; Gujarat Tourism announces the dates each year."
+      },
+      "festRegions": [
+        "centralGujarat",
+        "saurashtra",
+        "southGujarat",
+        "kutch",
+        "northGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "દુનિયાભરના પતંગબાજોનું પ્રદર્શન.",
+          "en": "Displays by kite flyers from around the world."
+        },
+        {
+          "gu": "પતંગના ઇતિહાસનો થીમ પેવેલિયન, હસ્તકલા બજાર અને ખાણીપીણી.",
+          "en": "A theme pavilion on the history of kites, a handicraft market and food stalls."
+        }
+      ],
+      "festLinks": [
+        "uttarayan"
+      ],
+      "festMotif": "kite",
+      "mapQuery": "Sabarmati Riverfront Ahmedabad",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/international-kite-festival.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/International_Kite_Festival_in_Gujarat_%E2%80%93_Uttarayan"
+      ]
+    },
+    {
+      "id": "saptak",
+      "category": "festivals",
+      "title": {
+        "gu": "સપ્તક સંગીત મહોત્સવ",
+        "en": "Saptak Festival of Music"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "અમદાવાદમાં સપ્તક સ્કૂલ ઓફ મ્યુઝિક દ્વારા યોજાતો તેર દિવસનો શાસ્ત્રીય સંગીત મહોત્સવ.",
+        "en": "A thirteen-day festival of Indian classical music in Ahmedabad, run by the Saptak School of Music."
+      },
+      "history": {
+        "gu": "૧૯૮૦માં નંદન મહેતા અને મંજુ મહેતા સહિતના સંગીતપ્રેમીઓએ શરૂ કર્યો; ઉદ્ઘાટન પંડિત રવિશંકર અને પંડિત કિશન મહારાજે કર્યું. એક દિવસના કાર્યક્રમમાંથી ૨૦૧૦ સુધીમાં ૧૩ દિવસમાં ૧૩૦થી વધુ કલાકારો સુધી પહોંચ્યો.",
+        "en": "Started in 1980 by Nandan Mehta, Manju Mehta and friends, and opened by Pandit Ravi Shankar and Pandit Kishan Maharaj. A one-day event grew to more than 130 musicians over 13 days by 2010."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festDays": 13,
+      "festGregMonths": [
+        1
+      ],
+      "festWhen": {
+        "gu": "દર વર્ષે ૧ થી ૧૩ જાન્યુઆરી.",
+        "en": "1 to 13 January every year."
+      },
+      "festRegions": [
+        "centralGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "શાસ્ત્રીય ગાયન-વાદન, ઉપરાંત લોકસંગીત, શાસ્ત્રીય નૃત્ય અને ઠુમરી જેવાં ઉપશાસ્ત્રીય સ્વરૂપો.",
+          "en": "Classical music, along with folk music, classical dance and semi-classical forms such as thumri."
+        }
+      ],
+      "festMotif": "drum",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Saptak_Annual_Festival_of_Music"
+      ]
+    },
+    {
+      "id": "uttarardh-mahotsav",
+      "category": "festivals",
+      "title": {
+        "gu": "ઉત્તરાર્ધ મહોત્સવ, મોઢેરા",
+        "en": "Uttarardh Mahotsav, Modhera"
+      },
+      "location": {
+        "gu": "સૂર્ય મંદિર, મોઢેરા, મહેસાણા જિલ્લો",
+        "en": "Sun Temple, Modhera, Mehsana district"
+      },
+      "about": {
+        "gu": "સોલંકી યુગના મોઢેરા સૂર્ય મંદિરના પ્રાંગણમાં ત્રણ દિવસનો શાસ્ત્રીય નૃત્ય મહોત્સવ. રંગીન પ્રકાશમાં કોતરણીવાળું મંદિર નર્તકોની પશ્ચાદભૂ બને છે.",
+        "en": "A three-day dance festival in the grounds of the Solanki-era Sun Temple at Modhera, its carved stone lit up behind the dancers."
+      },
+      "history": {
+        "gu": "ગુજરાત પ્રવાસન નિગમ ૧૯૯૨થી આ મહોત્સવ યોજે છે. એનું નામ સૂર્યની ખગોળીય સ્થિતિ પરથી પડ્યું છે.",
+        "en": "The Tourism Corporation of Gujarat has held it since 1992. Its name comes from the sun's position in the sky at this time of year."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festDays": 3,
+      "festGregMonths": [
+        1
+      ],
+      "festWhen": {
+        "gu": "ઉત્તરાયણ પછી, જાન્યુઆરીના ત્રીજા સપ્તાહાંતે ત્રણ દિવસ.",
+        "en": "Three days on the third weekend of January, after Uttarayan."
+      },
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "દેશભરનાં નૃત્યવૃંદો પોતાનાં શાસ્ત્રીય અને પ્રાદેશિક નૃત્યો રજૂ કરે છે.",
+          "en": "Dance troupes from across India perform classical and regional forms."
+        }
+      ],
+      "festLinks": [
+        "uttarayan"
+      ],
+      "festMotif": "sun",
+      "mapQuery": "Sun Temple Modhera",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/modhera-dance-festival.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Sun_Temple%2C_Modhera"
+      ]
+    },
+    {
+      "id": "vasant-panchami",
+      "category": "festivals",
+      "title": {
+        "gu": "વસંત પંચમી",
+        "en": "Vasant Panchami"
+      },
+      "about": {
+        "gu": "મહા સુદ પાંચમ — વસંત ઋતુનો પહેલો દિવસ અને સરસ્વતી પૂજનનો દિવસ.",
+        "en": "Maha sud 5: the first day of spring, and the day to worship Saraswati."
+      },
+      "significance": {
+        "gu": "સરસ્વતી વિદ્યા, સંગીત અને કળાની દેવી છે; સરસવનાં પીળાં ફૂલ ખીલે એ ઋતુ. ઘણાં પરિવારો આ દિવસે નાનાં બાળકોને પહેલા અક્ષર લખાવે છે.",
+        "en": "Saraswati is the goddess of learning, music and the arts, and it is the season of yellow mustard flowers. Many families have small children write their first letters today."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "maha",
+      "festPaksha": "sud",
+      "festTithi": 5,
+      "festGregMonths": [
+        1,
+        2
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "વિષ્ણુ, કૃષ્ણ, રાધા અને સરસ્વતીને પીળાં વસ્ત્રો અને ફૂલોથી શણગારી પૂજા.",
+          "en": "Vishnu, Krishna, Radha and Saraswati are dressed in yellow and decked with flowers for worship."
+        },
+        {
+          "gu": "કચ્છમાં ફૂલો અને આંબાનાં પાનના ગુચ્છ-હાર ભેટ આપવાનો રિવાજ — પ્રેમ અને આતુરતાનો તહેવાર.",
+          "en": "In Kutch, bouquets and garlands of flowers set with mango leaves are given as gifts: a festival of love and longing."
+        }
+      ],
+      "festMotif": "toran",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AA%B8%E0%AA%82%E0%AA%A4%E0%AA%AA%E0%AA%82%E0%AA%9A%E0%AA%AE%E0%AB%80",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AA%BE_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%AB",
+        "Wikipedia - https://en.wikipedia.org/wiki/Vasant_Panchami"
+      ]
+    },
+    {
+      "id": "mahashivratri",
+      "category": "festivals",
+      "title": {
+        "gu": "મહાશિવરાત્રી",
+        "en": "Maha Shivratri"
+      },
+      "about": {
+        "gu": "મહા વદ ચૌદસ — ભગવાન શિવની મહારાત્રી. લોકો ઉપવાસ અને આખી રાત જાગરણ કરે છે.",
+        "en": "Maha vad 14, the great night of Shiva. People fast and keep vigil all night."
+      },
+      "history": {
+        "gu": "કથા પ્રમાણે આ દિવસે શિવ અને પાર્વતીનાં લગ્ન થયાં હતાં.",
+        "en": "Tradition holds that Shiva married Parvati on this day."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "maha",
+      "festPaksha": "vad",
+      "festTithi": 14,
+      "festGregMonths": [
+        2,
+        3
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "ભવનાથ, જૂનાગઢ — નાગા બાવાઓનું સરઘસ અને મેળો.",
+          "en": "Bhavnath, Junagadh: the procession of Naga sadhus and the great fair."
+        },
+        {
+          "gu": "સોમનાથ — બાર જ્યોતિર્લિંગમાં પહેલું; મહાશિવરાત્રી પર્વમાં રોજ ૧૦,૦૦૦ દીવા અને રંગોળી.",
+          "en": "Somnath, first of the twelve jyotirlingas: at the Mahashivratri Parv, 10,000 lamps and rangolis every day."
+        },
+        {
+          "gu": "મોઢેરા — મંદિરોમાં નૃત્ય ઉત્સવોની જૂની પરંપરા.",
+          "en": "Modhera: an old home of temple dance festivals."
+        }
+      ],
+      "festRituals": [
+        {
+          "gu": "ઉપવાસ અને રાત્રી જાગરણ.",
+          "en": "Fasting and an all-night vigil."
+        },
+        {
+          "gu": "શિવ મંદિરોમાં પૂજા.",
+          "en": "Worship at Shiva temples."
+        }
+      ],
+      "festLinks": [
+        "bhavnath-melo"
+      ],
+      "festMotif": "flame",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AA%BE_%E0%AA%B5%E0%AA%A6_%E0%AB%A7%E0%AB%AA",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AA%BE",
+        "Wikipedia - https://en.wikipedia.org/wiki/Maha_Shivaratri",
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/somnath-mahashivratri-parv.html",
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/mahashivratri-mela.html"
+      ]
+    },
+    {
+      "id": "bhavnath-melo",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "ભવનાથનો મેળો",
+        "en": "Bhavnath Fair"
+      },
+      "location": {
+        "gu": "ભવનાથ, ગિરનાર તળેટી, જૂનાગઢ",
+        "en": "Bhavnath, at the foot of Girnar, Junagadh"
+      },
+      "about": {
+        "gu": "ગિરનારની તળેટીમાં સુવર્ણરેખા નદીકાંઠે ભવનાથ મહાદેવનો મેળો — ગુજરાતના સૌથી જૂના અને મોટા મેળાઓમાંનો એક. એ ક્યારથી ભરાય છે એ કોઈ જાણતું નથી.",
+        "en": "The fair of Bhavnath Mahadev on the Suvarnarekha river at the foot of Girnar: one of Gujarat's oldest and largest. No one knows how old it is."
+      },
+      "history": {
+        "gu": "સ્કંદ પુરાણની કથા છે કે શિવ-પાર્વતી રથમાં આકાશમાર્ગે જતાં હતાં ત્યારે તેમનું દિવ્ય વસ્ત્ર અહીં મૃગીકુંડ પાસે પડ્યું; એટલે આ \"વસ્ત્રાપથ ક્ષેત્ર\".",
+        "en": "In a Skanda Purana story, a divine garment of Shiva and Parvati fell here near Mrigi Kund as they flew past in their chariot, making it a holy site."
+      },
+      "significance": {
+        "gu": "માન્યતા છે કે મહાશિવરાત્રીની રાત્રે ભગવાન શિવ પોતે ભવનાથ પધારે છે. આહીર અને મેર સમાજ માટે આ શ્રદ્ધાનું સ્થાન છે.",
+        "en": "Devotees believe Shiva himself visits Bhavnath on the night of Mahashivratri. It is a place of faith for the Ahir and Mer communities."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "maha",
+      "festPaksha": "vad",
+      "festTithi": 9,
+      "festDays": 5,
+      "festGregMonths": [
+        2,
+        3
+      ],
+      "festWhen": {
+        "gu": "મહાશિવરાત્રીની મધ્યરાત્રિએ પૂરો થતો લગભગ પાંચ દિવસનો મેળો. શરૂઆત મહા વદ નોમે (કેટલાક સ્રોત અગિયારસ કહે છે).",
+        "en": "About five days, ending at midnight on Mahashivratri. It begins on Maha vad 9 (some sources say vad 11)."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festRegions": [
+        "saurashtra"
+      ],
+      "festRituals": [
+        {
+          "gu": "મહા વદ નોમે ભવનાથ મંદિર પર ધજા ચડે છે અને મેળો શરૂ થાય છે.",
+          "en": "On Maha vad 9 the flag is raised over the Bhavnath temple and the fair begins."
+        },
+        {
+          "gu": "હાથી પર બેઠેલા, શંખ ફૂંકતા નાગા બાવાઓનું સરઘસ, આગળ પાલખીમાં દત્તાત્રેય.",
+          "en": "Naga sadhus process on elephants, blowing conches, behind Dattatreya in a palanquin."
+        },
+        {
+          "gu": "શિવરાત્રીની મધ્યરાત્રિએ નાગા બાવાઓનું મૃગીકુંડમાં સ્નાન અને મહાપૂજા.",
+          "en": "At midnight on Shivratri the Naga sadhus bathe in Mrigi Kund, then the Mahapuja."
+        },
+        {
+          "gu": "રાત્રે લોકસંગીત, રાસ-ગરબા અને ભજન-કીર્તન; ઠેર ઠેર અન્નક્ષેત્રો.",
+          "en": "At night: folk music, raas-garba and bhajans; free kitchens everywhere."
+        }
+      ],
+      "festTips": [
+        {
+          "gu": "યાત્રાળુઓ માટે રહેવા-જમવાની વ્યવસ્થા મફત હોય છે, પણ ભીડ બહુ હોય છે.",
+          "en": "Food and tents are free for pilgrims, but the crowds are huge."
+        }
+      ],
+      "festLinks": [
+        "mahashivratri",
+        "lili-parikrama"
+      ],
+      "festMotif": "fair",
+      "mapQuery": "Bhavnath Mahadev Temple Junagadh",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AA%B5%E0%AA%A8%E0%AA%BE%E0%AA%A5%E0%AA%A8%E0%AB%8B_%E0%AA%AE%E0%AB%87%E0%AA%B3%E0%AB%8B",
+        "Wikipedia - https://en.wikipedia.org/wiki/Bhavnath_fair",
+        "Wikipedia - https://en.wikipedia.org/wiki/Bhavnath",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AA%BE_%E0%AA%B5%E0%AA%A6_%E0%AB%AF",
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/mahashivratri-mela.html"
+      ]
+    },
+    {
+      "id": "holi",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "હોળી અને ધુળેટી",
+        "en": "Holi and Dhuleti"
+      },
+      "about": {
+        "gu": "ગુજરાતમાં હોળી બે દિવસની છે: ફાગણ સુદ પૂનમે સાંજે હોળી પ્રગટે, અને બીજે દિવસે, ફાગણ વદ એકમે, ધુળેટીમાં રંગ ઊડે.",
+        "en": "In Gujarat Holi is two days: the bonfire on the evening of Fagan Purnima, and colours the next day, Dhuleti, on Fagan vad 1."
+      },
+      "history": {
+        "gu": "ભક્ત પ્રહલાદને એની ફોઈ હોળિકા સાથે અગ્નિમાં બેસાડાયો. હોળિકાને અગ્નિથી ન બળવાનું વરદાન હતું, છતાં એ બળી ગઈ અને પ્રહલાદ બચી ગયો.",
+        "en": "The devotee Prahlad was made to sit in a fire with his aunt Holika, who had a boon that fire could not burn her. Yet she burned and Prahlad was saved."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "fagan",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festDays": 2,
+      "festGregMonths": [
+        3
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "પોરબંદર વિસ્તાર — હોળી પછીના દિવસોમાં પુરુષો દાંડિયા રાસ રમે.",
+          "en": "Around Porbandar, men play dandiya raas in the days after Holi."
+        }
+      ],
+      "festRituals": [
+        {
+          "gu": "ગામના પાદર કે ચોકમાં છાણાં-લાકડાંની હોળી ખડકી, ઢોલ-શરણાઈ સાથે પ્રગટાવવી.",
+          "en": "A pile of dung cakes and wood is built in the village square and lit to drums and shehnai."
+        },
+        {
+          "gu": "હોળીની પ્રદક્ષિણા અને શ્રીફળથી પૂજન; અગ્નિમાં કાચું નાળિયેર અને મકાઈ હોમાય.",
+          "en": "Walking around the fire and worshipping it; raw coconut and corn are offered to the flames."
+        },
+        {
+          "gu": "ગામમાં ઢોલ વગાડતા ફરી હોળી માટે ફાળો (ગોઠ) ઉઘરાવનારા \"ઘેરૈયા\".",
+          "en": "The \"gheraiya\" go round the village with drums collecting goth, contributions for the fire."
+        },
+        {
+          "gu": "જેને ત્યાં વર્ષમાં દીકરો જન્મ્યો હોય તે બાળકને શણગારી પ્રદક્ષિણા કરાવે અને ગામમાં પતાસાં-ખજૂરની લાણ વહેંચે — \"દીકરાની વાડ\".",
+          "en": "A family whose son was born that year carries him around the fire and shares sugar drops and dates with the village: \"dikra ni vad\"."
+        },
+        {
+          "gu": "ધુળેટીએ એકબીજા પર રંગ.",
+          "en": "On Dhuleti, colours for everyone."
+        },
+        {
+          "gu": "યુવાનોની રમતો: ઘોડાદોડ, આંધળો પાટો, શ્રીફળ ફેંકવાની હરીફાઈ.",
+          "en": "Games of courage: horse races, blindfold games, coconut-throwing contests."
+        }
+      ],
+      "festFoods": [
+        {
+          "gu": "ડાકોરના ગોટા",
+          "en": "Dakor na gota"
+        },
+        {
+          "gu": "ખજૂર અને પતાસાં (લાણ)",
+          "en": "Dates and sugar drops shared as \"laan\""
+        }
+      ],
+      "festWords": [
+        {
+          "gu": "હુતાસણી — સૌરાષ્ટ્રમાં હોળીનું નામ",
+          "en": "hutasani: the Saurashtra name for Holi"
+        },
+        {
+          "gu": "પડવો — ધુળેટીનું સૌરાષ્ટ્રી નામ",
+          "en": "padvo: the Saurashtra name for Dhuleti"
+        },
+        {
+          "gu": "લાણ — પ્રસંગે વહેંચાતી ભેટ",
+          "en": "laan: gifts shared out on a happy occasion"
+        }
+      ],
+      "festLinks": [
+        "dakor-na-gota",
+        "adivasi-holi",
+        "holi-rumal",
+        "maniyaro-raas",
+        "panchmahal-dhol",
+        "tur-nritya",
+        "thaga-nritya",
+        "dang-darbar",
+        "kavant-melo",
+        "gol-gadhedo-melo",
+        "chitra-vichitra-melo"
+      ],
+      "festMotif": "colours",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B9%E0%AB%8B%E0%AA%B3%E0%AB%80",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AB%E0%AA%BE%E0%AA%97%E0%AA%A3_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AB%E0%AA%BE%E0%AA%97%E0%AA%A3_%E0%AA%B5%E0%AA%A6_%E0%AB%A7",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AB%E0%AA%BE%E0%AA%97%E0%AA%A3",
+        "Wikipedia - https://en.wikipedia.org/wiki/Holi",
+        "Kheda District Administration - https://kheda.nic.in/en/culinary-delights/"
+      ]
+    },
+    {
+      "id": "dang-darbar",
+      "category": "festivals",
+      "title": {
+        "gu": "ડાંગ દરબાર",
+        "en": "Dang Darbar"
+      },
+      "location": {
+        "gu": "આહવા, ડાંગ જિલ્લો",
+        "en": "Ahwa, Dang district"
+      },
+      "about": {
+        "gu": "ડાંગના જિલ્લા મથક આહવામાં હોળી સાથે ભરાતો ત્રણ દિવસનો મેળો. સરકાર આજે પણ ડાંગના પાંચ જૂના રાજાઓને \"શિરપાવ\" (પેન્શન) આપે છે.",
+        "en": "A three-day fair at Ahwa, headquarters of the Dangs, held with Holi. The government still gives the five old Dang Rajas their \"shirpav\", an annual pension."
+      },
+      "history": {
+        "gu": "૧૯૪૨ સુધી ડાંગ રાજાઓ અને મુખીઓના હાથમાં હતું. જંગલના ભાડાપટ્ટા પેટે ભીલ રાજાઓ, નાયકો અને પોલીસ પટેલોને દર વર્ષે દરબાર ભરીને રકમ અપાતી — એ પરંપરા આજનો ડાંગ દરબાર.",
+        "en": "Until 1942 the Dangs were ruled by Bhil kings and chiefs. Each year a durbar was held to pay them for the lease of the forests, and the tradition continues as the Dang Darbar."
+      },
+      "festKind": "mela",
+      "festCalendar": "gregorian",
+      "festDays": 3,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festWhen": {
+        "gu": "હોળીના થોડા દિવસ પહેલાં, ત્રણ દિવસ; તારીખ જિલ્લા તંત્ર જાહેર કરે છે.",
+        "en": "Three days, a few days before Holi; the district announces the dates."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "ડાંગના આદિવાસી — ભીલ, કુણબી, વારલી, ગામીત",
+        "en": "The Adivasis of the Dangs: Bhils, Kunbis, Warlis and Gamits"
+      },
+      "festRegions": [
+        "southGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "રાજા દરબારમાં બેસે; ફરિયાદોનું નિવારણ આજે કલેક્ટર કરે.",
+          "en": "The tribal king sits in durbar; grievances are now settled by the district collector."
+        },
+        {
+          "gu": "એકબીજાની કમરે હાથ રાખી ગોળ ગોળ નાચતાં ડાંગી નૃત્યો, કહાલિયા અને તડપુ જેવાં વાદ્યો.",
+          "en": "Dangi dances in concentric circles, arms around waists, to instruments such as the kahaliya and tadpu."
+        },
+        {
+          "gu": "છેલ્લે દિવસે હોળી પ્રગટાવી રંગીન પાણી છંટાય.",
+          "en": "On the last day a Holi fire is lit and coloured water sprinkled."
+        }
+      ],
+      "festLinks": [
+        "dangi-nritya",
+        "holi"
+      ],
+      "festMotif": "drum",
+      "mapQuery": "Ahwa Dang",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A1%E0%AA%BE%E0%AA%82%E0%AA%97_%E0%AA%A6%E0%AA%B0%E0%AA%AC%E0%AA%BE%E0%AA%B0",
+        "Wikipedia - https://en.wikipedia.org/wiki/Dangs_Darbar",
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/dang-darbar.html"
+      ]
+    },
+    {
+      "id": "kavant-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "કવાંટનો મેળો",
+        "en": "Kavant Fair"
+      },
+      "location": {
+        "gu": "કવાંટ, છોટાઉદેપુર જિલ્લો",
+        "en": "Kavant, Chhota Udepur district"
+      },
+      "about": {
+        "gu": "છોટાઉદેપુર પાસે રાઠવાઓના વતનમાં ભરાતો આદિવાસી મેળો. રાજસ્થાન અને મધ્યપ્રદેશથી પણ લોકો આવે છે.",
+        "en": "A tribal fair in the Rathwa homeland near Chhota Udepur, drawing people even from Rajasthan and Madhya Pradesh."
+      },
+      "significance": {
+        "gu": "પાક અને માણસ-પ્રકૃતિના સંબંધનો ઉત્સવ: નાચ-ગાન, લગ્નની વાતો, વસ્તુઓની આપ-લે. રાઠવા ગુજરાતનો સૌથી મોટો આદિવાસી સમુદાય છે.",
+        "en": "A celebration of the harvest and of people's bond with nature: dancing, match-making and barter. The Rathwas are Gujarat's largest tribal group."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "fagan",
+      "festGregMonths": [
+        3
+      ],
+      "festWhen": {
+        "gu": "હોળી પછી તરત: ગુજરાત ટુરિઝમ પ્રમાણે ત્રીજા દિવસે, બીજા સ્રોત પ્રમાણે પાંચમા દિવસે.",
+        "en": "Just after Holi: on the third day according to Gujarat Tourism, the fifth according to other sources."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "રાઠવા, ભીલ અને કોળી આદિવાસી",
+        "en": "Rathwa, Bhil and Koli Adivasis"
+      },
+      "festRegions": [
+        "eastGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "માથે મોરપીંછના ગુચ્છ, શરીરે સફેદ ટપકાં, ગળે ઘૂઘરા; ઢોલના તાલે યુવાનોનું નૃત્ય.",
+          "en": "Peacock-feather crests, white dots painted on the body, bells around the neck; young men dance to the drums."
+        },
+        {
+          "gu": "ગામ બહારના દેવસ્થાને માટીના ઘોડા ચડાવવા.",
+          "en": "Clay horses are offered at the deity's shrine outside the village."
+        },
+        {
+          "gu": "જોડિયા પાવા, ઢોલ અને પીહો.",
+          "en": "Music of the double flute (jodiya pava), dhol and piho."
+        }
+      ],
+      "festLinks": [
+        "rathwa-ni-gher",
+        "holi"
+      ],
+      "festMotif": "drum",
+      "mapQuery": "Kawant Chhota Udaipur",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/kavant-fair.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Kawant_fair",
+        "Wikipedia - https://en.wikipedia.org/wiki/Rathwa_people"
+      ]
+    },
+    {
+      "id": "gol-gadhedo-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "ગોળ ગધેડાનો મેળો",
+        "en": "Gol Gadhedo Fair"
+      },
+      "location": {
+        "gu": "જેસાવાડા, ગરબાડા તાલુકો, દાહોદ",
+        "en": "Jesawada, Garbada taluka, Dahod"
+      },
+      "about": {
+        "gu": "દાહોદના આદિવાસી વિસ્તારમાં હોળી પછી ભરાતો મેળો, જેમાં યુવક-યુવતીઓ પોતાનાં મનપસંદ સાથીદાર પસંદ કરે છે.",
+        "en": "A fair after Holi in the tribal country of Dahod, where young men and women choose their partners."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "fagan",
+      "festGregMonths": [
+        3
+      ],
+      "festWhen": {
+        "gu": "હોળી પછીના પાંચમા, સાતમા કે બારમા દિવસે.",
+        "en": "On the fifth, seventh or twelfth day after Holi."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "દાહોદ જિલ્લાના આદિવાસી",
+        "en": "Adivasis of Dahod district"
+      },
+      "festRegions": [
+        "eastGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "મેદાનની વચ્ચે ૨૦-૨૫ ફૂટ ઊંચો થાંભલો, ટોચે ગોળની પોટલી.",
+          "en": "A 20-25 foot pole in the middle of the ground, with a bundle of jaggery tied at the top."
+        },
+        {
+          "gu": "કુંવારી કન્યાઓ વાંસની સોટીઓ લઈ ઢોલના તાલે થાંભલા ફરતે ગાતી-નાચતી ફરે.",
+          "en": "Unmarried girls dance around it with bamboo sticks, singing to the drum."
+        },
+        {
+          "gu": "યુવાનો સોટીઓનો માર ખાતાં ખાતાં થાંભલે ચડે; જે ગોળ લઈ આવે તે ગોળ ખાય અને ચારે બાજુ વેરે.",
+          "en": "Young men climb the pole under the girls' sticks; whoever reaches the jaggery eats it and scatters it around."
+        }
+      ],
+      "festLinks": [
+        "holi"
+      ],
+      "festMotif": "fair",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AB%8B%E0%AA%B3_%E0%AA%97%E0%AA%A7%E0%AB%87%E0%AA%A1%E0%AA%BE%E0%AA%A8%E0%AB%8B_%E0%AA%AE%E0%AB%87%E0%AA%B3%E0%AB%8B"
+      ]
+    },
+    {
+      "id": "chitra-vichitra-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "ચિત્ર-વિચિત્રનો મેળો",
+        "en": "Chitra Vichitra Fair"
+      },
+      "location": {
+        "gu": "ગુણભાખરી, પોશીના, સાબરકાંઠા",
+        "en": "Gunbhakhari, Poshina, Sabarkantha"
+      },
+      "about": {
+        "gu": "સાબરમતી, આકુળ અને વ્યાકુળ નદીના ત્રિવેણી સંગમે ભરાતો આદિવાસી મેળો — શોક અને ઉત્સવ બંને એક સાથે. લગભગ ૬૦,૦૦૦ લોકો આવે છે.",
+        "en": "A tribal fair where three rivers meet, the Sabarmati, Akul and Vyakul: mourning and celebration together. About 60,000 people come."
+      },
+      "history": {
+        "gu": "નામ મહાભારતના ચિત્રવીર્ય અને વિચિત્રવીર્ય પરથી પડ્યું: માન્યતા છે કે તેઓ અહીં વસ્યા અને અહીંના પાણીથી રોગમુક્ત થયા.",
+        "en": "It is named after Chitravirya and Vichitravirya of the Mahabharata, who are believed to have settled here and been cured by its waters."
+      },
+      "significance": {
+        "gu": "જે પરિવારોએ વર્ષમાં સ્વજન ગુમાવ્યું હોય તે અમાસની આગલી રાતે નદીમાં અસ્થિ પધરાવી આખી રાત શોક કરે; બીજે દિવસે રંગ અને ઢોલ સાથે મેળો.",
+        "en": "Families who lost someone that year immerse the ashes and mourn through the night of the new moon; the next day the fair bursts into colour and drums."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "fagan",
+      "festPaksha": "vad",
+      "festTithi": 15,
+      "festDays": 2,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festWhen": {
+        "gu": "હોળી પછીની પહેલી અમાસની આગલી સાંજથી બે દિવસ.",
+        "en": "Two days from the eve of the first new moon after Holi."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "ગુજરાત-રાજસ્થાનના આદિવાસી",
+        "en": "Adivasis of Gujarat and Rajasthan"
+      },
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "દરેક જૂથ પોતાનો ઢોલ લાવે; મુખ્ય મંદિર પાસે ગીત અને નૃત્ય.",
+          "en": "Every group brings its own drum; songs and dances near the main temple."
+        },
+        {
+          "gu": "સ્ત્રીઓ ૨૦ ગજ ઘેરના ઘાઘરા અને ભારે ચાંદીનાં ઘરેણાં પહેરે.",
+          "en": "Women wear skirts up to 20 yards round and heavy silver jewellery."
+        }
+      ],
+      "festMotif": "drum",
+      "mapQuery": "Gunbhakhari Sabarkantha",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/chitra-vichitra-fair-.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Chitra_Vichitra_Fair"
+      ]
+    },
+    {
+      "id": "chaitri-navratri",
+      "category": "festivals",
+      "title": {
+        "gu": "ચૈત્રી નવરાત્રી",
+        "en": "Chaitri Navratri"
+      },
+      "about": {
+        "gu": "ચૈત્ર સુદ એકમથી નોમ. ગુજરાતમાં આસોની નવરાત્રી ઉત્સવ છે, તો ચૈત્રી નવરાત્રી વ્રત-તપ માટે વધુ જાણીતી.",
+        "en": "Chaitra sud 1 to 9. In Gujarat the Aso Navratri is the great festival, while Chaitri Navratri is kept more for vows and fasting."
+      },
+      "festKind": "vrat",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festPaksha": "sud",
+      "festTithi": 1,
+      "festDays": 9,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ઘટસ્થાપન અને દેવીનાં નવ સ્વરૂપોની પૂજા.",
+          "en": "Ghatsthapan and worship of the nine forms of the Goddess."
+        },
+        {
+          "gu": "વ્રત-ઉપવાસ.",
+          "en": "Vows and fasting."
+        }
+      ],
+      "festLinks": [
+        "navratri",
+        "ram-navami"
+      ],
+      "festMotif": "garba",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A8%E0%AA%B5%E0%AA%B0%E0%AA%BE%E0%AA%A4%E0%AB%8D%E0%AA%B0%E0%AA%BF",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7",
+        "Wikipedia - https://en.wikipedia.org/wiki/Chaitra"
+      ]
+    },
+    {
+      "id": "cheti-chand",
+      "category": "festivals",
+      "title": {
+        "gu": "ચેટીચંડ",
+        "en": "Cheti Chand"
+      },
+      "about": {
+        "gu": "સિંધી નવું વર્ષ અને તેમના ઇષ્ટદેવ ઝૂલેલાલનો જન્મદિવસ — \"સિંધીયત જો ડીંહું\". ચૈત્રના પહેલા દિવસે, ગુડી પડવાની આસપાસ.",
+        "en": "The Sindhi New Year and birthday of their deity Jhulelal, \"the day of Sindhi-ness\", on the first day of Chaitra, about the time of Gudi Padwa."
+      },
+      "history": {
+        "gu": "કથા પ્રમાણે સિંધના એક જુલમી બાદશાહના અત્યાચારથી બચવા સિંધુ કાંઠે વરુણ દેવની પ્રાર્થના થઈ, અને ઉડેરોલાલ — ઝૂલેલાલ — પ્રગટ્યા; તેમણે શીખવ્યું કે હિંદુ-મુસ્લિમ બંનેને સરખી ધાર્મિક સ્વતંત્રતા મળવી જોઈએ.",
+        "en": "Legend says the Sindhis prayed to Varun Dev on the Indus against a tyrant ruler, and Uderolal, Jhulelal, appeared, teaching that Hindus and Muslims deserve the same freedom of faith."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festPaksha": "sud",
+      "festTithi": 1,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "સિંધી સમાજ",
+        "en": "Sindhi families"
+      },
+      "festPlaces": [
+        {
+          "gu": "અમદાવાદ, ગાંધીધામ, આદિપુર, કંડલા — ભાગલા પછી સિંધી શરણાર્થીઓ માટે વસાવેલાં સ્થળો.",
+          "en": "Ahmedabad, Gandhidham, Adipur and Kandla: settlements built for Sindhi refugees after Partition."
+        }
+      ],
+      "festRituals": [
+        {
+          "gu": "ઝૂલેલાલનું \"બહરાણો સાહબ\" સ્વરૂપે શાહી સરઘસ, \"ઝૂલેલાલ બેડાપાર\"ના નારા.",
+          "en": "A royal procession of Jhulelal as \"Baharana Sahib\", to cries of \"Jhulelal bedapar!\""
+        },
+        {
+          "gu": "બહરાણો સાહબ — જ્યોત, સાકર, એલચી, ફળ અને અખા, પાછળ પાણીનો કળશ અને નાળિયેર — નદી કે તળાવે લઈ જવા.",
+          "en": "Baharana Sahib, a lamp, crystal sugar, cardamom, fruit and akha with a water pot and coconut behind, is taken to a river or lake."
+        }
+      ],
+      "festGreeting": {
+        "gu": "ઝૂલેલાલ બેડાપાર!",
+        "en": "Jhulelal bedapar! (May Jhulelal carry us across)"
+      },
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%87%E0%AA%9F%E0%AB%80%E0%AA%9A%E0%AA%82%E0%AA%A1",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9D%E0%AB%82%E0%AA%B2%E0%AB%87%E0%AA%B2%E0%AA%BE%E0%AA%B2",
+        "Wikipedia - https://en.wikipedia.org/wiki/Cheti_Chand",
+        "Wikipedia - https://en.wikipedia.org/wiki/Sindhi_Hindus",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7"
+      ]
+    },
+    {
+      "id": "ram-navami",
+      "category": "festivals",
+      "title": {
+        "gu": "રામનવમી",
+        "en": "Ram Navami"
+      },
+      "about": {
+        "gu": "ચૈત્ર સુદ નોમ, મધ્યાહ્ને — ભગવાન રામનો જન્મ. આ જ દિવસે સ્વામિનારાયણ જયંતી.",
+        "en": "Chaitra sud 9 at midday, the birth of Lord Rama. Swaminarayan Jayanti falls on the same day."
+      },
+      "significance": {
+        "gu": "રામ એવા પુત્રની યાદ અપાવે છે જેણે માતા-પિતા, ગુરુ, પત્ની, ભાઈઓ, કુટુંબ અને સમાજ — સૌ પ્રત્યેની ફરજ નિભાવી.",
+        "en": "Rama is remembered as the son who kept faith with parents, teacher, wife, brothers, family and society alike."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festPaksha": "sud",
+      "festTithi": 9,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festLinks": [
+        "madhavpur-melo"
+      ],
+      "festMotif": "sun",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AA%BE%E0%AA%AE%E0%AA%A8%E0%AA%B5%E0%AA%AE%E0%AB%80",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%AF",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0",
+        "Wikipedia - https://en.wikipedia.org/wiki/Rama_Navami"
+      ]
+    },
+    {
+      "id": "madhavpur-melo",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "માધવપુરનો મેળો",
+        "en": "Madhavpur Fair"
+      },
+      "location": {
+        "gu": "માધવપુર ઘેડ, પોરબંદર જિલ્લો",
+        "en": "Madhavpur Ghed, Porbandar district"
+      },
+      "about": {
+        "gu": "ચૈત્ર સુદ નોમથી પાંચ દિવસ, દરિયાકાંઠે — ભગવાન કૃષ્ણ અને રુક્મિણીનાં લગ્નની ઉજવણી. તેરસે વિવાહ પ્રસંગ સાથે મેળો પૂરો થાય છે.",
+        "en": "Five days by the sea from Chaitra sud 9, celebrating the wedding of Krishna and Rukmini. The fair ends with the wedding itself on the 13th."
+      },
+      "history": {
+        "gu": "લોકવાયકા છે કે કૃષ્ણ રુક્મિણીને અહીં લાવ્યા અને માધવપુરમાં તેમનાં લગ્ન થયાં. \"માધવ\" કૃષ્ણનું નામ છે, એટલે માધવપુર — \"માધવનું નગર\".",
+        "en": "Folklore says Krishna brought Rukmini here and they were married at Madhavpur. Madhav is a name of Krishna, so Madhavpur means \"town of Madhav\"."
+      },
+      "significance": {
+        "gu": "ગુજરાત ટુરિઝમ પ્રમાણે અરુણાચલ પ્રદેશની મિશ્મી જાતિ પોતાને રુક્મિણીના પિતા રાજા ભીષ્મકના વંશજ માને છે, એટલે આ મેળો પૂર્વોત્તર અને પશ્ચિમ ભારતને જોડે છે.",
+        "en": "Gujarat Tourism notes that the Mishmi people of Arunachal Pradesh trace their line to King Bhishmaka, Rukmini's father, so the fair links the North-East and the West of India."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festPaksha": "sud",
+      "festTithi": 9,
+      "festDays": 5,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festRegions": [
+        "saurashtra"
+      ],
+      "festRituals": [
+        {
+          "gu": "રામનવમીએ કૃષ્ણ-રુક્મિણીના વિવાહનું સરઘસ.",
+          "en": "On Ram Navami, the wedding procession of Krishna and Rukmini."
+        },
+        {
+          "gu": "પૂર્વોત્તરનાં ઢોલ, પેપા, વાંસળી અને ગુજરાતના ગરબા, દાંડિયા, રાસ.",
+          "en": "Drums, pepa and flutes from the North-East beside Gujarat's garba, dandiya and raas."
+        }
+      ],
+      "festWords": [
+        {
+          "gu": "ઘેડ — \"ઘડો\" પરથી: ચોમાસામાં પાણી ભરાતો વાટકા જેવો કાંઠો",
+          "en": "Ghed: from \"ghado\", a pot, for the bowl-shaped coast that floods in the monsoon"
+        }
+      ],
+      "festMotif": "fair",
+      "mapQuery": "Madhavrai Temple Madhavpur",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%BE%E0%AA%A7%E0%AA%B5%E0%AA%B0%E0%AA%BE%E0%AA%AF%E0%AA%A8%E0%AB%8B_%E0%AA%AE%E0%AB%87%E0%AA%B3%E0%AB%8B_%28%E0%AA%AE%E0%AA%BE%E0%AA%A7%E0%AA%B5%E0%AA%AA%E0%AB%81%E0%AA%B0_%E0%AA%98%E0%AB%87%E0%AA%A1%29",
+        "Wikipedia - https://en.wikipedia.org/wiki/Madhavpur_Ghed",
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/madhavpur-fair.html",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%AF",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%A9"
+      ]
+    },
+    {
+      "id": "mahavir-jayanti",
+      "category": "festivals",
+      "title": {
+        "gu": "મહાવીર જયંતી",
+        "en": "Mahavir Jayanti"
+      },
+      "about": {
+        "gu": "ચોવીસમા તીર્થંકર ભગવાન મહાવીરનો જન્મ કલ્યાણક, ચૈત્ર સુદ તેરસ.",
+        "en": "The birth of Mahavira, the twenty-fourth Tirthankara, on Chaitra sud 13."
+      },
+      "history": {
+        "gu": "જૈન ગ્રંથો પ્રમાણે માતા ત્રિશલાને ગર્ભાવસ્થામાં શુભ સ્વપ્નો આવ્યાં — શ્વેતાંબર પરંપરામાં ૧૪, દિગંબરમાં ૧૬.",
+        "en": "Jain texts tell of the auspicious dreams of his mother Trishala: 14 in the Shvetambara telling, 16 in the Digambara."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festPaksha": "sud",
+      "festTithi": 13,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festFaiths": [
+        "jain"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ભગવાનની પ્રતિમાની રથયાત્રા, રસ્તે સ્તવન.",
+          "en": "A chariot procession of Mahavira's image, with hymns (stavans) on the way."
+        },
+        {
+          "gu": "પ્રતિમાનો અભિષેક.",
+          "en": "The ritual anointing of the image, abhishek."
+        },
+        {
+          "gu": "દાન, પ્રાર્થના, પૂજા અને વ્રત.",
+          "en": "Charity, prayer, puja and vows."
+        }
+      ],
+      "festMotif": "lotus",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Mahavira_Janma_Kalyanaka",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%A9",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0"
+      ]
+    },
+    {
+      "id": "bahucharaji-chaitri-punam",
+      "category": "festivals",
+      "title": {
+        "gu": "બહુચરાજીનો ચૈત્રી પૂનમનો મેળો",
+        "en": "Bahucharaji Chaitri Punam Fair"
+      },
+      "location": {
+        "gu": "બહુચરાજી, મહેસાણા જિલ્લો",
+        "en": "Becharaji, Mehsana district"
+      },
+      "about": {
+        "gu": "ચૈત્ર સુદ પૂનમે બહુચર માતાના ધામ બહુચરાજીમાં પ્રસિદ્ધ ચૈત્રી પૂનમનો મેળો.",
+        "en": "The famous Chaitri Punam fair at Becharaji, the shrine of Bahuchara Mata, on the full moon of Chaitra."
+      },
+      "history": {
+        "gu": "આસપાસનાં ગામો વડોદરા રાજ્ય હસ્તક ગયાં અને મંદિરને વાર્ષિક ભથ્થું મળતું. આજે મંદિરનો વહીવટ રાજ્ય સરકાર કરે છે.",
+        "en": "The villages around were taken over by Baroda State, which paid the temple a yearly allowance. Today the state government manages the temple."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festMotif": "fair",
+      "mapQuery": "Bahucharaji Temple",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Becharaji",
+        "Wikipedia - https://en.wikipedia.org/wiki/Bahuchara_Mata",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB"
+      ]
+    },
+    {
+      "id": "hanuman-jayanti",
+      "category": "festivals",
+      "title": {
+        "gu": "હનુમાન જયંતી",
+        "en": "Hanuman Jayanti"
+      },
+      "about": {
+        "gu": "ચૈત્ર સુદ પૂનમ — રામભક્ત હનુમાનજીનો પ્રાગટ્ય દિવસ.",
+        "en": "Chaitra Purnima, the birthday of Hanuman, devotee of Rama."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "ભુરખિયા હનુમાન, અમરેલી જિલ્લો — લોકમેળો.",
+          "en": "Bhurakhiya Hanuman, Amreli district: a village fair."
+        }
+      ],
+      "festLinks": [
+        "bahucharaji-chaitri-punam"
+      ],
+      "festMotif": "flame",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0",
+        "Wikipedia - https://en.wikipedia.org/wiki/Hanuman_Jayanti"
+      ]
+    },
+    {
+      "id": "hajipir-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "હાજીપીરનો મેળો",
+        "en": "Hajipir Fair"
+      },
+      "location": {
+        "gu": "હાજીપીર, કચ્છ",
+        "en": "Hajipir, Kutch"
+      },
+      "about": {
+        "gu": "કચ્છના સંત હાજીપીરની દરગાહે વાર્ષિક મેળો. આખા ગુજરાતમાંથી લોકો આવે છે અને પાસેની કરોલ પીરની દરગાહે પણ જાય છે.",
+        "en": "The yearly fair at the shrine of the saint Hajipir in Kutch. People come from all over Gujarat and also visit the nearby Karol Pir dargah."
+      },
+      "history": {
+        "gu": "માન્યતા છે કે તેઓ શહાબુદ્દીન ઘોરીની સેનામાં સિપાહી તરીકે આવ્યા, નિવૃત્ત થઈ નારામાં વસ્યા અને બહારવટિયાઓથી ગાયોને બચાવતાં શહીદ થયા. હજ કરી હોવાથી \"હાજી પીર\"; તેઓ ઝિંદા પીર કે વલી પીર તરીકે પણ ઓળખાય છે.",
+        "en": "He is believed to have come as a soldier in Shahabuddin Ghori's army, settled at Nara after leaving service, and died saving cows from raiders. Having made the Hajj, he was called Haji Pir; he is also known as Zinda Pir or Vali Pir."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festWhen": {
+        "gu": "ચૈત્ર મહિનાના પહેલા સોમવારે.",
+        "en": "On the first Monday of the month of Chaitra."
+      },
+      "festFaiths": [
+        "muslim",
+        "hindu"
+      ],
+      "festRegions": [
+        "kutch"
+      ],
+      "festMotif": "crescent",
+      "mapQuery": "Hajipir Dargah Kutch",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B9%E0%AA%BE%E0%AA%9C%E0%AB%80%E0%AA%AA%E0%AB%80%E0%AA%B0",
+        "Wikipedia - https://en.wikipedia.org/wiki/Hajipir"
+      ]
+    },
+    {
+      "id": "gujarat-din",
+      "category": "festivals",
+      "title": {
+        "gu": "ગુજરાત સ્થાપના દિન",
+        "en": "Gujarat Day"
+      },
+      "about": {
+        "gu": "૧ મે, ૧૯૬૦ના રોજ મુંબઈ રાજ્યના બે ભાગ થઈ ગુજરાત અને મહારાષ્ટ્ર બન્યાં — ગુજરાતનો જન્મદિવસ.",
+        "en": "On 1 May 1960 Bombay State was divided into Gujarat and Maharashtra: Gujarat's birthday."
+      },
+      "history": {
+        "gu": "૧૯૪૭ પછી પશ્ચિમનાં રજવાડાં ભેગાં કરી સૌરાષ્ટ્ર, કચ્છ અને મુંબઈ રાજ્યો બન્યાં; ૧૯૫૬માં બૃહદ મુંબઈ રાજ્ય બન્યું, જેમાં ઉત્તરમાં ગુજરાતી અને દક્ષિણમાં મરાઠી બોલનારા હતા. મહાગુજરાત આંદોલન પછી ગુજરાત અલગ રાજ્ય બન્યું.",
+        "en": "After 1947 the western princely states became Saurashtra, Kutch and Bombay; in 1956 these formed a greater Bombay State of Gujarati speakers in the north and Marathi speakers in the south. After the Mahagujarat movement, Gujarat became a state of its own."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festGregMonths": [
+        5
+      ],
+      "festWhen": {
+        "gu": "૧ મે",
+        "en": "1 May"
+      },
+      "festAllGujarat": true,
+      "festMotif": "toran",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AB%81%E0%AA%9C%E0%AA%B0%E0%AA%BE%E0%AA%A4_%E0%AA%A6%E0%AA%BF%E0%AA%A8"
+      ]
+    },
+    {
+      "id": "akha-trij",
+      "category": "festivals",
+      "title": {
+        "gu": "અખાત્રીજ",
+        "en": "Akha Trij"
+      },
+      "about": {
+        "gu": "વૈશાખ સુદ ત્રીજ, અક્ષય તૃતીયા. \"અક્ષય\" એટલે જે ક્ષય ન પામે: આ દિવસે કરેલું પુણ્ય કે શરૂ કરેલું કામ ક્યારેય ખૂટતું નથી એવી માન્યતા છે.",
+        "en": "Vaishakh sud 3, Akshaya Tritiya. \"Akshaya\" means never diminishing: merit earned or work begun today is believed never to run out."
+      },
+      "history": {
+        "gu": "જૈન પરંપરામાં પહેલા તીર્થંકર ઋષભદેવે ૪૦૦ દિવસના ઉપવાસ પછી આ દિવસે હાથની અંજલિમાં શેરડીનો રસ લઈ પારણું કર્યું હતું.",
+        "en": "For Jains it marks the day Rishabhanatha, the first Tirthankara, ended a 400-day fast with sugarcane juice poured into his cupped hands."
+      },
+      "significance": {
+        "gu": "હિંદુ અને જૈન, બંને પંચાંગમાં વર્ષના સૌથી શુભ દિવસોમાંનો એક: નવી વસ્તુ, વાસણ કે સોનું ખરીદવું, મંદિરે જવું, ગરીબોને અન્નદાન.",
+        "en": "One of the most auspicious days in both Hindu and Jain calendars: for buying new things, vessels or gold, visiting temples, and feeding the poor."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "vaishakh",
+      "festPaksha": "sud",
+      "festTithi": 3,
+      "festGregMonths": [
+        4,
+        5
+      ],
+      "festFaiths": [
+        "hindu",
+        "jain"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "શ્વેતાંબર જૈનો એકાંતરે ઉપવાસનું ૪૦૦ દિવસનું વર્ષીતપ કરે અને આ દિવસે શેરડીના રસથી પારણું કરે.",
+          "en": "Shvetambara Jains keep Varshitap, 400 days of fasting on alternate days, and break it today with sugarcane juice."
+        },
+        {
+          "gu": "નવી ખરીદી અને નવાં કામની શરૂઆત.",
+          "en": "New purchases and new beginnings."
+        }
+      ],
+      "festMotif": "sun",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Akshaya_Tritiya",
+        "Wikipedia - https://en.wikipedia.org/wiki/Vaishakha"
+      ]
+    },
+    {
+      "id": "vat-savitri",
+      "category": "festivals",
+      "title": {
+        "gu": "વટસાવિત્રી",
+        "en": "Vat Savitri"
+      },
+      "about": {
+        "gu": "પરિણીત સ્ત્રીઓ વડના ઝાડ ફરતે સૂતરનો દોરો વીંટી પતિના આયુષ્ય માટે વ્રત કરે છે. \"વટ\" એટલે વડ, \"પૂર્ણિમા\" એટલે પૂનમ.",
+        "en": "Married women wind a thread around a banyan tree and keep a vow for their husbands' long life. \"Vat\" means banyan."
+      },
+      "history": {
+        "gu": "મહાભારતમાં સાવિત્રી અને સત્યવાનની કથા: નારદે ચેતવ્યું હતું કે સત્યવાન એક વર્ષમાં મૃત્યુ પામશે, છતાં સાવિત્રીએ લગ્ન કર્યાં; મૃત્યુના ત્રણ દિવસ પહેલાં ઉપવાસ-જાગરણનું વ્રત લીધું અને પોતાના નિશ્ચયથી યમ પાસેથી પતિનો જીવ પાછો મેળવ્યો.",
+        "en": "From the Mahabharata: Narada warned that Satyavan would die within a year, yet Savitri married him. Three days before his death she began a vow of fasting and vigil, and her resolve won his life back from Yama."
+      },
+      "festKind": "vrat",
+      "festCalendar": "lunar",
+      "festMonth": "jeth",
+      "festPaksha": "sud",
+      "festTithi": 13,
+      "festDays": 3,
+      "festGregMonths": [
+        5,
+        6
+      ],
+      "festWhen": {
+        "gu": "જેઠ સુદ તેરસથી પૂનમ, ત્રણ દિવસ.",
+        "en": "Three days, Jeth sud 13 to the full moon."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "વડની પૂજા અને પ્રદક્ષિણા કરતાં કરતાં થડ ફરતે દોરો વીંટવો.",
+          "en": "Worshipping the banyan and winding thread around its trunk while walking around it."
+        },
+        {
+          "gu": "ત્રણ દિવસ ઉપવાસ અને સાવિત્રીની કથા.",
+          "en": "Three days of fasting and the story of Savitri."
+        }
+      ],
+      "festMotif": "lotus",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Vata_Purnima",
+        "Wikipedia - https://en.wikipedia.org/wiki/Jyeshtha_%28month%29"
+      ]
+    },
+    {
+      "id": "rath-yatra",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "રથયાત્રા (અષાઢી બીજ)",
+        "en": "Rath Yatra (Ashadhi Bij)"
+      },
+      "location": {
+        "gu": "જગન્નાથ મંદિર, જમાલપુર, અમદાવાદ",
+        "en": "Jagannath Temple, Jamalpur, Ahmedabad"
+      },
+      "about": {
+        "gu": "અષાઢી બીજે અમદાવાદના જગન્નાથ મંદિરથી ભગવાન જગન્નાથ, બલરામ અને સુભદ્રાના રથ નગરચર્યાએ નીકળે છે. પુરી અને કોલકાતા પછી દેશની ત્રીજી સૌથી મોટી રથયાત્રા; ગુજરાતનો લોકોત્સવ.",
+        "en": "On Ashadhi Bij the chariots of Jagannath, Balarama and Subhadra leave Ahmedabad's Jagannath Temple to tour the city: India's third-largest Rath Yatra after Puri and Kolkata, and a people's festival of Gujarat."
+      },
+      "history": {
+        "gu": "કથા છે કે ભગવાન જગન્નાથ સાધુ નરસિંહદાસના સ્વપ્નમાં આવ્યા, અને ૧૮૭૮થી દર વર્ષે રથયાત્રા નીકળે છે. ભરૂચના ખલાસી સમાજના ભક્તોએ નાળિયેરીના લાકડામાંથી રથ બનાવ્યા હતા, અને આજે પણ એ જ સમાજના લોકો રથ ખેંચે છે.",
+        "en": "Legend says Jagannath appeared in a dream to the sadhu Narsinhdas, and the procession has run every year since 1878. Devotees of the Khalasi community of Bharuch made the chariots from coconut wood, and the same community still pulls them."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "ashadh",
+      "festPaksha": "sud",
+      "festTithi": 2,
+      "festGregMonths": [
+        6,
+        7
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festRegions": [
+        "centralGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "જેઠ સુદ પૂનમે જળયાત્રા: સાબરમતીએ ગંગાપૂજન, પછી ભગવાન મોસાળ સરસપુર જાય અને મંદિરમાં દર્શન બંધ.",
+          "en": "Jeth Purnima, the jalyatra: worship at the Sabarmati, then the deities \"go to their uncle's home\" at Saraspur and the temple closes."
+        },
+        {
+          "gu": "રથયાત્રાના બે દિવસ પહેલાં નેત્રોત્સવ: મોસાળમાં બહુ જાંબુ-બોર ખાવાથી આવેલી આંખની બળતરાની પ્રતીકાત્મક સારવાર.",
+          "en": "Two days before, the netrotsav: a symbolic cure for the deities' sore eyes, from eating too many jamun and berries at their uncle's."
+        },
+        {
+          "gu": "સવારે ૪ વાગ્યે મંગળા આરતી; મુખ્યમંત્રી માર્ગની પ્રતીકાત્મક સફાઈની \"પહિંદ વિધિ\" કરે, પછી સામાન્ય રીતે ૭ વાગ્યે રથ નીકળે.",
+          "en": "Mangala aarti at 4 am; the Chief Minister performs the \"pahind vidhi\", symbolically sweeping the path, and the chariots usually set off at 7."
+        },
+        {
+          "gu": "પહેલો રથ જગન્નાથજીનો, પછી સુભદ્રા અને બલરામના; સાથે અખાડા, હાથી, શણગારેલી ટ્રકો અને મંડળીઓ.",
+          "en": "Jagannath's chariot leads, then Subhadra's and Balarama's, with akharas, elephants, decorated trucks and troupes."
+        }
+      ],
+      "festTips": [
+        {
+          "gu": "માર્ગ લગભગ ૧૪ કિમી લાંબો છે અને આખો દિવસ ચાલે છે; વહેલી સવારે પહોંચો.",
+          "en": "The route is about 14 km and takes the whole day: arrive early."
+        }
+      ],
+      "festLinks": [
+        "hudo",
+        "thakarya",
+        "kutchi-navu-varas"
+      ],
+      "festMotif": "chariot",
+      "mapQuery": "Jagannath Temple Jamalpur Ahmedabad",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AA%A5%E0%AA%AF%E0%AA%BE%E0%AA%A4%E0%AB%8D%E0%AA%B0%E0%AA%BE_%28%E0%AA%85%E0%AA%AE%E0%AA%A6%E0%AA%BE%E0%AA%B5%E0%AA%BE%E0%AA%A6%29",
+        "Wikipedia - https://en.wikipedia.org/wiki/Rath_Yatra_%28Ahmedabad%29",
+        "Wikipedia - https://en.wikipedia.org/wiki/Jagannath_Temple%2C_Ahmedabad",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%B7%E0%AA%BE%E0%AA%A2_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A8"
+      ]
+    },
+    {
+      "id": "kutchi-navu-varas",
+      "category": "festivals",
+      "title": {
+        "gu": "કચ્છી નવું વર્ષ (અષાઢી બીજ)",
+        "en": "Kutchi New Year (Ashadhi Bij)"
+      },
+      "about": {
+        "gu": "અષાઢી બીજ — રથયાત્રાનો જ દિવસ — કચ્છીઓ માટે નવા વર્ષનો આરંભ છે.",
+        "en": "Ashadhi Bij, the day of the Rath Yatra, is the start of the new year for Kutchi people."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "ashadh",
+      "festPaksha": "sud",
+      "festTithi": 2,
+      "festGregMonths": [
+        6,
+        7
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "કચ્છી સમાજ, કચ્છમાં અને દેશ-વિદેશમાં",
+        "en": "Kutchi people, in Kutch and around the world"
+      },
+      "festRegions": [
+        "kutch"
+      ],
+      "festLinks": [
+        "rath-yatra"
+      ],
+      "festMotif": "toran",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%B7%E0%AA%BE%E0%AA%A2_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A8",
+        "Wikipedia - https://en.wikipedia.org/wiki/Kutch_district"
+      ]
+    },
+    {
+      "id": "jaya-parvati",
+      "category": "festivals",
+      "title": {
+        "gu": "જયાપાર્વતી અને ગૌરીવ્રત (મોળાકત)",
+        "en": "Jaya Parvati and Gauri Vrat (Molakat)"
+      },
+      "about": {
+        "gu": "અષાઢમાં કન્યાઓ સારા વરની કામનાથી પાંચ દિવસ ઉપવાસ કરી શિવ-પાર્વતીની પૂજા કરે છે. મુખ્યત્વે ગુજરાતમાં પળાતું આ વ્રત ગૌરીવ્રત કે મોળાકત પણ કહેવાય છે; મીઠાવાળું કંઈ ખવાતું નથી.",
+        "en": "In Ashadh, girls fast for five days and worship Shiva and Parvati, praying for a good husband. Kept mainly in Gujarat, it is also called Gauri Vrat or Molakat; nothing with salt is eaten."
+      },
+      "history": {
+        "gu": "કથા એક બ્રાહ્મણ સ્ત્રીની છે જેણે પતિને શાપમાંથી છોડાવવા આ વ્રત કર્યું.",
+        "en": "Its story is of a Brahmin woman who kept this vow to free her husband from a curse."
+      },
+      "festKind": "vrat",
+      "festCalendar": "lunar",
+      "festMonth": "ashadh",
+      "festPaksha": "sud",
+      "festTithi": 13,
+      "festDays": 5,
+      "festGregMonths": [
+        7
+      ],
+      "festWhen": {
+        "gu": "અષાઢ સુદ તેરસથી પાંચ દિવસ; છેલ્લી રાતે, વદ એકમે, જાગરણ.",
+        "en": "Five days from Ashadh sud 13, ending with the vigil on vad 1."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "મુખ્યત્વે અપરિણીત કન્યાઓ, અને કેટલીક પરિણીત સ્ત્રીઓ",
+        "en": "Mainly unmarried girls, and some married women"
+      },
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "મીઠા વગરનું ભોજન — ઘઉંનો લોટ, દૂધ, ઘી, ફળ.",
+          "en": "No salt: wheat flour, milk, ghee and fruit."
+        },
+        {
+          "gu": "પહેલે દિવસે નાના વાસણમાં ઘઉંના જવારા વાવી રોજ સવારે પાણી અને પૂજા; કંકુથી શણગારેલો રૂનો નાગલો.",
+          "en": "On day one wheat (javara) is sown in a small pot, watered and worshipped each morning, with a cotton-wool necklace, the nagla, marked with kumkum."
+        },
+        {
+          "gu": "પાંચમી રાતે આખી રાત જાગરણ; છઠ્ઠે દિવસે જવારા પાણીમાં પધરાવવા.",
+          "en": "An all-night vigil, jagran, on the fifth night; on the sixth day the javara are immersed in water."
+        }
+      ],
+      "festMotif": "lotus",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Jaya_Parvati_vrat",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%B7%E0%AA%BE%E0%AA%A2_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%A9"
+      ]
+    },
+    {
+      "id": "guru-purnima",
+      "category": "festivals",
+      "title": {
+        "gu": "ગુરુ પૂર્ણિમા",
+        "en": "Guru Purnima"
+      },
+      "about": {
+        "gu": "અષાઢ સુદ પૂનમ — આધ્યાત્મિક ગુરુનું સ્મરણ અને પૂજન. મહાભારતના રચયિતા વેદ વ્યાસનો જન્મદિવસ હોવાથી \"વ્યાસ પૂર્ણિમા\" પણ કહેવાય.",
+        "en": "Ashadh Purnima, a day to remember and honour one's guru. As the birthday of Veda Vyasa, author of the Mahabharata, it is also called Vyasa Purnima."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "ashadh",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festGregMonths": [
+        7
+      ],
+      "festFaiths": [
+        "hindu",
+        "jain"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ગુરુનાં દર્શન અને પૂજન.",
+          "en": "Visiting and honouring one's guru."
+        },
+        {
+          "gu": "સંન્યાસીઓના ચાતુર્માસનો આરંભ.",
+          "en": "The start of the monks' four-month Chaturmas."
+        }
+      ],
+      "festMotif": "lotus",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AB%81%E0%AA%B0%E0%AB%81_%E0%AA%AA%E0%AB%82%E0%AA%B0%E0%AB%8D%E0%AA%A3%E0%AA%BF%E0%AA%AE%E0%AA%BE",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%B7%E0%AA%BE%E0%AA%A2_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "Wikipedia - https://en.wikipedia.org/wiki/Guru_Purnima"
+      ]
+    },
+    {
+      "id": "divaso",
+      "category": "festivals",
+      "title": {
+        "gu": "દિવાસો",
+        "en": "Divaso"
+      },
+      "about": {
+        "gu": "અષાઢ અમાસ, \"હરિયાળી અમાસ\". \"દિ + વાસો\": આ દિવસ પછી આવતા તહેવારોનું ઘર. દિવાસાથી દેવ દિવાળી સુધીના ૧૦૦ દિવસ તહેવારના હોવાથી એને \"સો તહેવારનો દિવસ\" પણ કહે છે.",
+        "en": "Ashadh amas, the \"green new moon\". Its name means \"home of the days\": it opens the season of festivals, and the 100 days from Divaso to Dev Diwali are all festive, so it is called the day of a hundred festivals."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "ashadh",
+      "festPaksha": "vad",
+      "festTithi": 15,
+      "festGregMonths": [
+        7,
+        8
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ઘરે દૂધપાક કે ખીર.",
+          "en": "Doodhpak or kheer at home."
+        },
+        {
+          "gu": "એવરત-જીવરતનું વ્રત અને દશામાના વ્રતનો આરંભ.",
+          "en": "The Evrat-Jivrat vow, and the start of the Dashama vow."
+        }
+      ],
+      "festFoods": [
+        {
+          "gu": "દૂધપાક કે ખીર",
+          "en": "Doodhpak or kheer"
+        }
+      ],
+      "festLinks": [
+        "doodhpak",
+        "dashama"
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AA%BF%E0%AA%B5%E0%AA%BE%E0%AA%B8%E0%AB%8B",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%B7%E0%AA%BE%E0%AA%A2_%E0%AA%B5%E0%AA%A6_%E0%AB%A6%29%29",
+        "theroute2roots.com - https://www.theroute2roots.com/tis-the-season-desai-vada-doodh-paak-and-puri/"
+      ]
+    },
+    {
+      "id": "dashama",
+      "category": "festivals",
+      "title": {
+        "gu": "દશામાનું વ્રત",
+        "en": "Dashama Vrat"
+      },
+      "about": {
+        "gu": "અષાઢ અમાસથી દસ દિવસ, દેવી દશામા — મોમાઈ મા —નું વ્રત, પરિવારની સમૃદ્ધિ અને સારાં નસીબ માટે. ઘણા લોકો ચૈત્રમાં પણ કરે છે.",
+        "en": "Ten days from Ashadh amas, a vow to the goddess Dashama, also called Momai Ma, for the family's prosperity and good fortune. Some also keep it in Chaitra."
+      },
+      "festKind": "vrat",
+      "festCalendar": "lunar",
+      "festMonth": "ashadh",
+      "festPaksha": "vad",
+      "festTithi": 15,
+      "festDays": 10,
+      "festGregMonths": [
+        7,
+        8
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "મુખ્યત્વે સ્ત્રીઓ",
+        "en": "Mainly women"
+      },
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ઘરમાં માટીની સાંઢણી અને ગણેશ સાથે દશામાની મૂર્તિની સ્થાપના.",
+          "en": "A clay sandhani (camel) is set up at home, with the image of Dashama beside Ganesh."
+        },
+        {
+          "gu": "પહેલે દિવસે જમણા હાથે દસ ગાંઠનો દોરો; દિવસમાં એક જ વાર જમવું.",
+          "en": "On day one a ten-knot thread is tied on the right wrist; one meal a day."
+        },
+        {
+          "gu": "રોજ પૂજા, આરતી અને વ્રતકથા.",
+          "en": "Daily puja, aarti and the vow story."
+        },
+        {
+          "gu": "છેલ્લી રાતે જાગરણ, વહેલી સવારે નદીમાં મૂર્તિ વિસર્જન.",
+          "en": "A vigil on the last night, and the image is immersed in a river at dawn."
+        },
+        {
+          "gu": "પાંચ વર્ષ વ્રત લઈ, પાંચમે વર્ષે ચાંદીની સાંઢણીનું દાન.",
+          "en": "The vow is kept for five years; in the fifth a silver sandhani is given away."
+        }
+      ],
+      "festMotif": "toran",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AA%B6%E0%AA%BE%E0%AA%AE%E0%AA%BE_%E0%AA%B5%E0%AB%8D%E0%AA%B0%E0%AA%A4",
+        "Wikipedia - https://en.wikipedia.org/wiki/Dashama_Vrata",
+        "Wikipedia - https://en.wikipedia.org/wiki/Ashadha"
+      ]
+    },
+    {
+      "id": "raksha-bandhan",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "રક્ષાબંધન અને નાળિયેરી પૂનમ",
+        "en": "Raksha Bandhan and Nariyeli Punam"
+      },
+      "about": {
+        "gu": "શ્રાવણ સુદ પૂનમે બહેન ભાઈને કાંડે રાખડી બાંધે છે. ગુજરાતના દરિયાકાંઠે આ જ દિવસ \"નાળિયેરી પૂનમ\" છે.",
+        "en": "On Shravan Purnima a sister ties a rakhi on her brother's wrist. On Gujarat's coast the same day is Nariyeli Punam, coconut full moon."
+      },
+      "significance": {
+        "gu": "રાખડી રક્ષાનું વચન છે. લોહીના સંબંધ વિનાના લોકો પણ રાખડી બાંધી ભાઈ-બહેન બને છે, ક્યારેક જ્ઞાતિ અને ધર્મની સીમા પાર કરીને.",
+        "en": "The rakhi is a bond of protection. People who are not related become brother and sister by it, sometimes across caste and religion."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "shravan",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festGregMonths": [
+        8
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "બહેન ભાઈને તિલક કરી રાખડી બાંધે; ભાઈ ભેટ આપે.",
+          "en": "The sister marks her brother's forehead and ties the rakhi; he gives a gift."
+        },
+        {
+          "gu": "નાળિયેરી પૂનમે માછીમાર સમાજ સાગર દેવ વરુણની પ્રાર્થના કરી દરિયામાં શ્રીફળ પધરાવે છે.",
+          "en": "On Nariyeli Punam fishing communities pray to Varuna, god of the sea, and offer coconuts to the waves."
+        },
+        {
+          "gu": "આ દિવસે બ્રાહ્મણો જનોઈ બદલે છે; બલરામ જયંતી પણ.",
+          "en": "Brahmins renew their sacred thread today; it is also Balarama Jayanti."
+        }
+      ],
+      "festMotif": "rakhi",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%B5%E0%AA%A3_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "Wikipedia - https://en.wikipedia.org/wiki/Raksha_Bandhan",
+        "Wikipedia - https://en.wikipedia.org/wiki/Raksha_Bandhan"
+      ]
+    },
+    {
+      "id": "bol-choth",
+      "category": "festivals",
+      "title": {
+        "gu": "બોળચોથ",
+        "en": "Bol Choth"
+      },
+      "about": {
+        "gu": "શ્રાવણ વદ ચોથ — બોળચોથ, એ જ દિવસે સંકષ્ટી ચોથ. એના પછી નાગ પાંચમ, રાંધણ છઠ, શીતળા સાતમ અને જન્માષ્ટમી એક પછી એક આવે છે.",
+        "en": "Shravan vad 4, Bol Choth, also Sankashti Choth. After it come Nag Pancham, Randhan Chhath, Shitala Satam and Janmashtami, one day after another."
+      },
+      "festKind": "vrat",
+      "festCalendar": "lunar",
+      "festMonth": "shravan",
+      "festPaksha": "vad",
+      "festTithi": 4,
+      "festGregMonths": [
+        8,
+        9
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festLinks": [
+        "nag-pancham",
+        "randhan-chhath",
+        "shitala-satam",
+        "janmashtami"
+      ],
+      "festMotif": "lotus",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%B5%E0%AA%A3_%E0%AA%B5%E0%AA%A6_%E0%AB%AA",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%B5%E0%AA%A3"
+      ]
+    },
+    {
+      "id": "nag-pancham",
+      "category": "festivals",
+      "title": {
+        "gu": "નાગ પાંચમ",
+        "en": "Nag Pancham"
+      },
+      "about": {
+        "gu": "નાગદેવતાની પૂજાનો દિવસ. રાજસ્થાન અને બિહારની જેમ ગુજરાત એને શ્રાવણના વદ પક્ષમાં ઊજવે છે.",
+        "en": "The day of the serpent gods. Like Rajasthan and Bihar, Gujarat keeps it in the dark half of Shravan."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "shravan",
+      "festPaksha": "vad",
+      "festTithi": 5,
+      "festGregMonths": [
+        8,
+        9
+      ],
+      "festWhen": {
+        "gu": "ગુજરાતમાં શ્રાવણ વદ પાંચમ; કાઠિયાવાડમાં શ્રાવણ સુદ પાંચમ.",
+        "en": "In Gujarat on Shravan vad 5; in Kathiawad on Shravan sud 5."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ચાંદી, પથ્થર, લાકડાં કે ચિત્રના નાગદેવતાને દૂધથી સ્નાન કરાવી પરિવારના કલ્યાણ માટે પ્રાર્થના.",
+          "en": "A naga image of silver, stone, wood or paint is bathed in milk, with prayers for the family's welfare."
+        }
+      ],
+      "festLinks": [
+        "bol-choth"
+      ],
+      "festMotif": "lotus",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%B5%E0%AA%A3_%E0%AA%B5%E0%AA%A6_%E0%AB%AB",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%B5%E0%AA%A3_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%AB",
+        "Wikipedia - https://en.wikipedia.org/wiki/Naga_Panchami"
+      ]
+    },
+    {
+      "id": "randhan-chhath",
+      "category": "festivals",
+      "title": {
+        "gu": "રાંધણ છઠ",
+        "en": "Randhan Chhath"
+      },
+      "about": {
+        "gu": "શ્રાવણ વદ છઠ, \"રાંધવાનો દિવસ\": બીજે દિવસે શીતળા સાતમે ચૂલો પેટાવાતો નથી, એટલે આજે જ બે દિવસનું ભોજન રંધાય છે.",
+        "en": "Shravan vad 6, \"the cooking day\": the stove stays cold on Shitala Satam tomorrow, so the food for both days is cooked today."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "shravan",
+      "festPaksha": "vad",
+      "festTithi": 6,
+      "festGregMonths": [
+        8,
+        9
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festFoods": [
+        {
+          "gu": "બાજરીના વડા",
+          "en": "Bajri na vada"
+        }
+      ],
+      "festLinks": [
+        "bajri-na-vada",
+        "shitala-satam"
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%B5%E0%AA%A3_%E0%AA%B5%E0%AA%A6_%E0%AB%AC",
+        "Wikipedia - https://en.wikipedia.org/wiki/Shitala_Ashtami",
+        "Shubh Panchang - https://shubhpanchang.com/blog/shitala-satam-date-significance-and-cold-food-traditions"
+      ]
+    },
+    {
+      "id": "shitala-satam",
+      "category": "festivals",
+      "title": {
+        "gu": "શીતળા સાતમ",
+        "en": "Shitala Satam"
+      },
+      "about": {
+        "gu": "શ્રાવણ વદ સાતમ — શીતળા માતાનો દિવસ. \"શીતળ\" એટલે ઠંડું: આ દિવસે ચૂલો સળગાવાતો નથી અને આગલા દિવસનું ઠંડું ભોજન જ ખવાય છે.",
+        "en": "Shravan vad 7, the day of the goddess Shitala. Her name means \"cool\": no cooking fire is lit, and only cold food made the day before is eaten."
+      },
+      "festKind": "vrat",
+      "festCalendar": "lunar",
+      "festMonth": "shravan",
+      "festPaksha": "vad",
+      "festTithi": 7,
+      "festGregMonths": [
+        8,
+        9
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "શીતળા માતાને ઠંડું દૂધ, દહીં, ગોળ અને આગલા દિવસે બનાવેલું ભોજન ધરાવવું.",
+          "en": "Offering Shitala cold milk, curd, jaggery and food made the day before."
+        },
+        {
+          "gu": "ચૂલાની પૂજા કરી, આખો દિવસ ચૂલો ઠંડો રાખવો.",
+          "en": "The stove is worshipped and kept cold all day."
+        }
+      ],
+      "festFoods": [
+        {
+          "gu": "બાજરીના વડા",
+          "en": "Bajri na vada"
+        },
+        {
+          "gu": "દૂધપાક",
+          "en": "Doodhpak"
+        }
+      ],
+      "festLinks": [
+        "bajri-na-vada",
+        "doodhpak",
+        "randhan-chhath",
+        "janmashtami"
+      ],
+      "festMotif": "lotus",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%B5%E0%AA%A3_%E0%AA%B5%E0%AA%A6_%E0%AB%AD",
+        "Wikipedia - https://en.wikipedia.org/wiki/Shitala_Ashtami",
+        "Shubh Panchang - https://shubhpanchang.com/blog/shitala-satam-date-significance-and-cold-food-traditions"
+      ]
+    },
+    {
+      "id": "janmashtami",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "જન્માષ્ટમી",
+        "en": "Janmashtami"
+      },
+      "about": {
+        "gu": "શ્રાવણ વદ આઠમની મધ્યરાત્રિએ ભગવાન કૃષ્ણનો જન્મ. દ્વારકા — જ્યાં કૃષ્ણે પોતાનું રાજ્ય વસાવ્યું એમ મનાય છે — માં ભવ્ય ઉજવણી. બીજે દિવસે નોમે પારણાં.",
+        "en": "Krishna was born at midnight on Shravan vad 8. Dwarka, where he is believed to have founded his kingdom, celebrates grandly. The fast is broken next day, on Parna Nom."
+      },
+      "history": {
+        "gu": "મથુરાના કારાગૃહમાં જન્મ, અને પિતા વસુદેવ યમુના પાર કરી બાળકને ગોકુળમાં નંદ-યશોદાને ત્યાં મૂકી આવ્યા એ કથા જાણીતી છે. નરસિંહ મહેતા અને દયારામનાં પદો આ દિવસે ખાસ ગવાય છે.",
+        "en": "The story is well known: born in a Mathura prison, the baby was carried across the Yamuna to Nanda and Yashoda in Gokul. The songs of Narsinh Mehta and Dayaram are sung all through the day."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "shravan",
+      "festPaksha": "vad",
+      "festTithi": 8,
+      "festDays": 2,
+      "festGregMonths": [
+        8,
+        9
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festPlaces": [
+        {
+          "gu": "દ્વારકાધીશ મંદિર, દ્વારકા",
+          "en": "Dwarkadhish Temple, Dwarka"
+        }
+      ],
+      "festRituals": [
+        {
+          "gu": "મધ્યરાત્રિ સુધી ઉપવાસ, બાર વાગ્યે કૃષ્ણ જન્મોત્સવ અને આરતી.",
+          "en": "A fast until midnight, then the birth celebration and aarti."
+        },
+        {
+          "gu": "બીજે દિવસે ગોવિંદાઓની ટોળીઓ મટકી ફોડવા નીકળે; દ્વારકામાં માખણ ભરેલી \"માખણ હાંડી\".",
+          "en": "Next day teams of Govindas break the hanging pots; in Dwarka it is the \"makhan handi\", a pot of fresh butter."
+        },
+        {
+          "gu": "રાસ, ગરબા અને ભજન.",
+          "en": "Raas, garba and bhajans."
+        }
+      ],
+      "festWords": [
+        {
+          "gu": "પારણાં — ઉપવાસ છોડવો; નોમનો દિવસ \"પારણાં નોમ\"",
+          "en": "parna: breaking the fast; the next day is Parna Nom"
+        },
+        {
+          "gu": "મટકી ફોડ — ઊંચે લટકાવેલી દહીં-માખણની મટકી ફોડવી",
+          "en": "matki fod: breaking the high-hung pot of curd and butter"
+        }
+      ],
+      "festLinks": [
+        "dandiya-raas",
+        "garbi",
+        "rasda",
+        "kanabi-raas",
+        "shitala-satam"
+      ],
+      "festMotif": "matki",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9C%E0%AA%A8%E0%AB%8D%E0%AA%AE%E0%AA%BE%E0%AA%B7%E0%AB%8D%E0%AA%9F%E0%AA%AE%E0%AB%80",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%B5%E0%AA%A3_%E0%AA%B5%E0%AA%A6_%E0%AB%AE",
+        "Wikipedia - https://en.wikipedia.org/wiki/Krishna_Janmashtami"
+      ]
+    },
+    {
+      "id": "ganesh-chaturthi",
+      "category": "festivals",
+      "title": {
+        "gu": "ગણેશ ચતુર્થી",
+        "en": "Ganesh Chaturthi"
+      },
+      "about": {
+        "gu": "ભાદરવા સુદ ચોથથી દસ દિવસ ગણપતિ ઘરે અને પંડાલોમાં બિરાજે છે. ગુજરાત એ રાજ્યોમાંનું એક છે જ્યાં આ તહેવાર ઘરે અને જાહેરમાં ધામધૂમથી ઊજવાય છે.",
+        "en": "For ten days from Bhadarvo sud 4 Ganpati is welcomed into homes and pandals. Gujarat is among the states where it is celebrated widely, at home and in public."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "bhadarvo",
+      "festPaksha": "sud",
+      "festTithi": 4,
+      "festDays": 10,
+      "festGregMonths": [
+        8,
+        9
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ગણેશની મૂર્તિની સ્થાપના, રોજ પૂજા-આરતી.",
+          "en": "The Ganesh image is installed, with daily puja and aarti."
+        },
+        {
+          "gu": "અનંત ચૌદસે, દસમા દિવસે, ઢોલ-નગારા સાથે સરઘસ અને નદી, તળાવ કે દરિયામાં વિસર્જન.",
+          "en": "On Anant Chaudas, the tenth day, a procession with drums carries the image to be immersed in a river, lake or the sea."
+        }
+      ],
+      "festMotif": "drum",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AA%A3%E0%AB%87%E0%AA%B6_%E0%AA%9A%E0%AA%A4%E0%AB%81%E0%AA%B0%E0%AB%8D%E0%AA%A5%E0%AB%80",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AA%BE%E0%AA%A6%E0%AA%B0%E0%AA%B5%E0%AA%BE_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%AA",
+        "Wikipedia - https://en.wikipedia.org/wiki/Ganesh_Chaturthi"
+      ]
+    },
+    {
+      "id": "paryushan",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "પર્યુષણ અને સંવત્સરી",
+        "en": "Paryushan and Samvatsari"
+      },
+      "about": {
+        "gu": "જૈનોનું સૌથી મોટું પર્વ — આઠ દિવસ ઉપવાસ, પ્રતિક્રમણ અને કલ્પસૂત્રનું વાંચન. છેલ્લો દિવસ, સંવત્સરી, ક્ષમાનો દિવસ છે.",
+        "en": "The greatest Jain festival: eight days of fasting, reflection and readings of the Kalpa Sutra. The last day, Samvatsari, is the day of forgiveness."
+      },
+      "history": {
+        "gu": "પ્રાચીન લિપિઓ પ્રમાણે ભગવાન મહાવીર પર્યુષણ ભાદરવા સુદ પાંચમે શરૂ કરતા. મહાવીરના ૧૫૦ વર્ષ પછી સંવત્સરી ભાદરવા સુદ ચોથે ખસેડાઈ, અને ૨૨૦૦ વર્ષથી જૈનો ચોથે સંવત્સરી ઊજવે છે.",
+        "en": "Ancient texts say Mahavira began Paryushan on Bhadarvo sud 5. About 150 years after him Samvatsari moved to sud 4, where Jains have kept it for some 2,200 years."
+      },
+      "festKind": "parv",
+      "festCalendar": "lunar",
+      "festMonth": "bhadarvo",
+      "festPaksha": "sud",
+      "festTithi": 4,
+      "festDays": 8,
+      "festGregMonths": [
+        8,
+        9
+      ],
+      "festWhen": {
+        "gu": "શ્વેતાંબર: આઠ દિવસ, ભાદરવા સુદ ચોથે સંવત્સરી સાથે પૂરા. દિગંબર: ભાદરવા સુદ પાંચમથી દસ દિવસ.",
+        "en": "Shvetambara: eight days, ending with Samvatsari on Bhadarvo sud 4. Digambara: ten days from Bhadarvo sud 5."
+      },
+      "festFaiths": [
+        "jain"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "કલ્પસૂત્રનું જાહેર વાંચન.",
+          "en": "Public readings of the Kalpa Sutra."
+        },
+        {
+          "gu": "ઉપવાસ — એક દિવસથી આઠ દિવસ સુધી.",
+          "en": "Fasting, from one day to all eight."
+        },
+        {
+          "gu": "સંવત્સરીએ પ્રતિક્રમણ: વર્ષભરની ભૂલોનો પશ્ચાત્તાપ, અને સૌની ક્ષમા માગવી.",
+          "en": "On Samvatsari, pratikraman: repentance for the year's wrongs, and asking forgiveness of everyone."
+        }
+      ],
+      "festGreeting": {
+        "gu": "મિચ્છામિ દુક્કડમ્",
+        "en": "Micchami Dukkadam (May all my wrongs be forgiven)"
+      },
+      "festMotif": "lotus",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AA%B0%E0%AB%8D%E0%AA%AF%E0%AB%81%E0%AA%B7%E0%AA%A3",
+        "Wikipedia - https://en.wikipedia.org/wiki/Paryushana",
+        "Wikipedia - https://en.wikipedia.org/wiki/Samvatsari",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AA%BE%E0%AA%A6%E0%AA%B0%E0%AA%B5%E0%AA%BE_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%AA"
+      ]
+    },
+    {
+      "id": "tarnetar-melo",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "તરણેતરનો મેળો",
+        "en": "Tarnetar Fair"
+      },
+      "location": {
+        "gu": "ત્રિનેત્રેશ્વર મંદિર, તરણેતર, થાનગઢ પાસે",
+        "en": "Trinetreshwar Temple, Tarnetar, near Thangadh"
+      },
+      "about": {
+        "gu": "ભાદરવા સુદ ત્રીજ, ચોથ અને પાંચમ — યૌવન, રંગ, રૂપ, લોકગીત, દુહા અને લોકનૃત્યનો મેળો. સૌરાષ્ટ્રની લોકસંસ્કૃતિ જોવા-જાણવા-માણવાનું સ્થાન. પાંચમ, ઋષિપાંચમ, શ્રેષ્ઠ દિવસ ગણાય.",
+        "en": "Bhadarvo sud 3, 4 and 5: a fair of youth, colour, folk song, couplets and dance, the best place to see Saurashtra's folk culture. The fifth day, Rishi Pancham, is the greatest."
+      },
+      "history": {
+        "gu": "મેળો દ્રૌપદીના સ્વયંવરની કથા સાથે જોડાયેલો છે. ત્રિનેત્રેશ્વર મંદિર સોલંકી યુગનું મનાય છે; પછીથી લખતરના રાજા કરણસિંહજીએ પુત્રની યાદમાં એનો જીર્ણોદ્ધાર કર્યો.",
+        "en": "The fair is tied to the legend of Draupadi's swayamvara. The Trinetreshwar temple is believed to date from the Solanki era; Karansinhji of Lakhtar later rebuilt it in memory of his son."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "bhadarvo",
+      "festPaksha": "sud",
+      "festTithi": 3,
+      "festDays": 3,
+      "festGregMonths": [
+        8,
+        9
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festRegions": [
+        "saurashtra"
+      ],
+      "festRituals": [
+        {
+          "gu": "સામસામા બોલાતા દુહા.",
+          "en": "Couplets traded back and forth."
+        },
+        {
+          "gu": "વહેલી રાતથી સવાર સુધી ભજનની લહેર.",
+          "en": "Bhajans from dusk until dawn."
+        },
+        {
+          "gu": "૨૦૦ ભાઈ-બહેનોના એક સાથે લેવાતા હુડા અને રાસ; ચાર ઢોલ અને જોડિયા પાવાના તાલે.",
+          "en": "Hudo and raas danced by 200 people at once, to four drums and the double flute."
+        },
+        {
+          "gu": "ઝાલાવાડની રબારી સ્ત્રીઓનો રાહડો; લાલ ઝીમી કુંવારી, કાળી ઝીમી પરિણીત.",
+          "en": "Rabari women of Zalawad dance the rahado; a red skirt means unmarried, black means married."
+        },
+        {
+          "gu": "લગ્નના ઉમેદવાર યુવાનો ભરતવાળી રંગીન છત્રીઓ લઈ ફરે.",
+          "en": "Young men hoping to marry stroll with bright embroidered umbrellas."
+        }
+      ],
+      "festWords": [
+        {
+          "gu": "તરણેતરની છત્રી — ભરતકામવાળી, મેળાનું પ્રતીક",
+          "en": "the Tarnetar umbrella: embroidered, the symbol of the fair"
+        },
+        {
+          "gu": "ઝીમી — રબારી સ્ત્રીઓનો ઘાઘરો",
+          "en": "zimi: the skirt of Rabari women"
+        }
+      ],
+      "festLinks": [
+        "hudo",
+        "rasda",
+        "dandiya-raas"
+      ],
+      "festMotif": "fair",
+      "mapQuery": "Trinetreshwar Temple Tarnetar",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A4%E0%AA%B0%E0%AA%A3%E0%AB%87%E0%AA%A4%E0%AA%B0",
+        "Wikipedia - https://en.wikipedia.org/wiki/Tarnetar",
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/tarnetar-fair.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Trinetreshwar_Temple"
+      ]
+    },
+    {
+      "id": "ambaji-bhadarvi-punam",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "અંબાજીનો ભાદરવી પૂનમનો મેળો",
+        "en": "Ambaji Bhadarvi Punam Fair"
+      },
+      "location": {
+        "gu": "અંબાજી, બનાસકાંઠા",
+        "en": "Ambaji, Banaskantha"
+      },
+      "about": {
+        "gu": "૫૧ શક્તિપીઠમાંનું એક અંબાજી, જ્યાં માતા સતીનું હૃદય પડ્યું હતું એમ મનાય છે. ભાદરવી પૂનમના મેળામાં ગુજરાત અને બહારથી પંદર લાખથી વધુ યાત્રાળુઓ આવે છે.",
+        "en": "Ambaji is one of the 51 Shakti Peethas, where the heart of the goddess Sati is believed to have fallen. Over one and a half million pilgrims come for the Bhadarvi Punam fair."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "bhadarvo",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festDays": 7,
+      "festGregMonths": [
+        8,
+        9
+      ],
+      "festWhen": {
+        "gu": "ભાદરવી પૂનમ સુધીનું લગભગ અઠવાડિયું.",
+        "en": "About a week, up to Bhadarvi Punam."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "ગામેગામથી પગપાળા સંઘ, હાથમાં માની ધજા.",
+          "en": "Pilgrims walk from their villages in groups, carrying the Mother's flags."
+        },
+        {
+          "gu": "રસ્તે સેવા કેમ્પમાં ચા-નાસ્તો અને આરામ.",
+          "en": "Roadside service camps offer tea, food and rest to walkers."
+        }
+      ],
+      "festTips": [
+        {
+          "gu": "ચોક્કસ તારીખો અંબાજી મંદિરની વેબસાઇટ પર જાહેર થાય છે.",
+          "en": "Exact dates are announced by the Ambaji temple trust."
+        }
+      ],
+      "festMotif": "flame",
+      "mapQuery": "Ambaji Temple",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/ambaji-bhadarvi-poonam-fair.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Ambaji",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AA%BE%E0%AA%A6%E0%AA%B0%E0%AA%B5%E0%AA%BE_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB"
+      ]
+    },
+    {
+      "id": "ravechi-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "રવેચીનો મેળો",
+        "en": "Ravechi Fair"
+      },
+      "location": {
+        "gu": "રવેચી મંદિર, નાના રાવ, રાપર, કચ્છ",
+        "en": "Ravechi temple, Nana Rav, Rapar, Kutch"
+      },
+      "about": {
+        "gu": "કચ્છના રાપર પાસે રવેચી માતાના મંદિરે ભરાતો મેળો; ૫૦,૦૦૦થી વધુ લોકો, મુખ્યત્વે ચારણ, આહીર અને રબારી, માતાજીને નૈવેદ્ય ધરવા આવે છે.",
+        "en": "A fair at the Ravechi Mata temple near Rapar in Kutch. Over 50,000 people, mostly Charans, Ahirs and Rabaris, come with offerings for the goddess."
+      },
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "bhadarvo",
+      "festPaksha": "sud",
+      "festTithi": 8,
+      "festGregMonths": [
+        9
+      ],
+      "festWhen": {
+        "gu": "ભાદરવા સુદ આઠમ (કેટલીક યાદીઓમાં સાતમ-આઠમ); ૨૦૨૬માં ૧૯ સપ્ટેમ્બર.",
+        "en": "Bhadarvo sud 8 (some lists say sud 7-8); 19 September in 2026."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "ચારણ, આહીર અને રબારી",
+        "en": "Charan, Ahir and Rabari communities"
+      },
+      "festRegions": [
+        "kutch"
+      ],
+      "festRituals": [
+        {
+          "gu": "આહીર સમાજનાં નવપરિણીત યુગલો લગ્નનાં પરંપરાગત વસ્ત્રોમાં માતાજીના આશીર્વાદ લેવા આવે.",
+          "en": "Newly married Ahir couples come in their wedding finery for the goddess's blessing."
+        }
+      ],
+      "festMotif": "fair",
+      "mapQuery": "Ravechi Mata Temple Rapar",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Rapar",
+        "Incredible India - https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/ravechi-fair-2026",
+        "Utsav, Ministry of Tourism - https://utsav.gov.in/view-event/ravechi-fair-2025"
+      ]
+    },
+    {
+      "id": "shraddh",
+      "category": "festivals",
+      "title": {
+        "gu": "શ્રાદ્ધ પક્ષ",
+        "en": "Shraddh Paksha"
+      },
+      "about": {
+        "gu": "સોળ દિવસ પિતૃઓ — પૂર્વજો —ને યાદ કરી ભોજન અર્પણ થાય છે. ગણેશોત્સવ પછીનું પખવાડિયું.",
+        "en": "Sixteen days to remember the ancestors with offerings of food: the fortnight after the Ganesh festival."
+      },
+      "history": {
+        "gu": "ગરુડ પુરાણ પ્રમાણે ભાદરવાનો કૃષ્ણ પક્ષ શરૂ થતાં પિતૃઓ પૃથ્વી પર આવે છે.",
+        "en": "The Garuda Purana says the ancestors come down to earth when the dark half of Bhadarvo begins."
+      },
+      "festKind": "vrat",
+      "festCalendar": "lunar",
+      "festMonth": "bhadarvo",
+      "festPaksha": "vad",
+      "festTithi": 1,
+      "festDays": 15,
+      "festGregMonths": [
+        9,
+        10
+      ],
+      "festWhen": {
+        "gu": "ભાદરવા વદ એકમથી અમાસ (સર્વપિતૃ અમાસ) સુધી; પૂનમનું શ્રાદ્ધ આગલા દિવસે.",
+        "en": "Bhadarvo vad 1 to the new moon, Sarvapitri Amas; the full-moon shraddh comes the day before."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "પૂર્વજની તિથિએ તેમનું શ્રાદ્ધ અને બ્રાહ્મણ-ભોજન.",
+          "en": "On an ancestor's tithi, their shraddh and a meal for Brahmins."
+        },
+        {
+          "gu": "સર્વપિતૃ અમાસે બધા પિતૃઓનું શ્રાદ્ધ.",
+          "en": "On Sarvapitri Amas, the shraddh for all ancestors."
+        }
+      ],
+      "festLinks": [
+        "navratri"
+      ],
+      "festMotif": "diya",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%BE%E0%AA%A6%E0%AB%8D%E0%AA%A7",
+        "Wikipedia - https://en.wikipedia.org/wiki/Pitru_Paksha",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AA%BE%E0%AA%A6%E0%AA%B0%E0%AA%B5%E0%AA%BE_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB"
+      ]
+    },
+    {
+      "id": "rann-utsav",
+      "category": "festivals",
+      "featured": true,
+      "title": {
+        "gu": "રણ ઉત્સવ",
+        "en": "Rann Utsav"
+      },
+      "location": {
+        "gu": "ધોરડો, સફેદ રણ, કચ્છ",
+        "en": "Dhordo, White Rann, Kutch"
+      },
+      "about": {
+        "gu": "કચ્છના સફેદ રણની કિનારે ધોરડોમાં ટેન્ટ સિટી — લોકસંગીત, નૃત્ય, હસ્તકલા, કચ્છી ભોજન અને મહેમાનગતિ. સૂર્યોદય, સૂર્યાસ્ત અને પૂનમની રાતે મીઠાનું રણ ઝળહળે છે.",
+        "en": "A tent city at Dhordo on the edge of the White Rann: folk music, dance, crafts, Kutchi food and hospitality. The salt flats glow at sunrise, at sunset and on full-moon nights."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festGregMonths": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "festWhen": {
+        "gu": "શિયાળામાં, નવેમ્બરથી માર્ચ; ૨૦૨૬-૨૭માં ૧ નવેમ્બર ૨૦૨૬થી ૭ માર્ચ ૨૦૨૭.",
+        "en": "Through the winter, November to March; in 2026-27, from 1 November 2026 to 7 March 2027."
+      },
+      "festRegions": [
+        "kutch"
+      ],
+      "festRituals": [
+        {
+          "gu": "પૂનમની રાતે સફેદ રણ જોવું.",
+          "en": "Seeing the White Rann under the full moon."
+        },
+        {
+          "gu": "કારીગરોનાં હસ્તકલા પ્રદર્શન અને લોક કાર્યક્રમો.",
+          "en": "Craft displays by local artisans and folk performances."
+        }
+      ],
+      "festTips": [
+        {
+          "gu": "પૂનમની રાતો સૌથી વધુ ભીડવાળી — બુકિંગ વહેલું કરો.",
+          "en": "Full-moon nights are the busiest: book early."
+        }
+      ],
+      "festMotif": "moon",
+      "mapQuery": "Dhordo Tent City",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/rann-utsav.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Great_Rann_of_Kutch",
+        "Wikipedia - https://en.wikipedia.org/wiki/Dhordo"
+      ]
+    },
+    {
+      "id": "kankaria-carnival",
+      "category": "festivals",
+      "title": {
+        "gu": "કાંકરિયા કાર્નિવલ",
+        "en": "Kankaria Carnival"
+      },
+      "location": {
+        "gu": "કાંકરિયા તળાવ, અમદાવાદ",
+        "en": "Kankaria Lake, Ahmedabad"
+      },
+      "about": {
+        "gu": "અમદાવાદના કાંકરિયા તળાવે અઠવાડિયાનો સાંસ્કૃતિક ઉત્સવ — કલા, સંગીત અને સામાજિક કાર્યક્રમો.",
+        "en": "A week-long cultural festival at Ahmedabad's Kankaria Lake, with art, music and social events."
+      },
+      "history": {
+        "gu": "તળાવના નવીનીકરણ પછી ૨૫ ડિસેમ્બર ૨૦૦૮ના રોજ અઠવાડિયાના કાર્નિવલ સાથે એનું ઉદ્ઘાટન થયું; ત્યારથી દર વર્ષે.",
+        "en": "After the lake was renovated it reopened on 25 December 2008 with a week-long carnival, held every year since."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festDays": 7,
+      "festGregMonths": [
+        12
+      ],
+      "festWhen": {
+        "gu": "ડિસેમ્બરનું છેલ્લું અઠવાડિયું.",
+        "en": "The last week of December."
+      },
+      "festRegions": [
+        "centralGujarat"
+      ],
+      "festMotif": "star",
+      "mapQuery": "Kankaria Lake",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Kankaria_Lake"
+      ]
+    },
+    {
+      "id": "mandvi-beach-festival",
+      "category": "festivals",
+      "title": {
+        "gu": "માંડવી બીચ ફેસ્ટિવલ",
+        "en": "Mandvi Beach Festival"
+      },
+      "location": {
+        "gu": "માંડવી બીચ, કચ્છ",
+        "en": "Mandvi Beach, Kutch"
+      },
+      "about": {
+        "gu": "\"કચ્છનું ઘરેણું\" માંડવીના દરિયાકાંઠે ગુજરાત ટુરિઝમનો ઉત્સવ — સંગીત સંધ્યા, બીચ રમતો, રેતી શિલ્પ, તારા દર્શન અને લેસર શો.",
+        "en": "Gujarat Tourism's festival on Mandvi beach, \"the jewel of Kutch\": music nights, beach sports, sand art, stargazing and a laser show."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festDays": 11,
+      "festGregMonths": [
+        12
+      ],
+      "festWhen": {
+        "gu": "૨૦૨૫માં ૨૧ થી ૩૧ ડિસેમ્બર.",
+        "en": "21 to 31 December in 2025."
+      },
+      "festRegions": [
+        "kutch"
+      ],
+      "festPlaces": [
+        {
+          "gu": "વિજય વિલાસ પેલેસ અને માંડવીનો વહાણ બાંધવાનો વારસો.",
+          "en": "The Vijay Vilas Palace and Mandvi's ship-building heritage."
+        }
+      ],
+      "festMotif": "sun",
+      "mapQuery": "Mandvi Beach Kutch",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/mandvi-beach-festival.html"
+      ]
+    },
+    {
+      "id": "saputara-monsoon-festival",
+      "category": "festivals",
+      "title": {
+        "gu": "સાપુતારા મોન્સૂન ફેસ્ટિવલ",
+        "en": "Saputara Monsoon Festival"
+      },
+      "location": {
+        "gu": "સાપુતારા, ડાંગ",
+        "en": "Saputara, Dang"
+      },
+      "about": {
+        "gu": "ચોમાસામાં ગુજરાતના એકમાત્ર હિલ સ્ટેશન સાપુતારાના તળાવકાંઠે ગુજરાત ટુરિઝમનો ઉત્સવ: લોકનૃત્ય, પ્રાદેશિક ભોજન અને વરસાદી ડુંગરા.",
+        "en": "Gujarat Tourism's monsoon festival around Saputara Lake in the Dang hills: folk performances, regional food and the rain-washed hills."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festGregMonths": [
+        8
+      ],
+      "festWhen": {
+        "gu": "૨૦૨૬માં ૮ થી ૨૯ ઓગસ્ટ.",
+        "en": "8 to 29 August in 2026."
+      },
+      "festRegions": [
+        "southGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "ઉદ્ઘાટને \"ગ્રાન્ડ ફોક કાર્નિવલ પરેડ\" — ૮ રાજ્યોના ૩૦૦થી વધુ કલાકારો.",
+          "en": "On opening day, a \"Grand Folk Carnival Parade\" of over 300 artists from 8 states."
+        }
+      ],
+      "festLinks": [
+        "dangi-nritya"
+      ],
+      "festMotif": "drum",
+      "mapQuery": "Saputara Lake",
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/saputara-monsson-festival.html"
+      ]
+    },
+    {
+      "id": "tana-riri",
+      "category": "festivals",
+      "title": {
+        "gu": "તાના-રીરી મહોત્સવ",
+        "en": "Tana-Riri Festival"
+      },
+      "location": {
+        "gu": "વડનગર, મહેસાણા જિલ્લો",
+        "en": "Vadnagar, Mehsana district"
+      },
+      "about": {
+        "gu": "વડનગરની બે ગાયિકા બહેનો તાના અને રીરીની યાદમાં ગુજરાત સરકારનો શાસ્ત્રીય સંગીત મહોત્સવ.",
+        "en": "A classical music festival run by the Gujarat government in memory of Tana and Riri, two singing sisters of Vadnagar."
+      },
+      "history": {
+        "gu": "કથા પ્રમાણે દીપક રાગ ગાવાથી તાનસેનના શરીરમાં અસહ્ય દાહ ઊપડ્યો. વડનગરમાં તાના-રીરીએ મલ્હાર ગાઈને એ શાંત કર્યો. અકબરના દરબારમાં ગાવાનું તેમણે નકાર્યું, કારણ કે ફક્ત ગામના દેવ સામે જ ગાવાનું તેમનું વ્રત હતું. તેઓ નરસિંહ મહેતાની દોહિત્રી શર્મિષ્ઠાની દીકરીઓ હતી.",
+        "en": "Legend says singing raag Deepak left Tansen burning with an unbearable heat, and in Vadnagar Tana and Riri cooled it by singing raag Malhar. They refused to sing at Akbar's court, having vowed to sing only before their village deity. Their mother Sharmishtha was Narsinh Mehta's granddaughter."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festWhen": {
+        "gu": "દર વર્ષે; તારીખ રાજ્ય સરકાર જાહેર કરે છે.",
+        "en": "Every year; the state government announces the dates."
+      },
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festMotif": "flame",
+      "mapQuery": "Tana Riri Samadhi Vadnagar",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Tana_and_Riri",
+        "Wikipedia - https://en.wikipedia.org/wiki/Tana-Riri"
+      ]
+    },
+    {
+      "id": "polo-utsav",
+      "category": "festivals",
+      "title": {
+        "gu": "પોળો ઉત્સવ",
+        "en": "Polo Festival"
+      },
+      "location": {
+        "gu": "પોળો જંગલ, વિજયનગર, સાબરકાંઠા",
+        "en": "Polo Forest, Vijaynagar, Sabarkantha"
+      },
+      "about": {
+        "gu": "સાબરકાંઠાના પોળો જંગલમાં, પ્રાચીન મંદિરોના ખંડેરો વચ્ચે, ગુજરાત સરકાર દર વર્ષે પોળો ઉત્સવ યોજે છે.",
+        "en": "Each year the Government of Gujarat holds the Polo Festival in the Polo Forest of Sabarkantha, among the ruins of old temples."
+      },
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festWhen": {
+        "gu": "દર વર્ષે; તારીખ ગુજરાત સરકાર જાહેર કરે છે.",
+        "en": "Every year; the Government of Gujarat announces the dates."
+      },
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festMotif": "sun",
+      "mapQuery": "Polo Forest Vijaynagar",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Polo_Forest"
+      ]
+    },
+    {
+      "id": "eid-ul-fitr",
+      "category": "festivals",
+      "title": {
+        "gu": "ઈદ-ઉલ-ફિત્ર",
+        "en": "Eid ul-Fitr"
+      },
+      "about": {
+        "gu": "રમજાન મહિનાના સવારથી સાંજના રોજા પૂરા થયાની ખુશી. ગુજરાતનાં શહેરો-ગામોમાં ઈદની નમાઝ, નવાં કપડાં અને મીઠાઈ.",
+        "en": "The joy at the end of Ramadan's dawn-to-dusk fast: Eid prayers, new clothes and sweets in towns and villages across Gujarat."
+      },
+      "festKind": "parv",
+      "festCalendar": "hijri",
+      "festWhen": {
+        "gu": "હિજરી કેલેન્ડરના શવ્વાલ મહિનાનો પહેલો દિવસ — ચાંદ દેખાય તેના બીજા દિવસે. અંગ્રેજી તારીખ દર વર્ષે લગભગ ૧૧ દિવસ વહેલી આવે.",
+        "en": "The first day of Shawwal in the Islamic calendar, after the new crescent is sighted. Its date moves about 11 days earlier each year."
+      },
+      "festFaiths": [
+        "muslim"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "ચાંદ દેખાય એ રાતથી ઈદ શરૂ.",
+          "en": "Eid begins when the crescent moon is sighted."
+        },
+        {
+          "gu": "સવારે ઈદની નમાઝ, એકબીજાને ગળે મળવું.",
+          "en": "Morning Eid prayers, and embracing one another."
+        }
+      ],
+      "festLinks": [
+        "bakri-eid"
+      ],
+      "festGreeting": {
+        "gu": "ઈદ મુબારક!",
+        "en": "Eid Mubarak!"
+      },
+      "festMotif": "crescent",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Eid_al-Fitr"
+      ]
+    },
+    {
+      "id": "bakri-eid",
+      "category": "festivals",
+      "title": {
+        "gu": "બકરી ઈદ (ઈદ-ઉલ-અઝહા)",
+        "en": "Bakri Eid (Eid al-Adha)"
+      },
+      "about": {
+        "gu": "કુરબાનીનો તહેવાર. \"ઈદ-ઉલ-જુહા\"માં \"જુહા\"નો અર્થ અરબીમાં કુરબાની થાય છે.",
+        "en": "The festival of sacrifice: \"zuha\" in Eid ul-Zuha means sacrifice in Arabic."
+      },
+      "history": {
+        "gu": "ઈસ્લામી માન્યતા પ્રમાણે અલ્લાહે ઈબ્રાહીમની પરીક્ષા લેવા એમને પુત્રની કુરબાનીનો હુકમ આપ્યો. આંખે પટ્ટી બાંધી હુકમ પાળ્યો, પણ પટ્ટી ખોલી ત્યારે પુત્ર જીવતો ઊભો હતો અને વેદી પર ઘેટું હતું.",
+        "en": "In Islamic belief, God tested Ibrahim by commanding him to sacrifice his son. He obeyed blindfolded, but when he looked, his son stood alive and a ram lay on the altar instead."
+      },
+      "festKind": "parv",
+      "festCalendar": "hijri",
+      "festWhen": {
+        "gu": "હિજરી મહિના ઝિલ-હજ્જની દસમી તારીખે; અંગ્રેજી તારીખ દર વર્ષે બદલાય.",
+        "en": "On the 10th of Dhu al-Hijjah in the Islamic calendar; the date moves each year."
+      },
+      "festFaiths": [
+        "muslim"
+      ],
+      "festAllGujarat": true,
+      "festLinks": [
+        "eid-ul-fitr"
+      ],
+      "festGreeting": {
+        "gu": "ઈદ મુબારક!",
+        "en": "Eid Mubarak!"
+      },
+      "festMotif": "crescent",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AC%E0%AA%95%E0%AA%B0%E0%AB%80_%E0%AA%88%E0%AA%A6",
+        "Wikipedia - https://en.wikipedia.org/wiki/Eid_al-Adha"
+      ]
+    },
+    {
+      "id": "muharram",
+      "category": "festivals",
+      "title": {
+        "gu": "મહોરમ",
+        "en": "Muharram"
+      },
+      "about": {
+        "gu": "પયગંબર મુહમ્મદના દોહિત્ર હુસૈન ઈબ્ન અલીની કરબલામાં શહાદતનો શોક. આશૂરાએ સરઘસ નીકળે છે.",
+        "en": "Mourning for the martyrdom at Karbala of Husayn ibn Ali, grandson of the Prophet Muhammad, with processions on Ashura."
+      },
+      "festKind": "parv",
+      "festCalendar": "hijri",
+      "festDays": 10,
+      "festWhen": {
+        "gu": "હિજરી વર્ષના પહેલા મહિના મહોરમના પહેલા દસ દિવસ; દસમો દિવસ આશૂરા.",
+        "en": "The first ten days of Muharram, the first month of the Islamic year; the tenth day is Ashura."
+      },
+      "festFaiths": [
+        "muslim"
+      ],
+      "festAllGujarat": true,
+      "festRituals": [
+        {
+          "gu": "મરસિયા અને નૌહા ગાતાં ગાતાં શોક-સરઘસ (જુલૂસ), ખાસ તો આશૂરાએ.",
+          "en": "Processions (juloos) of mourners chanting elegies, above all on Ashura."
+        }
+      ],
+      "festMotif": "crescent",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Mourning_of_Muharram"
+      ]
+    },
+    {
+      "id": "pateti-navroz",
+      "category": "festivals",
+      "title": {
+        "gu": "પતેતી અને નવરોઝ",
+        "en": "Pateti and Navroz"
+      },
+      "about": {
+        "gu": "ગુજરાત અને મુંબઈના પારસીઓ માટે પતેતી વર્ષનો છેલ્લો દિવસ છે — વિક્રમ સંવતની દિવાળી જેવો — અને બીજો દિવસ નવું વર્ષ, નવરોઝ.",
+        "en": "For the Parsis of Gujarat and Mumbai, Pateti is the last day of the year, like Diwali for the Vikram Samvat, and the next day is the new year, Navroz."
+      },
+      "history": {
+        "gu": "પારસીઓ ફારસમાંથી ગુજરાતમાં આવ્યા અને સંજાણના રાજા જાદી રાણાએ એમને આશરો આપ્યો. ઉદવાડાનો આતશ બહેરામ, ૧૭૪૨માં પ્રતિષ્ઠિત, ભારતનો સૌથી પવિત્ર અગિયારી અગ્નિ છે.",
+        "en": "The Parsis came to Gujarat from Persia, sheltered by Jadi Rana, king of Sanjan. The Atash Behram at Udvada, consecrated there in 1742, is the holiest Zoroastrian fire in India."
+      },
+      "significance": {
+        "gu": "\"પતેતી\" એટલે પશ્ચાત્તાપ: વર્ષ દરમિયાન કરેલી ભૂલોનો પસ્તાવો કરી શુદ્ધ થવું. અવેસ્તામાં \"પતેત\"નું ભણતર થાય છે.",
+        "en": "\"Pateti\" means repentance: confessing the year's faults to begin the new year pure, with the Patet prayer from the Avesta."
+      },
+      "festKind": "parv",
+      "festCalendar": "parsi",
+      "festDays": 2,
+      "festWhen": {
+        "gu": "પારસી કેલેન્ડર પ્રમાણે; અંગ્રેજી તારીખ વર્ષે વર્ષે બદલાય.",
+        "en": "By the Parsi calendar; the English date changes from year to year."
+      },
+      "festFaiths": [
+        "parsi"
+      ],
+      "festPeople": {
+        "gu": "પારસી સમાજ",
+        "en": "Parsi families"
+      },
+      "festRegions": [
+        "southGujarat"
+      ],
+      "festPlaces": [
+        {
+          "gu": "ઉદવાડા, વલસાડ — આતશ બહેરામ.",
+          "en": "Udvada, Valsad: the Atash Behram."
+        },
+        {
+          "gu": "નવસારી અને સુરત — પારસી વસ્તી અને આતશ બહેરામ.",
+          "en": "Navsari and Surat: Parsi homes and their Atash Behrams."
+        }
+      ],
+      "festMotif": "flame",
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AA%A4%E0%AB%87%E0%AA%A4%E0%AB%80",
+        "Wikipedia - https://en.wikipedia.org/wiki/Nowruz",
+        "Wikipedia - https://en.wikipedia.org/wiki/Parsis",
+        "Wikipedia - https://en.wikipedia.org/wiki/Udvada"
+      ]
+    },
+    {
+      "id": "natal",
+      "category": "festivals",
+      "title": {
+        "gu": "નાતાલ",
+        "en": "Christmas"
+      },
+      "about": {
+        "gu": "ઈસુ ખ્રિસ્તનો જન્મદિવસ, જે ગુજરાતનો ખ્રિસ્તી સમુદાય ચર્ચમાં પ્રાર્થના અને ઉજવણી સાથે મનાવે છે. સુવાર્તા પ્રમાણે જ્ઞાનીઓ એક તારાને અનુસરી બેથલેહેમ પહોંચ્યા હતા.",
+        "en": "The birth of Jesus Christ, kept by Gujarat's Christians with church services and celebration. In the Gospel story, the magi followed a star to Bethlehem."
+      },
+      "history": {
+        "gu": "યુરોપીય મિશનરી જોર્ડન દ કેટાલાની ૧૩૨૦માં સુરત આવ્યા હતા. આણંદથી જાન્યુઆરી ૧૯૧૧થી ગુજરાતી કેથોલિક માસિક \"દૂત\" પ્રગટ થાય છે.",
+        "en": "The missionary Jordan de Catalani reached Surat in 1320. The Gujarati Catholic monthly \"Doot\" has been published from Anand since January 1911."
+      },
+      "festKind": "parv",
+      "festCalendar": "gregorian",
+      "festGregMonths": [
+        12
+      ],
+      "festWhen": {
+        "gu": "૨૫ ડિસેમ્બર",
+        "en": "25 December"
+      },
+      "festFaiths": [
+        "christian"
+      ],
+      "festAllGujarat": true,
+      "festGreeting": {
+        "gu": "નાતાલની શુભેચ્છા! મેરી ક્રિસમસ!",
+        "en": "Merry Christmas!"
+      },
+      "festMotif": "star",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Christmas",
+        "Wikipedia - https://en.wikipedia.org/wiki/Christianity_in_Gujarat"
+      ]
+    }
+  ]
+}

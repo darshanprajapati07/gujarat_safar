@@ -4480,4 +4480,347 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get litSuggestButton => 'સૂચવો';
+
+  @override
+  String get festHeroTitle => 'ગુજરાતના તહેવારો';
+
+  @override
+  String get festHeroBody =>
+      'તિથિએ તિથિએ ઉત્સવ: પતંગથી ગરબા, રથથી લોકમેળા સુધી — ગુજરાતનું આખું વર્ષ એક જ પાને.';
+
+  @override
+  String festStatCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n તહેવાર',
+      one: '1 તહેવાર',
+      zero: '$n તહેવાર',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String festStatFairs(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n મેળા',
+      one: '1 મેળો',
+      zero: '$n મેળા',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get festNextTitle => 'આગળ આવી રહ્યું છે';
+
+  @override
+  String get festNowTitle => 'આ દિવસોના તહેવારો';
+
+  @override
+  String festNowBody(String month) {
+    return '$monthમાં સામાન્ય રીતે આવતા તહેવારો';
+  }
+
+  @override
+  String get festYearTitle => 'ગુજરાતી વર્ષનું ચક્ર';
+
+  @override
+  String get festYearBody =>
+      'વર્ષ કારતક સુદ એકમે, દિવાળીના બીજા દિવસે, શરૂ થાય છે. બાર મહિના, છ ઋતુ: મહિનો પસંદ કરો.';
+
+  @override
+  String get festMonthEmpty => 'આ મહિનાના તહેવારો હજી ઉમેરાયા નથી.';
+
+  @override
+  String get festBigTitle => 'મોટા તહેવારો';
+
+  @override
+  String get festFairsTitle => 'લોકમેળા';
+
+  @override
+  String get festFairsBody =>
+      'મંદિરે, નદીકાંઠે અને ગામને પાદરે ભરાતા મેળા, પ્રદેશ પ્રમાણે.';
+
+  @override
+  String get festVratsTitle => 'વ્રત અને ઉપવાસ';
+
+  @override
+  String get festUtsavsTitle => 'ઉત્સવ અને મહોત્સવ';
+
+  @override
+  String get festFaithsTitle => 'બધા ધર્મોના તહેવારો';
+
+  @override
+  String get festFaithsBody => 'ગુજરાત અનેક ધર્મો અને સમાજોનું ઘર છે.';
+
+  @override
+  String get festCalendarTitle => 'તારીખો સાથેનું કેલેન્ડર';
+
+  @override
+  String get festCalendarBody =>
+      'તિથિ દર વર્ષે અંગ્રેજી તારીખ બદલે છે. સત્તાવાર તારીખો જાહેર થાય એટલે કેલેન્ડરમાં મુકાય છે.';
+
+  @override
+  String get festCalendarButton => 'કેલેન્ડર ખોલો';
+
+  @override
+  String get festAll => 'બધા તહેવારો';
+
+  @override
+  String get festSeeAll => 'બધું જુઓ';
+
+  @override
+  String get festEmptyTitle => 'તહેવારોનાં પાનાં તૈયાર થઈ રહ્યાં છે';
+
+  @override
+  String get festEmptyBody =>
+      'દરેક તહેવાર સ્રોત સાથે ચકાસીને ઉમેરાય છે. થોડા સમય પછી ફરી જુઓ.';
+
+  @override
+  String get festSearchHint => 'તહેવાર, મેળો કે સ્થળ શોધો';
+
+  @override
+  String get festNoMatch => 'આ પસંદગીમાં કોઈ તહેવાર નથી.';
+
+  @override
+  String get festFilterAll => 'બધા';
+
+  @override
+  String get festMonthAll => 'બધા મહિના';
+
+  @override
+  String get festOtherDates => 'અંગ્રેજી, હિજરી કે પારસી તારીખે';
+
+  @override
+  String get festKindParv => 'પર્વ';
+
+  @override
+  String get festKindVrat => 'વ્રત';
+
+  @override
+  String get festKindMela => 'મેળો';
+
+  @override
+  String get festKindUtsav => 'ઉત્સવ';
+
+  @override
+  String get festMonthKartak => 'કારતક';
+
+  @override
+  String get festMonthMagshar => 'માગશર';
+
+  @override
+  String get festMonthPosh => 'પોષ';
+
+  @override
+  String get festMonthMaha => 'મહા';
+
+  @override
+  String get festMonthFagan => 'ફાગણ';
+
+  @override
+  String get festMonthChaitra => 'ચૈત્ર';
+
+  @override
+  String get festMonthVaishakh => 'વૈશાખ';
+
+  @override
+  String get festMonthJeth => 'જેઠ';
+
+  @override
+  String get festMonthAshadh => 'અષાઢ';
+
+  @override
+  String get festMonthShravan => 'શ્રાવણ';
+
+  @override
+  String get festMonthBhadarvo => 'ભાદરવો';
+
+  @override
+  String get festMonthAso => 'આસો';
+
+  @override
+  String get festSud => 'સુદ';
+
+  @override
+  String get festVad => 'વદ';
+
+  @override
+  String get festPunam => 'પૂનમ';
+
+  @override
+  String get festAmas => 'અમાસ';
+
+  @override
+  String get festRituVasant => 'વસંત';
+
+  @override
+  String get festRituGrishma => 'ગ્રીષ્મ';
+
+  @override
+  String get festRituVarsha => 'વર્ષા';
+
+  @override
+  String get festRituSharad => 'શરદ';
+
+  @override
+  String get festRituHemant => 'હેમંત';
+
+  @override
+  String get festRituShishir => 'શિશિર';
+
+  @override
+  String get festFaithHindu => 'હિંદુ';
+
+  @override
+  String get festFaithJain => 'જૈન';
+
+  @override
+  String get festFaithMuslim => 'મુસ્લિમ';
+
+  @override
+  String get festFaithParsi => 'પારસી';
+
+  @override
+  String get festFaithChristian => 'ખ્રિસ્તી';
+
+  @override
+  String get festFaithSikh => 'શીખ';
+
+  @override
+  String get festCalLunar => 'ગુજરાતી પંચાંગ (તિથિ)';
+
+  @override
+  String get festCalSolar => 'સૂર્યની ગતિ (મકર સંક્રાંતિ)';
+
+  @override
+  String get festCalGregorian => 'અંગ્રેજી તારીખ';
+
+  @override
+  String get festCalHijri => 'હિજરી કેલેન્ડર';
+
+  @override
+  String get festCalParsi => 'પારસી કેલેન્ડર';
+
+  @override
+  String get festFactsTitle => 'એક નજરે';
+
+  @override
+  String get festFactWhen => 'તિથિ';
+
+  @override
+  String get festFactWhenWords => 'ક્યારે';
+
+  @override
+  String get festFactDays => 'કેટલા દિવસ';
+
+  @override
+  String get festFactSeason => 'ઋતુ';
+
+  @override
+  String get festFactRoughly => 'સામાન્ય રીતે';
+
+  @override
+  String get festFactCalendar => 'કેલેન્ડર';
+
+  @override
+  String get festFactFaith => 'ધર્મ';
+
+  @override
+  String get festFactWhere => 'ક્યાં';
+
+  @override
+  String get festFactWho => 'કોણ ઊજવે';
+
+  @override
+  String get festAllGujarat => 'આખું ગુજરાત';
+
+  @override
+  String get festDateMoves =>
+      'તિથિ પ્રમાણે ઊજવાય, એટલે અંગ્રેજી તારીખ દર વર્ષે બદલાય છે.';
+
+  @override
+  String get festThisYear => 'આ વખતની તારીખ';
+
+  @override
+  String get festNoDateYet =>
+      'આ વખતની સત્તાવાર તારીખ હજી ઉમેરાઈ નથી. તિથિ માટે પંચાંગ જુઓ.';
+
+  @override
+  String get festRituals => 'કેવી રીતે ઊજવાય';
+
+  @override
+  String get festFoods => 'તહેવારનું ભોજન';
+
+  @override
+  String get festPlaces => 'ક્યાં જોવું';
+
+  @override
+  String get festGreeting => 'શુભેચ્છા';
+
+  @override
+  String get festGreetingShare => 'શુભેચ્છા મોકલો';
+
+  @override
+  String get festWords => 'તહેવારના શબ્દો';
+
+  @override
+  String get festTips => 'જતાં પહેલાં';
+
+  @override
+  String get festLinks => 'સાથે જોડાયેલું';
+
+  @override
+  String get festSameMonth => 'એ જ મહિનાના બીજા તહેવારો';
+
+  @override
+  String get festSuggestTitle => 'કોઈ તહેવાર કે મેળો બાકી છે?';
+
+  @override
+  String get festSuggestBody =>
+      'તમારા ગામનો મેળો, વ્રત કે ઉત્સવ જણાવો: ચકાસીને ઉમેરીશું.';
+
+  @override
+  String get festSuggestButton => 'સૂચવો';
+
+  @override
+  String get festQuizTitle => 'કયા મહિને?';
+
+  @override
+  String get festQuizBody => 'તહેવાર જુઓ, ગુજરાતી મહિનો ઓળખો.';
+
+  @override
+  String get festQuizStart => 'રમો';
+
+  @override
+  String festQuizQuestion(String name) {
+    return '$name કયા ગુજરાતી મહિનામાં આવે?';
+  }
+
+  @override
+  String get festQuizRight => 'સાચું!';
+
+  @override
+  String festQuizWrong(String month) {
+    return 'એ તો $monthમાં આવે.';
+  }
+
+  @override
+  String get festQuizNext => 'આગળ';
+
+  @override
+  String festQuizScore(int right, int total) {
+    return '$right / $total સાચા';
+  }
+
+  @override
+  String get festQuizAgain => 'ફરી રમો';
+
+  @override
+  String get festQuizDone => 'શાબાશ! હવે તમે ગુજરાતી પંચાંગ જાણો છો.';
+
+  @override
+  String get festNowMark => 'હાલ';
 }
