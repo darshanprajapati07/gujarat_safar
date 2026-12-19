@@ -1,4 +1,4 @@
-import { DANCE_FIELDS, FEST_FIELDS, FOOD_FIELDS, HER_FIELDS, LIT_FIELDS, PL_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
+import { DANCE_FIELDS, FEST_FIELDS, FOOD_FIELDS, HER_FIELDS, LIT_FIELDS, PL_FIELDS, PS_FIELDS, ST_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 import { STORAGE_ON, libraryFiles } from './media.js';
 
@@ -62,12 +62,25 @@ const NAMES = {
   plHeight: 'Height (metres)', plArea: 'Area (km²)', plThings: 'What to see and do', plFacts: 'Did you know',
   plStories: 'Legends and stories', plTips: 'Tips for visitors', plReach: 'How to get there',
   plLinks: 'Places, heritage and festivals linked', plMotif: 'Picture on the card',
+  psKind: 'Person or book', psRoles: 'Remembered for', psBorn: 'Born (year)', psDied: 'Died (year)',
+  psYearsNote: 'About the years', psBirthplace: 'Born in', psRegion: 'Region', psLegend: 'A figure of legend',
+  psFacts: 'Did you know', psLegends: 'Legends told about them', psWorks: 'What they did',
+  psLinks: 'Writers, places and heritage linked', psAuthor: 'Collected or written by (Literature page)',
+  psYear: 'First published (year)', psParts: 'Number of parts',
+  stBook: 'From the book', stOrder: 'Place in the book', stChapters: 'Chapter titles',
+  stChapterAt: 'Paragraph each chapter starts at', stMinutes: 'Reading time (minutes)',
+  stPeople: 'People the story is about', stSource: 'Copied word for word from (page)',
   city: 'Town or city', famousFor: 'Famous for', dishes: 'Dishes to eat here', address: 'Address', branches: 'Branches',
   founder: 'Who started it', runBy: 'Who runs it today', since: 'Since (year)',
   day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
 };
 
 const HINTS = {
+  psYearsNote: 'Say so when the years are traditional, disputed or only roughly known.',
+  psLegend: 'Tick for heroes of folk tales whose life comes from tradition, not records.',
+  stChapterAt: 'One number per line, in order: the paragraph (counting from 1) where each chapter starts.',
+  stSource: 'The Wikisource page, so a reader can check the text against the original.',
+  body: 'One paragraph a line block. Copy the story whole and word for word; never shorten it.',
   featured: "Tick to show this on the app's Home screen.",
   category: 'Decides which Explore category lists it. Places get a "Plan your visit" card.',
   references: 'One per line. Required to publish: where this information came from.',
@@ -186,6 +199,8 @@ const GROUPS = [
   ['Festival details', FEST_FIELDS, 'culture'],
   ['Heritage details', HER_FIELDS, 'culture'],
   ['Place details', PL_FIELDS, 'culture'],
+  ['Person or book', PS_FIELDS, 'culture'],
+  ['Folk tale', ST_FIELDS, 'stories'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
   ['Song details', ['album', 'releaseYear', 'recordingYear', 'traditional', 'live', 'lyricist', 'composer',
     'place', 'language', 'instruments', 'lyrics']],
@@ -737,7 +752,7 @@ function refW(type, ctx) {
 function make(name, type, ctx) {
   if (typeof type === 'string') {
     if (type === 'text') return textW(name);
-    if (type === 'texts') return linesW(true);
+    if (type === 'texts' || type === 'paras') return linesW(true);
     if (type === 'strs') return linesW(false);
     if (type === 'str') {
       const input = h('input', { type: 'text' });
@@ -823,6 +838,7 @@ export function buildEditor(col, data, id, ctx) {
     if (names === FEST_FIELDS) only.push([sec, names, 'festivals']);
     if (names === HER_FIELDS) only.push([sec, names, 'heritage']);
     if (names === PL_FIELDS) only.push([sec, names, 'places']);
+    if (names === PS_FIELDS) only.push([sec, names, 'people']);
     sections.push(sec);
   }
   // Dance details only for dances, food details only for food: hidden ones

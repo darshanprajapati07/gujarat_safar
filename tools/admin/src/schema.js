@@ -141,6 +141,19 @@ const PL_FIELDS = [
   'plKind', 'plBadges', 'plCity', 'plDistrict', 'plRegion', 'plLat', 'plLng', 'plMonths', 'plHeight',
   'plArea', 'plThings', 'plFacts', 'plStories', 'plTips', 'plReach', 'plLinks', 'plMotif',
 ];
+// People & stories (category 'people'): lib/models/people_info.dart keeps
+// the same names.
+const PS_KINDS = ['person', 'book'];
+const PS_ROLES = [
+  'freedom', 'leader', 'saint', 'ruler', 'hero', 'reformer', 'science', 'business', 'arts', 'music',
+  'film', 'sports', 'writer',
+];
+const PS_FIELDS = [
+  'psKind', 'psRoles', 'psBorn', 'psDied', 'psYearsNote', 'psBirthplace', 'psRegion', 'psLegend',
+  'psFacts', 'psLegends', 'psWorks', 'psLinks', 'psAuthor', 'psYear', 'psParts',
+];
+// A folk tale's own details (stories collection).
+const ST_FIELDS = ['stBook', 'stOrder', 'stChapters', 'stChapterAt', 'stMinutes', 'stPeople', 'stSource'];
 // How an ingredient is measured (lib/models/food_info.dart): keep in step.
 const UNITS = [
   'cup', 'tbsp', 'tsp', 'g', 'kg', 'ml', 'l', 'piece', 'pinch', 'clove', 'inch', 'handful',
@@ -154,7 +167,7 @@ const manyOf = (...values) => ({ manyOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
 // 'int', 'ints' (list), 'num' (a positive number, decimals allowed), 'year' (1900 to this year), 'histYear' (500 to this year), 'founded' (a year from 1500), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
-// 'youtube' ([{url, by, title?}]), 'amounts' ([{gu, en?, qty?, qtyTo?, unit?, part?}]), oneOf, manyOf (a list of choices), ref, refs.
+// 'paras' (texts, up to 3000), 'youtube' ([{url, by, title?}]), 'amounts' ([{gu, en?, qty?, qtyTo?, unit?, part?}]), oneOf, manyOf (a list of choices), ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
   regions: {
@@ -328,6 +341,22 @@ const SCHEMAS = {
       plReach: 'texts',
       plLinks: refs('culture'),
       plMotif: oneOf(...PL_MOTIFS),
+      // Only for People & stories (category 'people'): PS_FIELDS. All optional.
+      psKind: oneOf(...PS_KINDS),
+      psRoles: manyOf(...PS_ROLES),
+      psBorn: 'histYear',
+      psDied: 'histYear',
+      psYearsNote: 'text',
+      psBirthplace: 'text',
+      psRegion: oneOf(...REGIONS),
+      psLegend: 'bool',
+      psFacts: 'texts',
+      psLegends: 'texts',
+      psWorks: 'texts',
+      psLinks: refs('culture'),
+      psAuthor: ref('culture'),
+      psYear: 'histYear',
+      psParts: 'int',
     },
   },
   artisans: {
@@ -413,8 +442,20 @@ const SCHEMAS = {
       imageDescription: 'text',
       location: 'text',
       summary: 'text',
-      body: 'texts',
+      // One entry a paragraph. Folk tales are long: up to 3000 paragraphs.
+      body: 'paras',
       photos: 'images',
+      // Folk tales only (ST_FIELDS): the book, its place in it, chapters
+      // (titles, and the paragraph number each one starts at, from 1),
+      // reading time, the people it is about, and the page the text was
+      // copied from.
+      stBook: ref('culture'),
+      stOrder: 'int',
+      stChapters: 'texts',
+      stChapterAt: 'ints',
+      stMinutes: 'int',
+      stPeople: refs('culture'),
+      stSource: 'str',
       // A recorded narration of the story, and who reads it.
       audioUrl: 'url',
       narrator: 'text',
@@ -630,5 +671,5 @@ function refFields(collection) {
 
 module.exports = {
   SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
-  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, GUJ_MONTHS, UNITS, refFields,
+  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, PS_FIELDS, ST_FIELDS, GUJ_MONTHS, UNITS, refFields,
 };

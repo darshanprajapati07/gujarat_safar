@@ -6,6 +6,7 @@ import '../../models/food_info.dart';
 import '../../models/food_stall.dart';
 import '../../models/heritage_info.dart';
 import '../../models/place_info.dart';
+import '../../models/people_info.dart';
 import '../../models/festival_info.dart';
 import '../../models/literature_info.dart';
 import '../../models/featured_item.dart';
@@ -148,6 +149,7 @@ abstract final class ContentMappers {
           ? festival(d)
           : null,
       place: d['category'] == CultureCategory.places.name ? place(d) : null,
+      people: d['category'] == CultureCategory.people.name ? people(d) : null,
     );
   }
 
@@ -261,6 +263,32 @@ abstract final class ContentMappers {
         fallbackKind: FeaturedKind.culture,
       ),
       motif: PlMotif.values.asNameMap()[d['plMotif']],
+    );
+  }
+
+  static PeopleInfo people(Doc d) {
+    final int? born = DocParsing.positiveInt(d['psBorn']);
+    final int? died = DocParsing.positiveInt(d['psDied']);
+    return PeopleInfo(
+      kind: PsKind.values.asNameMap()[d['psKind']],
+      roles: _names(d['psRoles'], PsRole.values),
+      born: born,
+      // A death before the birth is a typing slip: drop it.
+      died: born != null && died != null && died < born ? null : died,
+      yearsNote: DocParsing.text(d['psYearsNote']),
+      birthplace: DocParsing.text(d['psBirthplace']),
+      region: Region.values.asNameMap()[d['psRegion']],
+      legend: d['psLegend'] == true,
+      facts: DocParsing.texts(d['psFacts']),
+      legends: DocParsing.texts(d['psLegends']),
+      works: DocParsing.texts(d['psWorks']),
+      links: DocParsing.featuredList(
+        d['psLinks'],
+        fallbackKind: FeaturedKind.culture,
+      ),
+      author: DocParsing.featured(d['psAuthor'], fallbackKind: _culture),
+      year: DocParsing.positiveInt(d['psYear']),
+      parts: DocParsing.positiveInt(d['psParts']),
     );
   }
 
@@ -457,6 +485,17 @@ abstract final class ContentMappers {
       references: DocParsing.strings(d['references']),
       audioUrl: DocParsing.audioUrl(d['audioUrl']),
       narrator: DocParsing.text(d['narrator']),
+      book: DocParsing.featured(d['stBook'], fallbackKind: _culture),
+      order: DocParsing.positiveInt(d['stOrder']),
+      chapters: DocParsing.texts(d['stChapters']),
+      chapterAt: <int>[
+        if (d['stChapterAt'] case final List<Object?> at)
+          for (final Object? a in at)
+            if (a is int && a >= 0) a,
+      ],
+      minutes: DocParsing.positiveInt(d['stMinutes']),
+      people: DocParsing.featuredList(d['stPeople'], fallbackKind: _culture),
+      sourceUrl: DocParsing.str(d['stSource']),
     );
   }
 

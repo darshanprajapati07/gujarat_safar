@@ -54,6 +54,14 @@ function makeSummary(collection, id, doc) {
   const img = imageOf(collection, doc);
   if (img) out.imageUrl = img;
   if (collection === 'culture' && doc.category === 'places') out.isPlace = true;
+  // A folk tale's card shows its reading time and keeps its place in the book.
+  if (collection === 'stories' && doc.stMinutes) out.minutes = doc.stMinutes;
+  if (collection === 'stories' && doc.stOrder) out.order = doc.stOrder;
+  if (collection === 'culture' && doc.category === 'people') {
+    if (doc.psKind) out.psKind = doc.psKind;
+    if (doc.psBorn) out.born = doc.psBorn;
+    if (doc.psDied) out.died = doc.psDied;
+  }
   return out;
 }
 

@@ -1,10 +1,11 @@
 'use strict';
 
-const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, UNITS } = require('./schema');
+const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, PS_FIELDS, ST_FIELDS, UNITS } = require('./schema');
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const MAX_TEXT = 20000;
 const MAX_LIST = 100;
+const MAX_PARAS = 3000;
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
 const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
@@ -90,13 +91,13 @@ function checkText(v, path, errors) {
   return out;
 }
 
-function checkList(v, path, errors, item) {
+function checkList(v, path, errors, item, max = MAX_LIST) {
   if (!Array.isArray(v)) {
     errors.push(`${path}: must be a list`);
     return undefined;
   }
-  if (v.length > MAX_LIST) {
-    errors.push(`${path}: more than ${MAX_LIST} entries`);
+  if (v.length > max) {
+    errors.push(`${path}: more than ${max} entries`);
     return undefined;
   }
   return v.map((x, i) => item(x, `${path}[${i}]`)).filter((x) => x !== undefined);
@@ -260,6 +261,8 @@ function checkField(type, v, path, errors) {
         return checkText(v, path, errors);
       case 'texts':
         return checkList(v, path, errors, (x, p) => checkText(x, p, errors));
+      case 'paras':
+        return checkList(v, path, errors, (x, p) => checkText(x, p, errors), MAX_PARAS);
       case 'str':
       case 'strs': {
         const one = (x, p) => {
@@ -459,6 +462,50 @@ function checkPl(clean, at, errors) {
   }
 }
 
+/** People & stories details belong to category "people"; a book has no years of life. */
+function checkPs(clean, at, errors) {
+  if (clean.category !== 'people') {
+    const stray = PS_FIELDS.filter((f) => f in clean);
+    if (stray.length) errors.push(`${at}: ${stray.join(', ')} only for category "people"`);
+    return;
+  }
+  if (clean.psBorn !== undefined && clean.psDied !== undefined && clean.psDied < clean.psBorn) {
+    errors.push(`${at}.psDied: before psBorn`);
+  }
+  const thisYear = new Date().getUTCFullYear();
+  for (const f of ['psBorn', 'psDied', 'psYear']) {
+    if (clean[f] !== undefined && clean[f] > thisYear) errors.push(`${at}.${f}: in the future`);
+  }
+  if (clean.psKind === 'book') {
+    const life = ['psBorn', 'psDied', 'psRoles', 'psBirthplace'].filter((f) => f in clean);
+    if (life.length) errors.push(`${at}: ${life.join(', ')} are for people, not books`);
+  } else {
+    const bookOnly = ['psAuthor', 'psYear', 'psParts'].filter((f) => f in clean);
+    if (bookOnly.length) errors.push(`${at}: ${bookOnly.join(', ')} are for books`);
+  }
+}
+
+/**
+ * A folk tale: chapters start at a real paragraph, in order, one start per
+ * title; the source is an https page.
+ */
+function checkTale(clean, at, errors) {
+  const n = (clean.body || []).length;
+  const titles = clean.stChapters || [];
+  const starts = clean.stChapterAt || [];
+  if (titles.length !== starts.length) {
+    errors.push(`${at}.stChapterAt: one start for each chapter title (${titles.length} titles, ${starts.length} starts)`);
+  }
+  starts.forEach((s, i) => {
+    if (s > n) errors.push(`${at}.stChapterAt[${i}]: paragraph ${s}, but the story has ${n}`);
+    if (i > 0 && s <= starts[i - 1]) errors.push(`${at}.stChapterAt[${i}]: chapters must start in order`);
+  });
+  if (clean.stSource !== undefined && !/^https:\/\/\S+$/.test(clean.stSource)) {
+    errors.push(`${at}.stSource: must be an https link`);
+  }
+  if (clean.stBook && !clean.body) errors.push(`${at}.body: a folk tale needs its text`);
+}
+
 /** A dance's extra details: only on dances, and a taal that adds up. */
 function checkDance(clean, at, errors) {
   if (clean.category !== 'folkDance') {
@@ -519,6 +566,8 @@ function validateDoc(collection, id, raw) {
   if (collection === 'culture') checkFest(clean, at, errors);
   if (collection === 'culture') checkHer(clean, at, errors);
   if (collection === 'culture') checkPl(clean, at, errors);
+  if (collection === 'culture') checkPs(clean, at, errors);
+  if (collection === 'stories') checkTale(clean, at, errors);
   return { errors, clean };
 }
 
