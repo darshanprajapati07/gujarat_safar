@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -422,7 +424,8 @@ class _More extends ConsumerWidget {
               entry: e,
               trailing: l10n.herKm(
                 localDigits(
-                  km < 10 ? km.toStringAsFixed(1) : km.round(),
+                  // Sites in one fort can share a point: never show 0.0.
+                  km < 10 ? math.max(km, 0.1).toStringAsFixed(1) : km.round(),
                   locale,
                 ),
               ),

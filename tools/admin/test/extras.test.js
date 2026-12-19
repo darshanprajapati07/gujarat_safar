@@ -192,3 +192,43 @@ test('festival drafts link to dishes, dances and festivals that exist, and cover
     assert.ok(culture.some((e) => (e.festFaiths ?? ['hindu']).includes(f)), `no festival for ${f}`);
   }
 });
+
+test('heritage details belong to heritage, with a point inside Gujarat', () => {
+  const { validateDoc } = require('../src/validate');
+  const run = (o, category = 'heritage') =>
+    validateDoc('culture', 'a', { title: { gu: 'x' }, category, ...o }).errors;
+  assert.deepEqual(run({ herKind: 'stepwell', herEra: 'solanki', herStatus: 'unesco', herStatusYear: 2014, herBuiltYear: 1063, herRegion: 'northGujarat', herLat: 23.85, herLng: 72.1, herMotif: 'stepwell', herLinks: ['x'] }), []);
+  assert.ok(run({ herKind: 'fort' }, 'crafts').length);
+  assert.ok(run({ herKind: 'castle' }).length);
+  assert.ok(run({ herEra: 'roman' }).length);
+  assert.ok(run({ herLat: 23.85 }).length, 'half a point');
+  assert.ok(run({ herLat: 28.6, herLng: 77.2 }).length, 'Delhi is not in Gujarat');
+  assert.ok(run({ herStatusYear: 2014 }).length, 'a year with no status');
+  assert.ok(run({ herStatus: 'unesco', herStatusYear: 1950 }).length, 'before the list began');
+  assert.ok(run({ herBuiltYear: 3000 }).length);
+  assert.ok(run({ herRegion: 'mars' }).length);
+});
+
+test('heritage drafts are valid, link only to what exists, and cover every region and age', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const { validateDoc } = require('../src/validate');
+  const dir = path.join(__dirname, '..', 'drafts');
+  const { culture } = JSON.parse(fs.readFileSync(path.join(dir, 'heritage.json'), 'utf8'));
+  const ids = new Set(culture.map((e) => e.id));
+  for (const e of culture) {
+    const { id, ...doc } = e;
+    assert.deepEqual(validateDoc('culture', id, doc).errors, [], id);
+    assert.equal(e.category, 'heritage', id);
+    assert.ok(e.references?.length, `${id}: no sources`);
+    for (const l of e.herLinks ?? []) assert.ok(ids.has(l) || /^place-0\d\d$/.test(l), `${id} -> ${l}`);
+  }
+  for (const r of ['kutch', 'northGujarat', 'centralGujarat', 'eastGujarat', 'saurashtra', 'southGujarat']) {
+    assert.ok(culture.some((e) => e.herRegion === r), `no site in ${r}`);
+  }
+  for (const era of ['harappan', 'ancient', 'solanki', 'sultanate', 'mughal', 'maratha', 'princely', 'modern']) {
+    assert.ok(culture.some((e) => e.herEra === era), `no site of ${era}`);
+  }
+  // Gujarat has four World Heritage Sites; their parts (Pavagadh's temple, Champaner's mosque) are not counted again.
+  assert.deepEqual(culture.filter((e) => e.herStatus === 'unesco').map((e) => e.id).sort(), ['ahmedabad-old-city', 'champaner-pavagadh', 'dholavira', 'rani-ki-vav']);
+});

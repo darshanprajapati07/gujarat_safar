@@ -1,0 +1,4173 @@
+{
+ "_about": "Heritage of Gujarat: sourced drafts written 19 Dec 2026 from the English and Gujarati Wikipedia articles and UNESCO pages named in each entry's references. Unverified: a verifier checks each before publishing.",
+ "culture": [
+  {
+   "id": "rani-ki-vav",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "રાણકી વાવ",
+    "en": "Rani ki Vav"
+   },
+   "location": {
+    "gu": "પાટણ",
+    "en": "Patan"
+   },
+   "about": {
+    "gu": "પાટણમાં સરસ્વતી નદીના કાંઠે આવેલી રાણકી વાવ પાણીની પવિત્રતા દર્શાવતું ઊંધું મંદિર છે: સાત માળનાં પગથિયાં, ૫૦૦થી વધુ મુખ્ય અને હજારથી વધુ નાનાં શિલ્પો. ૨૦૧૪થી તે યુનેસ્કો વિશ્વ વારસો છે.",
+    "en": "Rani ki Vav stands on the banks of the Saraswati River in Patan: a stepwell designed as an inverted temple to the sanctity of water, seven levels of stairs and more than 500 principal sculptures with over a thousand minor ones. It has been a UNESCO World Heritage Site since 2014."
+   },
+   "history": {
+    "gu": "પ્રબંધચિંતામણિ પ્રમાણે ખેંગારની પુત્રી ઉદયમતીએ આ વાવ બંધાવી; કામ ૧૦૬૩માં શરૂ થઈ ૨૦ વર્ષે પૂરું થયું. પછી સરસ્વતીનાં પૂરથી વાવ કાંપમાં દટાઈ ગઈ. ૧૯૪૦ના દાયકામાં વડોદરા રાજ્યના ખોદકામમાં મળી અને ભારતીય પુરાતત્ત્વ સર્વેક્ષણે ૧૯૮૧થી ૧૯૮૭ સુધી તેનું સમારકામ કર્યું.",
+    "en": "The Prabandha-Chintamani says Udayamati, daughter of Khengara, built this stepwell, begun in 1063 and completed after 20 years. Later the Saraswati flooded it and it silted over. Excavations under the Baroda State revealed it in the 1940s, and the Archaeological Survey of India restored it between 1981 and 1987."
+   },
+   "herKind": "stepwell",
+   "herEra": "solanki",
+   "herStatus": "unesco",
+   "herStatusYear": 2014,
+   "herBuilt": {
+    "gu": "ઈ.સ. ૧૦૬૩માં શરૂ, ૧૧મી સદી",
+    "en": "begun 1063, 11th century"
+   },
+   "herBuiltYear": 1063,
+   "herBuiltBy": {
+    "gu": "રાણી ઉદયમતી, સોલંકી રાજા ભીમદેવ પહેલાનાં રાણી",
+    "en": "Queen Udayamati, wife of the Chaulukya king Bhima I"
+   },
+   "herStyle": {
+    "gu": "મારુ-ગુર્જર શૈલી",
+    "en": "Maru-Gurjara"
+   },
+   "herMaterial": {
+    "gu": "રેતીયો પથ્થર",
+    "en": "Sandstone"
+   },
+   "herCity": {
+    "gu": "પાટણ",
+    "en": "Patan"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.85889,
+   "herLng": 72.10167,
+   "herFeatures": [
+    {
+     "gu": "સાત માળનાં પગથિયાં, દરેક માળે શિલ્પોની હરોળ",
+     "en": "Seven levels of stairs, each with sculptural panels"
+    },
+    {
+     "gu": "વિષ્ણુના અવતારો, દેવીઓ, અપ્સરાઓ અને નાગકન્યાઓનાં શિલ્પ",
+     "en": "Sculptures of Hindu deities, apsaras and nagakanyas"
+    },
+    {
+     "gu": "૨૧૨ સ્તંભો અને સ્તંભવાળા મંડપ",
+     "en": "212 pillars and pillared pavilions"
+    },
+    {
+     "gu": "પશ્ચિમ છેડે ૧૦ મીટર પહોળો અને ૩૦ મીટર ઊંડો કૂવો",
+     "en": "At the western end, the well shaft, 10 metres across and 30 metres deep"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "વાવ આશરે ૬૫ મીટર લાંબી, ૨૦ મીટર પહોળી અને ૨૮ મીટર ઊંડી છે.",
+     "en": "The stepwell is about 65 metres long, 20 metres wide and 28 metres deep."
+    },
+    {
+     "gu": "૨૦૧૬માં તેને ભારતનું સૌથી સ્વચ્છ \"આઇકોનિક સ્થળ\" જાહેર કરાયું.",
+     "en": "In 2016 it was named India's \"Cleanest Iconic Place\"."
+    },
+    {
+     "gu": "૧૮૯૦ના દાયકામાં અહીં ફક્ત કૂવો અને થોડા સ્તંભ જ દેખાતા, બાકી બધું દટાયેલું હતું.",
+     "en": "In the 1890s only the well shaft and a few pillars could be seen; the rest was buried."
+    }
+   ],
+   "herLinks": [
+    "sahastralinga-talav",
+    "modhera-sun-temple"
+   ],
+   "herMotif": "stepwell",
+   "mapQuery": "Rani ki Vav, Patan, Gujarat",
+   "references": [
+    "UNESCO - https://whc.unesco.org/en/list/922/",
+    "Wikipedia - https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AA%BE%E0%AA%A3%E0%AA%95%E0%AB%80_%E0%AA%B5%E0%AA%BE%E0%AA%B5"
+   ]
+  },
+  {
+   "id": "sahastralinga-talav",
+   "category": "heritage",
+   "title": {
+    "gu": "સહસ્ત્રલિંગ તળાવ",
+    "en": "Sahastralinga Tank"
+   },
+   "location": {
+    "gu": "પાટણ",
+    "en": "Patan"
+   },
+   "about": {
+    "gu": "પાટણનું સહસ્ત્રલિંગ તળાવ સોલંકી યુગનું માનવસર્જિત જળાશય છે. આજે સૂકું છે, પણ એક સમયે ગુજરાતનાં સૌથી મોટાં તળાવોમાંનું એક હતું; કાંઠે હજારથી વધુ શિવલિંગનાં નાનાં મંદિરો હતાં.",
+    "en": "Sahastralinga Tank in Patan is a now-defunct artificial water tank of the Chaulukya (Solanki) age, once one of the largest and grandest; little temples on its banks held over 1000 shiva-lingams."
+   },
+   "history": {
+    "gu": "અહીં પહેલાં દુર્લભરાજે બંધાવેલું નાનું દુર્લભ સરોવર હતું. ૧૨મી સદીની શરૂઆતમાં સિદ્ધરાજ જયસિંહે તેને મોટું કરી મંદિરો, કુંડ, ઘાટ, મહેલ, શાળાઓ અને ધર્મશાળાઓથી શણગાર્યું. સરસ્વતી નદીનું પાણી નહેરથી આવતું.",
+    "en": "The smaller Durlabh Sarovar, built by Durlabharaja, stood here first. In the early 12th century Jayasimha Siddharaja expanded it and decorated it with temples, kunds, ghats, a palace, educational institutions and dharmashalas. A canal brought water from the Saraswati river."
+   },
+   "herKind": "lake",
+   "herEra": "solanki",
+   "herStatus": "national",
+   "herBuilt": {
+    "gu": "૧૨મી સદીની શરૂઆત",
+    "en": "early 12th century"
+   },
+   "herBuiltBy": {
+    "gu": "સિદ્ધરાજ જયસિંહ",
+    "en": "Jayasimha Siddharaja"
+   },
+   "herCity": {
+    "gu": "પાટણ",
+    "en": "Patan"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.8625,
+   "herLng": 72.09722,
+   "herFeatures": [
+    {
+     "gu": "ઈંટ અને પથ્થરના પગથિયાંવાળા કાંઠા",
+     "en": "The embankment of brick faced with stone steps"
+    },
+    {
+     "gu": "રુદ્રકૂપ: નદીના પાણીનો વેગ ધીમો કરતો કુંડ, ત્યાંથી ત્રણ નહેર (ત્રિવેણી)",
+     "en": "Rudra-Kupa, the reservoir that slowed the river water, and its three channels, the Triveni"
+    },
+    {
+     "gu": "પૂર્વ કાંઠે જૂના શિવમંદિરના અવશેષ અને ૪૮ સ્તંભોની હરોળ",
+     "en": "On the eastern embankment, the remains of an old Shiva temple with a colonnade of 48 pillars"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "સિદ્ધરાજ જયસિંહ શિવલિંગો અમરકંટકથી લાવ્યા હતા.",
+     "en": "Jayasimha Siddharaja brought the shiva-lingams from Amarkantak."
+    }
+   ],
+   "herLinks": [
+    "rani-ki-vav"
+   ],
+   "herMotif": "lake",
+   "mapQuery": "Sahastralinga Tank, Patan, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Sahasralinga_Tank",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AA%B9%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%8D%E0%AA%B0%E0%AA%B2%E0%AA%BF%E0%AA%82%E0%AA%97_%E0%AA%A4%E0%AA%B3%E0%AA%BE%E0%AA%B5"
+   ]
+  },
+  {
+   "id": "modhera-sun-temple",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "મોઢેરાનું સૂર્યમંદિર",
+    "en": "Sun Temple, Modhera"
+   },
+   "location": {
+    "gu": "મોઢેરા",
+    "en": "Modhera"
+   },
+   "about": {
+    "gu": "મહેસાણા જિલ્લાના મોઢેરામાં પુષ્પાવતી નદીના કાંઠે સૂર્યદેવનું આ મંદિર ૧૧મી સદીમાં બંધાયું. આજે અહીં પૂજા થતી નથી; ભારતીય પુરાતત્ત્વ સર્વેક્ષણ તેને સાચવે છે. ડિસેમ્બર ૨૦૨૨માં યુનેસ્કોની સંભવિત યાદીમાં ઉમેરાયું.",
+    "en": "This temple to the sun god Surya stands at Modhera in Mehsana district, on the bank of the river Pushpavati, built in the 11th century. No worship is offered now; the Archaeological Survey of India protects it. It joined UNESCO's tentative list in December 2022."
+   },
+   "history": {
+    "gu": "૧૦૨૪-૨૫માં મહમૂદ ગઝનીએ ભીમદેવના રાજ્ય પર ચડાઈ કરી ત્યારે મોઢેરામાં આશરે ૨૦,૦૦૦ સૈનિકોએ તેને રોકવા પ્રયત્ન કર્યો હતો. ગર્ભગૃહની દીવાલે ઊંધો લખાયેલો \"વિક્રમ સંવત ૧૦૮૩\" (ઈ.સ. ૧૦૨૬-૨૭) લેખ છે. કુંડ ૧૧મી સદીની શરૂઆતમાં, મંદિર ૧૦૨૬ પછી અને સભામંડપ કર્ણદેવના સમયમાં બંધાયો.",
+    "en": "In 1024–1025 Mahmud of Ghazni invaded Bhima's kingdom, and around 20,000 soldiers tried to check him at Modhera. An upside-down inscription, \"Vikram Samvat 1083\" (1026–1027 CE), is on the cella wall. The Kunda came first, early in the 11th century; the temple proper shortly after 1026 CE; the dancing hall was added in the reign of Karna."
+   },
+   "herKind": "temple",
+   "herEra": "solanki",
+   "herStatus": "unescoTentative",
+   "herStatusYear": 2022,
+   "herBuilt": {
+    "gu": "૧૧મી સદી (ઈ.સ. ૧૦૨૬ પછી)",
+    "en": "11th century (after 1026 CE)"
+   },
+   "herBuiltYear": 1026,
+   "herBuiltBy": {
+    "gu": "સોલંકી રાજાઓ ભીમદેવ પહેલા અને કર્ણદેવ",
+    "en": "The Chaulukya kings Bhima I and Karna I"
+   },
+   "herStyle": {
+    "gu": "મારુ-ગુર્જર (સોલંકી) શૈલી",
+    "en": "Maru-Gurjara (Chaulukya) style"
+   },
+   "herCity": {
+    "gu": "મોઢેરા",
+    "en": "Modhera"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.58381,
+   "herLng": 72.13269,
+   "herFeatures": [
+    {
+     "gu": "ગૂઢમંડપ: ગર્ભગૃહ સાથેનો મંડપ",
+     "en": "The Gudhamandapa, the shrine hall"
+    },
+    {
+     "gu": "સભામંડપ: નકશીદાર સ્તંભોવાળો સભાખંડ",
+     "en": "The Sabhamandapa, the assembly hall with carved pillars"
+    },
+    {
+     "gu": "સૂર્યકુંડ: પગથિયાંવાળું જળાશય અને તેમાંનાં નાનાં મંદિરો",
+     "en": "The Kunda, the stepped reservoir with its many small shrines"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "મંદિર લગભગ ૨૩.૬° અક્ષાંશ પર, કર્કવૃત્તની નજીક છે.",
+     "en": "The temple is built on 23.6° latitude, near the Tropic of Cancer."
+    },
+    {
+     "gu": "સ્થાનિક લોકો આ જગ્યાને \"સીતા ની ચૌરી\" અને \"રામકુંડ\" પણ કહેતા.",
+     "en": "The place was known locally as Sita ni Chauri and Ramkund."
+    }
+   ],
+   "herLinks": [
+    "rani-ki-vav",
+    "rudra-mahalaya"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Sun Temple, Modhera, Modhera, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Sun_Temple%2C_Modhera",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%82%E0%AA%B0%E0%AB%8D%E0%AA%AF%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%AE%E0%AB%8B%E0%AA%A2%E0%AB%87%E0%AA%B0%E0%AA%BE",
+    "UNESCO - https://whc.unesco.org/en/statesparties/in"
+   ]
+  },
+  {
+   "id": "vadnagar",
+   "category": "heritage",
+   "title": {
+    "gu": "વડનગર",
+    "en": "Vadnagar"
+   },
+   "location": {
+    "gu": "વડનગર",
+    "en": "Vadnagar"
+   },
+   "about": {
+    "gu": "મહેસાણા જિલ્લાનું વડનગર, જૂનું આનર્તપુર કે આનંદપુર, હજારો વર્ષથી સતત વસેલું નગર છે. ખોદકામમાં સાત સાંસ્કૃતિક યુગ મળ્યા છે. ચીની યાત્રી હ્યુ-એન-ત્સાંગ ૬૪૦માં અહીં આવ્યા હતા. ૨૦૨૨માં \"બહુસ્તરીય ઐતિહાસિક નગર\" તરીકે યુનેસ્કોની સંભવિત યાદીમાં ઉમેરાયું.",
+    "en": "Vadnagar in Mehsana district, the ancient Anartapura or Anandapura, has been lived in without a break: excavations found seven cultural periods. Xuanzang visited in 640 C.E. In 2022 it joined UNESCO's tentative list as a multi-layered historic town."
+   },
+   "history": {
+    "gu": "ખોદકામ પ્રમાણે વસાહત આશરે ઈ.સ. પૂર્વે ૮૦૦થી છે: મૌર્ય પહેલાં, મૌર્ય, ઇન્ડો-ગ્રીક, શક-ક્ષત્રપ, સોલંકી, સલ્તનત-મુઘલથી ગાયકવાડ-અંગ્રેજ, અને આજ. વલભીના મૈત્રક રાજાઓએ આનંદપુરના બ્રાહ્મણોને જમીન દાનમાં આપી હતી.",
+    "en": "Excavations date the settlement to around 800 BCE, through Pre-Mauryan, Mauryan, Indo-Greek, Shaka-Kshatrapa, Solanki, Sultanate-Mughal to Gaekwad-British and recent periods. The Maitraka rulers of Vallabhi issued land grants to the Brahmins of Anandapura."
+   },
+   "herKind": "oldCity",
+   "herEra": "ancient",
+   "herStatus": "unescoTentative",
+   "herStatusYear": 2022,
+   "herBuilt": {
+    "gu": "ઈ.સ. પૂર્વે ૮૦૦ આસપાસથી સતત વસેલું",
+    "en": "lived in continuously from about 800 BCE"
+   },
+   "herCity": {
+    "gu": "વડનગર",
+    "en": "Vadnagar"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.785,
+   "herLng": 72.64,
+   "herFeatures": [
+    {
+     "gu": "કીર્તિ તોરણ: શર્મિષ્ઠા તળાવ પાસે ૧૨મી સદીનાં બે તોરણ",
+     "en": "Kirti Toran, two 12th-century gateways by Sharmistha Lake"
+    },
+    {
+     "gu": "હાટકેશ્વર મહાદેવ: ૧૫મી સદીનું મંદિર, નાગર બ્રાહ્મણોના કુળદેવ",
+     "en": "Hatkeshwar Mahadev, a 15th-century temple, family deity of the Nagar Brahmins"
+    },
+    {
+     "gu": "કિલ્લાની અંદર બૌદ્ધ મઠના અવશેષ, બે સ્તૂપ અને ઓરડાઓ",
+     "en": "Remains of a Buddhist monastery inside the fortified area, with two votive stupas and cells"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "પુરાતત્ત્વ સર્વેક્ષણના સ્થાપક એલેક્ઝાન્ડર કનિંગહમે આનંદપુરને વડનગર તરીકે ઓળખ્યું હતું.",
+     "en": "Alexander Cunningham, founder of the Archaeological Survey of India, identified Anandapura with Vadnagar."
+    }
+   ],
+   "herLinks": [
+    "kirti-toran"
+   ],
+   "herMotif": "gate",
+   "mapQuery": "Vadnagar, Vadnagar, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Vadnagar",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AA%A1%E0%AA%A8%E0%AA%97%E0%AA%B0",
+    "UNESCO - https://whc.unesco.org/en/statesparties/in"
+   ]
+  },
+  {
+   "id": "kirti-toran",
+   "category": "heritage",
+   "title": {
+    "gu": "કીર્તિ તોરણ",
+    "en": "Kirti Toran"
+   },
+   "location": {
+    "gu": "વડનગર",
+    "en": "Vadnagar"
+   },
+   "about": {
+    "gu": "વડનગરમાં શર્મિષ્ઠા તળાવના કાંઠે ૧૨મી સદીનાં બે તોરણ, આશરે ૪૦ ફૂટ ઊંચાં. પૂર્વ તરફનું તોરણ આજે ગુજરાતનું પ્રતીક બની ગયું છે.",
+    "en": "Two 12th-century toranas, ornamental gateways about 40 feet tall, stand by Sharmistha Lake in Vadnagar. The eastern one has become a symbol of Gujarat in recent times."
+   },
+   "history": {
+    "gu": "એક તોરણ અખંડ હતું અને બીજું તૂટેલું; તૂટેલું ભારતીય પુરાતત્ત્વ સર્વેક્ષણે ૨૦૦૭માં ફરી ઊભું કર્યું. તોરણ કદાચ મોટા મંદિરનું પ્રવેશદ્વાર હતાં, પણ એવા મંદિરના અવશેષ મળ્યા નથી.",
+    "en": "One torana was intact and the other ruined; the ruined one was re-erected in 2007 by the Archaeological Survey of India. They may have been the entrance to a large temple complex, but no remains of one have been found."
+   },
+   "herKind": "other",
+   "herEra": "solanki",
+   "herStatus": "national",
+   "herBuilt": {
+    "gu": "૧૨મી સદી",
+    "en": "12th century"
+   },
+   "herStyle": {
+    "gu": "મારુ-ગુર્જર શૈલી",
+    "en": "Maru-Gurjara"
+   },
+   "herMaterial": {
+    "gu": "લાલ અને પીળો રેતીયો પથ્થર",
+    "en": "Red and yellow sandstone"
+   },
+   "herCity": {
+    "gu": "વડનગર",
+    "en": "Vadnagar"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.7908,
+   "herLng": 72.6422,
+   "herFeatures": [
+    {
+     "gu": "યુદ્ધ અને શિકારનાં દ્રશ્યોની નકશી",
+     "en": "Carvings of battle and hunting scenes"
+    },
+    {
+     "gu": "ટોચ પર ગણેશ અને મકર સાથે બેઠેલા કાર્તિકેય",
+     "en": "At the top, a seated Kartikeya flanked by Ganesh and Makara"
+    }
+   ],
+   "herStories": [
+    {
+     "gu": "લોકો આ તોરણને \"નરસિંહ મહેતાની ચૌરી\" કહેતા અને દંતકથા તેને નરસિંહ મહેતા સાથે જોડે છે.",
+     "en": "Locally they were called Narsinh Mehta's Chauri, and legend linked them to the poet Narsinh Mehta."
+    }
+   ],
+   "herLinks": [
+    "vadnagar"
+   ],
+   "herMotif": "gate",
+   "mapQuery": "Kirti Toran, Vadnagar, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Kirti_Toran",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%80%E0%AA%B0%E0%AB%8D%E0%AA%A4%E0%AA%BF_%E0%AA%A4%E0%AB%8B%E0%AA%B0%E0%AA%A3"
+   ]
+  },
+  {
+   "id": "taranga",
+   "category": "heritage",
+   "title": {
+    "gu": "તારંગા જૈન તીર્થ",
+    "en": "Taranga Jain temples"
+   },
+   "location": {
+    "gu": "તારંગા, ખેરાળુ પાસે",
+    "en": "Taranga, near Kheralu"
+   },
+   "about": {
+    "gu": "મહેસાણા જિલ્લાની તારંગા ટેકરી પર જૈન મંદિરોના બે સમૂહ છે: શ્વેતાંબર પરિસરમાં ચૌદ મંદિર અને દિગંબરનાં પાંચ. મુખ્ય અજિતનાથ મંદિર ૧૧૬૧માં કુમારપાળે બંધાવ્યું.",
+    "en": "Taranga hill in Mehsana district has two compounds of Jain temples: fourteen in the Svetambara compound and five Digambara temples. The main Ajitnatha temple was built in 1161 by Kumarapala."
+   },
+   "history": {
+    "gu": "૧૨મી સદીમાં તારંગા મહત્ત્વનું જૈન તીર્થ બન્યું. કુમારપાળ (૧૧૪૩-૧૧૭૪) હેમચંદ્રાચાર્યના પ્રભાવથી જૈન ધર્મના અનુયાયી બન્યા પછી અજિતનાથ મંદિર બંધાવ્યું.",
+    "en": "Taranga became an important Jain pilgrimage site in the 12th century. Kumarapala (1143–1174) built the Ajitanatha temple after he became a follower of Jainism under Acharya Hemchandra."
+   },
+   "herKind": "jainTemple",
+   "herEra": "solanki",
+   "herBuilt": {
+    "gu": "૧૧૬૧ (અજિતનાથ મંદિર)",
+    "en": "1161 (Ajitnatha temple)"
+   },
+   "herBuiltYear": 1161,
+   "herBuiltBy": {
+    "gu": "સોલંકી રાજા કુમારપાળ, આચાર્ય હેમચંદ્રની સલાહથી",
+    "en": "The Solanki king Kumarapala, on the advice of Acharya Hemachandra"
+   },
+   "herStyle": {
+    "gu": "મારુ-ગુર્જર શૈલી",
+    "en": "Maru-Gurjara"
+   },
+   "herCity": {
+    "gu": "તારંગા, ખેરાળુ પાસે",
+    "en": "Taranga, near Kheralu"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.96639,
+   "herLng": 72.75472,
+   "herStories": [
+    {
+     "gu": "કુમારપાળ પ્રતિબોધ કહે છે કે બૌદ્ધ રાજા વેણી વત્સરાજ અને જૈન મુનિ ખપુટાચાર્યે અહીં તારાદેવીનું મંદિર બાંધ્યું, તેથી નગરનું નામ તારાપુર પડ્યું.",
+     "en": "The Kumarapal Pratibodha says the Buddhist king Veni Vatsaraja and the Jain monk Khaputacharya built a temple to the goddess Tara, so the town was named Tarapur."
+    }
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Taranga Jain temples, Taranga, near Kheralu, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Taranga_Jain_temple",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A4%E0%AA%BE%E0%AA%B0%E0%AA%82%E0%AA%97%E0%AA%BE"
+   ]
+  },
+  {
+   "id": "rudra-mahalaya",
+   "category": "heritage",
+   "title": {
+    "gu": "રુદ્રમહાલય",
+    "en": "Rudra Mahalaya"
+   },
+   "location": {
+    "gu": "સિદ્ધપુર",
+    "en": "Siddhpur"
+   },
+   "about": {
+    "gu": "સિદ્ધપુરનું રુદ્રમહાલય (રુદ્રમાળ) સોલંકી યુગનું ભવ્ય શિવમંદિર હતું. આજે બે તોરણ અને મૂળ મંદિરના ચાર સ્તંભ ઊભા છે; પશ્ચિમનો ભાગ જામા મસ્જિદ તરીકે વપરાય છે.",
+    "en": "The Rudra Mahalaya, or Rudramal, at Siddhpur was a great Shiva temple complex of the Chaulukyas. Two torans and four pillars of the central structure still stand, and the western part is used as a congregational mosque."
+   },
+   "history": {
+    "gu": "બાંધકામ ૯૪૩માં મૂળરાજે શરૂ કર્યું અને ૧૧૪૦માં સિદ્ધરાજ જયસિંહે પ્રતિષ્ઠા કરી. અલાઉદ્દીન ખલજીએ મંદિર તોડ્યું અને પછી ગુજરાતના સુલતાન અહમદશાહ પહેલાએ તેનો મોટો ભાગ તોડી મસ્જિદમાં ફેરવ્યો.",
+    "en": "Mularaja began it in 943 CE and Jayasimha Siddharaja consecrated it in 1140 CE. Alauddin Khalji destroyed the temple, and later the Sultan of Gujarat, Ahmed Shah I, demolished much of it and converted part into the city's Jami Masjid."
+   },
+   "herKind": "temple",
+   "herEra": "solanki",
+   "herBuilt": {
+    "gu": "૯૪૩માં શરૂ, ૧૧૪૦માં પૂર્ણ",
+    "en": "begun 943, completed 1140"
+   },
+   "herBuiltYear": 943,
+   "herBuiltBy": {
+    "gu": "મૂળરાજ સોલંકીએ શરૂ કર્યું, સિદ્ધરાજ જયસિંહે પૂરું કર્યું",
+    "en": "Begun by Mularaja, completed by Jayasimha Siddharaja"
+   },
+   "herCity": {
+    "gu": "સિદ્ધપુર",
+    "en": "Siddhpur"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.91917,
+   "herLng": 72.37917,
+   "herLinks": [
+    "modhera-sun-temple",
+    "kirti-toran"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Rudra Mahalaya, Siddhpur, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Rudra_Mahalaya_Temple",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AB%81%E0%AA%A6%E0%AB%8D%E0%AA%B0%E0%AA%AE%E0%AA%B9%E0%AA%BE%E0%AA%B2%E0%AA%AF_%28%E0%AA%B8%E0%AA%BF%E0%AA%A6%E0%AB%8D%E0%AA%A7%E0%AA%AA%E0%AB%81%E0%AA%B0%29"
+   ]
+  },
+  {
+   "id": "shamlaji",
+   "category": "heritage",
+   "title": {
+    "gu": "શામળાજી",
+    "en": "Shamlaji"
+   },
+   "location": {
+    "gu": "શામળાજી, અરવલ્લી",
+    "en": "Shamlaji, Aravalli"
+   },
+   "about": {
+    "gu": "અરવલ્લી જિલ્લામાં મેશ્વો નદીના કાંઠે વિષ્ણુનું શામળાજી મંદિર મોટું યાત્રાધામ છે. આસપાસ જૂનાં મંદિરો, અવશેષો અને બૌદ્ધ સ્થળ છે. દર વર્ષે કારતકી પૂનમે મોટો મેળો ભરાય છે.",
+    "en": "The Shamlaji temple to Vishnu, on the banks of the Meshvo river in Aravalli district, is a major pilgrimage centre, with older temples, ruins and a Buddhist site nearby. A large fair is held every year on Kartik Purnima."
+   },
+   "history": {
+    "gu": "મંદિર કદાચ ૧૧મી સદીમાં ચૌલુક્ય શૈલીમાં શરૂ થયું, પણ હાલનું બાંધકામ ૧૫મી-૧૬મી સદીનું છે. ગર્ભગૃહની વિષ્ણુ મૂર્તિ કદાચ સાતમી-આઠમી સદીની છે. છઠ્ઠી સદીમાં શામળાજી શિલ્પકારોનું કેન્દ્ર હતું.",
+    "en": "The temple was perhaps started in the 11th century in Chaulukya style, but the present structure dates from the 15th-16th centuries. The Vishnu sculpture in the sanctuary is probably seventh-8th century. In the sixth century Shamlaji was probably home to a sculpture workshop."
+   },
+   "herKind": "temple",
+   "herEra": "sultanate",
+   "herBuilt": {
+    "gu": "હાલનું મંદિર ૧૫મી-૧૬મી સદી",
+    "en": "present temple 15th–16th century"
+   },
+   "herCity": {
+    "gu": "શામળાજી, અરવલ્લી",
+    "en": "Shamlaji, Aravalli"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.68806,
+   "herLng": 73.38694,
+   "herFeatures": [
+    {
+     "gu": "નવમી સદીનું નાનું હરિશ્ચંદ્રની ચૌરી મંદિર, સૌથી જૂનું અખંડ મંદિર",
+     "en": "The small ninth-century Harishchandrani Chauri Temple, the oldest intact one"
+    },
+    {
+     "gu": "સામેના નાના મંદિરમાં છઠ્ઠી સદીનું શિવ શિલ્પ",
+     "en": "A sixth-century Shiva sculpture in the small temple opposite"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "બે કિલોમીટર દૂર દેવની મોરીનો ચોથી સદીનો બૌદ્ધ મઠ અને સ્તૂપ આજે મેશ્વો જળાશયના પાણીમાં છે.",
+     "en": "The fourth-century Buddhist monastery and stupa at Devnimori, two kilometres away, now lie under the Meshvo Reservoir."
+    }
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Shamlaji, Shamlaji, Aravalli, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Shamlaji",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AA%BE%E0%AA%AE%E0%AA%B3%E0%AA%BE%E0%AA%9C%E0%AB%80"
+   ]
+  },
+  {
+   "id": "mahudi",
+   "category": "heritage",
+   "title": {
+    "gu": "મહુડી જૈન તીર્થ",
+    "en": "Mahudi Jain temple"
+   },
+   "location": {
+    "gu": "મહુડી, માણસા",
+    "en": "Mahudi, Mansa"
+   },
+   "about": {
+    "gu": "ગાંધીનગર જિલ્લામાં મધુમતી નદીકાંઠે મહુડીમાં ઘંટાકર્ણ મહાવીર અને પદ્મપ્રભુનું જૈન મંદિર છે, જ્યાં જૈનો ઉપરાંત બીજા સમાજના લોકો પણ દર્શને આવે છે.",
+    "en": "At Mahudi, on the Madhumati river in Gandhinagar district, stands the temple of the Jain deity Ghantakarna Mahavir and Padmaprabhu, visited by Jains and other communities."
+   },
+   "herKind": "jainTemple",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૯૧૭ (માગશર સુદ ૬, વિ.સં. ૧૯૭૪)",
+    "en": "1917 (Magshar sud 6, Vikram Samvat 1974)"
+   },
+   "herBuiltYear": 1917,
+   "herBuiltBy": {
+    "gu": "જૈન મુનિ બુદ્ધિસાગરસૂરિ",
+    "en": "The Jain monk Buddhisagar Suri"
+   },
+   "herCity": {
+    "gu": "મહુડી, માણસા",
+    "en": "Mahudi, Mansa"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.48333,
+   "herLng": 72.78333,
+   "herFacts": [
+    {
+     "gu": "ઘંટાકર્ણ મહાવીરને સુખડી ધરાય છે અને તે મંદિર પરિસરમાં જ ખાઈ લેવાય છે.",
+     "en": "Devotees offer sukhadi to Ghantakarna Mahavir and eat it within the temple complex."
+    },
+    {
+     "gu": "દર કાળી ચૌદશે હજારો ભક્તો અહીં હવનમાં આવે છે.",
+     "en": "Every Kali Chaudas thousands of devotees come for a Havan."
+    }
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Mahudi Jain temple, Mahudi, Mansa, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Mahudi",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AB%81%E0%AA%A1%E0%AB%80"
+   ]
+  },
+  {
+   "id": "adalaj-vav",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "અડાલજની વાવ",
+    "en": "Adalaj Stepwell"
+   },
+   "location": {
+    "gu": "અડાલજ, ગાંધીનગર",
+    "en": "Adalaj, Gandhinagar"
+   },
+   "about": {
+    "gu": "ગાંધીનગર પાસે અડાલજની પાંચ માળ ઊંડી નકશીદાર વાવ ૧૪૯૮માં મહમૂદ બેગડાના રાજમાં બંધાઈ. ગુજરાતની ૧૨૦થી વધુ વાવોમાંથી તે સૌથી લોકપ્રિય છે.",
+    "en": "The intricately carved Adalaj stepwell near Gandhinagar, five storeys deep, was built in 1498 in the reign of Mahmud Begada. Of over 120 stepwells in Gujarat, it is one of the most popular."
+   },
+   "history": {
+    "gu": "પહેલા માળે આરસની તકતી પર સંસ્કૃત લેખ છે: \"સંવત ૧૫૫૫, મહા સુદ પાંચમ, બુધવાર, મહમૂદ પાદશાહના રાજમાં\" વીરસિંહનાં રાણી રૂડાએ આ વાવ બંધાવી; ખર્ચ ૫,૦૦,૧૧૧ ટંકા.",
+    "en": "A Sanskrit inscription on a marble slab on the first floor says that in Samvat 1555, on the fifth of the bright half of Magha, a Wednesday, in the reign of Mahmud, Rooda, Virsinh's queen, built this well, at a cost of 5,00,111 tankas."
+   },
+   "herKind": "stepwell",
+   "herEra": "sultanate",
+   "herBuilt": {
+    "gu": "૧૪૯૮-૯૯ (વિ.સં. ૧૫૫૫)",
+    "en": "1498–99 (Samvat 1555)"
+   },
+   "herBuiltYear": 1498,
+   "herBuiltBy": {
+    "gu": "વાઘેલા સરદાર વીરસિંહનાં રાણી રૂડા (રૂડાબાઈ)",
+    "en": "Rooda (Rudabai), queen of the Vaghela chief Virsinh"
+   },
+   "herMaterial": {
+    "gu": "રેતીયો પથ્થર",
+    "en": "Sandstone"
+   },
+   "herCity": {
+    "gu": "અડાલજ, ગાંધીનગર",
+    "en": "Adalaj, Gandhinagar"
+   },
+   "herRegion": "northGujarat",
+   "herFeatures": [
+    {
+     "gu": "પાંચ માળ ઊંડે ઊતરતાં નકશીદાર સ્તંભો અને ઝરૂખા",
+     "en": "Five storeys of carved pillars and balconies going down"
+    },
+    {
+     "gu": "પહેલા માળનો સંસ્કૃત શિલાલેખ",
+     "en": "The Sanskrit inscription on the first floor"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "ગુજરાતીમાં વાવ, ઉત્તર ભારતમાં તેને બાવડી કે બાઓલી કહે છે.",
+     "en": "Gujarati calls it a vav; in Hindi-speaking North India it is a baoli."
+    },
+    {
+     "gu": "વાવ પાણી પીવા, નહાવા અને ધોવા માટે, તેમ જ તહેવારો અને વિધિઓ માટે પણ વપરાતી.",
+     "en": "Stepwells gave water for drinking, washing and bathing, and were venues for festivals and rituals."
+    }
+   ],
+   "herLinks": [
+    "dada-harir-vav",
+    "rani-ki-vav"
+   ],
+   "herMotif": "stepwell",
+   "mapQuery": "Adalaj Stepwell, Adalaj, Gandhinagar, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Adalaj_Stepwell",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%A1%E0%AA%BE%E0%AA%B2%E0%AA%9C%E0%AA%A8%E0%AB%80_%E0%AA%B5%E0%AA%BE%E0%AA%B5"
+   ]
+  },
+  {
+   "id": "dada-harir-vav",
+   "category": "heritage",
+   "title": {
+    "gu": "દાદા હરિની વાવ",
+    "en": "Dada Harir Stepwell"
+   },
+   "location": {
+    "gu": "અસારવા, અમદાવાદ",
+    "en": "Asarwa, Ahmedabad"
+   },
+   "about": {
+    "gu": "અમદાવાદના અસારવામાં ૧૫મી સદીની આ વાવ ધાઈ હરીરે બંધાવી. તેમણે પાસે મસ્જિદ અને મકબરો પણ બંધાવ્યાં, જ્યાં તેમને દફનાવાયાં.",
+    "en": "This 15th-century stepwell at Asarwa, Ahmedabad, was built by Dhai Harir, who also built a mosque and a tomb nearby where she was later buried."
+   },
+   "history": {
+    "gu": "વાવમાં બે શિલાલેખ છે: દક્ષિણ દીવાલે સંસ્કૃત અને ઉત્તર દીવાલે અરબી. સંસ્કૃત લેખ પ્રમાણે વાવ ડિસેમ્બર ૧૪૯૯માં બંધાઈ. ખર્ચ ૩,૨૯,૦૦૦ મહમૂદી થયો. \"ધાઈ હરીર\" નામ પછી \"દાદા હરિ\" બન્યું.",
+    "en": "The well bears two inscriptions, Sanskrit on the south wall and Arabic on the north wall. The Sanskrit one says it was built in December 1499. It cost 3,29,000 Mahmudis. The name Dhai Harir later became Dada Hari."
+   },
+   "herKind": "stepwell",
+   "herEra": "sultanate",
+   "herBuilt": {
+    "gu": "૧૪૯૯",
+    "en": "1499"
+   },
+   "herBuiltYear": 1499,
+   "herBuiltBy": {
+    "gu": "ધાઈ હરીર (બાઈ હરીર સુલતાની), મહમૂદ બેગડાના અંતઃપુરની અધિક્ષિકા",
+    "en": "Dhai Harir (Bai Harir Sultani), superintendent of Mahmud Begada's royal harem"
+   },
+   "herCity": {
+    "gu": "અસારવા, અમદાવાદ",
+    "en": "Asarwa, Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLinks": [
+    "adalaj-vav"
+   ],
+   "herMotif": "stepwell",
+   "mapQuery": "Dada Harir Stepwell, Asarwa, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Dada_Harir_Stepwell",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AA%BE%E0%AA%A6%E0%AA%BE_%E0%AA%B9%E0%AA%B0%E0%AA%BF%E0%AA%B0_%E0%AA%B5%E0%AA%BE%E0%AA%B5"
+   ]
+  },
+  {
+   "id": "ahmedabad-old-city",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "ઐતિહાસિક શહેર અમદાવાદ",
+    "en": "Historic City of Ahmadabad"
+   },
+   "location": {
+    "gu": "કોટ વિસ્તાર, અમદાવાદ",
+    "en": "Walled city, Ahmedabad"
+   },
+   "about": {
+    "gu": "સાબરમતીના પૂર્વ કાંઠે ૧૪૧૧માં સુલતાન અહમદશાહે વસાવેલું કોટવાળું અમદાવાદ જુલાઈ ૨૦૧૭માં ભારતનું પહેલું યુનેસ્કો વિશ્વ વારસો શહેર બન્યું. ભદ્રનો કિલ્લો, કોટ અને દરવાજા, મસ્જિદો, મકબરા, હિંદુ અને જૈન મંદિરો અને ગીચ પોળો તેની ઓળખ છે.",
+    "en": "The walled city of Ahmedabad, founded by Sultan Ahmad Shah in 1411 on the eastern bank of the Sabarmati, was inscribed as a World Heritage City by UNESCO in July 2017: the Bhadra citadel, the walls and gates, mosques and tombs, Hindu and Jain temples, and densely packed pols."
+   },
+   "history": {
+    "gu": "જૂની વસાહત આશાવલ કે આશાપલ્લી હતી. ૧૧મી સદીમાં સોલંકી રાજા કર્ણદેવે તેને રાજધાની બનાવી કર્ણાવતી નામ આપ્યું. અહમદશાહે ૧૪૧૧માં માણેક બુરજથી ભદ્રના કિલ્લાનો પાયો નાખ્યો. ૧૫૭૩માં શહેર મુઘલોના હાથમાં ગયું અને ભદ્ર ગુજરાતના સૂબાનું થાણું બન્યું.",
+    "en": "The earliest settlement was Ashaval or Ashapalli. In the 11th century the Chaulukya king Karna made it his capital and named it Karnavati. Ahmed Shah I laid the foundation of Bhadra Fort from Manek Burj in 1411. The city fell to the Mughals in 1573, and Bhadra Fort became the seat of the Governor of Gujarat."
+   },
+   "herKind": "oldCity",
+   "herEra": "sultanate",
+   "herStatus": "unesco",
+   "herStatusYear": 2017,
+   "herBuilt": {
+    "gu": "૧૪૧૧માં સ્થાપના",
+    "en": "founded 1411"
+   },
+   "herBuiltYear": 1411,
+   "herBuiltBy": {
+    "gu": "સુલતાન અહમદશાહ પહેલા",
+    "en": "Sultan Ahmad Shah I"
+   },
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.02556,
+   "herLng": 72.5875,
+   "herFeatures": [
+    {
+     "gu": "પોળો: દરવાજાવાળી શેરીઓમાં ગીચ જૂનાં ઘર",
+     "en": "Pols: densely packed traditional houses in gated streets"
+    },
+    {
+     "gu": "ચબૂતરા, જાહેર કૂવા અને ધાર્મિક સ્થળો",
+     "en": "Bird feeders, public wells and religious institutions"
+    },
+    {
+     "gu": "ભદ્રનો કિલ્લો, ત્રણ દરવાજા અને જામા મસ્જિદ",
+     "en": "Bhadra citadel, Teen Darwaza and the Jama Masjid"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "આઇન-એ-અકબરી (૧૫૮૦) પ્રમાણે શહેરમાં ૩૬૦ પરા હતાં, જેમાંથી ૮૪ જ સમૃદ્ધ હતાં.",
+     "en": "The Ain-i-Akbari (1580) says the city had 360 puras, of which only eighty-four were then flourishing."
+    },
+    {
+     "gu": "માણેક ચોક અને માણેક બુરજ સંત માણેકનાથની દંતકથા સાથે જોડાયેલાં છે.",
+     "en": "Manek Chowk and Manek Burj are both tied to the legend of the saint Maneknath."
+    }
+   ],
+   "herLinks": [
+    "bhadra-fort",
+    "teen-darwaza",
+    "jama-masjid-ahmedabad",
+    "pol",
+    "sidi-saiyyed-jali"
+   ],
+   "herMotif": "gate",
+   "mapQuery": "Historic City of Ahmadabad, Ahmedabad, Gujarat",
+   "references": [
+    "UNESCO - https://whc.unesco.org/en/list/1551/",
+    "Wikipedia - https://en.wikipedia.org/wiki/Historic_City_of_Ahmadabad"
+   ]
+  },
+  {
+   "id": "pol",
+   "category": "heritage",
+   "title": {
+    "gu": "પોળ",
+    "en": "Pols of Ahmedabad"
+   },
+   "location": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "about": {
+    "gu": "પોળ એક જ સમાજ, વ્યવસાય કે ધર્મના પરિવારોનું રહેણાંક જૂથ છે. રાત્રે બંધ થતો દરવાજો, અંદર એક મુખ્ય શેરી અને બંને બાજુ વાંકીચૂકી ગલીઓ. પોળો ખાસ કરીને જૂના અમદાવાદની ઓળખ છે.",
+    "en": "A pol is a housing cluster of families linked by caste, profession or religion: a gateway closed at night, one main street inside and crooked lanes branching off it. Pols are typical of old Ahmedabad."
+   },
+   "history": {
+    "gu": "ઘણી પોળોનો દરવાજો તેના આગેવાનના ખર્ચે બંધાયો અને પોળ તેના નામે ઓળખાય છે. દરેક પોળનો ચોકીદાર અને પોતાની વ્યવસ્થા હતી. પહેલાં પોળનું ઘર બહારના માણસને વેચતાં પહેલાં પોળના લોકોને પૂછવું પડતું.",
+    "en": "Many pol gateways were paid for by the pol's leading man, whose name the pol often bears. Each pol had its own watchman and arrangements, and formerly no one could sell a house to an outsider without first offering it to the people of the pol."
+   },
+   "herKind": "oldCity",
+   "herEra": "maratha",
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herFacts": [
+    {
+     "gu": "\"પોળ\" શબ્દ સંસ્કૃત \"પ્રતોલી\" એટલે બંધ વિસ્તારનો પ્રવેશ પરથી આવ્યો છે.",
+     "en": "The word pol comes from the Sanskrit pratoli, the entrance to an enclosed area."
+    },
+    {
+     "gu": "જમાલપુરની માંડવીની પોળ આશરે પચાસ એકરની છે અને તેમાં ઘણી નાની પોળો છે.",
+     "en": "Mandvi pol in Jamalpur covers about fifty acres and holds several smaller pols."
+    }
+   ],
+   "herLinks": [
+    "ahmedabad-old-city"
+   ],
+   "herMotif": "gate",
+   "mapQuery": "Pols of Ahmedabad, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Pol_%28housing%29",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AB%8B%E0%AA%B3"
+   ]
+  },
+  {
+   "id": "bhadra-fort",
+   "category": "heritage",
+   "title": {
+    "gu": "ભદ્રનો કિલ્લો",
+    "en": "Bhadra Fort"
+   },
+   "location": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "about": {
+    "gu": "કોટ વિસ્તારનો ભદ્રનો કિલ્લો ૧૪૧૧માં અહમદશાહે બંધાવ્યો. મહેલો, મસ્જિદો, દરવાજા અને ખુલ્લાં મેદાન ધરાવતા આ કિલ્લાનું ૨૦૧૪માં મહાનગરપાલિકા અને પુરાતત્ત્વ સર્વેક્ષણે સાંસ્કૃતિક કેન્દ્ર તરીકે સમારકામ કર્યું.",
+    "en": "Bhadra Fort in the walled city was built by Ahmad Shah I in 1411, with royal palaces, mosques, gates and open spaces. In 2014 the Amdavad Municipal Corporation and the ASI renovated it as a cultural centre."
+   },
+   "history": {
+    "gu": "કિલ્લો પછી મુઘલો, મરાઠાઓ અને અંગ્રેજોના હાથમાં ગયો; અંગ્રેજોએ તેને જેલ તરીકે વાપર્યો. કિલ્લા પાસેની તકતી પ્રમાણે મહેલનું નામ પાટણના જૂના રાજપૂત ગઢ \"ભદ્ર\" પરથી પડ્યું.",
+    "en": "It was later held by the Mughals, the Marathas and the British, who used it as a prison. A plaque near the fort says the palace was called Bhadra after the ancient Rajput citadel of that name at Anhilwada-Patan."
+   },
+   "herKind": "fort",
+   "herEra": "sultanate",
+   "herBuilt": {
+    "gu": "૧૪૧૧",
+    "en": "1411"
+   },
+   "herBuiltYear": 1411,
+   "herBuiltBy": {
+    "gu": "સુલતાન અહમદશાહ પહેલા",
+    "en": "Sultan Ahmad Shah I"
+   },
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.02361,
+   "herLng": 72.58111,
+   "herStories": [
+    {
+     "gu": "બીજી માન્યતા પ્રમાણે નામ મરાઠા કાળમાં સ્થપાયેલા ભદ્રકાળી મંદિર પરથી પડ્યું.",
+     "en": "Another belief says the name comes from the Bhadra Kali temple set up in Maratha times."
+    }
+   ],
+   "herLinks": [
+    "teen-darwaza",
+    "ahmedabad-old-city"
+   ],
+   "herMotif": "fort",
+   "mapQuery": "Bhadra Fort, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Bhadra_Fort",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AA%A6%E0%AB%8D%E0%AA%B0%E0%AA%A8%E0%AB%8B_%E0%AA%95%E0%AA%BF%E0%AA%B2%E0%AB%8D%E0%AA%B2%E0%AB%8B"
+   ]
+  },
+  {
+   "id": "teen-darwaza",
+   "category": "heritage",
+   "title": {
+    "gu": "ત્રણ દરવાજા",
+    "en": "Teen Darwaza"
+   },
+   "location": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "about": {
+    "gu": "ભદ્રના કિલ્લાની પૂર્વે ત્રણ કમાનવાળો દરવાજો, ૧૪૧૫માં પૂર્ણ. તે અમદાવાદ મહાનગરપાલિકાના ચિહ્નમાં છે. આજે આસપાસ ગીચ બજાર છે.",
+    "en": "A three-arched gateway east of Bhadra Fort, completed in 1415. It appears in the logo of the Ahmedabad Municipal Corporation, and the area around it is now a busy market."
+   },
+   "history": {
+    "gu": "દરવાજો મહેલના બહારના ચોગાન \"મેદાન શાહ\"માં ખૂલતો, જ્યાં ફુવારો હતો. ૧૪૫૯માં પંદર વર્ષથી નાના મહમૂદ બેગડા ફક્ત ૩૦૦ ઘોડેસવાર સાથે અહીંથી બળવાખોરોને હરાવવા નીકળ્યા હતા.",
+    "en": "The gate opened on the palace's outer court, the Maidan Shah, with a fountain. In 1459 Mahmud Begada, not fifteen years old, rode out through it with only 300 horsemen and put his rebel nobles to flight."
+   },
+   "herKind": "other",
+   "herEra": "sultanate",
+   "herBuilt": {
+    "gu": "૧૪૧૫માં પૂર્ણ",
+    "en": "completed 1415"
+   },
+   "herBuiltYear": 1415,
+   "herBuiltBy": {
+    "gu": "સુલતાન અહમદશાહ પહેલા",
+    "en": "Sultan Ahmad Shah I"
+   },
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.0242,
+   "herLng": 72.5846,
+   "herFeatures": [
+    {
+     "gu": "વચ્ચેની કમાન ૧૭ ફૂટ અને બાજુની ૧૩ ફૂટ પહોળી, ૨૫ ફૂટ ઊંચી",
+     "en": "The central arch 17 feet wide, the side arches 13 feet, all 25 feet high"
+    },
+    {
+     "gu": "૧૮૧૨નો મરાઠા લેખ",
+     "en": "The Maratha inscription of 1812"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "૧૮૧૨માં મરાઠા સૂબા ચીમનાજી રઘુનાથે અહીં લેખ કોતરાવ્યો કે દીકરીને બાપની મિલકતમાં હક મળે.",
+     "en": "In 1812 the Maratha governor Chimnaji Raghunath inscribed a decree here giving daughters a right to ancestral property."
+    }
+   ],
+   "herStories": [
+    {
+     "gu": "મરાઠા સૂબા દરવાજાના એક પાટડા પર પાંચ બાણ મારી, નિશાન લાગે તે પરથી પોતાના રાજનાં શુકન જોતા.",
+     "en": "Maratha governors shot five arrows at one of its beams and read good or ill for their rule from whether they struck it."
+    }
+   ],
+   "herLinks": [
+    "bhadra-fort",
+    "jama-masjid-ahmedabad"
+   ],
+   "herMotif": "gate",
+   "mapQuery": "Teen Darwaza, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Teen_Darwaza",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A4%E0%AB%8D%E0%AA%B0%E0%AA%A3_%E0%AA%A6%E0%AA%B0%E0%AA%B5%E0%AA%BE%E0%AA%9C%E0%AA%BE"
+   ]
+  },
+  {
+   "id": "jama-masjid-ahmedabad",
+   "category": "heritage",
+   "title": {
+    "gu": "જામા મસ્જિદ, અમદાવાદ",
+    "en": "Jama Masjid, Ahmedabad"
+   },
+   "location": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "about": {
+    "gu": "ગાંધી રોડ પર ત્રણ દરવાજાથી થોડે આગળ અમદાવાદની જામા મસ્જિદ ૧૪૨૪માં અહમદશાહના સમયમાં બંધાઈ. મોટું ફરસબંધી ચોગાન, વચ્ચે વજૂનો હોજ અને પશ્ચિમે નમાજખંડ.",
+    "en": "The Jama Masjid on Gandhi Road, a short way beyond Teen Darwaza, was built in 1424 in the reign of Ahmad Shah I: a large paved courtyard, an ablution tank in the middle and the prayer hall on the west."
+   },
+   "herKind": "mosque",
+   "herEra": "sultanate",
+   "herStatus": "national",
+   "herBuilt": {
+    "gu": "૧૪૨૪",
+    "en": "1424"
+   },
+   "herBuiltYear": 1424,
+   "herBuiltBy": {
+    "gu": "સુલતાન અહમદશાહ પહેલા",
+    "en": "Sultan Ahmad Shah I"
+   },
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.02382,
+   "herLng": 72.58722,
+   "herFacts": [
+    {
+     "gu": "મધ્ય મિહરાબનો લેખ ઉદ્ઘાટન ૪ જાન્યુઆરી ૧૪૨૪ (હિજરી ૮૨૭) નોંધે છે.",
+     "en": "The inscription on the central mihrab records the inauguration on 4 January 1424 (827 AH)."
+    },
+    {
+     "gu": "અહમદશાહના રાજમાં બંધાયેલી આ પાંચમી મસ્જિદ હતી અને પહેલી ભવ્ય મોટી.",
+     "en": "It was the fifth mosque of Ahmed Shah I's reign, and the first grand one."
+    }
+   ],
+   "herLinks": [
+    "teen-darwaza",
+    "rani-no-hajiro"
+   ],
+   "herMotif": "minaret",
+   "mapQuery": "Jama Masjid, Ahmedabad, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Jama_Mosque%2C_Ahmedabad",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9C%E0%AA%BE%E0%AA%AE%E0%AA%BE_%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%9C%E0%AA%BF%E0%AA%A6%2C_%E0%AA%85%E0%AA%AE%E0%AA%A6%E0%AA%BE%E0%AA%B5%E0%AA%BE%E0%AA%A6"
+   ]
+  },
+  {
+   "id": "rani-no-hajiro",
+   "category": "heritage",
+   "title": {
+    "gu": "રાણીનો હજીરો",
+    "en": "Rani no Hajiro"
+   },
+   "location": {
+    "gu": "માણેક ચોક પાસે, અમદાવાદ",
+    "en": "Near Manek Chowk, Ahmedabad"
+   },
+   "about": {
+    "gu": "માણેક ચોક પાસે અહમદશાહના મકબરાની પૂર્વે ઊંચા ચોગાનમાં સુલતાન વંશની રાણીઓની આઠ આરસની કબરો છે, જે મોતીની છીપ અને ધાતુના જડતરથી શણગારેલી છે.",
+    "en": "Near Manek Chowk, east of Ahmed Shah's Tomb, a raised courtyard holds eight marble tombs of the queens of the Gujarat Sultanate, carved and inlaid with mother-of-pearl and metal."
+   },
+   "herKind": "tomb",
+   "herEra": "sultanate",
+   "herBuilt": {
+    "gu": "આશરે ૧૪૪૫",
+    "en": "probably 1445"
+   },
+   "herBuiltYear": 1445,
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.02376,
+   "herLng": 72.5891,
+   "herFacts": [
+    {
+     "gu": "મુખ્ય કબર મહમૂદ બેગડાનાં માતા મુઘલાઈ બીબીની છે.",
+     "en": "The principal tomb is that of Mughalai Bibi, mother of Mahmud Begada."
+    },
+    {
+     "gu": "ચોગાન દરેક બાજુ ૩૬.૫૮ મીટરનું છે.",
+     "en": "The courtyard measures 36.58 metres on each side."
+    }
+   ],
+   "herLinks": [
+    "jama-masjid-ahmedabad"
+   ],
+   "herMotif": "jali",
+   "mapQuery": "Rani no Hajiro, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Rani_no_Hajiro",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AA%BE%E0%AA%A3%E0%AB%80%E0%AA%A8%E0%AB%8B_%E0%AA%B9%E0%AA%9C%E0%AB%80%E0%AA%B0%E0%AB%8B"
+   ]
+  },
+  {
+   "id": "sidi-saiyyed-jali",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "સીદી સૈયદની જાળી",
+    "en": "Sidi Saiyyed Mosque"
+   },
+   "location": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "about": {
+    "gu": "સીદી સૈયદની મસ્જિદની પથ્થરમાં કોતરેલી જાળી, જેમાં ગૂંથાયેલાં વૃક્ષ અને પાંદડાં છે, અમદાવાદનું બિનસત્તાવાર પ્રતીક છે. આઈઆઈએમ અમદાવાદનો લોગો તેના પરથી પ્રેરિત છે.",
+    "en": "The carved stone lattice of the Sidi Saiyyed Mosque, with intertwined trees and foliage, is the unofficial symbol of Ahmedabad and inspired the logo of IIM Ahmedabad."
+   },
+   "history": {
+    "gu": "સીદી સઈદ પહેલાં તુર્ક સેનાપતિ રૂમી ખાનના ગુલામ હતા; પછી સુલતાન મહમૂદ ત્રીજાની સેવામાં રહ્યા અને મોટા ઉમરાવ બન્યા: પુસ્તકાલય, હજ અને લંગર. ૧૫૭૬માં અવસાન બાદ મસ્જિદ પાસે દફનાવાયા.",
+    "en": "Sidi Sa'id was once a slave of the Turkish general Rumi Khan, later served Sultan Mahmud III and became a prominent nobleman: he collected a library, performed the Hajj and ran a public kitchen. He was buried near the mosque when he died in 1576."
+   },
+   "herKind": "mosque",
+   "herEra": "sultanate",
+   "herStatus": "national",
+   "herBuilt": {
+    "gu": "૧૫૭૨-૭૩ (હિજરી ૯૮૦)",
+    "en": "1572–73 (980 AH)"
+   },
+   "herBuiltYear": 1572,
+   "herBuiltBy": {
+    "gu": "હબસી ઉમરાવ શેખ સઈદ અલ-હબશી સુલતાની",
+    "en": "Shaikh Sa'id Al-Habshi Sultani, a Habshi nobleman"
+   },
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.02694,
+   "herLng": 72.58111,
+   "herFacts": [
+    {
+     "gu": "મધ્યની કમાનમાં જાળીને બદલે પથ્થરની દીવાલ છે, કદાચ મુઘલ ચડાઈ પહેલાં મસ્જિદ પૂરી ન થઈ.",
+     "en": "The central arch is walled with stone instead of a jali, possibly because the mosque was unfinished when the Mughals invaded."
+    }
+   ],
+   "herLinks": [
+    "jhulta-minar",
+    "ahmedabad-old-city"
+   ],
+   "herMotif": "jali",
+   "mapQuery": "Sidi Saiyyed Mosque, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Sidi_Saiyyed_Mosque",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%80%E0%AA%A6%E0%AB%80%E0%AA%B8%E0%AB%88%E0%AA%AF%E0%AA%A6%E0%AA%A8%E0%AB%80_%E0%AA%9C%E0%AA%BE%E0%AA%B3%E0%AB%80"
+   ]
+  },
+  {
+   "id": "jhulta-minar",
+   "category": "heritage",
+   "title": {
+    "gu": "ઝૂલતા મિનારા",
+    "en": "Jhulta Minar"
+   },
+   "location": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "about": {
+    "gu": "સીદી બશીરની મસ્જિદમાંથી હવે ફક્ત વચ્ચેનો દરવાજો અને બે મિનારા બચ્યા છે. એક મિનારો હળવેથી હલાવો તો થોડી વારમાં બીજો પણ કંપે છે, જ્યારે વચ્ચેનો ભાગ સ્થિર રહે છે.",
+    "en": "Only the central gateway and two minarets survive of the Sidi Bashir Mosque. Gently shake one minaret and the other vibrates a few seconds later, while the passage between them stays still."
+   },
+   "history": {
+    "gu": "મસ્જિદ સુલતાન અહમદશાહના ગુલામ સીદી બશીરે કે મહમૂદ બેગડાના દરબારના ઉમરાવ મલિક સારંગે બંધાવી હોવાનું મનાય છે. બાંધકામ ૧૪૫૨થી ગણાય છે, પણ શૈલી ૧૫૧૧ આસપાસની લાગે છે.",
+    "en": "It was built either by Sidi Bashir, a slave of Sultan Ahmed Shah, or by Malik Sarang, a noble of Mahmud Begada. Construction is dated from 1452, though the style points to the close of Begada's reign in 1511."
+   },
+   "herKind": "mosque",
+   "herEra": "sultanate",
+   "herStatus": "national",
+   "herBuilt": {
+    "gu": "૧૫મી સદી (૧૪૫૨ પછી)",
+    "en": "15th century (from 1452)"
+   },
+   "herBuiltYear": 1452,
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.02369,
+   "herLng": 72.59978,
+   "herStories": [
+    {
+     "gu": "લોકમાન્યતા છે કે ઝૂલતા મિનારા ભૂકંપના વહેલા સંકેત મેળવવા બંધાયા હતા.",
+     "en": "Popular belief says the shaking minarets were built to give early signals of earthquakes."
+    }
+   ],
+   "herLinks": [
+    "sidi-saiyyed-jali"
+   ],
+   "herMotif": "minaret",
+   "mapQuery": "Jhulta Minar, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Sidi_Bashir_Mosque",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9D%E0%AB%82%E0%AA%B2%E0%AA%A4%E0%AA%BE_%E0%AA%AE%E0%AA%BF%E0%AA%A8%E0%AA%BE%E0%AA%B0%E0%AA%BE"
+   ]
+  },
+  {
+   "id": "sarkhej-roza",
+   "category": "heritage",
+   "title": {
+    "gu": "સરખેજ રોજા",
+    "en": "Sarkhej Roza"
+   },
+   "location": {
+    "gu": "મકરબા, અમદાવાદ",
+    "en": "Makarba, Ahmedabad"
+   },
+   "about": {
+    "gu": "અમદાવાદથી ૭ કિલોમીટર દક્ષિણ-પશ્ચિમે સરખેજ રોજા સૂફી સંત શેખ અહમદ ખટ્ટૂ ગંજબક્ષની મસ્જિદ અને મકબરાનું સંકુલ છે. સંતે જ સુલતાન અહમદશાહને સાબરમતી કાંઠે રાજધાની વસાવવા સૂચવ્યું હતું.",
+    "en": "Sarkhej Roza, 7 km south-west of Ahmedabad, is the mosque and tomb complex of the Sufi saint Shaikh Ahmed Khattu Ganj Bakhsh, who suggested that Sultan Ahmed Shah set up his capital on the banks of the Sabarmati."
+   },
+   "history": {
+    "gu": "મહમૂદ બેગડાએ સંકુલ ખૂબ વધાર્યું: સરખેજ તળાવ ખોદાવી પગથિયાં બાંધ્યાં, મહેલ બાંધ્યો અને પોતાના પરિવાર માટે મકબરો; ત્યાં બેગડા, મુઝફ્ફરશાહ બીજા, મહમૂદશાહ ત્રીજા અને રાણી રાજબાઈ દફન છે.",
+    "en": "Mahmud Begada greatly expanded it: he dug Sarkhej Lake with cut stone steps, built a palace, and raised a mausoleum where he, Muzaffar Shah II, Mahmud Shah III and queen Rajbai are buried."
+   },
+   "herKind": "tomb",
+   "herEra": "sultanate",
+   "herStatus": "national",
+   "herBuiltBy": {
+    "gu": "સ્થાપત્ય: ફારસી ભાઈઓ આઝમ અને મુઅઝ્ઝમ ખાન",
+    "en": "Architecture credited to the Persian brothers Azam and Muazzam Khan"
+   },
+   "herCity": {
+    "gu": "મકરબા, અમદાવાદ",
+    "en": "Makarba, Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 22.99214,
+   "herLng": 72.50457,
+   "herFacts": [
+    {
+     "gu": "સંકુલ મૂળ ૨૯ હેક્ટરનું હતું; આજે ૧૪ હેક્ટર બચ્યું છે.",
+     "en": "The complex once covered 29 hectares; it is now 14."
+    },
+    {
+     "gu": "સંતનો મકબરો ગુજરાતમાં તે પ્રકારનો સૌથી મોટો છે.",
+     "en": "The saint's mausoleum is the largest of its kind in Gujarat."
+    }
+   ],
+   "herLinks": [
+    "ahmedabad-old-city"
+   ],
+   "herMotif": "dome",
+   "mapQuery": "Sarkhej Roza, Makarba, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Sarkhej_Roza",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AA%B0%E0%AA%96%E0%AB%87%E0%AA%9C_%E0%AA%B0%E0%AB%8B%E0%AA%9D%E0%AA%BE"
+   ]
+  },
+  {
+   "id": "hutheesing-temple",
+   "category": "heritage",
+   "title": {
+    "gu": "હઠીસિંહનાં દેરાં",
+    "en": "Hutheesing Jain Temple"
+   },
+   "location": {
+    "gu": "દિલ્હી દરવાજા બહાર, અમદાવાદ",
+    "en": "Outside Delhi Darwaza, Ahmedabad"
+   },
+   "about": {
+    "gu": "દિલ્હી દરવાજા બહાર સફેદ આરસનું આ જૈન મંદિર ૧૮૪૮માં હઠીસિંહ પરિવારે બંધાવ્યું. જૂની મંદિર શૈલી સાથે લાકડાની હવેલીના ઝરૂખા, ચબૂતરા અને જાળી ભળે છે.",
+    "en": "This white marble Jain temple outside Delhi Darwaza was built in 1848 by the Hutheesing family, blending old temple style with the balconies, chabutras and jalis of a wooden haveli."
+   },
+   "history": {
+    "gu": "મંદિર ગુજરાતના ભારે દુકાળ વખતે બંધાયું; સેંકડો કારીગરોને બે વર્ષ રોજી મળી. મુખ્ય સ્થપતિ પ્રેમચંદ સલાટ. ખર્ચ આશરે દસ લાખ રૂપિયા.",
+    "en": "It was built during a severe famine and supported hundreds of artisans for two years. The chief architect was Premchand Salat; the cost was about ₹10 lakh."
+   },
+   "herKind": "jainTemple",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૮૪૮",
+    "en": "1848"
+   },
+   "herBuiltYear": 1848,
+   "herBuiltBy": {
+    "gu": "શેઠ હઠીસિંહ કેસરીસિંહ; તેમના અવસાન પછી પત્ની હરકુંવરે પૂરું કરાવ્યું",
+    "en": "Begun by Hutheesing Kesarisinh, completed by his wife Harkunwar"
+   },
+   "herStyle": {
+    "gu": "મારુ-ગુર્જર શૈલી અને હવેલી સ્થાપત્ય",
+    "en": "Maru-Gurjara with haveli elements"
+   },
+   "herMaterial": {
+    "gu": "સફેદ આરસ",
+    "en": "White marble"
+   },
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.04109,
+   "herLng": 72.58961,
+   "herFacts": [
+    {
+     "gu": "મુખ્ય મંદિર ૫૨.૫ મીટર ઊંચું અને બે માળનું છે.",
+     "en": "The principal temple is 52.5 metres high and double-storeyed."
+    }
+   ],
+   "herLinks": [
+    "ahmedabad-old-city"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Hutheesing Jain Temple, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Hutheesing_Jain_Temple",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B9%E0%AA%A0%E0%AB%80%E0%AA%B8%E0%AA%BF%E0%AA%82%E0%AA%B9%E0%AA%A8%E0%AA%BE%E0%AA%82_%E0%AA%A6%E0%AB%87%E0%AA%B0%E0%AA%BE%E0%AA%82"
+   ]
+  },
+  {
+   "id": "kankaria",
+   "category": "heritage",
+   "title": {
+    "gu": "કાંકરિયા તળાવ",
+    "en": "Kankaria Lake"
+   },
+   "location": {
+    "gu": "મણિનગર, અમદાવાદ",
+    "en": "Maninagar, Ahmedabad"
+   },
+   "about": {
+    "gu": "અમદાવાદનું સૌથી મોટું તળાવ. શિલાલેખમાં તેનું નામ \"હૌજ-એ-કુતુબ\" છે. સલ્તનત અને મુઘલ સમયમાં તે અને નગીના બાગ લોકોનું પ્રિય ફરવાનું સ્થળ હતાં. દર ડિસેમ્બરના છેલ્લા અઠવાડિયે કાંકરિયા કાર્નિવલ થાય છે.",
+    "en": "The largest lake in Ahmedabad, named Hauj-e-Qutb in its inscription. Under the Sultanate and the Mughals it and the Nagina Bagh were a favourite leisure place, and the Kankaria Carnival is held here in the last week of December."
+   },
+   "herKind": "lake",
+   "herEra": "sultanate",
+   "herBuilt": {
+    "gu": "૧૪૫૧",
+    "en": "1451"
+   },
+   "herBuiltYear": 1451,
+   "herBuiltBy": {
+    "gu": "સુલતાન કુતુબુદ્દીન",
+    "en": "Sultan Qutb-ud-Din"
+   },
+   "herCity": {
+    "gu": "મણિનગર, અમદાવાદ",
+    "en": "Maninagar, Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.006,
+   "herLng": 72.6011,
+   "herFacts": [
+    {
+     "gu": "૧૭મી સદીના યુરોપીય પ્રવાસીઓએ તેમનાં લખાણોમાં આ તળાવ વર્ણવ્યું છે.",
+     "en": "European travellers of the 17th century described the lake."
+    }
+   ],
+   "herStories": [
+    {
+     "gu": "એક વાત: સંત શાહઆલમે જગ્યા પસંદ કરવા કાંકરા વેર્યા. બીજી: ખોદકામમાંથી પસાર થતાં તેમને કાંકરો વાગ્યો. ત્રીજી: ખોદકામમાં ઘણો \"કંકર\" (ચૂનાનો પથ્થર) નીકળ્યો.",
+     "en": "One story says the saint Shah Alam scattered pebbles to choose the site; another that a pebble cut his foot; a third that much kankar, limestone, was dug out here."
+    }
+   ],
+   "herMotif": "lake",
+   "mapQuery": "Kankaria Lake, Maninagar, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Kankaria_Lake",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%82%E0%AA%95%E0%AA%B0%E0%AA%BF%E0%AA%AF%E0%AA%BE_%E0%AA%A4%E0%AA%B3%E0%AA%BE%E0%AA%B5"
+   ]
+  },
+  {
+   "id": "sabarmati-ashram",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "સાબરમતી આશ્રમ",
+    "en": "Sabarmati Ashram"
+   },
+   "location": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "about": {
+    "gu": "સાબરમતી નદીના કાંઠે આ આશ્રમ ગાંધીજીનાં નિવાસોમાંનો એક હતો. અહીંથી ૧૨ માર્ચ ૧૯૩૦ના રોજ તેમણે ૨૪૧ માઇલ દૂર દાંડી તરફ મીઠાનો સત્યાગ્રહ શરૂ કર્યો. ભારત સરકારે તેને રાષ્ટ્રીય સ્મારક બનાવ્યું છે.",
+    "en": "This ashram on the Sabarmati was one of Mahatma Gandhi's homes. From here, on 12 March 1930, he set out on the Dandi March, the Salt Satyagraha, 241 miles to the sea. The government has made it a national monument."
+   },
+   "history": {
+    "gu": "આશ્રમમાં ગાંધીજીએ શ્રમ, ખેતી અને સાક્ષરતા પર આધારિત શાળા ચલાવી. રોજ ભગવદ્ગીતાનો પાઠ થતો. કસ્તૂરબા અને વિનોબા ભાવે સહિતના સાથીઓ અહીં રહેતા.",
+    "en": "At the ashram Gandhi ran a school built on manual labour, agriculture and literacy, and the Bhagavad Gita was recited daily. Kasturba Gandhi and followers including Vinoba Bhave lived here."
+   },
+   "herKind": "memorial",
+   "herEra": "princely",
+   "herStatus": "national",
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herFeatures": [
+    {
+     "gu": "હૃદયકુંજ: ગાંધીજી અને કસ્તૂરબાની કુટિર",
+     "en": "Hriday Kunj, the cottage of Gandhi and Kasturba"
+    },
+    {
+     "gu": "વિનોબા-મીરા કુટિર",
+     "en": "Vinoba-Mira Kutir"
+    },
+    {
+     "gu": "ઉદ્યોગ મંદિર: સ્વાવલંબન અને શ્રમનું પ્રતીક",
+     "en": "Udyog Mandir, a temple of industry and dignity of labour"
+    },
+    {
+     "gu": "\"ગાંધી ઇન અમદાવાદ\" પ્રદર્શન: ૧૯૧૫થી ૧૯૩૦",
+     "en": "The \"Gandhi in Ahmedabad\" gallery, 1915 to 1930"
+    }
+   ],
+   "herLinks": [
+    "dandi"
+   ],
+   "herMotif": "ashram",
+   "mapQuery": "Sabarmati Ashram, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Sabarmati_Ashram",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AA%BE%E0%AA%82%E0%AA%A7%E0%AB%80_%E0%AA%86%E0%AA%B6%E0%AB%8D%E0%AA%B0%E0%AA%AE"
+   ]
+  },
+  {
+   "id": "calico-museum",
+   "category": "heritage",
+   "title": {
+    "gu": "કેલિકો ટેક્સટાઇલ મ્યુઝિયમ",
+    "en": "Calico Museum of Textiles"
+   },
+   "location": {
+    "gu": "શાહીબાગ, અમદાવાદ",
+    "en": "Shahibaug, Ahmedabad"
+   },
+   "about": {
+    "gu": "ભારતીય કાપડનું આ વિશેષ સંગ્રહાલય ૧૯૪૯માં ગૌતમ અને ગીરા સારાભાઈએ સ્થાપ્યું. સારાભાઈ ફાઉન્ડેશન તેને ચલાવે છે.",
+    "en": "This specialist museum of Indian textiles was founded in 1949 by the siblings Gautam and Gira Sarabhai and is run by the Sarabhai Foundation."
+   },
+   "history": {
+    "gu": "આનંદ કુમારસ્વામીએ ગૌતમ સારાભાઈને અમદાવાદમાં કાપડ સંસ્થા સ્થાપવા સૂચવ્યું હતું, કારણ કે શહેર ૧૫મી સદીથી કાપડ વેપારનું કેન્દ્ર છે. મ્યુઝિયમ પહેલાં કેલિકો મિલમાં હતું અને ૧૯૮૩માં શાહીબાગના સારાભાઈ હાઉસમાં ગયું.",
+    "en": "Ananda Coomaraswamy suggested a textile institute to Gautam Sarabhai, since Ahmedabad had been a textile trading centre since the fifteenth century. The museum began at the Calico Mills and moved to the Sarabhai House in Shahibaug in 1983."
+   },
+   "herKind": "museum",
+   "herEra": "modern",
+   "herBuilt": {
+    "gu": "૧૯૪૯",
+    "en": "1949"
+   },
+   "herBuiltYear": 1949,
+   "herBuiltBy": {
+    "gu": "ગૌતમ અને ગીરા સારાભાઈ",
+    "en": "Gautam and Gira Sarabhai"
+   },
+   "herCity": {
+    "gu": "શાહીબાગ, અમદાવાદ",
+    "en": "Shahibaug, Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herMotif": "palace",
+   "mapQuery": "Calico Museum of Textiles, Shahibaug, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Calico_Museum_of_Textiles",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%87%E0%AA%B2%E0%AA%BF%E0%AA%95%E0%AB%8B_%E0%AA%B5%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AA%82%E0%AA%97%E0%AB%8D%E0%AA%B0%E0%AA%B9%E0%AA%BE%E0%AA%B2%E0%AA%AF"
+   ]
+  },
+  {
+   "id": "shah-alam-roza",
+   "category": "heritage",
+   "title": {
+    "gu": "શાહઆલમનો રોજો",
+    "en": "Shah-e-Alam's Roza"
+   },
+   "location": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "about": {
+    "gu": "શાહઆલમ વિસ્તારમાં સંત શાહઆલમનો મકબરો, મસ્જિદ અને સભાખંડ ઊંચા બુરજવાળા કોટની અંદર છે. શાહઆલમ યુવાન મહમૂદ બેગડાના માર્ગદર્શક અને અમદાવાદના પૂજનીય ધર્મગુરુ હતા.",
+    "en": "In the Shah Alam area, the tomb, mosque and assembly hall of the saint Shah e Alam stand inside a lofty bastioned wall. Shah e Alam guided the young Mahmud Begada and was among Ahmedabad's most revered teachers."
+   },
+   "history": {
+    "gu": "શાહઆલમનું અવસાન ૧૪૭૫માં થયું. ૧૬૭૦માં ઔરંગઝેબે અને ૧૭૨૪માં ત્ર્યંબકરાવ દાભાડેએ રોજાને ગામો આપ્યાં; ૧૮૬૭માં મુંબઈ સરકારે તેનું સમારકામ કર્યું.",
+    "en": "Shah e Alam died in 1475. Aurangzeb in 1670 and Trimbak Rao Dabhade in 1724 assigned villages to the Roza, and in 1867 the Bombay government paid for its repair."
+   },
+   "herKind": "tomb",
+   "herEra": "sultanate",
+   "herCity": {
+    "gu": "અમદાવાદ",
+    "en": "Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 22.99455,
+   "herLng": 72.58932,
+   "herLinks": [
+    "kankaria",
+    "sarkhej-roza"
+   ],
+   "herMotif": "dome",
+   "mapQuery": "Shah-e-Alam's Roza, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Shah-e-Alam%27s_Roza"
+   ]
+  },
+  {
+   "id": "kalupur-swaminarayan",
+   "category": "heritage",
+   "title": {
+    "gu": "કાલુપુર સ્વામિનારાયણ મંદિર",
+    "en": "Swaminarayan Mandir, Kalupur"
+   },
+   "location": {
+    "gu": "કાલુપુર, અમદાવાદ",
+    "en": "Kalupur, Ahmedabad"
+   },
+   "about": {
+    "gu": "કાલુપુરનું આ મંદિર સ્વામિનારાયણ સંપ્રદાયનું પહેલું મંદિર છે અને નરનારાયણ દેવ ગાદીનું મુખ્ય મથક છે. રંગીન નકશીવાળા લાકડાના ટેકા, સ્તંભ અને કમાનો તેની ઓળખ છે.",
+    "en": "The Kalupur temple is the first temple of the Swaminarayan Sampraday and the headquarters of the NarNarayan Dev Gadi, known for colourful carving on every wooden bracket, column and arch."
+   },
+   "history": {
+    "gu": "સંપ્રદાયના ગ્રંથ પ્રમાણે ૧૮૧૭માં અંગ્રેજ અધિકારીએ સ્વામિનારાયણને જમીન આપવાનું વચન આપ્યું. ૧૮૨૨માં સ્વામિનારાયણે ૫૦,૦૦૦ લોકોની હાજરીમાં મંદિરનું ઉદ્ઘાટન કર્યું.",
+    "en": "By the sect's own account, a British official promised land in 1817; in 1822 Swaminarayan inaugurated the mandir before 50,000 people."
+   },
+   "herKind": "temple",
+   "herEra": "maratha",
+   "herBuilt": {
+    "gu": "૧૮૨૨",
+    "en": "1822"
+   },
+   "herBuiltYear": 1822,
+   "herBuiltBy": {
+    "gu": "ભગવાન સ્વામિનારાયણની આજ્ઞાથી",
+    "en": "On the instructions of Swaminarayan"
+   },
+   "herCity": {
+    "gu": "કાલુપુર, અમદાવાદ",
+    "en": "Kalupur, Ahmedabad"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 23.03,
+   "herLng": 72.591,
+   "herLinks": [
+    "ahmedabad-old-city"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Swaminarayan Mandir, Kalupur, Kalupur, Ahmedabad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Swaminarayan_Temple%2C_Ahmedabad",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%BE%E0%AA%AE%E0%AA%BF%E0%AA%A8%E0%AA%BE%E0%AA%B0%E0%AA%BE%E0%AA%AF%E0%AA%A3_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%85%E0%AA%AE%E0%AA%A6%E0%AA%BE%E0%AA%B5%E0%AA%BE%E0%AA%A6"
+   ]
+  },
+  {
+   "id": "champaner-pavagadh",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "ચાંપાનેર-પાવાગઢ",
+    "en": "Champaner-Pavagadh Archaeological Park"
+   },
+   "location": {
+    "gu": "ચાંપાનેર, પંચમહાલ",
+    "en": "Champaner, Panchmahal"
+   },
+   "about": {
+    "gu": "પંચમહાલમાં પાવાગઢ ટેકરી અને તળેટીનું ચાંપાનેર ૨૦૦૪થી યુનેસ્કો વિશ્વ વારસો છે. કિલ્લા, મહેલો, દરવાજા, મસ્જિદો, મકબરા, મંદિરો, વાવો અને તળાવો. યુનેસ્કો પ્રમાણે મુઘલ પહેલાંનું તે એકમાત્ર પૂર્ણ અને અપરિવર્તિત ઇસ્લામી શહેર છે.",
+    "en": "Champaner and Pavagadh Hill in Panchmahal have been a UNESCO World Heritage Site since 2004: forts, palaces, gates, mosques, tombs, temples, stepwells and tanks. UNESCO calls it the only complete and unchanged Islamic pre-Mughal city."
+   },
+   "history": {
+    "gu": "વનરાજ ચાવડાએ આઠમી સદીમાં પોતાના મિત્ર અને સેનાપતિ ચાંપાના નામે નગર વસાવ્યું. ૧૭ નવેમ્બર ૧૪૮૪ના રોજ આશરે વીસ મહિનાના ઘેરા પછી મહમૂદ બેગડાએ પાવાગઢ જીત્યો અને ચાંપાનેરને રાજધાની બનાવ્યું. હુમાયુએ ચાંપાનેર લૂંટ્યું; ૧૫૩૬માં બહાદુરશાહના મૃત્યુ પછી દરબાર અમદાવાદ પાછો ગયો અને નગર વેરાન થયું.",
+    "en": "Vanraj Chavda founded the town in the eighth century, naming it after his friend and general Champa. On 17 November 1484, after a siege of about twenty months, Mahmud Begada took Pavagadh and made Champaner his capital. Humayun looted it; after Bahadur Shah's death in 1536 the court went back to Ahmedabad and the city was almost deserted for centuries."
+   },
+   "herKind": "oldCity",
+   "herEra": "sultanate",
+   "herStatus": "unesco",
+   "herStatusYear": 2004,
+   "herBuilt": {
+    "gu": "આઠમી સદીમાં સ્થાપના; ૧૬મી સદીમાં ગુજરાતની રાજધાની",
+    "en": "founded in the 8th century; Gujarat's capital in the 16th"
+   },
+   "herBuiltBy": {
+    "gu": "સ્થાપક વનરાજ ચાવડા; પછી સુલતાન મહમૂદ બેગડા",
+    "en": "Founded by Vanraj Chavda; later Sultan Mahmud Begada"
+   },
+   "herCity": {
+    "gu": "ચાંપાનેર, પંચમહાલ",
+    "en": "Champaner, Panchmahal"
+   },
+   "herRegion": "eastGujarat",
+   "herLat": 22.48333,
+   "herLng": 73.53333,
+   "herFeatures": [
+    {
+     "gu": "પાવાગઢ ટેકરીની ટોચે મહાકાળી માતાનું મંદિર",
+     "en": "The Mahakali Mata temple on top of Pavagadh Hill"
+    },
+    {
+     "gu": "જામા મસ્જિદ, કેવડા મસ્જિદ, નગીના મસ્જિદ",
+     "en": "The Jami Masjid, Kevda Masjid and Nagina Masjid"
+    },
+    {
+     "gu": "ચડતા માર્ગે ઘણા જૂના દરવાજા અને કિલ્લાના બુરજ",
+     "en": "Many old gates and bastions along the way up the hill"
+    },
+    {
+     "gu": "વાવો અને તળાવો: પાણીની જૂની વ્યવસ્થા",
+     "en": "Stepwells and tanks, the old water works"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "પાવાગઢ ટેકરી આશરે ૮૦૦ મીટર ઊંચી છે અને ભારતના સૌથી જૂના ખડકોમાંની એક ગણાય છે.",
+     "en": "Pavagadh Hill rises to about 800 metres and is counted among the oldest rock formations in India."
+    }
+   ],
+   "herLinks": [
+    "champaner-jama-masjid",
+    "pavagadh-kalika"
+   ],
+   "herMotif": "fort",
+   "mapQuery": "Champaner-Pavagadh Archaeological Park, Champaner, Panchmahal, Gujarat",
+   "references": [
+    "UNESCO - https://whc.unesco.org/en/list/1101/",
+    "Wikipedia - https://en.wikipedia.org/wiki/Champaner-Pavagadh_Archaeological_Park"
+   ]
+  },
+  {
+   "id": "champaner-jama-masjid",
+   "category": "heritage",
+   "title": {
+    "gu": "ચાંપાનેરની જામા મસ્જિદ",
+    "en": "Jami Masjid, Champaner"
+   },
+   "location": {
+    "gu": "ચાંપાનેર",
+    "en": "Champaner"
+   },
+   "about": {
+    "gu": "ચાંપાનેર-પાવાગઢ વિશ્વ વારસાનો ભાગ, ચાંપાનેરના પૂર્વ દરવાજા પાસેની જામા મસ્જિદ પશ્ચિમ ભારતની સૌથી સુંદર મસ્જિદોમાંની એક ગણાય છે. જૈન કારીગરી અને ઇસ્લામી ભાવનાનો મેળ તેમાં દેખાય છે.",
+    "en": "The Jami Masjid near Champaner's east gate, part of the Champaner-Pavagadh World Heritage Site, is counted among the finest mosques in Western India, a blend of Jain workmanship and Islamic ethos."
+   },
+   "herKind": "mosque",
+   "herEra": "sultanate",
+   "herStatus": "national",
+   "herBuilt": {
+    "gu": "૧૫૧૩ સુધી, ૨૫ વર્ષ ચાલેલું કામ",
+    "en": "dated 1513, after 25 years of building"
+   },
+   "herBuiltYear": 1513,
+   "herBuiltBy": {
+    "gu": "સુલતાન મહમૂદ બેગડા",
+    "en": "Sultan Mahmud Begada"
+   },
+   "herCity": {
+    "gu": "ચાંપાનેર",
+    "en": "Champaner"
+   },
+   "herRegion": "eastGujarat",
+   "herLat": 22.4859,
+   "herLng": 73.5371,
+   "herFeatures": [
+    {
+     "gu": "મુખ્ય પ્રવેશની બંને બાજુ ૩૦ મીટર ઊંચા મિનારા",
+     "en": "Minarets 30 metres high on both sides of the main entrance"
+    },
+    {
+     "gu": "સાત મિહરાબ, જાળીવાળા દરવાજા અને નકશીદાર ઝરૂખા",
+     "en": "Seven mihrabs, gates fitted with stone jalis and carved oriel windows"
+    },
+    {
+     "gu": "આશરે ૨૦૦ સ્તંભ; મુખ્ય નમાજખંડ પર અગિયાર ઘુમ્મટ",
+     "en": "Almost 200 pillars; eleven domes over the main prayer hall"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "૧૮૧૨માં સિંધિયાના સૂબા પાટણકરે ઇરાદાપૂર્વક તોપ ચલાવતાં એક મિનારાને નુકસાન થયું.",
+     "en": "In 1812 one minaret was damaged by deliberate gunfire ordered by Patankar, a Scindia governor."
+    }
+   ],
+   "herLinks": [
+    "champaner-pavagadh"
+   ],
+   "herMotif": "minaret",
+   "mapQuery": "Jami Masjid, Champaner, Champaner, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Jama_Mosque%2C_Champaner",
+    "UNESCO - https://whc.unesco.org/en/list/1101/"
+   ]
+  },
+  {
+   "id": "pavagadh-kalika",
+   "category": "heritage",
+   "title": {
+    "gu": "પાવાગઢ મહાકાળી મંદિર",
+    "en": "Mahakali Mata Temple, Pavagadh"
+   },
+   "location": {
+    "gu": "પાવાગઢ, હાલોલ પાસે",
+    "en": "Pavagadh, near Halol"
+   },
+   "about": {
+    "gu": "ચાંપાનેર-પાવાગઢ વિશ્વ વારસાના પરિસરમાં, પાવાગઢ ટેકરીની ટોચે મહાકાળી માતાનું મંદિર ૫૧ શક્તિપીઠમાંનું એક છે. વચ્ચે મહાકાળી, જમણે કાળી અને ડાબે બહુચર માતાની મૂર્તિ છે. રોપવેથી સહેલાઈથી પહોંચાય છે.",
+    "en": "The Mahakali Mata temple on the summit of Pavagadh Hill, within the Champaner-Pavagadh World Heritage Site, is one of the 51 Shakta pithas: Mahakali in the centre, Kali on the right and Bahucharamata on the left. A ropeway makes it easy to reach."
+   },
+   "herKind": "temple",
+   "herEra": "solanki",
+   "herCity": {
+    "gu": "પાવાગઢ, હાલોલ પાસે",
+    "en": "Pavagadh, near Halol"
+   },
+   "herRegion": "eastGujarat",
+   "herLat": 22.46111,
+   "herLng": 73.51167,
+   "herFacts": [
+    {
+     "gu": "મંદિરમાં પૂજાતું કાળી યંત્ર દસમી-અગિયારમી સદીનું છે.",
+     "en": "The Kali Yantra worshipped here dates to the 10th or 11th century."
+    },
+    {
+     "gu": "મહાકાળીની મૂર્તિ મૂળ ૧૨મી સદીમાં ટેકરી પર સ્થપાયેલા જૈન અચલગચ્છની અધિષ્ઠાયિકા હતી.",
+     "en": "The Mahakali idol first belonged to the Jain Achalgacch, set up on the hill in the 12th century."
+    },
+    {
+     "gu": "ચૈત્ર સુદ આઠમે અહીં મેળો ભરાય છે.",
+     "en": "A fair is held here on Chaitra sud 8."
+    }
+   ],
+   "herLinks": [
+    "champaner-pavagadh"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Mahakali Mata Temple, Pavagadh, Pavagadh, near Halol, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Kalika_Mata_Temple%2C_Pavagadh",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B3%E0%AA%95%E0%AA%BE_%E0%AA%AE%E0%AA%BE%E0%AA%A4%E0%AA%BE_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%AA%E0%AA%BE%E0%AA%B5%E0%AA%BE%E0%AA%97%E0%AA%A2"
+   ]
+  },
+  {
+   "id": "lothal",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "લોથલ",
+    "en": "Lothal"
+   },
+   "location": {
+    "gu": "સરગવાળા, ધોળકા",
+    "en": "Saragwala, Dholka"
+   },
+   "about": {
+    "gu": "ભાલ પ્રદેશનું લોથલ સિંધુ ખીણ સંસ્કૃતિનાં સૌથી દક્ષિણનાં નગરોમાંનું એક હતું. પુરાતત્ત્વ સર્વેક્ષણ પ્રમાણે અહીં વિશ્વના સૌથી જૂના ડક્કાઓમાંનો એક હતો. મણકા, રત્નો અને ઘરેણાંનો વેપાર પશ્ચિમ એશિયા અને આફ્રિકા સુધી પહોંચતો.",
+    "en": "Lothal in the Bhal region was one of the southernmost cities of the Indus Valley Civilisation. The ASI holds that it had one of the world's earliest known docks, and its trade in beads, gems and ornaments reached West Asia and Africa."
+   },
+   "history": {
+    "gu": "પુરાતત્ત્વ સર્વેક્ષણે ૧૯૫૪માં લોથલ શોધ્યું; ખોદકામ ૧૩ ફેબ્રુઆરી ૧૯૫૫થી ૧૯ મે ૧૯૬૦ સુધી ચાલ્યું. કેટલાક પુરાતત્ત્વવિદો માને છે કે \"ડક્કો\" ખરેખર સિંચાઈનું તળાવ હતો.",
+    "en": "The ASI discovered Lothal in 1954; excavation ran from 13 February 1955 to 19 May 1960. Some archaeologists argue the \"dock\" was mainly an irrigation tank."
+   },
+   "herKind": "archaeological",
+   "herEra": "harappan",
+   "herStatus": "unescoTentative",
+   "herStatusYear": 2014,
+   "herBuilt": {
+    "gu": "ઈ.સ. પૂર્વે ૨૩૦૦ આસપાસ",
+    "en": "around 2300 BCE"
+   },
+   "herCity": {
+    "gu": "સરગવાળા, ધોળકા",
+    "en": "Saragwala, Dholka"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 22.52139,
+   "herLng": 72.24944,
+   "herFacts": [
+    {
+     "gu": "મણકા બનાવવાની અને ધાતુકામની અહીંની પદ્ધતિઓ ૪,૦૦૦ વર્ષ પછી પણ વપરાય છે.",
+     "en": "The bead-making and metalwork techniques pioneered here have lasted over 4,000 years."
+    },
+    {
+     "gu": "લોથલ અમદાવાદથી આશરે ૮૫ કિલોમીટર દૂર છે.",
+     "en": "Lothal is about 85 km from Ahmedabad."
+    }
+   ],
+   "herLinks": [
+    "place-002",
+    "dholavira"
+   ],
+   "herMotif": "ruins",
+   "mapQuery": "Lothal, Saragwala, Dholka, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Lothal",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B2%E0%AB%8B%E0%AA%A5%E0%AA%B2",
+    "UNESCO - https://whc.unesco.org/en/statesparties/in"
+   ]
+  },
+  {
+   "id": "dabhoi",
+   "category": "heritage",
+   "title": {
+    "gu": "ડભોઈનો કિલ્લો",
+    "en": "Dabhoi Fort"
+   },
+   "location": {
+    "gu": "ડભોઈ, વડોદરા",
+    "en": "Dabhoi, Vadodara"
+   },
+   "about": {
+    "gu": "ડભોઈ, સંસ્કૃત દર્ભાવતી, પવિત્ર દર્ભ ઘાસની જગ્યા. તેનો કિલ્લો ચાર દરવાજા ધરાવે છે: પૂર્વે હીરા ભાગોળ, પશ્ચિમે વડોદરી, દક્ષિણે નાંદોદી અને ઉત્તરે ચાંપાનેરી.",
+    "en": "Dabhoi, the Sanskrit Darbhavati, a place rich in sacred kusha grass, has a fort with four gates: Hira Bhagol in the east, the Vadodara gate in the west, the Nandod gate in the south and the Champaner gate in the north."
+   },
+   "history": {
+    "gu": "સોમેશ્વર પ્રશસ્તિ પ્રમાણે વીરધવલે ૧૨૩૧માં પુત્ર વિશળદેવના જન્મની ઉજવણીરૂપે કિલ્લો બંધાવી તેને સરહદી ગઢ બનાવ્યો. છઠ્ઠી સદીના રોમક સિદ્ધાંતમાં દર્ભાવતીનો પહેલો ઉલ્લેખ છે.",
+    "en": "The Someshwar prashasti says Viradhavala built the fort in 1231 to celebrate the birth of his son Visaladeva, making it his frontier fortress. The 6th-century Romaka Siddhanta is the first to name Darbhavati."
+   },
+   "herKind": "fort",
+   "herEra": "solanki",
+   "herBuilt": {
+    "gu": "૧૨૩૧ (વાઘેલા કાળ)",
+    "en": "1231 (Vaghela times)"
+   },
+   "herBuiltYear": 1231,
+   "herBuiltBy": {
+    "gu": "વાઘેલા રાજા વીરધવલ; દરવાજા મંત્રી વસ્તુપાળ-તેજપાળે બંધાવ્યા હોવાનું કહેવાય છે",
+    "en": "The Vaghela ruler Viradhavala; the gates are said to be by his ministers Vastupala and Tejapala"
+   },
+   "herCity": {
+    "gu": "ડભોઈ, વડોદરા",
+    "en": "Dabhoi, Vadodara"
+   },
+   "herRegion": "eastGujarat",
+   "herLat": 22.1376,
+   "herLng": 73.41617,
+   "herStories": [
+    {
+     "gu": "દંતકથા કહે છે કે હીરા ભાગોળનું નામ તેના કડિયા હીરા પરથી પડ્યું; વિદ્વાનો આ વાત સ્વીકારતા નથી.",
+     "en": "Legend says Hira gate is named after its master mason, Hira; scholars find this unsatisfactory."
+    }
+   ],
+   "herLinks": [
+    "rudra-mahalaya",
+    "zinzuwada"
+   ],
+   "herMotif": "gate",
+   "mapQuery": "Dabhoi Fort, Dabhoi, Vadodara, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Dabhoi",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A1%E0%AA%AD%E0%AB%8B%E0%AA%87"
+   ]
+  },
+  {
+   "id": "lakshmi-vilas",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "લક્ષ્મી વિલાસ મહેલ",
+    "en": "Lakshmi Vilas Palace"
+   },
+   "location": {
+    "gu": "વડોદરા",
+    "en": "Vadodara"
+   },
+   "about": {
+    "gu": "વડોદરાનો લક્ષ્મી વિલાસ મહેલ ગાયકવાડ રાજવીઓનું નિવાસ છે અને ૫૦૦ એકરથી વધુ પરિસર સાથે વિશ્વનું સૌથી મોટું ખાનગી નિવાસસ્થાન ગણાય છે. નામ સયાજીરાવનાં પહેલાં પત્ની લક્ષ્મીબાઈ પરથી.",
+    "en": "Vadodara's Lakshmi Vilas Palace, home of the Gaekwads, is counted the world's largest private residence, its complex spanning over 500 acres. It is named after Sayajirao's first wife, Lakshmibai."
+   },
+   "herKind": "palace",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૮૭૮માં આદેશ, ૧૮૯૦માં પૂર્ણ",
+    "en": "commissioned 1878, completed 1890"
+   },
+   "herBuiltYear": 1890,
+   "herBuiltBy": {
+    "gu": "મહારાજા સયાજીરાવ ગાયકવાડ ત્રીજા; સ્થપતિ ચાર્લ્સ માન્ટ અને રોબર્ટ ચિઝોમ",
+    "en": "Maharaja Sayajirao Gaekwad III; architects Charles Mant and Robert Chisholm"
+   },
+   "herStyle": {
+    "gu": "ઇન્ડો-સારાસેનિક",
+    "en": "Indo-Saracenic"
+   },
+   "herCity": {
+    "gu": "વડોદરા",
+    "en": "Vadodara"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 22.2939,
+   "herLng": 73.1914,
+   "herFacts": [
+    {
+     "gu": "બંધાયો ત્યારે અંદર લિફ્ટ અને ટેલિફોન એક્સચેન્જ હતાં.",
+     "en": "When finished it had indoor elevators and a telephone exchange."
+    },
+    {
+     "gu": "ખર્ચ આશરે ૬૦ લાખ રૂપિયા થયો.",
+     "en": "It cost about Rs. 6 million."
+    }
+   ],
+   "herLinks": [
+    "fatehsinh-museum",
+    "kirti-mandir-vadodara",
+    "baroda-museum"
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Lakshmi Vilas Palace, Vadodara, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Lakshmi_Vilas_Palace%2C_Vadodara",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B2%E0%AA%95%E0%AB%8D%E0%AA%B7%E0%AB%8D%E0%AA%AE%E0%AB%80_%E0%AA%B5%E0%AA%BF%E0%AA%B2%E0%AA%BE%E0%AA%B8_%E0%AA%AE%E0%AA%B9%E0%AB%87%E0%AA%B2"
+   ]
+  },
+  {
+   "id": "fatehsinh-museum",
+   "category": "heritage",
+   "title": {
+    "gu": "મહારાજા ફતેહસિંહ મ્યુઝિયમ",
+    "en": "Maharaja Fateh Singh Museum"
+   },
+   "location": {
+    "gu": "લક્ષ્મી વિલાસ મહેલ પરિસર, વડોદરા",
+    "en": "Lakshmi Vilas Palace grounds, Vadodara"
+   },
+   "about": {
+    "gu": "લક્ષ્મી વિલાસ મહેલ પરિસરમાં રાજકુમારોની શાળા માટે બંધાયેલી ઇમારતમાં આ મ્યુઝિયમ છે. રાજા રવિ વર્માનાં ચિત્રો, જેમાં રાજપરિવારનાં પોર્ટ્રેટ અને પુરાણ કથાઓ છે, તેનું મુખ્ય આકર્ષણ છે.",
+    "en": "Housed in a building made as a school for the Maharaja's children, in the Lakshmi Vilas grounds. Its highlight is the paintings of Raja Ravi Varma, royal portraits and scenes from Hindu mythology."
+   },
+   "herKind": "museum",
+   "herEra": "princely",
+   "herCity": {
+    "gu": "વડોદરા",
+    "en": "Vadodara"
+   },
+   "herRegion": "centralGujarat",
+   "herFeatures": [
+    {
+     "gu": "રાજા રવિ વર્માનાં ચિત્રો",
+     "en": "Paintings by Raja Ravi Varma"
+    },
+    {
+     "gu": "આરસ અને કાંસાની મૂર્તિઓ, ઇટાલિયન કલાકાર ફેલિચીની કૃતિઓ",
+     "en": "Marble and bronze sculptures, with works by the Italian artist Fellici"
+    }
+   ],
+   "herLinks": [
+    "lakshmi-vilas"
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Maharaja Fateh Singh Museum, Vadodara, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Maharaja_Fateh_Singh_Museum",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AA%BE%E0%AA%B0%E0%AA%BE%E0%AA%9C%E0%AA%BE_%E0%AA%AB%E0%AA%A4%E0%AB%87%E0%AA%B9%E0%AA%B8%E0%AA%BF%E0%AA%82%E0%AA%B9_%E0%AA%B8%E0%AA%82%E0%AA%97%E0%AB%8D%E0%AA%B0%E0%AA%B9%E0%AA%BE%E0%AA%B2%E0%AA%AF"
+   ]
+  },
+  {
+   "id": "baroda-museum",
+   "category": "heritage",
+   "title": {
+    "gu": "બરોડા મ્યુઝિયમ અને પિક્ચર ગેલેરી",
+    "en": "Baroda Museum & Picture Gallery"
+   },
+   "location": {
+    "gu": "કમાટીબાગ, વડોદરા",
+    "en": "Kamatibaug, Vadodara"
+   },
+   "about": {
+    "gu": "લંડનના વિક્ટોરિયા એન્ડ આલ્બર્ટ અને સાયન્સ મ્યુઝિયમના નમૂને બંધાયેલું પુરાતત્ત્વ અને પ્રકૃતિ ઇતિહાસનું સંગ્રહાલય. કલા, શિલ્પ અને જનજીવનનો મોટો સંગ્રહ.",
+    "en": "An archaeology and natural history museum modelled on London's Victoria & Albert and Science Museums, with a large collection of art, sculpture and ethnography."
+   },
+   "herKind": "museum",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૮૮૭માં સ્થાપના, ૧૮૯૪માં ઇમારત",
+    "en": "founded 1887, building 1894"
+   },
+   "herBuiltYear": 1894,
+   "herBuiltBy": {
+    "gu": "મહારાજા સયાજીરાવ ગાયકવાડ ત્રીજા",
+    "en": "Maharaja Sayajirao Gaekwad III"
+   },
+   "herStyle": {
+    "gu": "ઇન્ડો-સારાસેનિક",
+    "en": "Indo-Saracenic"
+   },
+   "herCity": {
+    "gu": "કમાટીબાગ, વડોદરા",
+    "en": "Kamatibaug, Vadodara"
+   },
+   "herRegion": "centralGujarat",
+   "herFacts": [
+    {
+     "gu": "ચિત્ર ગેલેરી ૧૯૧૪માં પૂરી થઈ, પણ પહેલા વિશ્વયુદ્ધને કારણે યુરોપથી ચિત્રો મોડાં આવતાં ૧૯૨૧માં ખૂલી.",
+     "en": "The picture gallery was finished in 1914 but opened only in 1921, as the First World War delayed works coming from Europe."
+    }
+   ],
+   "herLinks": [
+    "lakshmi-vilas",
+    "nyay-mandir"
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Baroda Museum & Picture Gallery, Kamatibaug, Vadodara, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Baroda_Museum_%26_Picture_Gallery",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AA%A1%E0%AB%8B%E0%AA%A6%E0%AA%B0%E0%AA%BE_%E0%AA%AE%E0%AB%8D%E0%AA%AF%E0%AB%81%E0%AA%9D%E0%AA%BF%E0%AA%AF%E0%AA%AE_%E0%AA%85%E0%AA%A8%E0%AB%87_%E0%AA%AA%E0%AA%BF%E0%AA%95%E0%AB%8D%E0%AA%9A%E0%AA%B0_%E0%AA%97%E0%AB%85%E0%AA%B2%E0%AB%87%E0%AA%B0%E0%AB%80"
+   ]
+  },
+  {
+   "id": "kirti-mandir-vadodara",
+   "category": "heritage",
+   "title": {
+    "gu": "કીર્તિ મંદિર, વડોદરા",
+    "en": "Kirti Mandir, Vadodara"
+   },
+   "location": {
+    "gu": "વડોદરા",
+    "en": "Vadodara"
+   },
+   "about": {
+    "gu": "વિશ્વામિત્રી પુલ પાસે ગાયકવાડ પૂર્વજોની સ્મૃતિમાં \"કીર્તિનું મંદિર\". સયાજીરાવની હીરક જયંતી વખતે ૧૯૩૬માં બંધાયું. શિખર પર કાંસાનાં સૂર્ય, ચંદ્ર અને પૃથ્વી છે.",
+    "en": "The \"Temple of Fame\", a cenotaph to the Gaekwad ancestors near the Vishwamitri bridge, built in 1936 for Sayajirao's Diamond Jubilee. A bronze sun, moon and earth crown its shikhara."
+   },
+   "herKind": "memorial",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૯૩૬",
+    "en": "1936"
+   },
+   "herBuiltYear": 1936,
+   "herBuiltBy": {
+    "gu": "મહારાજા સયાજીરાવ ગાયકવાડ ત્રીજા",
+    "en": "Maharaja Sayajirao Gaekwad III"
+   },
+   "herCity": {
+    "gu": "વડોદરા",
+    "en": "Vadodara"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 22.3075,
+   "herLng": 73.1911,
+   "herFeatures": [
+    {
+     "gu": "નંદલાલ બોઝનાં પાંચ ભીંતચિત્રો: મહાભારત યુદ્ધ અને પુરાણ કથાઓ",
+     "en": "Five wall paintings by Nandalal Bose of the Mahabharata war and Indian myths"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "વડોદરાનાં જૂનાં નામ ચંદ્રાવતી, વીરાવતી અને વડપત્ર હતાં; વડપત્ર વિશ્વામિત્રી કાંઠાનાં વડ પરથી.",
+     "en": "Vadodara was once called Chandravati, Viravati and Vadpatra, the last for its many banyan trees on the Vishwamitri."
+    }
+   ],
+   "herLinks": [
+    "lakshmi-vilas"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Kirti Mandir, Vadodara, Vadodara, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Kirti_Mandir%2C_Vadodara",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%80%E0%AA%B0%E0%AB%8D%E0%AA%A4%E0%AA%BF_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%B5%E0%AA%A1%E0%AB%8B%E0%AA%A6%E0%AA%B0%E0%AA%BE"
+   ]
+  },
+  {
+   "id": "nyay-mandir",
+   "category": "heritage",
+   "title": {
+    "gu": "ન્યાય મંદિર",
+    "en": "Nyay Mandir"
+   },
+   "location": {
+    "gu": "વડોદરા",
+    "en": "Vadodara"
+   },
+   "about": {
+    "gu": "સુરસાગર તળાવ પાસેની આ ઇમારત ૩૦ નવેમ્બર ૧૮૯૬ના રોજ ખૂલી. પહેલાં શાક માર્કેટ, પછી ટાઉન હોલ અને પછી ન્યાયાલય બની. વડોદરા જિલ્લા અદાલત અહીં બેસતી.",
+    "en": "This building near Sursagar Lake opened on 30 November 1896 as a vegetable market, later served as a town hall and then as a court. It housed Vadodara's District Court."
+   },
+   "herKind": "other",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૮૯૬",
+    "en": "1896"
+   },
+   "herBuiltYear": 1896,
+   "herBuiltBy": {
+    "gu": "મહારાજા સયાજીરાવ ગાયકવાડ ત્રીજા; સ્થપતિ રોબર્ટ ચિઝોમ",
+    "en": "Maharaja Sayajirao Gaekwad III; architect Robert Chisholm"
+   },
+   "herStyle": {
+    "gu": "ઇન્ડો-સારાસેનિક",
+    "en": "Indo-Saracenic"
+   },
+   "herCity": {
+    "gu": "વડોદરા",
+    "en": "Vadodara"
+   },
+   "herRegion": "centralGujarat",
+   "herFacts": [
+    {
+     "gu": "નામ મહારાણી ચિમનાબાઈ પહેલાં પરથી; મુખ્ય ખંડમાં તેમની સફેદ આરસની પ્રતિમા છે.",
+     "en": "It is named after Maharani Chimnabai I, whose white marble statue stands in the main room."
+    },
+    {
+     "gu": "વડોદરા રાજ્ય ભારતમાં ભળ્યું ત્યારે છેલ્લા રાજવી પ્રતાપસિંહરાવે છેલ્લું જાહેર ભાષણ અહીંથી આપ્યું.",
+     "en": "The last ruler, Pratapsinhrao Gaekwad, gave his last public speech here when Baroda joined India."
+    }
+   ],
+   "herLinks": [
+    "baroda-museum"
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Nyay Mandir, Vadodara, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Nyay_Mandir"
+   ]
+  },
+  {
+   "id": "dakor",
+   "category": "heritage",
+   "title": {
+    "gu": "ડાકોર રણછોડરાયજી મંદિર",
+    "en": "Ranchhodraiji Temple, Dakor"
+   },
+   "location": {
+    "gu": "ડાકોર, ખેડા",
+    "en": "Dakor, Kheda"
+   },
+   "about": {
+    "gu": "ડાકોરનું રણછોડરાયજી મંદિર ગુજરાતનું મોટું વૈષ્ણવ ધામ છે. પરંપરા કહે છે કે અહીંની મૂર્તિ મૂળ દ્વારકાના દ્વારકાધીશ મંદિરની છે. ચતુર્ભુજ ત્રિવિક્રમ વિષ્ણુની મૂર્તિના હાથમાં નાની સોનાની વાંસળી મુકાઈ છે.",
+    "en": "The Ranchhodraiji temple at Dakor is a great Vaishnava shrine of Gujarat. Tradition holds that its image is the original from the Dwarkadhish temple of Dwarka: a four-armed Trivikrama Vishnu with a small golden flute placed in one hand."
+   },
+   "herKind": "temple",
+   "herEra": "maratha",
+   "herBuilt": {
+    "gu": "૧૭૬૯-૭૦માં શરૂ; ૧૭૭૦-૭૧માં મૂર્તિ પધરાવાઈ",
+    "en": "begun 1769–70; the image moved in 1770–71"
+   },
+   "herBuiltYear": 1769,
+   "herCity": {
+    "gu": "ડાકોર, ખેડા",
+    "en": "Dakor, Kheda"
+   },
+   "herRegion": "centralGujarat",
+   "herFacts": [
+    {
+     "gu": "\"રણછોડ\" નામ કૃષ્ણ જરાસંધ સામેનું યુદ્ધ છોડી દ્વારકા ગયા તે પ્રસંગ પરથી છે.",
+     "en": "The name Ranchhod recalls Krishna leaving the battlefield against Jarasandha for Dwarka."
+    }
+   ],
+   "herStories": [
+    {
+     "gu": "દંતકથા: એંશી વર્ષના ભક્ત બોડાણાને ભગવાને ડાકોર આવવાનું કહ્યું. બોડાણા ગાડું લઈ દ્વારકા ગયા અને રાત્રે ભગવાન પોતે મંદિરમાંથી નીકળી તેમની સાથે ડાકોર આવ્યા.",
+     "en": "Legend says the Lord told the eighty-year-old devotee Bodana he would come to Dakor. Bodana drove a cart to Dwarka, and at night the Lord slipped out of the temple and rode back with him."
+    }
+   ],
+   "herLinks": [
+    "dwarkadhish",
+    "galteshwar"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Ranchhodraiji Temple, Dakor, Dakor, Kheda, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Ranchhodraiji_Temple"
+   ]
+  },
+  {
+   "id": "galteshwar",
+   "category": "heritage",
+   "title": {
+    "gu": "ગળતેશ્વર મહાદેવ",
+    "en": "Galteshwar Temple"
+   },
+   "location": {
+    "gu": "સરનાલ, ડાકોર પાસે",
+    "en": "Sarnal, near Dakor"
+   },
+   "about": {
+    "gu": "ગળતી અને મહી નદીના સંગમે ૧૨મી સદીનું આ શિવમંદિર ગુજરાતમાં અનોખું છે: મધ્ય ભારતની માળવા ભૂમિજ શૈલી, ચોરસ ગર્ભગૃહ અને અષ્ટકોણ મંડપ. નામ ગળતી નદી પરથી.",
+    "en": "At the meeting of the Galta and Mahi rivers, this 12th-century Shiva temple is unique in Gujarat: built in the central Indian Malwa bhumija style, with a square sanctum and an octagonal mandapa. It is named after the Galta river."
+   },
+   "herKind": "temple",
+   "herEra": "solanki",
+   "herBuilt": {
+    "gu": "૧૨મી સદી",
+    "en": "12th century"
+   },
+   "herStyle": {
+    "gu": "માળવાની ભૂમિજ શૈલી, ગુજરાતી ચૌલુક્ય અસર સાથે",
+    "en": "Malwa bhumija style with Gujarati Chaulukya influence"
+   },
+   "herCity": {
+    "gu": "સરનાલ, ડાકોર પાસે",
+    "en": "Sarnal, near Dakor"
+   },
+   "herRegion": "centralGujarat",
+   "herLat": 22.78504,
+   "herLng": 73.27749,
+   "herStories": [
+    {
+     "gu": "મંદિર પુરાણના ગાલવ ઋષિ અને ભક્ત રાજા ચંદ્રહાસ સાથે જોડાય છે.",
+     "en": "The temple is linked to the sage Galav of the Puranas and the devoted king Chandrahas."
+    }
+   ],
+   "herLinks": [
+    "dakor"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Galteshwar Temple, Sarnal, near Dakor, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Galteshwar_Temple",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AA%B3%E0%AA%A4%E0%AB%87%E0%AA%B6%E0%AB%8D%E0%AA%B5%E0%AA%B0_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0"
+   ]
+  },
+  {
+   "id": "statue-of-unity",
+   "category": "heritage",
+   "title": {
+    "gu": "સ્ટેચ્યુ ઓફ યુનિટી",
+    "en": "Statue of Unity"
+   },
+   "location": {
+    "gu": "એકતાનગર (કેવડિયા)",
+    "en": "Ekta Nagar (Kevadia)"
+   },
+   "about": {
+    "gu": "નર્મદા કાંઠે સરદાર સરોવર ડેમ સામે સરદાર વલ્લભભાઈ પટેલની ૧૮૨ મીટર ઊંચી પ્રતિમા વિશ્વની સૌથી ઊંચી પ્રતિમા છે. ૩૧ ઓક્ટોબર ૨૦૧૮, સરદારની ૧૪૩મી જયંતીએ, તેનું ઉદ્ઘાટન થયું.",
+    "en": "The 182-metre statue of Sardar Vallabhbhai Patel on the Narmada, facing the Sardar Sarovar Dam, is the world's tallest statue. It was inaugurated on 31 October 2018, Patel's 143rd birth anniversary."
+   },
+   "herKind": "memorial",
+   "herEra": "modern",
+   "herBuilt": {
+    "gu": "૨૦૧૩-૨૦૧૮",
+    "en": "2013–2018"
+   },
+   "herBuiltYear": 2018,
+   "herBuiltBy": {
+    "gu": "શિલ્પકાર રામ વી. સુતાર",
+    "en": "Sculptor Ram V. Sutar"
+   },
+   "herCity": {
+    "gu": "એકતાનગર (કેવડિયા)",
+    "en": "Ekta Nagar (Kevadia)"
+   },
+   "herRegion": "eastGujarat",
+   "herLat": 21.838,
+   "herLng": 73.7191,
+   "herFacts": [
+    {
+     "gu": "સરદાર પટેલે આઝાદ ભારતના રાજકીય એકીકરણમાં મોટી ભૂમિકા ભજવી હતી.",
+     "en": "Patel played a major role in the political integration of independent India."
+    },
+    {
+     "gu": "પ્રતિમા વડોદરાથી આશરે ૧૦૦ કિલોમીટર દક્ષિણ-પૂર્વે છે.",
+     "en": "It is about 100 km south-east of Vadodara."
+    }
+   ],
+   "herMotif": "ashram",
+   "mapQuery": "Statue of Unity, Ekta Nagar (Kevadia), Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Statue_of_Unity",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%8D%E0%AA%9F%E0%AB%87%E0%AA%9A%E0%AB%8D%E0%AA%AF%E0%AB%81_%E0%AA%93%E0%AA%AB_%E0%AA%AF%E0%AB%81%E0%AA%A8%E0%AA%BF%E0%AA%9F%E0%AB%80"
+   ]
+  },
+  {
+   "id": "surat-castle",
+   "category": "heritage",
+   "title": {
+    "gu": "સુરતનો કિલ્લો",
+    "en": "Surat Castle"
+   },
+   "location": {
+    "gu": "સુરત",
+    "en": "Surat"
+   },
+   "about": {
+    "gu": "તાપી કાંઠે ૧૬મી સદીનો આ કિલ્લો પોર્ટુગીઝ હુમલાઓથી બંદરને બચાવવા બંધાયો. મહાનગરપાલિકાએ ૨૦૧૫થી સમારકામ કર્યું અને ૨૯ સપ્ટેમ્બર ૨૦૨૨થી તે વારસો સ્થળ અને મ્યુઝિયમ છે.",
+    "en": "This 16th-century fort on the Tapi was built to protect the port from Portuguese raids. Restored by the Surat Municipal Corporation from 2015, it opened as a heritage site and museum on 29 September 2022."
+   },
+   "history": {
+    "gu": "૧૫૧૪માં પોર્ટુગીઝ પ્રવાસી બાર્બોસાએ સુરતને ધમધમતું બંદર કહ્યું. પોર્ટુગીઝોએ ૧૫૧૨, ૧૫૩૦ અને ૧૫૩૧માં શહેર બાળ્યું, એટલે સુલતાને મજબૂત કિલ્લો બંધાવ્યો.",
+    "en": "In 1514 the Portuguese traveller Duarte Barbosa described Surat as a busy port. The Portuguese burnt the town in 1512, 1530 and 1531, so the Sultan ordered a strong fort."
+   },
+   "herKind": "fort",
+   "herEra": "sultanate",
+   "herBuilt": {
+    "gu": "આશરે ૧૫૪૦-૧૫૪૬",
+    "en": "about 1540–1546"
+   },
+   "herBuiltYear": 1546,
+   "herBuiltBy": {
+    "gu": "સુલતાન મહમૂદશાહ ત્રીજા માટે; દેખરેખ ખુદાવંદ ખાન (સફી આગા)",
+    "en": "For Sultan Mahmud Shah III, overseen by Safi Agha, Khudawand Khan"
+   },
+   "herCity": {
+    "gu": "સુરત",
+    "en": "Surat"
+   },
+   "herRegion": "southGujarat",
+   "herLinks": [
+    "surat-dutch-cemetery",
+    "surat-british-cemetery"
+   ],
+   "herMotif": "fort",
+   "mapQuery": "Surat Castle, Surat, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Surat_Castle",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%81%E0%AA%B0%E0%AA%A4%E0%AA%A8%E0%AB%8B_%E0%AA%95%E0%AA%BF%E0%AA%B2%E0%AB%8D%E0%AA%B2%E0%AB%8B"
+   ]
+  },
+  {
+   "id": "surat-dutch-cemetery",
+   "category": "heritage",
+   "title": {
+    "gu": "સુરતનું ડચ કબ્રસ્તાન",
+    "en": "Dutch Cemetery, Surat"
+   },
+   "location": {
+    "gu": "નાનપુરા, સુરત",
+    "en": "Nanpura, Surat"
+   },
+   "about": {
+    "gu": "૧૭મી સદીમાં ડચ ઈસ્ટ ઈન્ડિયા કંપની સુરતમાં હતી ત્યારે કંપનીના અધિકારીઓ, આર્મેનિયન અને બીજા યુરોપીય લોકો માટે આ કબ્રસ્તાન સ્થપાયું. તેના ભવ્ય મકબરા ભારતીય-યુરોપીય સ્થાપત્ય ધરાવે છે.",
+    "en": "Set up in the 17th century, when the Dutch East India Company traded at Surat, for company officials, Armenians and other Europeans. Its monumental mausoleums blend Indian and European architecture."
+   },
+   "herKind": "tomb",
+   "herEra": "mughal",
+   "herStatus": "national",
+   "herBuilt": {
+    "gu": "૧૭મી સદી",
+    "en": "17th century"
+   },
+   "herCity": {
+    "gu": "નાનપુરા, સુરત",
+    "en": "Nanpura, Surat"
+   },
+   "herRegion": "southGujarat",
+   "herFacts": [
+    {
+     "gu": "ડચ મલબારના ગવર્નર હેન્ડ્રિક વાન રીડ (૧૬૩૬-૧૬૯૧) અહીં દફન છે.",
+     "en": "Hendrik van Rheede (1636–1691), Governor of Dutch Malabar, is buried here."
+    }
+   ],
+   "herLinks": [
+    "surat-british-cemetery",
+    "surat-castle"
+   ],
+   "herMotif": "dome",
+   "mapQuery": "Dutch Cemetery, Surat, Nanpura, Surat, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Dutch_Cemetery%2C_Surat"
+   ]
+  },
+  {
+   "id": "surat-british-cemetery",
+   "category": "heritage",
+   "title": {
+    "gu": "સુરતનું અંગ્રેજ કબ્રસ્તાન",
+    "en": "British Cemetery, Surat"
+   },
+   "location": {
+    "gu": "કતારગામ દરવાજા, સુરત",
+    "en": "Katargam Darwaja, Surat"
+   },
+   "about": {
+    "gu": "ડચ કબ્રસ્તાનથી ચાલીને જવાય એટલે દૂર, ઈસ્ટ ઈન્ડિયા કંપનીના સમયનું આ કબ્રસ્તાન મુંબઈ પ્રેસિડન્સીના ગવર્નરો અને કંપની અધિકારીઓની કબરો ધરાવે છે.",
+    "en": "A walk from the Dutch Cemetery, this East India Company cemetery holds graves of governors of the Bombay Presidency and company officials."
+   },
+   "herKind": "tomb",
+   "herEra": "mughal",
+   "herBuilt": {
+    "gu": "આશરે ૧૬૫૧",
+    "en": "around 1651"
+   },
+   "herBuiltYear": 1651,
+   "herCity": {
+    "gu": "કતારગામ દરવાજા, સુરત",
+    "en": "Katargam Darwaja, Surat"
+   },
+   "herRegion": "southGujarat",
+   "herLat": 21.2125,
+   "herLng": 72.82861,
+   "herFacts": [
+    {
+     "gu": "મુંબઈના ગવર્નરો જ્યોર્જ ઓક્સેન્ડન અને ગેરાલ્ડ ઓન્જિયર અહીં દફન છે.",
+     "en": "George Oxenden and Gerald Aungier, governors of Bombay, are buried here."
+    }
+   ],
+   "herLinks": [
+    "surat-dutch-cemetery"
+   ],
+   "herMotif": "dome",
+   "mapQuery": "British Cemetery, Surat, Katargam Darwaja, Surat, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/British_Cemetery%2C_Surat"
+   ]
+  },
+  {
+   "id": "udvada-iranshah",
+   "category": "heritage",
+   "title": {
+    "gu": "ઉદવાડા ઈરાનશાહ આતશ બહેરામ",
+    "en": "Iranshah Atash Behram, Udvada"
+   },
+   "location": {
+    "gu": "ઉદવાડા, વલસાડ",
+    "en": "Udvada, Valsad"
+   },
+   "about": {
+    "gu": "ઉદવાડાનો ઈરાનશાહ, \"ઈરાનનો રાજા\", ભારતનું સૌથી જૂનું પારસી અગ્નિ મંદિર છે; તેનો પવિત્ર અગ્નિ આઠમી સદીથી પ્રજ્વલિત છે. ભારત, પાકિસ્તાન અને વિશ્વભરથી પારસી યાત્રીઓ આવે છે.",
+    "en": "Udvada's Iranshah, the \"King of Iran\", is the oldest fire temple in India, its sacred fire dating to the eighth century. Zoroastrian pilgrims come from India, Pakistan and all over the world."
+   },
+   "history": {
+    "gu": "ઈરાનથી સ્થળાંતર કરી આવેલા પારસીઓ દીવ ઊતર્યા અને પછી સંજાણ પહોંચ્યા. ઈરાનથી લાવેલાં પવિત્ર સાધનોથી સંજાણમાં અગ્નિની પ્રતિષ્ઠા થઈ. હાલનું મંદિર ૧૭૪૨માં મોતલીબાઈ વાડિયાએ બંધાવ્યું.",
+    "en": "Zoroastrians who left Iran landed at Diu and moved along the coast to Sanjan, where the fire was consecrated with sacred implements brought from Iran. The present temple was built in 1742 by Motlibai Wadia."
+   },
+   "herKind": "temple",
+   "herEra": "maratha",
+   "herBuilt": {
+    "gu": "પવિત્ર અગ્નિ આઠમી સદીથી; હાલનું મંદિર ૧૭૪૨",
+    "en": "sacred fire from the 8th century; present temple 1742"
+   },
+   "herBuiltYear": 1742,
+   "herBuiltBy": {
+    "gu": "મુંબઈનાં મોતલીબાઈ વાડિયા (હાલનું મંદિર)",
+    "en": "Motlibai Wadia of Bombay (present temple)"
+   },
+   "herCity": {
+    "gu": "ઉદવાડા, વલસાડ",
+    "en": "Udvada, Valsad"
+   },
+   "herRegion": "southGujarat",
+   "herLat": 20.4875,
+   "herLng": 72.87056,
+   "herFacts": [
+    {
+     "gu": "ભારતમાં આઠ આતશ બહેરામ છે; ભારત બહાર ફક્ત ઈરાનના યઝદમાં એક છે.",
+     "en": "India has eight Atash Behrams; the only other is at Yazd in Iran."
+    }
+   ],
+   "herMotif": "dome",
+   "mapQuery": "Iranshah Atash Behram, Udvada, Udvada, Valsad, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Iranshah_Atash_Behram"
+   ]
+  },
+  {
+   "id": "dandi",
+   "category": "heritage",
+   "title": {
+    "gu": "રાષ્ટ્રીય મીઠા સત્યાગ્રહ સ્મારક, દાંડી",
+    "en": "National Salt Satyagraha Memorial, Dandi"
+   },
+   "location": {
+    "gu": "દાંડી, નવસારી",
+    "en": "Dandi, Navsari"
+   },
+   "about": {
+    "gu": "દાંડીના દરિયાકાંઠે ૧૫ એકરનું સ્મારક મીઠા સત્યાગ્રહને અંજલિ છે. ૫ એપ્રિલ ૧૯૩૦ના રોજ દાંડીકૂચ અહીં પૂરી થઈ અને દરિયાનું પાણી ઉકાળી મીઠું બનાવી અંગ્રેજોનો મીઠાનો ઇજારો તોડાયો.",
+    "en": "A 15-acre memorial on the shore at Dandi honours the Salt Satyagraha. The Salt March ended here on 5 April 1930, and the British salt monopoly was broken by boiling sea water to make salt."
+   },
+   "herKind": "memorial",
+   "herEra": "modern",
+   "herBuilt": {
+    "gu": "૨૦૧૯",
+    "en": "2019"
+   },
+   "herBuiltYear": 2019,
+   "herCity": {
+    "gu": "દાંડી, નવસારી",
+    "en": "Dandi, Navsari"
+   },
+   "herRegion": "southGujarat",
+   "herLat": 20.89139,
+   "herLng": 72.79972,
+   "herFeatures": [
+    {
+     "gu": "બે હાથ જેવી \"A\" આકારની ૪૦ મીટર ઊંચી સ્ટીલની રચના",
+     "en": "A 40-metre steel frame in an \"A\" shape, like two hands"
+    },
+    {
+     "gu": "કૂચ કરતા ગાંધીજીની પ્રતિમા, શિલ્પકાર સદાશિવ સાઠે",
+     "en": "A statue of Gandhi marching, by Sadashiv Sathe"
+    },
+    {
+     "gu": "ગાંધીજી સાથે ૭૮ સત્યાગ્રહીઓની કાંસાની પ્રતિમાઓ",
+     "en": "Bronze statues of the 78 volunteers who marched with Gandhi"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "સ્મારકનું ઉદ્ઘાટન ૩૦ જાન્યુઆરી ૨૦૧૯, ગાંધી નિર્વાણ દિને થયું.",
+     "en": "It was inaugurated on 30 January 2019, the anniversary of Gandhi's death."
+    },
+    {
+     "gu": "સત્યાગ્રહીઓની પ્રતિમાઓ ભારત અને આઠ બીજા દેશોના ૪૦ શિલ્પકારોએ બનાવી.",
+     "en": "The volunteers' statues were made by 40 sculptors from India and eight other countries."
+    }
+   ],
+   "herLinks": [
+    "sabarmati-ashram"
+   ],
+   "herMotif": "ashram",
+   "mapQuery": "National Salt Satyagraha Memorial, Dandi, Dandi, Navsari, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/National_Salt_Satyagraha_Memorial",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AA%BE%E0%AA%B7%E0%AB%8D%E0%AA%9F%E0%AB%8D%E0%AA%B0%E0%AB%80%E0%AA%AF_%E0%AA%A8%E0%AA%AE%E0%AA%95_%E0%AA%B8%E0%AA%A4%E0%AB%8D%E0%AA%AF%E0%AA%BE%E0%AA%97%E0%AB%8D%E0%AA%B0%E0%AA%B9_%E0%AA%B8%E0%AB%8D%E0%AA%AE%E0%AA%BE%E0%AA%B0%E0%AA%95"
+   ]
+  },
+  {
+   "id": "golden-bridge",
+   "category": "heritage",
+   "title": {
+    "gu": "ગોલ્ડન બ્રિજ, ભરૂચ",
+    "en": "Golden Bridge, Bharuch"
+   },
+   "location": {
+    "gu": "ભરૂચ",
+    "en": "Bharuch"
+   },
+   "about": {
+    "gu": "ભરૂચ અને અંકલેશ્વરને જોડતો નર્મદા પરનો લોખંડનો પુલ ૧૮૮૧માં અંગ્રેજોએ બંધાવ્યો. મૂળ નામ નર્મદા બ્રિજ; પાણીના ભારે પ્રવાહથી નુકસાનને કારણે ખર્ચ ખૂબ થયો, એટલે \"ગોલ્ડન બ્રિજ\" કહેવાયો.",
+    "en": "The iron bridge over the Narmada joining Bharuch and Ankleshwar was built by the British in 1881. First named the Narmada Bridge, it came to be called the Golden Bridge for the heavy cost of repairs from the river's strong flow."
+   },
+   "herKind": "other",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૮૭૭-૧૮૮૧",
+    "en": "1877–1881"
+   },
+   "herBuiltYear": 1881,
+   "herBuiltBy": {
+    "gu": "ડિઝાઇન: સર જ્હોન હોકશો",
+    "en": "Designed by Sir John Hawkshaw"
+   },
+   "herMaterial": {
+    "gu": "લોખંડ",
+    "en": "Iron"
+   },
+   "herCity": {
+    "gu": "ભરૂચ",
+    "en": "Bharuch"
+   },
+   "herRegion": "southGujarat",
+   "herLat": 21.69326,
+   "herLng": 73.00494,
+   "herFacts": [
+    {
+     "gu": "પુલ ૧,૪૧૨ મીટર લાંબો છે; ૭ ડિસેમ્બર ૧૮૭૭થી ૧૬ મે ૧૮૮૧ સુધી બંધાયો.",
+     "en": "The bridge is 1,412 metres long, built from 7 December 1877 to 16 May 1881."
+    }
+   ],
+   "herMotif": "gate",
+   "mapQuery": "Golden Bridge, Bharuch, Bharuch, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Golden_Bridge_%28India%29",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AB%8B%E0%AA%B2%E0%AB%8D%E0%AA%A1%E0%AA%A8_%E0%AA%AC%E0%AB%8D%E0%AA%B0%E0%AA%BF%E0%AA%9C"
+   ]
+  },
+  {
+   "id": "somnath",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "સોમનાથ મંદિર",
+    "en": "Somnath Temple"
+   },
+   "location": {
+    "gu": "પ્રભાસ પાટણ, વેરાવળ",
+    "en": "Prabhas Patan, Veraval"
+   },
+   "about": {
+    "gu": "દરિયાકાંઠે પ્રભાસ પાટણમાં સોમનાથ બાર જ્યોતિર્લિંગમાં પહેલું છે. મહાભારત અને ભાગવત પુરાણમાં પ્રભાસ તીર્થનો ઉલ્લેખ છે. આઝાદી પછી ફરી બંધાયેલું હાલનું મંદિર મારુ-ગુર્જર શૈલીમાં છે.",
+    "en": "Somnath at Prabhas Patan on the coast is the first of Shiva's twelve jyotirlinga shrines. The Mahabharata and Bhagavata Purana mention a tirtha at Prabhas. The present temple, rebuilt after independence, is in the Maru-Gurjara style."
+   },
+   "history": {
+    "gu": "પહેલું મંદિર ક્યારે બંધાયું તે ચોક્કસ નથી. જાન્યુઆરી ૧૦૨૬માં મહમૂદ ગઝનીના હુમલાથી શરૂ કરી મંદિર ઘણી વાર તોડાયું અને ફરી બંધાયું. આઝાદી પછી સરદાર પટેલે ગાંધીજીની સંમતિથી પુનર્નિર્માણ શરૂ કરાવ્યું, જે મે ૧૯૫૧માં પૂરું થયું.",
+    "en": "The date of the first temple is uncertain. From Mahmud of Ghazni's attack in January 1026 it was destroyed and rebuilt many times. After independence Sardar Patel began the reconstruction with Gandhi's approval; it was completed in May 1951."
+   },
+   "herKind": "temple",
+   "herEra": "modern",
+   "herBuilt": {
+    "gu": "હાલનું મંદિર મે ૧૯૫૧માં પૂર્ણ",
+    "en": "present temple completed May 1951"
+   },
+   "herBuiltYear": 1951,
+   "herStyle": {
+    "gu": "મારુ-ગુર્જર શૈલી",
+    "en": "Maru-Gurjara"
+   },
+   "herCity": {
+    "gu": "પ્રભાસ પાટણ, વેરાવળ",
+    "en": "Prabhas Patan, Veraval"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 20.88803,
+   "herLng": 70.40139,
+   "herFacts": [
+    {
+     "gu": "સોમનાથ અમદાવાદથી આશરે ૪૦૦ કિલોમીટર અને જૂનાગઢથી ૮૨ કિલોમીટર દૂર છે.",
+     "en": "Somnath is about 400 km from Ahmedabad and 82 km from Junagadh."
+    },
+    {
+     "gu": "\"સોમનાથ\" એટલે ચંદ્રના સ્વામી.",
+     "en": "Somnath means \"lord of the moon\"."
+    }
+   ],
+   "herLinks": [
+    "uparkot",
+    "girnar"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Somnath Temple, Prabhas Patan, Veraval, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Somnath_Temple",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%8B%E0%AA%AE%E0%AA%A8%E0%AA%BE%E0%AA%A5"
+   ]
+  },
+  {
+   "id": "dwarkadhish",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "દ્વારકાધીશ મંદિર",
+    "en": "Dwarkadhish Temple"
+   },
+   "location": {
+    "gu": "દ્વારકા",
+    "en": "Dwarka"
+   },
+   "about": {
+    "gu": "દ્વારકાનું જગત મંદિર કૃષ્ણને \"દ્વારકાના સ્વામી\" રૂપે પૂજે છે અને ચાર ધામમાંનું એક છે. પાંચ માળનું મુખ્ય મંદિર ૭૨ સ્તંભો પર ઊભું છે અને પશ્ચિમ તરફ મુખ છે.",
+    "en": "The Jagat Mandir of Dwarka worships Krishna as Lord of Dvaraka and is one of the Char Dham. The five-storeyed main shrine stands on 72 pillars and faces west."
+   },
+   "history": {
+    "gu": "પુરાતત્ત્વ પ્રમાણે મૂળ મંદિર વહેલામાં વહેલું ઈ.સ. પૂર્વે ૨૦૦માં બંધાયું હોય. આદિ શંકરાચાર્ય આઠમી સદીમાં અહીં આવ્યા; મંદિરમાં તેમની સ્મૃતિ છે.",
+    "en": "Archaeological findings suggest the original temple was built in 200 BCE at the earliest. Adi Shankara visited in the 8th century, and a memorial inside recalls his visit."
+   },
+   "herKind": "temple",
+   "herEra": "sultanate",
+   "herBuilt": {
+    "gu": "૧૫મી-૧૬મી સદીમાં ફરી બંધાયું અને મોટું થયું",
+    "en": "rebuilt and enlarged in the 15th–16th century"
+   },
+   "herCity": {
+    "gu": "દ્વારકા",
+    "en": "Dwarka"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 22.23789,
+   "herLng": 68.96756,
+   "herFacts": [
+    {
+     "gu": "શિખર પરની ૫૦ ફૂટ લાંબી ત્રિકોણ ધજા પર સૂર્ય અને ચંદ્ર છે; દિવસમાં ચાર વાર ધજા બદલાય છે.",
+     "en": "The 50-foot triangular flag on the spire shows the sun and moon and is changed four times a day."
+    },
+    {
+     "gu": "સૂર્ય અને ચંદ્ર એ માન્યતા દર્શાવે છે કે સૂર્ય-ચંદ્ર રહેશે ત્યાં સુધી કૃષ્ણ અહીં રહેશે.",
+     "en": "The sun and moon express the belief that Krishna will be here as long as they exist."
+    }
+   ],
+   "herLinks": [
+    "bet-dwarka",
+    "dakor"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Dwarkadhish Temple, Dwarka, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Dwarkadhish_Temple",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AB%8D%E0%AA%B5%E0%AA%BE%E0%AA%B0%E0%AA%95%E0%AA%BE%E0%AA%A7%E0%AB%80%E0%AA%B6_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0"
+   ]
+  },
+  {
+   "id": "bet-dwarka",
+   "category": "heritage",
+   "title": {
+    "gu": "બેટ દ્વારકા",
+    "en": "Bet Dwarka"
+   },
+   "location": {
+    "gu": "ઓખા પાસે",
+    "en": "Off Okha"
+   },
+   "about": {
+    "gu": "ઓખાથી ૨ કિલોમીટર દૂર કચ્છના અખાતના મુખે વસેલો ટાપુ, દ્વારકાથી ૨૫ કિલોમીટર ઉત્તરે. તેને પ્રાચીન દ્વારકાનો ભાગ માનવામાં આવે છે. શંખ ખૂબ મળતા હોવાથી તેનું બીજું નામ શંખોદ્ધાર.",
+    "en": "An inhabited island at the mouth of the Gulf of Kutch, 2 km off Okha and 25 km north of Dwarka, held to be part of ancient Dvaraka. Its other name, Shankhodhar, comes from its many conch shells."
+   },
+   "history": {
+    "gu": "દરિયાતળના અવશેષો પાછલા હડપ્પા કાળની વસાહત સૂચવે છે; મૌર્ય કાળની વસાહત ચોક્કસ છે. ૫૭૪ના તામ્રપત્રમાં દ્વારકાનો ઉલ્લેખ છે.",
+    "en": "Undersea remains suggest a settlement in the Late Harappan period; one in Mauryan times is reliable. A copper inscription of 574 CE names Dwarka."
+   },
+   "herKind": "archaeological",
+   "herEra": "ancient",
+   "herCity": {
+    "gu": "ઓખા પાસે",
+    "en": "Off Okha"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 22.44944,
+   "herLng": 69.11722,
+   "herFacts": [
+    {
+     "gu": "ઉમાશંકર જોશીએ સૂચવ્યું હતું કે મહાભારતનો \"અંતર્દ્વીપ\" એ બેટ દ્વારકા છે.",
+     "en": "Umashankar Joshi suggested that the Antardvipa of the Mahabharata is Bet Dwarka."
+    },
+    {
+     "gu": "ટાપુ આશરે ૮ કિલોમીટર લાંબો અને ૨ કિલોમીટર પહોળો છે.",
+     "en": "The island is about 8 km long and 2 km wide."
+    }
+   ],
+   "herLinks": [
+    "dwarkadhish"
+   ],
+   "herMotif": "ruins",
+   "mapQuery": "Bet Dwarka, Off Okha, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Bet_Dwarka",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AC%E0%AB%87%E0%AA%9F_%28%E0%AA%A4%E0%AA%BE._%E0%AA%A6%E0%AB%8D%E0%AA%B5%E0%AA%BE%E0%AA%B0%E0%AA%95%E0%AA%BE%29"
+   ]
+  },
+  {
+   "id": "uparkot",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "ઉપરકોટ",
+    "en": "Uparkot Fort"
+   },
+   "location": {
+    "gu": "જૂનાગઢ",
+    "en": "Junagadh"
+   },
+   "about": {
+    "gu": "જૂનાગઢના પૂર્વ ભાગે ગિરનારની તળેટીમાં ઉપરકોટનો કિલ્લો. અંદર અડી-કડી વાવ, નવઘણ કૂવો, બૌદ્ધ ગુફાઓ અને નવાબી તળાવ છે.",
+    "en": "Uparkot fort on the east side of Junagadh, at the foot of Girnar, holds the Adi Kadi Vav, Navghan Kuvo, Buddhist caves and the Nawabi Lake."
+   },
+   "history": {
+    "gu": "મૌર્ય સામ્રાજ્યમાં અહીં કિલ્લો અને નગર વસ્યાં અને ગુપ્ત કાળમાં પણ રહ્યાં; મૈત્રકોએ રાજધાની વલભી ખસેડતાં તેનું મહત્ત્વ ઘટ્યું. દસમી સદીમાં ચૂડાસમા રાજા ગ્રહરિપુએ જંગલ સાફ કરી હાલના ગઢનો પાયો નાખ્યો.",
+    "en": "A fort and town stood here under the Mauryas and the Guptas, losing importance when the Maitrakas moved the capital to Vallabhi. In the 10th century the Chudasama king Graharipu cleared the jungle and laid the foundations of the citadel as it now exists."
+   },
+   "herKind": "fort",
+   "herEra": "ancient",
+   "herBuilt": {
+    "gu": "મૌર્ય કાળમાં વસાહત; હાલનો ગઢ ૧૦મી સદી",
+    "en": "Mauryan town; present citadel 10th century"
+   },
+   "herBuiltBy": {
+    "gu": "ચૂડાસમા રાજા ગ્રહરિપુ (હાલના ગઢનો પાયો)",
+    "en": "The Chudasama king Graharipu (the present citadel)"
+   },
+   "herCity": {
+    "gu": "જૂનાગઢ",
+    "en": "Junagadh"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.52368,
+   "herLng": 70.46952,
+   "herStories": [
+    {
+     "gu": "દંતકથા: એક કઠિયારાને જંગલમાં પથ્થરની દીવાલો અને દરવાજો મળ્યાં. પાસે બેઠેલા સાધુએ કહ્યું કે આ જગ્યાનું નામ \"જૂનું\" છે. તેના પરથી \"જૂનાગઢ\".",
+     "en": "Legend says a woodcutter found stone walls and a gate in the forest; a holy man sitting there said the place was called \"Juna\", old. Hence Junagadh."
+    }
+   ],
+   "herLinks": [
+    "adi-kadi-vav",
+    "navghan-kuvo",
+    "uparkot-caves",
+    "ashoka-edicts-junagadh"
+   ],
+   "herMotif": "fort",
+   "mapQuery": "Uparkot Fort, Junagadh, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Uparkot_Fort",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%89%E0%AA%AA%E0%AA%B0%E0%AA%95%E0%AB%8B%E0%AA%9F_%E0%AA%95%E0%AA%BF%E0%AA%B2%E0%AB%8D%E0%AA%B2%E0%AB%8B"
+   ]
+  },
+  {
+   "id": "adi-kadi-vav",
+   "category": "heritage",
+   "title": {
+    "gu": "અડી-કડી વાવ",
+    "en": "Adi Kadi Vav"
+   },
+   "location": {
+    "gu": "ઉપરકોટ, જૂનાગઢ",
+    "en": "Uparkot, Junagadh"
+   },
+   "about": {
+    "gu": "ઉપરકોટની અડી-કડી વાવ બાંધેલી નથી, પણ આખા કુદરતી ખડકમાં કોતરેલી છે. સાંકડા માર્ગે ૧૬૬ પગથિયાં કૂવા સુધી લઈ જાય છે; કૂવો ૧૨૩ ફૂટ ઊંડો છે. બીજી વાવો જેવી નકશી કે સ્તંભ નથી.",
+    "en": "The Adi Kadi Vav in Uparkot is not built but carved out of solid natural rock: 166 steps down a narrow corridor lead to a well 123 feet deep, with no carving or pillars like other stepwells."
+   },
+   "history": {
+    "gu": "બાંધકામનો સમય ચોક્કસ નથી: જિલ્લા વહીવટ ૧૫મી સદી કહે છે, બીજા સ્ત્રોતો દસમી-અગિયારમી સદીનો ચૂડાસમા કાળ.",
+    "en": "Its date is uncertain: the district administration says the 15th century; other sources the 10th or 11th century under the Chudasamas."
+   },
+   "herKind": "stepwell",
+   "herEra": "ancient",
+   "herStatus": "state",
+   "herBuilt": {
+    "gu": "ચોક્કસ સમય અજ્ઞાત",
+    "en": "date uncertain"
+   },
+   "herCity": {
+    "gu": "ઉપરકોટ, જૂનાગઢ",
+    "en": "Uparkot, Junagadh"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.52663,
+   "herLng": 70.47129,
+   "herStories": [
+    {
+     "gu": "દંતકથા: વાવ ખોદાઈ ત્યારે પાણી ન મળ્યું; રાજપુરોહિતના કહેવાથી અડી અને કડી નામની બે કુંવારી કન્યાઓનું બલિદાન અપાયું અને પાણી આવ્યું.",
+     "en": "A legend says no water came until, on the royal priest's word, two unmarried girls named Adi and Kadi were sacrificed."
+    }
+   ],
+   "herLinks": [
+    "navghan-kuvo",
+    "uparkot"
+   ],
+   "herMotif": "stepwell",
+   "mapQuery": "Adi Kadi Vav, Uparkot, Junagadh, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Adi_Kadi_Vav",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%A1%E0%AB%80_%E0%AA%95%E0%AA%A1%E0%AB%80_%E0%AA%B5%E0%AA%BE%E0%AA%B5"
+   ]
+  },
+  {
+   "id": "navghan-kuvo",
+   "category": "heritage",
+   "title": {
+    "gu": "નવઘણ કૂવો",
+    "en": "Navghan Kuvo"
+   },
+   "location": {
+    "gu": "ઉપરકોટ, જૂનાગઢ",
+    "en": "Uparkot, Junagadh"
+   },
+   "about": {
+    "gu": "ઉપરકોટમાં બૌદ્ધ ગુફાઓ પાસેનો નવઘણ કૂવો રા' નવઘણના નામે છે. પાણી સુધી નરમ ખડકમાં કોતરેલી ગોળ સીડી કૂવાની આસપાસ ફરતી ઊતરે છે. કેટલાક વિદ્વાનો તેને સૌથી જૂની વાવોમાં ગણે છે.",
+    "en": "Navghan Kuvo, near the Uparkot caves, is named after Ra Navaghana. A circular staircase cut in soft rock winds down around the shaft to the water. Some scholars count it among the oldest stepwells."
+   },
+   "herKind": "stepwell",
+   "herEra": "ancient",
+   "herStatus": "state",
+   "herBuilt": {
+    "gu": "કૂવો કદાચ ક્ષત્રપ કે મૈત્રક કાળનો; ચોગાન ૧૧મી સદી",
+    "en": "well perhaps Kshatrapa or Maitraka; forecourt 11th century"
+   },
+   "herBuiltBy": {
+    "gu": "ચોગાન: ચૂડાસમા રા' નવઘણ, પૂર્ણ: પુત્ર ખેંગાર",
+    "en": "Forecourt: the Chudasama Ra Navaghana, finished by his son Khengara"
+   },
+   "herCity": {
+    "gu": "ઉપરકોટ, જૂનાગઢ",
+    "en": "Uparkot, Junagadh"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.5238,
+   "herLng": 70.4692,
+   "herFeatures": [
+    {
+     "gu": "કૂવાની દીવાલે ચોરસ કાણાં, જે અંદર પ્રકાશ અને ઠંડક લાવે છે",
+     "en": "Square holes in the shaft wall that light and cool the inside"
+    }
+   ],
+   "herLinks": [
+    "adi-kadi-vav",
+    "uparkot"
+   ],
+   "herMotif": "stepwell",
+   "mapQuery": "Navghan Kuvo, Uparkot, Junagadh, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Navghan_Kuvo",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A8%E0%AA%B5%E0%AA%98%E0%AA%A3_%E0%AA%95%E0%AB%82%E0%AA%B5%E0%AB%8B"
+   ]
+  },
+  {
+   "id": "uparkot-caves",
+   "category": "heritage",
+   "title": {
+    "gu": "ઉપરકોટની બૌદ્ધ ગુફાઓ",
+    "en": "Uparkot Caves"
+   },
+   "location": {
+    "gu": "ઉપરકોટ, જૂનાગઢ",
+    "en": "Uparkot, Junagadh"
+   },
+   "about": {
+    "gu": "ઉપરકોટમાં અડી-કડી વાવ પાસે ખડકમાં કોતરેલી બે માળની બૌદ્ધ ગુફાઓ. બૌદ્ધ ભિક્ષુઓ અહીં રહેતા. સાતવાહન અને ગ્રીકો-સિથિયન શૈલીનો મેળ છે.",
+    "en": "Two-storeyed Buddhist caves cut into the rock in Uparkot, near the Adi Kadi Vav, once used by monks, mixing Satavahana and Graeco-Scythian styles."
+   },
+   "herKind": "caves",
+   "herEra": "ancient",
+   "herBuilt": {
+    "gu": "બીજી-ત્રીજી સદી",
+    "en": "2nd–3rd century AD"
+   },
+   "herCity": {
+    "gu": "ઉપરકોટ, જૂનાગઢ",
+    "en": "Uparkot, Junagadh"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.52574,
+   "herLng": 70.4693,
+   "herFeatures": [
+    {
+     "gu": "ઉપલા માળે ત્રણ બાજુ ઓસરીવાળો આશરે ૧૧ ફૂટનો ચોરસ કુંડ",
+     "en": "On the upper floor, a tank about 11 feet square with a verandah on three sides"
+    },
+    {
+     "gu": "છ સ્તંભવાળો મોટો ખંડ",
+     "en": "A big chamber with six pillars"
+    },
+    {
+     "gu": "ઘોડાની નાળ જેવી ચૈત્ય બારીઓની નકશી",
+     "en": "Horseshoe-shaped chaitya-window carvings"
+    }
+   ],
+   "herLinks": [
+    "uparkot",
+    "khambhalida",
+    "talaja"
+   ],
+   "herMotif": "caves",
+   "mapQuery": "Uparkot Caves, Uparkot, Junagadh, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Uparkot_Caves",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%89%E0%AA%AA%E0%AA%B0%E0%AA%95%E0%AB%8B%E0%AA%9F%E0%AA%A8%E0%AB%80_%E0%AA%97%E0%AB%81%E0%AA%AB%E0%AA%BE%E0%AA%93"
+   ]
+  },
+  {
+   "id": "ashoka-edicts-junagadh",
+   "category": "heritage",
+   "title": {
+    "gu": "જૂનાગઢનો અશોક શિલાલેખ",
+    "en": "Junagadh Rock Inscriptions"
+   },
+   "location": {
+    "gu": "જૂનાગઢ, ગિરનાર રોડ",
+    "en": "Junagadh, Girnar road"
+   },
+   "about": {
+    "gu": "ગિરનાર તળેટી રોડ પર ઉપરકોટથી આશરે ૨ કિલોમીટર દૂર એક મોટા ખડક પર ત્રણ શિલાલેખ છે: સમ્રાટ અશોકના ચૌદ મુખ્ય લેખ, ક્ષત્રપ રાજા રુદ્રદામનનો અને ગુપ્ત રાજા સ્કંદગુપ્તનો.",
+    "en": "On Girnar Taleti road, about 2 km from Uparkot, one great boulder carries three inscriptions: fourteen Major Rock Edicts of the emperor Ashoka, one of the Kshatrapa king Rudradaman and one of the Gupta king Skandagupta."
+   },
+   "history": {
+    "gu": "અશોકના લેખ બ્રાહ્મી લિપિમાં પાલી જેવી ભાષામાં છે. રુદ્રદામનનો ઈ.સ. ૧૫૦ પછીનો સંસ્કૃત ગદ્ય લેખ ચંદ્રગુપ્ત મૌર્યના સમયથી સુદર્શન તળાવનો ઇતિહાસ નોંધે છે.",
+    "en": "Ashoka's edicts are in Brahmi script in a language close to Pali. Rudradaman's Sanskrit prose inscription, from shortly after 150 CE, tells the story of the Sudarshana Lake from the time of Chandragupta Maurya."
+   },
+   "herKind": "inscription",
+   "herEra": "ancient",
+   "herBuilt": {
+    "gu": "ઈ.સ. પૂર્વે ૨૫૦ આસપાસ (અશોક)",
+    "en": "around 250 BCE (Ashoka)"
+   },
+   "herCity": {
+    "gu": "જૂનાગઢ, ગિરનાર રોડ",
+    "en": "Junagadh, Girnar road"
+   },
+   "herRegion": "saurashtra",
+   "herFacts": [
+    {
+     "gu": "ખડકનો ઘેરાવો આશરે સાત મીટર અને ઊંચાઈ દસ મીટર છે.",
+     "en": "The rock is about seven metres round and ten metres high."
+    },
+    {
+     "gu": "રુદ્રદામનનો લેખ વીસ લીટીનો છે; આશરે ૧૫ ટકા લખાણ નષ્ટ થયું છે.",
+     "en": "Rudradaman's inscription has twenty lines; about 15 percent of the text is lost."
+    }
+   ],
+   "herLinks": [
+    "uparkot",
+    "girnar"
+   ],
+   "herMotif": "ruins",
+   "mapQuery": "Junagadh Rock Inscriptions, Junagadh, Girnar road, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman",
+    "Wikipedia - https://en.wikipedia.org/wiki/Girnar",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AA%BF%E0%AA%B0%E0%AA%A8%E0%AA%BE%E0%AA%B0"
+   ]
+  },
+  {
+   "id": "girnar",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "ગિરનાર",
+    "en": "Girnar"
+   },
+   "location": {
+    "gu": "જૂનાગઢ",
+    "en": "Junagadh"
+   },
+   "about": {
+    "gu": "જૂનાગઢનો ગિરનાર પર્વત જૈનોનું મહાતીર્થ છે: બાવીસમા તીર્થંકર નેમિનાથે અહીંના ઊંચા શિખરે કેવળજ્ઞાન અને નિર્વાણ મેળવ્યાં એવી માન્યતા છે.",
+    "en": "Mount Girnar at Junagadh is a great Jain tirtha: Neminath, the 22nd Tirthankara, is believed to have attained omniscience and nirvana on its highest peak."
+   },
+   "history": {
+    "gu": "સાતમી સદીમાં ચીની યાત્રી હ્યુ-એન-ત્સાંગે ગિરનારને \"અલૌકિક સાધુઓ\"ની જગ્યા કહી. ભૂગોળમાં ગિરનાર ડેક્કન ટ્રેપના અંતે બસાલ્ટમાં ઘૂસેલો અગ્નિકૃત ખડક સમૂહ છે.",
+    "en": "In the 7th century Xuanzang called Girnar a place of \"supernatural monks\". Geologically it is a plutonic complex that pushed into the basalts at the close of the Deccan Trap period."
+   },
+   "herKind": "jainTemple",
+   "herEra": "solanki",
+   "herBuilt": {
+    "gu": "દક્ષિણ બાજુનાં જૈન મંદિરો ૧૩મી સદી",
+    "en": "Jain temples on the south side, 13th century"
+   },
+   "herCity": {
+    "gu": "જૂનાગઢ",
+    "en": "Junagadh"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.49472,
+   "herLng": 70.50556,
+   "herFeatures": [
+    {
+     "gu": "નેમિનાથ મંદિર અને નેમિનાથની પાદુકા",
+     "en": "The Neminath temple and Neminath's foot-image"
+    },
+    {
+     "gu": "રાજુલની ગુફા, રથનેમિ મંદિર અને સહસાવન",
+     "en": "The cave of Rajul, the Rathanemi temple and Sahasavan"
+    },
+    {
+     "gu": "દત્તાત્રેય શિખર",
+     "en": "The Dattatreya peak"
+    }
+   ],
+   "herLinks": [
+    "ashoka-edicts-junagadh",
+    "uparkot",
+    "palitana"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Girnar, Junagadh, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Girnar",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AA%BF%E0%AA%B0%E0%AA%A8%E0%AA%BE%E0%AA%B0"
+   ]
+  },
+  {
+   "id": "mahabat-maqbara",
+   "category": "heritage",
+   "title": {
+    "gu": "મહાબત મકબરો",
+    "en": "Mahabat Maqbara"
+   },
+   "location": {
+    "gu": "જૂનાગઢ",
+    "en": "Junagadh"
+   },
+   "about": {
+    "gu": "જૂનાગઢના બાબી નવાબ મહાબતખાન બીજાનો મકબરો અને પાસે તેમના વજીર બહાઉદ્દીનનો મકબરો. ઇન્ડો-ઇસ્લામી અને યુરોપીય ગોથિક શૈલીનો મેળ: ડુંગળી આકારના ઘુમ્મટ, ફ્રેન્ચ બારીઓ અને ચાંદીના દરવાજા.",
+    "en": "The tomb of Junagadh's Babi Nawab Mahabat Khan II, with that of his vizier Bahauddin beside it, mixing Indo-Islamic and European Gothic styles: onion domes, French windows and silver doorways."
+   },
+   "herKind": "tomb",
+   "herEra": "princely",
+   "herStatus": "state",
+   "herBuilt": {
+    "gu": "૧૮૭૮-૧૮૯૨",
+    "en": "1878–1892"
+   },
+   "herBuiltYear": 1892,
+   "herBuiltBy": {
+    "gu": "નવાબ મહાબતખાન બીજાએ શરૂ, નવાબ બહાદુરખાન ત્રીજાએ પૂરું કર્યું",
+    "en": "Begun by Nawab Mahabat Khan II, finished under Nawab Bahadur Khan III"
+   },
+   "herCity": {
+    "gu": "જૂનાગઢ",
+    "en": "Junagadh"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.5272,
+   "herLng": 70.46,
+   "herFacts": [
+    {
+     "gu": "વજીર શેખ બહાઉદ્દીન હુસૈન ભરે પોતાનો મકબરો ૧૮૯૧-૯૬માં પોતાના ખર્ચે બંધાવ્યો.",
+     "en": "The vizier Sheikh Bahauddin Hussain Bhar built his own tomb in 1891–96 with his own funds."
+    }
+   ],
+   "herLinks": [
+    "uparkot"
+   ],
+   "herMotif": "dome",
+   "mapQuery": "Mahabat Maqbara, Junagadh, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Mahabat_Maqbara_complex",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AA%BE%E0%AA%AC%E0%AA%A4_%E0%AA%AE%E0%AA%95%E0%AA%AC%E0%AA%B0%E0%AB%8B"
+   ]
+  },
+  {
+   "id": "palitana",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "પાલીતાણા શત્રુંજય",
+    "en": "Palitana temples"
+   },
+   "location": {
+    "gu": "પાલીતાણા, ભાવનગર",
+    "en": "Palitana, Bhavnagar"
+   },
+   "about": {
+    "gu": "શત્રુંજય ડુંગર પર આશરે ૯૦૦ નાનાં-મોટાં જૈન મંદિરો છે, તેથી પાલીતાણાને \"મંદિરોનું નગર\" કહે છે. મુખ્ય મંદિર પહેલા તીર્થંકર ઋષભદેવનું છે. શ્વેતાંબર પરંપરાનું સૌથી પવિત્ર તીર્થ.",
+    "en": "Shatrunjaya hill holds almost 900 Jain shrines and temples, so Palitana is called the \"city of temples\". The main temple is to Rishabhanatha, the first Tirthankara; it is among the holiest sites of the Svetambara tradition."
+   },
+   "herKind": "jainTemple",
+   "herEra": "solanki",
+   "herBuilt": {
+    "gu": "સૌથી જૂનાં મંદિરો ૧૧મી સદીનાં",
+    "en": "earliest temples 11th century"
+   },
+   "herMaterial": {
+    "gu": "આરસ",
+    "en": "Marble"
+   },
+   "herCity": {
+    "gu": "પાલીતાણા, ભાવનગર",
+    "en": "Palitana, Bhavnagar"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.483,
+   "herLng": 71.794,
+   "herFacts": [
+    {
+     "gu": "જૈનો માને છે કે નેમિનાથ સિવાય ૨૪માંથી ૨૩ તીર્થંકરો અહીં આવ્યા.",
+     "en": "Jains believe 23 of the 24 Tirthankaras, all but Neminatha, visited here."
+    },
+    {
+     "gu": "મંદિરો સુધી આશરે ૩૫૦૦ પગથિયાં ચડવાં પડે છે; કેટલાક ડોળીમાં જાય છે.",
+     "en": "About 3500 stone steps lead up; some hire palanquins."
+    },
+    {
+     "gu": "રાત્રે કોઈ ડુંગર પર રહી શકતું નથી; સાંજ પહેલાં ઊતરવું પડે.",
+     "en": "No one may stay on the hill at night; the descent must begin before evening."
+    }
+   ],
+   "herTips": [
+    {
+     "gu": "ચડતાં ખોરાક ખાવાની કે લઈ જવાની મનાઈ છે.",
+     "en": "Food may not be eaten or carried on the way up."
+    }
+   ],
+   "herLinks": [
+    "girnar",
+    "talaja"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Palitana temples, Palitana, Bhavnagar, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Palitana_temples",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AA%BE%E0%AA%B2%E0%AB%80%E0%AA%A4%E0%AA%BE%E0%AA%A3%E0%AA%BE%E0%AA%A8%E0%AA%BE_%E0%AA%9C%E0%AB%88%E0%AA%A8_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%E0%AB%8B"
+   ]
+  },
+  {
+   "id": "talaja",
+   "category": "heritage",
+   "title": {
+    "gu": "તળાજાની ગુફાઓ",
+    "en": "Talaja Caves"
+   },
+   "location": {
+    "gu": "તળાજા, ભાવનગર",
+    "en": "Talaja, Bhavnagar"
+   },
+   "about": {
+    "gu": "તળાજાના શંકુ આકારના ડુંગરમાં ૩૦ ગુફાઓ કોતરેલી છે; આશરે ૧૫ પાણીના ટાંકા છે. \"એભલ મંડપ\" નામનો મોટો ખંડ તેની ઓળખ છે.",
+    "en": "Thirty caves are cut into the conical hill at Talaja, about 15 of them water tanks; the large hall called Ebhal Mandapa is the best known."
+   },
+   "history": {
+    "gu": "ચૈત્ય અને ઓરડા ઈ.સ. પૂર્વે બીજી સદીમાં બૌદ્ધ પ્રભાવના સમયે કોતરાયા. બીજી સદીમાં ક્ષત્રપ રાજમાં ઓરડા અને ખંડોમાં જૈન ચિહ્નો કોતરાયાં.",
+    "en": "The chaitya and cells were carved under Buddhist influence in the 2nd century BC; under the Kshatrapas, in the 2nd century CE, Jain emblems were added."
+   },
+   "herKind": "caves",
+   "herEra": "ancient",
+   "herBuilt": {
+    "gu": "ઈ.સ. પૂર્વે બીજી સદીથી",
+    "en": "from the 2nd century BC"
+   },
+   "herCity": {
+    "gu": "તળાજા, ભાવનગર",
+    "en": "Talaja, Bhavnagar"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.35547,
+   "herLng": 72.0323,
+   "herLinks": [
+    "palitana",
+    "uparkot-caves"
+   ],
+   "herMotif": "caves",
+   "mapQuery": "Talaja Caves, Talaja, Bhavnagar, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Talaja_Caves",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A4%E0%AA%B3%E0%AA%BE%E0%AA%9C%E0%AA%BE_%E0%AA%97%E0%AB%81%E0%AA%AB%E0%AA%BE%E0%AA%93"
+   ]
+  },
+  {
+   "id": "khambhalida",
+   "category": "heritage",
+   "title": {
+    "gu": "ખંભાલીડાની ગુફાઓ",
+    "en": "Khambhalida Caves"
+   },
+   "location": {
+    "gu": "ખંભાલીડા, જેતપુર પાસે",
+    "en": "Khambhalida, near Jetpur"
+   },
+   "about": {
+    "gu": "ઝરણા કાંઠે ચૂનાના ખડકમાં કોતરેલી ત્રણ બૌદ્ધ ગુફાઓ; વચ્ચેની ચૈત્ય ગુફામાં સ્તૂપ છે. પ્રવેશની બંને બાજુ બોધિસત્ત્વ પદ્મપાણિ અને વજ્રપાણિનાં શિલ્પ હોવાનું મનાય છે.",
+    "en": "Three Buddhist caves cut into limestone beside a spring; the central chaitya cave holds a stupa, flanked at its entrance by figures probably of the Bodhisattvas Padmapani and Vajrapani."
+   },
+   "herKind": "caves",
+   "herEra": "ancient",
+   "herCity": {
+    "gu": "ખંભાલીડા, જેતપુર પાસે",
+    "en": "Khambhalida, near Jetpur"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.7753,
+   "herLng": 70.7078,
+   "herFacts": [
+    {
+     "gu": "પુરાતત્ત્વવિદ પી. પી. પંડ્યાએ ૧૯૫૮માં આ ગુફાઓ શોધી.",
+     "en": "The archaeologist P. P. Pandya discovered them in 1958."
+    }
+   ],
+   "herLinks": [
+    "uparkot-caves"
+   ],
+   "herMotif": "caves",
+   "mapQuery": "Khambhalida Caves, Khambhalida, near Jetpur, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Khambhalida_Caves",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AC%E0%AB%8C%E0%AA%A6%E0%AB%8D%E0%AA%A7_%E0%AA%97%E0%AB%81%E0%AA%AB%E0%AA%BE%E0%AA%93%2C_%E0%AA%96%E0%AA%82%E0%AA%AD%E0%AA%BE%E0%AA%B2%E0%AB%80%E0%AA%A1%E0%AA%BE"
+   ]
+  },
+  {
+   "id": "kaba-gandhi-delo",
+   "category": "heritage",
+   "title": {
+    "gu": "કબા ગાંધીનો ડેલો",
+    "en": "Kaba Gandhi No Delo"
+   },
+   "location": {
+    "gu": "રાજકોટ",
+    "en": "Rajkot"
+   },
+   "about": {
+    "gu": "રાજકોટમાં ગાંધીજીનું ૧૮૮૧થી ૧૯૧૫ સુધીનું કુટુંબ ઘર, સૌરાષ્ટ્રની પરંપરાગત શૈલીમાં. આજે અહીં \"ગાંધી સ્મૃતિ\" ચિત્ર પ્રદર્શન છે.",
+    "en": "Gandhi's family home in Rajkot from 1881 to 1915, in the traditional Saurashtra style, now holding the \"Gandhi Smriti\" picture exhibition."
+   },
+   "history": {
+    "gu": "ગાંધીજીના પિતા કરમચંદ ગાંધી, \"કબા ગાંધી\", ૧૮૭૪માં રાજકોટ રાજ્યના દીવાન બન્યા. રાજ્યે આપેલી ૪૦૦ ચોરસ વારની જમીન પર તેમણે ઘર બંધાવ્યું; ૧૮૮૧માં ૧૨ વર્ષના મોહનદાસ સાથે કુટુંબ અહીં રહેવા આવ્યું.",
+    "en": "Gandhi's father Karamchand, \"Kaba Gandhi\", became Diwan of Rajkot State in 1874. He built the house on 400 square yards given by the state, and the family moved in in 1881, when Mohandas was 12."
+   },
+   "herKind": "memorial",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૮૮૧",
+    "en": "1881"
+   },
+   "herBuiltYear": 1881,
+   "herBuiltBy": {
+    "gu": "કરમચંદ (કબા) ગાંધી",
+    "en": "Karamchand (Kaba) Gandhi"
+   },
+   "herCity": {
+    "gu": "રાજકોટ",
+    "en": "Rajkot"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 22.29707,
+   "herLng": 70.805,
+   "herLinks": [
+    "alfred-high-school",
+    "kirti-mandir-porbandar"
+   ],
+   "herMotif": "ashram",
+   "mapQuery": "Kaba Gandhi No Delo, Rajkot, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Kaba_Gandhi_No_Delo",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%AC%E0%AA%BE_%E0%AA%97%E0%AA%BE%E0%AA%82%E0%AA%A7%E0%AB%80%E0%AA%A8%E0%AB%8B_%E0%AA%A1%E0%AB%87%E0%AA%B2%E0%AB%8B"
+   ]
+  },
+  {
+   "id": "alfred-high-school",
+   "category": "heritage",
+   "title": {
+    "gu": "મહાત્મા ગાંધી મ્યુઝિયમ (આલ્ફ્રેડ હાઈસ્કૂલ)",
+    "en": "Mahatma Gandhi Museum, Rajkot"
+   },
+   "location": {
+    "gu": "રાજકોટ",
+    "en": "Rajkot"
+   },
+   "about": {
+    "gu": "રાજકોટની આલ્ફ્રેડ હાઈસ્કૂલમાં ગાંધીજીએ થોડાં વર્ષ અભ્યાસ કર્યો. ૧૬૪ વર્ષ ચાલેલી આ શાળા સૌરાષ્ટ્રની પહેલી અંગ્રેજી શાળા હતી; આજે અહીં ગાંધી મ્યુઝિયમ છે.",
+    "en": "Gandhi studied for a few years at Rajkot's Alfred High School, the first English school of Saurashtra, active for 164 years and now the Mahatma Gandhi Museum."
+   },
+   "herKind": "museum",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "શાળા ૧૮૫૩માં સ્થપાઈ",
+    "en": "school founded 1853"
+   },
+   "herBuiltYear": 1853,
+   "herCity": {
+    "gu": "રાજકોટ",
+    "en": "Rajkot"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 22.29855,
+   "herLng": 70.8021,
+   "herFacts": [
+    {
+     "gu": "શાળા ૧૭ ઓક્ટોબર ૧૮૫૩ના રોજ \"રાજકોટ ઇંગ્લિશ સ્કૂલ\" તરીકે શરૂ થઈ અને ૧૯૦૭માં આલ્ફ્રેડ હાઈસ્કૂલ કહેવાઈ.",
+     "en": "It began on 17 October 1853 as the Rajkot English School and was named Alfred High School in 1907."
+    }
+   ],
+   "herLinks": [
+    "kaba-gandhi-delo",
+    "watson-museum"
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Mahatma Gandhi Museum, Rajkot, Rajkot, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Mahatma_Gandhi_Museum%2C_Rajkot",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%B2%E0%AB%8D%E0%AA%AB%E0%AB%8D%E0%AA%B0%E0%AB%87%E0%AA%A1_%E0%AA%B9%E0%AA%BE%E0%AA%88%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AB%82%E0%AA%B2_%28%E0%AA%B0%E0%AA%BE%E0%AA%9C%E0%AA%95%E0%AB%8B%E0%AA%9F%29"
+   ]
+  },
+  {
+   "id": "watson-museum",
+   "category": "heritage",
+   "title": {
+    "gu": "વોટસન મ્યુઝિયમ",
+    "en": "Watson Museum"
+   },
+   "location": {
+    "gu": "જ્યુબિલી બાગ, રાજકોટ",
+    "en": "Jubilee Garden, Rajkot"
+   },
+   "about": {
+    "gu": "રાજકોટના જ્યુબિલી બાગમાં સૌરાષ્ટ્રનું સૌથી જૂનું મ્યુઝિયમ, રાજ્ય સરકાર ચલાવે છે. જાડેજા રાજપૂતોએ સ્થાપેલા રાજકોટ રાજ્યની કીમતી વસ્તુઓ, ફોટોગ્રાફ અને ગ્રંથાલય છે.",
+    "en": "The oldest museum in Saurashtra, run by the state government in Rajkot's Jubilee Garden, holding treasures of the Jadeja state of Rajkot, photographs and a reference library."
+   },
+   "herKind": "museum",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૮૮૮",
+    "en": "1888"
+   },
+   "herBuiltYear": 1888,
+   "herCity": {
+    "gu": "જ્યુબિલી બાગ, રાજકોટ",
+    "en": "Jubilee Garden, Rajkot"
+   },
+   "herRegion": "saurashtra",
+   "herFacts": [
+    {
+     "gu": "નામ કાઠિયાવાડ એજન્સીના પોલિટિકલ એજન્ટ (૧૮૮૧-૧૮૮૯) કર્નલ જ્હોન વોટસનની સ્મૃતિમાં.",
+     "en": "It is named after Colonel John Watson, Political Agent of the Kathiawar Agency from 1881 to 1889."
+    }
+   ],
+   "herLinks": [
+    "alfred-high-school"
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Watson Museum, Jubilee Garden, Rajkot, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Watson_Museum"
+   ]
+  },
+  {
+   "id": "kirti-mandir-porbandar",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "કીર્તિ મંદિર, પોરબંદર",
+    "en": "Kirti Mandir, Porbandar"
+   },
+   "location": {
+    "gu": "પોરબંદર",
+    "en": "Porbandar"
+   },
+   "about": {
+    "gu": "પોરબંદરમાં ગાંધીજીના જન્મસ્થળે ગાંધીજી અને કસ્તૂરબાનું સ્મારક-મ્યુઝિયમ. અહીંથી ગાંધીજીના પૂર્વજોના ઘરમાં જઈ શકાય છે, જ્યાં ૨ ઓક્ટોબર ૧૮૬૯ના રોજ ગાંધીજીનો જન્મ થયો.",
+    "en": "A museum at Gandhi's birthplace in Porbandar, remembering him and Kasturba. From it visitors enter the ancestral home where Gandhi was born on 2 October 1869."
+   },
+   "history": {
+    "gu": "૧૯૪૪માં આગાખાન મહેલમાંથી ગાંધીજીની છેલ્લી મુક્તિ પછી પોરબંદરના લોકોએ જન્મસ્થળે સ્મારક બાંધવાનું નક્કી કર્યું; ગાંધીજીએ લેખિત સંમતિ આપી.",
+    "en": "After Gandhi's last release from the Aga Khan Palace in 1944, the people of Porbandar decided to build a memorial at his birthplace, and Gandhi gave his written consent."
+   },
+   "herKind": "memorial",
+   "herEra": "modern",
+   "herCity": {
+    "gu": "પોરબંદર",
+    "en": "Porbandar"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.64111,
+   "herLng": 69.60056,
+   "herFeatures": [
+    {
+     "gu": "ગાંધીજીએ વાપરેલી વસ્તુઓ",
+     "en": "Things Gandhi used"
+    },
+    {
+     "gu": "ગાંધીજી અને કસ્તૂરબાનાં કદનાં ચિત્રો અને જૂના ફોટોગ્રાફ",
+     "en": "Life-size paintings of Gandhi and Kasturba and old photographs"
+    },
+    {
+     "gu": "ગાંધીજીના અને તેમના વિચારો વિશેનાં પુસ્તકોનું ગ્રંથાલય",
+     "en": "A library of books by and about Gandhi"
+    }
+   ],
+   "herLinks": [
+    "kaba-gandhi-delo",
+    "sabarmati-ashram"
+   ],
+   "herMotif": "ashram",
+   "mapQuery": "Kirti Mandir, Porbandar, Porbandar, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Kirti_Mandir%2C_Porbandar",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%80%E0%AA%B0%E0%AB%8D%E0%AA%A4%E0%AA%BF_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%AA%E0%AB%8B%E0%AA%B0%E0%AA%AC%E0%AA%82%E0%AA%A6%E0%AA%B0"
+   ]
+  },
+  {
+   "id": "naulakha-gondal",
+   "category": "heritage",
+   "title": {
+    "gu": "નવલખા મહેલ, ગોંડલ",
+    "en": "Naulakha Palace, Gondal"
+   },
+   "location": {
+    "gu": "ગોંડલ",
+    "en": "Gondal"
+   },
+   "about": {
+    "gu": "દરબારગઢ સંકુલનો ભાગ, ગોંડલનો સૌથી જૂનો હયાત મહેલ. નકશીદાર ઝરૂખા, સ્તંભવાળું ચોગાન, કમાનો અને અનોખી ગોળ સીડી. અંદરના મ્યુઝિયમમાં મહારાજા ભગવતસિંહજીને મળેલી ચાંદીની પેટીઓ છે.",
+    "en": "Part of the Darbargadh complex, the oldest surviving palace in Gondal: carved jharokhas, a pillared courtyard, arches and a unique spiral staircase. Its museum holds silver caskets given to Maharaja Bhagwat Sinhji."
+   },
+   "herKind": "palace",
+   "herEra": "maratha",
+   "herBuilt": {
+    "gu": "૧૭૪૮",
+    "en": "1748"
+   },
+   "herBuiltYear": 1748,
+   "herBuiltBy": {
+    "gu": "હાલોજી સગરામજીના રાજમાં",
+    "en": "In the reign of Haloji Sagramji"
+   },
+   "herCity": {
+    "gu": "ગોંડલ",
+    "en": "Gondal"
+   },
+   "herRegion": "saurashtra",
+   "herFacts": [
+    {
+     "gu": "નામ \"નવલખા\" એટલે બાંધવામાં નવ લાખ રૂપિયા થયા.",
+     "en": "The name means it cost nine lakh rupees to build."
+    },
+    {
+     "gu": "ગોંડલ રાજકોટથી આશરે ૩૮ કિલોમીટર દૂર છે.",
+     "en": "Gondal is about 38 km from Rajkot."
+    }
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Naulakha Palace, Gondal, Gondal, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Naulakha_Palace",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A8%E0%AB%8C%E0%AA%B2%E0%AA%96%E0%AA%BE_%E0%AA%AE%E0%AA%B9%E0%AB%87%E0%AA%B2"
+   ]
+  },
+  {
+   "id": "ranjit-vilas",
+   "category": "heritage",
+   "title": {
+    "gu": "રણજીત વિલાસ મહેલ, વાંકાનેર",
+    "en": "Ranjit Vilas Palace, Wankaner"
+   },
+   "location": {
+    "gu": "વાંકાનેર",
+    "en": "Wankaner"
+   },
+   "about": {
+    "gu": "વાંકાનેર શહેર અને મચ્છુ નદી પર નજર રાખતી ટેકરી પરનો મહેલ, ૨૦૧૨ સુધી વાંકાનેર રાજપરિવારનું નિવાસ. ૨૨૫ એકરના પરિસરમાં જૂની બ્રિટિશ રેસિડેન્સી, જૂની ગાડીઓ અને કાઠિયાવાડી ઘોડાનો તબેલો છે.",
+    "en": "A palace on a hill above Wankaner and the Machchhu River, home of Wankaner's royal family until 2012. Its 225-acre estate holds the old British Residency, vintage cars and buggies and a stable of Kathiawari horses."
+   },
+   "herKind": "palace",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૯૦૭માં શરૂ",
+    "en": "begun 1907"
+   },
+   "herBuiltYear": 1907,
+   "herCity": {
+    "gu": "વાંકાનેર",
+    "en": "Wankaner"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 22.60944,
+   "herLng": 70.93639,
+   "herFacts": [
+    {
+     "gu": "પાયો નવાનગરના જામસાહેબ રણજીતસિંહજીએ નાખ્યો અને મહેલ તેમના નામે છે.",
+     "en": "The foundation stone was laid by the Jamsaheb of Nawanagar, Ranjitsinhji, after whom it is named."
+    }
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Ranjit Vilas Palace, Wankaner, Wankaner, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Ranjit_Vilas_Palace_%28Wankaner%29"
+   ]
+  },
+  {
+   "id": "lakhota",
+   "category": "heritage",
+   "title": {
+    "gu": "લાખોટા તળાવ અને કિલ્લો",
+    "en": "Lakhota Lake and Fort"
+   },
+   "location": {
+    "gu": "જામનગર",
+    "en": "Jamnagar"
+   },
+   "about": {
+    "gu": "જામનગરની વચ્ચે માનવસર્જિત લાખોટા તળાવ, જેને રણમલ તળાવ પણ કહે છે. તળાવના નાના ટાપુ પર લાખોટા કિલ્લો છે. અહીં ૭૫ પ્રકારનાં પક્ષીઓ જોવા મળે છે.",
+    "en": "A man-made lake in the centre of Jamnagar, also called Ranmal Lake, with Lakhota Fort on a small island. Some 75 kinds of birds are found here."
+   },
+   "herKind": "lake",
+   "herEra": "maratha",
+   "herBuilt": {
+    "gu": "૧૮મી સદી",
+    "en": "18th century"
+   },
+   "herBuiltBy": {
+    "gu": "જામ રણમલ",
+    "en": "Jam Ranmal"
+   },
+   "herCity": {
+    "gu": "જામનગર",
+    "en": "Jamnagar"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 22.4656,
+   "herLng": 70.0645,
+   "herLinks": [
+    "bhuchar-mori"
+   ],
+   "herMotif": "lake",
+   "mapQuery": "Lakhota Lake and Fort, Jamnagar, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Lakhota_Lake",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B2%E0%AA%BE%E0%AA%96%E0%AB%8B%E0%AA%9F%E0%AA%BE_%E0%AA%A4%E0%AA%B3%E0%AA%BE%E0%AA%B5"
+   ]
+  },
+  {
+   "id": "bhuchar-mori",
+   "category": "heritage",
+   "title": {
+    "gu": "ભૂચર મોરી",
+    "en": "Bhuchar Mori"
+   },
+   "location": {
+    "gu": "ધ્રોળ પાસે",
+    "en": "Near Dhrol"
+   },
+   "about": {
+    "gu": "ધ્રોળથી બે કિલોમીટર ઉત્તર-પશ્ચિમે આવેલો ઉચ્ચપ્રદેશ, જ્યાં જુલાઈ ૧૫૯૧માં નવાનગરની આગેવાની હેઠળ કાઠિયાવાડની સેના અને મુઘલ સેના વચ્ચે યુદ્ધ થયું. તેને \"સૌરાષ્ટ્રનું પાણીપત\" કહે છે.",
+    "en": "A plateau two km north-west of Dhrol where, in July 1591, the army of Kathiawar led by Nawanagar fought the Mughal army. It is called the Panipat of Saurashtra."
+   },
+   "history": {
+    "gu": "યુદ્ધ ગુજરાતના છેલ્લા સુલતાન મુઝફ્ફરશાહ ત્રીજાનું રક્ષણ કરવા લડાયું, જેમણે અકબરથી બચી નવાનગરના જામ સતાજીનો આશ્રય લીધો હતો. જૂનાગઢની સેના છેલ્લે મુઘલો સાથે ભળી અને મુઘલો જીત્યા.",
+    "en": "It was fought to protect Muzaffar Shah III, the last Sultan of Gujarat, who had taken refuge with Jam Sataji of Nawanagar. Junagadh's army joined the Mughals at the last, and the Mughals won."
+   },
+   "herKind": "memorial",
+   "herEra": "mughal",
+   "herBuilt": {
+    "gu": "યુદ્ધ જુલાઈ ૧૫૯૧ (વિ.સં. ૧૬૪૮)",
+    "en": "battle July 1591 (Samvat 1648)"
+   },
+   "herBuiltYear": 1591,
+   "herCity": {
+    "gu": "ધ્રોળ પાસે",
+    "en": "Near Dhrol"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 22.58277,
+   "herLng": 70.39767,
+   "herFacts": [
+    {
+     "gu": "દર વર્ષે જુલાઈ-ઓગસ્ટમાં અહીં મેળો ભરાય છે.",
+     "en": "A fair is held here every July and August."
+    },
+    {
+     "gu": "ભૂચર નામના મોરી રાજપૂત અહીં ઢોર ચરાવતા બેસતા, તેથી \"ભૂચર મોરીનો ટીંબો\" કહેવાયો.",
+     "en": "A Mori Rajput named Bhuchar sat here while his animals grazed, hence \"Bhuchar Mori no Timbo\"."
+    }
+   ],
+   "herLinks": [
+    "lakhota"
+   ],
+   "herMotif": "ruins",
+   "mapQuery": "Bhuchar Mori, Near Dhrol, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Bhuchar_Mori",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AB%81%E0%AA%9A%E0%AA%B0_%E0%AA%AE%E0%AB%8B%E0%AA%B0%E0%AB%80"
+   ]
+  },
+  {
+   "id": "ghumli-navlakha",
+   "category": "heritage",
+   "title": {
+    "gu": "ઘુમલીનું નવલખા મંદિર",
+    "en": "Navlakha Temple, Ghumli"
+   },
+   "location": {
+    "gu": "ઘુમલી, બરડા",
+    "en": "Ghumli, Barda hills"
+   },
+   "about": {
+    "gu": "બરડા ડુંગરની તળેટીમાં ઘુમલીનું નવલખા મંદિર જેઠવા રાજાઓએ સૂર્યદેવને સમર્પિત બંધાવ્યું. ગુજરાતનાં મંદિરોમાં તેની પીઠિકા સૌથી મોટી છે: ૪૫.૭૨ × ૩૦.૪૮ મીટર.",
+    "en": "At the foot of the Barda hills, the Navlakha temple of Ghumli was built by the Jethwa rulers for the sun god. Its base is the largest of any temple in Gujarat, 45.72 by 30.48 metres."
+   },
+   "history": {
+    "gu": "ઘુમલી આઠમીથી દસમી સદી સુધી સૈંધવ વંશની અને પછી જેઠવાઓની રાજધાની હતું. ૧૩૧૩માં રાણા ભાણજી જેઠવા યુદ્ધમાં હાર્યા અને રાણપુર ગયા.",
+    "en": "Ghumli was capital of the Saindhava dynasty from the 8th to the 10th century and later of the Jethwas, until Rana Bhanji Jethwa was defeated in 1313 and moved to Ranpur."
+   },
+   "herKind": "temple",
+   "herEra": "solanki",
+   "herBuilt": {
+    "gu": "૧૧મી-૧૨મી સદી",
+    "en": "11th–12th century"
+   },
+   "herBuiltBy": {
+    "gu": "જેઠવા રાજવીઓ",
+    "en": "The Jethwa rulers"
+   },
+   "herCity": {
+    "gu": "ઘુમલી, બરડા",
+    "en": "Ghumli, Barda hills"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 21.8836,
+   "herLng": 69.7617,
+   "herFeatures": [
+    {
+     "gu": "પાછલી દીવાલે સૂંઢ ભીડાવતા બે મોટા હાથી",
+     "en": "On the back wall, two huge elephants fighting with their trunks"
+    },
+    {
+     "gu": "અષ્ટકોણ સ્તંભોવાળો મંડપ",
+     "en": "A mandapa on eight-sided pillars"
+    },
+    {
+     "gu": "પાસે વિકિયા વાવ, ભાણ દરવાજો અને રામપોળ",
+     "en": "Nearby, Vikia Vav, Bhan Gate and Rampol Gate"
+    }
+   ],
+   "herStories": [
+    {
+     "gu": "દંતકથા કહે છે કે રાણા ભાણજી જેઠવા જેના પ્રેમમાં પડ્યા તે સતી સોનના શ્રાપથી ઘુમલીનો નાશ થયો.",
+     "en": "Legend says Ghumli was destroyed by the curse of a Sati named Son, with whom Rana Bhanji Jethwa fell in love."
+    }
+   ],
+   "herLinks": [
+    "gop-temple"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Navlakha Temple, Ghumli, Ghumli, Barda hills, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Navlakha_temple",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A8%E0%AA%B5%E0%AA%B2%E0%AA%96%E0%AA%BE_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%98%E0%AB%81%E0%AA%AE%E0%AA%B2%E0%AB%80",
+    "Wikipedia - https://en.wikipedia.org/wiki/Ghumli",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%98%E0%AB%81%E0%AA%AE%E0%AA%B2%E0%AB%80"
+   ]
+  },
+  {
+   "id": "gop-temple",
+   "category": "heritage",
+   "title": {
+    "gu": "ગોપનું મંદિર",
+    "en": "Gop Temple"
+   },
+   "location": {
+    "gu": "ઝીણાવારી, જામજોધપુર",
+    "en": "Zinavari, Jamjodhpur"
+   },
+   "about": {
+    "gu": "જામનગર જિલ્લાના ઝીણાવારી ગામે વર્તુ નદીકાંઠે છઠ્ઠી સદીનું સૂર્યમંદિર. સૌરાષ્ટ્રનું સૌથી જૂનું બચેલું પથ્થરનું મંદિર ગણાય છે. મૂળ મંડપ અને પ્રદક્ષિણા પથ નષ્ટ થયા છે.",
+    "en": "A 6th-century sun temple at Zinavari village on the Vartu river, Jamnagar district, counted the earliest surviving stone temple of Saurashtra. Its mandapa and ambulatory are lost."
+   },
+   "herKind": "temple",
+   "herEra": "ancient",
+   "herBuilt": {
+    "gu": "છઠ્ઠી સદી",
+    "en": "6th century"
+   },
+   "herCity": {
+    "gu": "ઝીણાવારી, જામજોધપુર",
+    "en": "Zinavari, Jamjodhpur"
+   },
+   "herRegion": "saurashtra",
+   "herLat": 22.02861,
+   "herLng": 69.92889,
+   "herFacts": [
+    {
+     "gu": "મંદિર ૨૩ ફૂટ ઊંચું છે; શિખર પર ગવાક્ષ આકારની બારીઓ અને આમલક છે.",
+     "en": "The temple is 23 feet high, its tower decorated with gavaksha windows below an amalaka crown."
+    },
+    {
+     "gu": "બર્જેસે ૧૮૭૬માં અંદાજ્યું કે તે છઠ્ઠી સદી પછીનું નથી.",
+     "en": "Burgess in 1876 judged it no later than the 6th century."
+    }
+   ],
+   "herLinks": [
+    "ghumli-navlakha"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Gop Temple, Zinavari, Jamjodhpur, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Gop_Temple",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AB%8B%E0%AA%AA%E0%AA%A8%E0%AB%81%E0%AA%82_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0"
+   ]
+  },
+  {
+   "id": "zinzuwada",
+   "category": "heritage",
+   "title": {
+    "gu": "ઝીંઝુવાડાનો કિલ્લો",
+    "en": "Zinzuwada Fort"
+   },
+   "location": {
+    "gu": "ઝીંઝુવાડા, દસાડા",
+    "en": "Zinzuwada, Dasada"
+   },
+   "about": {
+    "gu": "સુરેન્દ્રનગર જિલ્લાના ઝીંઝુવાડા ગામની ફરતે સોલંકી કાળનો કિલ્લો છે. તેની દીવાલો પર સિદ્ધરાજ જયસિંહના મંત્રી ઉદયનના લેખ છે.",
+    "en": "Zinzuwada in Surendranagar district is ringed by a fort of the Chaulukya age, with inscriptions on its walls ascribed to Udayana, minister of Jayasimha Siddharaja."
+   },
+   "herKind": "fort",
+   "herEra": "solanki",
+   "herBuilt": {
+    "gu": "૧૧મી સદી",
+    "en": "11th century"
+   },
+   "herCity": {
+    "gu": "ઝીંઝુવાડા, દસાડા",
+    "en": "Zinzuwada, Dasada"
+   },
+   "herRegion": "northGujarat",
+   "herLat": 23.35,
+   "herLng": 71.7,
+   "herStories": [
+    {
+     "gu": "દંતકથા: ઝાંઝ લાંબરિયાએ રાણી મીનળદેવીને રણના ટાપુ પરના સાધુના આશીર્વાદ લેવા કહ્યું; પછી જન્મેલા સિદ્ધરાજે તેમના નામે ગામનું નામ ઝીંઝુવાડા રાખ્યું.",
+     "en": "Legend says Zanz Lambariya told Queen Mayanalla Devi to seek a hermit's blessing on an island in the Rann; her son Jayasimha Siddharaja named the place after him."
+    }
+   ],
+   "herLinks": [
+    "dabhoi"
+   ],
+   "herMotif": "gate",
+   "mapQuery": "Zinzuwada Fort, Zinzuwada, Dasada, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Zinzuwada",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9D%E0%AB%80%E0%AA%82%E0%AA%9D%E0%AB%81%E0%AA%B5%E0%AA%BE%E0%AA%A1%E0%AA%BE_%28%E0%AA%A4%E0%AA%BE._%E0%AA%A6%E0%AA%B8%E0%AA%BE%E0%AA%A1%E0%AA%BE%29"
+   ]
+  },
+  {
+   "id": "aina-mahal",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "આયના મહેલ",
+    "en": "Aina Mahal"
+   },
+   "location": {
+    "gu": "ભુજ",
+    "en": "Bhuj"
+   },
+   "about": {
+    "gu": "ભુજના દરબારગઢમાં પ્રાગ મહેલ પાસેનો \"અરીસાઓનો મહેલ\". રામસિંહ માલમે સ્થાનિક શૈલીમાં બાંધી કાચ, અરીસા અને ટાઇલ્સથી યુરોપીય રીતે શણગાર્યો. આજે અહીં ઘડિયાળો, રમકડાં અને ચિત્રોનું મ્યુઝિયમ છે.",
+    "en": "The \"Palace of Mirrors\" in Bhuj's Darbargadh, beside the Prag Mahal. Ram Singh Malam built it in the local style and decorated it in the European way with glass, mirrors and tiles. It is now a museum of clocks, toys and paintings."
+   },
+   "herKind": "palace",
+   "herEra": "maratha",
+   "herBuilt": {
+    "gu": "આશરે ૧૭૫૦",
+    "en": "around 1750"
+   },
+   "herBuiltYear": 1750,
+   "herBuiltBy": {
+    "gu": "રાવ લખપતજી; કારીગર રામસિંહ માલમ",
+    "en": "Rao Lakhpatji; master craftsman Ram Singh Malam"
+   },
+   "herCity": {
+    "gu": "ભુજ",
+    "en": "Bhuj"
+   },
+   "herRegion": "kutch",
+   "herLat": 23.2553,
+   "herLng": 69.66877,
+   "herFeatures": [
+    {
+     "gu": "અરીસા ખંડ, દરબાર ખંડ અને લગ્ન ખંડ",
+     "en": "The Hall of Mirrors, the Darbar Hall and the Marriage Hall"
+    },
+    {
+     "gu": "\"યુરોપિયનેરી\" સંગ્રહ: ઘડિયાળો, યાંત્રિક રમકડાં",
+     "en": "The \"Europeanerie\" collection: clocks and mechanical toys"
+    }
+   ],
+   "herLinks": [
+    "place-005",
+    "place-009",
+    "vijay-vilas"
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Aina Mahal, Bhuj, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Aina_Mahal",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%88%E0%AA%A8%E0%AA%BE_%E0%AA%AE%E0%AA%B9%E0%AB%87%E0%AA%B2"
+   ]
+  },
+  {
+   "id": "vijay-vilas",
+   "category": "heritage",
+   "title": {
+    "gu": "વિજય વિલાસ મહેલ, માંડવી",
+    "en": "Vijaya Vilas Palace, Mandvi"
+   },
+   "location": {
+    "gu": "માંડવી",
+    "en": "Mandvi"
+   },
+   "about": {
+    "gu": "માંડવીના દરિયાકિનારે કચ્છના મહારાવનો ઉનાળુ મહેલ, યુવરાજ વિજયરાજજી માટે બંધાયો. ઓરછા અને દતિયાના મહેલો પ્રમાણેનું રાજપૂત સ્થાપત્ય: ઊંચો ઘુમ્મટ, રંગીન કાચ, પથ્થરની જાળી.",
+    "en": "The Maharao of Kutch's summer palace on the beach at Mandvi, built for the heir, Yuvraj Vijayaraji. Its Rajput design follows the palaces of Orchha and Datia: a high central dome, coloured glass and carved stone jalis."
+   },
+   "herKind": "palace",
+   "herEra": "princely",
+   "herBuilt": {
+    "gu": "૧૯૨૦-૧૯૨૯",
+    "en": "1920–1929"
+   },
+   "herBuiltYear": 1929,
+   "herBuiltBy": {
+    "gu": "મહારાવ ખેંગારજી ત્રીજા",
+    "en": "Maharao Khengarji III"
+   },
+   "herMaterial": {
+    "gu": "લાલ રેતીયો પથ્થર",
+    "en": "Red sandstone"
+   },
+   "herCity": {
+    "gu": "માંડવી",
+    "en": "Mandvi"
+   },
+   "herRegion": "kutch",
+   "herLinks": [
+    "aina-mahal"
+   ],
+   "herMotif": "palace",
+   "mapQuery": "Vijaya Vilas Palace, Mandvi, Mandvi, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Vijaya_Vilas_Palace",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AA%BF%E0%AA%9C%E0%AA%AF_%E0%AA%B5%E0%AA%BF%E0%AA%B2%E0%AA%BE%E0%AA%B8_%E0%AA%AE%E0%AA%B9%E0%AB%87%E0%AA%B2"
+   ]
+  },
+  {
+   "id": "lakhpat",
+   "category": "heritage",
+   "title": {
+    "gu": "લખપતનો કિલ્લો",
+    "en": "Lakhpat Fort"
+   },
+   "location": {
+    "gu": "લખપત",
+    "en": "Lakhpat"
+   },
+   "about": {
+    "gu": "કોરી ખાડીના મુખે આવેલું લખપત ૭ કિલોમીટર લાંબી ૧૮મી સદીની કિલ્લાની દીવાલોમાં બંધ છે. એક સમયે ગુજરાત અને સિંધ વચ્ચેનું મહત્ત્વનું વેપારી મથક.",
+    "en": "Lakhpat, at the mouth of Kori Creek, is enclosed by 7 km of 18th-century fort walls. It was once an important trading post between Gujarat and Sindh."
+   },
+   "history": {
+    "gu": "સિંધુ નદીનું પાણી લખપત સુધી આવતું; ચોખાની ખેતીથી ૮ લાખ કોરીની આવક થતી. ૧૮૧૯માં \"અલ્લાહબંધ\" નામનો કુદરતી બંધ બન્યો, સિંધુએ વહેણ બદલ્યું અને લખપતનું બંદર મહત્ત્વ ગુમાવ્યું.",
+    "en": "The waters of the Indus once reached Lakhpat, and rice farming brought 800,000 koris a year. In 1819 a natural dam, the Allahbund, formed; the Indus changed course and Lakhpat lost its port."
+   },
+   "herKind": "fort",
+   "herEra": "maratha",
+   "herBuilt": {
+    "gu": "૧૮મી સદી",
+    "en": "18th century"
+   },
+   "herCity": {
+    "gu": "લખપત",
+    "en": "Lakhpat"
+   },
+   "herRegion": "kutch",
+   "herLat": 23.82,
+   "herLng": 68.77,
+   "herFeatures": [
+    {
+     "gu": "ગુરુ નાનક દરબાર (ગુરુદ્વારા)",
+     "en": "The Guru Nanak Darbar (gurdwara)"
+    },
+    {
+     "gu": "નવ ઘુમ્મટવાળી સૈયદ પીર શાહની દરગાહ",
+     "en": "The nine-domed Sayyed Pir Shah Dargah"
+    }
+   ],
+   "herLinks": [
+    "narayan-sarovar",
+    "koteshwar",
+    "siyot-caves"
+   ],
+   "herMotif": "fort",
+   "mapQuery": "Lakhpat Fort, Lakhpat, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Lakhpat",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B2%E0%AA%96%E0%AA%AA%E0%AA%A4"
+   ]
+  },
+  {
+   "id": "narayan-sarovar",
+   "category": "heritage",
+   "title": {
+    "gu": "નારાયણ સરોવર",
+    "en": "Narayan Sarovar"
+   },
+   "location": {
+    "gu": "નારાયણ સરોવર, લખપત",
+    "en": "Narayan Sarovar, Lakhpat"
+   },
+   "about": {
+    "gu": "કોરી ખાડી પાસે નારાયણ સરોવર હિંદુઓનું તીર્થ છે; કોટવાળી દીવાલમાં મંદિરો છે. વૈષ્ણવ પરંપરાના ૧૦૮ અભિમાન ક્ષેત્રમાં ગણાય છે. પ્રાચીન કાળમાં તે મોટા સરોવર માટે જાણીતું હતું.",
+    "en": "Narayan Sarovar by Kori Creek is a Hindu tirtha, its temples inside a fortified wall, counted among the 108 Abhimana Kshethram of the Vaishnava tradition. In ancient times it was famous for its great lake."
+   },
+   "herKind": "temple",
+   "herEra": "princely",
+   "herCity": {
+    "gu": "નારાયણ સરોવર, લખપત",
+    "en": "Narayan Sarovar, Lakhpat"
+   },
+   "herRegion": "kutch",
+   "herLat": 23.675,
+   "herLng": 68.538,
+   "herFacts": [
+    {
+     "gu": "૧૮૬૩માં મુંબઈના ભાટિયા ગોકળદાસ લીલાધર પદશાએ મુખ્ય ભૂમિ સાથે જોડતો આશરે ૩૦૦૦ ફૂટનો પથ્થરનો માર્ગ બંધાવ્યો.",
+     "en": "In 1863 Gokaldas Liladhar Padsha of Bombay built a stone causeway about 3000 feet long linking it to the mainland."
+    }
+   ],
+   "herLinks": [
+    "koteshwar",
+    "lakhpat"
+   ],
+   "herMotif": "lake",
+   "mapQuery": "Narayan Sarovar, Narayan Sarovar, Lakhpat, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Narayan_Sarovar",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A8%E0%AA%BE%E0%AA%B0%E0%AA%BE%E0%AA%AF%E0%AA%A3_%E0%AA%B8%E0%AA%B0%E0%AB%8B%E0%AA%B5%E0%AA%B0_%28%E0%AA%A4%E0%AA%BE._%E0%AA%B2%E0%AA%96%E0%AA%AA%E0%AA%A4%29"
+   ]
+  },
+  {
+   "id": "koteshwar",
+   "category": "heritage",
+   "title": {
+    "gu": "કોટેશ્વર મહાદેવ",
+    "en": "Koteshwar"
+   },
+   "location": {
+    "gu": "કોટેશ્વર, લખપત",
+    "en": "Koteshwar, Lakhpat"
+   },
+   "about": {
+    "gu": "કચ્છના પશ્ચિમ છેડે કોરી ખાડીના મુખે પ્રાચીન શિવમંદિર. કોટેશ્વર એટલે \"કરોડ દેવ\". તેને હિંગળાજ માતાના ભૈરવ માનવામાં આવે છે.",
+    "en": "An ancient Shiva temple at the mouth of Kori Creek, at Kutch's western edge. Koteshwar means \"ten million gods\", and Koteshwar Mahadev is held to be the Bhairava of Hinglaj Mata."
+   },
+   "history": {
+    "gu": "સાતમી સદીમાં ચીની યાત્રી હ્યુ-એન-ત્સાંગે સિંધુ અને મહાસાગર પાસેના આ સ્થળનો ઉલ્લેખ કર્યો છે. પહેલાં મંદિર ભરતીની ખાડીઓથી લગભગ કપાયેલું હતું; આજે રસ્તાથી જોડાયેલું છે.",
+    "en": "Xuanzang in the 7th century mentioned this place near the Indus and the ocean. The temple was once almost cut off by tidal creeks; a road reaches it now."
+   },
+   "herKind": "temple",
+   "herEra": "ancient",
+   "herCity": {
+    "gu": "કોટેશ્વર, લખપત",
+    "en": "Koteshwar, Lakhpat"
+   },
+   "herRegion": "kutch",
+   "herLat": 23.7,
+   "herLng": 68.53333,
+   "herStories": [
+    {
+     "gu": "દંતકથા: રાવણને શિવ પાસેથી મળેલું શિવલિંગ ઉતાવળમાં અહીં પડી ગયું અને તે હજારો સરખાં લિંગ બની ગયું. રાવણ એક લઈ ગયા અને મૂળ લિંગ અહીં રહ્યું.",
+     "en": "Legend says the linga Ravana won from Shiva fell here and turned into thousands of identical ones; Ravana took one, leaving the original here."
+    }
+   ],
+   "herLinks": [
+    "narayan-sarovar"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Koteshwar, Koteshwar, Lakhpat, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Koteshwar%2C_Kutch",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%8B%E0%AA%9F%E0%AB%87%E0%AA%B6%E0%AB%8D%E0%AA%B5%E0%AA%B0_%28%E0%AA%A4%E0%AA%BE._%E0%AA%B2%E0%AA%96%E0%AA%AA%E0%AA%A4%29"
+   ]
+  },
+  {
+   "id": "siyot-caves",
+   "category": "heritage",
+   "title": {
+    "gu": "સિયોતની ગુફાઓ",
+    "en": "Siyot Caves"
+   },
+   "location": {
+    "gu": "સિયોત, લખપત",
+    "en": "Siyot, Lakhpat"
+   },
+   "about": {
+    "gu": "લખપત તાલુકાના સિયોત પાસે ખડકમાં કોતરેલી પાંચ ગુફાઓ, કાટેશ્વર બૌદ્ધ ગુફાઓ પણ કહેવાય છે. મુખ્ય ગુફા પહેલાં શિવમંદિર હોય એમ લાગે છે; પછી બૌદ્ધોએ વાપરી, તેના પુરાવા મુદ્રાઓ અને બ્રાહ્મી લેખમાં છે.",
+    "en": "Five rock-cut caves near Siyot in Lakhpat taluka, also called the Kateshwar Buddhist Caves. The main cave seems first a Shiva temple; Buddhists used it later, as seals and traces of Brahmi show."
+   },
+   "herKind": "caves",
+   "herEra": "ancient",
+   "herBuilt": {
+    "gu": "પહેલી સદી",
+    "en": "1st century AD"
+   },
+   "herCity": {
+    "gu": "સિયોત, લખપત",
+    "en": "Siyot, Lakhpat"
+   },
+   "herRegion": "kutch",
+   "herLat": 23.77389,
+   "herLng": 68.87639,
+   "herStories": [
+    {
+     "gu": "સ્થાનિક લોકો માને છે કે બહારવટિયા લૂંટનો માલ અહીં સંતાડતા.",
+     "en": "Local people believe dacoits once hid their loot here."
+    }
+   ],
+   "herLinks": [
+    "lakhpat"
+   ],
+   "herMotif": "caves",
+   "mapQuery": "Siyot Caves, Siyot, Lakhpat, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Siyot_Caves",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AA%BF%E0%AA%AF%E0%AB%8B%E0%AA%A4_%E0%AA%B6%E0%AB%88%E0%AA%B2_%E0%AA%97%E0%AB%81%E0%AA%AB%E0%AA%BE%E0%AA%93"
+   ]
+  },
+  {
+   "id": "kera-shiva",
+   "category": "heritage",
+   "title": {
+    "gu": "કેરાનું શિવમંદિર",
+    "en": "Shiva temple, Kera"
+   },
+   "location": {
+    "gu": "કેરા, ભુજ પાસે",
+    "en": "Kera, near Bhuj"
+   },
+   "about": {
+    "gu": "ભુજ પાસે કેરાકોટનું લાખેશ્વર મંદિર સોલંકી કાળમાં બંધાયેલું શિવમંદિર છે. ૧૮૧૯ અને ૨૦૦૧ના ભૂકંપોમાં ભારે નુકસાન થયું, છતાં શિખર, ગર્ભગૃહ અને શિલ્પો આજે પણ સુંદર છે.",
+    "en": "The Lakheshwara temple of Kerakot near Bhuj is a Shiva temple of the Chaulukya age. The earthquakes of 1819 and 2001 damaged it badly, yet its spire, sanctum and sculptures remain fine."
+   },
+   "herKind": "temple",
+   "herEra": "solanki",
+   "herBuilt": {
+    "gu": "૧૦મી સદીનો પાછલો ભાગ",
+    "en": "later 10th century"
+   },
+   "herCity": {
+    "gu": "કેરા, ભુજ પાસે",
+    "en": "Kera, near Bhuj"
+   },
+   "herRegion": "kutch",
+   "herLat": 23.08814,
+   "herLng": 69.59368,
+   "herLinks": [
+    "aina-mahal",
+    "kanthkot"
+   ],
+   "herMotif": "shikhara",
+   "mapQuery": "Shiva temple, Kera, Kera, near Bhuj, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Shiva_temple%2C_Kera",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AA%BF%E0%AA%B5_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%95%E0%AB%87%E0%AA%B0%E0%AA%BE"
+   ]
+  },
+  {
+   "id": "kanthkot",
+   "category": "heritage",
+   "title": {
+    "gu": "કંથકોટનો કિલ્લો",
+    "en": "Kanthkot Fort"
+   },
+   "location": {
+    "gu": "કંથકોટ, ભચાઉ",
+    "en": "Kanthkot, Bhachau"
+   },
+   "about": {
+    "gu": "ભચાઉ પાસે એકલી ખડકાળ ટેકરી પર આશરે પાંચ કિલોમીટર ઘેરાવાનો જૂનો કિલ્લો, મોટા પથ્થરોની દીવાલો. કહેવાય છે કે આઠમી સદીમાં તે કાઠીઓની રાજધાની હતું, જે ચાવડાઓએ જીતી લીધું.",
+    "en": "An old fort on an isolated rocky hill near Bhachau, about 5 km round, with walls of massive blocks. In the 8th century it is said to have been the capital of the Kathis, taken from them by the Chavdas."
+   },
+   "history": {
+    "gu": "દસમી સદીના મધ્યમાં \"કંથદુર્ગ\" નામે આ સ્થળ દેખાય છે, જ્યાં સોલંકી રાજા મૂળરાજ દબાણમાં આવી આશ્રય લેવા આવ્યા હતા.",
+    "en": "In the mid-10th century, as Kanthadurg, it was where the Chaulukya king Mularaja fled when hard pressed."
+   },
+   "herKind": "fort",
+   "herEra": "ancient",
+   "herBuilt": {
+    "gu": "સ્થાનિક કથા પ્રમાણે ૮૪૩ (સંવત ૯૦૦)",
+    "en": "by local story begun 843 (Samvat 900)"
+   },
+   "herCity": {
+    "gu": "કંથકોટ, ભચાઉ",
+    "en": "Kanthkot, Bhachau"
+   },
+   "herRegion": "kutch",
+   "herLat": 23.48389,
+   "herLng": 70.46194,
+   "herStories": [
+    {
+     "gu": "કથા: દીવાલ મહાન તપસ્વી કંથડનાથની ધૂણી પરથી પસાર થઈ, તેમણે ગુસ્સે થઈ તોડી પાડી. બાંધનારાઓએ કિલ્લાને તેમનું નામ આપી તેમને મનાવ્યા.",
+     "en": "The story goes that a wall crossed the fireplace of the ascetic Kanthadnath, who destroyed it in anger; the builders named the fort after him and were allowed to finish."
+    }
+   ],
+   "herLinks": [
+    "kera-shiva",
+    "place-002"
+   ],
+   "herMotif": "fort",
+   "mapQuery": "Kanthkot Fort, Kanthkot, Bhachau, Gujarat",
+   "references": [
+    "Wikipedia - https://en.wikipedia.org/wiki/Kanthkot_Fort",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%82%E0%AA%A5%E0%AA%95%E0%AB%8B%E0%AA%9F_%28%E0%AA%A4%E0%AA%BE._%E0%AA%AD%E0%AA%9A%E0%AA%BE%E0%AA%89_%29"
+   ]
+  },
+  {
+   "id": "dholavira",
+   "category": "heritage",
+   "featured": true,
+   "title": {
+    "gu": "ધોળાવીરા",
+    "en": "Dholavira"
+   },
+   "location": {
+    "gu": "ખડીર બેટ, ભચાઉ",
+    "en": "Khadir Bet, Bhachau"
+   },
+   "about": {
+    "gu": "કચ્છના મોટા રણમાં ખડીર બેટ પર ધોળાવીરા હડપ્પા સંસ્કૃતિનું દક્ષિણનું કેન્દ્ર હતું: કિલ્લેબંધ નગર અને કબ્રસ્તાન. ૨૭ જુલાઈ ૨૦૨૧ના રોજ \"ધોળાવીરા: એક હડપ્પીય નગર\" નામે યુનેસ્કો વિશ્વ વારસો બન્યું.",
+    "en": "Dholavira, on Khadir Bet island in the Great Rann of Kutch, was the southern centre of the Harappan Civilization: a fortified city and a cemetery. It became a UNESCO World Heritage Site, as \"Dholavira: a Harappan City\", on 27 July 2021."
+   },
+   "history": {
+    "gu": "ગામના રહેવાસી શંભુદાન ગઢવીએ ૧૯૬૦ના દાયકામાં આ સ્થળ શોધી સરકારનું ધ્યાન દોર્યું. પુરાતત્ત્વ સર્વેક્ષણના જે. પી. જોશીએ ૧૯૬૭-૬૮માં તેને સત્તાવાર રીતે શોધ્યું અને ૧૯૯૦થી ખોદકામ ચાલે છે.",
+    "en": "Shambhudan Gadhvi of Dholavira village found the site in the early 1960s and brought it to the government's notice. J. P. Joshi of the ASI \"officially\" discovered it in 1967 or 1968, and the ASI has excavated it since 1990."
+   },
+   "herKind": "archaeological",
+   "herEra": "harappan",
+   "herStatus": "unesco",
+   "herStatusYear": 2021,
+   "herBuilt": {
+    "gu": "ઈ.સ. પૂર્વે ૩૦૦૦-૧૫૦૦",
+    "en": "3000–1500 BCE"
+   },
+   "herCity": {
+    "gu": "ખડીર બેટ, ભચાઉ",
+    "en": "Khadir Bet, Bhachau"
+   },
+   "herRegion": "kutch",
+   "herLat": 23.88861,
+   "herLng": 70.21364,
+   "herFeatures": [
+    {
+     "gu": "પથ્થરની નહેરો અને જળાશયો: પાણી સાચવવાની વિશ્વની સૌથી જૂની જાણીતી વ્યવસ્થા",
+     "en": "Stone channels and reservoirs, the earliest water conservation system found anywhere"
+    },
+    {
+     "gu": "કિલ્લો (સિટાડેલ) અને તેની પૂર્વ-દક્ષિણે જળાશયોની હાર",
+     "en": "The citadel, with a series of reservoirs to its east and south"
+    },
+    {
+     "gu": "છ પ્રકારની સ્મારક-કબરોવાળું મોટું કબ્રસ્તાન",
+     "en": "A large cemetery with cenotaphs of six types"
+    },
+    {
+     "gu": "મણકા બનાવવાનાં કારખાનાં",
+     "en": "Bead processing workshops"
+    }
+   ],
+   "herFacts": [
+    {
+     "gu": "ધોળાવીરા કર્કવૃત્ત પર આવેલું છે.",
+     "en": "Dholavira lies on the Tropic of Cancer."
+    },
+    {
+     "gu": "શહેર ૪૭ હેક્ટરનું ચતુષ્કોણ હતું, મનસર અને મનહર નામનાં બે મોસમી ઝરણાં વચ્ચે.",
+     "en": "The city was a 47-hectare quadrangle between two seasonal streams, the Mansar and the Manhar."
+    },
+    {
+     "gu": "સ્થાનિક લોકો તેને \"કોટડા ટીંબો\" કહે છે.",
+     "en": "Locally it is known as Kotada timba."
+    }
+   ],
+   "herLinks": [
+    "place-002",
+    "lothal",
+    "kanthkot"
+   ],
+   "herMotif": "ruins",
+   "mapQuery": "Dholavira, Khadir Bet, Bhachau, Gujarat",
+   "references": [
+    "UNESCO - https://whc.unesco.org/en/list/1645/",
+    "Wikipedia - https://en.wikipedia.org/wiki/Dholavira",
+    "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A7%E0%AB%8B%E0%AA%B3%E0%AA%BE%E0%AA%B5%E0%AB%80%E0%AA%B0%E0%AA%BE"
+   ]
+  }
+ ]
+}
