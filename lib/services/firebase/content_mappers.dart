@@ -5,6 +5,7 @@ import '../../models/dance_info.dart';
 import '../../models/food_info.dart';
 import '../../models/food_stall.dart';
 import '../../models/heritage_info.dart';
+import '../../models/local_product_info.dart';
 import '../../models/place_info.dart';
 import '../../models/people_info.dart';
 import '../../models/festival_info.dart';
@@ -150,6 +151,9 @@ abstract final class ContentMappers {
           : null,
       place: d['category'] == CultureCategory.places.name ? place(d) : null,
       people: d['category'] == CultureCategory.people.name ? people(d) : null,
+      localProduct: d['category'] == CultureCategory.localProducts.name
+          ? localProduct(d)
+          : null,
     );
   }
 
@@ -229,6 +233,47 @@ abstract final class ContentMappers {
         fallbackKind: FeaturedKind.culture,
       ),
       motif: HerMotif.values.asNameMap()[d['herMotif']],
+    );
+  }
+
+  static LocalProductInfo localProduct(Doc d) {
+    final Object? months = d['lpMonths'];
+    final int? giNo = DocParsing.positiveInt(d['lpGiNo']);
+    final int? giYear = DocParsing.positiveInt(d['lpGiYear']);
+    return LocalProductInfo(
+      kind: LpKind.values.asNameMap()[d['lpKind']],
+      giNo: giNo,
+      // A year in the future is a typing slip; a year without a number,
+      // half a fact.
+      giYear:
+          giNo != null &&
+              giYear != null &&
+              giYear >= 1999 &&
+              giYear <= DateTime.now().year
+          ? giYear
+          : null,
+      giHolder: giNo == null ? null : DocParsing.text(d['lpGiHolder']),
+      town: DocParsing.text(d['lpTown']),
+      district: DocParsing.text(d['lpDistrict']),
+      region: Region.values.asNameMap()[d['lpRegion']],
+      makers: DocParsing.text(d['lpMakers']),
+      since: DocParsing.text(d['lpSince']),
+      materials: DocParsing.texts(d['lpMaterials']),
+      steps: DocParsing.texts(d['lpSteps']),
+      spot: DocParsing.texts(d['lpSpot']),
+      uses: DocParsing.texts(d['lpUses']),
+      months: <int>{
+        if (months is List)
+          for (final Object? m in months)
+            if (m is int && m >= 1 && m <= 12) m,
+      }.toList()..sort(),
+      facts: DocParsing.texts(d['lpFacts']),
+      buy: DocParsing.texts(d['lpBuy']),
+      links: DocParsing.featuredList(
+        d['lpLinks'],
+        fallbackKind: FeaturedKind.culture,
+      ),
+      motif: LpMotif.values.asNameMap()[d['lpMotif']],
     );
   }
 

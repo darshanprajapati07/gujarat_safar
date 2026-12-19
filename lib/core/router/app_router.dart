@@ -30,7 +30,11 @@ import '../../features/festivals/presentation/festival_list_screen.dart';
 import '../../features/heritage/presentation/heritage_list_screen.dart';
 import '../../features/heritage/presentation/heritage_quiz_screen.dart';
 import '../../features/heritage/presentation/heritage_screen.dart';
+import '../../features/local_products/presentation/local_products_list_screen.dart';
+import '../../features/local_products/presentation/local_products_quiz_screen.dart';
+import '../../features/local_products/presentation/local_products_screen.dart';
 import '../../models/heritage_info.dart';
+import '../../models/local_product_info.dart';
 import '../../models/place_info.dart';
 import '../../features/places/presentation/places_list_screen.dart';
 import '../../features/places/presentation/places_quiz_screen.dart';
@@ -195,6 +199,8 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                       CultureCategory.literature => const LiteratureScreen(),
                       CultureCategory.festivals => const FestivalsScreen(),
                       CultureCategory.heritage => const HeritageScreen(),
+                      CultureCategory.localProducts =>
+                        const LocalProductsScreen(),
                       CultureCategory.places => const PlacesScreen(),
                       CultureCategory.people => const PeopleScreen(),
                       final CultureCategory c => CategoryScreen(category: c),
@@ -366,6 +372,24 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
         path: AppRoutes.placesQuiz,
         pageBuilder: (BuildContext context, GoRouterState state) =>
             _slidePage(state, const PlacesQuizScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.localProductsListRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          LocalProductsListScreen(
+            kind: LpKind.values.asNameMap()[state.uri.queryParameters['kind']],
+            region: Region.values
+                .asNameMap()[state.uri.queryParameters['region']],
+            giOnly: state.uri.queryParameters['gi'] == '1',
+            focusSearch: state.uri.queryParameters['search'] == '1',
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.localProductsQuiz,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const LocalProductsQuizScreen()),
       ),
       GoRoute(
         path: AppRoutes.heritageQuiz,

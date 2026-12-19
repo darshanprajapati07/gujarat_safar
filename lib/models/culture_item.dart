@@ -5,6 +5,7 @@ import 'food_info.dart';
 import 'festival_info.dart';
 import 'heritage_info.dart';
 import 'literature_info.dart';
+import 'local_product_info.dart';
 import 'localized_text.dart';
 import 'people_info.dart';
 import 'place_info.dart';
@@ -52,6 +53,7 @@ class CultureItem {
     this.heritage,
     this.place,
     this.people,
+    this.localProduct,
   });
 
   final String id;
@@ -124,6 +126,9 @@ class CultureItem {
 
   /// Only for People & stories (category 'people'): a person or a book.
   final PeopleInfo? people;
+
+  /// Only for local products (category 'localProducts').
+  final LocalProductInfo? localProduct;
 
   bool get isPlace => category == CultureCategory.places;
 

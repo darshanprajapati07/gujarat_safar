@@ -5883,4 +5883,218 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get psSameRole => 'આ જ ક્ષેત્રના બીજા લોકો';
+
+  @override
+  String get lpKindWeave => 'વણાટ';
+
+  @override
+  String get lpKindEmbroidery => 'ભરતકામ';
+
+  @override
+  String get lpKindPrint => 'રંગાટ અને છાપકામ';
+
+  @override
+  String get lpKindPainting => 'ચિત્રકળા';
+
+  @override
+  String get lpKindWood => 'લાકડાનું કામ';
+
+  @override
+  String get lpKindStone => 'પથ્થર અને રત્ન';
+
+  @override
+  String get lpKindMetal => 'ધાતુકામ';
+
+  @override
+  String get lpKindClay => 'માટીકામ';
+
+  @override
+  String get lpKindBeads => 'મોતીકામ';
+
+  @override
+  String get lpKindLeather => 'ચર્મકામ';
+
+  @override
+  String get lpKindPaper => 'કાગળ અને પતંગ';
+
+  @override
+  String get lpKindFarm => 'ખેતીની પેદાશ';
+
+  @override
+  String get lpKindSpice => 'મસાલા અને બીજ';
+
+  @override
+  String get lpKindNatural => 'કુદરતી પેદાશ';
+
+  @override
+  String get lpKindIndustry => 'ઉદ્યોગ';
+
+  @override
+  String get lpAll => 'બધી વસ્તુઓ';
+
+  @override
+  String get lpHeroTitle => 'ગુજરાતની હાટ';
+
+  @override
+  String get lpHeroBody =>
+      'પટોળાં, બાંધણી, અજરખ, કેસર કેરી અને ઘણું બધું: ગુજરાતના ગામે ગામ અને શહેરે શહેરની ઓળખ બનેલી વસ્તુઓ, કોણ બનાવે, કેવી રીતે બને અને સાચી કેવી રીતે ઓળખાય.';
+
+  @override
+  String get lpSearchHint => 'વસ્તુ, ગામ કે કારીગર શોધો';
+
+  @override
+  String get lpEmptyTitle => 'સ્થાનિક વસ્તુઓનાં પાનાં તૈયાર થઈ રહ્યાં છે';
+
+  @override
+  String get lpEmptyBody => 'ચકાસણી પછી અહીં ગુજરાતની ઓળખ સમી વસ્તુઓ દેખાશે.';
+
+  @override
+  String get lpGiTitle => 'GI ગૌરવ';
+
+  @override
+  String get lpGiBody =>
+      'ભૌગોલિક સંકેત (GI) મળેલી વસ્તુઓ: આ નામ ફક્ત તેના પોતાના પ્રદેશમાં બનેલી કે ઊગેલી વસ્તુ જ વાપરી શકે.';
+
+  @override
+  String lpGiSince(String year) {
+    return 'GI $yearથી';
+  }
+
+  @override
+  String get lpDayTitle => 'આજની હાટમાંથી';
+
+  @override
+  String get lpReadMore => 'વધુ વાંચો';
+
+  @override
+  String get lpAnother => 'બીજું';
+
+  @override
+  String get lpKindsTitle => 'શું બને છે';
+
+  @override
+  String get lpKindsBody => 'પ્રકાર પ્રમાણે જુઓ.';
+
+  @override
+  String get lpRegionsTitle => 'પ્રદેશ પ્રમાણે';
+
+  @override
+  String get lpRegionsBody => 'દરેક પ્રદેશની પોતાની ઓળખ.';
+
+  @override
+  String get lpSeasonBody => 'આ મહિને મળતી ખેતીની પેદાશ.';
+
+  @override
+  String get lpSpotTitle => 'સાચું કેવી રીતે ઓળખવું';
+
+  @override
+  String get lpSpotBody => 'ખરીદતાં પહેલાં આટલું જુઓ.';
+
+  @override
+  String get lpTastesTitle => 'ઘરે લઈ જવાના સ્વાદ';
+
+  @override
+  String get lpTastesBody => 'ટકી રહે તેવી વાનગીઓ, ભેટ આપવા માટે.';
+
+  @override
+  String get lpQuizTitle => 'ક્યાંની વસ્તુ?';
+
+  @override
+  String get lpQuizBody => 'વસ્તુ જુઓ અને તે ક્યાં બને છે તે ઓળખો.';
+
+  @override
+  String get lpQuizDone => 'ગુજરાતની હાટ હવે તમારી જાણીતી છે!';
+
+  @override
+  String get lpSuggestTitle => 'કોઈ વસ્તુ રહી ગઈ છે?';
+
+  @override
+  String get lpSuggestBody =>
+      'તમારા ગામ કે શહેરની ખાસ વસ્તુ વિશે અમને જણાવો. ચકાસણી પછી ઉમેરીશું.';
+
+  @override
+  String get lpOnlyGi => 'ફક્ત GI';
+
+  @override
+  String get lpNoMatch => 'આ પસંદગીમાં કોઈ વસ્તુ નથી';
+
+  @override
+  String get lpFactKind => 'પ્રકાર';
+
+  @override
+  String get lpFactGi => 'ભૌગોલિક સંકેત';
+
+  @override
+  String get lpFactHolder => 'GI કોની પાસે';
+
+  @override
+  String get lpFactTown => 'ક્યાં બને છે';
+
+  @override
+  String get lpFactDistrict => 'જિલ્લો';
+
+  @override
+  String get lpFactMakers => 'કોણ બનાવે છે';
+
+  @override
+  String get lpFactSince => 'કેટલું જૂનું';
+
+  @override
+  String get lpFactSeason => 'ઋતુ';
+
+  @override
+  String get lpMaterials => 'શેમાંથી બને છે';
+
+  @override
+  String get lpSteps => 'કેવી રીતે બને છે';
+
+  @override
+  String get lpUses => 'ઉપયોગ';
+
+  @override
+  String get lpBuy => 'ક્યાંથી લેવું કે જોવું';
+
+  @override
+  String get lpLinks => 'આની સાથે જોડાયેલું';
+
+  @override
+  String get lpSameRegion => 'આ જ પ્રદેશની બીજી વસ્તુઓ';
+
+  @override
+  String get lpSameKind => 'આ જ પ્રકારની બીજી વસ્તુઓ';
+
+  @override
+  String lpGiNumber(String number) {
+    return 'GI નં. $number';
+  }
+
+  @override
+  String lpSeasonTitle(String month) {
+    return '$monthમાં મળે';
+  }
+
+  @override
+  String lpQuizQuestion(String name) {
+    return '$name ક્યાં બને છે?';
+  }
+
+  @override
+  String lpStatProducts(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count વસ્તુઓ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String lpStatGi(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count GI',
+    );
+    return '$_temp0';
+  }
 }

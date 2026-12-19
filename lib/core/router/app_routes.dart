@@ -5,6 +5,7 @@ import '../../models/region.dart';
 import '../../features/suggestions/domain/suggestion.dart';
 import '../../models/festival_info.dart';
 import '../../models/heritage_info.dart';
+import '../../models/local_product_info.dart';
 import '../../models/place_info.dart';
 import '../../models/people_info.dart';
 import '../../models/literature_info.dart';
@@ -90,6 +91,25 @@ abstract final class AppRoutes {
     }.nullIfEmpty,
   ).toString();
   static const String heritageQuiz = '/heritage/quiz';
+
+  // Local products: every product (optionally of one kind or region, GI
+  // only, or with search open), and the "where is it from?" quiz.
+  static const String localProductsListRoute = '/products/list';
+  static String localProductsList({
+    LpKind? kind,
+    Region? region,
+    bool giOnly = false,
+    bool search = false,
+  }) => Uri(
+    path: localProductsListRoute,
+    queryParameters: <String, String>{
+      'kind': ?kind?.name,
+      'region': ?region?.name,
+      if (giOnly) 'gi': '1',
+      if (search) 'search': '1',
+    }.nullIfEmpty,
+  ).toString();
+  static const String localProductsQuiz = '/products/quiz';
 
   // Places: every place (optionally of one kind, with a badge, good in a
   // month, or with search open), and the "which district?" quiz.

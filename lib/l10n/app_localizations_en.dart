@@ -5961,4 +5961,220 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get psSameRole => 'Others remembered for the same';
+
+  @override
+  String get lpKindWeave => 'Weaving';
+
+  @override
+  String get lpKindEmbroidery => 'Embroidery';
+
+  @override
+  String get lpKindPrint => 'Dyeing and printing';
+
+  @override
+  String get lpKindPainting => 'Painting';
+
+  @override
+  String get lpKindWood => 'Woodwork';
+
+  @override
+  String get lpKindStone => 'Stone and gems';
+
+  @override
+  String get lpKindMetal => 'Metalwork';
+
+  @override
+  String get lpKindClay => 'Clay work';
+
+  @override
+  String get lpKindBeads => 'Beadwork';
+
+  @override
+  String get lpKindLeather => 'Leatherwork';
+
+  @override
+  String get lpKindPaper => 'Paper and kites';
+
+  @override
+  String get lpKindFarm => 'Farm produce';
+
+  @override
+  String get lpKindSpice => 'Spices and seeds';
+
+  @override
+  String get lpKindNatural => 'From nature';
+
+  @override
+  String get lpKindIndustry => 'Industry';
+
+  @override
+  String get lpAll => 'All products';
+
+  @override
+  String get lpHeroTitle => 'Gujarat\'s haat';
+
+  @override
+  String get lpHeroBody =>
+      'Patola, bandhani, ajrakh, Kesar mangoes and much more: the things each town and village of Gujarat is known for, who makes them, how they are made and how to tell the real one.';
+
+  @override
+  String get lpSearchHint => 'Search a product, town or maker';
+
+  @override
+  String get lpEmptyTitle => 'The local products pages are being prepared';
+
+  @override
+  String get lpEmptyBody =>
+      'Gujarat\'s well-known products will show here once they are checked.';
+
+  @override
+  String get lpGiTitle => 'GI pride';
+
+  @override
+  String get lpGiBody =>
+      'Products with a Geographical Indication (GI): only things made or grown in their own area may carry the name.';
+
+  @override
+  String lpGiSince(String year) {
+    return 'GI since $year';
+  }
+
+  @override
+  String get lpDayTitle => 'From the haat today';
+
+  @override
+  String get lpReadMore => 'Read more';
+
+  @override
+  String get lpAnother => 'Another';
+
+  @override
+  String get lpKindsTitle => 'What is made';
+
+  @override
+  String get lpKindsBody => 'See them by kind.';
+
+  @override
+  String get lpRegionsTitle => 'Region by region';
+
+  @override
+  String get lpRegionsBody => 'Each region has its own.';
+
+  @override
+  String get lpSeasonBody => 'Farm produce in season this month.';
+
+  @override
+  String get lpSpotTitle => 'How to tell the real one';
+
+  @override
+  String get lpSpotBody => 'What to look for before you buy.';
+
+  @override
+  String get lpTastesTitle => 'Tastes to carry home';
+
+  @override
+  String get lpTastesBody => 'Foods that keep well, to take as gifts.';
+
+  @override
+  String get lpQuizTitle => 'Where is it from?';
+
+  @override
+  String get lpQuizBody => 'See a product and pick where it is made.';
+
+  @override
+  String get lpQuizDone => 'You know Gujarat\'s haat now!';
+
+  @override
+  String get lpSuggestTitle => 'Is a product missing?';
+
+  @override
+  String get lpSuggestBody =>
+      'Tell us about your town\'s or village\'s special product. We add it after checking.';
+
+  @override
+  String get lpOnlyGi => 'GI only';
+
+  @override
+  String get lpNoMatch => 'No product matches this choice';
+
+  @override
+  String get lpFactKind => 'Kind';
+
+  @override
+  String get lpFactGi => 'Geographical Indication';
+
+  @override
+  String get lpFactHolder => 'GI held by';
+
+  @override
+  String get lpFactTown => 'Where it is made';
+
+  @override
+  String get lpFactDistrict => 'District';
+
+  @override
+  String get lpFactMakers => 'Who makes it';
+
+  @override
+  String get lpFactSince => 'How old';
+
+  @override
+  String get lpFactSeason => 'Season';
+
+  @override
+  String get lpMaterials => 'What it is made of';
+
+  @override
+  String get lpSteps => 'How it is made';
+
+  @override
+  String get lpUses => 'Uses';
+
+  @override
+  String get lpBuy => 'Where to buy or see it';
+
+  @override
+  String get lpLinks => 'Belongs with it';
+
+  @override
+  String get lpSameRegion => 'More from the same region';
+
+  @override
+  String get lpSameKind => 'More of the same kind';
+
+  @override
+  String lpGiNumber(String number) {
+    return 'GI no. $number';
+  }
+
+  @override
+  String lpSeasonTitle(String month) {
+    return 'In season in $month';
+  }
+
+  @override
+  String lpQuizQuestion(String name) {
+    return 'Where is $name made?';
+  }
+
+  @override
+  String lpStatProducts(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count products',
+      one: '1 product',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String lpStatGi(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count with GI',
+    );
+    return '$_temp0';
+  }
 }

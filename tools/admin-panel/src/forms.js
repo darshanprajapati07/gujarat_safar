@@ -1,4 +1,4 @@
-import { DANCE_FIELDS, FEST_FIELDS, FOOD_FIELDS, HER_FIELDS, LIT_FIELDS, PL_FIELDS, PS_FIELDS, ST_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
+import { DANCE_FIELDS, FEST_FIELDS, FOOD_FIELDS, HER_FIELDS, LIT_FIELDS, LP_FIELDS, PL_FIELDS, PS_FIELDS, ST_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 import { STORAGE_ON, libraryFiles } from './media.js';
 
@@ -62,6 +62,12 @@ const NAMES = {
   plHeight: 'Height (metres)', plArea: 'Area (km²)', plThings: 'What to see and do', plFacts: 'Did you know',
   plStories: 'Legends and stories', plTips: 'Tips for visitors', plReach: 'How to get there',
   plLinks: 'Places, heritage and festivals linked', plMotif: 'Picture on the card',
+  lpKind: 'What kind of product', lpGiNo: 'GI application number', lpGiYear: 'GI certificate year',
+  lpGiHolder: 'GI held by', lpTown: 'Made or grown in', lpDistrict: 'District', lpRegion: 'Region',
+  lpMakers: 'Who makes it', lpSince: 'How old the tradition is, in words', lpMaterials: 'Made of',
+  lpSteps: 'How it is made, in order', lpSpot: 'How to tell the real one', lpUses: 'Uses',
+  lpMonths: 'Months in season (produce)', lpFacts: 'Did you know', lpBuy: 'Where to buy or see it',
+  lpLinks: 'Crafts, places, foods and festivals linked', lpMotif: 'Picture on the card',
   psKind: 'Person or book', psRoles: 'Remembered for', psBorn: 'Born (year)', psDied: 'Died (year)',
   psYearsNote: 'About the years', psBirthplace: 'Born in', psRegion: 'Region', psLegend: 'A figure of legend',
   psFacts: 'Did you know', psLegends: 'Legends told about them', psWorks: 'What they did',
@@ -199,6 +205,7 @@ const GROUPS = [
   ['Festival details', FEST_FIELDS, 'culture'],
   ['Heritage details', HER_FIELDS, 'culture'],
   ['Place details', PL_FIELDS, 'culture'],
+  ['Product details', LP_FIELDS, 'culture'],
   ['Person or book', PS_FIELDS, 'culture'],
   ['Folk tale', ST_FIELDS, 'stories'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
@@ -838,6 +845,7 @@ export function buildEditor(col, data, id, ctx) {
     if (names === FEST_FIELDS) only.push([sec, names, 'festivals']);
     if (names === HER_FIELDS) only.push([sec, names, 'heritage']);
     if (names === PL_FIELDS) only.push([sec, names, 'places']);
+    if (names === LP_FIELDS) only.push([sec, names, 'localProducts']);
     if (names === PS_FIELDS) only.push([sec, names, 'people']);
     sections.push(sec);
   }

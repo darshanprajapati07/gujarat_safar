@@ -10327,6 +10327,384 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'આ જ ક્ષેત્રના બીજા લોકો'**
   String get psSameRole;
+
+  /// No description provided for @lpKindWeave.
+  ///
+  /// In gu, this message translates to:
+  /// **'વણાટ'**
+  String get lpKindWeave;
+
+  /// No description provided for @lpKindEmbroidery.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભરતકામ'**
+  String get lpKindEmbroidery;
+
+  /// No description provided for @lpKindPrint.
+  ///
+  /// In gu, this message translates to:
+  /// **'રંગાટ અને છાપકામ'**
+  String get lpKindPrint;
+
+  /// No description provided for @lpKindPainting.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચિત્રકળા'**
+  String get lpKindPainting;
+
+  /// No description provided for @lpKindWood.
+  ///
+  /// In gu, this message translates to:
+  /// **'લાકડાનું કામ'**
+  String get lpKindWood;
+
+  /// No description provided for @lpKindStone.
+  ///
+  /// In gu, this message translates to:
+  /// **'પથ્થર અને રત્ન'**
+  String get lpKindStone;
+
+  /// No description provided for @lpKindMetal.
+  ///
+  /// In gu, this message translates to:
+  /// **'ધાતુકામ'**
+  String get lpKindMetal;
+
+  /// No description provided for @lpKindClay.
+  ///
+  /// In gu, this message translates to:
+  /// **'માટીકામ'**
+  String get lpKindClay;
+
+  /// No description provided for @lpKindBeads.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોતીકામ'**
+  String get lpKindBeads;
+
+  /// No description provided for @lpKindLeather.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચર્મકામ'**
+  String get lpKindLeather;
+
+  /// No description provided for @lpKindPaper.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાગળ અને પતંગ'**
+  String get lpKindPaper;
+
+  /// No description provided for @lpKindFarm.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખેતીની પેદાશ'**
+  String get lpKindFarm;
+
+  /// No description provided for @lpKindSpice.
+  ///
+  /// In gu, this message translates to:
+  /// **'મસાલા અને બીજ'**
+  String get lpKindSpice;
+
+  /// No description provided for @lpKindNatural.
+  ///
+  /// In gu, this message translates to:
+  /// **'કુદરતી પેદાશ'**
+  String get lpKindNatural;
+
+  /// No description provided for @lpKindIndustry.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉદ્યોગ'**
+  String get lpKindIndustry;
+
+  /// No description provided for @lpAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધી વસ્તુઓ'**
+  String get lpAll;
+
+  /// No description provided for @lpHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતની હાટ'**
+  String get lpHeroTitle;
+
+  /// No description provided for @lpHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'પટોળાં, બાંધણી, અજરખ, કેસર કેરી અને ઘણું બધું: ગુજરાતના ગામે ગામ અને શહેરે શહેરની ઓળખ બનેલી વસ્તુઓ, કોણ બનાવે, કેવી રીતે બને અને સાચી કેવી રીતે ઓળખાય.'**
+  String get lpHeroBody;
+
+  /// No description provided for @lpSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'વસ્તુ, ગામ કે કારીગર શોધો'**
+  String get lpSearchHint;
+
+  /// No description provided for @lpEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થાનિક વસ્તુઓનાં પાનાં તૈયાર થઈ રહ્યાં છે'**
+  String get lpEmptyTitle;
+
+  /// No description provided for @lpEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચકાસણી પછી અહીં ગુજરાતની ઓળખ સમી વસ્તુઓ દેખાશે.'**
+  String get lpEmptyBody;
+
+  /// No description provided for @lpGiTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'GI ગૌરવ'**
+  String get lpGiTitle;
+
+  /// No description provided for @lpGiBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભૌગોલિક સંકેત (GI) મળેલી વસ્તુઓ: આ નામ ફક્ત તેના પોતાના પ્રદેશમાં બનેલી કે ઊગેલી વસ્તુ જ વાપરી શકે.'**
+  String get lpGiBody;
+
+  /// No description provided for @lpGiSince.
+  ///
+  /// In gu, this message translates to:
+  /// **'GI {year}થી'**
+  String lpGiSince(String year);
+
+  /// No description provided for @lpDayTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજની હાટમાંથી'**
+  String get lpDayTitle;
+
+  /// No description provided for @lpReadMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'વધુ વાંચો'**
+  String get lpReadMore;
+
+  /// No description provided for @lpAnother.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજું'**
+  String get lpAnother;
+
+  /// No description provided for @lpKindsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું બને છે'**
+  String get lpKindsTitle;
+
+  /// No description provided for @lpKindsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકાર પ્રમાણે જુઓ.'**
+  String get lpKindsBody;
+
+  /// No description provided for @lpRegionsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ પ્રમાણે'**
+  String get lpRegionsTitle;
+
+  /// No description provided for @lpRegionsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક પ્રદેશની પોતાની ઓળખ.'**
+  String get lpRegionsBody;
+
+  /// No description provided for @lpSeasonBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મહિને મળતી ખેતીની પેદાશ.'**
+  String get lpSeasonBody;
+
+  /// No description provided for @lpSpotTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચું કેવી રીતે ઓળખવું'**
+  String get lpSpotTitle;
+
+  /// No description provided for @lpSpotBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખરીદતાં પહેલાં આટલું જુઓ.'**
+  String get lpSpotBody;
+
+  /// No description provided for @lpTastesTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઘરે લઈ જવાના સ્વાદ'**
+  String get lpTastesTitle;
+
+  /// No description provided for @lpTastesBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટકી રહે તેવી વાનગીઓ, ભેટ આપવા માટે.'**
+  String get lpTastesBody;
+
+  /// No description provided for @lpQuizTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાંની વસ્તુ?'**
+  String get lpQuizTitle;
+
+  /// No description provided for @lpQuizBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'વસ્તુ જુઓ અને તે ક્યાં બને છે તે ઓળખો.'**
+  String get lpQuizBody;
+
+  /// No description provided for @lpQuizDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતની હાટ હવે તમારી જાણીતી છે!'**
+  String get lpQuizDone;
+
+  /// No description provided for @lpSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ વસ્તુ રહી ગઈ છે?'**
+  String get lpSuggestTitle;
+
+  /// No description provided for @lpSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ગામ કે શહેરની ખાસ વસ્તુ વિશે અમને જણાવો. ચકાસણી પછી ઉમેરીશું.'**
+  String get lpSuggestBody;
+
+  /// No description provided for @lpOnlyGi.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફક્ત GI'**
+  String get lpOnlyGi;
+
+  /// No description provided for @lpNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ વસ્તુ નથી'**
+  String get lpNoMatch;
+
+  /// No description provided for @lpFactKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકાર'**
+  String get lpFactKind;
+
+  /// No description provided for @lpFactGi.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભૌગોલિક સંકેત'**
+  String get lpFactGi;
+
+  /// No description provided for @lpFactHolder.
+  ///
+  /// In gu, this message translates to:
+  /// **'GI કોની પાસે'**
+  String get lpFactHolder;
+
+  /// No description provided for @lpFactTown.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાં બને છે'**
+  String get lpFactTown;
+
+  /// No description provided for @lpFactDistrict.
+  ///
+  /// In gu, this message translates to:
+  /// **'જિલ્લો'**
+  String get lpFactDistrict;
+
+  /// No description provided for @lpFactMakers.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણ બનાવે છે'**
+  String get lpFactMakers;
+
+  /// No description provided for @lpFactSince.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેટલું જૂનું'**
+  String get lpFactSince;
+
+  /// No description provided for @lpFactSeason.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઋતુ'**
+  String get lpFactSeason;
+
+  /// No description provided for @lpMaterials.
+  ///
+  /// In gu, this message translates to:
+  /// **'શેમાંથી બને છે'**
+  String get lpMaterials;
+
+  /// No description provided for @lpSteps.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેવી રીતે બને છે'**
+  String get lpSteps;
+
+  /// No description provided for @lpUses.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉપયોગ'**
+  String get lpUses;
+
+  /// No description provided for @lpBuy.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાંથી લેવું કે જોવું'**
+  String get lpBuy;
+
+  /// No description provided for @lpLinks.
+  ///
+  /// In gu, this message translates to:
+  /// **'આની સાથે જોડાયેલું'**
+  String get lpLinks;
+
+  /// No description provided for @lpSameRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ જ પ્રદેશની બીજી વસ્તુઓ'**
+  String get lpSameRegion;
+
+  /// No description provided for @lpSameKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ જ પ્રકારની બીજી વસ્તુઓ'**
+  String get lpSameKind;
+
+  /// No description provided for @lpGiNumber.
+  ///
+  /// In gu, this message translates to:
+  /// **'GI નં. {number}'**
+  String lpGiNumber(String number);
+
+  /// No description provided for @lpSeasonTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'{month}માં મળે'**
+  String lpSeasonTitle(String month);
+
+  /// No description provided for @lpQuizQuestion.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name} ક્યાં બને છે?'**
+  String lpQuizQuestion(String name);
+
+  /// No description provided for @lpStatProducts.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} વસ્તુઓ}}'**
+  String lpStatProducts(int count);
+
+  /// No description provided for @lpStatGi.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} GI}}'**
+  String lpStatGi(int count);
 }
 
 class _AppLocalizationsDelegate

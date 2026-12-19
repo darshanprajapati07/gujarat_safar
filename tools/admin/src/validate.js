@@ -1,6 +1,6 @@
 'use strict';
 
-const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, PS_FIELDS, ST_FIELDS, UNITS } = require('./schema');
+const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, LP_FIELDS, PS_FIELDS, ST_FIELDS, UNITS } = require('./schema');
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const MAX_TEXT = 20000;
@@ -462,6 +462,29 @@ function checkPl(clean, at, errors) {
   }
 }
 
+/** Local product details: only on local products; a GI year needs its number. */
+function checkLp(clean, at, errors) {
+  if (clean.category !== 'localProducts') {
+    const stray = LP_FIELDS.filter((f) => f in clean);
+    if (stray.length) errors.push(`${at}: ${stray.join(', ')} only for category "localProducts"`);
+    return;
+  }
+  if (clean.lpGiNo !== undefined && !(clean.lpGiNo > 0)) {
+    errors.push(`${at}.lpGiNo: the GI application number is a positive number`);
+  }
+  if ((clean.lpGiYear !== undefined || clean.lpGiHolder !== undefined) && clean.lpGiNo === undefined) {
+    errors.push(`${at}.lpGiYear: give lpGiNo, the GI application number, too`);
+  }
+  // India's GI Act came into force in 2003; the registry's first
+  // certificates are from 2004.
+  if (clean.lpGiYear !== undefined && clean.lpGiYear < 2004) {
+    errors.push(`${at}.lpGiYear: GI certificates in India start in 2004`);
+  }
+  if (clean.lpMonths && clean.lpMonths.some((m) => m < 1 || m > 12)) {
+    errors.push(`${at}.lpMonths: months are 1 (January) to 12 (December)`);
+  }
+}
+
 /** People & stories details belong to category "people"; a book has no years of life. */
 function checkPs(clean, at, errors) {
   if (clean.category !== 'people') {
@@ -566,6 +589,7 @@ function validateDoc(collection, id, raw) {
   if (collection === 'culture') checkFest(clean, at, errors);
   if (collection === 'culture') checkHer(clean, at, errors);
   if (collection === 'culture') checkPl(clean, at, errors);
+  if (collection === 'culture') checkLp(clean, at, errors);
   if (collection === 'culture') checkPs(clean, at, errors);
   if (collection === 'stories') checkTale(clean, at, errors);
   return { errors, clean };

@@ -124,6 +124,21 @@ const HER_FIELDS = [
   'herStyle', 'herMaterial', 'herCity', 'herRegion', 'herLat', 'herLng', 'herFeatures', 'herFacts',
   'herStories', 'herTips', 'herLinks', 'herMotif',
 ];
+// Local products (lib/models/local_product_info.dart): keep in step.
+const LP_KINDS = [
+  'weave', 'embroidery', 'print', 'painting', 'wood', 'stone', 'metal', 'clay', 'beads', 'leather',
+  'paper', 'farm', 'spice', 'natural', 'industry',
+];
+const LP_MOTIFS = [
+  'ikat', 'bandhani', 'ajrakh', 'mirror', 'shawl', 'block', 'lacquer', 'agate', 'diamond', 'marble',
+  'mango', 'wheat', 'dates', 'chikoo', 'seeds', 'cotton', 'pot', 'horse', 'bell', 'kite', 'beads',
+  'mojari', 'clock', 'salt', 'brass',
+];
+const LP_FIELDS = [
+  'lpKind', 'lpGiNo', 'lpGiYear', 'lpGiHolder', 'lpTown', 'lpDistrict', 'lpRegion', 'lpMakers',
+  'lpSince', 'lpMaterials', 'lpSteps', 'lpSpot', 'lpUses', 'lpMonths', 'lpFacts', 'lpBuy', 'lpLinks',
+  'lpMotif',
+];
 // Places (lib/models/place_info.dart): keep in step.
 const PL_KINDS = [
   'beach', 'island', 'hill', 'waterfall', 'lake', 'dam', 'wildlife', 'birds', 'desert', 'pilgrim',
@@ -323,6 +338,27 @@ const SCHEMAS = {
       herTips: 'texts',
       herLinks: refs('culture'),
       herMotif: oneOf(...HER_MOTIFS),
+      // Only for local products (category 'localProducts'): LP_FIELDS. All
+      // optional. lpGiNo is the GI Registry application number, lpGiYear the
+      // year its certificate was issued.
+      lpKind: oneOf(...LP_KINDS),
+      lpGiNo: 'int',
+      lpGiYear: 'pastYear',
+      lpGiHolder: 'text',
+      lpTown: 'text',
+      lpDistrict: 'text',
+      lpRegion: oneOf(...REGIONS),
+      lpMakers: 'text',
+      lpSince: 'text',
+      lpMaterials: 'texts',
+      lpSteps: 'texts',
+      lpSpot: 'texts',
+      lpUses: 'texts',
+      lpMonths: 'ints',
+      lpFacts: 'texts',
+      lpBuy: 'texts',
+      lpLinks: refs('culture'),
+      lpMotif: oneOf(...LP_MOTIFS),
       // Only for places (category 'places'): PL_FIELDS. All optional.
       plKind: oneOf(...PL_KINDS),
       plBadges: manyOf(...PL_BADGES),
@@ -671,5 +707,5 @@ function refFields(collection) {
 
 module.exports = {
   SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
-  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, PS_FIELDS, ST_FIELDS, GUJ_MONTHS, UNITS, refFields,
+  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, LP_FIELDS, PS_FIELDS, ST_FIELDS, GUJ_MONTHS, UNITS, refFields,
 };
