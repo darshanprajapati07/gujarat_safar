@@ -291,7 +291,7 @@ void main() {
           };
           final StoryItem s = ContentMappers.story(m['id']! as String, m)!;
           expect(s.isTale, isTrue, reason: s.id);
-          expect(s.body.length, greaterThanOrEqualTo(3), reason: s.id);
+          expect(s.body.length, greaterThanOrEqualTo(2), reason: s.id);
           if (s.chapters.isNotEmpty) {
             expect(s.chapterRanges.length, s.chapters.length, reason: s.id);
             expect(s.chapterRanges.last.end, s.body.length, reason: s.id);

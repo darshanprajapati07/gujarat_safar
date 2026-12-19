@@ -494,8 +494,32 @@ class _Paragraph extends StatelessWidget {
   /// A paragraph that is only a decoration: stars, flowers, dashes.
   bool get _ornament => !RegExp(r'[઀-૿A-Za-z0-9]').hasMatch(text);
 
+  /// A section number the book prints on its own line ("૨", "(૩)").
+  bool get _section =>
+      RegExp(r'^[\[(]?[\u0AE6-\u0AEF0-9]{1,3}[\])]?\.?$').hasMatch(text.trim());
+
   @override
   Widget build(BuildContext context) {
+    if (_section) {
+      return Padding(
+        padding: const EdgeInsets.symmetric(vertical: AppSpacing.md),
+        child: Row(
+          children: <Widget>[
+            const Expanded(child: Divider(color: AppColors.gold)),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: AppSpacing.sm),
+              child: Text(
+                text.trim(),
+                style: AppTextStyles.heritageH3.copyWith(
+                  color: AppColors.maroon,
+                ),
+              ),
+            ),
+            const Expanded(child: Divider(color: AppColors.gold)),
+          ],
+        ),
+      );
+    }
     if (_ornament) {
       return const Padding(
         padding: EdgeInsets.symmetric(vertical: AppSpacing.sm),

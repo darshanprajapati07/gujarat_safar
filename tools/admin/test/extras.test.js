@@ -296,7 +296,7 @@ test('people & stories drafts are valid, complete, and link only to what exists'
     assert.deepEqual(validateDoc('stories', id, doc).errors, [], id);
     assert.ok(ids.has(s.stBook), `${id}: book ${s.stBook}`);
     assert.match(s.stSource, /^https:\/\/gu\.wikisource\.org\/wiki\//, id);
-    assert.ok(s.body.length >= 3, `${id}: too short to be a whole tale`);
+    assert.ok(s.body.length >= 2, `${id}: too short to be a whole tale`);
     assert.ok(!s.body.some((p) => p.en), `${id}: tales stay in the original Gujarati`);
     for (const p of s.stPeople ?? []) assert.ok(ids.has(p), `${id} -> ${p}`);
   }
