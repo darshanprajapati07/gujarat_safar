@@ -31,6 +31,10 @@ import '../../features/heritage/presentation/heritage_list_screen.dart';
 import '../../features/heritage/presentation/heritage_quiz_screen.dart';
 import '../../features/heritage/presentation/heritage_screen.dart';
 import '../../models/heritage_info.dart';
+import '../../models/place_info.dart';
+import '../../features/places/presentation/places_list_screen.dart';
+import '../../features/places/presentation/places_quiz_screen.dart';
+import '../../features/places/presentation/places_screen.dart';
 import '../../features/festivals/presentation/festival_quiz_screen.dart';
 import '../../features/festivals/presentation/festivals_screen.dart';
 import '../../models/festival_info.dart';
@@ -187,6 +191,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                       CultureCategory.literature => const LiteratureScreen(),
                       CultureCategory.festivals => const FestivalsScreen(),
                       CultureCategory.heritage => const HeritageScreen(),
+                      CultureCategory.places => const PlacesScreen(),
                       final CultureCategory c => CategoryScreen(category: c),
                     }),
               ),
@@ -307,6 +312,29 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
             focusSearch: state.uri.queryParameters['search'] == '1',
           ),
         ),
+      ),
+      GoRoute(
+        path: AppRoutes.placesListRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          PlacesListScreen(
+            kind: PlKind.values.asNameMap()[state.uri.queryParameters['kind']],
+            badge: PlBadge.values
+                .asNameMap()[state.uri.queryParameters['badge']],
+            month: switch (int.tryParse(
+              state.uri.queryParameters['month'] ?? '',
+            )) {
+              final int m when m >= 1 && m <= 12 => m,
+              _ => null,
+            },
+            focusSearch: state.uri.queryParameters['search'] == '1',
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.placesQuiz,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const PlacesQuizScreen()),
       ),
       GoRoute(
         path: AppRoutes.heritageQuiz,

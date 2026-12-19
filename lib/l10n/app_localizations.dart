@@ -9085,6 +9085,624 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'રસ્તો જુઓ'**
   String get herDirections;
+
+  /// No description provided for @plHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત, સ્થળે સ્થળે'**
+  String get plHeroTitle;
+
+  /// No description provided for @plHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કચ્છના સફેદ રણથી ડાંગનાં જંગલો, ગીરના સાવજથી સાગરકાંઠાનાં બંદરો અને ડુંગરે બેઠેલી માતાજી સુધી: ક્યાં જવું, ક્યારે જવું, કેવી રીતે પહોંચવું.'**
+  String get plHeroBody;
+
+  /// No description provided for @plStatPlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} સ્થળ} =1{1 સ્થળ} other{{n} સ્થળ}}'**
+  String plStatPlaces(int n);
+
+  /// No description provided for @plStatDistricts.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} જિલ્લા} =1{1 જિલ્લો} other{{n} જિલ્લા}}'**
+  String plStatDistricts(int n);
+
+  /// No description provided for @plSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરિયો, ડુંગર, મંદિર, શહેર કે જિલ્લો શોધો'**
+  String get plSearchHint;
+
+  /// No description provided for @plAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાં સ્થળ'**
+  String get plAll;
+
+  /// No description provided for @plKindsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મન શું કહે છે?'**
+  String get plKindsTitle;
+
+  /// No description provided for @plKindsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરિયો, ડુંગર, જંગલ કે મંદિર: પસંદ કરો.'**
+  String get plKindsBody;
+
+  /// No description provided for @plMonthTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યારે જવું?'**
+  String get plMonthTitle;
+
+  /// No description provided for @plMonthBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'મહિનો પસંદ કરો: એ સમયે જે સ્થળ સૌથી સુંદર હોય એ દેખાશે.'**
+  String get plMonthBody;
+
+  /// No description provided for @plMonthNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મહિના માટે હજી કોઈ સ્થળની નોંધ નથી.'**
+  String get plMonthNone;
+
+  /// No description provided for @plNow.
+  ///
+  /// In gu, this message translates to:
+  /// **'હમણાં'**
+  String get plNow;
+
+  /// No description provided for @plGoodInTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'{month}માં જવા જેવાં'**
+  String plGoodInTitle(String month);
+
+  /// No description provided for @plWondersTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતનાં અજાયબ સ્થળ'**
+  String get plWondersTitle;
+
+  /// No description provided for @plWondersBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'જીવનમાં એક વાર તો જોવાં જ જોઈએ.'**
+  String get plWondersBody;
+
+  /// No description provided for @plBadgesTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓળખ અને સન્માન'**
+  String get plBadgesTitle;
+
+  /// No description provided for @plBadgesBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'નેશનલ પાર્ક, રામસર સરોવર, જ્યોતિર્લિંગ: દરેકનો અર્થ અને ગુજરાતમાં ક્યાં ક્યાં.'**
+  String get plBadgesBody;
+
+  /// No description provided for @plMapTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'નકશા પર ગુજરાત'**
+  String get plMapTitle;
+
+  /// No description provided for @plMapBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટપકું દબાવો: સ્થળ ખૂલશે. રંગ સ્થળનો પ્રકાર બતાવે છે.'**
+  String get plMapBody;
+
+  /// No description provided for @plFromTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા શહેરથી કેટલું દૂર?'**
+  String get plFromTitle;
+
+  /// No description provided for @plFromBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'શહેર પસંદ કરો: એક દિવસની સહેલ, શનિ-રવિ કે લાંબી યાત્રા.'**
+  String get plFromBody;
+
+  /// No description provided for @plFromNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ અંતરમાં હજી કોઈ સ્થળ નથી.'**
+  String get plFromNone;
+
+  /// No description provided for @plReachDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક દિવસ (૬૦ કિ.મી. સુધી)'**
+  String get plReachDay;
+
+  /// No description provided for @plReachWeekend.
+  ///
+  /// In gu, this message translates to:
+  /// **'શનિ-રવિ (૧૫૦ કિ.મી. સુધી)'**
+  String get plReachWeekend;
+
+  /// No description provided for @plReachLonger.
+  ///
+  /// In gu, this message translates to:
+  /// **'લાંબી યાત્રા'**
+  String get plReachLonger;
+
+  /// No description provided for @plCrowFlies.
+  ///
+  /// In gu, this message translates to:
+  /// **'અંતર સીધી લીટીમાં છે; રસ્તે થોડું વધારે થશે.'**
+  String get plCrowFlies;
+
+  /// No description provided for @plRegionsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ પ્રમાણે'**
+  String get plRegionsTitle;
+
+  /// No description provided for @plEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળોનાં પાનાં તૈયાર થઈ રહ્યાં છે'**
+  String get plEmptyTitle;
+
+  /// No description provided for @plEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક સ્થળ સ્રોત સાથે ચકાસીને ઉમેરાય છે. થોડા સમય પછી ફરી જુઓ.'**
+  String get plEmptyBody;
+
+  /// No description provided for @plNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ સ્થળ નથી.'**
+  String get plNoMatch;
+
+  /// No description provided for @plFilterAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાં'**
+  String get plFilterAll;
+
+  /// No description provided for @plFilterAnyMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ પણ મહિનો'**
+  String get plFilterAnyMonth;
+
+  /// No description provided for @plGroupKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકાર પ્રમાણે'**
+  String get plGroupKind;
+
+  /// No description provided for @plGroupRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ પ્રમાણે'**
+  String get plGroupRegion;
+
+  /// No description provided for @plGroupName.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક થી જ્ઞ'**
+  String get plGroupName;
+
+  /// No description provided for @plSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ગામનું સ્થળ બાકી છે?'**
+  String get plSuggestTitle;
+
+  /// No description provided for @plSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ધોધ, તળાવ, ડુંગર, દરિયાકાંઠો કે માતાજીનું સ્થાનક: અમને જણાવો. ચકાસીને ઉમેરીશું.'**
+  String get plSuggestBody;
+
+  /// No description provided for @plQuizTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કયો જિલ્લો?'**
+  String get plQuizTitle;
+
+  /// No description provided for @plQuizBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળ જુઓ, એનો જિલ્લો ઓળખો.'**
+  String get plQuizBody;
+
+  /// No description provided for @plQuizQuestion.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name} કયા જિલ્લામાં છે?'**
+  String plQuizQuestion(String name);
+
+  /// No description provided for @plQuizWrong.
+  ///
+  /// In gu, this message translates to:
+  /// **'એ તો {city} જિલ્લામાં છે.'**
+  String plQuizWrong(String city);
+
+  /// No description provided for @plQuizDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાબાશ! તમે ગુજરાતને ઓળખો છો.'**
+  String get plQuizDone;
+
+  /// No description provided for @plKindBeach.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરિયાકાંઠા'**
+  String get plKindBeach;
+
+  /// No description provided for @plKindIsland.
+  ///
+  /// In gu, this message translates to:
+  /// **'બેટ'**
+  String get plKindIsland;
+
+  /// No description provided for @plKindHill.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડુંગર અને ગિરિમથક'**
+  String get plKindHill;
+
+  /// No description provided for @plKindWaterfall.
+  ///
+  /// In gu, this message translates to:
+  /// **'ધોધ'**
+  String get plKindWaterfall;
+
+  /// No description provided for @plKindLake.
+  ///
+  /// In gu, this message translates to:
+  /// **'સરોવર અને તળાવ'**
+  String get plKindLake;
+
+  /// No description provided for @plKindDam.
+  ///
+  /// In gu, this message translates to:
+  /// **'બંધ'**
+  String get plKindDam;
+
+  /// No description provided for @plKindWildlife.
+  ///
+  /// In gu, this message translates to:
+  /// **'વન અને વન્યજીવ'**
+  String get plKindWildlife;
+
+  /// No description provided for @plKindBirds.
+  ///
+  /// In gu, this message translates to:
+  /// **'પક્ષી અભયારણ્ય'**
+  String get plKindBirds;
+
+  /// No description provided for @plKindDesert.
+  ///
+  /// In gu, this message translates to:
+  /// **'રણ'**
+  String get plKindDesert;
+
+  /// No description provided for @plKindPilgrim.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રાધામ'**
+  String get plKindPilgrim;
+
+  /// No description provided for @plKindCity.
+  ///
+  /// In gu, this message translates to:
+  /// **'શહેર'**
+  String get plKindCity;
+
+  /// No description provided for @plKindVillage.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગામડાં'**
+  String get plKindVillage;
+
+  /// No description provided for @plKindMuseum.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંગ્રહાલય'**
+  String get plKindMuseum;
+
+  /// No description provided for @plKindGarden.
+  ///
+  /// In gu, this message translates to:
+  /// **'બાગ અને પ્રાણીસંગ્રહાલય'**
+  String get plKindGarden;
+
+  /// No description provided for @plKindLandmark.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવાં સીમાચિહ્ન'**
+  String get plKindLandmark;
+
+  /// No description provided for @plKindOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજાં'**
+  String get plKindOther;
+
+  /// No description provided for @plBadgeNationalPark.
+  ///
+  /// In gu, this message translates to:
+  /// **'નેશનલ પાર્ક'**
+  String get plBadgeNationalPark;
+
+  /// No description provided for @plBadgeNationalParkAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'જંગલ અને વન્યજીવને ભારતમાં મળતું સૌથી ઊંચું રક્ષણ.'**
+  String get plBadgeNationalParkAbout;
+
+  /// No description provided for @plBadgeSanctuary.
+  ///
+  /// In gu, this message translates to:
+  /// **'અભયારણ્ય'**
+  String get plBadgeSanctuary;
+
+  /// No description provided for @plBadgeSanctuaryAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'વન્યજીવ કે પક્ષીઓ માટે રક્ષિત વિસ્તાર.'**
+  String get plBadgeSanctuaryAbout;
+
+  /// No description provided for @plBadgeRamsar.
+  ///
+  /// In gu, this message translates to:
+  /// **'રામસર સ્થળ'**
+  String get plBadgeRamsar;
+
+  /// No description provided for @plBadgeRamsarAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'૧૯૭૧ના રામસર કરાર હેઠળ આંતરરાષ્ટ્રીય મહત્ત્વની ભીની ભૂમિ.'**
+  String get plBadgeRamsarAbout;
+
+  /// No description provided for @plBadgeBlueFlag.
+  ///
+  /// In gu, this message translates to:
+  /// **'બ્લૂ ફ્લેગ'**
+  String get plBadgeBlueFlag;
+
+  /// No description provided for @plBadgeBlueFlagAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચોખ્ખા અને સલામત દરિયાકાંઠાને મળતું આંતરરાષ્ટ્રીય પ્રમાણપત્ર.'**
+  String get plBadgeBlueFlagAbout;
+
+  /// No description provided for @plBadgeJyotirlinga.
+  ///
+  /// In gu, this message translates to:
+  /// **'જ્યોતિર્લિંગ'**
+  String get plBadgeJyotirlinga;
+
+  /// No description provided for @plBadgeJyotirlingaAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'શિવનાં બાર જ્યોતિર્લિંગમાંનું એક.'**
+  String get plBadgeJyotirlingaAbout;
+
+  /// No description provided for @plBadgeShaktiPeeth.
+  ///
+  /// In gu, this message translates to:
+  /// **'શક્તિપીઠ'**
+  String get plBadgeShaktiPeeth;
+
+  /// No description provided for @plBadgeShaktiPeethAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'માતાજીનું પીઠ; પરંપરા કહે છે કે અહીં સતીના દેહનો અંશ પડ્યો.'**
+  String get plBadgeShaktiPeethAbout;
+
+  /// No description provided for @plBadgeCharDham.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચાર ધામ'**
+  String get plBadgeCharDham;
+
+  /// No description provided for @plBadgeCharDhamAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'બદ્રીનાથ, દ્વારકા, પુરી અને રામેશ્વરમ: ચાર પવિત્ર ધામમાંનું એક.'**
+  String get plBadgeCharDhamAbout;
+
+  /// No description provided for @plBadgeConservationReserve.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંરક્ષિત અનામત'**
+  String get plBadgeConservationReserve;
+
+  /// No description provided for @plBadgeConservationReserveAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'સરકારે વન્યજીવ માટે સાચવેલી જમીન.'**
+  String get plBadgeConservationReserveAbout;
+
+  /// No description provided for @plMonth1.
+  ///
+  /// In gu, this message translates to:
+  /// **'જાન્યુ'**
+  String get plMonth1;
+
+  /// No description provided for @plMonth2.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફેબ્રુ'**
+  String get plMonth2;
+
+  /// No description provided for @plMonth3.
+  ///
+  /// In gu, this message translates to:
+  /// **'માર્ચ'**
+  String get plMonth3;
+
+  /// No description provided for @plMonth4.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપ્રિલ'**
+  String get plMonth4;
+
+  /// No description provided for @plMonth5.
+  ///
+  /// In gu, this message translates to:
+  /// **'મે'**
+  String get plMonth5;
+
+  /// No description provided for @plMonth6.
+  ///
+  /// In gu, this message translates to:
+  /// **'જૂન'**
+  String get plMonth6;
+
+  /// No description provided for @plMonth7.
+  ///
+  /// In gu, this message translates to:
+  /// **'જુલાઈ'**
+  String get plMonth7;
+
+  /// No description provided for @plMonth8.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઑગ'**
+  String get plMonth8;
+
+  /// No description provided for @plMonth9.
+  ///
+  /// In gu, this message translates to:
+  /// **'સપ્ટે'**
+  String get plMonth9;
+
+  /// No description provided for @plMonth10.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઑક્ટો'**
+  String get plMonth10;
+
+  /// No description provided for @plMonth11.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવે'**
+  String get plMonth11;
+
+  /// No description provided for @plMonth12.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડિસે'**
+  String get plMonth12;
+
+  /// No description provided for @plFactsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક નજરે'**
+  String get plFactsTitle;
+
+  /// No description provided for @plFactKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકાર'**
+  String get plFactKind;
+
+  /// No description provided for @plFactCity.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગામ / શહેર'**
+  String get plFactCity;
+
+  /// No description provided for @plFactDistrict.
+  ///
+  /// In gu, this message translates to:
+  /// **'જિલ્લો'**
+  String get plFactDistrict;
+
+  /// No description provided for @plFactRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get plFactRegion;
+
+  /// No description provided for @plFactHeight.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઊંચાઈ'**
+  String get plFactHeight;
+
+  /// No description provided for @plFactArea.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિસ્તાર'**
+  String get plFactArea;
+
+  /// No description provided for @plMetres.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરિયાની સપાટીથી {n} મીટર'**
+  String plMetres(String n);
+
+  /// No description provided for @plSqKm.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n} ચો. કિ.મી.'**
+  String plSqKm(String n);
+
+  /// No description provided for @plBestMonths.
+  ///
+  /// In gu, this message translates to:
+  /// **'જવાનો સારો સમય'**
+  String get plBestMonths;
+
+  /// No description provided for @plBestNowYes.
+  ///
+  /// In gu, this message translates to:
+  /// **'અત્યારે જવાનો સારો સમય છે'**
+  String get plBestNowYes;
+
+  /// No description provided for @plBestMonthsSaid.
+  ///
+  /// In gu, this message translates to:
+  /// **'જવાનો સારો સમય: {months}'**
+  String plBestMonthsSaid(String months);
+
+  /// No description provided for @plThingsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું કરવું, શું જોવું'**
+  String get plThingsTitle;
+
+  /// No description provided for @plReachTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેવી રીતે પહોંચવું'**
+  String get plReachTitle;
+
+  /// No description provided for @plNearby.
+  ///
+  /// In gu, this message translates to:
+  /// **'નજીકનાં સ્થળ'**
+  String get plNearby;
+
+  /// No description provided for @plNearbyHeritage.
+  ///
+  /// In gu, this message translates to:
+  /// **'નજીકનો વારસો'**
+  String get plNearbyHeritage;
+
+  /// No description provided for @plSameKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'આવાં બીજાં સ્થળ'**
+  String get plSameKind;
 }
 
 class _AppLocalizationsDelegate

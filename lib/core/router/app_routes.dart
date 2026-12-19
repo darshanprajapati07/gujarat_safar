@@ -5,6 +5,7 @@ import '../../models/region.dart';
 import '../../features/suggestions/domain/suggestion.dart';
 import '../../models/festival_info.dart';
 import '../../models/heritage_info.dart';
+import '../../models/place_info.dart';
 import '../../models/literature_info.dart';
 
 /// Route paths. Add new screens here, never as string literals in widgets.
@@ -88,6 +89,25 @@ abstract final class AppRoutes {
     }.nullIfEmpty,
   ).toString();
   static const String heritageQuiz = '/heritage/quiz';
+
+  // Places: every place (optionally of one kind, with a badge, good in a
+  // month, or with search open), and the "which district?" quiz.
+  static const String placesListRoute = '/places/list';
+  static String placesList({
+    PlKind? kind,
+    PlBadge? badge,
+    int? month,
+    bool search = false,
+  }) => Uri(
+    path: placesListRoute,
+    queryParameters: <String, String>{
+      'kind': ?kind?.name,
+      'badge': ?badge?.name,
+      'month': ?month?.toString(),
+      if (search) 'search': '1',
+    }.nullIfEmpty,
+  ).toString();
+  static const String placesQuiz = '/places/quiz';
 
   static const String musicSingers = '$music/singers';
   static const String musicLibrary = '$music/library';

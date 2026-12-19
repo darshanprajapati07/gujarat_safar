@@ -5224,4 +5224,360 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get herDirections => 'Directions';
+
+  @override
+  String get plHeroTitle => 'Gujarat, place by place';
+
+  @override
+  String get plHeroBody =>
+      'From the white Rann of Kutch to the forests of the Dangs, from the lions of Gir to the ports on the coast and the goddess on her hill: where to go, when to go and how to get there.';
+
+  @override
+  String plStatPlaces(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n places',
+      one: '1 place',
+      zero: '$n places',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String plStatDistricts(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n districts',
+      one: '1 district',
+      zero: '$n districts',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get plSearchHint => 'Search a beach, hill, temple, town or district';
+
+  @override
+  String get plAll => 'All places';
+
+  @override
+  String get plKindsTitle => 'What do you feel like?';
+
+  @override
+  String get plKindsBody =>
+      'The sea, the hills, the forest or a temple: pick one.';
+
+  @override
+  String get plMonthTitle => 'When to go';
+
+  @override
+  String get plMonthBody =>
+      'Pick a month to see the places at their best then.';
+
+  @override
+  String get plMonthNone => 'No place is noted for this month yet.';
+
+  @override
+  String get plNow => 'now';
+
+  @override
+  String plGoodInTitle(String month) {
+    return 'Good in $month';
+  }
+
+  @override
+  String get plWondersTitle => 'Gujarat\'s wonders';
+
+  @override
+  String get plWondersBody => 'Worth seeing at least once in a lifetime.';
+
+  @override
+  String get plBadgesTitle => 'Known and honoured as';
+
+  @override
+  String get plBadgesBody =>
+      'National parks, Ramsar wetlands, Jyotirlingas: what each means and where they are in Gujarat.';
+
+  @override
+  String get plMapTitle => 'Gujarat on the map';
+
+  @override
+  String get plMapBody =>
+      'Tap a dot to open the place. The colour shows its kind.';
+
+  @override
+  String get plFromTitle => 'How far from your city?';
+
+  @override
+  String get plFromBody =>
+      'Pick a city: a day out, a weekend or a longer trip.';
+
+  @override
+  String get plFromNone => 'No place in this range yet.';
+
+  @override
+  String get plReachDay => 'Day out (to 60 km)';
+
+  @override
+  String get plReachWeekend => 'Weekend (to 150 km)';
+
+  @override
+  String get plReachLonger => 'Longer trip';
+
+  @override
+  String get plCrowFlies =>
+      'Distances are in a straight line; by road it is further.';
+
+  @override
+  String get plRegionsTitle => 'Region by region';
+
+  @override
+  String get plEmptyTitle => 'The places are being prepared';
+
+  @override
+  String get plEmptyBody =>
+      'Every place is checked against its sources before it appears. Look again soon.';
+
+  @override
+  String get plNoMatch => 'No place matches this choice.';
+
+  @override
+  String get plFilterAll => 'All';
+
+  @override
+  String get plFilterAnyMonth => 'Any month';
+
+  @override
+  String get plGroupKind => 'By kind';
+
+  @override
+  String get plGroupRegion => 'By region';
+
+  @override
+  String get plGroupName => 'A to Z';
+
+  @override
+  String get plSuggestTitle => 'Is a place near you missing?';
+
+  @override
+  String get plSuggestBody =>
+      'A waterfall, a lake, a hill, a beach or a shrine: tell us. We will check it and add it.';
+
+  @override
+  String get plQuizTitle => 'Which district?';
+
+  @override
+  String get plQuizBody => 'See the place, name its district.';
+
+  @override
+  String plQuizQuestion(String name) {
+    return 'Which district is $name in?';
+  }
+
+  @override
+  String plQuizWrong(String city) {
+    return 'It is in $city district.';
+  }
+
+  @override
+  String get plQuizDone => 'Well done: you know Gujarat.';
+
+  @override
+  String get plKindBeach => 'Beaches';
+
+  @override
+  String get plKindIsland => 'Islands';
+
+  @override
+  String get plKindHill => 'Hills';
+
+  @override
+  String get plKindWaterfall => 'Waterfalls';
+
+  @override
+  String get plKindLake => 'Lakes';
+
+  @override
+  String get plKindDam => 'Dams';
+
+  @override
+  String get plKindWildlife => 'Forests and wildlife';
+
+  @override
+  String get plKindBirds => 'Birds and wetlands';
+
+  @override
+  String get plKindDesert => 'The Rann';
+
+  @override
+  String get plKindPilgrim => 'Pilgrim places';
+
+  @override
+  String get plKindCity => 'Cities';
+
+  @override
+  String get plKindVillage => 'Villages';
+
+  @override
+  String get plKindMuseum => 'Museums';
+
+  @override
+  String get plKindGarden => 'Gardens and zoos';
+
+  @override
+  String get plKindLandmark => 'Landmarks';
+
+  @override
+  String get plKindOther => 'Other places';
+
+  @override
+  String get plBadgeNationalPark => 'National park';
+
+  @override
+  String get plBadgeNationalParkAbout =>
+      'The highest protection India gives a forest and its animals.';
+
+  @override
+  String get plBadgeSanctuary => 'Sanctuary';
+
+  @override
+  String get plBadgeSanctuaryAbout =>
+      'An area protected for wild animals or birds.';
+
+  @override
+  String get plBadgeRamsar => 'Ramsar site';
+
+  @override
+  String get plBadgeRamsarAbout =>
+      'A wetland of international importance under the Ramsar Convention of 1971.';
+
+  @override
+  String get plBadgeBlueFlag => 'Blue Flag';
+
+  @override
+  String get plBadgeBlueFlagAbout =>
+      'An international certificate for clean, safe beaches.';
+
+  @override
+  String get plBadgeJyotirlinga => 'Jyotirlinga';
+
+  @override
+  String get plBadgeJyotirlingaAbout =>
+      'One of the twelve Jyotirlingas of Shiva.';
+
+  @override
+  String get plBadgeShaktiPeeth => 'Shakti Peetha';
+
+  @override
+  String get plBadgeShaktiPeethAbout =>
+      'A seat of the Goddess; tradition says a part of Sati\'s body fell here.';
+
+  @override
+  String get plBadgeCharDham => 'Char Dham';
+
+  @override
+  String get plBadgeCharDhamAbout =>
+      'One of the four holy abodes: Badrinath, Dwarka, Puri and Rameswaram.';
+
+  @override
+  String get plBadgeConservationReserve => 'Conservation reserve';
+
+  @override
+  String get plBadgeConservationReserveAbout =>
+      'Land the government keeps for wildlife.';
+
+  @override
+  String get plMonth1 => 'Jan';
+
+  @override
+  String get plMonth2 => 'Feb';
+
+  @override
+  String get plMonth3 => 'Mar';
+
+  @override
+  String get plMonth4 => 'Apr';
+
+  @override
+  String get plMonth5 => 'May';
+
+  @override
+  String get plMonth6 => 'Jun';
+
+  @override
+  String get plMonth7 => 'Jul';
+
+  @override
+  String get plMonth8 => 'Aug';
+
+  @override
+  String get plMonth9 => 'Sep';
+
+  @override
+  String get plMonth10 => 'Oct';
+
+  @override
+  String get plMonth11 => 'Nov';
+
+  @override
+  String get plMonth12 => 'Dec';
+
+  @override
+  String get plFactsTitle => 'At a glance';
+
+  @override
+  String get plFactKind => 'Kind';
+
+  @override
+  String get plFactCity => 'Town';
+
+  @override
+  String get plFactDistrict => 'District';
+
+  @override
+  String get plFactRegion => 'Region';
+
+  @override
+  String get plFactHeight => 'Height';
+
+  @override
+  String get plFactArea => 'Area';
+
+  @override
+  String plMetres(String n) {
+    return '$n m above sea level';
+  }
+
+  @override
+  String plSqKm(String n) {
+    return '$n km²';
+  }
+
+  @override
+  String get plBestMonths => 'The best months to go';
+
+  @override
+  String get plBestNowYes => 'Now is a good time to go';
+
+  @override
+  String plBestMonthsSaid(String months) {
+    return 'Best months: $months';
+  }
+
+  @override
+  String get plThingsTitle => 'What to do and see';
+
+  @override
+  String get plReachTitle => 'How to get there';
+
+  @override
+  String get plNearby => 'Places nearby';
+
+  @override
+  String get plNearbyHeritage => 'Heritage nearby';
+
+  @override
+  String get plSameKind => 'More like this';
 }

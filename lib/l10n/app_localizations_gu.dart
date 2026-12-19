@@ -5148,4 +5148,356 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get herDirections => 'રસ્તો જુઓ';
+
+  @override
+  String get plHeroTitle => 'ગુજરાત, સ્થળે સ્થળે';
+
+  @override
+  String get plHeroBody =>
+      'કચ્છના સફેદ રણથી ડાંગનાં જંગલો, ગીરના સાવજથી સાગરકાંઠાનાં બંદરો અને ડુંગરે બેઠેલી માતાજી સુધી: ક્યાં જવું, ક્યારે જવું, કેવી રીતે પહોંચવું.';
+
+  @override
+  String plStatPlaces(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n સ્થળ',
+      one: '1 સ્થળ',
+      zero: '$n સ્થળ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String plStatDistricts(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n જિલ્લા',
+      one: '1 જિલ્લો',
+      zero: '$n જિલ્લા',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get plSearchHint => 'દરિયો, ડુંગર, મંદિર, શહેર કે જિલ્લો શોધો';
+
+  @override
+  String get plAll => 'બધાં સ્થળ';
+
+  @override
+  String get plKindsTitle => 'મન શું કહે છે?';
+
+  @override
+  String get plKindsBody => 'દરિયો, ડુંગર, જંગલ કે મંદિર: પસંદ કરો.';
+
+  @override
+  String get plMonthTitle => 'ક્યારે જવું?';
+
+  @override
+  String get plMonthBody =>
+      'મહિનો પસંદ કરો: એ સમયે જે સ્થળ સૌથી સુંદર હોય એ દેખાશે.';
+
+  @override
+  String get plMonthNone => 'આ મહિના માટે હજી કોઈ સ્થળની નોંધ નથી.';
+
+  @override
+  String get plNow => 'હમણાં';
+
+  @override
+  String plGoodInTitle(String month) {
+    return '$monthમાં જવા જેવાં';
+  }
+
+  @override
+  String get plWondersTitle => 'ગુજરાતનાં અજાયબ સ્થળ';
+
+  @override
+  String get plWondersBody => 'જીવનમાં એક વાર તો જોવાં જ જોઈએ.';
+
+  @override
+  String get plBadgesTitle => 'ઓળખ અને સન્માન';
+
+  @override
+  String get plBadgesBody =>
+      'નેશનલ પાર્ક, રામસર સરોવર, જ્યોતિર્લિંગ: દરેકનો અર્થ અને ગુજરાતમાં ક્યાં ક્યાં.';
+
+  @override
+  String get plMapTitle => 'નકશા પર ગુજરાત';
+
+  @override
+  String get plMapBody =>
+      'ટપકું દબાવો: સ્થળ ખૂલશે. રંગ સ્થળનો પ્રકાર બતાવે છે.';
+
+  @override
+  String get plFromTitle => 'તમારા શહેરથી કેટલું દૂર?';
+
+  @override
+  String get plFromBody =>
+      'શહેર પસંદ કરો: એક દિવસની સહેલ, શનિ-રવિ કે લાંબી યાત્રા.';
+
+  @override
+  String get plFromNone => 'આ અંતરમાં હજી કોઈ સ્થળ નથી.';
+
+  @override
+  String get plReachDay => 'એક દિવસ (૬૦ કિ.મી. સુધી)';
+
+  @override
+  String get plReachWeekend => 'શનિ-રવિ (૧૫૦ કિ.મી. સુધી)';
+
+  @override
+  String get plReachLonger => 'લાંબી યાત્રા';
+
+  @override
+  String get plCrowFlies => 'અંતર સીધી લીટીમાં છે; રસ્તે થોડું વધારે થશે.';
+
+  @override
+  String get plRegionsTitle => 'પ્રદેશ પ્રમાણે';
+
+  @override
+  String get plEmptyTitle => 'સ્થળોનાં પાનાં તૈયાર થઈ રહ્યાં છે';
+
+  @override
+  String get plEmptyBody =>
+      'દરેક સ્થળ સ્રોત સાથે ચકાસીને ઉમેરાય છે. થોડા સમય પછી ફરી જુઓ.';
+
+  @override
+  String get plNoMatch => 'આ પસંદગીમાં કોઈ સ્થળ નથી.';
+
+  @override
+  String get plFilterAll => 'બધાં';
+
+  @override
+  String get plFilterAnyMonth => 'કોઈ પણ મહિનો';
+
+  @override
+  String get plGroupKind => 'પ્રકાર પ્રમાણે';
+
+  @override
+  String get plGroupRegion => 'પ્રદેશ પ્રમાણે';
+
+  @override
+  String get plGroupName => 'ક થી જ્ઞ';
+
+  @override
+  String get plSuggestTitle => 'તમારા ગામનું સ્થળ બાકી છે?';
+
+  @override
+  String get plSuggestBody =>
+      'ધોધ, તળાવ, ડુંગર, દરિયાકાંઠો કે માતાજીનું સ્થાનક: અમને જણાવો. ચકાસીને ઉમેરીશું.';
+
+  @override
+  String get plQuizTitle => 'કયો જિલ્લો?';
+
+  @override
+  String get plQuizBody => 'સ્થળ જુઓ, એનો જિલ્લો ઓળખો.';
+
+  @override
+  String plQuizQuestion(String name) {
+    return '$name કયા જિલ્લામાં છે?';
+  }
+
+  @override
+  String plQuizWrong(String city) {
+    return 'એ તો $city જિલ્લામાં છે.';
+  }
+
+  @override
+  String get plQuizDone => 'શાબાશ! તમે ગુજરાતને ઓળખો છો.';
+
+  @override
+  String get plKindBeach => 'દરિયાકાંઠા';
+
+  @override
+  String get plKindIsland => 'બેટ';
+
+  @override
+  String get plKindHill => 'ડુંગર અને ગિરિમથક';
+
+  @override
+  String get plKindWaterfall => 'ધોધ';
+
+  @override
+  String get plKindLake => 'સરોવર અને તળાવ';
+
+  @override
+  String get plKindDam => 'બંધ';
+
+  @override
+  String get plKindWildlife => 'વન અને વન્યજીવ';
+
+  @override
+  String get plKindBirds => 'પક્ષી અભયારણ્ય';
+
+  @override
+  String get plKindDesert => 'રણ';
+
+  @override
+  String get plKindPilgrim => 'યાત્રાધામ';
+
+  @override
+  String get plKindCity => 'શહેર';
+
+  @override
+  String get plKindVillage => 'ગામડાં';
+
+  @override
+  String get plKindMuseum => 'સંગ્રહાલય';
+
+  @override
+  String get plKindGarden => 'બાગ અને પ્રાણીસંગ્રહાલય';
+
+  @override
+  String get plKindLandmark => 'નવાં સીમાચિહ્ન';
+
+  @override
+  String get plKindOther => 'બીજાં';
+
+  @override
+  String get plBadgeNationalPark => 'નેશનલ પાર્ક';
+
+  @override
+  String get plBadgeNationalParkAbout =>
+      'જંગલ અને વન્યજીવને ભારતમાં મળતું સૌથી ઊંચું રક્ષણ.';
+
+  @override
+  String get plBadgeSanctuary => 'અભયારણ્ય';
+
+  @override
+  String get plBadgeSanctuaryAbout => 'વન્યજીવ કે પક્ષીઓ માટે રક્ષિત વિસ્તાર.';
+
+  @override
+  String get plBadgeRamsar => 'રામસર સ્થળ';
+
+  @override
+  String get plBadgeRamsarAbout =>
+      '૧૯૭૧ના રામસર કરાર હેઠળ આંતરરાષ્ટ્રીય મહત્ત્વની ભીની ભૂમિ.';
+
+  @override
+  String get plBadgeBlueFlag => 'બ્લૂ ફ્લેગ';
+
+  @override
+  String get plBadgeBlueFlagAbout =>
+      'ચોખ્ખા અને સલામત દરિયાકાંઠાને મળતું આંતરરાષ્ટ્રીય પ્રમાણપત્ર.';
+
+  @override
+  String get plBadgeJyotirlinga => 'જ્યોતિર્લિંગ';
+
+  @override
+  String get plBadgeJyotirlingaAbout => 'શિવનાં બાર જ્યોતિર્લિંગમાંનું એક.';
+
+  @override
+  String get plBadgeShaktiPeeth => 'શક્તિપીઠ';
+
+  @override
+  String get plBadgeShaktiPeethAbout =>
+      'માતાજીનું પીઠ; પરંપરા કહે છે કે અહીં સતીના દેહનો અંશ પડ્યો.';
+
+  @override
+  String get plBadgeCharDham => 'ચાર ધામ';
+
+  @override
+  String get plBadgeCharDhamAbout =>
+      'બદ્રીનાથ, દ્વારકા, પુરી અને રામેશ્વરમ: ચાર પવિત્ર ધામમાંનું એક.';
+
+  @override
+  String get plBadgeConservationReserve => 'સંરક્ષિત અનામત';
+
+  @override
+  String get plBadgeConservationReserveAbout =>
+      'સરકારે વન્યજીવ માટે સાચવેલી જમીન.';
+
+  @override
+  String get plMonth1 => 'જાન્યુ';
+
+  @override
+  String get plMonth2 => 'ફેબ્રુ';
+
+  @override
+  String get plMonth3 => 'માર્ચ';
+
+  @override
+  String get plMonth4 => 'એપ્રિલ';
+
+  @override
+  String get plMonth5 => 'મે';
+
+  @override
+  String get plMonth6 => 'જૂન';
+
+  @override
+  String get plMonth7 => 'જુલાઈ';
+
+  @override
+  String get plMonth8 => 'ઑગ';
+
+  @override
+  String get plMonth9 => 'સપ્ટે';
+
+  @override
+  String get plMonth10 => 'ઑક્ટો';
+
+  @override
+  String get plMonth11 => 'નવે';
+
+  @override
+  String get plMonth12 => 'ડિસે';
+
+  @override
+  String get plFactsTitle => 'એક નજરે';
+
+  @override
+  String get plFactKind => 'પ્રકાર';
+
+  @override
+  String get plFactCity => 'ગામ / શહેર';
+
+  @override
+  String get plFactDistrict => 'જિલ્લો';
+
+  @override
+  String get plFactRegion => 'પ્રદેશ';
+
+  @override
+  String get plFactHeight => 'ઊંચાઈ';
+
+  @override
+  String get plFactArea => 'વિસ્તાર';
+
+  @override
+  String plMetres(String n) {
+    return 'દરિયાની સપાટીથી $n મીટર';
+  }
+
+  @override
+  String plSqKm(String n) {
+    return '$n ચો. કિ.મી.';
+  }
+
+  @override
+  String get plBestMonths => 'જવાનો સારો સમય';
+
+  @override
+  String get plBestNowYes => 'અત્યારે જવાનો સારો સમય છે';
+
+  @override
+  String plBestMonthsSaid(String months) {
+    return 'જવાનો સારો સમય: $months';
+  }
+
+  @override
+  String get plThingsTitle => 'શું કરવું, શું જોવું';
+
+  @override
+  String get plReachTitle => 'કેવી રીતે પહોંચવું';
+
+  @override
+  String get plNearby => 'નજીકનાં સ્થળ';
+
+  @override
+  String get plNearbyHeritage => 'નજીકનો વારસો';
+
+  @override
+  String get plSameKind => 'આવાં બીજાં સ્થળ';
 }

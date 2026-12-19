@@ -5,6 +5,7 @@ import '../../models/dance_info.dart';
 import '../../models/food_info.dart';
 import '../../models/food_stall.dart';
 import '../../models/heritage_info.dart';
+import '../../models/place_info.dart';
 import '../../models/festival_info.dart';
 import '../../models/literature_info.dart';
 import '../../models/featured_item.dart';
@@ -146,6 +147,7 @@ abstract final class ContentMappers {
       festival: d['category'] == CultureCategory.festivals.name
           ? festival(d)
           : null,
+      place: d['category'] == CultureCategory.places.name ? place(d) : null,
     );
   }
 
@@ -225,6 +227,40 @@ abstract final class ContentMappers {
         fallbackKind: FeaturedKind.culture,
       ),
       motif: HerMotif.values.asNameMap()[d['herMotif']],
+    );
+  }
+
+  static PlaceInfo place(Doc d) {
+    final double? lat = _degrees(d['plLat'], 90);
+    final double? lng = _degrees(d['plLng'], 180);
+    final Object? months = d['plMonths'];
+    final Object? area = d['plArea'];
+    return PlaceInfo(
+      kind: PlKind.values.asNameMap()[d['plKind']],
+      badges: _names(d['plBadges'], PlBadge.values),
+      city: DocParsing.text(d['plCity']),
+      district: DocParsing.text(d['plDistrict']),
+      region: Region.values.asNameMap()[d['plRegion']],
+      // Half a point is no point.
+      lat: lng == null ? null : lat,
+      lng: lat == null ? null : lng,
+      months: <int>{
+        if (months is List)
+          for (final Object? m in months)
+            if (m is int && m >= 1 && m <= 12) m,
+      }.toList()..sort(),
+      height: DocParsing.positiveInt(d['plHeight']),
+      area: area is num && area.isFinite && area > 0 ? area.toDouble() : null,
+      things: DocParsing.texts(d['plThings']),
+      facts: DocParsing.texts(d['plFacts']),
+      stories: DocParsing.texts(d['plStories']),
+      tips: DocParsing.texts(d['plTips']),
+      reach: DocParsing.texts(d['plReach']),
+      links: DocParsing.featuredList(
+        d['plLinks'],
+        fallbackKind: FeaturedKind.culture,
+      ),
+      motif: PlMotif.values.asNameMap()[d['plMotif']],
     );
   }
 

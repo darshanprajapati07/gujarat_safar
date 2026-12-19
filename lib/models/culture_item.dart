@@ -6,6 +6,7 @@ import 'festival_info.dart';
 import 'heritage_info.dart';
 import 'literature_info.dart';
 import 'localized_text.dart';
+import 'place_info.dart';
 import 'verification_status.dart';
 import 'watch_video.dart';
 
@@ -48,6 +49,7 @@ class CultureItem {
     this.literature,
     this.festival,
     this.heritage,
+    this.place,
   });
 
   final String id;
@@ -114,6 +116,9 @@ class CultureItem {
 
   /// Only for heritage (category 'heritage').
   final HeritageInfo? heritage;
+
+  /// Only for places (category 'places').
+  final PlaceInfo? place;
 
   bool get isPlace => category == CultureCategory.places;
 
