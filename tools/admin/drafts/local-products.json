@@ -1,0 +1,2719 @@
+{
+  "_about": "Local products of Gujarat: sourced drafts written 19 Dec 2026 from the GI Registry and the pages named in each entry's references. GI numbers are GI Registry application numbers; GI years are the year the certificate was issued. Unverified: a verifier checks each before publishing.",
+  "culture": [
+    {
+      "id": "lp-gir-kesar",
+      "category": "localProducts",
+      "featured": true,
+      "title": {
+        "gu": "ગીર કેસર કેરી",
+        "en": "Gir Kesar mango"
+      },
+      "location": {
+        "gu": "ગીર અને ગિરનારની તળેટી",
+        "en": "Gir and the Girnar foothills"
+      },
+      "about": {
+        "gu": "ગિરનારની તળેટીમાં ઊગતી કેસર કેરી તેના ઘેરા કેસરી ગરથી ઓળખાય છે. ગીર અભયારણ્યની આસપાસ ઊગતી કેરીને જ સત્તાવાર રીતે \"ગીર કેસર\" કહી શકાય. ૨૦૧૧માં તેને ભૌગોલિક સંકેત (GI) મળ્યો.",
+        "en": "The Kesar mango grows in the foothills of Girnar and is known for its bright orange pulp. Only mangoes grown around the Gir sanctuary may officially be called \"Gir Kesar\". It received Geographical Indication (GI) status in 2011."
+      },
+      "history": {
+        "gu": "૧૯૩૧માં જૂનાગઢના વજીર સાલેભાઈએ માંગરોળમાં આ કેરી ઉગાડી; પછી આશરે ૭૫ કલમો ગિરનારની તળેટીમાં જૂનાગઢના લાલ ડોરી ફાર્મમાં રોપાઈ. કહેવાય છે કે ૧૯૩૪માં જૂનાગઢના નવાબ મહાબતખાન ત્રીજાએ કેસરી ગર જોઈને કહ્યું, \"આ તો કેસર છે\" અને ત્યારથી નામ પડ્યું.",
+        "en": "In 1931 the Junagadh Wazir Sale Bhai grew this mango in Mangrol; about 75 grafts were then planted at the Lal Dori farm in the Girnar foothills. It is said to have been called \"Kesar\" since 1934, when the Nawab of Junagadh, Muhammad Mahabat Khan III, looked at the orange pulp and said \"This is Kesar\", kesar meaning saffron."
+      },
+      "lpKind": "farm",
+      "lpGiNo": 185,
+      "lpGiYear": 2011,
+      "lpGiHolder": {
+        "gu": "ગુજરાત એગ્રો ઇન્ડસ્ટ્રીઝ કોર્પોરેશન",
+        "en": "Gujarat Agro Industries Corporation"
+      },
+      "lpTown": {
+        "gu": "તાલાલા ગીર",
+        "en": "Talala Gir"
+      },
+      "lpDistrict": {
+        "gu": "જૂનાગઢ અને અમરેલી",
+        "en": "Junagadh and Amreli"
+      },
+      "lpRegion": "saurashtra",
+      "lpMakers": {
+        "gu": "ગીર વિસ્તારના આંબાવાડિયાના ખેડૂતો",
+        "en": "Orchard farmers of the Gir area"
+      },
+      "lpSince": {
+        "gu": "૧૯૩૧થી",
+        "en": "since 1931"
+      },
+      "lpMonths": [
+        4,
+        5
+      ],
+      "lpUses": [
+        {
+          "gu": "પાકી કેરી ખાવા અને કેરીનો રસ",
+          "en": "Eaten ripe and as aamras (mango pulp)"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "કેસર કેરી જૂનાગઢ અને અમરેલી જિલ્લામાં આશરે ૨૦,૦૦૦ હેક્ટરમાં ઊગે છે; વર્ષે આશરે બે લાખ ટન પાક થાય છે.",
+          "en": "Kesar is grown on about 20,000 hectares in Junagadh and Amreli districts, with an estimated two lakh tonnes a year."
+        },
+        {
+          "gu": "ગીર કેસર ગુજરાતની પહેલી GI મેળવનાર ખેત પેદાશ છે અને ભારતમાં દશેરી પછી GI મેળવનાર બીજી કેરી છે.",
+          "en": "Gir Kesar was the first farm product of Gujarat, and the second mango in India after Dasheri, to get a GI tag."
+        },
+        {
+          "gu": "તેનું સૌથી મોટું બજાર તાલાલા ગીરનું મેંગો માર્કેટ યાર્ડ છે.",
+          "en": "Its biggest market is the Mango Market Yard at Talala Gir."
+        }
+      ],
+      "lpBuy": [
+        {
+          "gu": "મોસમમાં તાલાલા ગીરનું મેંગો માર્કેટ યાર્ડ",
+          "en": "The Mango Market Yard at Talala Gir, in season"
+        }
+      ],
+      "lpLinks": [
+        "pl-gir"
+      ],
+      "lpMotif": "mango",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/185",
+        "Wikipedia - https://en.wikipedia.org/wiki/Gir_Kesar"
+      ]
+    },
+    {
+      "id": "lp-bhalia-wheat",
+      "category": "localProducts",
+      "title": {
+        "gu": "ભાલિયા ઘઉં",
+        "en": "Bhalia wheat"
+      },
+      "location": {
+        "gu": "ભાલ પ્રદેશ",
+        "en": "The Bhal region"
+      },
+      "about": {
+        "gu": "ખંભાતના અખાતની ઉત્તરે આવેલા ભાલ પ્રદેશમાં પિયત વગર, જમીનમાં સચવાયેલા ભેજ પર ઊગતા ઘઉં. તે વધુ પ્રોટીનવાળા અને મીઠા સ્વાદના ગણાય છે.",
+        "en": "Wheat of the Bhal region north of the Gulf of Khambhat, grown without irrigation on the moisture kept in the soil. It is known for high protein and a sweet taste."
+      },
+      "lpKind": "farm",
+      "lpGiNo": 192,
+      "lpGiYear": 2011,
+      "lpGiHolder": {
+        "gu": "ગુજરાત એગ્રો ઇન્ડસ્ટ્રીઝ કોર્પોરેશન",
+        "en": "Gujarat Agro Industries Corporation"
+      },
+      "lpTown": {
+        "gu": "ધંધુકા, ધોળકા અને બાવળા તાલુકા",
+        "en": "Dhandhuka, Dholka and Bavla talukas"
+      },
+      "lpDistrict": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "lpRegion": "centralGujarat",
+      "lpMakers": {
+        "gu": "ભાલના ખેડૂતો",
+        "en": "Farmers of the Bhal"
+      },
+      "lpFacts": [
+        {
+          "gu": "પાક પિયત વગર, ચોમાસા પછી જમીનમાં રહેલા ભેજ પર જ ઊગે છે.",
+          "en": "The crop grows without irrigation, on the moisture left in the soil after the monsoon."
+        },
+        {
+          "gu": "૨૦૨૧માં ભાલિયા ઘઉં કેન્યા અને શ્રીલંકા નિકાસ થયા.",
+          "en": "In 2021 Bhalia wheat was exported to Kenya and Sri Lanka."
+        }
+      ],
+      "lpMotif": "wheat",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/192",
+        "Wikipedia - https://en.wikipedia.org/wiki/Bhalia_wheat",
+        "Ministry of Commerce - https://commerce.gov.in/ministryofcommerce/node/487"
+      ]
+    },
+    {
+      "id": "lp-kachchhi-kharek",
+      "category": "localProducts",
+      "title": {
+        "gu": "કચ્છી ખારેક",
+        "en": "Kachchhi kharek"
+      },
+      "location": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "about": {
+        "gu": "કચ્છની ખારેક એટલે તાજી, કડક અને રંગીન ખજૂર, જે \"ખલાલ\" અવસ્થામાં ચૂંટાય છે. ખારાશવાળી જમીન સહી શકતાં ખજૂરીનાં વૃક્ષો કચ્છની ઓળખ છે.",
+        "en": "Kutch's kharek is fresh dates picked at the \"khalal\" stage, when they are crisp and coloured. The date palms that bear them tolerate salty soil."
+      },
+      "lpKind": "farm",
+      "lpGiNo": 761,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "યુનિડેટ્સ ફાર્મર પ્રોડ્યુસર કંપની, મોટી રેલડી, ભુજ",
+        "en": "Unidates Farmer Producer Company, Moti Reldi, Bhuj"
+      },
+      "lpTown": {
+        "gu": "કચ્છ જિલ્લો",
+        "en": "Kutch district"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "કચ્છના ખજૂરના ખેડૂતો",
+        "en": "Date farmers of Kutch"
+      },
+      "lpMonths": [
+        6,
+        7
+      ],
+      "lpFacts": [
+        {
+          "gu": "ખજૂરીમાં જાન્યુઆરી-ફેબ્રુઆરીમાં ફૂલ આવે છે અને ખારેક જૂન-જુલાઈમાં ઉતરે છે.",
+          "en": "The palms flower in January and February; kharek is harvested in June and July."
+        }
+      ],
+      "lpLinks": [
+        "pl-bhuj"
+      ],
+      "lpMotif": "dates",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/761",
+        "GI Registry, state-wise list - https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+      ]
+    },
+    {
+      "id": "lp-amalsad-chikoo",
+      "category": "localProducts",
+      "title": {
+        "gu": "અમલસાડી ચીકુ",
+        "en": "Amalsad chikoo"
+      },
+      "location": {
+        "gu": "અમલસાડ, નવસારી",
+        "en": "Amalsad, Navsari"
+      },
+      "about": {
+        "gu": "દક્ષિણ ગુજરાતના ગણદેવી, જલાલપોર અને નવસારી તાલુકાનાં ગામોમાં ઊગતાં ચીકુ. અમલસાડ ચીકુના વેપારનું કેન્દ્ર છે. ૨૦૨૫માં તેને GI મળ્યો.",
+        "en": "Sapodilla (chikoo) grown in villages of Gandevi, Jalalpore and Navsari talukas in south Gujarat. Amalsad is the centre of the trade. It received a GI tag in 2025."
+      },
+      "lpKind": "farm",
+      "lpGiNo": 776,
+      "lpGiYear": 2025,
+      "lpGiHolder": {
+        "gu": "વલસાડ નવસારી જિલ્લા ફળ અને શાકભાજી સહકારી સંઘ, ગણદેવી",
+        "en": "Valsad Navsari Jilla Fal Ane Shakbhaji Sahakari Sangh, Gandevi"
+      },
+      "lpTown": {
+        "gu": "અમલસાડ",
+        "en": "Amalsad"
+      },
+      "lpDistrict": {
+        "gu": "નવસારી",
+        "en": "Navsari"
+      },
+      "lpRegion": "southGujarat",
+      "lpMakers": {
+        "gu": "દક્ષિણ ગુજરાતના ચીકુના ખેડૂતો અને સહકારી મંડળીઓ",
+        "en": "Chikoo farmers and cooperatives of south Gujarat"
+      },
+      "lpFacts": [
+        {
+          "gu": "ગણદેવીનાં ૫૧, જલાલપોરનાં ૬ અને નવસારીનાં ૩૦ ગામોમાં આ ચીકુ ઊગે છે: રાજ્યના ચીકુના આશરે ૩૦%.",
+          "en": "It grows in 51 villages of Gandevi, 6 of Jalalpore and 30 of Navsari: about 30% of the state's chikoo."
+        },
+        {
+          "gu": "મોસમમાં અમલસાડમાં રોજ ૫-૬ ટન ચીકુ વેચાય છે.",
+          "en": "In season Amalsad sells 5 to 6 tonnes of chikoo a day."
+        },
+        {
+          "gu": "\"અમલસાડ\" નામ સોલંકી યુગના એક શિલાલેખમાંના \"આમ્વલસાઢી\" પરથી આવ્યું છે.",
+          "en": "The name Amalsad comes from Āmvalasāḍhi in a Chaulukya-era inscription."
+        },
+        {
+          "gu": "ગીર કેસર, ભાલિયા ઘઉં અને કચ્છી ખારેક પછી GI મેળવનાર તે ગુજરાતની ચોથી ખાદ્ય પેદાશ છે.",
+          "en": "After Gir Kesar, Bhalia wheat and Kachchhi kharek it is Gujarat's fourth food item with a GI."
+        }
+      ],
+      "lpMotif": "chikoo",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/776",
+        "DeshGujarat - https://deshgujarat.com/2025/04/05/amalsad-chikoo-earns-gi-tag-becomes-gujarats-fourth-gi-certified-food-item",
+        "Wikipedia - https://en.wikipedia.org/wiki/Amalsad"
+      ]
+    },
+    {
+      "id": "lp-patan-patola",
+      "category": "localProducts",
+      "featured": true,
+      "title": {
+        "gu": "પાટણનાં પટોળાં",
+        "en": "Patan patola"
+      },
+      "location": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "about": {
+        "gu": "પાટણનું પટોળું બેવડા ઇકતનું રેશમી વણાટ છે: વણતાં પહેલાં તાણા અને વાણા બંનેના તાર બાંધીને રંગાય છે, અને વણાટમાં ભાત બરાબર મળી જાય છે. તેને દુનિયાના ઇકત વણાટનું સૌથી ઉત્તમ ઉદાહરણ કહેવાય છે.",
+        "en": "Patan patola is double-ikat silk: both warp and weft threads are tied and dyed before weaving, and the pattern meets exactly on the loom. It has been called the finest example of ikat known in the world."
+      },
+      "history": {
+        "gu": "એવું મનાય છે કે સાળવી વણકરો ૧૨મી સદીમાં સોલંકી રાજાઓના આશ્રયે પાટણ આવ્યા; એક દંતકથા મુજબ ૭૦૦ વણકરો રાજા કુમારપાળ પાસે આવ્યા હતા. પટોળાં દક્ષિણ-પૂર્વ એશિયા સુધી વેચાતાં, અને તિમોર તથા માલુકુના ઉમરાવો તેને ખાસ શોધતા.",
+        "en": "The Salvi weavers are believed to have come to Patan in the 12th century for the patronage of the Chaulukya kings; a legend says 700 weavers came to King Kumarpal. Patola were traded to South-East Asia, where elites in Timor and Maluku sought them."
+      },
+      "lpKind": "weave",
+      "lpGiNo": 232,
+      "lpGiYear": 2013,
+      "lpGiHolder": {
+        "gu": "પાટણ ડબલ ઇકત પટોળા વીવર્સ એસોસિએશન, સાળવીવાડો",
+        "en": "Patan Double Ikat Patola Weavers Association, Salviwado"
+      },
+      "lpTown": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "lpDistrict": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "lpRegion": "northGujarat",
+      "lpMakers": {
+        "gu": "સાળવી સમાજ",
+        "en": "The Salvi community"
+      },
+      "lpSince": {
+        "gu": "૧૨મી સદીથી હોવાનું મનાય છે",
+        "en": "believed to be since the 12th century"
+      },
+      "lpMaterials": [
+        {
+          "gu": "રેશમ",
+          "en": "Silk"
+        },
+        {
+          "gu": "કુદરતી અને પાકા રંગો",
+          "en": "Fast dyes"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "તાણાના તાર ભાત પ્રમાણે ગાંઠીને બાંધવા",
+          "en": "Tie the warp threads in the pattern"
+        },
+        {
+          "gu": "વાણાના તાર પણ એ જ રીતે બાંધવા",
+          "en": "Tie the weft threads the same way"
+        },
+        {
+          "gu": "બાંધેલા તાર રંગવા, ખોલીને ફરી બાંધીને બીજા રંગે રંગવા",
+          "en": "Dye the tied threads, untie, retie and dye in the next colour"
+        },
+        {
+          "gu": "હાથસાળ પર વણતાં તાણા-વાણાની ભાત બરાબર મેળવવી",
+          "en": "Weave on a handloom, matching warp and weft pattern exactly"
+        }
+      ],
+      "lpSpot": [
+        {
+          "gu": "ભાત બંને બાજુ સરખી અને સ્પષ્ટ હોય છે; છાપેલી લાગે પણ છાપેલી નથી.",
+          "en": "The pattern is clear and the same on both sides; it looks printed but is not."
+        },
+        {
+          "gu": "ફક્ત વાણામાં ભાતવાળી સાડી એક ઇકત છે, પરંપરાગત પાટણ પટોળું નથી.",
+          "en": "A sari patterned only in the weft is single ikat, not a traditional Patan patola."
+        }
+      ],
+      "lpUses": [
+        {
+          "gu": "લગ્નમાં પહેરાય છે અને સ્ત્રીધન તરીકે સચવાય છે",
+          "en": "Worn at weddings and kept as stridhan"
+        },
+        {
+          "gu": "સાડી, દુપટ્ટા, રૂમાલ",
+          "en": "Saris, dupattas and handkerchiefs"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "પટોળાની ભાતોનાં નામ છે: નારીકુંજર, રતનચોક, નવરત્ન, વોહરાગજી, છાબડી ભાત, ચોખટા ભાત, ચાંદા ભાત.",
+          "en": "Patola designs have names: Narikunjar, Ratanchawk, Navaratna, Voragaji, Chhabdi bhat, Chokhta bhat, Chanda bhat."
+        },
+        {
+          "gu": "મોટેભાગે લાલ કે સિંદૂરી પાર્શ્વભૂમિ પર પીળો, કેસરી, ગુલાબી, લીલો, વાદળી, જાંબલી, સફેદ અને કાળો રંગ.",
+          "en": "Usually a red or vermilion ground with yellow, orange, pink, green, blue, purple, white and black."
+        },
+        {
+          "gu": "એકવચનમાં તેને \"પટોળું\" કહે છે.",
+          "en": "One piece is called a \"patolu\"."
+        }
+      ],
+      "lpLinks": [
+        "pl-patan",
+        "rani-ki-vav"
+      ],
+      "lpMotif": "ikat",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/232",
+        "HEPC - https://hepcindia.com/gihandloom_products/gujarat.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Patola_sari"
+      ]
+    },
+    {
+      "id": "lp-rajkot-patola",
+      "category": "localProducts",
+      "title": {
+        "gu": "રાજકોટનાં પટોળાં",
+        "en": "Rajkot patola"
+      },
+      "location": {
+        "gu": "રાજકોટ",
+        "en": "Rajkot"
+      },
+      "about": {
+        "gu": "રાજકોટનું પટોળું એક ઇકત છે: ભાત ફક્ત વાણામાં હોય છે અને તાણો એક રંગનો, લાલ. શુદ્ધ કાચા રેશમમાંથી, સંપૂર્ણ હાથે, કોઈ યંત્ર વગર બને છે.",
+        "en": "Rajkot patola is single ikat: the pattern is only in the weft, over a single-colour red warp. It is made of pure raw silk entirely by hand, without machines."
+      },
+      "history": {
+        "gu": "આ વણાટ ૧૯૫૧માં રાજકોટમાં કરમચંદ ગોધામદાસની કાર્યશાળા અને વણાટ શાળાથી શરૂ થયેલું ગણાય છે.",
+        "en": "It is attributed to the workshop and weaving school of Karamchand Godhamdas in Rajkot in 1951."
+      },
+      "lpKind": "weave",
+      "lpGiNo": 380,
+      "lpGiYear": 2018,
+      "lpGiHolder": {
+        "gu": "રાજકોટ જિલ્લા વીવર્સ એસોસિએશન",
+        "en": "Rajkot District Weavers Association"
+      },
+      "lpTown": {
+        "gu": "રાજકોટ",
+        "en": "Rajkot"
+      },
+      "lpDistrict": {
+        "gu": "રાજકોટ",
+        "en": "Rajkot"
+      },
+      "lpRegion": "saurashtra",
+      "lpSince": {
+        "gu": "૧૯૫૧થી",
+        "en": "since 1951"
+      },
+      "lpMaterials": [
+        {
+          "gu": "શુદ્ધ કાચું રેશમ",
+          "en": "Pure raw silk"
+        }
+      ],
+      "lpSpot": [
+        {
+          "gu": "એક જ ભાતના ઓછામાં ઓછા બે નંગ બને છે.",
+          "en": "At least two pieces of the same design are made."
+        },
+        {
+          "gu": "સાડી ૫-૮ વાર લાંબી અને આશરે ૪૬૦-૫૨૦ ગ્રામની હોય છે.",
+          "en": "A sari is 5 to 8 yards long and weighs about 460 to 520 g."
+        }
+      ],
+      "lpLinks": [
+        "pl-rajkot",
+        "lp-patan-patola"
+      ],
+      "lpMotif": "ikat",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/380",
+        "HEPC - https://hepcindia.com/gihandloom_products/gujarat.html"
+      ]
+    },
+    {
+      "id": "lp-tangaliya",
+      "category": "localProducts",
+      "title": {
+        "gu": "ટાંગલિયા શાલ",
+        "en": "Tangaliya shawl"
+      },
+      "location": {
+        "gu": "સુરેન્દ્રનગર",
+        "en": "Surendranagar"
+      },
+      "about": {
+        "gu": "સુરેન્દ્રનગરના ડાંગસિયા વણકરોનું વણાટ: તાણામાં બીજા રંગનો દોરો વળ આપીને ગાંઠવામાં આવે, જે કાપડ પર ઊપસેલાં ટપકાં, \"દાણા\", બની જાય. દાણાની જગ્યા ગણતરીથી નક્કી થાય છે.",
+        "en": "The weave of the Dangasia weavers of Surendranagar: a thread of a contrasting colour is twisted into the warp, forming raised dots called \"dana\" on the cloth. Where each dana sits is worked out by counting."
+      },
+      "history": {
+        "gu": "આ કળા આશરે ૭૦૦ વર્ષ જૂની ગણાય છે. ડાંગસિયા વણકરો ભરવાડ પશુપાલકો માટે ઘેટાં-બકરાંના ઊનના ધાબળા વણતા, અને ભરવાડ સ્ત્રીઓ તેને શાલ અને ઘાઘરા તરીકે પહેરતી. ૨૦૦૭માં NIFTની મદદથી ટાંગલિયા હસ્તકલા એસોસિએશન બન્યું, જેમાં પાંચ ગામના ૨૨૬ વણકરો જોડાયા.",
+        "en": "The craft is said to be about 700 years old. Dangasia weavers wove blankets of sheep and goat wool for Bharwad shepherds, and Bharwad women wore them as shawls and wraparound skirts. In 2007 the Tangaliya Hastkala Association was formed with NIFT, with 226 weavers from five villages."
+      },
+      "lpKind": "weave",
+      "lpGiNo": 127,
+      "lpGiYear": 2009,
+      "lpGiHolder": {
+        "gu": "ટાંગલિયા હસ્તકલા એસોસિએશન, વસ્તડી, વઢવાણ",
+        "en": "Tangaliya Hastkala Association, Vastadi, Wadhwan"
+      },
+      "lpTown": {
+        "gu": "દેદરા, વસ્તડી, ગોદાવરી, વડલા",
+        "en": "Dedara, Vastadi, Godavari, Vadla"
+      },
+      "lpDistrict": {
+        "gu": "સુરેન્દ્રનગર",
+        "en": "Surendranagar"
+      },
+      "lpRegion": "saurashtra",
+      "lpMakers": {
+        "gu": "ડાંગસિયા સમાજ",
+        "en": "The Dangasia community"
+      },
+      "lpSince": {
+        "gu": "આશરે ૭૦૦ વર્ષથી",
+        "en": "about 700 years"
+      },
+      "lpMaterials": [
+        {
+          "gu": "ઘેટાં-બકરાંનું ઊન",
+          "en": "Sheep and goat wool"
+        },
+        {
+          "gu": "આજે કપાસ અને રેશમ પણ",
+          "en": "Today also cotton and silk"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "ઘરમાં ખાડા-સાળ પર વણાટ",
+          "en": "Weave on a pit loom at home"
+        },
+        {
+          "gu": "તાણામાં બીજા રંગનો દોરો વળ દઈ ગાંઠવો",
+          "en": "Twist a contrasting thread into the warp"
+        },
+        {
+          "gu": "વણતાં ઊપસેલા દાણા ભાત બનાવે",
+          "en": "The raised dots form the pattern as it is woven"
+        }
+      ],
+      "lpUses": [
+        {
+          "gu": "શાલ, દુપટ્ટા, ડ્રેસ મટીરિયલ, ચાદર",
+          "en": "Shawls, dupattas, dress material and bedsheets"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "મૂળ ભાત \"લાડવો\" છે; બીજી ભાતો મોર, આંબો અને ખજૂરી.",
+          "en": "The basic motif is the ladwa (a laddoo); others are the peacock, the mango tree and the date palm."
+        },
+        {
+          "gu": "તેના પ્રકારો: રામરાજ, ચરમાળિયા, ધૂંસળું, લોબડી.",
+          "en": "Its kinds include Ramraj, Charmalia, Dhunslu and Lobdi."
+        }
+      ],
+      "lpMotif": "shawl",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/127",
+        "Wikipedia - https://en.wikipedia.org/wiki/Tangaliya_Shawl",
+        "HEPC - https://hepcindia.com/gihandloom_products/gujarat.html",
+        "Gujarat Tourism - https://gujarattourism.com/saurashtra/surendranagar/tangaliya.html"
+      ]
+    },
+    {
+      "id": "lp-kachchh-shawl",
+      "category": "localProducts",
+      "title": {
+        "gu": "કચ્છી શાલ",
+        "en": "Kachchh shawl"
+      },
+      "location": {
+        "gu": "ભુજોડી, કચ્છ",
+        "en": "Bhujodi, Kutch"
+      },
+      "about": {
+        "gu": "ભુજોડી અને સરલી જેવાં કચ્છનાં ગામોના વણકરોની હાથવણાટ શાલ. રબારી પશુપાલકો ઊન આપતા અને વણકરને દૂધ-ઘી અને અનાજથી વળતર ચૂકવતા.",
+        "en": "Handwoven shawls of weavers in Kutch villages such as Bhujodi and Sarli. Rabari herders supplied the wool and paid the weavers in dairy and grain."
+      },
+      "history": {
+        "gu": "મારવાડા અને મહેશ્વરી સમાજના વણકરો આશરે ૫૦૦ વર્ષ પહેલાં કચ્છ આવ્યા. ચોમાસાના વરસાદ અને રણની ઠંડી રાતો માટે ઊનનો \"ધાબળો\" વણાતો: બે પટ્ટા \"માછી-કાંધા\" ટાંકાથી જોડાય. ૧૯૮૦ના દાયકાથી કપાસ, ઊન અને એક્રેલિક પણ વપરાય છે.",
+        "en": "Vankar weavers of the Marwada and Maheshwari communities came to Kutch about 500 years ago. The woollen \"dhabla\" blanket was woven for monsoon rain and cold desert nights: two panels joined with the machi-kandha (fish) stitch. Since the 1980s cotton, wool and acrylic have all been used."
+      },
+      "lpKind": "weave",
+      "lpGiNo": 174,
+      "lpGiYear": 2011,
+      "lpGiHolder": {
+        "gu": "કચ્છ વીવર્સ એસોસિએશન, ભુજોડી",
+        "en": "Kutch Weavers Association, Bhujodi"
+      },
+      "lpTown": {
+        "gu": "ભુજોડી, સરલી",
+        "en": "Bhujodi, Sarli"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "મારવાડા અને મહેશ્વરી વણકરો",
+        "en": "Vankar weavers of the Marwada and Maheshwari communities"
+      },
+      "lpSince": {
+        "gu": "આશરે ૫૦૦ વર્ષથી",
+        "en": "about 500 years"
+      },
+      "lpSpot": [
+        {
+          "gu": "એક્રેલિક શાલ એક જ ચમકતા રંગની અને બાંધણી વગરની હોય; મેરિનો શાલ વણ્યા પછી બાંધણી અને આભલાંથી શણગારાય.",
+          "en": "Acrylic shawls are a single bright colour without bandhani; merino shawls are woven and then given bandhani and mirrors."
+        }
+      ],
+      "lpLinks": [
+        "pl-bhuj",
+        "lp-kala-cotton"
+      ],
+      "lpMotif": "shawl",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/174",
+        "Wikipedia - https://en.wikipedia.org/wiki/Kachchh_shawl",
+        "HEPC - https://hepcindia.com/gihandloom_products/gujarat.html"
+      ]
+    },
+    {
+      "id": "lp-jamnagari-bandhani",
+      "category": "localProducts",
+      "title": {
+        "gu": "જામનગરી બાંધણી",
+        "en": "Jamnagari bandhani"
+      },
+      "location": {
+        "gu": "જામનગર",
+        "en": "Jamnagar"
+      },
+      "about": {
+        "gu": "કાપડને નખથી ચપટીમાં પકડી નાની નાની ગાંઠો બાંધીને રંગવાથી બનતી ટપકાંની ભાત. જામનગરની બાંધણી તેના ઘેરા લાલ રંગ માટે જાણીતી છે; પરંપરા કહે છે કે અહીંનું પાણી લાલને ચમક આપે છે.",
+        "en": "Tie-dye made by pinching tiny portions of cloth with the fingernails, binding them and dyeing, so that the tied points become a pattern of dots. Jamnagar's bandhani is known for its bright red; tradition says the local water brings it out."
+      },
+      "lpKind": "print",
+      "lpGiNo": 221,
+      "lpGiYear": 2016,
+      "lpGiHolder": {
+        "gu": "જામનગર ચેમ્બર ઓફ કોમર્સ એન્ડ ઇન્ડસ્ટ્રી",
+        "en": "Jamnagar Chamber of Commerce and Industry"
+      },
+      "lpTown": {
+        "gu": "જામનગર",
+        "en": "Jamnagar"
+      },
+      "lpDistrict": {
+        "gu": "જામનગર",
+        "en": "Jamnagar"
+      },
+      "lpRegion": "saurashtra",
+      "lpMakers": {
+        "gu": "ખત્રી સમાજ",
+        "en": "The Khatri community"
+      },
+      "lpSteps": [
+        {
+          "gu": "ભાત પ્રમાણે કાપડની નાની ચપટીઓ દોરાથી બાંધવી",
+          "en": "Bind tiny pinches of cloth with thread along the design"
+        },
+        {
+          "gu": "પહેલાં આછા રંગમાં (જેમ કે પીળો) રંગવું",
+          "en": "Dye first in a light colour, such as yellow"
+        },
+        {
+          "gu": "ફરી બાંધીને ઘેરા રંગમાં રંગવું",
+          "en": "Tie again and dye in a darker colour"
+        },
+        {
+          "gu": "ગાંઠો ખોલતાં ટપકાંની ભાત દેખાય",
+          "en": "Open the ties to reveal the dots"
+        }
+      ],
+      "lpSpot": [
+        {
+          "gu": "હાથે બાંધેલી બાંધણીનાં ટપકાં વચ્ચે નાની ગડી અને ઊંચાણ રહે છે; છાપેલી બાંધણી સપાટ હોય છે.",
+          "en": "Hand-tied bandhani keeps small puckers at each dot; printed imitations are flat."
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "\"બાંધણી\" શબ્દ સંસ્કૃત \"બંધ\", એટલે બાંધવું, પરથી આવ્યો છે.",
+          "en": "The word bandhani comes from the Sanskrit root bandh, \"to tie\"."
+        },
+        {
+          "gu": "પરંપરામાં લાલ લગ્નનો, પીળો વસંત અને જન્મનો રંગ છે.",
+          "en": "By tradition red stands for marriage and yellow for spring and childbirth."
+        }
+      ],
+      "lpLinks": [
+        "pl-jamnagar",
+        "lp-kutch-bandhani",
+        "lp-gharchola"
+      ],
+      "lpMotif": "bandhani",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/221",
+        "Wikipedia - https://en.wikipedia.org/wiki/Bandhani",
+        "Wikipedia - https://en.wikipedia.org/wiki/Jamnagar"
+      ]
+    },
+    {
+      "id": "lp-kutch-bandhani",
+      "category": "localProducts",
+      "title": {
+        "gu": "કચ્છી બાંધણી",
+        "en": "Kutch bandhani"
+      },
+      "location": {
+        "gu": "ભુજ, કચ્છ",
+        "en": "Bhuj, Kutch"
+      },
+      "about": {
+        "gu": "કચ્છના ખત્રી કારીગરોની બાંધણી: નાનાં ટપકાંથી ચંદ્રકળા, બાવન બાગ, શિકારી જેવી ભાતો. ૨૦૨૪માં \"કચ્છ બાંધણી ઓફ ગુજરાત\" નામે તેને અલગ GI મળ્યો.",
+        "en": "The bandhani of Kutch's Khatri craftspeople: tiny dots forming designs such as chandrakala, bavan baug and shikari. In 2024 it received its own GI as \"Kutch Bandhani of Gujarat\"."
+      },
+      "lpKind": "print",
+      "lpGiNo": 756,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "કચ્છી ખત્રી બાંધણી હસ્તકલા એસોસિએશન, ભુજ",
+        "en": "Kachchhi Khatri Bandhani Hastkala Association, Bhuj"
+      },
+      "lpTown": {
+        "gu": "ભુજ",
+        "en": "Bhuj"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "ખત્રી સમાજ",
+        "en": "The Khatri community"
+      },
+      "lpFacts": [
+        {
+          "gu": "બાંધણીના પાકા રંગ ઝટ ઊતરતા નથી; કાચા રંગ ધોવાથી ઝાંખા થાય અને ફરી રંગી શકાય.",
+          "en": "Pakka colours do not come off easily; kaccha colours fade in the wash and can be refreshed."
+        },
+        {
+          "gu": "ગાંઠ બાંધવાની રીતો પ્રમાણે મોથરા, એકડાળી, શિકારી જેવાં નામ છે.",
+          "en": "Ways of tying have names such as mothra, ekdali and shikari."
+        }
+      ],
+      "lpLinks": [
+        "pl-bhuj",
+        "lp-jamnagari-bandhani"
+      ],
+      "lpMotif": "bandhani",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/756",
+        "Wikipedia - https://en.wikipedia.org/wiki/Bandhani"
+      ]
+    },
+    {
+      "id": "lp-gharchola",
+      "category": "localProducts",
+      "title": {
+        "gu": "ઘરચોળું",
+        "en": "Gharchola"
+      },
+      "location": {
+        "gu": "ગુજરાત",
+        "en": "Gujarat"
+      },
+      "about": {
+        "gu": "લગ્નનું ઘરચોળું: કપાસ કે રેશમ પર રેશમ અને જરીના મોટા ચોરસ વણાય, અને દરેક ચોરસમાં બાંધણીની ભાત. કળશ અને પાનની ભાત, અને લાલ, મરૂન, લીલો, પીળો રંગ. હિંદુ અને જૈન લગ્નમાં પહેરાય છે.",
+        "en": "The wedding gharchola: large checks woven in silk and zari on cotton or silk, with bandhani in each square. Its motifs include the kalash and the paan leaf, in red, maroon, green and yellow. It is worn at Hindu and Jain weddings."
+      },
+      "lpKind": "print",
+      "lpGiNo": 838,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "ગુજરાત રાજ્ય હાથસાળ અને હસ્તકલા વિકાસ નિગમ",
+        "en": "Gujarat State Handloom and Handicrafts Development Corporation"
+      },
+      "lpUses": [
+        {
+          "gu": "કન્યાનું લગ્નનું વસ્ત્ર",
+          "en": "A bride's wedding garment"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "ઘરચોળું ગુજરાતનો ૨૩મો હસ્તકલા GI બન્યો; ત્યારે રાજ્ય પાસે કુલ ૨૭ GI હતા.",
+          "en": "Gharchola became Gujarat's 23rd handicraft GI, bringing the state's total to 27 at the time."
+        }
+      ],
+      "lpLinks": [
+        "lp-jamnagari-bandhani",
+        "lp-surat-zari"
+      ],
+      "lpMotif": "bandhani",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/838",
+        "DeshGujarat - https://deshgujarat.com/2024/11/29/centre-gives-gi-tag-to-gujarats-handicraft-gharchola-bringing-states-total-gi-tags-to-27/"
+      ]
+    },
+    {
+      "id": "lp-ajrakh",
+      "category": "localProducts",
+      "featured": true,
+      "title": {
+        "gu": "કચ્છી અજરખ",
+        "en": "Kutch ajrakh"
+      },
+      "location": {
+        "gu": "અજરખપુર, કચ્છ",
+        "en": "Ajrakhpur, Kutch"
+      },
+      "about": {
+        "gu": "કુદરતી રંગોથી ૧૬ તબક્કામાં થતું બ્લોક છાપકામ: ઘેરો ગળીનો વાદળી અને લાલ, તારા જેવી ભાતો અને ભૌમિતિક કિનારી. કપાસ કે રેશમ પર છપાય છે.",
+        "en": "Block printing with natural dyes in 16 stages: deep indigo and red, star patterns and geometric borders, on cotton or silk."
+      },
+      "history": {
+        "gu": "કુટુંબની પરંપરા પ્રમાણે ખત્રી કારીગરોના પૂર્વજો ૧૬મી સદીમાં સિંધથી ધમડકા આવ્યા. જાન્યુઆરી ૨૦૦૧ના ભૂકંપ પછી ભૂગર્ભ જળમાં લોખંડ વધતાં રંગ બગડવા લાગ્યા, એટલે ઘણા કારીગરો ધમડકાથી ૪૦ કિમી દૂર ભુજ પાસે નવું ગામ અજરખપુર વસાવીને ત્યાં ગયા.",
+        "en": "By family tradition, the Khatri printers' ancestors came from Sindh to Dhamadka in the 16th century. After the January 2001 earthquake iron rose in the groundwater and spoiled the dyes, so many moved to a new village, Ajrakhpur, near Bhuj, 40 km from Dhamadka."
+      },
+      "lpKind": "print",
+      "lpGiNo": 1050,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "અજરખપુર હસ્તકલા વિકાસ સંગઠન",
+        "en": "Ajarakhpur Hastkala Vikas Sangathan"
+      },
+      "lpTown": {
+        "gu": "અજરખપુર, ધમડકા",
+        "en": "Ajrakhpur, Dhamadka"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "ખત્રી સમાજ: અજરખપુરમાં આશરે ૮૦ કુટુંબો",
+        "en": "The Khatri community: about 80 families in Ajrakhpur"
+      },
+      "lpSince": {
+        "gu": "૧૬મી સદીથી, કુટુંબની પરંપરા પ્રમાણે",
+        "en": "16th century, by family tradition"
+      },
+      "lpMaterials": [
+        {
+          "gu": "કપાસ કે રેશમ",
+          "en": "Cotton or silk"
+        },
+        {
+          "gu": "હરડે",
+          "en": "Myrobalan (harde)"
+        },
+        {
+          "gu": "ગળી",
+          "en": "Indigo"
+        },
+        {
+          "gu": "લોખંડનો કાટ, ચણાનો લોટ અને ગોળમાંથી કાળો રંગ",
+          "en": "Black from scrap iron with gram flour and jaggery"
+        },
+        {
+          "gu": "સાગનાં બીબાં",
+          "en": "Teak blocks"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "કાપડ હરડેમાં પલાળવું",
+          "en": "Soak the cloth in myrobalan"
+        },
+        {
+          "gu": "કાળા અને રક્ષક લેપવાળાં બીબાં છાપવાં",
+          "en": "Print the black outlines and the resist with blocks"
+        },
+        {
+          "gu": "ગળીમાં રંગવું",
+          "en": "Dye in indigo"
+        },
+        {
+          "gu": "ફરી છાપીને લાલ રંગ ચઢાવવો",
+          "en": "Print again and dye the red"
+        },
+        {
+          "gu": "દરેક તબક્કે ધોવું અને સૂકવવું: કુલ ૧૬ તબક્કા",
+          "en": "Wash and dry between stages: 16 in all"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "અજરખના કારખાનામાં રોજ આશરે એક લાખ લિટર પાણી જોઈએ છે.",
+          "en": "An ajrakh workshop needs about one lakh litres of water a day."
+        }
+      ],
+      "lpLinks": [
+        "pl-bhuj",
+        "lp-pethapur-blocks",
+        "calico-museum"
+      ],
+      "lpMotif": "ajrakh",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1050",
+        "Mongabay India - https://india.mongabay.com/2019/10/water-woes-kutchs-age-old-ajrakh-craft-faces-its-nemesis-once-again/",
+        "Khamir - https://exhibitions-khamir.org/ajrakh/adapting"
+      ]
+    },
+    {
+      "id": "lp-sodagari",
+      "category": "localProducts",
+      "title": {
+        "gu": "સોદાગરી બ્લોક પ્રિન્ટ",
+        "en": "Sodagari block print"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "about": {
+        "gu": "અમદાવાદની સોદાગરી છાપ: સાગના લાકડાનાં બીબાંથી ફૂલોની ભાત. છીપા મુસ્લિમ સમાજ તેને છાપે છે.",
+        "en": "Ahmedabad's Sodagari print: floral designs printed with teak blocks by the Chhipa Muslim community."
+      },
+      "lpKind": "print",
+      "lpGiNo": 1063,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "બંગલાવાલા મહિલા ગૃહ ઉદ્યોગ સહકારી મંડળી, જમાલપુર",
+        "en": "Banglawala Mahila Gruh Udyog Sahakari Mandali, Jamalpur"
+      },
+      "lpTown": {
+        "gu": "જમાલપુર, અમદાવાદ",
+        "en": "Jamalpur, Ahmedabad"
+      },
+      "lpDistrict": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "lpRegion": "centralGujarat",
+      "lpMakers": {
+        "gu": "છીપા સમાજ",
+        "en": "The Chhipa community"
+      },
+      "lpMaterials": [
+        {
+          "gu": "સાગનાં બીબાં",
+          "en": "Teak wood blocks"
+        }
+      ],
+      "lpLinks": [
+        "pl-ahmedabad",
+        "lp-pethapur-blocks"
+      ],
+      "lpMotif": "block",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1063",
+        "EDII Report 126 - https://ediindia.org/FB/EDII-Report-126/files/basic-html/page10.html"
+      ]
+    },
+    {
+      "id": "lp-mata-ni-pachedi",
+      "category": "localProducts",
+      "title": {
+        "gu": "માતાની પછેડી",
+        "en": "Mata ni pachedi"
+      },
+      "location": {
+        "gu": "અમદાવાદ, સાબરમતી કાંઠે",
+        "en": "Ahmedabad, by the Sabarmati"
+      },
+      "about": {
+        "gu": "\"માતાની પાછળનું\" કાપડ: દેવીની મૂર્તિ પાછળ બાંધવાનું, ફરતું મંદિર બની જતું ચિત્રિત કાપડ. મંદિરોમાં પ્રવેશ ન મળતાં દેવીપૂજક સમાજે પોતાની દેવીઓને કાપડ પર ચીતરી. દુર્ગા, કાલી, વહાણવટી, હડકાઈ, મેલડી અને બહુચર માતા તેમાં દોરાય છે.",
+        "en": "\"Behind the Mother Goddess\": a painted cloth tied behind the goddess, making a portable shrine. Kept out of temples, the Devipujak community painted their goddesses on cloth: Durga, Kali, Vahanvati, Hadkai, Meladi and Bahuchar."
+      },
+      "history": {
+        "gu": "આ કળા ઓછામાં ઓછી ૩૦૦-૪૦૦ વર્ષ જૂની ગણાય છે; મૌખિક પરંપરા ૭૦૦-૧૦૦૦ વર્ષ કહે છે. તેને \"ગુજરાતની કલમકારી\" પણ કહે છે.",
+        "en": "The art is said to be at least 300 to 400 years old; oral tradition says 700 to 1,000. It is also called the \"Kalamkari of Gujarat\"."
+      },
+      "lpKind": "painting",
+      "lpGiNo": 694,
+      "lpGiYear": 2023,
+      "lpGiHolder": {
+        "gu": "GUJCOST (ગુજરાત કાઉન્સિલ ઓન સાયન્સ એન્ડ ટેક્નોલોજી)",
+        "en": "GUJCOST (Gujarat Council on Science and Technology)"
+      },
+      "lpTown": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "lpDistrict": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "lpRegion": "centralGujarat",
+      "lpMakers": {
+        "gu": "દેવીપૂજક (વાઘરી) સમાજના ચિતારા",
+        "en": "Chitara painters of the Devipujak (Vaghri) community"
+      },
+      "lpSince": {
+        "gu": "ઓછામાં ઓછાં ૩૦૦-૪૦૦ વર્ષ",
+        "en": "at least 300 to 400 years"
+      },
+      "lpMaterials": [
+        {
+          "gu": "કપાસનું કાપડ",
+          "en": "Cotton cloth"
+        },
+        {
+          "gu": "હરડે",
+          "en": "Myrobalan (harda)"
+        },
+        {
+          "gu": "કાટ અને ગોળમાંથી કાળો રંગ",
+          "en": "Black from rust and jaggery"
+        },
+        {
+          "gu": "ફટકડી",
+          "en": "Alum"
+        },
+        {
+          "gu": "મજીઠ અને ધાવડીનાં ફૂલ",
+          "en": "Alizarin and dhawda flowers"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "કાપડ હરડેમાં પલાળવું",
+          "en": "Treat the cloth with myrobalan"
+        },
+        {
+          "gu": "કલમથી હાથે અને બીબાંથી કાળી રેખાઓ દોરવી",
+          "en": "Draw the iron-black outlines freehand with a kalam and with blocks"
+        },
+        {
+          "gu": "લાલ માટે ફટકડી લગાડવી",
+          "en": "Apply alum where red is wanted"
+        },
+        {
+          "gu": "મજીઠ અને ધાવડીનાં ફૂલ સાથે ઉકાળવું",
+          "en": "Boil with alizarin and dhawda flowers"
+        },
+        {
+          "gu": "નદીના વહેતા પાણીમાં ધોવું",
+          "en": "Wash in the river"
+        }
+      ],
+      "lpUses": [
+        {
+          "gu": "નવરાત્રી અને માનતા વખતે દેવીની પાછળ બાંધવા",
+          "en": "Tied behind the goddess at Navratri and for vows"
+        },
+        {
+          "gu": "જૂની પછેડી નદીમાં પધરાવાય છે",
+          "en": "Old cloths are immersed in rivers"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "મૂળ તે ફક્ત લાલ, કાળા અને સફેદ રંગમાં જ બનતી.",
+          "en": "Traditionally it was made only in red, black and white."
+        },
+        {
+          "gu": "GI માટે ૩૪ અધિકૃત કારીગરોનું પ્રતિનિધિત્વ ભાનુભાઈ ચિતારાએ કર્યું.",
+          "en": "Bhanubhai Chitara represented its 34 authorised users for the GI."
+        }
+      ],
+      "lpLinks": [
+        "pl-ahmedabad",
+        "navratri",
+        "calico-museum"
+      ],
+      "lpMotif": "horse",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/694",
+        "Wikipedia - https://en.wikipedia.org/wiki/Mata_Ni_Pachedi",
+        "EDII - https://ediindia.org/?p=17616"
+      ]
+    },
+    {
+      "id": "lp-kutch-embroidery",
+      "category": "localProducts",
+      "featured": true,
+      "title": {
+        "gu": "કચ્છી ભરતકામ",
+        "en": "Kutch embroidery"
+      },
+      "location": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "about": {
+        "gu": "કચ્છની સ્ત્રીઓનું રંગીન ભરતકામ, જેમાં ભૌમિતિક ભાત પર નાનાં આભલાં ટાંકાય અને ચમકી ઊઠે. રબારી, ગરાસિયા જત, મુતવા જેવા સમાજોની દરેકની પોતાની શૈલી છે: સૂફ, ખારેક, પાકો, રબારી, ગરાસિયા જત અને મુતવા.",
+        "en": "The colourful embroidery of Kutch's women, where small mirrors (abhla) sewn over geometric designs make it sparkle. Communities such as the Rabari, Garasia Jat and Mutava each have their own style: Suf, Khaarek, Paako, Rabari, Garasia Jat and Mutava."
+      },
+      "history": {
+        "gu": "તેનાં મૂળ ૧૬મી-૧૭મી સદી સુધી જાય છે. કહેવાય છે કે સિંધના સૂફી સંતોએ મોચી કારીગરોને આ કળા શીખવી. સમય જતાં તે સ્ત્રીઓનો વ્યવસાય બની અને મા પાસેથી દીકરીને મળતી રહી.",
+        "en": "It traces to the 16th and 17th centuries. Mochi cobblers are said to have been taught the art by Sufi saints of Sindh. It became a living for the women of Kutch, passed from mother to daughter."
+      },
+      "lpKind": "embroidery",
+      "lpGiNo": 103,
+      "lpGiYear": 2008,
+      "lpGiHolder": {
+        "gu": "વિકાસ કમિશનર (હસ્તકલા)",
+        "en": "Development Commissioner (Handicrafts)"
+      },
+      "lpTown": {
+        "gu": "અબડાસા, અંજાર, ભચાઉ, ભુજ, લખપત, માંડવી, મુંદ્રા, નખત્રાણા, રાપર",
+        "en": "Abdasa, Anjar, Bhachau, Bhuj, Lakhpat, Mandvi, Mundra, Nakhatrana and Rapar"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "રબારી, ગરાસિયા જત, મુતવા અને બીજા સમાજોની સ્ત્રીઓ",
+        "en": "Women of the Rabari, Garasia Jat, Mutava and other communities"
+      },
+      "lpSince": {
+        "gu": "૧૬મી-૧૭મી સદીથી",
+        "en": "since the 16th and 17th centuries"
+      },
+      "lpMaterials": [
+        {
+          "gu": "સુતરાઉ કાપડ, ક્યારેક રેશમ અને સાટિન",
+          "en": "Cotton cloth, sometimes silk and satin"
+        },
+        {
+          "gu": "સુતરાઉ કે રેશમી દોરા",
+          "en": "Cotton or silk thread"
+        },
+        {
+          "gu": "આભલાં",
+          "en": "Small mirrors (abhla)"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "ટાંકા: ચોરસ ચેઇન, ડબલ બટનહોલ, પેટર્ન ડાર્નિંગ, રનિંગ, સાટિન અને સીધા ટાંકા.",
+          "en": "Its stitches: square chain, double buttonhole, pattern darning, running, satin and straight stitches."
+        }
+      ],
+      "lpLinks": [
+        "pl-bhuj",
+        "lp-suf"
+      ],
+      "lpMotif": "mirror",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/103",
+        "Wikipedia - https://en.wikipedia.org/wiki/Kutch_embroidery"
+      ]
+    },
+    {
+      "id": "lp-suf",
+      "category": "localProducts",
+      "title": {
+        "gu": "સૂફ ભરત",
+        "en": "Suf embroidery"
+      },
+      "location": {
+        "gu": "બનાસકાંઠા અને કચ્છ",
+        "en": "Banaskantha and Kutch"
+      },
+      "about": {
+        "gu": "કાપડની પાછળની બાજુથી દોરા ગણીને ભરાતું ભૌમિતિક ભરત. મેઘવાળ અને મારુ સમાજની સ્ત્રીઓ તેને ભરે છે.",
+        "en": "Geometric embroidery worked from the back of the cloth by counting threads, by women of the Meghwal and Maaru communities."
+      },
+      "lpKind": "embroidery",
+      "lpGiNo": 997,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "પ્રગતિ મહિલા ભરત ગૂંથણ સહકારી મંડળી, થરાદ",
+        "en": "Pragati Mahila Bharat Gunthan Co-operative, Tharad"
+      },
+      "lpTown": {
+        "gu": "થરાદ",
+        "en": "Tharad"
+      },
+      "lpDistrict": {
+        "gu": "બનાસકાંઠા",
+        "en": "Banaskantha"
+      },
+      "lpRegion": "northGujarat",
+      "lpMakers": {
+        "gu": "મેઘવાળ અને મારુ સમાજ",
+        "en": "The Meghwal and Maaru communities"
+      },
+      "lpSpot": [
+        {
+          "gu": "ભાત આગળ દેખાય છે પણ ટાંકા પાછળથી ગણીને ભરાય છે, એટલે ત્રિકોણ અને ચોરસ એકદમ નિયમિત હોય છે.",
+          "en": "The design shows in front but is stitched from the back by counting, so its triangles and squares are perfectly regular."
+        }
+      ],
+      "lpLinks": [
+        "lp-kutch-embroidery"
+      ],
+      "lpMotif": "mirror",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/997",
+        "EDII Report 126 - https://ediindia.org/FB/EDII-Report-126/files/basic-html/page10.html"
+      ]
+    },
+    {
+      "id": "lp-surat-zari",
+      "category": "localProducts",
+      "title": {
+        "gu": "સુરતની જરી",
+        "en": "Surat zari"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "\"જર\" એટલે ફારસીમાં સોનું. સાચી જરીમાં સોનાનો ઢોળ ચઢાવેલી ચાંદીને ખેંચીને પાતળો તાર, \"બાદલું\", બનાવાય અને રેશમી દોરા, \"આસરા\", પર વીંટાય. નકલી જરીમાં તાંબાના તાર પર ચાંદીનો ઢોળ હોય છે.",
+        "en": "\"Zar\" is Persian for gold. In pure zari, gold-coated silver is drawn into fine wire, \"badla\", and wound over a silk thread, \"asara\". Imitation zari is copper wire electroplated with silver."
+      },
+      "lpKind": "embroidery",
+      "lpGiNo": 171,
+      "lpGiYear": 2010,
+      "lpGiHolder": {
+        "gu": "સુરત જરી મેન્યુફેક્ચરર્સ એસોસિએશન",
+        "en": "Surat Jari Manufacturers Association"
+      },
+      "lpTown": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "lpDistrict": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "lpRegion": "southGujarat",
+      "lpMaterials": [
+        {
+          "gu": "ચાંદી",
+          "en": "Silver"
+        },
+        {
+          "gu": "સોનાનો ઢોળ",
+          "en": "Gold coating"
+        },
+        {
+          "gu": "રેશમી દોરો",
+          "en": "Silk thread"
+        }
+      ],
+      "lpSpot": [
+        {
+          "gu": "સાચી જરીમાં અંદર ચાંદી હોય; નકલી જરીનો તાર તાંબાનો હોય છે.",
+          "en": "Real zari has silver inside; the imitation has copper wire."
+        }
+      ],
+      "lpUses": [
+        {
+          "gu": "સાડીની કિનારી, ઘરચોળાં અને ભરતકામ",
+          "en": "Sari borders, gharcholas and embroidery"
+        }
+      ],
+      "lpLinks": [
+        "pl-surat",
+        "lp-gharchola"
+      ],
+      "lpMotif": "ikat",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/171",
+        "Wikipedia - https://en.wikipedia.org/wiki/Surat_zari"
+      ]
+    },
+    {
+      "id": "lp-sujani",
+      "category": "localProducts",
+      "title": {
+        "gu": "ભરૂચની સુજની",
+        "en": "Bharuch sujani"
+      },
+      "location": {
+        "gu": "ભરૂચ",
+        "en": "Bharuch"
+      },
+      "about": {
+        "gu": "સુજની એટલે બેવડા કાપડની રજાઈ, જેનાં ખાનાંમાં વણાટ વખતે જ કપાસ ભરાય છે. સાળની બંને બાજુ એક એક વણકર બેસે છે; એક રજાઈ બનતાં ૨-૩ દિવસ લાગે.",
+        "en": "Sujani is a quilt of double cloth whose pockets are filled with cotton during the weaving itself. One weaver sits on each side of the loom; a quilt takes 2 to 3 days."
+      },
+      "history": {
+        "gu": "ભરૂચમાં ૧૮૬૦થી સુજની વણાય છે. એક સમયે ફક્ત એક જ કુટુંબ બચ્યું હતું. ૧૨ માર્ચ ૨૦૨૩ના રોજ પ્રોજેક્ટ રોશની હેઠળ ફુરજા પાસે રેવા સુજની સેન્ટર ખૂલ્યું અને ૪૦ વર્ષ પછી પહેલી નવી સાળ મુકાઈ. સુજની ભરૂચ જિલ્લાનો પહેલો GI છે.",
+        "en": "Sujani has been woven in Bharuch since 1860. At one point only one family was left. On 12 March 2023 Project ROSHANI opened the Rewa Sujani Center near Furja, with the first new handloom in 40 years. Sujani is the first GI of Bharuch district."
+      },
+      "lpKind": "weave",
+      "lpGiNo": 1090,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "શ્રી ભરૂચ જિલ્લા સુજની ઉત્પાદન અને વેચાણ સહકારી મંડળી",
+        "en": "Shree Bharuch District Sujani Production and Sales Co-operative"
+      },
+      "lpTown": {
+        "gu": "ભરૂચ",
+        "en": "Bharuch"
+      },
+      "lpDistrict": {
+        "gu": "ભરૂચ",
+        "en": "Bharuch"
+      },
+      "lpRegion": "southGujarat",
+      "lpMakers": {
+        "gu": "સુજનીવાળા અને ચિશ્તિયા કુટુંબો",
+        "en": "The Sujniwala and Chistiya families"
+      },
+      "lpSince": {
+        "gu": "૧૮૬૦થી",
+        "en": "since 1860"
+      },
+      "lpSteps": [
+        {
+          "gu": "૮ ફ્રેમ અને ૮-૮ પેડલના બે સેટવાળી સાળ",
+          "en": "A loom with 8 shafts and two sets of 8 pedals"
+        },
+        {
+          "gu": "બે વણકરો સામસામે બેસીને બેવડું કાપડ વણે",
+          "en": "Two weavers, one on each side, weave a double cloth"
+        },
+        {
+          "gu": "વણતાં વણતાં ખાનાંમાં કપાસ ભરાય",
+          "en": "Cotton is stuffed into the pockets as they weave"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "એક સુજની આશરે ૫૮ x ૮૦ ઇંચની હોય છે.",
+          "en": "A sujani is about 58 by 80 inches."
+        }
+      ],
+      "lpMotif": "shawl",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1090",
+        "HEPC - https://hepcindia.com/gihandloom_products/gujarat.html",
+        "Indian Masterminds - https://indianmasterminds.com/news/government/sujani-weaving-art-granted-gi-tag-first-for-bharuch-gujarat"
+      ]
+    },
+    {
+      "id": "lp-kutch-rogan",
+      "category": "localProducts",
+      "title": {
+        "gu": "કચ્છી રોગાન કળા",
+        "en": "Kutch rogan art"
+      },
+      "location": {
+        "gu": "નિરોણા, કચ્છ",
+        "en": "Nirona, Kutch"
+      },
+      "about": {
+        "gu": "એરંડિયાના તેલને ઉકાળીને જાડી પેસ્ટ બનાવાય અને તેમાં ખનિજ રંગો ભેળવાય. કારીગર સળીથી હાથે અડધી ભાત દોરે, પછી કાપડ વાળીને દબાવે એટલે બીજો અડધો ભાગ એની પ્રતિકૃતિ તરીકે છપાઈ જાય.",
+        "en": "Castor oil is boiled into a thick paste and mixed with mineral colours. The artist draws half the design freehand with a stick, then folds and presses the cloth so the other half prints as its mirror image."
+      },
+      "lpKind": "painting",
+      "lpGiNo": 718,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "રોગાન હસ્તકલા ચેરિટેબલ ટ્રસ્ટ, નિરોણા",
+        "en": "Rogan Hastkala Charitable Trust, Nirona"
+      },
+      "lpTown": {
+        "gu": "નિરોણા",
+        "en": "Nirona"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "ખત્રી કુટુંબ; હવે સ્ત્રીઓ પણ શીખે છે",
+        "en": "The Khatri family; women are now trained too"
+      },
+      "lpMaterials": [
+        {
+          "gu": "એરંડિયું તેલ",
+          "en": "Castor oil"
+        },
+        {
+          "gu": "ખનિજ રંગો",
+          "en": "Mineral colours"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "એરંડિયું ઉકાળી જાડી પેસ્ટ બનાવવી",
+          "en": "Boil castor oil into a thick paste"
+        },
+        {
+          "gu": "રંગ ભેળવવો",
+          "en": "Mix in the colour"
+        },
+        {
+          "gu": "સળીથી હાથે અડધી ભાત દોરવી",
+          "en": "Draw half the design freehand with a stick"
+        },
+        {
+          "gu": "કાપડ વાળીને દબાવવું",
+          "en": "Fold and press the cloth to print the mirror half"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "રોગાન કારીગર અબ્દુલ ગફૂર ખત્રીને પદ્મશ્રી મળ્યો છે.",
+          "en": "Rogan artist Abdul Gafur Khatri has received the Padma Shri."
+        }
+      ],
+      "lpLinks": [
+        "lp-copper-bells",
+        "lp-kutch-lacquer"
+      ],
+      "lpMotif": "mirror",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/718",
+        "Incredible India - https://incredibleindia.gov.in/en/gujarat/kutch/crafts-of-kutch-rogan-art"
+      ]
+    },
+    {
+      "id": "lp-pithora",
+      "category": "localProducts",
+      "title": {
+        "gu": "પીઠોરા ચિત્ર",
+        "en": "Pithora painting"
+      },
+      "location": {
+        "gu": "છોટા ઉદેપુર",
+        "en": "Chhota Udepur"
+      },
+      "about": {
+        "gu": "રાઠવા આદિવાસીઓની ઘરની દીવાલ પરની પવિત્ર ચિત્રકળા, જેમાં ઘોડા કેન્દ્રમાં હોય છે. બડવા, એટલે પૂજારી, માનતા ઠરાવે છે અને ૮-૧૦ લખારા ચિતારા ઘરની દીવાલ પર ચિત્ર દોરે છે.",
+        "en": "The sacred wall painting of the Rathwa people, with horses at its centre. A Badva priest prescribes the vow, and 8 to 10 Lakhara painters paint it on the house wall."
+      },
+      "lpKind": "painting",
+      "lpGiNo": 644,
+      "lpGiYear": 2021,
+      "lpGiHolder": {
+        "gu": "રાઠવા આદિવાસી સમુદાય ટ્રસ્ટ, પાવી જેતપુર",
+        "en": "Rathwa Adivasi Samuday Trust, Pavi Jetpur"
+      },
+      "lpTown": {
+        "gu": "પાવી જેતપુર",
+        "en": "Pavi Jetpur"
+      },
+      "lpDistrict": {
+        "gu": "છોટા ઉદેપુર",
+        "en": "Chhota Udepur"
+      },
+      "lpRegion": "eastGujarat",
+      "lpMakers": {
+        "gu": "રાઠવા સમાજના લખારા ચિતારા",
+        "en": "Lakhara painters of the Rathwa community"
+      },
+      "lpUses": [
+        {
+          "gu": "માનતા પૂરી કરવા ઘરની દીવાલ પર",
+          "en": "On the house wall, to fulfil a vow"
+        },
+        {
+          "gu": "વેચાણ માટે કેનવાસ પર પણ બને છે",
+          "en": "Also on canvas, for sale"
+        }
+      ],
+      "lpMotif": "horse",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/644",
+        "Wikipedia - https://en.wikipedia.org/wiki/Pithora_(painting)",
+        "Sahapedia - https://www.sahapedia.org/pithora-of-the-rathvas"
+      ]
+    },
+    {
+      "id": "lp-warli",
+      "category": "localProducts",
+      "title": {
+        "gu": "વારલી ચિત્ર",
+        "en": "Warli painting"
+      },
+      "location": {
+        "gu": "ગુજરાત અને મહારાષ્ટ્ર",
+        "en": "Gujarat and Maharashtra"
+      },
+      "about": {
+        "gu": "વારલી આદિવાસીઓની ચિત્રકળા: માટીની દીવાલ પર ચોખાના લોટની સફેદ પેસ્ટથી વર્તુળ, ત્રિકોણ અને ચોરસ જેવા સાદા આકારોમાં રોજિંદું જીવન, ખેતી અને પ્રકૃતિ. પરંપરાગત રીતે સ્ત્રીઓ દોરે છે. તેનો GI મહારાષ્ટ્રની સંસ્થા પાસે છે અને તેનો વિસ્તાર ગુજરાતને પણ આવરે છે.",
+        "en": "The painting of the Warli people: daily life, farming and nature in circles, triangles and squares, in white rice paste on mud walls, traditionally by women. Its GI is held by a Maharashtra body and its area includes Gujarat."
+      },
+      "lpKind": "painting",
+      "lpGiNo": 239,
+      "lpGiYear": 2014,
+      "lpGiHolder": {
+        "gu": "આદિવાસી યુવા સેવા સંઘ, દહાણુ (મહારાષ્ટ્ર)",
+        "en": "Adivasi Yuva Seva Sangh, Dahanu (Maharashtra)"
+      },
+      "lpMakers": {
+        "gu": "વારલી આદિવાસી સ્ત્રીઓ",
+        "en": "Warli women"
+      },
+      "lpMaterials": [
+        {
+          "gu": "ચોખાના લોટ અને પાણીની સફેદ પેસ્ટ",
+          "en": "White paste of rice flour and water"
+        },
+        {
+          "gu": "માટીની દીવાલ",
+          "en": "A mud wall"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "વર્તુળ સૂર્ય-ચંદ્ર, ત્રિકોણ પર્વત અને શંકુ આકારનાં વૃક્ષો, અને ચોરસ પવિત્ર વાડો કે જમીનનો ટુકડો દર્શાવે છે.",
+          "en": "The circle stands for the sun and moon, the triangle for mountains and conical trees, the square for a sacred enclosure or a piece of land."
+        }
+      ],
+      "lpMotif": "horse",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/239",
+        "Wikipedia - https://en.wikipedia.org/wiki/Warli_painting",
+        "GI Registry, state-wise list - https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf"
+      ]
+    },
+    {
+      "id": "lp-sankheda-furniture",
+      "category": "localProducts",
+      "featured": true,
+      "title": {
+        "gu": "સંખેડાનું ફર્નિચર",
+        "en": "Sankheda furniture"
+      },
+      "location": {
+        "gu": "સંખેડા, છોટા ઉદેપુર",
+        "en": "Sankheda, Chhota Udepur"
+      },
+      "about": {
+        "gu": "સાગના લાકડાને સંઘેડે ઉતારી, લાખ ચઢાવી, મરૂન અને સોનેરી રંગમાં હાથે ભાત દોરેલું ફર્નિચર. પારદર્શક લાખ નીચે ટીનની પાંદડીની ભાત પરંપરાગત છે. \"સંખેડા\" નામ \"સંઘેડું\", એટલે લાકડું ઉતારવાનો ચાક, પરથી ગણાય છે.",
+        "en": "Teak turned on a lathe, lacquered and hand-painted in maroon and gold. A tin-foil pattern under transparent lacquer is the traditional finish. The name is said to come from \"sanghedu\", the lathe."
+      },
+      "history": {
+        "gu": "ઓરસંગ નદીકાંઠે આવેલા સંખેડામાં ખરાડી-સુથાર સમાજનાં આશરે ૮૦ કુટુંબો આ કામ કરે છે. ફોર્બ્સે ૧૭મી સદીમાં તેની નોંધ લીધી હોવાનું કહેવાય છે, જ્યારે બીજો સ્રોત આ પરંપરા આશરે ૨૦૦ વર્ષ જૂની ગણે છે.",
+        "en": "About 80 families of the Kharadi-Suthar community do this work in Sankheda on the Orsang river. Forbes is said to have recorded it in the 17th century, while another source calls the tradition about 200 years old."
+      },
+      "lpKind": "wood",
+      "lpGiNo": 100,
+      "lpGiYear": 2008,
+      "lpGiHolder": {
+        "gu": "વિકાસ કમિશનર (હસ્તકલા)",
+        "en": "Development Commissioner (Handicrafts)"
+      },
+      "lpTown": {
+        "gu": "સંખેડા",
+        "en": "Sankheda"
+      },
+      "lpDistrict": {
+        "gu": "છોટા ઉદેપુર",
+        "en": "Chhota Udepur"
+      },
+      "lpRegion": "eastGujarat",
+      "lpMakers": {
+        "gu": "ખરાડી-સુથાર સમાજ, આશરે ૮૦ કુટુંબો",
+        "en": "The Kharadi-Suthar community, about 80 families"
+      },
+      "lpSince": {
+        "gu": "૧૭મી સદી કે આશરે ૨૦૦ વર્ષ: સ્રોતો જુદું કહે છે",
+        "en": "17th century, or about 200 years: sources differ"
+      },
+      "lpMaterials": [
+        {
+          "gu": "સાગનું લાકડું",
+          "en": "Teak"
+        },
+        {
+          "gu": "લાખ",
+          "en": "Lac"
+        },
+        {
+          "gu": "ટીન",
+          "en": "Tin"
+        },
+        {
+          "gu": "હળદર, કોલસો, હરડે અને દાડમની છાલના રંગો",
+          "en": "Colours from turmeric, coal, harad and pomegranate peel"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "લાકડું કાપીને સંઘેડે ઉતારવું",
+          "en": "Cut the wood and turn it on the lathe"
+        },
+        {
+          "gu": "તિરાડો પૂરીને રેતીના કાગળથી ઘસવું",
+          "en": "Fill the cracks and sand with emery"
+        },
+        {
+          "gu": "પ્રાઇમર લગાડી નાળિયેરના છોતાથી લીસું કરવું",
+          "en": "Prime, then smooth with coconut husk"
+        },
+        {
+          "gu": "ખિસકોલીના વાળની પીંછીથી ટીનનો રંગ (કલાઈ) લગાડવો",
+          "en": "Apply tin paint (kallai) with a squirrel-hair brush"
+        },
+        {
+          "gu": "હાથે ભાત દોરી અકીકથી ઘસીને ચમકાવવું",
+          "en": "Hand-paint the motifs and polish with agate"
+        },
+        {
+          "gu": "લાખ ચઢાવી કેવડાના પાન અને તેલથી સરખી કરવી",
+          "en": "Apply lac, evened with a kevda leaf and oil"
+        },
+        {
+          "gu": "સૂકવીને જોડવું",
+          "en": "Dry and assemble"
+        }
+      ],
+      "lpSpot": [
+        {
+          "gu": "પરંપરાગત સંખેડામાં પારદર્શક લાખ નીચે ટીનની ઝળકતી ભાત દેખાય; આજકાલ સસ્તા કૃત્રિમ રંગો પણ વપરાય છે.",
+          "en": "Traditional Sankheda shows a shining tin pattern under clear lacquer; cheap synthetic paints are used today too."
+        }
+      ],
+      "lpUses": [
+        {
+          "gu": "ઘોડિયું, જે પેઢીઓ સુધી સચવાય",
+          "en": "The ghodiyun cradle, kept as an heirloom"
+        },
+        {
+          "gu": "જન્માષ્ટમીનાં પારણાં",
+          "en": "Janmashtami cradles for Krishna"
+        },
+        {
+          "gu": "લગ્નમંડપની ખુરશીઓ અને હીંચકા",
+          "en": "Wedding mandap chairs and swings"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "એક હીંચકો બનતાં ૨૦-૨૫ દિવસ લાગે છે.",
+          "en": "A swing takes 20 to 25 days to make."
+        },
+        {
+          "gu": "લગ્નમાં સંખેડાનું ફર્નિચર ભેટ આપવાનો રિવાજ છે.",
+          "en": "Giving Sankheda furniture as a wedding gift is a custom."
+        }
+      ],
+      "lpLinks": [
+        "pl-vadodara"
+      ],
+      "lpMotif": "lacquer",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/100",
+        "Wikipedia - https://en.wikipedia.org/wiki/Sankheda_furniture",
+        "30 Stades - https://30stades.com/2022/04/22/enduring-magic-of-sankheda-furniture-keeps-alive-200-year-old-woodcraft-in-gujarat-village"
+      ]
+    },
+    {
+      "id": "lp-sadeli",
+      "category": "localProducts",
+      "title": {
+        "gu": "સુરતની સાડેલી",
+        "en": "Surat sadeli"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "લાકડા પર ભૌમિતિક જડતરની સાડેલી કળા, ૧૯મી સદીથી સુરતમાં. પેટીગરા કુટુંબો તેને સાચવે છે; આ કળા લુપ્ત થવાને આરે ગણાય છે.",
+        "en": "Sadeli, geometric inlay on wood, made in Surat since the 19th century by Petigara families. It is counted among vanishing arts."
+      },
+      "lpKind": "wood",
+      "lpGiNo": 1064,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "પ્રગતિ પ્રતિષ્ઠાન ચેરિટેબલ ટ્રસ્ટ, સૈયદપુરા",
+        "en": "Pragati Pratishthan Charitable Trust, Saiyedpura"
+      },
+      "lpTown": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "lpDistrict": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "lpRegion": "southGujarat",
+      "lpMakers": {
+        "gu": "પેટીગરા કુટુંબો",
+        "en": "Petigara families"
+      },
+      "lpSince": {
+        "gu": "૧૯મી સદીથી",
+        "en": "since the 19th century"
+      },
+      "lpLinks": [
+        "pl-surat"
+      ],
+      "lpMotif": "lacquer",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1064",
+        "EDII Report 126 - https://ediindia.org/FB/EDII-Report-126/files/basic-html/page11.html"
+      ]
+    },
+    {
+      "id": "lp-pethapur-blocks",
+      "category": "localProducts",
+      "title": {
+        "gu": "પેથાપુરનાં બીબાં",
+        "en": "Pethapur printing blocks"
+      },
+      "location": {
+        "gu": "પેથાપુર, ગાંધીનગર",
+        "en": "Pethapur, Gandhinagar"
+      },
+      "about": {
+        "gu": "સાબરમતી કાંઠે ગાંધીનગરથી આશરે ૮ કિમી દૂર પેથાપુરમાં સાગના લાકડાનાં છાપકામનાં બીબાં કોતરાય છે. અજરખ, બગરુ, સાંગાનેરી અને સોદાગરી છાપ માટેનાં બીબાં અહીંથી જાય છે.",
+        "en": "In Pethapur, on the Sabarmati about 8 km from Gandhinagar, teak printing blocks are carved: blocks for Ajrakh, Bagru, Sanganeri and Sodagari prints."
+      },
+      "history": {
+        "gu": "થોડા દાયકા પહેલાં અહીં લગભગ ૫૦૦ કારીગરો હતા; આજે ગણ્યાગાંઠ્યા બચ્યા છે. પરંપરાની શરૂઆત ૧૮મી સદી કે ૧૩મી સદી: સ્રોતો જુદું કહે છે.",
+        "en": "A few decades ago there were nearly 500 craftsmen here; only a handful remain. The tradition dates to the 18th or the 13th century: sources differ."
+      },
+      "lpKind": "wood",
+      "lpGiNo": 585,
+      "lpGiYear": 2018,
+      "lpGiHolder": {
+        "gu": "GUJCOST (ગુજરાત કાઉન્સિલ ઓન સાયન્સ એન્ડ ટેક્નોલોજી)",
+        "en": "GUJCOST (Gujarat Council on Science and Technology)"
+      },
+      "lpTown": {
+        "gu": "પેથાપુર",
+        "en": "Pethapur"
+      },
+      "lpDistrict": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "lpRegion": "northGujarat",
+      "lpMakers": {
+        "gu": "ગજ્જર અને પ્રજાપતિ સમાજ",
+        "en": "The Gajjar and Prajapati communities"
+      },
+      "lpMaterials": [
+        {
+          "gu": "સૂકું સાગનું લાકડું",
+          "en": "Seasoned teak (sagwan)"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "બીબાનું લાકડું કાપવું",
+          "en": "Cut the block"
+        },
+        {
+          "gu": "મોટા ભાગ કમઠી ગિરમીટથી કોતરવા",
+          "en": "Drill out large areas with a kamthi bow drill"
+        },
+        {
+          "gu": "છીણીથી ૧ મિમી જેટલી બારીક રેખાઓ કોતરવી",
+          "en": "Carve fine lines, down to 1 mm, with chisels"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "૩-૪ ઇંચનું બીબું એક-બે દિવસમાં બને; બારીક બીબાને આશરે અઠવાડિયું લાગે.",
+          "en": "A 3 to 4 inch block takes a day or two; an intricate one about a week."
+        },
+        {
+          "gu": "અમદાવાદના કેલિકો મ્યુઝિયમમાં પેથાપુરનાં બીબાં છે.",
+          "en": "The Calico Museum in Ahmedabad holds Pethapur blocks."
+        }
+      ],
+      "lpLinks": [
+        "pl-gandhinagar",
+        "lp-ajrakh",
+        "lp-sodagari",
+        "calico-museum"
+      ],
+      "lpMotif": "block",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/585",
+        "Incredible India - https://www.incredibleindia.gov.in/en/gujarat/pethapur-printing-blocks"
+      ]
+    },
+    {
+      "id": "lp-khambhat-agate",
+      "category": "localProducts",
+      "title": {
+        "gu": "ખંભાતના અકીક",
+        "en": "Agates of Khambhat"
+      },
+      "location": {
+        "gu": "ખંભાત",
+        "en": "Khambhat"
+      },
+      "about": {
+        "gu": "\"કેમ્બે\" એ ખંભાતનું અંગ્રેજી રૂપ છે. રાજપીપળા પાસે નર્મદાના અકીકના પટમાંથી પથ્થર આવે છે, અને ખંભાતમાં તેને ઘસીને, વીંધીને મણકા અને ઘરેણાં બને છે. કાર્નેલિયન, મોસ, નવરંગ જેવી જાતો જાણીતી છે.",
+        "en": "\"Cambay\" is the English form of Khambhat. The stone comes from the Narmada agate beds near Rajpipla, and in Khambhat it is ground and drilled into beads and ornaments. Varieties include carnelian, moss and Navrang."
+      },
+      "history": {
+        "gu": "આ પ્રદેશમાં ઈ.સ. પૂર્વે ત્રીજી સહસ્રાબ્દીથી, લોથલના સમયથી, અકીકના મણકા બને છે. ૧૫મી-૧૬મી સદીના સલ્તનત કાળમાં આ ઉદ્યોગ ખીલ્યો. બાવા ઘોરને અકીક કારીગરોના આશ્રયદાતા સંત માનવામાં આવે છે.",
+        "en": "Agate beads have been made here since the third millennium BC, at Lothal. The trade flourished under the sultanate in the 15th and 16th centuries. Baba Ghor is revered as the patron saint of the agate workers."
+      },
+      "lpKind": "stone",
+      "lpGiNo": 101,
+      "lpGiYear": 2008,
+      "lpGiHolder": {
+        "gu": "વિકાસ કમિશનર (હસ્તકલા)",
+        "en": "Development Commissioner (Handicrafts)"
+      },
+      "lpTown": {
+        "gu": "ખંભાત",
+        "en": "Khambhat"
+      },
+      "lpDistrict": {
+        "gu": "આણંદ",
+        "en": "Anand"
+      },
+      "lpRegion": "centralGujarat",
+      "lpSince": {
+        "gu": "ઈ.સ. પૂર્વે ત્રીજી સહસ્રાબ્દીથી",
+        "en": "since the third millennium BC"
+      },
+      "lpSteps": [
+        {
+          "gu": "પથ્થર સળગતા લાકડાના વહેરવાળાં માટલાંમાં તપાવવા",
+          "en": "Heat the nodules in pots of smouldering sawdust"
+        },
+        {
+          "gu": "લોખંડની ખીલી પર ભેંસના શિંગડાના હથોડાથી બે વાર છોલવા",
+          "en": "Chip in two stages with a buffalo-horn hammer on an iron spike"
+        },
+        {
+          "gu": "ચક્ર પર ઘસવા",
+          "en": "Grind on a wheel"
+        },
+        {
+          "gu": "પાણી ટપકાવતાં હીરાની અણીવાળી ગિરમીટથી બંને છેડેથી વીંધવા",
+          "en": "Drill from both ends with a diamond-tipped bow drill, water dripping"
+        },
+        {
+          "gu": "ડ્રમમાં આશરે અઠવાડિયું ફેરવીને ચમકાવવા",
+          "en": "Tumble-polish in a drum for about a week"
+        },
+        {
+          "gu": "છાંટીને જુદા પાડવા",
+          "en": "Sort"
+        }
+      ],
+      "lpUses": [
+        {
+          "gu": "હાર, બંગડી, માળા, ફૂલદાની",
+          "en": "Necklaces, bangles, rosaries and vases"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "૧૯૮૧માં એક કારીગર રોજ ૫૦૦-૬૦૦ નાના મણકા વીંધતો.",
+          "en": "In 1981 a driller made 500 to 600 small beads a day."
+        },
+        {
+          "gu": "રાજપીપળા પાસેની ખાણોમાં સીદી કામદારો અકીક કાઢતા.",
+          "en": "Siddi workers mined the stone near Rajpipla."
+        }
+      ],
+      "lpLinks": [
+        "lothal"
+      ],
+      "lpMotif": "agate",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/101",
+        "Penn Museum - https://www.penn.museum/sites/expedition/cambay-beadmaking/",
+        "Incredible India - https://incredibleindia.gov.in/en/gujarat/agates-of-cambay"
+      ]
+    },
+    {
+      "id": "lp-ambaji-marble",
+      "category": "localProducts",
+      "title": {
+        "gu": "અંબાજીનો આરસ",
+        "en": "Ambaji white marble"
+      },
+      "location": {
+        "gu": "અંબાજી, બનાસકાંઠા",
+        "en": "Ambaji, Banaskantha"
+      },
+      "about": {
+        "gu": "દૂધ જેવી સફેદ ચમક અને ટકાઉપણા માટે જાણીતો અંબાજીનો આરસ, જેમાં કેલ્શિયમ વધુ હોય છે. અંબાજી મંદિરમાં તે વપરાયો છે. GI પછી બીજા પ્રદેશનો આરસ \"અંબાજી માર્બલ\" નામે વેચી શકાય નહીં.",
+        "en": "Ambaji marble is known for its milky white lustre and durability, and is rich in calcium. It is used in the Ambaji temple. With the GI, marble from other regions cannot be sold as Ambaji Marble."
+      },
+      "lpKind": "stone",
+      "lpGiNo": 1114,
+      "lpGiYear": 2024,
+      "lpGiHolder": {
+        "gu": "અંબાજી માર્બલ્સ ક્વોરી એન્ડ ફેક્ટરી એસોસિએશન",
+        "en": "Ambaji Marbles Quarry and Factory Association"
+      },
+      "lpTown": {
+        "gu": "અંબાજી",
+        "en": "Ambaji"
+      },
+      "lpDistrict": {
+        "gu": "બનાસકાંઠા",
+        "en": "Banaskantha"
+      },
+      "lpRegion": "northGujarat",
+      "lpFacts": [
+        {
+          "gu": "ઉદ્યોગના લોકો કહે છે કે આ આરસ વિદેશનાં મંદિરોમાં પણ વપરાયો છે.",
+          "en": "People in the trade say it has been used in temples abroad."
+        }
+      ],
+      "lpLinks": [
+        "pl-ambaji"
+      ],
+      "lpMotif": "marble",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1114",
+        "DeshGujarat - https://deshgujarat.com/2025/11/13/centre-grants-gi-tag-to-ambaji-marble-of-banaskantha/",
+        "The Week - https://www.theweek.in/wire-updates/business/2025/11/14/bom12-gj-ambaji-marble-gi-tag.html"
+      ]
+    },
+    {
+      "id": "lp-surat-cut",
+      "category": "localProducts",
+      "title": {
+        "gu": "સુરત કટ હીરા",
+        "en": "Surat Cut diamonds"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "about": {
+        "gu": "ભારતના પૉલિશ થયેલા હીરામાંથી આશરે ૯૦% સુરતમાં તૈયાર થાય છે. સુરતમાં ઘસાયેલા અને પૉલિશ થયેલા હીરાને \"સુરત કટ\" નામે GI મળ્યો છે.",
+        "en": "About 90% of India's polished diamonds are finished in Surat. Diamonds cut and polished in Surat have a GI as \"Surat Cut\"."
+      },
+      "lpKind": "stone",
+      "lpGiNo": 1388,
+      "lpGiYear": 2025,
+      "lpGiHolder": {
+        "gu": "સુરત ડાયમંડ એસોસિએશન",
+        "en": "Surat Diamond Association"
+      },
+      "lpTown": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "lpDistrict": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "lpRegion": "southGujarat",
+      "lpFacts": [
+        {
+          "gu": "માર્ચ ૨૦૨૬માં IP યાત્રામાં સુરત ડાયમંડ એસોસિએશનના પ્રમુખને GI પ્રમાણપત્ર અપાયું.",
+          "en": "The GI certificate was handed to the president of the Surat Diamond Association at the IP Yatra in March 2026."
+        }
+      ],
+      "lpLinks": [
+        "pl-surat"
+      ],
+      "lpMotif": "diamond",
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1388",
+        "EDII - https://ediindia.org/?p=17616"
+      ]
+    },
+    {
+      "id": "lp-unjha-spices",
+      "category": "localProducts",
+      "featured": true,
+      "title": {
+        "gu": "ઊંઝાનું જીરું અને વરિયાળી",
+        "en": "Unjha cumin and fennel"
+      },
+      "location": {
+        "gu": "ઊંઝા, મહેસાણા",
+        "en": "Unjha, Mehsana"
+      },
+      "about": {
+        "gu": "મહેસાણાથી ૨૬ કિમી ઉત્તરે આવેલું ઊંઝા એશિયાનું સૌથી મોટું મસાલા અને જીરાનું બજાર ગણાય છે, અને ભારતનાં મોટાં નિયંત્રિત બજારોમાંનું એક છે. જુલાઈ ૨૦૨૬માં ઊંઝાના જીરા અને વરિયાળીને GI મળ્યાના સમાચાર આવ્યા.",
+        "en": "Unjha, 26 km north of Mehsana, is known as the biggest spice and cumin market in Asia and one of the biggest regulated markets in India. In July 2026 Unjha cumin and fennel were reported to have received GI tags."
+      },
+      "lpKind": "spice",
+      "lpTown": {
+        "gu": "ઊંઝા",
+        "en": "Unjha"
+      },
+      "lpDistrict": {
+        "gu": "મહેસાણા",
+        "en": "Mehsana"
+      },
+      "lpRegion": "northGujarat",
+      "lpFacts": [
+        {
+          "gu": "૨૦૧૨-૧૩માં ઊંઝા બજારમાંથી ૩૫૩ મિલિયન અમેરિકી ડોલરનો વેપાર પસાર થયો.",
+          "en": "In 2012-13 trade worth US$353 million passed through Unjha."
+        },
+        {
+          "gu": "ઊંઝાના GI માટે ઊંઝા APMCએ અરજી કરી હતી; GI નંબરની ચકાસણી બાકી છે.",
+          "en": "Unjha APMC applied for the GI; its GI number is still to be checked."
+        }
+      ],
+      "lpBuy": [
+        {
+          "gu": "ઊંઝા APMC (માર્કેટ યાર્ડ)",
+          "en": "Unjha APMC (the market yard)"
+        }
+      ],
+      "lpLinks": [
+        "pl-unjha",
+        "lp-isabgol"
+      ],
+      "lpMotif": "seeds",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Unjha",
+        "DeshGujarat - https://deshgujarat.com/2026/07/13/unjha-jeera-fennel-secure-gi-tag/"
+      ]
+    },
+    {
+      "id": "lp-isabgol",
+      "category": "localProducts",
+      "title": {
+        "gu": "ઇસબગુલ",
+        "en": "Isabgol (psyllium husk)"
+      },
+      "location": {
+        "gu": "ઊંઝા વિસ્તાર",
+        "en": "The Unjha area"
+      },
+      "about": {
+        "gu": "ભારતના ઇસબગુલમાંથી આશરે ૯૦% ગુજરાતમાં પ્રક્રિયા પામે છે, અને ઊંઝા વિસ્તારમાં તેનાં ૨૫ પ્રોસેસિંગ એકમો છે. દુનિયાના ઇસબગુલની ભૂકીનો આશરે ૮૦% ભારતમાંથી આવે છે.",
+        "en": "About 90% of India's isabgol is processed in Gujarat, with 25 processing units in the Unjha area. India supplies about 80% of the world's psyllium husk."
+      },
+      "lpKind": "spice",
+      "lpTown": {
+        "gu": "ઊંઝા",
+        "en": "Unjha"
+      },
+      "lpDistrict": {
+        "gu": "મહેસાણા",
+        "en": "Mehsana"
+      },
+      "lpRegion": "northGujarat",
+      "lpMakers": {
+        "gu": "બનાસકાંઠા, કચ્છ અને પાટણના ખેડૂતો",
+        "en": "Farmers of Banaskantha, Kutch and Patan"
+      },
+      "lpFacts": [
+        {
+          "gu": "બનાસકાંઠા, કચ્છ અને પાટણ ઇસબગુલના મુખ્ય જિલ્લા છે.",
+          "en": "Banaskantha, Kutch and Patan are the main isabgol districts."
+        }
+      ],
+      "lpLinks": [
+        "pl-unjha",
+        "lp-unjha-spices"
+      ],
+      "lpMotif": "seeds",
+      "references": [
+        "DeshGujarat - https://deshgujarat.com/2023/08/22/90-of-total-isabgol-production-in-country-gets-processed-in-gujarat/"
+      ]
+    },
+    {
+      "id": "lp-kala-cotton",
+      "category": "localProducts",
+      "title": {
+        "gu": "કાળા કપાસ",
+        "en": "Kala cotton"
+      },
+      "location": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "about": {
+        "gu": "કચ્છનો દેશી કપાસ, જેને વાગડ કપાસ પણ કહે છે: ૪૦ સેમીથી ઓછા વરસાદમાં, પિયત અને જંતુનાશક વગર ઊગતી જૂની દુનિયાની જાત (ગોસિપિયમ હર્બેસિયમ). તેનો રેસો ટૂંકો, ૨૨-૨૩ મિમીનો હોય છે.",
+        "en": "Kutch's native cotton, also called Wagad cotton: an old-world species (Gossypium herbaceum) grown rain-fed with under 40 cm of rain and no pesticides. Its staple is short, 22 to 23 mm."
+      },
+      "history": {
+        "gu": "ખમીર અને સાત્વિકે ૨૦૦૭માં કાળા કપાસનું કામ શરૂ કર્યું અને ૨૦૧૦માં પહેલું તૈયાર કાપડ આવ્યું.",
+        "en": "Khamir and Satvik began a Kala cotton initiative in 2007; the first finished goods came in 2010."
+      },
+      "lpKind": "farm",
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "કચ્છના ખેડૂતો અને વણકરો",
+        "en": "Kutch's farmers and weavers"
+      },
+      "lpLinks": [
+        "lp-kachchh-shawl"
+      ],
+      "lpMotif": "cotton",
+      "references": [
+        "Khamir - https://khamir.org/node/61",
+        "Mongabay India - https://india.mongabay.com/2019/07/kutchs-wagad-or-kala-cotton-back-from-the-almost-dead/"
+      ]
+    },
+    {
+      "id": "lp-rann-salt",
+      "category": "localProducts",
+      "title": {
+        "gu": "નાના રણનું મીઠું",
+        "en": "Salt of the Little Rann"
+      },
+      "location": {
+        "gu": "નાનું રણ, કચ્છ",
+        "en": "The Little Rann of Kutch"
+      },
+      "about": {
+        "gu": "ભારતનું આશરે ૭૬% મીઠું ગુજરાતમાં બને છે. નાના રણમાં અગરિયા કુટુંબો કૂવા ખોદી ખારું પાણી કાઢે છે અને અગરમાં પકવી મીઠું બનાવે છે.",
+        "en": "About 76% of India's salt comes from Gujarat. In the Little Rann, Agariya families dig wells for brine and dry it in pans into salt."
+      },
+      "lpKind": "natural",
+      "lpTown": {
+        "gu": "નાનું રણ",
+        "en": "Little Rann of Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "અગરિયા સમાજ",
+        "en": "The Agariya community"
+      },
+      "lpSteps": [
+        {
+          "gu": "સપ્ટેમ્બર-ઓક્ટોબરમાં રણમાં કૂવા (કૂઈ) ખોદવા",
+          "en": "In September or October, dig wells (kui) in the Rann"
+        },
+        {
+          "gu": "પાળા બાંધીને અગર તૈયાર કરવા",
+          "en": "Build pans with embankments"
+        },
+        {
+          "gu": "ખારું પાણી ખેંચીને અગરમાં ભરવું",
+          "en": "Pump brine into the pans"
+        },
+        {
+          "gu": "માર્ચ-એપ્રિલ સુધીમાં સ્ફટિક તૈયાર",
+          "en": "The crystals are ready by March and April"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "ભારતના અંતરિયાળ મીઠાનો આશરે ૩૦% અહીં બને છે.",
+          "en": "About 30% of India's inland salt is made here."
+        },
+        {
+          "gu": "મોસમ સપ્ટેમ્બર-ઓક્ટોબરથી મે સુધી ચાલે છે.",
+          "en": "The season runs from September or October to May."
+        }
+      ],
+      "lpLinks": [
+        "pl-little-rann"
+      ],
+      "lpMotif": "salt",
+      "references": [
+        "Mongabay India - https://india.mongabay.com/2021/10/when-salt-is-an-essential-commodity-and-salt-makers-are-not/"
+      ]
+    },
+    {
+      "id": "lp-copper-bells",
+      "category": "localProducts",
+      "title": {
+        "gu": "કચ્છના તાંબાના ઘંટ",
+        "en": "Copper bells of Kutch"
+      },
+      "location": {
+        "gu": "નિરોણા અને ઝુરા, કચ્છ",
+        "en": "Nirona and Zura, Kutch"
+      },
+      "about": {
+        "gu": "લોખંડ પર તાંબા-પિત્તળનો ઢોળ ચઢાવેલા ઘંટ, જે માલધારી ભરવાડ અને રબારી પોતાનાં ઢોર માટે લે છે. દરેક ઘંટનો સૂર ખરીદનારના કાનને ગમે તેમ મેળવાય છે.",
+        "en": "Iron bells coated in copper and brass, bought by Maldhari Bharvads and Rabaris for their herds. Each bell is tuned to the buyer's ear."
+      },
+      "history": {
+        "gu": "આ કામ નિરોણા અને ઝુરાના મુસ્લિમ લુહાર કરે છે, જે ભાગલા પહેલાં સિંધથી આવ્યા.",
+        "en": "The bells are made by the Muslim Lohars of Nirona and Zura, who came from Sindh before Partition."
+      },
+      "lpKind": "metal",
+      "lpTown": {
+        "gu": "નિરોણા, ઝુરા",
+        "en": "Nirona, Zura"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "મુસ્લિમ લુહાર",
+        "en": "Muslim Lohars"
+      },
+      "lpMaterials": [
+        {
+          "gu": "ફરી વપરાતું લોખંડ અને ટીન",
+          "en": "Recycled iron and tin"
+        },
+        {
+          "gu": "પિત્તળ અને તાંબાનો ભૂકો",
+          "en": "Powdered brass and copper"
+        },
+        {
+          "gu": "માટી અને રૂ",
+          "en": "Clay and cotton"
+        },
+        {
+          "gu": "સીસમના લાકડાનું લોલક",
+          "en": "A sheesham wood ringer"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "પતરાં ટીપીને પોલો આકાર આપવો",
+          "en": "Hammer the strips into a hollow"
+        },
+        {
+          "gu": "ઉપરનો ઘુમ્મટ અને લટકાવવાની પટ્ટી જોડવી",
+          "en": "Weld the dome crown and the hanging strip"
+        },
+        {
+          "gu": "સ્ત્રીઓ માટીના પાણીમાં બોળી પિત્તળ-તાંબાનો ભૂકો ચોંટાડે",
+          "en": "Women dip it in earth-water and cover it with powdered brass and copper"
+        },
+        {
+          "gu": "માટી અને રૂના થરમાં લપેટી ભઠ્ઠીમાં પકવવું",
+          "en": "Wrap in a clay-and-cotton layer and bake in a kiln"
+        },
+        {
+          "gu": "માટી ઉખેડી ચમકાવવું અને લોલક બેસાડવું",
+          "en": "Peel, polish and fit the ringer"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "ઘંટ ૦થી ૧૩ નંબર સુધીનાં કદમાં બને છે.",
+          "en": "The bells come in sizes 0 to 13."
+        },
+        {
+          "gu": "ભઠ્ઠીમાં ગાંડા બાવળનું લાકડું બળે છે.",
+          "en": "The kiln burns Prosopis juliflora wood."
+        }
+      ],
+      "lpLinks": [
+        "lp-kutch-rogan",
+        "lp-kutch-lacquer"
+      ],
+      "lpMotif": "bell",
+      "references": [
+        "Khamir - https://khamir.org/node/15",
+        "Global InCH - https://globalinch.org/craft/copper-coated-iron-bells-of-gujarat/"
+      ]
+    },
+    {
+      "id": "lp-khavda-pottery",
+      "category": "localProducts",
+      "title": {
+        "gu": "ખાવડાનાં માટીનાં વાસણ",
+        "en": "Khavda pottery"
+      },
+      "location": {
+        "gu": "ખાવડા, કચ્છ",
+        "en": "Khavda, Kutch"
+      },
+      "about": {
+        "gu": "રણની ધારે આવેલા ખાવડામાં પુરુષો ચાકડે વાસણ ઉતારે અને સ્ત્રીઓ તેના પર લાલ, કાળા અને સફેદ માટીના રંગથી વાંસની સળીઓ વડે ભાત દોરે. વાસણ લાકડાં અને છાણાંની ભઠ્ઠીમાં પકવાય છે.",
+        "en": "In Khavda, on the rim of the Rann, men throw pots on the wheel and women paint them in red, black and white clay colours with bamboo twigs. The pots are fired in kilns of wood and cow dung."
+      },
+      "lpKind": "clay",
+      "lpTown": {
+        "gu": "ખાવડા",
+        "en": "Khavda"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "ખાવડાનાં કુંભાર કુટુંબો",
+        "en": "Potter families of Khavda"
+      },
+      "lpMaterials": [
+        {
+          "gu": "તળાવ પાસેની રણની માટી",
+          "en": "Rann clay from near a lake"
+        },
+        {
+          "gu": "લાલ, કાળો અને સફેદ માટીનો રંગ",
+          "en": "Red, black and white clay paint"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "પુરુષો ચાકડે વાસણ ઘડે (ઘડાઈ)",
+          "en": "Men throw the pot on the wheel (ghadai)"
+        },
+        {
+          "gu": "સ્ત્રીઓ વાંસની સળીથી ભાત દોરે",
+          "en": "Women paint it with bamboo twigs"
+        },
+        {
+          "gu": "લાકડાં અને છાણાંની ભઠ્ઠીમાં પકવવું",
+          "en": "Fire in a kiln of wood and cow dung"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "ખાવડાનાં વાસણને GI આપવાનું કામ ચાલુ છે.",
+          "en": "A GI for Khavda pottery is in the pipeline."
+        }
+      ],
+      "lpLinks": [
+        "pl-khavda"
+      ],
+      "lpMotif": "pot",
+      "references": [
+        "The Better India - https://www.thebetterindia.com/86676/family-kutch-keep-dying-craft-khavda-pottery-alive/",
+        "Khamir - https://exhibitions-khamir.org/pottery/process"
+      ]
+    },
+    {
+      "id": "lp-mashru",
+      "category": "localProducts",
+      "title": {
+        "gu": "મશરૂ",
+        "en": "Mashru"
+      },
+      "location": {
+        "gu": "પાટણ અને માંડવી",
+        "en": "Patan and Mandvi"
+      },
+      "about": {
+        "gu": "રેશમ અને કપાસનું વણાટ: સાટિન વણાટમાં રેશમી તાણો સુતરાઉ વાણા પર તરે, એટલે બહાર રેશમ ચમકે અને અંદર ચામડીને કપાસ અડે. \"મશરૂ\" અરબી શબ્દ છે, એટલે \"માન્ય\".",
+        "en": "A weave of silk and cotton: in a satin weave the silk warp floats over a cotton weft, so silk shows outside and cotton touches the skin. \"Mashru\" is Arabic for \"permitted\"."
+      },
+      "lpKind": "weave",
+      "lpTown": {
+        "gu": "પાટણ, માંડવી",
+        "en": "Patan, Mandvi"
+      },
+      "lpRegion": "northGujarat",
+      "lpMaterials": [
+        {
+          "gu": "રેશમ",
+          "en": "Silk"
+        },
+        {
+          "gu": "કપાસ",
+          "en": "Cotton"
+        }
+      ],
+      "lpSpot": [
+        {
+          "gu": "સાચા મશરૂની બહારની બાજુ રેશમી ચમકતી અને અંદરની બાજુ સુતરાઉ હોય છે; આજે ઘણીવાર રેશમને બદલે રેયોન વપરાય છે.",
+          "en": "Real mashru is shiny silk outside and cotton inside; today rayon often replaces the silk."
+        }
+      ],
+      "lpUses": [
+        {
+          "gu": "હિંદુ સમાજોમાં કન્યાના કરિયાવરમાં પણ",
+          "en": "Also part of the bridal trousseau in Hindu communities"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "પાટણ અને કચ્છનું માંડવી મશરૂનાં બચેલાં છેલ્લાં કેન્દ્રો છે.",
+          "en": "Patan and Mandvi in Kutch are its only remaining centres."
+        },
+        {
+          "gu": "મશરૂને GI આપવાનું કામ ચાલુ છે.",
+          "en": "A GI for mashru is in the pipeline."
+        }
+      ],
+      "lpLinks": [
+        "pl-patan",
+        "lp-patan-patola"
+      ],
+      "lpMotif": "ikat",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Mashru",
+        "Isha Save the Weave - https://isha.sadhguru.org/en/outreach/save-the-weave/indian-weaves/mashru-of-gujarat"
+      ]
+    },
+    {
+      "id": "lp-kutch-lacquer",
+      "category": "localProducts",
+      "title": {
+        "gu": "કચ્છનું લાખકામ",
+        "en": "Kutch lacquer work"
+      },
+      "location": {
+        "gu": "નિરોણા, કચ્છ",
+        "en": "Nirona, Kutch"
+      },
+      "about": {
+        "gu": "વાઢા સમાજના કારીગરો હાથના સંઘેડા પર ફરતા લાકડા પર રંગીન લાખની સળી દબાવે; ઘસારાથી લાખ ઓગળીને ચોંટે અને વાંકીચૂકી ભાત બને. વેલણ, કડછી, ચમચા અને રમકડાં બને છે.",
+        "en": "Craftsmen of the Vadha community press coloured lac sticks against wood spinning on a hand lathe, worked with a stick and rope bow; the friction melts the lac onto the wood, making zigzag patterns. Rolling pins, ladles, spoons and toys are made."
+      },
+      "lpKind": "wood",
+      "lpTown": {
+        "gu": "નિરોણા, જુરા",
+        "en": "Nirona, Jura"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "વાઢા સમાજ",
+        "en": "The Vadha community"
+      },
+      "lpMaterials": [
+        {
+          "gu": "બોરડી પરના લાખના જીવડાંની લાખ",
+          "en": "Lac from lac insects on ber trees"
+        },
+        {
+          "gu": "બાવળનું લાકડું",
+          "en": "Babool wood"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "નિરોણામાં આજે આશરે ૧૫ લોકો જ આ કામ કરે છે.",
+          "en": "Only about 15 people in Nirona do this work today."
+        }
+      ],
+      "lpLinks": [
+        "lp-kutch-rogan",
+        "lp-copper-bells",
+        "lp-sankheda-furniture"
+      ],
+      "lpMotif": "lacquer",
+      "references": [
+        "Gaatha - https://gaatha.com/kutch-lacquer-lathe-work/",
+        "PARI Education - https://pari.education/articles/sustaining-lacquered-wood-craft-layer-by-layer/",
+        "Khamir - https://khamir.org/node/16"
+      ]
+    },
+    {
+      "id": "lp-saurashtra-beadwork",
+      "category": "localProducts",
+      "title": {
+        "gu": "સૌરાષ્ટ્રનું મોતીકામ",
+        "en": "Saurashtra beadwork"
+      },
+      "location": {
+        "gu": "સૌરાષ્ટ્ર",
+        "en": "Saurashtra"
+      },
+      "about": {
+        "gu": "કાચનાં મોતીથી ગૂંથેલાં તોરણ અને ચાકળા. સદીથી વધુ પહેલાં કાઠી સ્ત્રીઓ ભરતકામમાંથી મોતીકામ તરફ વળી; વેનિસનાં કાચનાં મોતી આફ્રિકાના વેપાર માર્ગે આવતાં.",
+        "en": "Torans and chaklas worked in glass beads. Kathi women switched from embroidery to beadwork over a century ago; Venetian glass beads came through the Africa trade."
+      },
+      "lpKind": "beads",
+      "lpRegion": "saurashtra",
+      "lpMakers": {
+        "gu": "કાઠી સ્ત્રીઓ",
+        "en": "Kathi women"
+      },
+      "lpUses": [
+        {
+          "gu": "કરિયાવરનાં તોરણ અને ચાકળા",
+          "en": "Torans and chaklas for the trousseau"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "તોરણ પરની આંબાનાં પાનની ધજા ફળદ્રુપતાનું પ્રતીક છે.",
+          "en": "The mango-leaf pennants on a toran stand for fertility."
+        }
+      ],
+      "lpMotif": "beads",
+      "references": [
+        "The Jugaad Project - https://thejugaadproject.pub/home/beadwork-saurashtra",
+        "Cooper Hewitt - https://www.cooperhewitt.org/2016/07/11/a-traditional-toran/"
+      ]
+    },
+    {
+      "id": "lp-kutch-leather",
+      "category": "localProducts",
+      "title": {
+        "gu": "કચ્છનું ચર્મકામ",
+        "en": "Kutch leatherwork"
+      },
+      "location": {
+        "gu": "હોડકા અને ધોરડો, કચ્છ",
+        "en": "Hodka and Dhordo, Kutch"
+      },
+      "about": {
+        "gu": "આશરે ૬૦૦ વર્ષ પહેલાં મારવાડથી આવેલા મેઘવાળ કારીગરોનું ચામડાનું કામ. પુરુષો ચામડું તૈયાર કરી વસ્તુ બનાવે અને સ્ત્રીઓ તેના પર ભરત ભરે.",
+        "en": "The leatherwork of Meghwal craftspeople who came from Marwar about 600 years ago. Men prepare the leather and make the pieces; women embroider them."
+      },
+      "lpKind": "leather",
+      "lpTown": {
+        "gu": "હોડકા, ભીરંડિયારા, ધોરડો, સુમરાસર",
+        "en": "Hodka, Bhirandiyara, Dhordo, Sumrasar"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "મેઘવાળ સમાજ",
+        "en": "The Meghwal community"
+      },
+      "lpSince": {
+        "gu": "આશરે ૬૦૦ વર્ષથી",
+        "en": "about 600 years"
+      },
+      "lpLinks": [
+        "pl-hodka",
+        "pl-dhordo"
+      ],
+      "lpMotif": "mojari",
+      "references": [
+        "Outlook Traveller - https://www.outlooktraveller.com/destinations/india/ot-discovery-hodka-an-artists-village-in-gujarat-famous-for-embroidery-and-leather-work",
+        "Gujarat Tourism - https://gujarattourism.com/handicrafts/leather-work-.html"
+      ]
+    },
+    {
+      "id": "lp-kites",
+      "category": "localProducts",
+      "title": {
+        "gu": "ખંભાત અને અમદાવાદના પતંગ",
+        "en": "Kites of Khambhat and Ahmedabad"
+      },
+      "location": {
+        "gu": "ખંભાત અને અમદાવાદ",
+        "en": "Khambhat and Ahmedabad"
+      },
+      "about": {
+        "gu": "ઉત્તરાયણના આકાશ માટે ખંભાતના ચુનારવાડમાં અને અમદાવાદના જમાલપુરમાં પતંગ બને છે: વાંસની સળી છોલીને વાળવી અને કાગળ કાપીને ચોંટાડવો. અમદાવાદમાં કુટુંબો વર્ષના નવ મહિના પતંગ બનાવે અને ચોમાસામાં કામ બંધ રાખે.",
+        "en": "For the skies of Uttarayan, kites are made in Khambhat's Chunarvad and Ahmedabad's Jamalpur: bamboo sticks peeled and bent, paper cut and glued. Ahmedabad families make kites nine months a year, stopping in the monsoon."
+      },
+      "lpKind": "paper",
+      "lpTown": {
+        "gu": "ખંભાત, અમદાવાદ",
+        "en": "Khambhat, Ahmedabad"
+      },
+      "lpRegion": "centralGujarat",
+      "lpMaterials": [
+        {
+          "gu": "વાંસ",
+          "en": "Bamboo"
+        },
+        {
+          "gu": "પતંગનો કાગળ",
+          "en": "Kite paper"
+        },
+        {
+          "gu": "ગુંદર",
+          "en": "Glue"
+        }
+      ],
+      "lpSteps": [
+        {
+          "gu": "વાંસની સળી છોલીને આકાર આપવો",
+          "en": "Peel and shape the bamboo sticks"
+        },
+        {
+          "gu": "કાગળ કાપવો",
+          "en": "Cut the paper"
+        },
+        {
+          "gu": "સળી અને કાગળ ચોંટાડવાં",
+          "en": "Glue the sticks to the paper"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "સરકારી આંકડા પ્રમાણે ગુજરાતનું પતંગ બજાર આશરે ૬૫૦ કરોડ રૂપિયાનું છે અને આશરે ૧,૩૦,૦૦૦ લોકોને રોજી આપે છે.",
+          "en": "By government figures Gujarat's kite market is worth about Rs 6.5 billion and employs about 130,000 people."
+        },
+        {
+          "gu": "જમાલપુરમાં ચોથી પેઢીના પતંગ બનાવનારાઓ છે.",
+          "en": "Jamalpur has fourth-generation kite makers."
+        }
+      ],
+      "lpLinks": [
+        "uttarayan",
+        "kite-festival",
+        "pl-ahmedabad"
+      ],
+      "lpMotif": "kite",
+      "references": [
+        "PARI - https://ruralindiaonline.org/article/kite-makers-craft-gujarats-sankranti-skies",
+        "Deccan Herald - https://www.deccanherald.com/india/gujarat/kite-making-picks-up-in-gujarat-as-harvest-festival-nears-3324460",
+        "Khaleej Times - https://www.khaleejtimes.com/world/asia/kite-making-picks-up-in-indias-gujarat-as-harvest-festival-nears"
+      ]
+    },
+    {
+      "id": "lp-morbi-clocks",
+      "category": "localProducts",
+      "title": {
+        "gu": "મોરબીની ઘડિયાળો",
+        "en": "Morbi clocks"
+      },
+      "location": {
+        "gu": "મોરબી",
+        "en": "Morbi"
+      },
+      "about": {
+        "gu": "મોરબી ભારતનું ઘડિયાળ બનાવતું મોટું કેન્દ્ર છે: ૨૦૧૫માં અહીં આશરે ૯૦ ઉત્પાદકો હતા અને ભારતની આશરે ૭૦% ઘડિયાળો અહીં બનતી. મોરબીને \"ભારતનું સિરામિક પાટનગર\" પણ કહે છે.",
+        "en": "Morbi is India's big clock-making centre: in 2015 it had about 90 makers and made about 70% of India's clocks. Morbi is also called the \"ceramics capital of India\"."
+      },
+      "history": {
+        "gu": "ઓધવજી રાઘવજી પટેલે ૧૯૭૧માં મોરબીમાં અજંતા કંપની શરૂ કરી.",
+        "en": "Odhavji Raghavji Patel started Ajanta in Morbi in 1971."
+      },
+      "lpKind": "industry",
+      "lpTown": {
+        "gu": "મોરબી",
+        "en": "Morbi"
+      },
+      "lpDistrict": {
+        "gu": "મોરબી",
+        "en": "Morbi"
+      },
+      "lpRegion": "saurashtra",
+      "lpSince": {
+        "gu": "૧૯૭૧થી",
+        "en": "since 1971"
+      },
+      "lpLinks": [
+        "pl-morbi"
+      ],
+      "lpMotif": "clock",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Odhavaji_Raghavji_Patel",
+        "Wikipedia - https://en.wikipedia.org/wiki/Morbi",
+        "Business Standard - https://www.business-standard.com/article/companies/changing-times-call-for-innovation-115111300010_1.html"
+      ]
+    },
+    {
+      "id": "lp-jamnagar-brass",
+      "category": "localProducts",
+      "title": {
+        "gu": "જામનગરના પિત્તળના પાર્ટ્સ",
+        "en": "Jamnagar brass parts"
+      },
+      "location": {
+        "gu": "જામનગર",
+        "en": "Jamnagar"
+      },
+      "about": {
+        "gu": "જામનગર પિત્તળના નાના ભાગોનું, જેમ કે નટ, બોલ્ટ અને ફિટિંગ, મોટું કેન્દ્ર છે. બ્યૂરો ઓફ એનર્જી એફિશિયન્સીના અભ્યાસ પ્રમાણે અહીં આશરે ૩,૫૦૦ એકમો છે, જેમાં ૯૦૦ ફાઉન્ડ્રી.",
+        "en": "Jamnagar is a big centre for small brass parts such as nuts, bolts and fittings. A Bureau of Energy Efficiency study counts about 3,500 units, including 900 foundries."
+      },
+      "lpKind": "industry",
+      "lpTown": {
+        "gu": "જામનગર",
+        "en": "Jamnagar"
+      },
+      "lpDistrict": {
+        "gu": "જામનગર",
+        "en": "Jamnagar"
+      },
+      "lpRegion": "saurashtra",
+      "lpFacts": [
+        {
+          "gu": "૨૦૨૬ના એક સમાચાર પ્રમાણે આશરે ૮,૦૦૦ એકમો અને ૩ લાખથી વધુ લોકો આ ઉદ્યોગમાં છે; આંકડા સ્રોત પ્રમાણે જુદા છે.",
+          "en": "A 2026 news report puts it at about 8,000 units and over 300,000 people; the counts differ by source."
+        }
+      ],
+      "lpLinks": [
+        "pl-jamnagar",
+        "lp-jamnagari-bandhani"
+      ],
+      "lpMotif": "brass",
+      "references": [
+        "Bureau of Energy Efficiency - https://beeindia.gov.in/sites/default/files/SituationAnalysis_Jamnagar.pdf"
+      ]
+    },
+    {
+      "id": "lp-jetpur-prints",
+      "category": "localProducts",
+      "title": {
+        "gu": "જેતપુરનું છાપકામ",
+        "en": "Jetpur prints"
+      },
+      "location": {
+        "gu": "જેતપુર, રાજકોટ",
+        "en": "Jetpur, Rajkot"
+      },
+      "about": {
+        "gu": "ભાદર નદીના પશ્ચિમ કાંઠે આવેલું જેતપુર ૧૯મી સદીથી કાપડના રંગકામ અને છાપકામનું કેન્દ્ર છે. અહીં આશરે ૧,૪૦૦ એકમો છે, અને આફ્રિકાના ખાંગા અને કિતેંગે કાપડ અહીંથી નિકાસ થાય છે.",
+        "en": "Jetpur, on the west bank of the Bhadar, has been a dyeing and printing centre since the 19th century. It has about 1,400 units, and exports khanga and kitenge cloth for Africa."
+      },
+      "lpKind": "print",
+      "lpTown": {
+        "gu": "જેતપુર",
+        "en": "Jetpur"
+      },
+      "lpDistrict": {
+        "gu": "રાજકોટ",
+        "en": "Rajkot"
+      },
+      "lpRegion": "saurashtra",
+      "lpSince": {
+        "gu": "૧૯મી સદીથી",
+        "en": "since the 19th century"
+      },
+      "lpLinks": [
+        "pl-rajkot"
+      ],
+      "lpMotif": "block",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Jetpur,_Navagadh",
+        "Fibre2Fashion - https://www.fibre2fashion.com/industry-article/8976/dyeing-and-block-printing-units-face-a-grim-future"
+      ]
+    },
+    {
+      "id": "lp-khadi",
+      "category": "localProducts",
+      "title": {
+        "gu": "ખાદી",
+        "en": "Khadi"
+      },
+      "location": {
+        "gu": "સાબરમતી આશ્રમ, અમદાવાદ",
+        "en": "Sabarmati Ashram, Ahmedabad"
+      },
+      "about": {
+        "gu": "રેંટિયે કાંતેલું અને હાથે વણેલું કાપડ, જેને ગાંધીજીએ આઝાદીની લડતમાં સ્વદેશીનું પ્રતીક બનાવ્યું. પહેલું હાથવણાટ કાપડ ૧૯૧૭-૧૮માં સાબરમતી આશ્રમમાં બન્યું, અને તેની ખરબચડી પોતને કારણે ગાંધીજીએ તેને \"ખાદી\" કહી. તે ઉનાળામાં ઠંડી અને શિયાળામાં ગરમ રહે છે.",
+        "en": "Cloth hand-spun on the charkha and handwoven, which Gandhi made a symbol of swadeshi in the freedom struggle. The first piece was made at Sabarmati Ashram in 1917-18, and its coarseness led Gandhi to call it khadi. It stays cool in summer and warm in winter."
+      },
+      "lpKind": "weave",
+      "lpTown": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "lpRegion": "centralGujarat",
+      "lpSince": {
+        "gu": "૧૯૧૭-૧૮થી",
+        "en": "since 1917-18"
+      },
+      "lpMaterials": [
+        {
+          "gu": "કપાસ, ક્યારેક રેશમ કે ઊન",
+          "en": "Cotton, sometimes silk or wool"
+        }
+      ],
+      "lpLinks": [
+        "sabarmati-ashram",
+        "pl-ahmedabad"
+      ],
+      "lpMotif": "cotton",
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Khadi"
+      ]
+    }
+  ]
+}

@@ -306,3 +306,39 @@ test('people & stories drafts are valid, complete, and link only to what exists'
     assert.deepEqual(b.stories, mine, b.id);
   }
 });
+
+test('local product details belong to local products; a GI year needs its number', () => {
+  const { validateDoc } = require('../src/validate');
+  const run = (o, category = 'localProducts') =>
+    validateDoc('culture', 'x', { category, title: { gu: 'ક', en: 'x' }, references: ['https://example.org'], ...o }).errors;
+  assert.deepEqual(run({ lpKind: 'weave', lpGiNo: 232, lpGiYear: 2013, lpGiHolder: { gu: 'ક', en: 'x' }, lpRegion: 'northGujarat', lpMonths: [4, 5], lpMotif: 'ikat', lpLinks: ['x'] }), []);
+  assert.ok(run({ lpKind: 'weave' }, 'heritage').length, 'only on local products');
+  assert.ok(run({ lpKind: 'jewel' }).length, 'unknown kind');
+  assert.ok(run({ lpGiYear: 2013 }).length, 'a year without a number');
+  assert.ok(run({ lpGiNo: 1, lpGiYear: 1999 }).length, 'before GI certificates began');
+  assert.ok(run({ lpMonths: [13] }).length, 'month 13');
+});
+
+test('local product drafts are valid, sourced, and link only to what exists', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const { validateDoc } = require('../src/validate');
+  const dir = path.join(__dirname, '..', 'drafts');
+  const ids = new Set();
+  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
+    const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+    for (const e of d.culture ?? []) ids.add(e.id);
+  }
+  const { culture } = JSON.parse(fs.readFileSync(path.join(dir, 'local-products.json'), 'utf8'));
+  for (const e of culture) {
+    const { id, ...doc } = e;
+    assert.deepEqual(validateDoc('culture', id, doc).errors, [], id);
+    assert.equal(e.category, 'localProducts', id);
+    assert.ok(e.references?.length, `${id}: no sources`);
+    if (e.lpGiNo) {
+      assert.ok(e.references.some((r) => r.includes(`/Application/Details/${e.lpGiNo}`)), `${id}: GI number not backed by the registry`);
+    }
+    for (const l of e.lpLinks ?? []) assert.ok(ids.has(l), `${id} -> ${l}`);
+  }
+  assert.ok(culture.filter((e) => e.lpGiNo).length >= 25, 'every Gujarat GI');
+});
