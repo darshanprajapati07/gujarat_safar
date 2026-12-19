@@ -489,9 +489,10 @@ abstract final class ContentMappers {
       order: DocParsing.positiveInt(d['stOrder']),
       chapters: DocParsing.texts(d['stChapters']),
       chapterAt: <int>[
+        // Stored from 1 (as an editor counts paragraphs); kept from 0.
         if (d['stChapterAt'] case final List<Object?> at)
           for (final Object? a in at)
-            if (a is int && a >= 0) a,
+            if (a is int && a > 0) a - 1,
       ],
       minutes: DocParsing.positiveInt(d['stMinutes']),
       people: DocParsing.featuredList(d['stPeople'], fallbackKind: _culture),

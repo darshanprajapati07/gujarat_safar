@@ -100,7 +100,8 @@ class StoryItem {
       for (int i = 0; i < chapters.length; i++)
         (
           title: chapters[i],
-          start: chapterAt[i],
+          // Nothing before the first chapter is ever left unread.
+          start: i == 0 ? 0 : chapterAt[i],
           end: i + 1 < chapterAt.length ? chapterAt[i + 1] : body.length,
         ),
     ];

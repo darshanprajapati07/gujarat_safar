@@ -9703,6 +9703,630 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'આવાં બીજાં સ્થળ'**
   String get plSameKind;
+
+  /// No description provided for @psHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકવાર્તા અને લોકો'**
+  String get psHeroTitle;
+
+  /// No description provided for @psHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઝવેરચંદ મેઘાણીએ ગામડે ગામડે ફરીને ભેગી કરેલી વાતો, આખી ને આખી અને એમના જ શબ્દોમાં; અને ગુજરાતને ઘડનારા લોકો.'**
+  String get psHeroBody;
+
+  /// No description provided for @psStatTales.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} વાતો} =1{1 વાત} other{{n} વાતો}}'**
+  String psStatTales(int n);
+
+  /// No description provided for @psStatPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} વ્યક્તિ} =1{1 વ્યક્તિ} other{{n} વ્યક્તિ}}'**
+  String psStatPeople(int n);
+
+  /// No description provided for @psSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાર્તા કે વ્યક્તિનું નામ શોધો'**
+  String get psSearchHint;
+
+  /// No description provided for @psAllTales.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધી વાતો'**
+  String get psAllTales;
+
+  /// No description provided for @psAllPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા લોકો'**
+  String get psAllPeople;
+
+  /// No description provided for @psEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાતો અને લોકોનાં પાનાં તૈયાર થઈ રહ્યાં છે'**
+  String get psEmptyTitle;
+
+  /// No description provided for @psEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક વાત મૂળ પુસ્તક સાથે અને દરેક વ્યક્તિ સ્રોત સાથે ચકાસીને ઉમેરાય છે. થોડા સમય પછી ફરી જુઓ.'**
+  String get psEmptyBody;
+
+  /// No description provided for @psContinueTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાંચવાનું ચાલુ રાખો'**
+  String get psContinueTitle;
+
+  /// No description provided for @psPercentRead.
+  ///
+  /// In gu, this message translates to:
+  /// **'{p}% વાંચ્યું'**
+  String psPercentRead(int p);
+
+  /// No description provided for @psTaleOfDayTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજની વાત'**
+  String get psTaleOfDayTitle;
+
+  /// No description provided for @psTaleOfDayBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'રોજ એક નવી વાત, મેઘાણીની પોથીમાંથી.'**
+  String get psTaleOfDayBody;
+
+  /// No description provided for @psRead.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાંચો'**
+  String get psRead;
+
+  /// No description provided for @psReadAgain.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી વાંચો'**
+  String get psReadAgain;
+
+  /// No description provided for @psMinutes.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 મિનિટ} other{{n} મિનિટ}}'**
+  String psMinutes(int n);
+
+  /// No description provided for @psBooksTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાતોના ભંડાર'**
+  String get psBooksTitle;
+
+  /// No description provided for @psBooksBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'પોથી ખોલો: અંદરની દરેક વાત, પુસ્તકના પોતાના ક્રમમાં.'**
+  String get psBooksBody;
+
+  /// No description provided for @psBookTales.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 વાત} other{{n} વાતો}}'**
+  String psBookTales(int n);
+
+  /// No description provided for @psShortTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટૂંકી વાતો'**
+  String get psShortTitle;
+
+  /// No description provided for @psShortBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાંચ મિનિટ કે એથી ઓછામાં પૂરી થાય એવી.'**
+  String get psShortBody;
+
+  /// No description provided for @psFinishedTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે વાંચેલી'**
+  String get psFinishedTitle;
+
+  /// No description provided for @psFinishedCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 વાત પૂરી વાંચી} other{{n} વાતો પૂરી વાંચી}}'**
+  String psFinishedCount(int n);
+
+  /// No description provided for @psPeopleTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતના લોકો'**
+  String get psPeopleTitle;
+
+  /// No description provided for @psPeopleBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાજા અને સંત, વીર અને વૈજ્ઞાનિક: જેમનાં નામ ગુજરાત હજી યાદ કરે છે.'**
+  String get psPeopleBody;
+
+  /// No description provided for @psPersonOfDayTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજનું વ્યક્તિત્વ'**
+  String get psPersonOfDayTitle;
+
+  /// No description provided for @psRolesTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોના માટે યાદ કરીએ?'**
+  String get psRolesTitle;
+
+  /// No description provided for @psRoleFreedom.
+  ///
+  /// In gu, this message translates to:
+  /// **'આઝાદીની લડત'**
+  String get psRoleFreedom;
+
+  /// No description provided for @psRoleLeader.
+  ///
+  /// In gu, this message translates to:
+  /// **'જાહેર જીવન'**
+  String get psRoleLeader;
+
+  /// No description provided for @psRoleSaint.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંત અને ભક્ત'**
+  String get psRoleSaint;
+
+  /// No description provided for @psRoleRuler.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાજા અને રાણી'**
+  String get psRoleRuler;
+
+  /// No description provided for @psRoleHero.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકવીર'**
+  String get psRoleHero;
+
+  /// No description provided for @psRoleReformer.
+  ///
+  /// In gu, this message translates to:
+  /// **'સમાજસેવા'**
+  String get psRoleReformer;
+
+  /// No description provided for @psRoleScience.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિજ્ઞાન'**
+  String get psRoleScience;
+
+  /// No description provided for @psRoleBusiness.
+  ///
+  /// In gu, this message translates to:
+  /// **'વેપાર અને ઉદ્યોગ'**
+  String get psRoleBusiness;
+
+  /// No description provided for @psRoleArts.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચિત્ર અને નૃત્ય'**
+  String get psRoleArts;
+
+  /// No description provided for @psRoleMusic.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંગીત'**
+  String get psRoleMusic;
+
+  /// No description provided for @psRoleFilm.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફિલ્મ અને રંગભૂમિ'**
+  String get psRoleFilm;
+
+  /// No description provided for @psRoleSports.
+  ///
+  /// In gu, this message translates to:
+  /// **'રમત'**
+  String get psRoleSports;
+
+  /// No description provided for @psRoleWriter.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાહિત્ય'**
+  String get psRoleWriter;
+
+  /// No description provided for @psAgesTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સદીએ સદીએ'**
+  String get psAgesTitle;
+
+  /// No description provided for @psAgesBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'મણકો દબાવો: એ સદીમાં જન્મેલા લોકો દેખાશે.'**
+  String get psAgesBody;
+
+  /// No description provided for @psCentury.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n}મી સદી'**
+  String psCentury(String n);
+
+  /// No description provided for @psRegionsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ પ્રમાણે'**
+  String get psRegionsTitle;
+
+  /// No description provided for @psLegendBadge.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકકથાનું પાત્ર'**
+  String get psLegendBadge;
+
+  /// No description provided for @psSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ વાત કે વ્યક્તિ બાકી છે?'**
+  String get psSuggestTitle;
+
+  /// No description provided for @psSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ગામની જૂની વાત કે ભુલાયેલા વીર વિશે જણાવો. મૂળ સ્રોત સાથે ચકાસીને ઉમેરીશું.'**
+  String get psSuggestBody;
+
+  /// No description provided for @psQuizTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હું કોણ?'**
+  String get psQuizTitle;
+
+  /// No description provided for @psQuizBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંકેતો વાંચો ને નામ ઓળખો.'**
+  String get psQuizBody;
+
+  /// No description provided for @psClueBorn.
+  ///
+  /// In gu, this message translates to:
+  /// **'જન્મ: {year}'**
+  String psClueBorn(String year);
+
+  /// No description provided for @psClueBornIn.
+  ///
+  /// In gu, this message translates to:
+  /// **'જન્મસ્થળ: {place}'**
+  String psClueBornIn(String place);
+
+  /// No description provided for @psClueRoles.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદ કરીએ: {roles}'**
+  String psClueRoles(String roles);
+
+  /// No description provided for @psQuizRight.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચું!'**
+  String get psQuizRight;
+
+  /// No description provided for @psQuizWrong.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ તો {name} હતા.'**
+  String psQuizWrong(String name);
+
+  /// No description provided for @psQuizScore.
+  ///
+  /// In gu, this message translates to:
+  /// **'{score} / {total} સાચા'**
+  String psQuizScore(int score, int total);
+
+  /// No description provided for @psQuizNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ'**
+  String get psQuizNext;
+
+  /// No description provided for @psQuizAgain.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી રમો'**
+  String get psQuizAgain;
+
+  /// No description provided for @psQuizOpen.
+  ///
+  /// In gu, this message translates to:
+  /// **'એમના વિશે વાંચો'**
+  String get psQuizOpen;
+
+  /// No description provided for @psTalesSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાતનું નામ શોધો'**
+  String get psTalesSearchHint;
+
+  /// No description provided for @psPeopleSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ કે ગામ શોધો'**
+  String get psPeopleSearchHint;
+
+  /// No description provided for @psFilterAllBooks.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધી પોથી'**
+  String get psFilterAllBooks;
+
+  /// No description provided for @psFilterAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા'**
+  String get psFilterAll;
+
+  /// No description provided for @psSortBook.
+  ///
+  /// In gu, this message translates to:
+  /// **'પોથીના ક્રમે'**
+  String get psSortBook;
+
+  /// No description provided for @psSortShort.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટૂંકી પહેલી'**
+  String get psSortShort;
+
+  /// No description provided for @psUnreadOnly.
+  ///
+  /// In gu, this message translates to:
+  /// **'ન વાંચેલી'**
+  String get psUnreadOnly;
+
+  /// No description provided for @psNoTaleMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ વાત નથી.'**
+  String get psNoTaleMatch;
+
+  /// No description provided for @psNoPersonMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ વ્યક્તિ નથી.'**
+  String get psNoPersonMatch;
+
+  /// No description provided for @psFinishedMark.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાંચી'**
+  String get psFinishedMark;
+
+  /// No description provided for @psReaderOriginal.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વાત મૂળ ગુજરાતીમાં છે, ઝવેરચંદ મેઘાણીના પોતાના શબ્દોમાં: એક પણ શબ્દ બદલ્યો કે ટૂંકાવ્યો નથી.'**
+  String get psReaderOriginal;
+
+  /// No description provided for @psReaderOriginalEn.
+  ///
+  /// In gu, this message translates to:
+  /// **'અંગ્રેજી અનુવાદ નથી, કારણ કે અનુવાદમાં મૂળ શબ્દો બદલાઈ જાય.'**
+  String get psReaderOriginalEn;
+
+  /// No description provided for @psReaderSource.
+  ///
+  /// In gu, this message translates to:
+  /// **'લખાણ: ગુજરાતી વિકિસ્રોત. મેઘાણીનું અવસાન ૧૯૪૭માં થયું, એટલે આ પુસ્તકો હવે સૌનાં છે (કૉપીરાઈટ-મુક્ત).'**
+  String get psReaderSource;
+
+  /// No description provided for @psReaderOpenSource.
+  ///
+  /// In gu, this message translates to:
+  /// **'મૂળ પાનું જુઓ'**
+  String get psReaderOpenSource;
+
+  /// No description provided for @psReaderChapters.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકરણો'**
+  String get psReaderChapters;
+
+  /// No description provided for @psReaderChapterN.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકરણ {n}'**
+  String psReaderChapterN(int n);
+
+  /// No description provided for @psReaderBigger.
+  ///
+  /// In gu, this message translates to:
+  /// **'અક્ષર મોટા'**
+  String get psReaderBigger;
+
+  /// No description provided for @psReaderSmaller.
+  ///
+  /// In gu, this message translates to:
+  /// **'અક્ષર નાના'**
+  String get psReaderSmaller;
+
+  /// No description provided for @psReaderNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળની વાત'**
+  String get psReaderNext;
+
+  /// No description provided for @psReaderPrevious.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાછલી વાત'**
+  String get psReaderPrevious;
+
+  /// No description provided for @psReaderEnd.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાત પૂરી'**
+  String get psReaderEnd;
+
+  /// No description provided for @psReaderPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વાતના લોકો'**
+  String get psReaderPeople;
+
+  /// No description provided for @psReaderBook.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પોથીમાંથી'**
+  String get psReaderBook;
+
+  /// No description provided for @psReaderMarkUnread.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી શરૂથી'**
+  String get psReaderMarkUnread;
+
+  /// No description provided for @psFactBorn.
+  ///
+  /// In gu, this message translates to:
+  /// **'જન્મ'**
+  String get psFactBorn;
+
+  /// No description provided for @psFactDied.
+  ///
+  /// In gu, this message translates to:
+  /// **'અવસાન'**
+  String get psFactDied;
+
+  /// No description provided for @psFactBirthplace.
+  ///
+  /// In gu, this message translates to:
+  /// **'જન્મસ્થળ'**
+  String get psFactBirthplace;
+
+  /// No description provided for @psFactRoles.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદ કરીએ'**
+  String get psFactRoles;
+
+  /// No description provided for @psFactRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get psFactRegion;
+
+  /// No description provided for @psFactLived.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n} વર્ષ'**
+  String psFactLived(int n);
+
+  /// No description provided for @psFactLife.
+  ///
+  /// In gu, this message translates to:
+  /// **'આયુષ્ય'**
+  String get psFactLife;
+
+  /// No description provided for @psFactBookBy.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભેગી કરનાર'**
+  String get psFactBookBy;
+
+  /// No description provided for @psFactBookYear.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રથમ આવૃત્તિ'**
+  String get psFactBookYear;
+
+  /// No description provided for @psFactBookParts.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભાગ'**
+  String get psFactBookParts;
+
+  /// No description provided for @psFactBookTales.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાતો'**
+  String get psFactBookTales;
+
+  /// No description provided for @psFactBookTime.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાંચવાનો સમય'**
+  String get psFactBookTime;
+
+  /// No description provided for @psHours.
+  ///
+  /// In gu, this message translates to:
+  /// **'આશરે {n} કલાક'**
+  String psHours(String n);
+
+  /// No description provided for @psWorksTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું કર્યું'**
+  String get psWorksTitle;
+
+  /// No description provided for @psFactsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'જાણવા જેવું'**
+  String get psFactsTitle;
+
+  /// No description provided for @psLegendsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકમુખે ચાલતી વાતો'**
+  String get psLegendsTitle;
+
+  /// No description provided for @psLegendsNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ લોકકથા છે, ઇતિહાસ નહીં.'**
+  String get psLegendsNote;
+
+  /// No description provided for @psLegendNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પાત્રના જીવન વિશે જે જાણીએ છીએ એ લોકપરંપરામાંથી આવે છે.'**
+  String get psLegendNote;
+
+  /// No description provided for @psTalesAbout.
+  ///
+  /// In gu, this message translates to:
+  /// **'એમની વાતો'**
+  String get psTalesAbout;
+
+  /// No description provided for @psBookTalesTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'અંદરની વાતો'**
+  String get psBookTalesTitle;
+
+  /// No description provided for @psSeeAlso.
+  ///
+  /// In gu, this message translates to:
+  /// **'વધુ જુઓ'**
+  String get psSeeAlso;
+
+  /// No description provided for @psSameRole.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ જ ક્ષેત્રના બીજા લોકો'**
+  String get psSameRole;
 }
 
 class _AppLocalizationsDelegate

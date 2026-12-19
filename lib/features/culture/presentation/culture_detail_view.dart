@@ -42,6 +42,7 @@ import '../../food/presentation/food_detail_sections.dart';
 import '../../literature/presentation/literature_detail_sections.dart';
 import '../../festivals/presentation/festival_detail_sections.dart';
 import '../../heritage/presentation/heritage_detail_sections.dart';
+import '../../people/presentation/people_detail_sections.dart';
 import '../../places/presentation/places_detail_sections.dart';
 
 // import '../../../models/saved_item.dart';
@@ -158,6 +159,8 @@ class _Hero extends StatelessWidget {
         ? GSHerHeroArt(item: item)
         : item.place != null
         ? GSPlaceHeroArt(item: item)
+        : item.people != null
+        ? GSPeopleHeroArt(item: item)
         : const _HeroPlaceholder();
     final Widget image = url == null
         ? placeholder
@@ -218,6 +221,7 @@ class _Body extends ConsumerWidget {
     final bool isFest = item.festival != null;
     final bool isHer = item.heritage != null;
     final bool isPl = item.place != null;
+    final bool isPs = item.people != null;
     final List<FoodStall> stalls = isFood
         ? ref.watch(stallsOfFoodProvider(item.id)).value ?? const <FoodStall>[]
         : const <FoodStall>[];
@@ -248,7 +252,8 @@ class _Body extends ConsumerWidget {
           ),
           (l10n.cultureSectionProducts, item.products),
           (l10n.cultureSectionPlaces, item.places),
-          (l10n.cultureSectionStories, item.stories),
+          // People & stories list their tales in their own section.
+          if (!isPs) (l10n.cultureSectionStories, item.stories),
         ];
 
     final List<Widget> textSections = <Widget>[
@@ -270,9 +275,11 @@ class _Body extends ConsumerWidget {
       // A dance is best understood by watching it.
       if (isDance && item.watchVideos.isNotEmpty) watch(l10n.danceWatchTitle),
       if (listen != null) ListenCard(track: listen),
-      if ((isDance || isFood || isLit || isFest || isHer || isPl) &&
+      if ((isDance || isFood || isLit || isFest || isHer || isPl || isPs) &&
           textSections.isNotEmpty)
         textSections.first,
+      if (isPs) ?peopleFacts(context, ref, item),
+      if (isPs) ...peopleSections(item),
       if (isLit) ?litFacts(context, item),
       if (isFest) ?festFacts(context, item),
       if (isHer) ?herFacts(context, item, herThisYear(ref)),
@@ -289,8 +296,9 @@ class _Body extends ConsumerWidget {
       if (isFood && stalls.isNotEmpty) WhereToEat(stalls: stalls),
       if (isLit) ...litSections(item),
       ...textSections.skip(
-        isDance || isFood || isLit || isFest || isHer || isPl ? 1 : 0,
+        isDance || isFood || isLit || isFest || isHer || isPl || isPs ? 1 : 0,
       ),
+      if (isPs) ...peopleMore(item),
       if (isFest) ...festMore(item),
       if (isHer) ...herMore(item),
       if (isPl) ...placeMore(item),

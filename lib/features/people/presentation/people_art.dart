@@ -191,16 +191,20 @@ class _VartaPainter extends CustomPainter {
           (ground - top) * 0.3,
         ),
         Paint()
-          ..color = const Color(
-            0xFFFFC870,
-          ).withValues(alpha: x == 0.74 ? 0.85 : 0.35),
+          ..color = const Color(0xFFFFC870)
+              .withValues(alpha: x == 0.74 ? 0.85 : 0.35),
       );
     }
     // A temple spire with its flag, far off.
     final double tx = w * 0.82;
     final Path spire = Path()
       ..moveTo(tx - w * 0.025, ground - ground * 0.11)
-      ..quadraticBezierTo(tx, ground - ground * 0.3, tx + w * 0.025, ground - ground * 0.11)
+      ..quadraticBezierTo(
+        tx,
+        ground - ground * 0.3,
+        tx + w * 0.025,
+        ground - ground * 0.11,
+      )
       ..close();
     canvas.drawPath(spire, far);
     final double fy = ground - ground * 0.3;
@@ -225,9 +229,23 @@ class _VartaPainter extends CustomPainter {
     // Trunk.
     final Path trunk = Path()
       ..moveTo(w * 0.05, ground + 2)
-      ..cubicTo(w * 0.1, ground - h * 0.25, w * 0.08, h * 0.32, w * 0.14, h * 0.2)
+      ..cubicTo(
+        w * 0.1,
+        ground - h * 0.25,
+        w * 0.08,
+        h * 0.32,
+        w * 0.14,
+        h * 0.2,
+      )
       ..lineTo(w * 0.2, h * 0.22)
-      ..cubicTo(w * 0.15, h * 0.4, w * 0.19, ground - h * 0.2, w * 0.21, ground + 2)
+      ..cubicTo(
+        w * 0.15,
+        h * 0.4,
+        w * 0.19,
+        ground - h * 0.2,
+        w * 0.21,
+        ground + 2,
+      )
       ..close();
     canvas.drawPath(trunk, dark);
     // A long branch over the storyteller.
@@ -258,7 +276,12 @@ class _VartaPainter extends CustomPainter {
       canvas.drawPath(
         Path()
           ..moveTo(x, top)
-          ..quadraticBezierTo(x + sway, top + len / 2, x + sway * 1.6, top + len),
+          ..quadraticBezierTo(
+            x + sway,
+            top + len / 2,
+            x + sway * 1.6,
+            top + len,
+          ),
         root,
       );
     }
@@ -320,10 +343,7 @@ class _VartaPainter extends CustomPainter {
       wood,
     );
     for (final double x in <double>[-8.4, 7.4]) {
-      canvas.drawRect(
-        Rect.fromLTWH(seat.dx + x * u, seat.dy, u, u * 4),
-        wood,
-      );
+      canvas.drawRect(Rect.fromLTWH(seat.dx + x * u, seat.dy, u, u * 4), wood);
     }
     final Paint weave = Paint()
       ..color = const Color(0xFFC9A27A)
@@ -340,15 +360,30 @@ class _VartaPainter extends CustomPainter {
     // Seated body, cross-legged.
     final Path torso = Path()
       ..moveTo(seat.dx - u * 5, seat.dy - u * 1.4)
-      ..quadraticBezierTo(seat.dx - u * 4.5, seat.dy - u * 10, seat.dx, seat.dy - u * 11)
-      ..quadraticBezierTo(seat.dx + u * 4.5, seat.dy - u * 10, seat.dx + u * 5, seat.dy - u * 1.4)
+      ..quadraticBezierTo(
+        seat.dx - u * 4.5,
+        seat.dy - u * 10,
+        seat.dx,
+        seat.dy - u * 11,
+      )
+      ..quadraticBezierTo(
+        seat.dx + u * 4.5,
+        seat.dy - u * 10,
+        seat.dx + u * 5,
+        seat.dy - u * 1.4,
+      )
       ..close();
     canvas.drawPath(torso, body);
     // A white kediyu catches the firelight.
     canvas.drawPath(
       Path()
         ..moveTo(seat.dx + u * 0.5, seat.dy - u * 10.6)
-        ..quadraticBezierTo(seat.dx + u * 4.3, seat.dy - u * 9.6, seat.dx + u * 4.8, seat.dy - u * 1.6)
+        ..quadraticBezierTo(
+          seat.dx + u * 4.3,
+          seat.dy - u * 9.6,
+          seat.dx + u * 4.8,
+          seat.dy - u * 1.6,
+        )
         ..lineTo(seat.dx + u * 1.5, seat.dy - u * 1.6)
         ..close(),
       Paint()..color = const Color(0xFFE9D8C0).withValues(alpha: 0.55),
@@ -357,7 +392,11 @@ class _VartaPainter extends CustomPainter {
     final Offset head = Offset(seat.dx, seat.dy - u * 13);
     canvas.drawCircle(head, u * 2.2, body);
     canvas.drawOval(
-      Rect.fromCenter(center: head.translate(0, -u * 1.6), width: u * 6, height: u * 3.2),
+      Rect.fromCenter(
+        center: head.translate(0, -u * 1.6),
+        width: u * 6,
+        height: u * 3.2,
+      ),
       Paint()..color = AppColors.maroon,
     );
     canvas.drawLine(
@@ -371,9 +410,19 @@ class _VartaPainter extends CustomPainter {
     canvas.drawPath(
       Path()
         ..moveTo(head.dx - u * 2.6, head.dy - u * 1)
-        ..quadraticBezierTo(head.dx - u * 4.2, head.dy + u * 1.5, head.dx - u * 3.4, head.dy + u * 3.5)
+        ..quadraticBezierTo(
+          head.dx - u * 4.2,
+          head.dy + u * 1.5,
+          head.dx - u * 3.4,
+          head.dy + u * 3.5,
+        )
         ..lineTo(head.dx - u * 2.6, head.dy + u * 3.4)
-        ..quadraticBezierTo(head.dx - u * 3.2, head.dy + u * 1, head.dx - u * 2, head.dy - u * 0.5)
+        ..quadraticBezierTo(
+          head.dx - u * 3.2,
+          head.dy + u * 1,
+          head.dx - u * 2,
+          head.dy - u * 0.5,
+        )
         ..close(),
       Paint()..color = AppColors.maroon,
     );
@@ -399,8 +448,18 @@ class _VartaPainter extends CustomPainter {
       final double s = u * scale;
       final Path back = Path()
         ..moveTo(at.dx - s * 4.5, at.dy)
-        ..quadraticBezierTo(at.dx - s * 4.5, at.dy - s * 8, at.dx, at.dy - s * 9)
-        ..quadraticBezierTo(at.dx + s * 4.5, at.dy - s * 8, at.dx + s * 4.8, at.dy)
+        ..quadraticBezierTo(
+          at.dx - s * 4.5,
+          at.dy - s * 8,
+          at.dx,
+          at.dy - s * 9,
+        )
+        ..quadraticBezierTo(
+          at.dx + s * 4.5,
+          at.dy - s * 8,
+          at.dx + s * 4.8,
+          at.dy,
+        )
         ..close();
       canvas.drawPath(back, p);
       final Offset head = Offset(at.dx - s * 0.4, at.dy - s * 10.6);
@@ -410,10 +469,25 @@ class _VartaPainter extends CustomPainter {
         canvas.drawPath(
           Path()
             ..moveTo(head.dx - s * 2.4, head.dy - s * 0.5)
-            ..quadraticBezierTo(head.dx + s * 3.2, head.dy - s * 3.2, head.dx + s * 3, head.dy + s * 1)
-            ..quadraticBezierTo(head.dx + s * 5.5, at.dy - s * 5, at.dx + s * 5, at.dy - s * 0.3)
+            ..quadraticBezierTo(
+              head.dx + s * 3.2,
+              head.dy - s * 3.2,
+              head.dx + s * 3,
+              head.dy + s * 1,
+            )
+            ..quadraticBezierTo(
+              head.dx + s * 5.5,
+              at.dy - s * 5,
+              at.dx + s * 5,
+              at.dy - s * 0.3,
+            )
             ..lineTo(at.dx + s * 2.5, at.dy - s * 0.3)
-            ..quadraticBezierTo(head.dx + s * 2, head.dy + s * 4, head.dx - s * 2.4, head.dy - s * 0.5)
+            ..quadraticBezierTo(
+              head.dx + s * 2,
+              head.dy + s * 4,
+              head.dx - s * 2.4,
+              head.dy - s * 0.5,
+            )
             ..close(),
           Paint()..color = cloth ?? AppColors.maroon,
         );
@@ -423,14 +497,21 @@ class _VartaPainter extends CustomPainter {
           canvas.drawCircle(
             Offset(head.dx + s * (2.8 + i * 0.5), head.dy + s * (1 + i * 2)),
             s * 0.35,
-            Paint()..color = const Color(0xFFFFE6A8).withValues(alpha: 0.4 + 0.5 * tw),
+            Paint()
+              ..color = const Color(0xFFFFE6A8)
+                  .withValues(alpha: 0.4 + 0.5 * tw),
           );
         }
       }
     }
 
     sitter(Offset(w * 0.66, ground + h * 0.12), 1.0, odhni: true);
-    sitter(Offset(w * 0.76, ground + h * 0.14), 0.7, odhni: true, cloth: AppColors.green);
+    sitter(
+      Offset(w * 0.76, ground + h * 0.14),
+      0.7,
+      odhni: true,
+      cloth: AppColors.green,
+    );
     sitter(Offset(w * 0.88, ground + h * 0.12), 1.05);
   }
 
@@ -440,16 +521,34 @@ class _VartaPainter extends CustomPainter {
       ..color = const Color(0xFF4A2E22)
       ..strokeWidth = h * 0.018
       ..strokeCap = StrokeCap.round;
-    canvas.drawLine(base.translate(-h * 0.06, h * 0.012), base.translate(h * 0.06, -h * 0.006), log);
-    canvas.drawLine(base.translate(-h * 0.06, -h * 0.006), base.translate(h * 0.06, h * 0.012), log);
+    canvas.drawLine(
+      base.translate(-h * 0.06, h * 0.012),
+      base.translate(h * 0.06, -h * 0.006),
+      log,
+    );
+    canvas.drawLine(
+      base.translate(-h * 0.06, -h * 0.006),
+      base.translate(h * 0.06, h * 0.012),
+      log,
+    );
     for (int i = 0; i < 3; i++) {
       final double flick = _s(5 + i * 1.7, i * 0.3);
       final double fh = h * (0.17 - i * 0.04) * (1 + 0.12 * flick);
       final double fw = h * (0.06 - i * 0.012);
       final Path flame = Path()
         ..moveTo(base.dx - fw, base.dy)
-        ..quadraticBezierTo(base.dx - fw * 0.9, base.dy - fh * 0.6, base.dx + flick * fw * 0.3, base.dy - fh)
-        ..quadraticBezierTo(base.dx + fw * 0.9, base.dy - fh * 0.6, base.dx + fw, base.dy)
+        ..quadraticBezierTo(
+          base.dx - fw * 0.9,
+          base.dy - fh * 0.6,
+          base.dx + flick * fw * 0.3,
+          base.dy - fh,
+        )
+        ..quadraticBezierTo(
+          base.dx + fw * 0.9,
+          base.dy - fh * 0.6,
+          base.dx + fw,
+          base.dy,
+        )
         ..close();
       canvas.drawPath(
         flame,
@@ -476,7 +575,8 @@ class _VartaPainter extends CustomPainter {
       canvas.drawCircle(
         p,
         1.4 * (1 - life) + 0.4,
-        Paint()..color = const Color(0xFFFFC46B).withValues(alpha: (1 - life) * 0.9),
+        Paint()
+          ..color = const Color(0xFFFFC46B).withValues(alpha: (1 - life) * 0.9),
       );
     }
   }
@@ -581,7 +681,10 @@ class _PothiCoverPainter extends CustomPainter {
         ..shader = LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: <Color>[Color.lerp(cloth, Colors.white, 0.08)!, Color.lerp(cloth, Colors.black, 0.25)!],
+          colors: <Color>[
+            Color.lerp(cloth, Colors.white, 0.08)!,
+            Color.lerp(cloth, Colors.black, 0.25)!,
+          ],
         ).createShader(Offset.zero & size),
     );
     // A gold zari border.
@@ -611,7 +714,11 @@ class _PothiCoverPainter extends CustomPainter {
       ..color = const Color(0xFFF2D58A)
       ..strokeWidth = 1.6;
     canvas.drawLine(Offset(0, h * 0.62), Offset(w, h * 0.58), string);
-    canvas.drawCircle(Offset(w * 0.78, h * 0.585), 3.4, Paint()..color = AppColors.terracotta);
+    canvas.drawCircle(
+      Offset(w * 0.78, h * 0.585),
+      3.4,
+      Paint()..color = AppColors.terracotta,
+    );
     canvas.drawLine(
       Offset(w * 0.78, h * 0.585),
       Offset(w * 0.86, h * 0.72),
@@ -675,7 +782,11 @@ class _PersonSealPainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final Offset c = size.center(Offset.zero);
     final double r = size.shortestSide / 2;
-    canvas.drawCircle(c, r * 0.98, Paint()..color = Color.lerp(ink, Colors.white, 0.88)!);
+    canvas.drawCircle(
+      c,
+      r * 0.98,
+      Paint()..color = Color.lerp(ink, Colors.white, 0.88)!,
+    );
     final Paint line = Paint()
       ..color = ink
       ..style = PaintingStyle.stroke

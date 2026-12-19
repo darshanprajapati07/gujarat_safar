@@ -183,7 +183,9 @@ class ReaderScaleController extends Notifier<double> {
 
   @override
   double build() {
-    final double? v = ref.watch(sharedPreferencesProvider).getDouble(storageKey);
+    final double? v = ref
+        .watch(sharedPreferencesProvider)
+        .getDouble(storageKey);
     return v == null ? 1.0 : v.clamp(min, max).toDouble();
   }
 

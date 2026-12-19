@@ -247,3 +247,62 @@ test('place details belong to places, with a point inside Gujarat and real month
   assert.ok(run({ plArea: -3 }).length);
   assert.ok(run({ plHeight: 1.5 }).length);
 });
+
+test('people details belong to people; years are real and in order; a book is not a person', () => {
+  const { validateDoc } = require('../src/validate');
+  const run = (o, category = 'people') =>
+    validateDoc('culture', 'a', { title: { gu: 'x' }, category, ...o }).errors;
+  assert.deepEqual(run({ psKind: 'person', psRoles: ['freedom', 'leader'], psBorn: 1875, psDied: 1950, psBirthplace: { gu: 'નડિયાદ' }, psRegion: 'centralGujarat', psFacts: [{ gu: 'x' }], psLinks: ['b'] }), []);
+  assert.deepEqual(run({ psKind: 'book', psAuthor: 'w', psYear: 1923, stories: ['tale-1'] }), []);
+  assert.ok(run({ psKind: 'person' }, 'crafts').length);
+  assert.ok(run({ psRoles: ['wizard'] }).length);
+  assert.ok(run({ psBorn: 1950, psDied: 1875 }).length, 'died before born');
+  assert.ok(run({ psBorn: 3000 }).length, 'not born yet');
+  assert.ok(run({ psKind: 'book', psBorn: 1900 }).length, 'a book has no birth');
+  assert.ok(run({ psKind: 'person', psAuthor: 'w' }).length, 'a person has no author');
+});
+
+test('a folk tale keeps every paragraph, and its chapters start inside the text in order', () => {
+  const { validateDoc } = require('../src/validate');
+  const body = Array.from({ length: 400 }, (_, i) => ({ gu: `ફકરો ${i}` }));
+  const run = (o) => validateDoc('stories', 'a', { title: { gu: 'x' }, references: ['S'], body, ...o }).errors;
+  assert.deepEqual(run({ stBook: 'b', stOrder: 1, stMinutes: 12, stChapters: [{ gu: 'એક' }, { gu: 'બે' }], stChapterAt: [1, 200], stSource: 'https://gu.wikisource.org/wiki/x' }), []);
+  assert.ok(run({ stChapters: [{ gu: 'એક' }], stChapterAt: [1, 5] }).length, 'titles and starts differ');
+  assert.ok(run({ stChapters: [{ gu: 'એક' }, { gu: 'બે' }], stChapterAt: [200, 10] }).length, 'out of order');
+  assert.ok(run({ stChapters: [{ gu: 'એક' }], stChapterAt: [999] }).length, 'past the end');
+  assert.ok(run({ stSource: 'http://example.com' }).length, 'source must be https');
+});
+
+test('people & stories drafts are valid, complete, and link only to what exists', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const { validateDoc } = require('../src/validate');
+  const dir = path.join(__dirname, '..', 'drafts');
+  const { culture, stories } = JSON.parse(fs.readFileSync(path.join(dir, 'people.json'), 'utf8'));
+  const lit = new Set(JSON.parse(fs.readFileSync(path.join(dir, 'literature.json'), 'utf8')).culture.map((e) => e.id));
+  const ids = new Set(culture.map((e) => e.id));
+  const tales = new Set(stories.map((s) => s.id));
+  for (const e of culture) {
+    const { id, ...doc } = e;
+    assert.deepEqual(validateDoc('culture', id, doc).errors, [], id);
+    assert.equal(e.category, 'people', id);
+    assert.ok(e.references?.length, `${id}: no sources`);
+    for (const l of e.psLinks ?? []) assert.ok(ids.has(l) || lit.has(l), `${id} -> ${l}`);
+    for (const s of e.stories ?? []) assert.ok(tales.has(s), `${id} -> ${s}`);
+    if (e.psAuthor) assert.ok(lit.has(e.psAuthor), `${id} author ${e.psAuthor}`);
+  }
+  for (const s of stories) {
+    const { id, ...doc } = s;
+    assert.deepEqual(validateDoc('stories', id, doc).errors, [], id);
+    assert.ok(ids.has(s.stBook), `${id}: book ${s.stBook}`);
+    assert.match(s.stSource, /^https:\/\/gu\.wikisource\.org\/wiki\//, id);
+    assert.ok(s.body.length >= 3, `${id}: too short to be a whole tale`);
+    assert.ok(!s.body.some((p) => p.en), `${id}: tales stay in the original Gujarati`);
+    for (const p of s.stPeople ?? []) assert.ok(ids.has(p), `${id} -> ${p}`);
+  }
+  // Each book lists every one of its tales, in order.
+  for (const b of culture.filter((e) => e.psKind === 'book')) {
+    const mine = stories.filter((s) => s.stBook === b.id).sort((x, y) => x.stOrder - y.stOrder).map((s) => s.id);
+    assert.deepEqual(b.stories, mine, b.id);
+  }
+});

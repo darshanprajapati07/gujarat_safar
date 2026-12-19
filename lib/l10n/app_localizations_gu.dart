@@ -5500,4 +5500,387 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get plSameKind => 'આવાં બીજાં સ્થળ';
+
+  @override
+  String get psHeroTitle => 'લોકવાર્તા અને લોકો';
+
+  @override
+  String get psHeroBody =>
+      'ઝવેરચંદ મેઘાણીએ ગામડે ગામડે ફરીને ભેગી કરેલી વાતો, આખી ને આખી અને એમના જ શબ્દોમાં; અને ગુજરાતને ઘડનારા લોકો.';
+
+  @override
+  String psStatTales(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વાતો',
+      one: '1 વાત',
+      zero: '$n વાતો',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String psStatPeople(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વ્યક્તિ',
+      one: '1 વ્યક્તિ',
+      zero: '$n વ્યક્તિ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get psSearchHint => 'વાર્તા કે વ્યક્તિનું નામ શોધો';
+
+  @override
+  String get psAllTales => 'બધી વાતો';
+
+  @override
+  String get psAllPeople => 'બધા લોકો';
+
+  @override
+  String get psEmptyTitle => 'વાતો અને લોકોનાં પાનાં તૈયાર થઈ રહ્યાં છે';
+
+  @override
+  String get psEmptyBody =>
+      'દરેક વાત મૂળ પુસ્તક સાથે અને દરેક વ્યક્તિ સ્રોત સાથે ચકાસીને ઉમેરાય છે. થોડા સમય પછી ફરી જુઓ.';
+
+  @override
+  String get psContinueTitle => 'વાંચવાનું ચાલુ રાખો';
+
+  @override
+  String psPercentRead(int p) {
+    return '$p% વાંચ્યું';
+  }
+
+  @override
+  String get psTaleOfDayTitle => 'આજની વાત';
+
+  @override
+  String get psTaleOfDayBody => 'રોજ એક નવી વાત, મેઘાણીની પોથીમાંથી.';
+
+  @override
+  String get psRead => 'વાંચો';
+
+  @override
+  String get psReadAgain => 'ફરી વાંચો';
+
+  @override
+  String psMinutes(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n મિનિટ',
+      one: '1 મિનિટ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get psBooksTitle => 'વાતોના ભંડાર';
+
+  @override
+  String get psBooksBody =>
+      'પોથી ખોલો: અંદરની દરેક વાત, પુસ્તકના પોતાના ક્રમમાં.';
+
+  @override
+  String psBookTales(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વાતો',
+      one: '1 વાત',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get psShortTitle => 'ટૂંકી વાતો';
+
+  @override
+  String get psShortBody => 'પાંચ મિનિટ કે એથી ઓછામાં પૂરી થાય એવી.';
+
+  @override
+  String get psFinishedTitle => 'તમે વાંચેલી';
+
+  @override
+  String psFinishedCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વાતો પૂરી વાંચી',
+      one: '1 વાત પૂરી વાંચી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get psPeopleTitle => 'ગુજરાતના લોકો';
+
+  @override
+  String get psPeopleBody =>
+      'રાજા અને સંત, વીર અને વૈજ્ઞાનિક: જેમનાં નામ ગુજરાત હજી યાદ કરે છે.';
+
+  @override
+  String get psPersonOfDayTitle => 'આજનું વ્યક્તિત્વ';
+
+  @override
+  String get psRolesTitle => 'કોના માટે યાદ કરીએ?';
+
+  @override
+  String get psRoleFreedom => 'આઝાદીની લડત';
+
+  @override
+  String get psRoleLeader => 'જાહેર જીવન';
+
+  @override
+  String get psRoleSaint => 'સંત અને ભક્ત';
+
+  @override
+  String get psRoleRuler => 'રાજા અને રાણી';
+
+  @override
+  String get psRoleHero => 'લોકવીર';
+
+  @override
+  String get psRoleReformer => 'સમાજસેવા';
+
+  @override
+  String get psRoleScience => 'વિજ્ઞાન';
+
+  @override
+  String get psRoleBusiness => 'વેપાર અને ઉદ્યોગ';
+
+  @override
+  String get psRoleArts => 'ચિત્ર અને નૃત્ય';
+
+  @override
+  String get psRoleMusic => 'સંગીત';
+
+  @override
+  String get psRoleFilm => 'ફિલ્મ અને રંગભૂમિ';
+
+  @override
+  String get psRoleSports => 'રમત';
+
+  @override
+  String get psRoleWriter => 'સાહિત્ય';
+
+  @override
+  String get psAgesTitle => 'સદીએ સદીએ';
+
+  @override
+  String get psAgesBody => 'મણકો દબાવો: એ સદીમાં જન્મેલા લોકો દેખાશે.';
+
+  @override
+  String psCentury(String n) {
+    return '$nમી સદી';
+  }
+
+  @override
+  String get psRegionsTitle => 'પ્રદેશ પ્રમાણે';
+
+  @override
+  String get psLegendBadge => 'લોકકથાનું પાત્ર';
+
+  @override
+  String get psSuggestTitle => 'કોઈ વાત કે વ્યક્તિ બાકી છે?';
+
+  @override
+  String get psSuggestBody =>
+      'તમારા ગામની જૂની વાત કે ભુલાયેલા વીર વિશે જણાવો. મૂળ સ્રોત સાથે ચકાસીને ઉમેરીશું.';
+
+  @override
+  String get psQuizTitle => 'હું કોણ?';
+
+  @override
+  String get psQuizBody => 'સંકેતો વાંચો ને નામ ઓળખો.';
+
+  @override
+  String psClueBorn(String year) {
+    return 'જન્મ: $year';
+  }
+
+  @override
+  String psClueBornIn(String place) {
+    return 'જન્મસ્થળ: $place';
+  }
+
+  @override
+  String psClueRoles(String roles) {
+    return 'યાદ કરીએ: $roles';
+  }
+
+  @override
+  String get psQuizRight => 'સાચું!';
+
+  @override
+  String psQuizWrong(String name) {
+    return 'આ તો $name હતા.';
+  }
+
+  @override
+  String psQuizScore(int score, int total) {
+    return '$score / $total સાચા';
+  }
+
+  @override
+  String get psQuizNext => 'આગળ';
+
+  @override
+  String get psQuizAgain => 'ફરી રમો';
+
+  @override
+  String get psQuizOpen => 'એમના વિશે વાંચો';
+
+  @override
+  String get psTalesSearchHint => 'વાતનું નામ શોધો';
+
+  @override
+  String get psPeopleSearchHint => 'નામ કે ગામ શોધો';
+
+  @override
+  String get psFilterAllBooks => 'બધી પોથી';
+
+  @override
+  String get psFilterAll => 'બધા';
+
+  @override
+  String get psSortBook => 'પોથીના ક્રમે';
+
+  @override
+  String get psSortShort => 'ટૂંકી પહેલી';
+
+  @override
+  String get psUnreadOnly => 'ન વાંચેલી';
+
+  @override
+  String get psNoTaleMatch => 'આ પસંદગીમાં કોઈ વાત નથી.';
+
+  @override
+  String get psNoPersonMatch => 'આ પસંદગીમાં કોઈ વ્યક્તિ નથી.';
+
+  @override
+  String get psFinishedMark => 'વાંચી';
+
+  @override
+  String get psReaderOriginal =>
+      'આ વાત મૂળ ગુજરાતીમાં છે, ઝવેરચંદ મેઘાણીના પોતાના શબ્દોમાં: એક પણ શબ્દ બદલ્યો કે ટૂંકાવ્યો નથી.';
+
+  @override
+  String get psReaderOriginalEn =>
+      'અંગ્રેજી અનુવાદ નથી, કારણ કે અનુવાદમાં મૂળ શબ્દો બદલાઈ જાય.';
+
+  @override
+  String get psReaderSource =>
+      'લખાણ: ગુજરાતી વિકિસ્રોત. મેઘાણીનું અવસાન ૧૯૪૭માં થયું, એટલે આ પુસ્તકો હવે સૌનાં છે (કૉપીરાઈટ-મુક્ત).';
+
+  @override
+  String get psReaderOpenSource => 'મૂળ પાનું જુઓ';
+
+  @override
+  String get psReaderChapters => 'પ્રકરણો';
+
+  @override
+  String psReaderChapterN(int n) {
+    return 'પ્રકરણ $n';
+  }
+
+  @override
+  String get psReaderBigger => 'અક્ષર મોટા';
+
+  @override
+  String get psReaderSmaller => 'અક્ષર નાના';
+
+  @override
+  String get psReaderNext => 'આગળની વાત';
+
+  @override
+  String get psReaderPrevious => 'પાછલી વાત';
+
+  @override
+  String get psReaderEnd => 'વાત પૂરી';
+
+  @override
+  String get psReaderPeople => 'આ વાતના લોકો';
+
+  @override
+  String get psReaderBook => 'આ પોથીમાંથી';
+
+  @override
+  String get psReaderMarkUnread => 'ફરી શરૂથી';
+
+  @override
+  String get psFactBorn => 'જન્મ';
+
+  @override
+  String get psFactDied => 'અવસાન';
+
+  @override
+  String get psFactBirthplace => 'જન્મસ્થળ';
+
+  @override
+  String get psFactRoles => 'યાદ કરીએ';
+
+  @override
+  String get psFactRegion => 'પ્રદેશ';
+
+  @override
+  String psFactLived(int n) {
+    return '$n વર્ષ';
+  }
+
+  @override
+  String get psFactLife => 'આયુષ્ય';
+
+  @override
+  String get psFactBookBy => 'ભેગી કરનાર';
+
+  @override
+  String get psFactBookYear => 'પ્રથમ આવૃત્તિ';
+
+  @override
+  String get psFactBookParts => 'ભાગ';
+
+  @override
+  String get psFactBookTales => 'વાતો';
+
+  @override
+  String get psFactBookTime => 'વાંચવાનો સમય';
+
+  @override
+  String psHours(String n) {
+    return 'આશરે $n કલાક';
+  }
+
+  @override
+  String get psWorksTitle => 'શું કર્યું';
+
+  @override
+  String get psFactsTitle => 'જાણવા જેવું';
+
+  @override
+  String get psLegendsTitle => 'લોકમુખે ચાલતી વાતો';
+
+  @override
+  String get psLegendsNote => 'આ લોકકથા છે, ઇતિહાસ નહીં.';
+
+  @override
+  String get psLegendNote =>
+      'આ પાત્રના જીવન વિશે જે જાણીએ છીએ એ લોકપરંપરામાંથી આવે છે.';
+
+  @override
+  String get psTalesAbout => 'એમની વાતો';
+
+  @override
+  String get psBookTalesTitle => 'અંદરની વાતો';
+
+  @override
+  String get psSeeAlso => 'વધુ જુઓ';
+
+  @override
+  String get psSameRole => 'આ જ ક્ષેત્રના બીજા લોકો';
 }

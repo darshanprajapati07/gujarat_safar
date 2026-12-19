@@ -6,6 +6,7 @@ import '../../features/suggestions/domain/suggestion.dart';
 import '../../models/festival_info.dart';
 import '../../models/heritage_info.dart';
 import '../../models/place_info.dart';
+import '../../models/people_info.dart';
 import '../../models/literature_info.dart';
 
 /// Route paths. Add new screens here, never as string literals in widgets.
@@ -108,6 +109,28 @@ abstract final class AppRoutes {
     }.nullIfEmpty,
   ).toString();
   static const String placesQuiz = '/places/quiz';
+
+  // People & stories: every tale (optionally of one book, or with search
+  // open), every person (of a role or a century), and the "Who am I?" quiz.
+  static const String talesListRoute = '/tales/list';
+  static String talesList({String? book, bool search = false}) => Uri(
+    path: talesListRoute,
+    queryParameters: <String, String>{
+      'book': ?book,
+      if (search) 'search': '1',
+    }.nullIfEmpty,
+  ).toString();
+  static const String peopleListRoute = '/people/list';
+  static String peopleList({PsRole? role, int? century, bool search = false}) =>
+      Uri(
+        path: peopleListRoute,
+        queryParameters: <String, String>{
+          'role': ?role?.name,
+          'century': ?century?.toString(),
+          if (search) 'search': '1',
+        }.nullIfEmpty,
+      ).toString();
+  static const String peopleQuiz = '/people/quiz';
 
   static const String musicSingers = '$music/singers';
   static const String musicLibrary = '$music/library';

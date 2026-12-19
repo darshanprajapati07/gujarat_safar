@@ -5,6 +5,7 @@ import '../../../core/widgets/gs_detail_loader.dart';
 import '../../../models/story_item.dart';
 import '../application/story_providers.dart';
 import 'story_detail_view.dart';
+import '../../people/presentation/tale_reader_view.dart';
 import '../../journey/application/journey_recorder.dart';
 import '../../../models/journey_entry.dart';
 import '../../../models/saved_item.dart';
@@ -29,7 +30,7 @@ class StoryDetailScreen extends ConsumerWidget {
           kind: SavedKind.story,
           id: s.id,
           title: s.title,
-          child: StoryDetailView(item: s),
+          child: s.isTale ? TaleReaderView(item: s) : StoryDetailView(item: s),
         ),
       ),
     );

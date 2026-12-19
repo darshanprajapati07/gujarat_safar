@@ -5580,4 +5580,385 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get plSameKind => 'More like this';
+
+  @override
+  String get psHeroTitle => 'Tales and people';
+
+  @override
+  String get psHeroBody =>
+      'Folk tales Jhaverchand Meghani gathered village by village, complete and in his own words; and the people who shaped Gujarat.';
+
+  @override
+  String psStatTales(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n tales',
+      one: '1 tale',
+      zero: '$n tales',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String psStatPeople(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n people',
+      one: '1 person',
+      zero: '$n people',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get psSearchHint => 'Search a tale or a person';
+
+  @override
+  String get psAllTales => 'All tales';
+
+  @override
+  String get psAllPeople => 'All people';
+
+  @override
+  String get psEmptyTitle => 'The tales and people are being prepared';
+
+  @override
+  String get psEmptyBody =>
+      'Every tale is checked against the original book and every person against the sources before they appear. Look again soon.';
+
+  @override
+  String get psContinueTitle => 'Continue reading';
+
+  @override
+  String psPercentRead(int p) {
+    return '$p% read';
+  }
+
+  @override
+  String get psTaleOfDayTitle => 'Today\'s tale';
+
+  @override
+  String get psTaleOfDayBody => 'A new tale every day, from Meghani\'s books.';
+
+  @override
+  String get psRead => 'Read';
+
+  @override
+  String get psReadAgain => 'Read again';
+
+  @override
+  String psMinutes(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n min read',
+      one: '1 min read',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get psBooksTitle => 'Treasuries of tales';
+
+  @override
+  String get psBooksBody => 'Open a book: every tale inside, in its own order.';
+
+  @override
+  String psBookTales(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n tales',
+      one: '1 tale',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get psShortTitle => 'Short reads';
+
+  @override
+  String get psShortBody => 'Five minutes or less.';
+
+  @override
+  String get psFinishedTitle => 'You have read';
+
+  @override
+  String psFinishedCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n tales read to the end',
+      one: '1 tale read to the end',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get psPeopleTitle => 'People of Gujarat';
+
+  @override
+  String get psPeopleBody =>
+      'Kings and saints, heroes and scientists: the names Gujarat still remembers.';
+
+  @override
+  String get psPersonOfDayTitle => 'Person of the day';
+
+  @override
+  String get psRolesTitle => 'Remembered for';
+
+  @override
+  String get psRoleFreedom => 'Freedom movement';
+
+  @override
+  String get psRoleLeader => 'Public life';
+
+  @override
+  String get psRoleSaint => 'Saints';
+
+  @override
+  String get psRoleRuler => 'Kings and queens';
+
+  @override
+  String get psRoleHero => 'Folk heroes';
+
+  @override
+  String get psRoleReformer => 'Social reform';
+
+  @override
+  String get psRoleScience => 'Science';
+
+  @override
+  String get psRoleBusiness => 'Trade and industry';
+
+  @override
+  String get psRoleArts => 'Art and dance';
+
+  @override
+  String get psRoleMusic => 'Music';
+
+  @override
+  String get psRoleFilm => 'Film and theatre';
+
+  @override
+  String get psRoleSports => 'Sport';
+
+  @override
+  String get psRoleWriter => 'Literature';
+
+  @override
+  String get psAgesTitle => 'Century by century';
+
+  @override
+  String get psAgesBody => 'Tap a bead to see who was born in that century.';
+
+  @override
+  String psCentury(String n) {
+    return '$n century';
+  }
+
+  @override
+  String get psRegionsTitle => 'Region by region';
+
+  @override
+  String get psLegendBadge => 'Figure of legend';
+
+  @override
+  String get psSuggestTitle => 'Is a tale or a person missing?';
+
+  @override
+  String get psSuggestBody =>
+      'Tell us about an old tale from your village or a hero people forget. We will check it against the sources and add it.';
+
+  @override
+  String get psQuizTitle => 'Who am I?';
+
+  @override
+  String get psQuizBody => 'Read the clues and pick the name.';
+
+  @override
+  String psClueBorn(String year) {
+    return 'Born: $year';
+  }
+
+  @override
+  String psClueBornIn(String place) {
+    return 'Born in: $place';
+  }
+
+  @override
+  String psClueRoles(String roles) {
+    return 'Remembered for: $roles';
+  }
+
+  @override
+  String get psQuizRight => 'Right!';
+
+  @override
+  String psQuizWrong(String name) {
+    return 'It was $name.';
+  }
+
+  @override
+  String psQuizScore(int score, int total) {
+    return '$score of $total right';
+  }
+
+  @override
+  String get psQuizNext => 'Next';
+
+  @override
+  String get psQuizAgain => 'Play again';
+
+  @override
+  String get psQuizOpen => 'Read about them';
+
+  @override
+  String get psTalesSearchHint => 'Search a tale by name';
+
+  @override
+  String get psPeopleSearchHint => 'Search a name or a town';
+
+  @override
+  String get psFilterAllBooks => 'All books';
+
+  @override
+  String get psFilterAll => 'All';
+
+  @override
+  String get psSortBook => 'Book order';
+
+  @override
+  String get psSortShort => 'Shortest first';
+
+  @override
+  String get psUnreadOnly => 'Not read yet';
+
+  @override
+  String get psNoTaleMatch => 'No tale matches this choice.';
+
+  @override
+  String get psNoPersonMatch => 'No one matches this choice.';
+
+  @override
+  String get psFinishedMark => 'Read';
+
+  @override
+  String get psReaderOriginal =>
+      'This tale is in its original Gujarati, in Jhaverchand Meghani\'s own words: not a word has been changed or cut.';
+
+  @override
+  String get psReaderOriginalEn =>
+      'There is no English translation, because a translation would change the original words.';
+
+  @override
+  String get psReaderSource =>
+      'Text: Gujarati Wikisource. Meghani died in 1947, so these books now belong to everyone (public domain).';
+
+  @override
+  String get psReaderOpenSource => 'See the original page';
+
+  @override
+  String get psReaderChapters => 'Chapters';
+
+  @override
+  String psReaderChapterN(int n) {
+    return 'Chapter $n';
+  }
+
+  @override
+  String get psReaderBigger => 'Larger text';
+
+  @override
+  String get psReaderSmaller => 'Smaller text';
+
+  @override
+  String get psReaderNext => 'Next tale';
+
+  @override
+  String get psReaderPrevious => 'Previous tale';
+
+  @override
+  String get psReaderEnd => 'The end';
+
+  @override
+  String get psReaderPeople => 'People in this tale';
+
+  @override
+  String get psReaderBook => 'From the book';
+
+  @override
+  String get psReaderMarkUnread => 'Start again';
+
+  @override
+  String get psFactBorn => 'Born';
+
+  @override
+  String get psFactDied => 'Died';
+
+  @override
+  String get psFactBirthplace => 'Born in';
+
+  @override
+  String get psFactRoles => 'Remembered for';
+
+  @override
+  String get psFactRegion => 'Region';
+
+  @override
+  String psFactLived(int n) {
+    return '$n years';
+  }
+
+  @override
+  String get psFactLife => 'Life';
+
+  @override
+  String get psFactBookBy => 'Collected by';
+
+  @override
+  String get psFactBookYear => 'First published';
+
+  @override
+  String get psFactBookParts => 'Parts';
+
+  @override
+  String get psFactBookTales => 'Tales';
+
+  @override
+  String get psFactBookTime => 'Reading time';
+
+  @override
+  String psHours(String n) {
+    return 'about $n hours';
+  }
+
+  @override
+  String get psWorksTitle => 'What they did';
+
+  @override
+  String get psFactsTitle => 'Did you know';
+
+  @override
+  String get psLegendsTitle => 'As the legends tell it';
+
+  @override
+  String get psLegendsNote => 'These are legends, not history.';
+
+  @override
+  String get psLegendNote => 'What we know of this life comes from tradition.';
+
+  @override
+  String get psTalesAbout => 'Tales about them';
+
+  @override
+  String get psBookTalesTitle => 'The tales inside';
+
+  @override
+  String get psSeeAlso => 'See also';
+
+  @override
+  String get psSameRole => 'Others remembered for the same';
 }

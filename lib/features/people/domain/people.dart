@@ -120,9 +120,11 @@ List<TaleRef> allTales(List<PsEntry> all) {
 /// through every tale before any comes back.
 TaleRef? taleOfDay(List<TaleRef> tales, DateTime day) {
   if (tales.isEmpty) return null;
-  final int n = DateTime.utc(day.year, day.month, day.day)
-      .difference(DateTime.utc(2024))
-      .inDays;
+  final int n = DateTime.utc(
+    day.year,
+    day.month,
+    day.day,
+  ).difference(DateTime.utc(2024)).inDays;
   // Stride through the list so neighbours in a book don't follow each other.
   final int len = tales.length;
   int stride = 7;
@@ -135,9 +137,11 @@ TaleRef? taleOfDay(List<TaleRef> tales, DateTime day) {
 /// The person for [day], the same way.
 PsEntry? personOfDay(List<PsEntry> people, DateTime day) {
   if (people.isEmpty) return null;
-  final int n = DateTime.utc(day.year, day.month, day.day)
-      .difference(DateTime.utc(2024))
-      .inDays;
+  final int n = DateTime.utc(
+    day.year,
+    day.month,
+    day.day,
+  ).difference(DateTime.utc(2024)).inDays;
   return people[(n * 5 + 3) % people.length];
 }
 
@@ -160,12 +164,10 @@ List<PsRole> rolesPresent(List<PsEntry> all) => <PsRole>[
 ];
 
 /// The centuries people were born in, earliest first.
-List<int> centuriesPresent(List<PsEntry> all) =>
-    <int>{
-      for (final PsEntry e in persons(all))
-        if (e.info.century case final int c) c,
-    }.toList()
-      ..sort();
+List<int> centuriesPresent(List<PsEntry> all) => <int>{
+  for (final PsEntry e in persons(all))
+    if (e.info.century case final int c) c,
+}.toList()..sort();
 
 List<PsEntry> bornInCentury(List<PsEntry> all, int century) => <PsEntry>[
   for (final PsEntry e in persons(all))
