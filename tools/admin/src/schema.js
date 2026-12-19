@@ -124,6 +124,23 @@ const HER_FIELDS = [
   'herStyle', 'herMaterial', 'herCity', 'herRegion', 'herLat', 'herLng', 'herFeatures', 'herFacts',
   'herStories', 'herTips', 'herLinks', 'herMotif',
 ];
+// Places (lib/models/place_info.dart): keep in step.
+const PL_KINDS = [
+  'beach', 'island', 'hill', 'waterfall', 'lake', 'dam', 'wildlife', 'birds', 'desert', 'pilgrim',
+  'city', 'village', 'museum', 'garden', 'landmark', 'other',
+];
+const PL_BADGES = [
+  'nationalPark', 'sanctuary', 'ramsar', 'blueFlag', 'jyotirlinga', 'shaktiPeeth', 'charDham',
+  'conservationReserve',
+];
+const PL_MOTIFS = [
+  'sea', 'island', 'hill', 'waterfall', 'lake', 'dam', 'lion', 'deer', 'flamingo', 'desert', 'temple',
+  'city', 'village', 'museum', 'garden', 'landmark',
+];
+const PL_FIELDS = [
+  'plKind', 'plBadges', 'plCity', 'plDistrict', 'plRegion', 'plLat', 'plLng', 'plMonths', 'plHeight',
+  'plArea', 'plThings', 'plFacts', 'plStories', 'plTips', 'plReach', 'plLinks', 'plMotif',
+];
 // How an ingredient is measured (lib/models/food_info.dart): keep in step.
 const UNITS = [
   'cup', 'tbsp', 'tsp', 'g', 'kg', 'ml', 'l', 'piece', 'pinch', 'clove', 'inch', 'handful',
@@ -136,7 +153,7 @@ const oneOf = (...values) => ({ oneOf: values });
 const manyOf = (...values) => ({ manyOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
-// 'int', 'ints' (list), 'year' (1900 to this year), 'histYear' (500 to this year), 'founded' (a year from 1500), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
+// 'int', 'ints' (list), 'num' (a positive number, decimals allowed), 'year' (1900 to this year), 'histYear' (500 to this year), 'founded' (a year from 1500), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
 // 'youtube' ([{url, by, title?}]), 'amounts' ([{gu, en?, qty?, qtyTo?, unit?, part?}]), oneOf, manyOf (a list of choices), ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
@@ -293,6 +310,24 @@ const SCHEMAS = {
       herTips: 'texts',
       herLinks: refs('culture'),
       herMotif: oneOf(...HER_MOTIFS),
+      // Only for places (category 'places'): PL_FIELDS. All optional.
+      plKind: oneOf(...PL_KINDS),
+      plBadges: manyOf(...PL_BADGES),
+      plCity: 'text',
+      plDistrict: 'text',
+      plRegion: oneOf(...REGIONS),
+      plLat: 'lat',
+      plLng: 'lng',
+      plMonths: 'ints',
+      plHeight: 'int',
+      plArea: 'num',
+      plThings: 'texts',
+      plFacts: 'texts',
+      plStories: 'texts',
+      plTips: 'texts',
+      plReach: 'texts',
+      plLinks: refs('culture'),
+      plMotif: oneOf(...PL_MOTIFS),
     },
   },
   artisans: {
@@ -595,5 +630,5 @@ function refFields(collection) {
 
 module.exports = {
   SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
-  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, GUJ_MONTHS, UNITS, refFields,
+  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, GUJ_MONTHS, UNITS, refFields,
 };

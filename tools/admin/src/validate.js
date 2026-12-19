@@ -1,6 +1,6 @@
 'use strict';
 
-const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, UNITS } = require('./schema');
+const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, PL_FIELDS, UNITS } = require('./schema');
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const MAX_TEXT = 20000;
@@ -287,6 +287,10 @@ function checkField(type, v, path, errors) {
         if (Number.isInteger(v) && v > 0 && v < 1e7) return v;
         errors.push(`${path}: must be a positive whole number`);
         return undefined;
+      case 'num':
+        if (typeof v === 'number' && Number.isFinite(v) && v > 0 && v < 1e7) return v;
+        errors.push(`${path}: must be a positive number`);
+        return undefined;
       case 'ints':
         return checkList(v, path, errors, (x, p) => {
           if (Number.isInteger(x) && x > 0 && x < 1e7) return x;
@@ -437,6 +441,24 @@ function checkHer(clean, at, errors) {
   }
 }
 
+/** Place details: only on places, a whole point inside Gujarat, months 1-12. */
+function checkPl(clean, at, errors) {
+  if (clean.category !== 'places') {
+    const stray = PL_FIELDS.filter((f) => f in clean);
+    if (stray.length) errors.push(`${at}: ${stray.join(', ')} only for category "places"`);
+    return;
+  }
+  if ((clean.plLat === undefined) !== (clean.plLng === undefined)) {
+    errors.push(`${at}.plLat: give both plLat and plLng, or neither`);
+  } else if (clean.plLat !== undefined
+      && !(clean.plLat > 20 && clean.plLat < 24.8 && clean.plLng > 68 && clean.plLng < 74.6)) {
+    errors.push(`${at}.plLat: the point is outside Gujarat (latitude 20-24.8, longitude 68-74.6)`);
+  }
+  if (clean.plMonths && clean.plMonths.some((m) => m > 12)) {
+    errors.push(`${at}.plMonths: months are 1 (January) to 12 (December)`);
+  }
+}
+
 /** A dance's extra details: only on dances, and a taal that adds up. */
 function checkDance(clean, at, errors) {
   if (clean.category !== 'folkDance') {
@@ -496,6 +518,7 @@ function validateDoc(collection, id, raw) {
   if (collection === 'culture') checkLit(clean, at, errors);
   if (collection === 'culture') checkFest(clean, at, errors);
   if (collection === 'culture') checkHer(clean, at, errors);
+  if (collection === 'culture') checkPl(clean, at, errors);
   return { errors, clean };
 }
 

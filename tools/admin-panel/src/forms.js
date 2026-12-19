@@ -1,4 +1,4 @@
-import { DANCE_FIELDS, FEST_FIELDS, FOOD_FIELDS, HER_FIELDS, LIT_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
+import { DANCE_FIELDS, FEST_FIELDS, FOOD_FIELDS, HER_FIELDS, LIT_FIELDS, PL_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 import { STORAGE_ON, libraryFiles } from './media.js';
 
@@ -57,6 +57,11 @@ const NAMES = {
   herLat: 'Latitude', herLng: 'Longitude', herFeatures: 'What to see', herFacts: 'Did you know',
   herStories: 'Legends and stories', herTips: 'Tips for visitors', herLinks: 'Places, crafts and festivals linked',
   herMotif: 'Picture on the card',
+  plKind: 'What kind of place', plBadges: 'Protected or holy as', plCity: 'Town or area', plDistrict: 'District',
+  plRegion: 'Region', plLat: 'Latitude', plLng: 'Longitude', plMonths: 'Best months to go',
+  plHeight: 'Height (metres)', plArea: 'Area (km²)', plThings: 'What to see and do', plFacts: 'Did you know',
+  plStories: 'Legends and stories', plTips: 'Tips for visitors', plReach: 'How to get there',
+  plLinks: 'Places, heritage and festivals linked', plMotif: 'Picture on the card',
   city: 'Town or city', famousFor: 'Famous for', dishes: 'Dishes to eat here', address: 'Address', branches: 'Branches',
   founder: 'Who started it', runBy: 'Who runs it today', since: 'Since (year)',
   day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
@@ -122,6 +127,13 @@ const HINTS = {
   herLat: 'Degrees north, e.g. 23.8589. Copy from the Wikipedia article or Google Maps.',
   herLng: 'Degrees east, e.g. 72.1016.',
   herStories: 'Tell a legend as a legend, and say who tells it.',
+  plBadges: 'Only what an official or cited source says (for example Ramsar, Blue Flag).',
+  plMonths: 'Numbers 1 (January) to 12 (December), one per line. Only months a source names.',
+  plLat: 'Degrees north, e.g. 22.2367. Copy from the Wikipedia article or Google Maps.',
+  plLng: 'Degrees east, e.g. 68.9592.',
+  plArea: 'Square kilometres; decimals allowed (1,200 hectares = 12).',
+  plStories: 'Tell a legend as a legend, and say who tells it.',
+  plReach: 'One way per line: rail, road, air, with the distance the source gives.',
   festMonth: 'Amant months: the Gujarati year starts on Kartak sud 1, the day after Diwali. Leave empty for festivals on English, Hijri or Parsi dates.',
   festTithi: 'Day of the half-month: sud 15 is the full moon (punam), vad 15 the new moon (amas).',
   festGregMonths: 'Roughly when it falls, as month numbers, e.g. "10, 11" for Diwali. Used to sort the year.',
@@ -173,6 +185,7 @@ const GROUPS = [
   ['Literature details', LIT_FIELDS, 'culture'],
   ['Festival details', FEST_FIELDS, 'culture'],
   ['Heritage details', HER_FIELDS, 'culture'],
+  ['Place details', PL_FIELDS, 'culture'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
   ['Song details', ['album', 'releaseYear', 'recordingYear', 'traditional', 'live', 'lyricist', 'composer',
     'place', 'language', 'instruments', 'lyrics']],
@@ -735,7 +748,7 @@ function make(name, type, ctx) {
     if (type === 'founded') return intW(true, 1500);
     if (type === 'histYear') return intW(true, 500);
     if (type === 'pastYear') return intW(true, 1);
-    if (type === 'lat' || type === 'lng') return degW();
+    if (type === 'lat' || type === 'lng' || type === 'num') return degW();
     if (type === 'amounts') return amountsW();
     if (type === 'ints') return intsW();
     if (type === 'bool') return boolW(name, ctx.label(name));
@@ -809,6 +822,7 @@ export function buildEditor(col, data, id, ctx) {
     if (names === LIT_FIELDS) only.push([sec, names, 'literature']);
     if (names === FEST_FIELDS) only.push([sec, names, 'festivals']);
     if (names === HER_FIELDS) only.push([sec, names, 'heritage']);
+    if (names === PL_FIELDS) only.push([sec, names, 'places']);
     sections.push(sec);
   }
   // Dance details only for dances, food details only for food: hidden ones

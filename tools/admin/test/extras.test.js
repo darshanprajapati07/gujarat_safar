@@ -232,3 +232,18 @@ test('heritage drafts are valid, link only to what exists, and cover every regio
   // Gujarat has four World Heritage Sites; their parts (Pavagadh's temple, Champaner's mosque) are not counted again.
   assert.deepEqual(culture.filter((e) => e.herStatus === 'unesco').map((e) => e.id).sort(), ['ahmedabad-old-city', 'champaner-pavagadh', 'dholavira', 'rani-ki-vav']);
 });
+
+test('place details belong to places, with a point inside Gujarat and real months', () => {
+  const { validateDoc } = require('../src/validate');
+  const run = (o, category = 'places') =>
+    validateDoc('culture', 'a', { title: { gu: 'x' }, category, ...o }).errors;
+  assert.deepEqual(run({ plKind: 'beach', plBadges: ['blueFlag'], plRegion: 'saurashtra', plLat: 22.2, plLng: 68.9, plMonths: [10, 11], plHeight: 462, plArea: 6.05, plMotif: 'sea', plLinks: ['x'] }), []);
+  assert.ok(run({ plKind: 'beach' }, 'heritage').length);
+  assert.ok(run({ plKind: 'volcano' }).length);
+  assert.ok(run({ plBadges: ['moonBase'] }).length);
+  assert.ok(run({ plLat: 22.2 }).length, 'half a point');
+  assert.ok(run({ plLat: 28.6, plLng: 77.2 }).length, 'Delhi is not in Gujarat');
+  assert.ok(run({ plMonths: [13] }).length, 'no thirteenth month');
+  assert.ok(run({ plArea: -3 }).length);
+  assert.ok(run({ plHeight: 1.5 }).length);
+});
