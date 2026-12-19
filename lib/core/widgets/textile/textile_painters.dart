@@ -111,12 +111,10 @@ abstract final class BandhaniCorner {
       <String, Future<ui.Image>>{};
 
   static Future<ui.Image> load(double devicePixelRatio, double opacity) {
-    final String key = '${devicePixelRatio.toStringAsFixed(2)}/'
+    final String key =
+        '${devicePixelRatio.toStringAsFixed(2)}/'
         '${opacity.toStringAsFixed(3)}';
-    return _cache.putIfAbsent(
-      key,
-      () => _generate(devicePixelRatio, opacity),
-    );
+    return _cache.putIfAbsent(key, () => _generate(devicePixelRatio, opacity));
   }
 
   static Future<ui.Image> _generate(double dpr, double opacity) async {

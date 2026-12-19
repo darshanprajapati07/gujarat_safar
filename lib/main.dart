@@ -17,13 +17,12 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   StartupTrace.mark('binding ready');
   FrameLog.start();
-  await SystemChrome.setPreferredOrientations(
-    <DeviceOrientation>[DeviceOrientation.portraitUp],
-  );
+  await SystemChrome.setPreferredOrientations(<DeviceOrientation>[
+    DeviceOrientation.portraitUp,
+  ]);
 
   // Local storage loads while Firebase starts.
-  final Future<SharedPreferences> prefsFuture =
-  SharedPreferences.getInstance();
+  final Future<SharedPreferences> prefsFuture = SharedPreferences.getInstance();
   final bool firebaseReady = await initializeFirebase();
   StartupTrace.mark('firebase ready: $firebaseReady');
   final SharedPreferences prefs = await prefsFuture;
@@ -38,7 +37,7 @@ Future<void> main() async {
   }
 
   WidgetsBinding.instance.waitUntilFirstFrameRasterized.then(
-        (_) => StartupTrace.mark('first frame on screen'),
+    (_) => StartupTrace.mark('first frame on screen'),
   );
 
   runApp(

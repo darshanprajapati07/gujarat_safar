@@ -6,6 +6,7 @@ import '../theme/app_radius.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_text_styles.dart';
 import 'gs_network_image.dart';
+
 /// Generic image + title + subtitle card for horizontal lists. Superseded by
 /// GSCulturalCard / GSArtisanCard / GSPlaceCard as those screens are built.
 class GSSummaryCard extends StatelessWidget {
@@ -64,8 +65,9 @@ class GSSummaryCard extends StatelessWidget {
                             title,
                             maxLines: 2,
                             overflow: TextOverflow.ellipsis,
-                            style: AppTextStyles.body
-                                .copyWith(fontWeight: FontWeight.w600),
+                            style: AppTextStyles.body.copyWith(
+                              fontWeight: FontWeight.w600,
+                            ),
                           ),
                           if (sub != null) ...<Widget>[
                             const SizedBox(height: AppSpacing.xxs),
@@ -73,8 +75,9 @@ class GSSummaryCard extends StatelessWidget {
                               sub,
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
-                              style: AppTextStyles.caption
-                                  .copyWith(color: AppColors.mutedBrown),
+                              style: AppTextStyles.caption.copyWith(
+                                color: AppColors.mutedBrown,
+                              ),
                             ),
                           ],
                         ],
@@ -99,7 +102,8 @@ class GSSummaryCard extends StatelessWidget {
       decodeWidth: _decodeWidth,
       placeholder: const _ImagePlaceholder(),
     );
-  }}
+  }
+}
 
 class _ImagePlaceholder extends StatelessWidget {
   const _ImagePlaceholder();

@@ -4823,4 +4823,329 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get festNowMark => 'હાલ';
+
+  @override
+  String get herHeroTitle => 'ગુજરાતનો વારસો';
+
+  @override
+  String get herHeroBody =>
+      'હડપ્પાનાં નગરોથી સોલંકી મંદિરો, સલ્તનતની મસ્જિદો, રજવાડાંના મહેલો અને ગાંધીજીના આશ્રમ સુધી: પાંચ હજાર વર્ષ, પથ્થરે પથ્થરે.';
+
+  @override
+  String herStatSites(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n સ્થળ',
+      one: '1 સ્થળ',
+      zero: '$n સ્થળ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String herStatUnesco(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વિશ્વ વારસા',
+      one: '1 વિશ્વ વારસો',
+      zero: '$n વિશ્વ વારસો',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get herSearchHint => 'વાવ, કિલ્લો, મંદિર કે શહેર શોધો';
+
+  @override
+  String get herUnescoTitle => 'યુનેસ્કો વિશ્વ વારસો';
+
+  @override
+  String get herUnescoBody => 'આખી દુનિયા માટે સાચવવા જેવાં ગુજરાતનાં સ્થળ.';
+
+  @override
+  String herUnescoSince(String year) {
+    return 'યાદીમાં $yearથી';
+  }
+
+  @override
+  String get herTimeTitle => 'સમયની સફર';
+
+  @override
+  String get herTimeBody => 'યુગ પસંદ કરો: એ સમયે બંધાયેલાં સ્થળ ખૂલશે.';
+
+  @override
+  String get herKindsTitle => 'શું જોવું છે?';
+
+  @override
+  String get herRegionsTitle => 'પ્રદેશ પ્રમાણે';
+
+  @override
+  String get herFactTitle => 'આજની જાણવા જેવી વાત';
+
+  @override
+  String get herFactMore => 'વધુ વાંચો';
+
+  @override
+  String get herFactNext => 'બીજી વાત';
+
+  @override
+  String get herOldestTitle => 'સૌથી જૂનાં';
+
+  @override
+  String herYearsOld(String n) {
+    return '$n વર્ષ જૂનું';
+  }
+
+  @override
+  String get herAll => 'બધાં સ્થળ';
+
+  @override
+  String get herSeeAll => 'બધું જુઓ';
+
+  @override
+  String get herEmptyTitle => 'વારસાનાં પાનાં તૈયાર થઈ રહ્યાં છે';
+
+  @override
+  String get herEmptyBody =>
+      'દરેક સ્થળ સ્રોત સાથે ચકાસીને ઉમેરાય છે. થોડા સમય પછી ફરી જુઓ.';
+
+  @override
+  String get herNoMatch => 'આ પસંદગીમાં કોઈ સ્થળ નથી.';
+
+  @override
+  String get herFilterAll => 'બધાં';
+
+  @override
+  String get herGroupEra => 'યુગ પ્રમાણે';
+
+  @override
+  String get herGroupRegion => 'પ્રદેશ પ્રમાણે';
+
+  @override
+  String get herGroupKind => 'પ્રકાર પ્રમાણે';
+
+  @override
+  String get herOnlyUnesco => 'ફક્ત વિશ્વ વારસો';
+
+  @override
+  String get herSuggestTitle => 'કોઈ વારસો બાકી છે?';
+
+  @override
+  String get herSuggestBody =>
+      'તમારા ગામની વાવ, દેરું, કિલ્લો કે હવેલી વિશે જણાવો: ચકાસીને ઉમેરીશું.';
+
+  @override
+  String get herSuggestButton => 'સૂચવો';
+
+  @override
+  String get herQuizTitle => 'ક્યાં છે?';
+
+  @override
+  String get herQuizBody => 'સ્થળ જુઓ, એનું શહેર ઓળખો.';
+
+  @override
+  String get herQuizStart => 'રમો';
+
+  @override
+  String herQuizQuestion(String name) {
+    return '$name ક્યાં છે?';
+  }
+
+  @override
+  String get herQuizRight => 'સાચું!';
+
+  @override
+  String herQuizWrong(String city) {
+    return 'એ તો $cityમાં છે.';
+  }
+
+  @override
+  String get herQuizNext => 'આગળ';
+
+  @override
+  String herQuizScore(int right, int total) {
+    return '$right / $total સાચા';
+  }
+
+  @override
+  String get herQuizAgain => 'ફરી રમો';
+
+  @override
+  String get herQuizDone => 'શાબાશ! તમે ગુજરાતનો વારસો ઓળખો છો.';
+
+  @override
+  String get herKindArchaeological => 'પુરાતત્ત્વ સ્થળ';
+
+  @override
+  String get herKindStepwell => 'વાવ';
+
+  @override
+  String get herKindFort => 'કિલ્લા';
+
+  @override
+  String get herKindPalace => 'મહેલ';
+
+  @override
+  String get herKindTemple => 'મંદિર';
+
+  @override
+  String get herKindJainTemple => 'જૈન તીર્થ';
+
+  @override
+  String get herKindMosque => 'મસ્જિદ';
+
+  @override
+  String get herKindTomb => 'રોજા અને મકબરા';
+
+  @override
+  String get herKindCaves => 'ગુફાઓ';
+
+  @override
+  String get herKindLake => 'તળાવ';
+
+  @override
+  String get herKindMuseum => 'સંગ્રહાલય';
+
+  @override
+  String get herKindMemorial => 'સ્મારક અને આશ્રમ';
+
+  @override
+  String get herKindOldCity => 'જૂનાં નગર';
+
+  @override
+  String get herKindInscription => 'શિલાલેખ';
+
+  @override
+  String get herKindOther => 'અન્ય';
+
+  @override
+  String get herEraHarappan => 'હડપ્પા યુગ';
+
+  @override
+  String get herEraAncient => 'પ્રાચીન';
+
+  @override
+  String get herEraSolanki => 'સોલંકી યુગ';
+
+  @override
+  String get herEraSultanate => 'સલ્તનત';
+
+  @override
+  String get herEraMughal => 'મુઘલ';
+
+  @override
+  String get herEraMaratha => 'મરાઠા-ગાયકવાડ';
+
+  @override
+  String get herEraPrincely => 'રજવાડાં અને અંગ્રેજ';
+
+  @override
+  String get herEraModern => 'આઝાદી પછી';
+
+  @override
+  String get herEraYearsHarappan => 'ઈ.સ. પૂર્વે ૩૦૦૦–૧૫૦૦ આસપાસ';
+
+  @override
+  String get herEraYearsAncient => 'ઈ.સ. પૂર્વે ૩૦૦થી ઈ.સ. ૯૦૦';
+
+  @override
+  String get herEraYearsSolanki => 'ઈ.સ. ૯૪૦–૧૩૦૪';
+
+  @override
+  String get herEraYearsSultanate => 'ઈ.સ. ૧૩૦૪–૧૫૭૩';
+
+  @override
+  String get herEraYearsMughal => 'ઈ.સ. ૧૫૭૩–૧૭૫૦ આસપાસ';
+
+  @override
+  String get herEraYearsMaratha => '૧૮મી–૧૯મી સદી';
+
+  @override
+  String get herEraYearsPrincely => '૧૯મી સદીથી ૧૯૪૭';
+
+  @override
+  String get herEraYearsModern => '૧૯૪૭ પછી';
+
+  @override
+  String get herStatusUnesco => 'યુનેસ્કો વિશ્વ વારસો';
+
+  @override
+  String get herStatusUnescoTentative => 'યુનેસ્કોની સંભવિત યાદીમાં';
+
+  @override
+  String get herStatusNational =>
+      'રાષ્ટ્રીય સ્મારક (ભારતીય પુરાતત્ત્વ સર્વેક્ષણ)';
+
+  @override
+  String get herStatusState => 'રાજ્ય રક્ષિત સ્મારક';
+
+  @override
+  String get herFactsTitle => 'એક નજરે';
+
+  @override
+  String get herFactKind => 'પ્રકાર';
+
+  @override
+  String get herFactEra => 'યુગ';
+
+  @override
+  String get herFactBuilt => 'ક્યારે બંધાયું';
+
+  @override
+  String get herFactBuiltBy => 'કોણે બંધાવ્યું';
+
+  @override
+  String get herFactStyle => 'શૈલી';
+
+  @override
+  String get herFactMaterial => 'શેનું બનેલું';
+
+  @override
+  String get herFactCity => 'ક્યાં';
+
+  @override
+  String get herFactRegion => 'પ્રદેશ';
+
+  @override
+  String get herFactStatus => 'રક્ષણ';
+
+  @override
+  String get herFactAge => 'કેટલું જૂનું';
+
+  @override
+  String get herFeatures => 'શું જોવું';
+
+  @override
+  String get herStories => 'દંતકથા અને વાતો';
+
+  @override
+  String get herDidYouKnow => 'જાણવા જેવું';
+
+  @override
+  String get herTips => 'જતાં પહેલાં';
+
+  @override
+  String get herLinks => 'સાથે જોડાયેલું';
+
+  @override
+  String get herSameEra => 'એ જ યુગનો બીજો વારસો';
+
+  @override
+  String get herNearby => 'નજીકનો વારસો';
+
+  @override
+  String herKm(String n) {
+    return '$n કિ.મી.';
+  }
+
+  @override
+  String get herMapTitle => 'નકશા પર વારસો';
+
+  @override
+  String get herMapBody => 'ટપકું દબાવો: સ્થળ ખૂલશે.';
+
+  @override
+  String get herDirections => 'રસ્તો જુઓ';
 }

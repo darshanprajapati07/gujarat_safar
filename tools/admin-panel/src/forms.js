@@ -1,4 +1,4 @@
-import { DANCE_FIELDS, FEST_FIELDS, FOOD_FIELDS, LIT_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
+import { DANCE_FIELDS, FEST_FIELDS, FOOD_FIELDS, HER_FIELDS, LIT_FIELDS, REGIONS, SCHEMAS, UNITS } from '../../admin/src/schema.js';
 import { h } from './dom.js';
 import { STORAGE_ON, libraryFiles } from './media.js';
 
@@ -51,6 +51,12 @@ const NAMES = {
   festAllGujarat: 'Kept all over Gujarat', festPlaces: 'Where to see it', festRituals: 'What people do, in order',
   festFoods: 'Festival food', festLinks: 'Dishes, dances and festivals linked', festGreeting: 'Greeting',
   festWords: 'Words to know', festTips: 'Tips for visitors', festMotif: 'Picture on the card',
+  herKind: 'What this is', herEra: 'Age it was built in', herStatus: 'Protected as',
+  herStatusYear: 'Listed in (year)', herBuilt: 'When built, in words', herBuiltYear: 'Built in (year, CE)',
+  herBuiltBy: 'Built by', herStyle: 'Style', herMaterial: 'Built of', herCity: 'Town or city', herRegion: 'Region',
+  herLat: 'Latitude', herLng: 'Longitude', herFeatures: 'What to see', herFacts: 'Did you know',
+  herStories: 'Legends and stories', herTips: 'Tips for visitors', herLinks: 'Places, crafts and festivals linked',
+  herMotif: 'Picture on the card',
   city: 'Town or city', famousFor: 'Famous for', dishes: 'Dishes to eat here', address: 'Address', branches: 'Branches',
   founder: 'Who started it', runBy: 'Who runs it today', since: 'Since (year)',
   day1: 'Day 1', day2: 'Day 2', day3: 'Day 3', day4: 'Day 4', day5: 'Day 5',
@@ -111,6 +117,11 @@ const HINTS = {
   litYear: 'When the work came out, the award began or the institution was founded.',
   litAuthor: 'Only for works: the writer\'s page.',
   litPeople: 'For an age, form, award or institution: the writers it is linked to.',
+  herBuilt: 'As sources say it: "1063", "15th century", "c. 2650 BCE".',
+  herBuiltYear: 'Only a year the sources give; leave empty for BCE sites and guesses.',
+  herLat: 'Degrees north, e.g. 23.8589. Copy from the Wikipedia article or Google Maps.',
+  herLng: 'Degrees east, e.g. 72.1016.',
+  herStories: 'Tell a legend as a legend, and say who tells it.',
   festMonth: 'Amant months: the Gujarati year starts on Kartak sud 1, the day after Diwali. Leave empty for festivals on English, Hijri or Parsi dates.',
   festTithi: 'Day of the half-month: sud 15 is the full moon (punam), vad 15 the new moon (amas).',
   festGregMonths: 'Roughly when it falls, as month numbers, e.g. "10, 11" for Diwali. Used to sort the year.',
@@ -161,6 +172,7 @@ const GROUPS = [
   ['Food details', FOOD_FIELDS, 'culture'],
   ['Literature details', LIT_FIELDS, 'culture'],
   ['Festival details', FEST_FIELDS, 'culture'],
+  ['Heritage details', HER_FIELDS, 'culture'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
   ['Song details', ['album', 'releaseYear', 'recordingYear', 'traditional', 'live', 'lyricist', 'composer',
     'place', 'language', 'instruments', 'lyrics']],
@@ -402,6 +414,16 @@ function intW(isYear, from = 1900) {
   };
 }
 
+/** Degrees, with decimals. */
+function degW() {
+  const input = h('input', { type: 'number', step: 'any', placeholder: 'e.g. 23.0225' });
+  return {
+    el: input,
+    get: () => (input.value === '' ? undefined : Number(input.value)),
+    set: (v) => { input.value = v ?? ''; },
+  };
+}
+
 /** YouTube videos: the link, whose channel it is, and an optional title. */
 function youtubeW() {
   const box = h('div', { class: 'images' });
@@ -544,6 +566,18 @@ const OPTION_NAMES = {
   crafts: 'Crafts', folkMusic: 'Folk music', folkDance: 'Folk dance', food: 'Food',
   literature: 'Literature', festivals: 'Festivals', heritage: 'Heritage', places: 'Places',
   people: 'People', localProducts: 'Local products',
+  archaeological: 'Ancient site · પુરાતત્ત્વ સ્થળ', stepwell: 'Stepwell · વાવ', fort: 'Fort · કિલ્લો',
+  palace: 'Palace · મહેલ', temple: 'Temple · મંદિર', jainTemple: 'Jain temple · જિનાલય',
+  mosque: 'Mosque · મસ્જિદ', tomb: 'Tomb · રોજો/મકબરો', caves: 'Caves · ગુફાઓ', lake: 'Lake or tank · તળાવ',
+  museum: 'Museum · સંગ્રહાલય', memorial: 'Memorial or ashram · સ્મારક', oldCity: 'Old city · જૂનું નગર',
+  inscription: 'Inscription · શિલાલેખ',
+  harappan: 'Harappan · હડપ્પા', ancient: 'Ancient · પ્રાચીન', solanki: 'Solanki · સોલંકી',
+  sultanate: 'Sultanate · સલ્તનત', mughal: 'Mughal · મુઘલ', maratha: 'Maratha & Gaekwad · મરાઠા-ગાયકવાડ',
+  princely: 'Princely states · રજવાડાં', modern: 'After 1947 · આઝાદી પછી',
+  unesco: 'UNESCO World Heritage', unescoTentative: 'UNESCO tentative list',
+  national: 'National monument (ASI)', state: 'State protected',
+  shikhara: 'Temple spire', dome: 'Dome', minaret: 'Minaret', ruins: 'Ancient ruins', gate: 'Gateway',
+  jali: 'Stone lattice', ashram: 'Ashram',
   parv: 'Festival day · પર્વ', vrat: 'Vow · વ્રત', mela: 'Fair · મેળો',
   lunar: 'Gujarati (tithi) · તિથિ', solar: 'Sun (fixed date) · સૂર્ય', gregorian: 'English date · અંગ્રેજી તારીખ',
   hijri: 'Hijri · હિજરી', parsi: 'Parsi · પારસી',
@@ -700,6 +734,8 @@ function make(name, type, ctx) {
     if (type === 'int' || type === 'year') return intW(type === 'year');
     if (type === 'founded') return intW(true, 1500);
     if (type === 'histYear') return intW(true, 500);
+    if (type === 'pastYear') return intW(true, 1);
+    if (type === 'lat' || type === 'lng') return degW();
     if (type === 'amounts') return amountsW();
     if (type === 'ints') return intsW();
     if (type === 'bool') return boolW(name, ctx.label(name));
@@ -772,6 +808,7 @@ export function buildEditor(col, data, id, ctx) {
     if (names === FOOD_FIELDS) only.push([sec, names, 'food']);
     if (names === LIT_FIELDS) only.push([sec, names, 'literature']);
     if (names === FEST_FIELDS) only.push([sec, names, 'festivals']);
+    if (names === HER_FIELDS) only.push([sec, names, 'heritage']);
     sections.push(sec);
   }
   // Dance details only for dances, food details only for food: hidden ones

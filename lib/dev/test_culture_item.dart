@@ -4,6 +4,7 @@ import '../models/featured_kind.dart';
 import '../models/localized_text.dart';
 import '../models/verification_status.dart';
 import 'test_video_source.dart';
+
 /// DEBUG ONLY. Placeholder data for judging the detail layout. It describes
 /// no real craft, person or place. Never reachable in release builds.
 const CultureItem testCultureItem = CultureItem(
@@ -21,19 +22,14 @@ const CultureItem testCultureItem = CultureItem(
     LocalizedText(gu: 'પરીક્ષણ ટેગ'),
   ],
   about: LocalizedText(
-    gu: 'TEST TEXT. આ ફક્ત પરીક્ષણ લખાણ છે. તે કોઈ વાસ્તવિક કળા વિશે નથી. '
+    gu:
+        'TEST TEXT. આ ફક્ત પરીક્ષણ લખાણ છે. તે કોઈ વાસ્તવિક કળા વિશે નથી. '
         'તેનો ઉપયોગ ફક્ત લખાણની લંબાઈ, લાઇન-ઊંચાઈ અને ગુજરાતી અક્ષરો ચકાસવા માટે થાય છે.',
     en: 'TEST TEXT. This is placeholder text, not about any real craft.',
   ),
-  history: LocalizedText(
-    gu: 'TEST HISTORY. આ ફક્ત પરીક્ષણ લખાણ છે.',
-  ),
-  howItsMade: LocalizedText(
-    gu: 'TEST PROCESS. આ ફક્ત પરીક્ષણ લખાણ છે.',
-  ),
-  significance: LocalizedText(
-    gu: 'TEST SIGNIFICANCE. આ ફક્ત પરીક્ષણ લખાણ છે.',
-  ),
+  history: LocalizedText(gu: 'TEST HISTORY. આ ફક્ત પરીક્ષણ લખાણ છે.'),
+  howItsMade: LocalizedText(gu: 'TEST PROCESS. આ ફક્ત પરીક્ષણ લખાણ છે.'),
+  significance: LocalizedText(gu: 'TEST SIGNIFICANCE. આ ફક્ત પરીક્ષણ લખાણ છે.'),
   makers: <FeaturedItem>[
     FeaturedItem(
       id: 'test-maker',

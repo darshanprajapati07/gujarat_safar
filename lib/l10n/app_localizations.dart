@@ -8503,6 +8503,588 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'હાલ'**
   String get festNowMark;
+
+  /// No description provided for @herHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતનો વારસો'**
+  String get herHeroTitle;
+
+  /// No description provided for @herHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'હડપ્પાનાં નગરોથી સોલંકી મંદિરો, સલ્તનતની મસ્જિદો, રજવાડાંના મહેલો અને ગાંધીજીના આશ્રમ સુધી: પાંચ હજાર વર્ષ, પથ્થરે પથ્થરે.'**
+  String get herHeroBody;
+
+  /// No description provided for @herStatSites.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} સ્થળ} =1{1 સ્થળ} other{{n} સ્થળ}}'**
+  String herStatSites(int n);
+
+  /// No description provided for @herStatUnesco.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{{n} વિશ્વ વારસો} =1{1 વિશ્વ વારસો} other{{n} વિશ્વ વારસા}}'**
+  String herStatUnesco(int n);
+
+  /// No description provided for @herSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાવ, કિલ્લો, મંદિર કે શહેર શોધો'**
+  String get herSearchHint;
+
+  /// No description provided for @herUnescoTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુનેસ્કો વિશ્વ વારસો'**
+  String get herUnescoTitle;
+
+  /// No description provided for @herUnescoBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખી દુનિયા માટે સાચવવા જેવાં ગુજરાતનાં સ્થળ.'**
+  String get herUnescoBody;
+
+  /// No description provided for @herUnescoSince.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદીમાં {year}થી'**
+  String herUnescoSince(String year);
+
+  /// No description provided for @herTimeTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સમયની સફર'**
+  String get herTimeTitle;
+
+  /// No description provided for @herTimeBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુગ પસંદ કરો: એ સમયે બંધાયેલાં સ્થળ ખૂલશે.'**
+  String get herTimeBody;
+
+  /// No description provided for @herKindsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું જોવું છે?'**
+  String get herKindsTitle;
+
+  /// No description provided for @herRegionsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ પ્રમાણે'**
+  String get herRegionsTitle;
+
+  /// No description provided for @herFactTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજની જાણવા જેવી વાત'**
+  String get herFactTitle;
+
+  /// No description provided for @herFactMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'વધુ વાંચો'**
+  String get herFactMore;
+
+  /// No description provided for @herFactNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજી વાત'**
+  String get herFactNext;
+
+  /// No description provided for @herOldestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૌથી જૂનાં'**
+  String get herOldestTitle;
+
+  /// No description provided for @herYearsOld.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n} વર્ષ જૂનું'**
+  String herYearsOld(String n);
+
+  /// No description provided for @herAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાં સ્થળ'**
+  String get herAll;
+
+  /// No description provided for @herSeeAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું જુઓ'**
+  String get herSeeAll;
+
+  /// No description provided for @herEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વારસાનાં પાનાં તૈયાર થઈ રહ્યાં છે'**
+  String get herEmptyTitle;
+
+  /// No description provided for @herEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક સ્થળ સ્રોત સાથે ચકાસીને ઉમેરાય છે. થોડા સમય પછી ફરી જુઓ.'**
+  String get herEmptyBody;
+
+  /// No description provided for @herNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ સ્થળ નથી.'**
+  String get herNoMatch;
+
+  /// No description provided for @herFilterAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાં'**
+  String get herFilterAll;
+
+  /// No description provided for @herGroupEra.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુગ પ્રમાણે'**
+  String get herGroupEra;
+
+  /// No description provided for @herGroupRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ પ્રમાણે'**
+  String get herGroupRegion;
+
+  /// No description provided for @herGroupKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકાર પ્રમાણે'**
+  String get herGroupKind;
+
+  /// No description provided for @herOnlyUnesco.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફક્ત વિશ્વ વારસો'**
+  String get herOnlyUnesco;
+
+  /// No description provided for @herSuggestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ વારસો બાકી છે?'**
+  String get herSuggestTitle;
+
+  /// No description provided for @herSuggestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ગામની વાવ, દેરું, કિલ્લો કે હવેલી વિશે જણાવો: ચકાસીને ઉમેરીશું.'**
+  String get herSuggestBody;
+
+  /// No description provided for @herSuggestButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'સૂચવો'**
+  String get herSuggestButton;
+
+  /// No description provided for @herQuizTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાં છે?'**
+  String get herQuizTitle;
+
+  /// No description provided for @herQuizBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળ જુઓ, એનું શહેર ઓળખો.'**
+  String get herQuizBody;
+
+  /// No description provided for @herQuizStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'રમો'**
+  String get herQuizStart;
+
+  /// No description provided for @herQuizQuestion.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name} ક્યાં છે?'**
+  String herQuizQuestion(String name);
+
+  /// No description provided for @herQuizRight.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચું!'**
+  String get herQuizRight;
+
+  /// No description provided for @herQuizWrong.
+  ///
+  /// In gu, this message translates to:
+  /// **'એ તો {city}માં છે.'**
+  String herQuizWrong(String city);
+
+  /// No description provided for @herQuizNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ'**
+  String get herQuizNext;
+
+  /// No description provided for @herQuizScore.
+  ///
+  /// In gu, this message translates to:
+  /// **'{right} / {total} સાચા'**
+  String herQuizScore(int right, int total);
+
+  /// No description provided for @herQuizAgain.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફરી રમો'**
+  String get herQuizAgain;
+
+  /// No description provided for @herQuizDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાબાશ! તમે ગુજરાતનો વારસો ઓળખો છો.'**
+  String get herQuizDone;
+
+  /// No description provided for @herKindArchaeological.
+  ///
+  /// In gu, this message translates to:
+  /// **'પુરાતત્ત્વ સ્થળ'**
+  String get herKindArchaeological;
+
+  /// No description provided for @herKindStepwell.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાવ'**
+  String get herKindStepwell;
+
+  /// No description provided for @herKindFort.
+  ///
+  /// In gu, this message translates to:
+  /// **'કિલ્લા'**
+  String get herKindFort;
+
+  /// No description provided for @herKindPalace.
+  ///
+  /// In gu, this message translates to:
+  /// **'મહેલ'**
+  String get herKindPalace;
+
+  /// No description provided for @herKindTemple.
+  ///
+  /// In gu, this message translates to:
+  /// **'મંદિર'**
+  String get herKindTemple;
+
+  /// No description provided for @herKindJainTemple.
+  ///
+  /// In gu, this message translates to:
+  /// **'જૈન તીર્થ'**
+  String get herKindJainTemple;
+
+  /// No description provided for @herKindMosque.
+  ///
+  /// In gu, this message translates to:
+  /// **'મસ્જિદ'**
+  String get herKindMosque;
+
+  /// No description provided for @herKindTomb.
+  ///
+  /// In gu, this message translates to:
+  /// **'રોજા અને મકબરા'**
+  String get herKindTomb;
+
+  /// No description provided for @herKindCaves.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુફાઓ'**
+  String get herKindCaves;
+
+  /// No description provided for @herKindLake.
+  ///
+  /// In gu, this message translates to:
+  /// **'તળાવ'**
+  String get herKindLake;
+
+  /// No description provided for @herKindMuseum.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંગ્રહાલય'**
+  String get herKindMuseum;
+
+  /// No description provided for @herKindMemorial.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્મારક અને આશ્રમ'**
+  String get herKindMemorial;
+
+  /// No description provided for @herKindOldCity.
+  ///
+  /// In gu, this message translates to:
+  /// **'જૂનાં નગર'**
+  String get herKindOldCity;
+
+  /// No description provided for @herKindInscription.
+  ///
+  /// In gu, this message translates to:
+  /// **'શિલાલેખ'**
+  String get herKindInscription;
+
+  /// No description provided for @herKindOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'અન્ય'**
+  String get herKindOther;
+
+  /// No description provided for @herEraHarappan.
+  ///
+  /// In gu, this message translates to:
+  /// **'હડપ્પા યુગ'**
+  String get herEraHarappan;
+
+  /// No description provided for @herEraAncient.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રાચીન'**
+  String get herEraAncient;
+
+  /// No description provided for @herEraSolanki.
+  ///
+  /// In gu, this message translates to:
+  /// **'સોલંકી યુગ'**
+  String get herEraSolanki;
+
+  /// No description provided for @herEraSultanate.
+  ///
+  /// In gu, this message translates to:
+  /// **'સલ્તનત'**
+  String get herEraSultanate;
+
+  /// No description provided for @herEraMughal.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુઘલ'**
+  String get herEraMughal;
+
+  /// No description provided for @herEraMaratha.
+  ///
+  /// In gu, this message translates to:
+  /// **'મરાઠા-ગાયકવાડ'**
+  String get herEraMaratha;
+
+  /// No description provided for @herEraPrincely.
+  ///
+  /// In gu, this message translates to:
+  /// **'રજવાડાં અને અંગ્રેજ'**
+  String get herEraPrincely;
+
+  /// No description provided for @herEraModern.
+  ///
+  /// In gu, this message translates to:
+  /// **'આઝાદી પછી'**
+  String get herEraModern;
+
+  /// No description provided for @herEraYearsHarappan.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈ.સ. પૂર્વે ૩૦૦૦–૧૫૦૦ આસપાસ'**
+  String get herEraYearsHarappan;
+
+  /// No description provided for @herEraYearsAncient.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈ.સ. પૂર્વે ૩૦૦થી ઈ.સ. ૯૦૦'**
+  String get herEraYearsAncient;
+
+  /// No description provided for @herEraYearsSolanki.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈ.સ. ૯૪૦–૧૩૦૪'**
+  String get herEraYearsSolanki;
+
+  /// No description provided for @herEraYearsSultanate.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈ.સ. ૧૩૦૪–૧૫૭૩'**
+  String get herEraYearsSultanate;
+
+  /// No description provided for @herEraYearsMughal.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઈ.સ. ૧૫૭૩–૧૭૫૦ આસપાસ'**
+  String get herEraYearsMughal;
+
+  /// No description provided for @herEraYearsMaratha.
+  ///
+  /// In gu, this message translates to:
+  /// **'૧૮મી–૧૯મી સદી'**
+  String get herEraYearsMaratha;
+
+  /// No description provided for @herEraYearsPrincely.
+  ///
+  /// In gu, this message translates to:
+  /// **'૧૯મી સદીથી ૧૯૪૭'**
+  String get herEraYearsPrincely;
+
+  /// No description provided for @herEraYearsModern.
+  ///
+  /// In gu, this message translates to:
+  /// **'૧૯૪૭ પછી'**
+  String get herEraYearsModern;
+
+  /// No description provided for @herStatusUnesco.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુનેસ્કો વિશ્વ વારસો'**
+  String get herStatusUnesco;
+
+  /// No description provided for @herStatusUnescoTentative.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુનેસ્કોની સંભવિત યાદીમાં'**
+  String get herStatusUnescoTentative;
+
+  /// No description provided for @herStatusNational.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાષ્ટ્રીય સ્મારક (ભારતીય પુરાતત્ત્વ સર્વેક્ષણ)'**
+  String get herStatusNational;
+
+  /// No description provided for @herStatusState.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાજ્ય રક્ષિત સ્મારક'**
+  String get herStatusState;
+
+  /// No description provided for @herFactsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક નજરે'**
+  String get herFactsTitle;
+
+  /// No description provided for @herFactKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રકાર'**
+  String get herFactKind;
+
+  /// No description provided for @herFactEra.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુગ'**
+  String get herFactEra;
+
+  /// No description provided for @herFactBuilt.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યારે બંધાયું'**
+  String get herFactBuilt;
+
+  /// No description provided for @herFactBuiltBy.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણે બંધાવ્યું'**
+  String get herFactBuiltBy;
+
+  /// No description provided for @herFactStyle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શૈલી'**
+  String get herFactStyle;
+
+  /// No description provided for @herFactMaterial.
+  ///
+  /// In gu, this message translates to:
+  /// **'શેનું બનેલું'**
+  String get herFactMaterial;
+
+  /// No description provided for @herFactCity.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાં'**
+  String get herFactCity;
+
+  /// No description provided for @herFactRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get herFactRegion;
+
+  /// No description provided for @herFactStatus.
+  ///
+  /// In gu, this message translates to:
+  /// **'રક્ષણ'**
+  String get herFactStatus;
+
+  /// No description provided for @herFactAge.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેટલું જૂનું'**
+  String get herFactAge;
+
+  /// No description provided for @herFeatures.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું જોવું'**
+  String get herFeatures;
+
+  /// No description provided for @herStories.
+  ///
+  /// In gu, this message translates to:
+  /// **'દંતકથા અને વાતો'**
+  String get herStories;
+
+  /// No description provided for @herDidYouKnow.
+  ///
+  /// In gu, this message translates to:
+  /// **'જાણવા જેવું'**
+  String get herDidYouKnow;
+
+  /// No description provided for @herTips.
+  ///
+  /// In gu, this message translates to:
+  /// **'જતાં પહેલાં'**
+  String get herTips;
+
+  /// No description provided for @herLinks.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાથે જોડાયેલું'**
+  String get herLinks;
+
+  /// No description provided for @herSameEra.
+  ///
+  /// In gu, this message translates to:
+  /// **'એ જ યુગનો બીજો વારસો'**
+  String get herSameEra;
+
+  /// No description provided for @herNearby.
+  ///
+  /// In gu, this message translates to:
+  /// **'નજીકનો વારસો'**
+  String get herNearby;
+
+  /// No description provided for @herKm.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n} કિ.મી.'**
+  String herKm(String n);
+
+  /// No description provided for @herMapTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'નકશા પર વારસો'**
+  String get herMapTitle;
+
+  /// No description provided for @herMapBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટપકું દબાવો: સ્થળ ખૂલશે.'**
+  String get herMapBody;
+
+  /// No description provided for @herDirections.
+  ///
+  /// In gu, this message translates to:
+  /// **'રસ્તો જુઓ'**
+  String get herDirections;
 }
 
 class _AppLocalizationsDelegate

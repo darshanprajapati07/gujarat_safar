@@ -6,6 +6,7 @@ import '../models/gallery_image.dart';
 import '../models/localized_text.dart';
 import '../models/verification_status.dart';
 import 'test_video_source.dart';
+
 /// DEBUG ONLY. Placeholder data for judging the artisan layout. It describes
 /// no real person, family or craft. Never reachable in release builds.
 const ArtisanItem testArtisanItem = ArtisanItem(
@@ -27,9 +28,7 @@ const ArtisanItem testArtisanItem = ArtisanItem(
   familyTradition: LocalizedText(
     gu: 'TEST FAMILY TRADITION. આ ફક્ત પરીક્ષણ લખાણ છે.',
   ),
-  howTheyLearned: LocalizedText(
-    gu: 'TEST LEARNING. આ ફક્ત પરીક્ષણ લખાણ છે.',
-  ),
+  howTheyLearned: LocalizedText(gu: 'TEST LEARNING. આ ફક્ત પરીક્ષણ લખાણ છે.'),
   gallery: <GalleryImage>[
     GalleryImage(description: LocalizedText(gu: 'TEST PHOTO 1')),
     GalleryImage(description: LocalizedText(gu: 'TEST PHOTO 2')),

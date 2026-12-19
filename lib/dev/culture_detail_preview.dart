@@ -16,10 +16,7 @@ class CultureDetailPreview extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const GSTextileBackground(
-      child: CultureDetailView(
-        item: testCultureItem,
-        banner: _TestBanner(),
-      ),
+      child: CultureDetailView(item: testCultureItem, banner: _TestBanner()),
     );
   }
 }
@@ -39,7 +36,7 @@ class _TestBanner extends StatelessWidget {
       ),
       child: Text(
         'TEST DATA · placeholder content, not real culture. '
-            'Debug builds only.',
+        'Debug builds only.',
         style: AppTextStyles.caption.copyWith(color: AppColors.error),
       ),
     );

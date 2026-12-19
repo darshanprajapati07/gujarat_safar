@@ -31,9 +31,11 @@ abstract final class FrameLog {
     });
     Timer.periodic(const Duration(seconds: 1), (_) {
       if (_frames == 0) return;
-      debugPrint('[frames] n=$_frames slow=$_slow '
-          'worstRaster=${(_worstRaster / 1000).toStringAsFixed(1)} '
-          'worstBuild=${(_worstBuild / 1000).toStringAsFixed(1)}');
+      debugPrint(
+        '[frames] n=$_frames slow=$_slow '
+        'worstRaster=${(_worstRaster / 1000).toStringAsFixed(1)} '
+        'worstBuild=${(_worstBuild / 1000).toStringAsFixed(1)}',
+      );
       _frames = 0;
       _slow = 0;
       _worstRaster = 0;

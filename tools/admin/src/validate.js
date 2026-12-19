@@ -1,6 +1,6 @@
 'use strict';
 
-const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, UNITS } = require('./schema');
+const { SCHEMAS, REGIONS, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, UNITS } = require('./schema');
 
 const ID_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const MAX_TEXT = 20000;
@@ -311,6 +311,19 @@ function checkField(type, v, path, errors) {
         errors.push(`${path}: must be a year from 1500 to ${now}`);
         return undefined;
       }
+      case 'pastYear': {
+        const now = new Date().getUTCFullYear();
+        if (Number.isInteger(v) && v >= 1 && v <= now) return v;
+        errors.push(`${path}: must be a year (CE) from 1 to ${now}`);
+        return undefined;
+      }
+      case 'lat':
+      case 'lng': {
+        const limit = type === 'lat' ? 90 : 180;
+        if (typeof v === 'number' && Number.isFinite(v) && Math.abs(v) <= limit) return v;
+        errors.push(`${path}: must be degrees, -${limit} to ${limit}`);
+        return undefined;
+      }
       case 'bool':
         if (typeof v === 'boolean') return v;
         errors.push(`${path}: must be true or false`);
@@ -402,6 +415,28 @@ function checkFest(clean, at, errors) {
   }
 }
 
+/** Heritage details: only on heritage, a whole point inside Gujarat. */
+function checkHer(clean, at, errors) {
+  if (clean.category !== 'heritage') {
+    const stray = HER_FIELDS.filter((f) => f in clean);
+    if (stray.length) errors.push(`${at}: ${stray.join(', ')} only for category "heritage"`);
+    return;
+  }
+  if ((clean.herLat === undefined) !== (clean.herLng === undefined)) {
+    errors.push(`${at}.herLat: give both herLat and herLng, or neither`);
+  } else if (clean.herLat !== undefined
+      && !(clean.herLat > 20 && clean.herLat < 24.8 && clean.herLng > 68 && clean.herLng < 74.6)) {
+    errors.push(`${at}.herLat: the point is outside Gujarat (latitude 20-24.8, longitude 68-74.6)`);
+  }
+  if (clean.herStatusYear !== undefined && !clean.herStatus) {
+    errors.push(`${at}.herStatusYear: needs herStatus`);
+  }
+  if (clean.herStatus === 'unesco' && clean.herStatusYear !== undefined
+      && clean.herStatusYear < 1978) {
+    errors.push(`${at}.herStatusYear: the World Heritage List began in 1978`);
+  }
+}
+
 /** A dance's extra details: only on dances, and a taal that adds up. */
 function checkDance(clean, at, errors) {
   if (clean.category !== 'folkDance') {
@@ -460,6 +495,7 @@ function validateDoc(collection, id, raw) {
   if (collection === 'culture') checkFood(clean, at, errors);
   if (collection === 'culture') checkLit(clean, at, errors);
   if (collection === 'culture') checkFest(clean, at, errors);
+  if (collection === 'culture') checkHer(clean, at, errors);
   return { errors, clean };
 }
 

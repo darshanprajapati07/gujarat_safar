@@ -33,8 +33,7 @@ class GSSearchBar extends StatelessWidget {
             child: ConstrainedBox(
               constraints: const BoxConstraints(minHeight: _minHeight),
               child: Padding(
-                padding:
-                const EdgeInsets.symmetric(horizontal: AppSpacing.md),
+                padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
                 child: Row(
                   children: <Widget>[
                     const Icon(
@@ -47,8 +46,9 @@ class GSSearchBar extends StatelessWidget {
                         hint,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTextStyles.body
-                            .copyWith(color: AppColors.mutedBrown),
+                        style: AppTextStyles.body.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
                       ),
                     ),
                   ],

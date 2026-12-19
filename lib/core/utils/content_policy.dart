@@ -12,16 +12,16 @@ abstract final class ContentPolicy {
       status == VerificationStatus.verified;
 
   static bool isVisible(
-      VerificationStatus status, {
-        required bool showDrafts,
-      }) =>
-      isPublishable(status) || showDrafts;
+    VerificationStatus status, {
+    required bool showDrafts,
+  }) => isPublishable(status) || showDrafts;
+
   /// Contact details need the artisan's consent AND a verified record.
   static bool canShowContact(
-      VerificationStatus status, {
-        required bool consent,
-      }) =>
-      consent && isPublishable(status);
+    VerificationStatus status, {
+    required bool consent,
+  }) => consent && isPublishable(status);
+
   /// Price and availability appear only on verified products.
   static bool canShowPrice(VerificationStatus status) => isPublishable(status);
 }

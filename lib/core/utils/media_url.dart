@@ -5,15 +5,33 @@
 /// a web page in a video player spins forever.
 abstract final class MediaUrl {
   static const Set<String> _videoExtensions = <String>{
-    'mp4', 'm4v', 'mov', 'webm', 'm3u8', 'mpd',
+    'mp4',
+    'm4v',
+    'mov',
+    'webm',
+    'm3u8',
+    'mpd',
   };
 
   static const Set<String> _audioExtensions = <String>{
-    'mp3', 'm4a', 'aac', 'ogg', 'oga', 'opus', 'wav', 'flac',
+    'mp3',
+    'm4a',
+    'aac',
+    'ogg',
+    'oga',
+    'opus',
+    'wav',
+    'flac',
   };
 
   static const Set<String> _pageExtensions = <String>{
-    'html', 'htm', 'php', 'asp', 'aspx', 'jsp', 'pdf',
+    'html',
+    'htm',
+    'php',
+    'asp',
+    'aspx',
+    'jsp',
+    'pdf',
   };
 
   /// Firebase Storage download links hide the file name in an encoded path,
@@ -65,9 +83,10 @@ abstract final class MediaUrl {
     if (_isStorageHost(uri.host)) return uri;
     if (uri.path.isEmpty || uri.path.endsWith('/')) return null;
     final String? ext = _extension(uri);
-    if (ext != null && (_pageExtensions.contains(ext) ||
-        _videoExtensions.contains(ext) ||
-        _audioExtensions.contains(ext))) {
+    if (ext != null &&
+        (_pageExtensions.contains(ext) ||
+            _videoExtensions.contains(ext) ||
+            _audioExtensions.contains(ext))) {
       return null;
     }
     return uri;

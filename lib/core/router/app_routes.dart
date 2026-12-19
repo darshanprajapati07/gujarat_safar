@@ -4,6 +4,7 @@ import '../../models/featured_kind.dart';
 import '../../models/region.dart';
 import '../../features/suggestions/domain/suggestion.dart';
 import '../../models/festival_info.dart';
+import '../../models/heritage_info.dart';
 import '../../models/literature_info.dart';
 
 /// Route paths. Add new screens here, never as string literals in widgets.
@@ -70,6 +71,23 @@ abstract final class AppRoutes {
     queryParameters: kind == null ? null : <String, String>{'kind': kind.name},
   ).toString();
   static const String festivalQuiz = '/festivals/quiz';
+
+  // Heritage: every site (optionally of one kind or age, or with search
+  // open), and the "where is it?" quiz.
+  static const String heritageListRoute = '/heritage/list';
+  static String heritageList({
+    HerKind? kind,
+    HerEra? era,
+    bool search = false,
+  }) => Uri(
+    path: heritageListRoute,
+    queryParameters: <String, String>{
+      'kind': ?kind?.name,
+      'era': ?era?.name,
+      if (search) 'search': '1',
+    }.nullIfEmpty,
+  ).toString();
+  static const String heritageQuiz = '/heritage/quiz';
 
   static const String musicSingers = '$music/singers';
   static const String musicLibrary = '$music/library';
@@ -192,4 +210,8 @@ abstract final class AppRoutes {
   static const String devProductPreview = '/dev/product-preview';
   static const String devStoryPreview = '/dev/story-preview';
   static const String devVideoPreview = '/dev/video-preview';
+}
+
+extension on Map<String, String> {
+  Map<String, String>? get nullIfEmpty => isEmpty ? null : this;
 }

@@ -10,6 +10,7 @@ import '../../theme/app_spacing.dart';
 import '../../theme/app_text_styles.dart';
 import '../../utils/video_source.dart';
 import '../../../core/widgets/gs_network_image.dart';
+
 enum _Phase { idle, loading, ready, failed }
 
 /// A video that loads only when the user taps play, so no mobile data is used
@@ -75,8 +76,9 @@ class _GSVideoPlayerState extends State<GSVideoPlayer>
       return;
     }
     setState(() => _phase = _Phase.loading);
-    final VideoPlayerController controller =
-    VideoPlayerController.networkUrl(uri);
+    final VideoPlayerController controller = VideoPlayerController.networkUrl(
+      uri,
+    );
     _controller = controller;
     try {
       await controller.initialize().timeout(_loadTimeout);
@@ -114,9 +116,9 @@ class _GSVideoPlayerState extends State<GSVideoPlayer>
             _FullscreenVideo(controller: c, mirrored: _mirrored),
       ),
     );
-    await SystemChrome.setPreferredOrientations(
-      <DeviceOrientation>[DeviceOrientation.portraitUp],
-    );
+    await SystemChrome.setPreferredOrientations(<DeviceOrientation>[
+      DeviceOrientation.portraitUp,
+    ]);
     await SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
   }
 
@@ -124,8 +126,9 @@ class _GSVideoPlayerState extends State<GSVideoPlayer>
   Widget build(BuildContext context) {
     final VideoPlayerController? c = _controller;
     final bool ready = _phase == _Phase.ready && c != null;
-    final double ratio =
-    ready && c.value.aspectRatio > 0 ? c.value.aspectRatio : _fallbackRatio;
+    final double ratio = ready && c.value.aspectRatio > 0
+        ? c.value.aspectRatio
+        : _fallbackRatio;
 
     return DecoratedBox(
       decoration: AppDecorations.card(),
@@ -296,8 +299,10 @@ class _Controls extends StatelessWidget {
         builder: (BuildContext context, VideoPlayerValue value, Widget? _) {
           final int total = value.duration.inMilliseconds;
           final double max = total > 0 ? total.toDouble() : 1;
-          final double position =
-          value.position.inMilliseconds.toDouble().clamp(0, max).toDouble();
+          final double position = value.position.inMilliseconds
+              .toDouble()
+              .clamp(0, max)
+              .toDouble();
           return Row(
             children: <Widget>[
               IconButton(
@@ -308,7 +313,7 @@ class _Controls extends StatelessWidget {
                       : Icons.play_arrow_rounded,
                 ),
                 onPressed: () =>
-                value.isPlaying ? controller.pause() : controller.play(),
+                    value.isPlaying ? controller.pause() : controller.play(),
               ),
               Text(
                 formatDuration(value.position),
@@ -324,7 +329,10 @@ class _Controls extends StatelessWidget {
                       controller.seekTo(Duration(milliseconds: v.round())),
                 ),
               ),
-              Text(formatDuration(value.duration), style: AppTextStyles.caption),
+              Text(
+                formatDuration(value.duration),
+                style: AppTextStyles.caption,
+              ),
               IconButton(
                 tooltip: l10n.videoFullscreen,
                 icon: const Icon(Icons.fullscreen_rounded),
@@ -411,10 +419,13 @@ class _FullscreenVideo extends StatelessWidget {
             children: <Widget>[
               Center(
                 child: AspectRatio(
-                  aspectRatio: value.aspectRatio > 0 ? value.aspectRatio : 16 / 9,
+                  aspectRatio: value.aspectRatio > 0
+                      ? value.aspectRatio
+                      : 16 / 9,
                   child: GestureDetector(
-                    onTap: () =>
-                    value.isPlaying ? controller.pause() : controller.play(),
+                    onTap: () => value.isPlaying
+                        ? controller.pause()
+                        : controller.play(),
                     child: Transform.flip(
                       flipX: mirrored,
                       child: VideoPlayer(controller),

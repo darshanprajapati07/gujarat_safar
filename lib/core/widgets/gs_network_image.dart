@@ -50,7 +50,7 @@ class GSNetworkImage extends StatelessWidget {
         fadeOutDuration: fade,
         placeholder: (BuildContext context, String url) => fallback,
         errorWidget: (BuildContext context, String url, Object error) =>
-        fallback,
+            fallback,
       ),
     );
   }

@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 /// A Maps search: opens the Maps app when installed, else the browser.
-Uri mapsSearchUri(String query) =>
-    Uri.https('www.google.com', '/maps/search/', <String, String>{
-      'api': '1',
-      'query': query,
-    });
+Uri mapsSearchUri(String query) => Uri.https(
+  'www.google.com',
+  '/maps/search/',
+  <String, String>{'api': '1', 'query': query},
+);
 
 /// A pre-filled all-day event in Google Calendar. [lastDay] is inclusive.
 Uri calendarEventUri({
@@ -20,8 +20,11 @@ Uri calendarEventUri({
       '${t.year.toString().padLeft(4, '0')}'
       '${t.month.toString().padLeft(2, '0')}'
       '${t.day.toString().padLeft(2, '0')}';
-  final DateTime endExclusive =
-      DateTime(lastDay.year, lastDay.month, lastDay.day + 1);
+  final DateTime endExclusive = DateTime(
+    lastDay.year,
+    lastDay.month,
+    lastDay.day + 1,
+  );
   return Uri.https('calendar.google.com', '/calendar/render', <String, String>{
     'action': 'TEMPLATE',
     'text': title,

@@ -4,6 +4,7 @@ import '../../models/culture_item.dart';
 import '../../models/dance_info.dart';
 import '../../models/food_info.dart';
 import '../../models/food_stall.dart';
+import '../../models/heritage_info.dart';
 import '../../models/festival_info.dart';
 import '../../models/literature_info.dart';
 import '../../models/featured_item.dart';
@@ -139,6 +140,9 @@ abstract final class ContentMappers {
       literature: d['category'] == CultureCategory.literature.name
           ? literature(d)
           : null,
+      heritage: d['category'] == CultureCategory.heritage.name
+          ? heritage(d)
+          : null,
       festival: d['category'] == CultureCategory.festivals.name
           ? festival(d)
           : null,
@@ -186,6 +190,41 @@ abstract final class ContentMappers {
       words: DocParsing.texts(d['festWords']),
       tips: DocParsing.texts(d['festTips']),
       motif: FestMotif.values.asNameMap()[d['festMotif']],
+    );
+  }
+
+  static double? _degrees(Object? v, double limit) =>
+      v is num && v.isFinite && v.abs() <= limit ? v.toDouble() : null;
+
+  static HeritageInfo heritage(Doc d) {
+    final double? lat = _degrees(d['herLat'], 90);
+    final double? lng = _degrees(d['herLng'], 180);
+    final int? year = DocParsing.positiveInt(d['herBuiltYear']);
+    return HeritageInfo(
+      kind: HerKind.values.asNameMap()[d['herKind']],
+      era: HerEra.values.asNameMap()[d['herEra']],
+      status: HerStatus.values.asNameMap()[d['herStatus']],
+      statusYear: DocParsing.positiveInt(d['herStatusYear']),
+      built: DocParsing.text(d['herBuilt']),
+      // A year in the future is a typing slip.
+      builtYear: year != null && year <= DateTime.now().year ? year : null,
+      builtBy: DocParsing.text(d['herBuiltBy']),
+      style: DocParsing.text(d['herStyle']),
+      material: DocParsing.text(d['herMaterial']),
+      city: DocParsing.text(d['herCity']),
+      region: Region.values.asNameMap()[d['herRegion']],
+      // Half a point is no point.
+      lat: lng == null ? null : lat,
+      lng: lat == null ? null : lng,
+      features: DocParsing.texts(d['herFeatures']),
+      facts: DocParsing.texts(d['herFacts']),
+      stories: DocParsing.texts(d['herStories']),
+      tips: DocParsing.texts(d['herTips']),
+      links: DocParsing.featuredList(
+        d['herLinks'],
+        fallbackKind: FeaturedKind.culture,
+      ),
+      motif: HerMotif.values.asNameMap()[d['herMotif']],
     );
   }
 

@@ -27,10 +27,14 @@ class GSLoading extends StatefulWidget {
 
 class _GSLoadingState extends State<GSLoading>
     with SingleTickerProviderStateMixin {
-  late final AnimationController _controller =
-  AnimationController(vsync: this, duration: GSLoading.pulse);
-  late final Animation<double> _opacity = Tween<double>(begin: 0.45, end: 1)
-      .animate(CurvedAnimation(parent: _controller, curve: AppMotion.curveInOut));
+  late final AnimationController _controller = AnimationController(
+    vsync: this,
+    duration: GSLoading.pulse,
+  );
+  late final Animation<double> _opacity = Tween<double>(
+    begin: 0.45,
+    end: 1,
+  ).animate(CurvedAnimation(parent: _controller, curve: AppMotion.curveInOut));
 
   @override
   void didChangeDependencies() {

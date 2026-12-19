@@ -33,7 +33,7 @@ class GSPhotoGallery extends StatelessWidget {
             clipBehavior: Clip.none,
             itemCount: images.length,
             separatorBuilder: (BuildContext context, int index) =>
-            const SizedBox(width: AppSpacing.sm),
+                const SizedBox(width: AppSpacing.sm),
             itemBuilder: (BuildContext context, int index) {
               final GalleryImage image = images[index];
               final String? description = image.description?.resolve(locale);
@@ -70,10 +70,10 @@ class _Tile extends StatelessWidget {
         child: source == null
             ? placeholder
             : GSNetworkImage(
-          url: source,
-          decodeWidth: GSPhotoGallery._decodeWidth,
-          placeholder: placeholder,
-        ),
+                url: source,
+                decodeWidth: GSPhotoGallery._decodeWidth,
+                placeholder: placeholder,
+              ),
       ),
     );
   }

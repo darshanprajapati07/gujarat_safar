@@ -106,6 +106,24 @@ const FEST_FIELDS = [
   'festPlaces', 'festRituals', 'festFoods', 'festLinks', 'festGreeting', 'festWords',
   'festTips', 'festMotif',
 ];
+// Heritage (lib/models/heritage_info.dart): keep in step.
+const HER_KINDS = [
+  'archaeological', 'stepwell', 'fort', 'palace', 'temple', 'jainTemple', 'mosque', 'tomb',
+  'caves', 'lake', 'museum', 'memorial', 'oldCity', 'inscription', 'other',
+];
+const HER_ERAS = [
+  'harappan', 'ancient', 'solanki', 'sultanate', 'mughal', 'maratha', 'princely', 'modern',
+];
+const HER_STATUSES = ['unesco', 'unescoTentative', 'national', 'state'];
+const HER_MOTIFS = [
+  'stepwell', 'fort', 'shikhara', 'dome', 'minaret', 'palace', 'caves', 'ruins', 'gate', 'jali',
+  'ashram', 'lake',
+];
+const HER_FIELDS = [
+  'herKind', 'herEra', 'herStatus', 'herStatusYear', 'herBuilt', 'herBuiltYear', 'herBuiltBy',
+  'herStyle', 'herMaterial', 'herCity', 'herRegion', 'herLat', 'herLng', 'herFeatures', 'herFacts',
+  'herStories', 'herTips', 'herLinks', 'herMotif',
+];
 // How an ingredient is measured (lib/models/food_info.dart): keep in step.
 const UNITS = [
   'cup', 'tbsp', 'tsp', 'g', 'kg', 'ml', 'l', 'piece', 'pinch', 'clove', 'inch', 'handful',
@@ -255,6 +273,26 @@ const SCHEMAS = {
       festWords: 'texts',
       festTips: 'texts',
       festMotif: oneOf(...FEST_MOTIFS),
+      // Only for heritage (category 'heritage'): HER_FIELDS. All optional.
+      herKind: oneOf(...HER_KINDS),
+      herEra: oneOf(...HER_ERAS),
+      herStatus: oneOf(...HER_STATUSES),
+      herStatusYear: 'pastYear',
+      herBuilt: 'text',
+      herBuiltYear: 'pastYear',
+      herBuiltBy: 'text',
+      herStyle: 'text',
+      herMaterial: 'text',
+      herCity: 'text',
+      herRegion: oneOf(...REGIONS),
+      herLat: 'lat',
+      herLng: 'lng',
+      herFeatures: 'texts',
+      herFacts: 'texts',
+      herStories: 'texts',
+      herTips: 'texts',
+      herLinks: refs('culture'),
+      herMotif: oneOf(...HER_MOTIFS),
     },
   },
   artisans: {
@@ -557,5 +595,5 @@ function refFields(collection) {
 
 module.exports = {
   SCHEMAS, REGIONS, CATEGORIES, EVENT_TYPES, MUSIC_TYPES, MUSIC_OCCASIONS,
-  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, GUJ_MONTHS, UNITS, refFields,
+  KIND_COLLECTION, DANCE_FIELDS, FOOD_FIELDS, LIT_FIELDS, FEST_FIELDS, HER_FIELDS, GUJ_MONTHS, UNITS, refFields,
 };

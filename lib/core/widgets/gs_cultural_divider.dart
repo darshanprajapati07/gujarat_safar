@@ -15,10 +15,7 @@ class GSCulturalDivider extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     const Widget line = Expanded(
-      child: SizedBox(
-        height: 1,
-        child: ColoredBox(color: AppColors.border),
-      ),
+      child: SizedBox(height: 1, child: ColoredBox(color: AppColors.border)),
     );
     return ExcludeSemantics(
       child: Row(

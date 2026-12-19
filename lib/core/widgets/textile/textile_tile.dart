@@ -1,6 +1,8 @@
 import 'dart:math' as math;
 import 'dart:ui' as ui;
+
 import '../../utils/startup_trace.dart';
+
 import 'package:flutter/painting.dart';
 
 import '../../constants/textile_constants.dart';

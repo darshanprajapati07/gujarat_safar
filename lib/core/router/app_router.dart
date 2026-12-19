@@ -27,6 +27,10 @@ import '../../features/food/presentation/food_screen.dart';
 import '../../features/food/presentation/stall_screen.dart';
 import '../../features/food/presentation/stalls_screen.dart';
 import '../../features/festivals/presentation/festival_list_screen.dart';
+import '../../features/heritage/presentation/heritage_list_screen.dart';
+import '../../features/heritage/presentation/heritage_quiz_screen.dart';
+import '../../features/heritage/presentation/heritage_screen.dart';
+import '../../models/heritage_info.dart';
 import '../../features/festivals/presentation/festival_quiz_screen.dart';
 import '../../features/festivals/presentation/festivals_screen.dart';
 import '../../models/festival_info.dart';
@@ -182,6 +186,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                       CultureCategory.food => const FoodScreen(),
                       CultureCategory.literature => const LiteratureScreen(),
                       CultureCategory.festivals => const FestivalsScreen(),
+                      CultureCategory.heritage => const HeritageScreen(),
                       final CultureCategory c => CategoryScreen(category: c),
                     }),
               ),
@@ -291,6 +296,22 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                 .asNameMap()[state.uri.queryParameters['kind']],
           ),
         ),
+      ),
+      GoRoute(
+        path: AppRoutes.heritageListRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          HeritageListScreen(
+            kind: HerKind.values.asNameMap()[state.uri.queryParameters['kind']],
+            era: HerEra.values.asNameMap()[state.uri.queryParameters['era']],
+            focusSearch: state.uri.queryParameters['search'] == '1',
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.heritageQuiz,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const HeritageQuizScreen()),
       ),
       GoRoute(
         path: AppRoutes.festivalQuiz,

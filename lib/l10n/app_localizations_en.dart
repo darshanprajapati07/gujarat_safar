@@ -4900,4 +4900,328 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get festNowMark => 'Now';
+
+  @override
+  String get herHeroTitle => 'The heritage of Gujarat';
+
+  @override
+  String get herHeroBody =>
+      'From Harappan cities to Solanki temples, Sultanate mosques, royal palaces and Gandhi\'s ashram: five thousand years, stone by stone.';
+
+  @override
+  String herStatSites(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n sites',
+      one: '1 site',
+      zero: '$n sites',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String herStatUnesco(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n World Heritage',
+      one: '1 World Heritage',
+      zero: '$n World Heritage',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get herSearchHint => 'Search a stepwell, fort, temple or town';
+
+  @override
+  String get herUnescoTitle => 'UNESCO World Heritage';
+
+  @override
+  String get herUnescoBody => 'Gujarat\'s places kept for the whole world.';
+
+  @override
+  String herUnescoSince(String year) {
+    return 'Listed since $year';
+  }
+
+  @override
+  String get herTimeTitle => 'A journey through time';
+
+  @override
+  String get herTimeBody => 'Pick an age to see what was built in it.';
+
+  @override
+  String get herKindsTitle => 'What would you like to see?';
+
+  @override
+  String get herRegionsTitle => 'Region by region';
+
+  @override
+  String get herFactTitle => 'Did you know?';
+
+  @override
+  String get herFactMore => 'Read more';
+
+  @override
+  String get herFactNext => 'Another';
+
+  @override
+  String get herOldestTitle => 'The oldest';
+
+  @override
+  String herYearsOld(String n) {
+    return '$n years old';
+  }
+
+  @override
+  String get herAll => 'All sites';
+
+  @override
+  String get herSeeAll => 'See all';
+
+  @override
+  String get herEmptyTitle => 'The heritage pages are being prepared';
+
+  @override
+  String get herEmptyBody =>
+      'Every site is checked against its sources before it appears. Look again soon.';
+
+  @override
+  String get herNoMatch => 'No site matches this choice.';
+
+  @override
+  String get herFilterAll => 'All';
+
+  @override
+  String get herGroupEra => 'By age';
+
+  @override
+  String get herGroupRegion => 'By region';
+
+  @override
+  String get herGroupKind => 'By kind';
+
+  @override
+  String get herOnlyUnesco => 'World Heritage only';
+
+  @override
+  String get herSuggestTitle => 'Is a heritage site missing?';
+
+  @override
+  String get herSuggestBody =>
+      'Tell us about a stepwell, shrine, fort or haveli near you: we will check it and add it.';
+
+  @override
+  String get herSuggestButton => 'Suggest';
+
+  @override
+  String get herQuizTitle => 'Where is it?';
+
+  @override
+  String get herQuizBody => 'See the site, name its town.';
+
+  @override
+  String get herQuizStart => 'Play';
+
+  @override
+  String herQuizQuestion(String name) {
+    return 'Where is $name?';
+  }
+
+  @override
+  String get herQuizRight => 'Right!';
+
+  @override
+  String herQuizWrong(String city) {
+    return 'It is in $city.';
+  }
+
+  @override
+  String get herQuizNext => 'Next';
+
+  @override
+  String herQuizScore(int right, int total) {
+    return '$right of $total right';
+  }
+
+  @override
+  String get herQuizAgain => 'Play again';
+
+  @override
+  String get herQuizDone => 'Well done: you know Gujarat\'s heritage.';
+
+  @override
+  String get herKindArchaeological => 'Ancient sites';
+
+  @override
+  String get herKindStepwell => 'Stepwells';
+
+  @override
+  String get herKindFort => 'Forts';
+
+  @override
+  String get herKindPalace => 'Palaces';
+
+  @override
+  String get herKindTemple => 'Temples';
+
+  @override
+  String get herKindJainTemple => 'Jain temples';
+
+  @override
+  String get herKindMosque => 'Mosques';
+
+  @override
+  String get herKindTomb => 'Tombs';
+
+  @override
+  String get herKindCaves => 'Caves';
+
+  @override
+  String get herKindLake => 'Lakes and tanks';
+
+  @override
+  String get herKindMuseum => 'Museums';
+
+  @override
+  String get herKindMemorial => 'Memorials and ashrams';
+
+  @override
+  String get herKindOldCity => 'Old towns';
+
+  @override
+  String get herKindInscription => 'Inscriptions';
+
+  @override
+  String get herKindOther => 'Other';
+
+  @override
+  String get herEraHarappan => 'Harappan';
+
+  @override
+  String get herEraAncient => 'Ancient';
+
+  @override
+  String get herEraSolanki => 'Solanki';
+
+  @override
+  String get herEraSultanate => 'Sultanate';
+
+  @override
+  String get herEraMughal => 'Mughal';
+
+  @override
+  String get herEraMaratha => 'Maratha and Gaekwad';
+
+  @override
+  String get herEraPrincely => 'Princely and British';
+
+  @override
+  String get herEraModern => 'After 1947';
+
+  @override
+  String get herEraYearsHarappan => 'about 3000–1500 BCE';
+
+  @override
+  String get herEraYearsAncient => 'about 300 BCE – 900 CE';
+
+  @override
+  String get herEraYearsSolanki => '940–1304';
+
+  @override
+  String get herEraYearsSultanate => '1304–1573';
+
+  @override
+  String get herEraYearsMughal => '1573 – about 1750';
+
+  @override
+  String get herEraYearsMaratha => '18th–19th century';
+
+  @override
+  String get herEraYearsPrincely => '19th century – 1947';
+
+  @override
+  String get herEraYearsModern => 'after 1947';
+
+  @override
+  String get herStatusUnesco => 'UNESCO World Heritage';
+
+  @override
+  String get herStatusUnescoTentative => 'On UNESCO\'s tentative list';
+
+  @override
+  String get herStatusNational => 'National monument (ASI)';
+
+  @override
+  String get herStatusState => 'State protected monument';
+
+  @override
+  String get herFactsTitle => 'At a glance';
+
+  @override
+  String get herFactKind => 'What it is';
+
+  @override
+  String get herFactEra => 'Age';
+
+  @override
+  String get herFactBuilt => 'Built';
+
+  @override
+  String get herFactBuiltBy => 'Built by';
+
+  @override
+  String get herFactStyle => 'Style';
+
+  @override
+  String get herFactMaterial => 'Built of';
+
+  @override
+  String get herFactCity => 'Where';
+
+  @override
+  String get herFactRegion => 'Region';
+
+  @override
+  String get herFactStatus => 'Protected as';
+
+  @override
+  String get herFactAge => 'How old';
+
+  @override
+  String get herFeatures => 'What to see';
+
+  @override
+  String get herStories => 'Legends and stories';
+
+  @override
+  String get herDidYouKnow => 'Did you know';
+
+  @override
+  String get herTips => 'Before you go';
+
+  @override
+  String get herLinks => 'Goes with it';
+
+  @override
+  String get herSameEra => 'More from the same age';
+
+  @override
+  String get herNearby => 'Heritage nearby';
+
+  @override
+  String herKm(String n) {
+    return '$n km';
+  }
+
+  @override
+  String get herMapTitle => 'Heritage on the map';
+
+  @override
+  String get herMapBody => 'Tap a dot to open the site.';
+
+  @override
+  String get herDirections => 'Directions';
 }

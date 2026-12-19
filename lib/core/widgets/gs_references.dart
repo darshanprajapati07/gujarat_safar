@@ -53,8 +53,9 @@ class _ReferenceRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final Uri? link = referenceLink(reference);
-    final TextStyle muted =
-        AppTextStyles.bodySmall.copyWith(color: AppColors.mutedBrown);
+    final TextStyle muted = AppTextStyles.bodySmall.copyWith(
+      color: AppColors.mutedBrown,
+    );
     if (link == null) {
       return Padding(
         padding: const EdgeInsets.only(bottom: AppSpacing.xs),
@@ -71,13 +72,15 @@ class _ReferenceRow extends StatelessWidget {
       excludeSemantics: true,
       child: InkWell(
         onTap: () async {
-          final ScaffoldMessengerState? messenger =
-              ScaffoldMessenger.maybeOf(context);
-          final String failed =
-              AppLocalizations.of(context).artisanContactFailed;
-          final bool opened =
-              await launchUrl(link, mode: LaunchMode.externalApplication)
-                  .catchError((Object _) => false);
+          final ScaffoldMessengerState? messenger = ScaffoldMessenger.maybeOf(
+            context,
+          );
+          final String failed = AppLocalizations.of(context)
+              .artisanContactFailed;
+          final bool opened = await launchUrl(
+            link,
+            mode: LaunchMode.externalApplication,
+          ).catchError((Object _) => false);
           if (!opened) {
             messenger?.showSnackBar(SnackBar(content: Text(failed)));
           }

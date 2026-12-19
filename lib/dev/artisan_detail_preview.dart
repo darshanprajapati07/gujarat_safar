@@ -10,10 +10,7 @@ class ArtisanDetailPreview extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const GSTextileBackground(
-      child: ArtisanDetailView(
-        item: testArtisanItem,
-        previewContact: true,
-      ),
+      child: ArtisanDetailView(item: testArtisanItem, previewContact: true),
     );
   }
 }

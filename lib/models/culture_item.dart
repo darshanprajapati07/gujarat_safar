@@ -3,6 +3,7 @@ import 'dance_info.dart';
 import 'featured_item.dart';
 import 'food_info.dart';
 import 'festival_info.dart';
+import 'heritage_info.dart';
 import 'literature_info.dart';
 import 'localized_text.dart';
 import 'verification_status.dart';
@@ -46,6 +47,7 @@ class CultureItem {
     this.food,
     this.literature,
     this.festival,
+    this.heritage,
   });
 
   final String id;
@@ -110,5 +112,12 @@ class CultureItem {
   /// Set only for festivals: date, region, rituals, food and more.
   final FestivalInfo? festival;
 
+  /// Only for heritage (category 'heritage').
+  final HeritageInfo? heritage;
+
   bool get isPlace => category == CultureCategory.places;
+
+  /// A place one can go to: places and heritage sites get visit details,
+  /// directions and trip stops.
+  bool get isVisitable => isPlace || category == CultureCategory.heritage;
 }

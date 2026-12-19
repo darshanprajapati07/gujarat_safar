@@ -16,7 +16,7 @@ class VideoDetailPreview extends StatelessWidget {
         item: testVideoItem,
         banner: DevTestBanner(
           'TEST DATA · placeholder text around a sample clip. '
-              'Debug builds only.',
+          'Debug builds only.',
         ),
       ),
     );

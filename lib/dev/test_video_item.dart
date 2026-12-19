@@ -16,9 +16,7 @@ const VideoItem testVideoItem = VideoItem(
   description: LocalizedText(
     gu: 'TEST TEXT. આ ફક્ત પરીક્ષણ લખાણ છે. વિડિઓ કોઈ વાસ્તવિક કળા વિશે નથી.',
   ),
-  transcript: LocalizedText(
-    gu: 'TEST TRANSCRIPT. આ ફક્ત પરીક્ષણ લખાણ છે.',
-  ),
+  transcript: LocalizedText(gu: 'TEST TRANSCRIPT. આ ફક્ત પરીક્ષણ લખાણ છે.'),
   related: <FeaturedItem>[
     FeaturedItem(
       id: 'test-craft',
