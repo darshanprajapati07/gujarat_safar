@@ -11905,6 +11905,132 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'દુકાનનું પાનું ખૂલ્યું નહીં.'**
   String get bzOpenFailed;
+
+  /// No description provided for @regionFigDistricts.
+  ///
+  /// In gu, this message translates to:
+  /// **'જિલ્લા'**
+  String get regionFigDistricts;
+
+  /// No description provided for @regionFigArea.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચો. કિ.મી. જમીન'**
+  String get regionFigArea;
+
+  /// No description provided for @regionFigPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકો (૨૦૧૧)'**
+  String get regionFigPeople;
+
+  /// No description provided for @regionGroupingTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કયા જિલ્લા'**
+  String get regionGroupingTitle;
+
+  /// No description provided for @regionMapTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'નકશા પર જિલ્લાનાં મુખ્ય મથક'**
+  String get regionMapTitle;
+
+  /// No description provided for @regionMapHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'જિલ્લો જોવા ટપકું દબાવો.'**
+  String get regionMapHint;
+
+  /// No description provided for @regionLandTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ધરતી'**
+  String get regionLandTitle;
+
+  /// No description provided for @regionRiversTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'નદીઓ'**
+  String get regionRiversTitle;
+
+  /// No description provided for @regionNatureTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'વન્યજીવન અને સંરક્ષિત વિસ્તાર'**
+  String get regionNatureTitle;
+
+  /// No description provided for @regionHistoryTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'યુગોની સફર'**
+  String get regionHistoryTitle;
+
+  /// No description provided for @regionSpeechTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભાષા અને બોલી'**
+  String get regionSpeechTitle;
+
+  /// No description provided for @regionDistrictsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'જિલ્લા'**
+  String get regionDistrictsTitle;
+
+  /// No description provided for @regionDistrictHq.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુખ્ય મથક: {hq}'**
+  String regionDistrictHq(String hq);
+
+  /// No description provided for @regionDistrictFormed.
+  ///
+  /// In gu, this message translates to:
+  /// **'રચના: {date}'**
+  String regionDistrictFormed(String date);
+
+  /// No description provided for @regionDistrictArea.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિસ્તાર: {area} ચો. કિ.મી.'**
+  String regionDistrictArea(String area);
+
+  /// No description provided for @regionDistrictPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'વસ્તી: {people} (૨૦૧૧ની વસ્તી ગણતરી)'**
+  String regionDistrictPeople(String people);
+
+  /// No description provided for @regionCensusNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'વિસ્તાર અને વસ્તી ૨૦૧૧ની વસ્તી ગણતરીના છે, જે છેલ્લી સંપૂર્ણ ગણતરી છે. જેમાંથી પછી નવો જિલ્લો બન્યો તેવા જિલ્લાના આંકડા બતાવ્યા નથી, કારણ કે સ્ત્રોતો તેમનું જૂનું, મોટું કદ જ આપે છે.'**
+  String get regionCensusNote;
+
+  /// No description provided for @regionInAppTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફરમાં {region}'**
+  String regionInAppTitle(String region);
+
+  /// No description provided for @regionShelfPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'વ્યક્તિઓ'**
+  String get regionShelfPeople;
+
+  /// No description provided for @regionShelfCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =1{1} other{{count}}}'**
+  String regionShelfCount(int count);
+
+  /// No description provided for @regionFactsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું તમે જાણો છો?'**
+  String get regionFactsTitle;
 }
 
 class _AppLocalizationsDelegate

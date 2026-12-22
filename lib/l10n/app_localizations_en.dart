@@ -6886,4 +6886,86 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bzOpenFailed => 'Could not open the shop page.';
+
+  @override
+  String get regionFigDistricts => 'Districts';
+
+  @override
+  String get regionFigArea => 'km² of land';
+
+  @override
+  String get regionFigPeople => 'people (2011)';
+
+  @override
+  String get regionGroupingTitle => 'Which districts';
+
+  @override
+  String get regionMapTitle => 'District headquarters on the map';
+
+  @override
+  String get regionMapHint => 'Tap a dot to see that district.';
+
+  @override
+  String get regionLandTitle => 'The land';
+
+  @override
+  String get regionRiversTitle => 'Rivers';
+
+  @override
+  String get regionNatureTitle => 'Wildlife and protected areas';
+
+  @override
+  String get regionHistoryTitle => 'Through the ages';
+
+  @override
+  String get regionSpeechTitle => 'Language and dialects';
+
+  @override
+  String get regionDistrictsTitle => 'Districts';
+
+  @override
+  String regionDistrictHq(String hq) {
+    return 'Headquarters: $hq';
+  }
+
+  @override
+  String regionDistrictFormed(String date) {
+    return 'Formed: $date';
+  }
+
+  @override
+  String regionDistrictArea(String area) {
+    return 'Area: $area km²';
+  }
+
+  @override
+  String regionDistrictPeople(String people) {
+    return 'People: $people (2011 Census)';
+  }
+
+  @override
+  String get regionCensusNote =>
+      'Area and population are from the 2011 Census, the latest full count. Districts that lost land to a newer district show no figures, because the sources give only their older, larger size.';
+
+  @override
+  String regionInAppTitle(String region) {
+    return '$region in Gujarat Safar';
+  }
+
+  @override
+  String get regionShelfPeople => 'People';
+
+  @override
+  String regionShelfCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count',
+      one: '1',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get regionFactsTitle => 'Did you know?';
 }

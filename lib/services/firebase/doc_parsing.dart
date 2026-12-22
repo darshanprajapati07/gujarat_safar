@@ -1,3 +1,4 @@
+import '../../models/region_info.dart';
 import '../../models/featured_item.dart';
 import '../../models/featured_kind.dart';
 import '../../models/food_info.dart';
@@ -51,6 +52,40 @@ abstract final class DocParsing {
   static List<LocalizedText> texts(Object? v) => v is List
       ? v.map(text).whereType<LocalizedText>().toList()
       : const <LocalizedText>[];
+
+  /// A timeline: each step needs when and what.
+  static List<RegionStep> steps(Object? v) => <RegionStep>[
+    if (v is List)
+      for (final Object? e in v)
+        if (e is Map)
+          if ((text(e), text(e['when'])) case (
+            final LocalizedText t,
+            final LocalizedText w,
+          ))
+            RegionStep(when: w, text: t),
+  ];
+
+  static int? _count(Object? v) => (v is int && v > 0) ? v : null;
+
+  static List<RegionDistrict> districts(Object? v) => <RegionDistrict>[
+    if (v is List)
+      for (final Object? e in v)
+        if (e is Map)
+          if (text(e) case final LocalizedText name)
+            RegionDistrict(
+              name: name,
+              hq: text(e['hq']),
+              formed: DateTime.tryParse(str(e['formed']) ?? ''),
+              areaKm2: _count(e['areaKm2']),
+              people2011: _count(e['people2011']),
+              lat: (e['lat'] is num && e['lng'] is num)
+                  ? (e['lat'] as num).toDouble()
+                  : null,
+              lng: (e['lat'] is num && e['lng'] is num)
+                  ? (e['lng'] as num).toDouble()
+                  : null,
+            ),
+  ];
 
   static double? _amount(Object? v) =>
       (v is num && v.isFinite && v > 0) ? v.toDouble() : null;

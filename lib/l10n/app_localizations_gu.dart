@@ -6801,4 +6801,86 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get bzOpenFailed => 'દુકાનનું પાનું ખૂલ્યું નહીં.';
+
+  @override
+  String get regionFigDistricts => 'જિલ્લા';
+
+  @override
+  String get regionFigArea => 'ચો. કિ.મી. જમીન';
+
+  @override
+  String get regionFigPeople => 'લોકો (૨૦૧૧)';
+
+  @override
+  String get regionGroupingTitle => 'કયા જિલ્લા';
+
+  @override
+  String get regionMapTitle => 'નકશા પર જિલ્લાનાં મુખ્ય મથક';
+
+  @override
+  String get regionMapHint => 'જિલ્લો જોવા ટપકું દબાવો.';
+
+  @override
+  String get regionLandTitle => 'ધરતી';
+
+  @override
+  String get regionRiversTitle => 'નદીઓ';
+
+  @override
+  String get regionNatureTitle => 'વન્યજીવન અને સંરક્ષિત વિસ્તાર';
+
+  @override
+  String get regionHistoryTitle => 'યુગોની સફર';
+
+  @override
+  String get regionSpeechTitle => 'ભાષા અને બોલી';
+
+  @override
+  String get regionDistrictsTitle => 'જિલ્લા';
+
+  @override
+  String regionDistrictHq(String hq) {
+    return 'મુખ્ય મથક: $hq';
+  }
+
+  @override
+  String regionDistrictFormed(String date) {
+    return 'રચના: $date';
+  }
+
+  @override
+  String regionDistrictArea(String area) {
+    return 'વિસ્તાર: $area ચો. કિ.મી.';
+  }
+
+  @override
+  String regionDistrictPeople(String people) {
+    return 'વસ્તી: $people (૨૦૧૧ની વસ્તી ગણતરી)';
+  }
+
+  @override
+  String get regionCensusNote =>
+      'વિસ્તાર અને વસ્તી ૨૦૧૧ની વસ્તી ગણતરીના છે, જે છેલ્લી સંપૂર્ણ ગણતરી છે. જેમાંથી પછી નવો જિલ્લો બન્યો તેવા જિલ્લાના આંકડા બતાવ્યા નથી, કારણ કે સ્ત્રોતો તેમનું જૂનું, મોટું કદ જ આપે છે.';
+
+  @override
+  String regionInAppTitle(String region) {
+    return 'ગુજરાત સફરમાં $region';
+  }
+
+  @override
+  String get regionShelfPeople => 'વ્યક્તિઓ';
+
+  @override
+  String regionShelfCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count',
+      one: '1',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get regionFactsTitle => 'શું તમે જાણો છો?';
 }

@@ -672,7 +672,17 @@ abstract final class ContentMappers {
     return RegionInfo(
       region: region,
       status: DocParsing.status(d['status']),
+      tagline: _text(d['tagline']),
       intro: _text(d['intro']),
+      grouping: _text(d['grouping']),
+      land: DocParsing.texts(d['land']),
+      rivers: DocParsing.texts(d['rivers']),
+      nature: DocParsing.texts(d['nature']),
+      history: DocParsing.steps(d['history']),
+      speech: DocParsing.texts(d['speech']),
+      facts: DocParsing.texts(d['facts']),
+      districts: DocParsing.districts(d['districts']),
+      references: DocParsing.strings(d['references']),
       places: DocParsing.featuredList(
         d['places'],
         fallbackKind: FeaturedKind.place,
