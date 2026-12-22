@@ -11,7 +11,6 @@ import '../../../core/widgets/gs_cultural_divider.dart';
 import '../../../core/widgets/gs_draft_badge.dart';
 import '../../../core/widgets/gs_featured_section.dart';
 import '../../../core/widgets/gs_icon_line.dart';
-import '../../../core/widgets/gs_medallion.dart';
 import '../../../core/widgets/gs_references.dart';
 import '../../../core/widgets/gs_text_section.dart';
 import '../../../l10n/app_localizations.dart';
@@ -30,6 +29,7 @@ import '../../../core/widgets/gs_photo_gallery.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
 import '../../../core/utils/share_content.dart';
 import '../../suggestions/domain/suggestion.dart';
+import '../../shop/presentation/product_art.dart';
 import '../../shop/presentation/shop_widgets.dart';
 
 // import '../../../models/saved_item.dart';
@@ -85,7 +85,7 @@ class ProductDetailView extends ConsumerWidget {
         excerpt: item.description,
       ),
       shareSubject: item.name.resolve(Localizations.localeOf(context)),
-      hero: _Hero(image: item.images.firstOrNull),
+      hero: _Hero(item: item),
       heroHeight: heroHeight,
       saved: saved,
       onToggleSave: () => ref
@@ -108,42 +108,30 @@ class ProductDetailView extends ConsumerWidget {
 }
 
 class _Hero extends StatelessWidget {
-  const _Hero({required this.image});
+  const _Hero({required this.item});
 
-  final GalleryImage? image;
+  final ProductItem item;
 
   @override
   Widget build(BuildContext context) {
+    final GalleryImage? image = item.images.firstOrNull;
     final String? url = image?.url;
     final String? description = image?.description?.resolve(
       Localizations.localeOf(context),
     );
 
+    final Widget art = ProductArt(product: item);
     final Widget picture = url == null
-        ? const _HeroPlaceholder()
+        ? art
         : GSNetworkImage(
             url: url,
             decodeWidth: ProductConstants.heroDecodeWidth,
             width: double.infinity,
-            placeholder: const _HeroPlaceholder(),
+            placeholder: art,
           );
 
     if (description == null) return picture;
     return Semantics(image: true, label: description, child: picture);
-  }
-}
-
-class _HeroPlaceholder extends StatelessWidget {
-  const _HeroPlaceholder();
-
-  @override
-  Widget build(BuildContext context) {
-    return const ColoredBox(
-      color: AppColors.lightMaroon,
-      child: Center(
-        child: GSMedallion(icon: Icons.inventory_2_outlined, size: 96),
-      ),
-    );
   }
 }
 

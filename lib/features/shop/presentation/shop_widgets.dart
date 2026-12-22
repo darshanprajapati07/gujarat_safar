@@ -10,7 +10,6 @@ import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
 import '../../../core/utils/content_policy.dart';
 import '../../../core/utils/external_links.dart';
-import '../../../core/widgets/gs_medallion.dart';
 import '../../../core/widgets/gs_network_image.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/artisan_item.dart';
@@ -23,6 +22,7 @@ import '../../festivals/presentation/festival_presentation.dart'
     show localDigits;
 import '../application/shop_providers.dart';
 import '../domain/shop.dart';
+import 'product_art.dart';
 
 /// "₹1,25,000", in Gujarati digits when the app is in Gujarati.
 String rupees(int amount, Locale locale) =>
@@ -80,14 +80,15 @@ class ProductThumb extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final String? url = product.images.firstOrNull?.url;
+    final Widget art = ProductArt(product: product, bands: size == null);
     final Widget child = url == null
-        ? const ColoredBox(
-            color: AppColors.lightGold,
-            child: Center(
-              child: GSMedallion(icon: Icons.inventory_2_outlined, size: 56),
-            ),
-          )
-        : GSNetworkImage(url: url, fit: BoxFit.cover, decodeWidth: 400);
+        ? art
+        : GSNetworkImage(
+            url: url,
+            fit: BoxFit.cover,
+            decodeWidth: 400,
+            placeholder: art,
+          );
     return size == null
         ? child
         : SizedBox.square(
