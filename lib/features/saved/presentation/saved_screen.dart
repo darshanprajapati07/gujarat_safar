@@ -215,13 +215,32 @@ class _SavedScreenState extends ConsumerState<SavedScreen> {
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(
                   AppSpacing.screenHorizontal,
-                  AppSpacing.lg,
+                  AppSpacing.md,
                   AppSpacing.screenHorizontal,
                   AppSpacing.xs,
                 ),
                 child: Row(
                   children: <Widget>[
                     Expanded(child: GSSectionHeader(title: l10n.savedTitle)),
+                    PopupMenuButton<SavedSort>(
+                      tooltip: _sort == SavedSort.newest
+                          ? l10n.savedSortNewest
+                          : l10n.savedSortName,
+                      icon: const Icon(Icons.sort),
+                      initialValue: _sort,
+                      onSelected: (SavedSort v) => setState(() => _sort = v),
+                      itemBuilder: (BuildContext context) =>
+                          <PopupMenuEntry<SavedSort>>[
+                            PopupMenuItem<SavedSort>(
+                              value: SavedSort.newest,
+                              child: Text(l10n.savedSortNewest),
+                            ),
+                            PopupMenuItem<SavedSort>(
+                              value: SavedSort.name,
+                              child: Text(l10n.savedSortName),
+                            ),
+                          ],
+                    ),
                     Builder(
                       builder: (BuildContext anchor) => IconButton(
                         tooltip: l10n.savedShare,
@@ -285,47 +304,6 @@ class _SavedScreenState extends ConsumerState<SavedScreen> {
                 ),
               ),
             ),
-            SliverToBoxAdapter(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(
-                  AppSpacing.screenHorizontal,
-                  AppSpacing.xs,
-                  AppSpacing.screenHorizontal,
-                  AppSpacing.xs,
-                ),
-                child: Row(
-                  children: <Widget>[
-                    Expanded(
-                      child: Text(
-                        l10n.savedSwipeHint,
-                        style: AppTextStyles.caption.copyWith(
-                          color: AppColors.mutedBrown,
-                        ),
-                      ),
-                    ),
-                    SegmentedButton<SavedSort>(
-                      showSelectedIcon: false,
-                      style: const ButtonStyle(
-                        visualDensity: VisualDensity.compact,
-                      ),
-                      segments: <ButtonSegment<SavedSort>>[
-                        ButtonSegment<SavedSort>(
-                          value: SavedSort.newest,
-                          label: Text(l10n.savedSortNewest),
-                        ),
-                        ButtonSegment<SavedSort>(
-                          value: SavedSort.name,
-                          label: Text(l10n.savedSortName),
-                        ),
-                      ],
-                      selected: <SavedSort>{_sort},
-                      onSelectionChanged: (Set<SavedSort> s) =>
-                          setState(() => _sort = s.first),
-                    ),
-                  ],
-                ),
-              ),
-            ),
             if (shown.isEmpty)
               SliverToBoxAdapter(
                 child: Padding(
@@ -347,14 +325,27 @@ class _SavedScreenState extends ConsumerState<SavedScreen> {
                   AppSpacing.screenHorizontal,
                   AppSpacing.xxl,
                 ),
-                sliver: SliverList.builder(
-                  itemCount: shown.length,
-                  itemBuilder: (BuildContext context, int i) => _SavedTile(
-                    key: ValueKey<String>(shown[i].key),
-                    item: shown[i],
-                    shelfLabel: _shelfLabel(l10n, _shelfOf(shown[i])),
-                    onRemove: () => _remove(shown[i]),
-                  ),
+                sliver: SliverMainAxisGroup(
+                  slivers: <Widget>[
+                    SliverList.builder(
+                      itemCount: shown.length,
+                      itemBuilder: (BuildContext context, int i) => _SavedTile(
+                        key: ValueKey<String>(shown[i].key),
+                        item: shown[i],
+                        shelfLabel: _shelfLabel(l10n, _shelfOf(shown[i])),
+                        onRemove: () => _remove(shown[i]),
+                      ),
+                    ),
+                    SliverToBoxAdapter(
+                      child: Text(
+                        l10n.savedSwipeHint,
+                        textAlign: TextAlign.center,
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ),
           ],
@@ -390,7 +381,7 @@ class _Hero extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
           SizedBox(
-            height: 180,
+            height: 132,
             child: Stack(
               fit: StackFit.expand,
               children: <Widget>[
@@ -404,7 +395,12 @@ class _Hero extends StatelessWidget {
           ),
           const GSCraftBand(pattern: CraftPattern.sankheda, height: 12),
           Padding(
-            padding: const EdgeInsets.all(AppSpacing.md),
+            padding: const EdgeInsets.fromLTRB(
+              AppSpacing.md,
+              AppSpacing.sm,
+              AppSpacing.md,
+              AppSpacing.sm,
+            ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
@@ -417,12 +413,13 @@ class _Hero extends StatelessWidget {
                     ),
                   ),
                 ),
-                Text(
-                  l10n.savedChestBody,
-                  style: AppTextStyles.body.copyWith(
-                    color: AppColors.lightGold,
+                if (count == 0)
+                  Text(
+                    l10n.savedChestBody,
+                    style: AppTextStyles.body.copyWith(
+                      color: AppColors.lightGold,
+                    ),
                   ),
-                ),
                 if (count > 0) ...<Widget>[
                   const SizedBox(height: AppSpacing.sm),
                   Wrap(
@@ -531,14 +528,14 @@ class _MineRow extends ConsumerWidget {
         Padding(
           padding: const EdgeInsets.fromLTRB(
             AppSpacing.screenHorizontal,
-            AppSpacing.md,
+            AppSpacing.sm,
             AppSpacing.screenHorizontal,
-            AppSpacing.xs,
+            AppSpacing.xxs,
           ),
           child: GSSectionHeader(title: l10n.savedMine),
         ),
         SizedBox(
-          height: 96 * MediaQuery.textScalerOf(context).scale(1).clamp(1, 1.6),
+          height: 78 * MediaQuery.textScalerOf(context).scale(1).clamp(1, 1.8),
           child: ListView.separated(
             scrollDirection: Axis.horizontal,
             padding: const EdgeInsets.symmetric(
@@ -555,7 +552,7 @@ class _MineRow extends ConsumerWidget {
                 VoidCallback onTap,
               ) = tiles[i];
               return SizedBox(
-                width: 104,
+                width: 92,
                 child: Material(
                   color: Color.lerp(colour, Colors.white, 0.88),
                   shape: RoundedRectangleBorder(
@@ -574,12 +571,12 @@ class _MineRow extends ConsumerWidget {
                             isLabelVisible: badge != null,
                             label: Text(badge ?? ''),
                             backgroundColor: AppColors.maroon,
-                            child: Icon(icon, color: colour, size: 30),
+                            child: Icon(icon, color: colour, size: 26),
                           ),
                           const SizedBox(height: AppSpacing.xxs),
                           Text(
                             label,
-                            maxLines: 2,
+                            maxLines: 1,
                             textAlign: TextAlign.center,
                             overflow: TextOverflow.ellipsis,
                             style: AppTextStyles.caption.copyWith(

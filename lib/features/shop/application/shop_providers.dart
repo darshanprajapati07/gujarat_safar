@@ -18,12 +18,13 @@ final shopRepositoryProvider = Provider<ShopRepository>((ref) {
   return FirestoreShopRepository(ref.watch(firestoreProvider));
 });
 
-/// Every item for sale, kept for ten minutes.
+/// Every item for sale, kept while the app runs; pull to refresh on the
+/// shop reloads it. A price that changed meanwhile is caught when the order
+/// is placed: the database checks each line against the item.
 final shopListingsProvider = FutureProvider.autoDispose<List<ProductItem>>((
   ref,
 ) async {
-  final link = ref.keepAlive();
-  Future<void>.delayed(const Duration(minutes: 10), link.close);
+  ref.keepAlive();
   final List<ProductItem> all = await ref
       .watch(shopRepositoryProvider)
       .listings();

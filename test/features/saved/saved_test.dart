@@ -50,6 +50,10 @@ Future<void> _pump(
   Widget home,
   Map<String, Object> initial,
 ) async {
+  // A phone-sized screen, tall enough to show the list under the chest.
+  tester.view.physicalSize = const Size(1080, 2400);
+  tester.view.devicePixelRatio = 2.6;
+  addTearDown(tester.view.reset);
   SharedPreferences.setMockInitialValues(initial);
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   await tester.pumpWidget(
@@ -107,7 +111,12 @@ void main() {
     await _pump(tester, const SavedScreen(), <String, Object>{});
 
     expect(find.text('હજી કંઈ સાચવ્યું નથી'), findsOneWidget);
-    expect(find.text('0 વસ્તુ સાચવી'), findsOneWidget);
+    expect(find.text('મારો પટારો'), findsOneWidget);
+    // No count, search or share on an empty chest.
+    expect(find.textContaining('વસ્તુ સાચવી'), findsNothing);
+    expect(find.byType(TextField), findsNothing);
+    // The shortcuts to cart, orders and trips are still there.
+    expect(find.byIcon(Icons.receipt_long_outlined), findsOneWidget);
   });
 
   testWidgets('sections, fallback row, remove and undo', (tester) async {
@@ -117,10 +126,11 @@ void main() {
     expect(find.text('TEST A'), findsOneWidget);
     expect(find.text('TEST B'), findsOneWidget);
     expect(find.text('વિગતો સાચવાઈ નથી, ખોલવા ટેપ કરો'), findsOneWidget);
-    expect(find.text('સાચવેલી કળા'), findsOneWidget);
+    // Filed by kind until a tradition's category loads.
+    expect(find.textContaining('સાચવેલી કળા'), findsWidgets);
 
-    // The first row is the crafts section ("TEST A").
-    await tester.tap(find.byTooltip('સાચવેલું કાઢો').first);
+    // Newest first: B, then A, then the older save.
+    await tester.tap(find.byTooltip('સાચવેલું કાઢો').at(1));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 400));
 
@@ -133,6 +143,36 @@ void main() {
 
     expect(find.text('TEST A'), findsOneWidget);
     expect(find.text('3 વસ્તુ સાચવી'), findsOneWidget);
+  });
+
+  testWidgets('search and the kind chips narrow the list', (tester) async {
+    await _pump(tester, const SavedScreen(), _initial());
+
+    await tester.enterText(find.byType(TextField), 'test b');
+    await tester.pump();
+    expect(find.text('TEST B'), findsOneWidget);
+    expect(find.text('TEST A'), findsNothing);
+
+    await tester.enterText(find.byType(TextField), 'zzz');
+    await tester.pump();
+    expect(find.text('આ શોધમાં કંઈ મળ્યું નહીં'), findsOneWidget);
+
+    await tester.enterText(find.byType(TextField), '');
+    await tester.pump();
+    await tester.tap(
+      find.widgetWithText(ChoiceChip, 'સાચવેલી વાર્તાઓ અને વિડિઓ · ૧'),
+    );
+    await tester.pump();
+    expect(find.text('TEST B'), findsOneWidget);
+    expect(find.text('TEST A'), findsNothing);
+  });
+
+  testWidgets('swiping a row removes it', (tester) async {
+    await _pump(tester, const SavedScreen(), _initial());
+    await tester.drag(find.text('TEST B'), const Offset(-600, 0));
+    await tester.pumpAndSettle();
+    expect(find.text('TEST B'), findsNothing);
+    expect(find.text('2 વસ્તુ સાચવી'), findsOneWidget);
   });
 
   testWidgets('opening an older save backfills its title', (tester) async {

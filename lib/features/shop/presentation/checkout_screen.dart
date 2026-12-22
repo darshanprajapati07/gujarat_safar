@@ -124,8 +124,8 @@ class _CheckoutScreenState extends ConsumerState<CheckoutScreen> {
         .firstOrNull;
     final Widget body;
     if (user == null) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.lock_outline,
           title: l10n.shopSignInTitle,
           message: l10n.shopSignInBody,
@@ -138,8 +138,8 @@ class _CheckoutScreenState extends ConsumerState<CheckoutScreen> {
     } else if (async.value == null && !async.hasError) {
       body = Center(child: GSGarbaLoader(semanticsLabel: l10n.commonLoading));
     } else if (group == null) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.shopping_bag_outlined,
           title: l10n.shopCartEmptyTitle,
           action: FilledButton(
@@ -607,3 +607,14 @@ class _Box extends StatelessWidget {
     );
   }
 }
+
+/// A centred message that scrolls instead of overflowing at large text.
+Widget _scrollCenter(Widget child) => LayoutBuilder(
+  builder: (BuildContext context, BoxConstraints c) => SingleChildScrollView(
+    padding: const EdgeInsets.all(16),
+    child: ConstrainedBox(
+      constraints: BoxConstraints(minHeight: c.maxHeight - 32),
+      child: Center(child: child),
+    ),
+  ),
+);

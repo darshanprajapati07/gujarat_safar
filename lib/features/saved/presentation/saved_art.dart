@@ -3,10 +3,11 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 /// A painted wooden *pataro* (the chest a Gujarati home keeps its treasures
-/// in), lacquered in Sankheda bands with brass corners. Its lid is open, a
-/// warm glow comes from inside, and small treasures (a kite, a diya, a
-/// pothi, a bandhani square) rise from it in turn. Still when the system
-/// asks for less motion.
+/// in), lacquered in Sankheda bands with brass corners. Each time the page
+/// opens the lid lifts, a warm glow comes from inside and small treasures
+/// (a kite, a diya, a pothi, a bandhani square) rise and settle above it.
+/// It plays once, then rests; shown already open when the system asks for
+/// less motion.
 class GSPataroScene extends StatefulWidget {
   const GSPataroScene({super.key, this.animate = true, this.empty = false});
 
@@ -23,7 +24,7 @@ class _GSPataroSceneState extends State<GSPataroScene>
     with SingleTickerProviderStateMixin {
   late final AnimationController _c = AnimationController(
     vsync: this,
-    duration: const Duration(seconds: 10),
+    duration: const Duration(milliseconds: 3200),
   );
 
   @override
@@ -40,12 +41,12 @@ class _GSPataroSceneState extends State<GSPataroScene>
 
   void _sync() {
     final bool run = widget.animate && !MediaQuery.disableAnimationsOf(context);
-    if (run && !_c.isAnimating) {
-      _c.repeat();
-    } else if (!run) {
+    if (run) {
+      if (_c.value == 0 && !_c.isAnimating) _c.forward();
+    } else {
       _c
         ..stop()
-        ..value = 0.3;
+        ..value = 1;
     }
   }
 
@@ -72,7 +73,7 @@ class _GSPataroSceneState extends State<GSPataroScene>
 class PataroPainter extends CustomPainter {
   PataroPainter(this.t, {this.empty = false});
 
-  /// 0 to 1 through the loop.
+  /// 0 (closed) to 1 (open, treasures settled).
   final double t;
   final bool empty;
 
@@ -118,7 +119,7 @@ class PataroPainter extends CustomPainter {
     }
 
     // The chest.
-    final double cw = math.min(w * 0.5, h * 0.95);
+    final double cw = math.min(w * 0.42, h * 0.8);
     final double ch = cw * 0.5;
     final double cx = w / 2;
     final double base = h * 0.86;
@@ -133,50 +134,86 @@ class PataroPainter extends CustomPainter {
       Paint()..color = Colors.black.withValues(alpha: 0.18),
     );
 
-    // Glow from inside, behind the lid.
-    final double open = empty ? 0 : 0.85 + 0.08 * math.sin(a);
-    if (!empty) {
+    final double open = empty
+        ? 0
+        : Curves.easeOutBack.transform((t * 2.5).clamp(0.0, 1.0));
+    final double lidH = ch * 0.34;
+
+    if (open <= 0.02) {
+      // Closed: the domed lid sits on the chest.
+      final RRect lid = RRect.fromRectAndCorners(
+        Rect.fromLTWH(body.left - 3, body.top - lidH, cw + 6, lidH),
+        topLeft: Radius.circular(lidH * 0.6),
+        topRight: Radius.circular(lidH * 0.6),
+      );
+      canvas.drawRRect(lid, Paint()..color = wood);
+      _bands(canvas, lid.outerRect.deflate(4), vertical: false);
+      canvas.drawRRect(
+        lid,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 2
+          ..color = woodDark,
+      );
+    } else {
+      // Open: the lid swings back, and we see its painted inside face
+      // standing behind the chest, a little narrower at the top.
+      final double rise = lidH * (1 + 1.3 * open.clamp(0.0, 1.2));
+      final double inset = cw * 0.06 * open.clamp(0.0, 1.0);
+      final Path face = Path()
+        ..moveTo(body.left - 3, body.top)
+        ..lineTo(body.left - 3 + inset, body.top - rise)
+        ..lineTo(body.right + 3 - inset, body.top - rise)
+        ..lineTo(body.right + 3, body.top)
+        ..close();
+      canvas.drawPath(face, Paint()..color = woodDark);
+      final Rect panel = Rect.fromLTRB(
+        body.left + inset + 6,
+        body.top - rise + 6,
+        body.right - inset - 6,
+        body.top - 4,
+      );
+      canvas.drawRRect(
+        RRect.fromRectAndRadius(panel, const Radius.circular(3)),
+        Paint()..color = maroon,
+      );
+      // A painted gold flower in the middle of the lid's inside.
+      final Offset f = panel.center;
+      final double pr = math.min(panel.height, panel.width) * 0.32;
+      final Paint petal = Paint()..color = gold;
+      for (int k = 0; k < 8; k++) {
+        final double ang = k * math.pi / 4;
+        canvas.drawCircle(
+          f + Offset(math.cos(ang), math.sin(ang)) * pr * 0.7,
+          pr * 0.28,
+          petal,
+        );
+      }
+      canvas.drawCircle(f, pr * 0.3, Paint()..color = green);
+      canvas.drawPath(
+        face,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 2
+          ..color = woodDark,
+      );
+
+      // Glow from inside the chest.
+      final double glow = open.clamp(0.0, 1.0);
       final Offset mouth = Offset(cx, body.top);
       canvas.drawCircle(
         mouth,
-        cw * 0.6,
+        cw * 0.7,
         Paint()
           ..shader = RadialGradient(
             colors: <Color>[
-              const Color(0xFFFFE9A8).withValues(alpha: 0.85),
+              const Color(0xFFFFE9A8).withValues(alpha: 0.7 * glow),
               const Color(0xFFFFE9A8).withValues(alpha: 0),
             ],
-          ).createShader(Rect.fromCircle(center: mouth, radius: cw * 0.6)),
+          ).createShader(Rect.fromCircle(center: mouth, radius: cw * 0.7)),
       );
       _treasures(canvas, body, a);
     }
-
-    // The lid, hinged at the back, tilted open.
-    final double lidH = ch * 0.34;
-    canvas.save();
-    canvas.translate(cx, body.top);
-    final double tilt = open * 0.9;
-    canvas.transform(
-      (Matrix4.identity()
-            ..setEntry(3, 2, 0.002)
-            ..rotateX(-tilt))
-          .storage,
-    );
-    final RRect lid = RRect.fromRectAndCorners(
-      Rect.fromLTWH(-cw / 2 - 3, -lidH, cw + 6, lidH),
-      topLeft: Radius.circular(lidH * 0.6),
-      topRight: Radius.circular(lidH * 0.6),
-    );
-    canvas.drawRRect(lid, Paint()..color = wood);
-    _bands(canvas, lid.outerRect.deflate(4), vertical: false);
-    canvas.drawRRect(
-      lid,
-      Paint()
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 2
-        ..color = woodDark,
-    );
-    canvas.restore();
 
     // Body.
     final RRect bodyR = RRect.fromRectAndRadius(body, const Radius.circular(4));
@@ -303,15 +340,18 @@ class PataroPainter extends CustomPainter {
     canvas.drawCircle(c, r * 0.18, Paint()..color = const Color(0xFFCFDADF));
   }
 
-  /// Treasures rising from the chest, one after another.
+  /// Treasures rising from the chest one after another, settling in an arc.
   void _treasures(Canvas canvas, Rect body, double a) {
     for (int k = 0; k < 4; k++) {
-      final double phase = ((t + k / 4) % 1.0);
-      final double rise = Curves.easeOut.transform(phase);
-      final double fade = phase < 0.75 ? 1 : (1 - phase) / 0.25;
+      final double phase = ((t - 0.25 - k * 0.1) / 0.4).clamp(0.0, 1.0);
+      if (phase == 0) continue;
+      final double rise = Curves.easeOutCubic.transform(phase);
+      final double fade = (phase * 3).clamp(0.0, 1.0);
+      final double arc = (k == 1 || k == 2) ? 0.5 : 0.2;
       final double x =
-          body.center.dx + (k - 1.5) * body.width * 0.18 + math.sin(a + k) * 4;
-      final double y = body.top - 6 - rise * body.height * 1.1;
+          body.center.dx +
+          (k - 1.5) * body.width * (k == 1 || k == 2 ? 0.24 : 0.72) * rise;
+      final double y = body.top - 6 - rise * body.height * arc;
       final Offset c = Offset(x, y);
       final double s = body.width * 0.09;
       canvas.saveLayer(

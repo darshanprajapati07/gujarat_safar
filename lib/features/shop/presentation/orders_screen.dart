@@ -45,8 +45,8 @@ class OrdersScreen extends ConsumerWidget {
     final AsyncValue<List<ShopOrder>> async = ref.watch(myOrdersProvider);
     final Widget body;
     if (user == null) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.lock_outline,
           title: l10n.shopSignInTitle,
           message: l10n.shopSignInBody,
@@ -57,8 +57,8 @@ class OrdersScreen extends ConsumerWidget {
         ),
       );
     } else if (async.value == null && async.hasError) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.cloud_off_outlined,
           title: l10n.homeLoadError,
           action: OutlinedButton(
@@ -70,8 +70,8 @@ class OrdersScreen extends ConsumerWidget {
     } else if (async.value == null) {
       body = Center(child: GSGarbaLoader(semanticsLabel: l10n.commonLoading));
     } else if (async.value!.isEmpty) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.receipt_long_outlined,
           title: l10n.shopOrdersEmptyTitle,
           message: l10n.shopOrdersEmptyBody,
@@ -233,8 +233,8 @@ class OrderScreen extends ConsumerWidget {
     final ShopOrder? o = async.value;
     final Widget body;
     if (o == null && async.hasError) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.cloud_off_outlined,
           title: l10n.homeLoadError,
           action: OutlinedButton(
@@ -246,8 +246,8 @@ class OrderScreen extends ConsumerWidget {
     } else if (async.isLoading && o == null) {
       body = Center(child: GSGarbaLoader(semanticsLabel: l10n.commonLoading));
     } else if (o == null) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.receipt_long_outlined,
           title: l10n.shopOrdersEmptyTitle,
         ),
@@ -758,3 +758,14 @@ class _UpiPayCardState extends ConsumerState<_UpiPayCard> {
     );
   }
 }
+
+/// A centred message that scrolls instead of overflowing at large text.
+Widget _scrollCenter(Widget child) => LayoutBuilder(
+  builder: (BuildContext context, BoxConstraints c) => SingleChildScrollView(
+    padding: const EdgeInsets.all(16),
+    child: ConstrainedBox(
+      constraints: BoxConstraints(minHeight: c.maxHeight - 32),
+      child: Center(child: child),
+    ),
+  ),
+);

@@ -62,8 +62,8 @@ class _ShopScreenState extends ConsumerState<ShopScreen> {
     final List<ProductItem>? all = async.value;
     final Widget body;
     if (all == null && async.hasError) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.cloud_off_outlined,
           title: l10n.homeLoadError,
           action: OutlinedButton(
@@ -346,3 +346,14 @@ class _TrustStrip extends StatelessWidget {
     );
   }
 }
+
+/// A centred message that scrolls instead of overflowing at large text.
+Widget _scrollCenter(Widget child) => LayoutBuilder(
+  builder: (BuildContext context, BoxConstraints c) => SingleChildScrollView(
+    padding: const EdgeInsets.all(16),
+    child: ConstrainedBox(
+      constraints: BoxConstraints(minHeight: c.maxHeight - 32),
+      child: Center(child: child),
+    ),
+  ),
+);

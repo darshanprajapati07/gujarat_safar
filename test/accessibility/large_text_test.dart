@@ -16,6 +16,10 @@ import 'package:gujarat_safar/features/profile/presentation/profile_screen.dart'
 import 'package:gujarat_safar/features/profile/presentation/settings_screen.dart';
 import 'package:gujarat_safar/features/regions/presentation/region_screen.dart';
 import 'package:gujarat_safar/features/saved/presentation/saved_screen.dart';
+import 'package:gujarat_safar/features/shop/presentation/cart_screen.dart';
+import 'package:gujarat_safar/features/shop/presentation/checkout_screen.dart';
+import 'package:gujarat_safar/features/shop/presentation/orders_screen.dart';
+import 'package:gujarat_safar/features/shop/presentation/shop_screen.dart';
 import 'package:gujarat_safar/models/region.dart';
 
 import '../support/test_app.dart';
@@ -33,6 +37,10 @@ void main() {
     'Meet the artisans': const ArtisansScreen(),
     'Journey': const JourneyScreen(),
     'Saved': const SavedScreen(),
+    'Shop': const ShopScreen(),
+    'Cart': const CartScreen(),
+    'Checkout': const CheckoutScreen(sellerId: 'maker-one'),
+    'My orders': const OrdersScreen(),
     'Profile': const ProfileScreen(),
     'Settings': const SettingsScreen(),
     'Offline regions': const OfflinePacksScreen(),

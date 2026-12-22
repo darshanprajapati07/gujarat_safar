@@ -29,8 +29,8 @@ class CartScreen extends ConsumerWidget {
         ref.watch(cartMissingProvider).value ?? const <String>[];
     final Widget body;
     if (empty) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.shopping_bag_outlined,
           title: l10n.shopCartEmptyTitle,
           message: l10n.shopCartEmptyBody,
@@ -41,8 +41,8 @@ class CartScreen extends ConsumerWidget {
         ),
       );
     } else if (async.value == null && async.hasError) {
-      body = Center(
-        child: GSEmptyState(
+      body = _scrollCenter(
+        GSEmptyState(
           icon: Icons.cloud_off_outlined,
           title: l10n.homeLoadError,
           action: OutlinedButton(
@@ -316,3 +316,14 @@ class TotalsTable extends StatelessWidget {
     );
   }
 }
+
+/// A centred message that scrolls instead of overflowing at large text.
+Widget _scrollCenter(Widget child) => LayoutBuilder(
+  builder: (BuildContext context, BoxConstraints c) => SingleChildScrollView(
+    padding: const EdgeInsets.all(16),
+    child: ConstrainedBox(
+      constraints: BoxConstraints(minHeight: c.maxHeight - 32),
+      child: Center(child: child),
+    ),
+  ),
+);
