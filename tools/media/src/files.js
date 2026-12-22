@@ -85,7 +85,7 @@ export const slug = (name, kind) => name
 /** Checks a file and gives it a name that can never point at something else later. */
 export function prepare(name, buf) {
   const type = sniff(buf);
-  if (!type) throw new Error('Use .mp3, .m4a or .ogg for songs, .jpg or .png for photos.');
+  if (!type) throw new Error('Use .mp3, .m4a or .ogg for songs, .jpg, .png or .webp for photos.');
   if (buf.length > MAX[type.kind]) throw new Error(`Too big: at most ${MAX[type.kind] / 1048576} MB.`);
   const body = type.ext === 'jpg' ? cleanJpeg(buf) : type.ext === 'png' ? cleanPng(buf) : type.ext === 'm4a' ? cleanM4a(buf) : buf;
   const hash = sha256(body);

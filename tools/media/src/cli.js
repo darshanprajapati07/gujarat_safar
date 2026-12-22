@@ -4,6 +4,7 @@ import { mkdir, readFile, rename } from 'node:fs/promises';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { prepare } from './files.js';
+import { isPhoto, shrinkPhoto } from './shrink.js';
 import { completeFiles, emptyLibrary, liveLibrary, mergeLibraries, readLibrary, settle, verifyLive, writeLibrary, writeSafely } from './library.js';
 
 const SITE_ID = 'gujarat-safar-media';
@@ -50,7 +51,14 @@ async function add(args) {
   const ready = [];
   for (const p of paths) {
     try {
-      ready.push({ from: p, ...prepare(basename(p), await readFile(p)) });
+      const raw = await readFile(p);
+      if (isPhoto(raw)) {
+        const small = await shrinkPhoto(raw);
+        const name = basename(p).replace(/\.[^.]+$/, '') + '.' + small.ext;
+        ready.push({ from: p, note: `${mb(small.before)} -> ${(small.body.length / 1024).toFixed(0)} KB, ${small.width}x${small.height}`, ...prepare(name, small.body) });
+      } else {
+        ready.push({ from: p, ...prepare(basename(p), raw) });
+      }
     } catch (e) {
       console.log(`NOT ADDED  ${basename(p)}: ${e.message}`);
     }
@@ -70,7 +78,7 @@ async function add(args) {
   console.log('\nLive and checked. Choose them in the admin panel, or copy a link:');
   await mkdir(ORIGINALS, { recursive: true });
   for (const r of ready) {
-    console.log(`  ${basename(r.from)}\n    ${SITE}/${r.entry.path}`);
+    console.log(`  ${basename(r.from)}${r.note ? `  (${r.note})` : ''}\n    ${SITE}/${r.entry.path}`);
     if (fromInbox) await rename(r.from, join(ORIGINALS, `${r.entry.sha256.slice(0, 10)}-${basename(r.from)}`));
   }
 }

@@ -95,3 +95,39 @@ test('a slow update is given time; a real fault is still reported', async () => 
   assert.equal(n, 3);
   assert.deepEqual(await settle(async () => { throw new Error('offline'); }, { tries: 2, wait: 0 }), ['offline']);
 });
+
+test('a camera photo is turned upright, shrunk and stripped of hidden details', async () => {
+  const { default: sharp } = await import('sharp');
+  const { shrinkPhoto, PHOTO_SIDE } = await import('../src/shrink.js');
+  // 4000x3000 noise, stored sideways (EXIF orientation 6) with GPS-like metadata.
+  const raw = Buffer.alloc(4000 * 3000 * 3);
+  for (let i = 0; i < raw.length; i++) raw[i] = (i * 2654435761) >>> 24;
+  const big = await sharp(raw, { raw: { width: 4000, height: 3000, channels: 3 } })
+    .withMetadata({ orientation: 6, exif: { IFD0: { Copyright: 'secret place' } } })
+    .jpeg({ quality: 95 }).toBuffer();
+  const out = await shrinkPhoto(big);
+  assert.equal(out.ext, 'jpg');
+  // Turned upright: a sideways 4000x3000 becomes portrait.
+  assert.equal(out.height, PHOTO_SIDE);
+  assert.equal(out.width, 1200);
+  assert.ok(out.body.length < big.length);
+  const meta = await sharp(out.body).metadata();
+  assert.equal(meta.exif, undefined);
+  assert.equal(meta.orientation, undefined);
+  assert.ok(!out.body.includes('secret place'));
+  // And it passes the library's own checks.
+  assert.match(prepare('Gir National Park.jpg', out.body).entry.path, /^images\/gir-national-park-[0-9a-f]{10}\.jpg$/);
+});
+
+test('a small photo keeps its size; a see-through PNG stays PNG', async () => {
+  const { default: sharp } = await import('sharp');
+  const { shrinkPhoto } = await import('../src/shrink.js');
+  const small = await sharp({ create: { width: 300, height: 200, channels: 3, background: '#a33' } }).jpeg().toBuffer();
+  const a = await shrinkPhoto(small);
+  assert.deepEqual([a.width, a.height, a.ext], [300, 200, 'jpg']);
+  const clear = await sharp({ create: { width: 64, height: 64, channels: 4, background: { r: 0, g: 0, b: 0, alpha: 0 } } }).png().toBuffer();
+  assert.equal((await shrinkPhoto(clear)).ext, 'png');
+  const webp = await sharp({ create: { width: 50, height: 50, channels: 3, background: '#0a0' } }).webp().toBuffer();
+  assert.equal((await shrinkPhoto(webp)).ext, 'jpg');
+  await assert.rejects(shrinkPhoto(Buffer.from([0xff, 0xd8, 0xff, 0, 1, 2])), /damaged/);
+});
