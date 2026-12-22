@@ -227,7 +227,10 @@ class QtyStepper extends StatelessWidget {
 
 /// The cart in the app bar, with a count of pieces.
 class CartButton extends ConsumerWidget {
-  const CartButton({super.key});
+  const CartButton({super.key, this.color});
+
+  /// The icon's colour, for dark app bars.
+  final Color? color;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -236,6 +239,7 @@ class CartButton extends ConsumerWidget {
     return IconButton(
       tooltip: l10n.shopCartTooltip,
       onPressed: () => context.push(AppRoutes.cart),
+      color: color,
       icon: Badge(
         isLabelVisible: n > 0,
         backgroundColor: AppColors.maroon,

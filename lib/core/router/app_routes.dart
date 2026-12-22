@@ -238,6 +238,10 @@ abstract final class AppRoutes {
 
   // Shop: the bazaar, the cart, checkout (one maker at a time), orders.
   static const String shop = '/shop';
+
+  /// The Haat bazaar opened on one craft's items.
+  static String shopForCraft(String craftId) =>
+      '$shop?craft=${Uri.encodeQueryComponent(craftId)}';
   static const String cart = '/cart';
   static const String checkoutRoute = '/checkout/:seller';
   static String checkout(String sellerId) =>

@@ -4,20 +4,14 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
 import 'package:gujarat_safar/core/theme/app_theme.dart';
-import 'package:gujarat_safar/features/shop/application/shop_providers.dart';
 import 'package:gujarat_safar/features/shop/presentation/buy_bar.dart';
 import 'package:gujarat_safar/l10n/app_localizations.dart';
-import 'package:gujarat_safar/models/culture_item.dart';
 import 'package:gujarat_safar/models/featured_item.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:gujarat_safar/models/product_item.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 // Test data only; not real makers or prices.
-const CultureItem _craft = CultureItem(
-  id: 'craft-one',
-  title: LocalizedText(gu: 'TEST CRAFT', en: 'TEST CRAFT'),
-);
 
 ProductItem _p(String id, String maker, int price) => ProductItem(
   id: id,
@@ -37,9 +31,9 @@ Future<GoRouter> _pump(WidgetTester tester, List<ProductItem> items) async {
     routes: <RouteBase>[
       GoRoute(
         path: '/',
-        builder: (_, _) => const Scaffold(
-          body: SizedBox.expand(),
-          bottomNavigationBar: LpBuyBar(item: _craft),
+        builder: (_, _) => Scaffold(
+          body: const SizedBox.expand(),
+          bottomNavigationBar: ProductBuyBar(product: items.first),
         ),
       ),
       GoRoute(
@@ -56,10 +50,7 @@ Future<GoRouter> _pump(WidgetTester tester, List<ProductItem> items) async {
   );
   await tester.pumpWidget(
     ProviderScope(
-      overrides: [
-        sharedPreferencesProvider.overrideWithValue(prefs),
-        shopListingsForProvider('craft-one').overrideWith((ref) async => items),
-      ],
+      overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
       child: MaterialApp.router(
         routerConfig: router,
         theme: AppTheme.light,
@@ -74,23 +65,6 @@ Future<GoRouter> _pump(WidgetTester tester, List<ProductItem> items) async {
 }
 
 void main() {
-  testWidgets('not on sale: asks to buy, and the request is prefilled', (
-    tester,
-  ) async {
-    await _pump(tester, const <ProductItem>[]);
-    expect(
-      find.textContaining('Not on sale yet', findRichText: true),
-      findsOneWidget,
-    );
-    expect(find.text('I make this'), findsOneWidget);
-    await tester.tap(find.text('I want to buy this'));
-    await tester.pumpAndSettle();
-    expect(
-      find.textContaining('SUGGEST I want to buy TEST CRAFT'),
-      findsOneWidget,
-    );
-  });
-
   testWidgets('one maker: price, add to cart, then buy now goes to checkout', (
     tester,
   ) async {
@@ -102,21 +76,5 @@ void main() {
     await tester.tap(find.text('Buy now'));
     await tester.pumpAndSettle();
     expect(find.text('CHECKOUT maker-one'), findsOneWidget);
-  });
-
-  testWidgets('several makers: lowest price, and a sheet to choose', (
-    tester,
-  ) async {
-    await _pump(tester, <ProductItem>[
-      _p('a', 'maker-one', 1200),
-      _p('b', 'maker-two', 950),
-    ]);
-    expect(find.text('From ₹950'), findsOneWidget);
-    expect(find.text('2 makers sell it'), findsOneWidget);
-    await tester.tap(find.text('Add to cart'));
-    await tester.pumpAndSettle();
-    expect(find.text('Choose a maker'), findsOneWidget);
-    expect(find.text('TEST a'), findsOneWidget);
-    expect(find.text('TEST b'), findsOneWidget);
   });
 }

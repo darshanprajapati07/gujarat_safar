@@ -177,7 +177,7 @@ class _LocalProductsScreenState extends ConsumerState<LocalProductsScreen> {
             ),
             SizedBox(
               height:
-                  178 * MediaQuery.textScalerOf(context).scale(1).clamp(1, 1.5),
+                  186 * MediaQuery.textScalerOf(context).scale(1).clamp(1, 1.5),
               child: ListView.separated(
                 scrollDirection: Axis.horizontal,
                 padding: _side,
@@ -251,15 +251,19 @@ class _LocalProductsScreenState extends ConsumerState<LocalProductsScreen> {
             _section(l10n.lpTastesTitle, body: l10n.lpTastesBody),
             SizedBox(
               height:
-                  230 * MediaQuery.textScalerOf(context).scale(1).clamp(1, 1.6),
+                  244 * MediaQuery.textScalerOf(context).scale(1).clamp(1, 1.6),
               child: ListView.separated(
                 scrollDirection: Axis.horizontal,
                 padding: _side,
                 itemCount: tastes.length,
                 separatorBuilder: (_, _) =>
                     const SizedBox(width: AppSpacing.sm),
-                itemBuilder: (BuildContext context, int i) =>
-                    FoodCard(food: tastes[i], width: 150, showType: false),
+                // A horizontal list gives no width of its own: fix it here,
+                // or the card cannot be laid out and the page stops drawing.
+                itemBuilder: (BuildContext context, int i) => SizedBox(
+                  width: 150,
+                  child: FoodCard(food: tastes[i], width: 150, showType: false),
+                ),
               ),
             ),
           ],

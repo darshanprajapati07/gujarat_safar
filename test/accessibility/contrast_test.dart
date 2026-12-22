@@ -19,7 +19,8 @@ double contrast(Color a, Color b) {
 
 void main() {
   // Text needs 4.5:1. Icons, borders and graphics need 3:1.
-  final List<(String, Color, Color, double)> pairs = <(String, Color, Color, double)>[
+  final List<(String, Color, Color, double)>
+  pairs = <(String, Color, Color, double)>[
     ('body text on cream', AppColors.deepBrown, AppColors.cream, 4.5),
     ('body text on cards', AppColors.deepBrown, AppColors.warmWhite, 4.5),
     ('secondary text on cream', AppColors.mutedBrown, AppColors.cream, 4.5),

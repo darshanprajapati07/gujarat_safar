@@ -28,14 +28,15 @@ void main() {
   };
 
   for (final MapEntry<String, Widget> e in screens.entries) {
-    testWidgets('${e.key}: tap targets are 48 px and labelled',
-            (WidgetTester tester) async {
-          final SemanticsHandle handle = tester.ensureSemantics();
-          await pumpScreen(tester, e.value);
+    testWidgets('${e.key}: tap targets are 48 px and labelled', (
+      WidgetTester tester,
+    ) async {
+      final SemanticsHandle handle = tester.ensureSemantics();
+      await pumpScreen(tester, e.value);
 
-          await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
-          await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
-          handle.dispose();
-        });
+      await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+      await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+      handle.dispose();
+    });
   }
 }

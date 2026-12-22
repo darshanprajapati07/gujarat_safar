@@ -198,7 +198,10 @@ void main() {
       const LitFilter writers = LitFilter(kind: LitKind.writer);
       expect(_all.where(writers.matches), hasLength(4));
       expect(
-        _all.where(writers.copyWith(era: () => LitEra.gandhi).matches).single.id,
+        _all
+            .where(writers.copyWith(era: () => LitEra.gandhi).matches)
+            .single
+            .id,
         'kavi-c',
       );
       expect(
@@ -264,7 +267,10 @@ void main() {
         expect(q.choices, hasLength(4));
         expect(q.choices.map((LitEntry e) => e.id).toSet(), hasLength(4));
         expect(q.choices.map((LitEntry e) => e.id), contains(q.answer.id));
-        expect(q.choices.every((LitEntry e) => e.kind == LitKind.writer), isTrue);
+        expect(
+          q.choices.every((LitEntry e) => e.kind == LitKind.writer),
+          isTrue,
+        );
       }
       final QuizQuestion work = qs.firstWhere(
         (QuizQuestion q) => q.ask == QuizAsk.wroteWork,
@@ -273,34 +279,40 @@ void main() {
     });
 
     test('no quiz with fewer than four writers', () {
-      expect(
-        buildQuiz(_all.skip(2).toList(), random: math.Random(1)),
-        isEmpty,
-      );
+      expect(buildQuiz(_all.skip(2).toList(), random: math.Random(1)), isEmpty);
     });
   });
 
   group('shelf', () {
-    test('reading a work takes it off the to-read list, and is stored', () async {
-      SharedPreferences.setMockInitialValues(<String, Object>{});
-      final SharedPreferences prefs = await SharedPreferences.getInstance();
-      final ProviderContainer c = ProviderContainer(
-        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
-      );
-      addTearDown(c.dispose);
-      final LiteratureShelfController shelf = c.read(
-        literatureShelfProvider.notifier,
-      );
-      expect(await shelf.toggle(ShelfMark.toRead, 'pustak-1'), isTrue);
-      await shelf.set(ShelfMark.read, 'pustak-1', on: true);
-      expect(c.read(literatureShelfProvider).has(ShelfMark.toRead, 'pustak-1'), isFalse);
-      expect(c.read(literatureShelfProvider).has(ShelfMark.read, 'pustak-1'), isTrue);
-      final Object? stored = jsonDecode(
-        prefs.getString(LiteratureShelfController.storageKey)!,
-      );
-      expect(stored, isA<List<Object?>>());
-      expect((stored! as List<Object?>).single, containsPair('kind', 'read'));
-    });
+    test(
+      'reading a work takes it off the to-read list, and is stored',
+      () async {
+        SharedPreferences.setMockInitialValues(<String, Object>{});
+        final SharedPreferences prefs = await SharedPreferences.getInstance();
+        final ProviderContainer c = ProviderContainer(
+          overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+        );
+        addTearDown(c.dispose);
+        final LiteratureShelfController shelf = c.read(
+          literatureShelfProvider.notifier,
+        );
+        expect(await shelf.toggle(ShelfMark.toRead, 'pustak-1'), isTrue);
+        await shelf.set(ShelfMark.read, 'pustak-1', on: true);
+        expect(
+          c.read(literatureShelfProvider).has(ShelfMark.toRead, 'pustak-1'),
+          isFalse,
+        );
+        expect(
+          c.read(literatureShelfProvider).has(ShelfMark.read, 'pustak-1'),
+          isTrue,
+        );
+        final Object? stored = jsonDecode(
+          prefs.getString(LiteratureShelfController.storageKey)!,
+        );
+        expect(stored, isA<List<Object?>>());
+        expect((stored! as List<Object?>).single, containsPair('kind', 'read'));
+      },
+    );
   });
 
   Future<void> show(WidgetTester tester, Widget screen) async {
@@ -338,8 +350,7 @@ void main() {
               ),
               GoRoute(
                 path: AppRoutes.literatureQuiz,
-                builder: (_, _) =>
-                    LiteratureQuizScreen(random: math.Random(3)),
+                builder: (_, _) => LiteratureQuizScreen(random: math.Random(3)),
               ),
               GoRoute(
                 path: AppRoutes.cultureRoute,

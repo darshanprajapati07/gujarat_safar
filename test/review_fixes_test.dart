@@ -45,8 +45,9 @@ Future<void> _pump(
 }
 
 void main() {
-  testWidgets('Bandhani corner dots are drawn once into a cached image',
-      (tester) async {
+  testWidgets('Bandhani corner dots are drawn once into a cached image', (
+    tester,
+  ) async {
     await tester.runAsync(() async {
       final a = await BandhaniCorner.load(3, 0.12);
       final b = await BandhaniCorner.load(3, 0.12);
@@ -59,14 +60,20 @@ void main() {
   group('MediaUrl', () {
     test('videos must be video files or Firebase Storage', () {
       expect(MediaUrl.video('https://example.invalid/a.mp4'), isNotNull);
-      expect(MediaUrl.video('https://example.invalid/live/index.m3u8'), isNotNull);
+      expect(
+        MediaUrl.video('https://example.invalid/live/index.m3u8'),
+        isNotNull,
+      );
       expect(
         MediaUrl.video(
           'https://firebasestorage.googleapis.com/v0/b/x/o/videos%2Fa?alt=media',
         ),
         isNotNull,
       );
-      expect(MediaUrl.video('https://example.invalid/tourist-place/rann/'), isNull);
+      expect(
+        MediaUrl.video('https://example.invalid/tourist-place/rann/'),
+        isNull,
+      );
       expect(MediaUrl.video('https://example.invalid/page.html'), isNull);
       expect(MediaUrl.video('http://example.invalid/a.mp4'), isNull);
     });
@@ -104,8 +111,9 @@ void main() {
     expect(item?.videoUrl, isNull);
   });
 
-  testWidgets('chip labels use maroon text, not a pale default',
-      (tester) async {
+  testWidgets('chip labels use maroon text, not a pale default', (
+    tester,
+  ) async {
     await _pump(tester, const Chip(label: Text('TEST TAG')));
     final RichText text = tester.widget<RichText>(
       find.descendant(of: find.byType(Chip), matching: find.byType(RichText)),
@@ -115,8 +123,9 @@ void main() {
     expect(color!.toARGB32(), AppColors.maroon.toARGB32());
   });
 
-  testWidgets('web sources show their site name; plain text stays text',
-      (tester) async {
+  testWidgets('web sources show their site name; plain text stays text', (
+    tester,
+  ) async {
     await _pump(
       tester,
       const GSReferences(
@@ -142,11 +151,9 @@ void main() {
         isPlace: true,
       ).toJson(),
     ]);
-    await _pump(
-      tester,
-      const JourneyScreen(),
-      <String, Object>{'journey_log_v1': log},
-    );
+    await _pump(tester, const JourneyScreen(), <String, Object>{
+      'journey_log_v1': log,
+    });
     // "Place · <when>", never "Culture".
     expect(find.textContaining(RegExp('^સ્થળ · ')), findsWidgets);
     expect(find.textContaining('સંસ્કૃતિ'), findsNothing);

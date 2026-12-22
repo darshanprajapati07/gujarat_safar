@@ -11713,6 +11713,174 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'હું કારીગર છું અને ગુજરાત સફરમાં મારી વસ્તુ વેચવા માંગું છું. મારું નામ, ગામ અને હું શું બનાવું છું:'**
   String get shopSellText;
+
+  /// No description provided for @bzTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાટ બજાર'**
+  String get bzTitle;
+
+  /// No description provided for @bzByCraft.
+  ///
+  /// In gu, this message translates to:
+  /// **'કળા પ્રમાણે ખરીદો'**
+  String get bzByCraft;
+
+  /// No description provided for @bzItems.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{કોઈ વસ્તુ નથી} =1{૧ વસ્તુ} other{{count} વસ્તુઓ}}'**
+  String bzItems(int count);
+
+  /// No description provided for @bzSort.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્રમ'**
+  String get bzSort;
+
+  /// No description provided for @bzFilter.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગાળો'**
+  String get bzFilter;
+
+  /// No description provided for @bzSortRelevance.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભલામણ'**
+  String get bzSortRelevance;
+
+  /// No description provided for @bzSortLow.
+  ///
+  /// In gu, this message translates to:
+  /// **'કિંમત: ઓછીથી વધુ'**
+  String get bzSortLow;
+
+  /// No description provided for @bzSortHigh.
+  ///
+  /// In gu, this message translates to:
+  /// **'કિંમત: વધુથી ઓછી'**
+  String get bzSortHigh;
+
+  /// No description provided for @bzSortName.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ પ્રમાણે'**
+  String get bzSortName;
+
+  /// No description provided for @bzPrice.
+  ///
+  /// In gu, this message translates to:
+  /// **'કિંમત'**
+  String get bzPrice;
+
+  /// No description provided for @bzRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get bzRegion;
+
+  /// No description provided for @bzInStock.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્ટોકમાં હોય તે જ'**
+  String get bzInStock;
+
+  /// No description provided for @bzGiOnly.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફક્ત GI વસ્તુઓ'**
+  String get bzGiOnly;
+
+  /// No description provided for @bzApply.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરિણામ જુઓ'**
+  String get bzApply;
+
+  /// No description provided for @bzClear.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું સાફ કરો'**
+  String get bzClear;
+
+  /// No description provided for @bzStallsTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાટની દુકાનો ગોઠવાઈ રહી છે'**
+  String get bzStallsTitle;
+
+  /// No description provided for @bzStallsBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરો એક પછી એક જોડાઈ રહ્યા છે. દરેક વસ્તુની કિંમત તેના કારીગરે જ નક્કી કરી હશે. ત્યાં સુધી, આ વસ્તુઓ પાછળની કળા જાણો.'**
+  String get bzStallsBody;
+
+  /// No description provided for @bzKindEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ કળાની કોઈ વસ્તુ હજી વેચાણમાં નથી.'**
+  String get bzKindEmpty;
+
+  /// No description provided for @bzCraftsBehind.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વસ્તુઓ પાછળની કળા'**
+  String get bzCraftsBehind;
+
+  /// No description provided for @bzPromise1.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરની પોતાની કિંમત'**
+  String get bzPromise1;
+
+  /// No description provided for @bzPromise2.
+  ///
+  /// In gu, this message translates to:
+  /// **'સીધું કારીગરને UPI'**
+  String get bzPromise2;
+
+  /// No description provided for @bzPromise3.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઘરે પૈસા આપવાની સગવડ'**
+  String get bzPromise3;
+
+  /// No description provided for @bzPromise4.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ કમિશન નહીં'**
+  String get bzPromise4;
+
+  /// No description provided for @bzSeeAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું જુઓ'**
+  String get bzSeeAll;
+
+  /// No description provided for @bzOnCraftTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાટ બજારમાં'**
+  String get bzOnCraftTitle;
+
+  /// No description provided for @bzOnCraftSome.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =1{આ કળાની ૧ વસ્તુ વેચાણમાં છે} other{આ કળાની {count} વસ્તુઓ વેચાણમાં છે}}'**
+  String bzOnCraftSome(int count);
+
+  /// No description provided for @bzOnCraftNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ કળાના કારીગરોની વસ્તુઓ જોડાશે ત્યારે હાટ બજારમાં મળશે.'**
+  String get bzOnCraftNone;
+
+  /// No description provided for @bzOpen.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાટ બજાર ખોલો'**
+  String get bzOpen;
 }
 
 class _AppLocalizationsDelegate

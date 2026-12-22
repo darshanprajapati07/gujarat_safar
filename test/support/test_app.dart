@@ -9,11 +9,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// Pumps one screen with the app theme, Gujarati text, mocked local storage,
 /// and an optional screen size and text scale.
 Future<void> pumpScreen(
-    WidgetTester tester,
-    Widget screen, {
-      Size size = const Size(360, 640),
-      double textScale = 1.0,
-    }) async {
+  WidgetTester tester,
+  Widget screen, {
+  Size size = const Size(360, 640),
+  double textScale = 1.0,
+}) async {
   tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);

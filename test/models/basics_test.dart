@@ -32,9 +32,18 @@ void main() {
       title: const LocalizedText(gu: 'TEST'),
       kind: k,
     );
-    expect(AppRoutes.featuredItem(item(FeaturedKind.culture)), '/culture/a%20b');
-    expect(AppRoutes.featuredItem(item(FeaturedKind.artisan)), '/artisan/a%20b');
-    expect(AppRoutes.featuredItem(item(FeaturedKind.product)), '/product/a%20b');
+    expect(
+      AppRoutes.featuredItem(item(FeaturedKind.culture)),
+      '/culture/a%20b',
+    );
+    expect(
+      AppRoutes.featuredItem(item(FeaturedKind.artisan)),
+      '/artisan/a%20b',
+    );
+    expect(
+      AppRoutes.featuredItem(item(FeaturedKind.product)),
+      '/product/a%20b',
+    );
     expect(AppRoutes.featuredItem(item(FeaturedKind.story)), '/story/a%20b');
     expect(AppRoutes.featuredItem(item(FeaturedKind.video)), '/video/a%20b');
     expect(AppRoutes.featuredItem(item(FeaturedKind.place)), isNull);

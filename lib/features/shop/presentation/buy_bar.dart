@@ -9,44 +9,14 @@ import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
 import '../../../core/widgets/motifs/craft_bands.dart';
 import '../../../l10n/app_localizations.dart';
-import '../../../models/culture_item.dart';
 import '../../../models/product_item.dart';
-import '../../suggestions/domain/suggestion.dart';
 import '../application/shop_providers.dart';
 import '../domain/shop.dart';
 import 'shop_widgets.dart';
 
-/// The bar kept at the bottom of a product's page, as in a bazaar the
-/// counter is always in front of you. Once makers sell this product it shows
-/// the lowest price with Add to cart and Buy now (choosing a maker when there
-/// are several); until then, "I want to buy this" and "I make this", which
-/// reach the team as suggestions.
-class LpBuyBar extends ConsumerWidget {
-  const LpBuyBar({super.key, required this.item});
-
-  final CultureItem item;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final List<ProductItem>? all = ref
-        .watch(shopListingsForProvider(item.id))
-        .value;
-    if (all == null) return const SizedBox.shrink();
-    final List<ProductItem> buyable =
-        <ProductItem>[
-          for (final ProductItem p in all)
-            if (p.canBuy) p,
-        ]..sort(
-          (ProductItem a, ProductItem b) => a.priceInr!.compareTo(b.priceInr!),
-        );
-    final String name = item.title.resolve(Localizations.localeOf(context));
-    return _BarFrame(
-      child: buyable.isEmpty ? _NotYet(name: name) : _OnSale(items: buyable),
-    );
-  }
-}
-
-/// The same bar on an item's own page, once it is for sale.
+/// The bar kept at the bottom of an item's own page once it is for sale,
+/// as in a bazaar the counter is always in front of you: the price, Add to
+/// cart and Buy now.
 class ProductBuyBar extends StatelessWidget {
   const ProductBuyBar({super.key, required this.product});
 
@@ -168,73 +138,6 @@ class _OnSale extends ConsumerWidget {
         ),
         const SizedBox(width: AppSpacing.xs),
         FilledButton(onPressed: buyNow, child: Text(l10n.shopBuyNow)),
-      ],
-    );
-  }
-}
-
-class _NotYet extends StatelessWidget {
-  const _NotYet({required this.name});
-
-  final String name;
-
-  @override
-  Widget build(BuildContext context) {
-    final AppLocalizations l10n = AppLocalizations.of(context);
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: <Widget>[
-        Text.rich(
-          TextSpan(
-            children: <InlineSpan>[
-              TextSpan(
-                text: '${l10n.shopBarNotYet} · ',
-                style: const TextStyle(
-                  fontWeight: FontWeight.w700,
-                  color: AppColors.deepBrown,
-                ),
-              ),
-              TextSpan(text: l10n.shopBarNotYetBody),
-            ],
-          ),
-          style: AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
-        ),
-        const SizedBox(height: AppSpacing.xs),
-        Row(
-          children: <Widget>[
-            Expanded(
-              flex: 3,
-              child: FilledButton.icon(
-                onPressed: () => context.push(
-                  AppRoutes.suggestKind(
-                    SuggestionKind.artisan,
-                    text: l10n.shopWantText(name),
-                  ),
-                ),
-                icon: const Icon(Icons.favorite_border),
-                label: Text(l10n.shopWantIt),
-              ),
-            ),
-            const SizedBox(width: AppSpacing.xs),
-            Expanded(
-              flex: 2,
-              child: OutlinedButton.icon(
-                onPressed: () => context.push(
-                  AppRoutes.suggestKind(
-                    SuggestionKind.artisan,
-                    text: l10n.shopMakeText(name),
-                  ),
-                ),
-                icon: const Icon(
-                  Icons.front_hand_outlined,
-                  color: AppColors.green,
-                ),
-                label: Text(l10n.shopIMakeIt),
-              ),
-            ),
-          ],
-        ),
       ],
     );
   }

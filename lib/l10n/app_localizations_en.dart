@@ -6770,4 +6770,107 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get shopSellText =>
       'I am a maker and would like to sell my work in Gujarat Safar. My name, village and what I make:';
+
+  @override
+  String get bzTitle => 'Haat bazaar';
+
+  @override
+  String get bzByCraft => 'Shop by craft';
+
+  @override
+  String bzItems(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items',
+      one: '1 item',
+      zero: 'No items',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bzSort => 'Sort';
+
+  @override
+  String get bzFilter => 'Filter';
+
+  @override
+  String get bzSortRelevance => 'Recommended';
+
+  @override
+  String get bzSortLow => 'Price: low to high';
+
+  @override
+  String get bzSortHigh => 'Price: high to low';
+
+  @override
+  String get bzSortName => 'By name';
+
+  @override
+  String get bzPrice => 'Price';
+
+  @override
+  String get bzRegion => 'Region';
+
+  @override
+  String get bzInStock => 'In stock only';
+
+  @override
+  String get bzGiOnly => 'GI products only';
+
+  @override
+  String get bzApply => 'Show results';
+
+  @override
+  String get bzClear => 'Clear all';
+
+  @override
+  String get bzStallsTitle => 'The stalls are being set up';
+
+  @override
+  String get bzStallsBody =>
+      'Makers are joining one by one, and every price here will be one a maker set. Meanwhile, get to know the crafts behind the items.';
+
+  @override
+  String get bzKindEmpty => 'Nothing of this craft is on sale yet.';
+
+  @override
+  String get bzCraftsBehind => 'The crafts behind the items';
+
+  @override
+  String get bzPromise1 => 'Maker\'s own price';
+
+  @override
+  String get bzPromise2 => 'UPI straight to the maker';
+
+  @override
+  String get bzPromise3 => 'Cash on delivery where offered';
+
+  @override
+  String get bzPromise4 => 'No commission';
+
+  @override
+  String get bzSeeAll => 'See all';
+
+  @override
+  String get bzOnCraftTitle => 'In the Haat bazaar';
+
+  @override
+  String bzOnCraftSome(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items of this craft are on sale',
+      one: '1 item of this craft is on sale',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bzOnCraftNone =>
+      'Items by this craft\'s makers will be in the Haat bazaar as they join.';
+
+  @override
+  String get bzOpen => 'Open the Haat bazaar';
 }

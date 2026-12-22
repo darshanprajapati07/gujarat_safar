@@ -51,24 +51,24 @@ void main() {
     expect(prefs.getBool(OnboardingConstants.completeKey), isTrue);
   });
 
-  testWidgets('returning user goes straight to Home and can switch tabs',
-          (tester) async {
-        await _pumpApp(
-          tester,
-          <String, Object>{OnboardingConstants.completeKey: true},
-        );
+  testWidgets('returning user goes straight to Home and can switch tabs', (
+    tester,
+  ) async {
+    await _pumpApp(tester, <String, Object>{
+      OnboardingConstants.completeKey: true,
+    });
 
-        expect(find.byType(GSBottomNavigation), findsOneWidget);
-        expect(find.text('આગળ'), findsNothing);
+    expect(find.byType(GSBottomNavigation), findsOneWidget);
+    expect(find.text('આગળ'), findsNothing);
 
-        await tester.tap(
-          find.descendant(
-            of: find.byType(NavigationBar),
-            matching: find.text('સાચવેલું'),
-          ),
-        );
-        await tester.pumpAndSettle();
+    await tester.tap(
+      find.descendant(
+        of: find.byType(NavigationBar),
+        matching: find.text('સાચવેલું'),
+      ),
+    );
+    await tester.pumpAndSettle();
 
-        expect(find.text('હજી કંઈ સાચવ્યું નથી'), findsOneWidget);
-      });
+    expect(find.text('હજી કંઈ સાચવ્યું નથી'), findsOneWidget);
+  });
 }

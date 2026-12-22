@@ -50,16 +50,17 @@ void main() {
   };
 
   for (final MapEntry<String, Widget> e in screens.entries) {
-    testWidgets('${e.key}: no overflow at 2x text on a 320x568 screen',
-            (WidgetTester tester) async {
-          await pumpScreen(
-            tester,
-            e.value,
-            size: const Size(320, 568),
-            textScale: 2.0,
-          );
-          // Layout overflows are reported as exceptions.
-          expect(tester.takeException(), isNull);
-        });
+    testWidgets('${e.key}: no overflow at 2x text on a 320x568 screen', (
+      WidgetTester tester,
+    ) async {
+      await pumpScreen(
+        tester,
+        e.value,
+        size: const Size(320, 568),
+        textScale: 2.0,
+      );
+      // Layout overflows are reported as exceptions.
+      expect(tester.takeException(), isNull);
+    });
   }
 }

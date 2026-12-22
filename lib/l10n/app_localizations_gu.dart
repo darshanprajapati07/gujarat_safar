@@ -6685,4 +6685,107 @@ class AppLocalizationsGu extends AppLocalizations {
   @override
   String get shopSellText =>
       'હું કારીગર છું અને ગુજરાત સફરમાં મારી વસ્તુ વેચવા માંગું છું. મારું નામ, ગામ અને હું શું બનાવું છું:';
+
+  @override
+  String get bzTitle => 'હાટ બજાર';
+
+  @override
+  String get bzByCraft => 'કળા પ્રમાણે ખરીદો';
+
+  @override
+  String bzItems(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count વસ્તુઓ',
+      one: '૧ વસ્તુ',
+      zero: 'કોઈ વસ્તુ નથી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bzSort => 'ક્રમ';
+
+  @override
+  String get bzFilter => 'ગાળો';
+
+  @override
+  String get bzSortRelevance => 'ભલામણ';
+
+  @override
+  String get bzSortLow => 'કિંમત: ઓછીથી વધુ';
+
+  @override
+  String get bzSortHigh => 'કિંમત: વધુથી ઓછી';
+
+  @override
+  String get bzSortName => 'નામ પ્રમાણે';
+
+  @override
+  String get bzPrice => 'કિંમત';
+
+  @override
+  String get bzRegion => 'પ્રદેશ';
+
+  @override
+  String get bzInStock => 'સ્ટોકમાં હોય તે જ';
+
+  @override
+  String get bzGiOnly => 'ફક્ત GI વસ્તુઓ';
+
+  @override
+  String get bzApply => 'પરિણામ જુઓ';
+
+  @override
+  String get bzClear => 'બધું સાફ કરો';
+
+  @override
+  String get bzStallsTitle => 'હાટની દુકાનો ગોઠવાઈ રહી છે';
+
+  @override
+  String get bzStallsBody =>
+      'કારીગરો એક પછી એક જોડાઈ રહ્યા છે. દરેક વસ્તુની કિંમત તેના કારીગરે જ નક્કી કરી હશે. ત્યાં સુધી, આ વસ્તુઓ પાછળની કળા જાણો.';
+
+  @override
+  String get bzKindEmpty => 'આ કળાની કોઈ વસ્તુ હજી વેચાણમાં નથી.';
+
+  @override
+  String get bzCraftsBehind => 'આ વસ્તુઓ પાછળની કળા';
+
+  @override
+  String get bzPromise1 => 'કારીગરની પોતાની કિંમત';
+
+  @override
+  String get bzPromise2 => 'સીધું કારીગરને UPI';
+
+  @override
+  String get bzPromise3 => 'ઘરે પૈસા આપવાની સગવડ';
+
+  @override
+  String get bzPromise4 => 'કોઈ કમિશન નહીં';
+
+  @override
+  String get bzSeeAll => 'બધું જુઓ';
+
+  @override
+  String get bzOnCraftTitle => 'હાટ બજારમાં';
+
+  @override
+  String bzOnCraftSome(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'આ કળાની $count વસ્તુઓ વેચાણમાં છે',
+      one: 'આ કળાની ૧ વસ્તુ વેચાણમાં છે',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get bzOnCraftNone =>
+      'આ કળાના કારીગરોની વસ્તુઓ જોડાશે ત્યારે હાટ બજારમાં મળશે.';
+
+  @override
+  String get bzOpen => 'હાટ બજાર ખોલો';
 }

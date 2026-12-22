@@ -11,8 +11,9 @@ import 'package:gujarat_safar/models/culture_item.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-const MethodChannel _shareChannel =
-    MethodChannel('dev.fluttercommunity.plus/share');
+const MethodChannel _shareChannel = MethodChannel(
+  'dev.fluttercommunity.plus/share',
+);
 
 /// Test data only; not real cultural content.
 const CultureItem _item = CultureItem(
@@ -41,8 +42,9 @@ Future<void> _pump(WidgetTester tester, Widget home, Locale locale) async {
 }
 
 void main() {
-  testWidgets('share text has title, both names, place and invitation',
-      (tester) async {
+  testWidgets('share text has title, both names, place and invitation', (
+    tester,
+  ) async {
     late String text;
     await _pump(
       tester,
@@ -88,18 +90,29 @@ void main() {
     expect(text.length, lessThan(long.length));
   });
 
-  testWidgets('tapping Share on a detail page opens the share sheet',
-      (tester) async {
+  testWidgets('tapping Share on a detail page opens the share sheet', (
+    tester,
+  ) async {
     final List<MethodCall> calls = <MethodCall>[];
-    tester.binding.defaultBinaryMessenger
-        .setMockMethodCallHandler(_shareChannel, (MethodCall call) async {
-      calls.add(call);
-      return 'dev.fluttercommunity.plus/share/success';
-    });
-    addTearDown(() => tester.binding.defaultBinaryMessenger
-        .setMockMethodCallHandler(_shareChannel, null));
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      _shareChannel,
+      (MethodCall call) async {
+        calls.add(call);
+        return 'dev.fluttercommunity.plus/share/success';
+      },
+    );
+    addTearDown(
+      () => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+        _shareChannel,
+        null,
+      ),
+    );
 
-    await _pump(tester, const CultureDetailView(item: _item), const Locale('gu'));
+    await _pump(
+      tester,
+      const CultureDetailView(item: _item),
+      const Locale('gu'),
+    );
     await tester.tap(find.byTooltip('શેર કરો'));
     await tester.pumpAndSettle();
 
@@ -109,14 +122,21 @@ void main() {
     expect(args['text'] as String, contains('ટેસ્ટ શીર્ષક'));
   });
 
-  testWidgets('a failing share sheet shows a message instead of crashing',
-      (tester) async {
-    tester.binding.defaultBinaryMessenger
-        .setMockMethodCallHandler(_shareChannel, (MethodCall call) async {
-      throw PlatformException(code: 'error');
-    });
-    addTearDown(() => tester.binding.defaultBinaryMessenger
-        .setMockMethodCallHandler(_shareChannel, null));
+  testWidgets('a failing share sheet shows a message instead of crashing', (
+    tester,
+  ) async {
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      _shareChannel,
+      (MethodCall call) async {
+        throw PlatformException(code: 'error');
+      },
+    );
+    addTearDown(
+      () => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+        _shareChannel,
+        null,
+      ),
+    );
 
     await _pump(
       tester,

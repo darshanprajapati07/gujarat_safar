@@ -441,8 +441,10 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
       ),
       GoRoute(
         path: AppRoutes.shop,
-        pageBuilder: (BuildContext context, GoRouterState state) =>
-            _slidePage(state, const ShopScreen()),
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          ShopScreen(craftId: state.uri.queryParameters['craft']),
+        ),
       ),
       GoRoute(
         path: AppRoutes.cart,

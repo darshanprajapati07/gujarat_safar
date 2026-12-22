@@ -53,9 +53,15 @@ void main() {
         'status': 'verified',
         'imageUrl': 'http://insecure.invalid/a.jpg',
         'videoUrl': 'https://example.invalid/v.mp4',
-        'tags': <Object>[<String, Object>{'gu': 'T1'}, 'junk'],
+        'tags': <Object>[
+          <String, Object>{'gu': 'T1'},
+          'junk',
+        ],
         'makers': <Object>[
-          <String, Object>{'id': 'a1', 'title': <String, Object>{'gu': 'TEST'}},
+          <String, Object>{
+            'id': 'a1',
+            'title': <String, Object>{'gu': 'TEST'},
+          },
         ],
         'references': <Object>['TEST SOURCE', 5],
       })!;
@@ -143,31 +149,33 @@ void main() {
       expect(calls, <bool>[true]);
     });
 
-    test('without Firebase the choice is saved but nothing is applied',
-            () async {
-          final prefs = await _prefs();
-          final calls = <bool>[];
-          final c = ProviderContainer(
-            overrides: [
-              sharedPreferencesProvider.overrideWithValue(prefs),
-              collectionSwitchProvider.overrideWithValue((bool e) async {
-                calls.add(e);
-              }),
-            ],
-          );
-          addTearDown(c.dispose);
+    test(
+      'without Firebase the choice is saved but nothing is applied',
+      () async {
+        final prefs = await _prefs();
+        final calls = <bool>[];
+        final c = ProviderContainer(
+          overrides: [
+            sharedPreferencesProvider.overrideWithValue(prefs),
+            collectionSwitchProvider.overrideWithValue((bool e) async {
+              calls.add(e);
+            }),
+          ],
+        );
+        addTearDown(c.dispose);
 
-          await c.read(analyticsConsentProvider.notifier).set(false);
-          expect(prefs.getBool(AnalyticsConsentController.storageKey), isFalse);
-          expect(calls, isEmpty);
-        });
+        await c.read(analyticsConsentProvider.notifier).set(false);
+        expect(prefs.getBool(AnalyticsConsentController.storageKey), isFalse);
+        expect(calls, isEmpty);
+      },
+    );
   });
 
   Future<List<bool>> pumpGate(
-      WidgetTester tester, {
-        required bool firebase,
-        Map<String, Object> stored = const {},
-      }) async {
+    WidgetTester tester, {
+    required bool firebase,
+    Map<String, Object> stored = const {},
+  }) async {
     final prefs = await _prefs(stored);
     final calls = <bool>[];
     await tester.pumpWidget(
