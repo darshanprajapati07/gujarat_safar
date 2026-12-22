@@ -1,0 +1,1072 @@
+{
+  "_about": "Real products from across Gujarat, read on 22 Dec 2026 from the Gujarat government's Garvi Gurjari shop (garvigurjari.gujarat.gov.in) and from MeMeraki (works by Vasant Manubhai Chitara). Descriptions are written fresh from each page's facts; no photos are copied. Every item has sellable=false until the seller agrees. priceInr is the price shown that day (Garvi Gurjari: its sale price).",
+  "artisans": [
+    {
+      "id": "garvi-gurjari",
+      "name": {
+        "gu": "ગરવી ગુર્જરી",
+        "en": "Garvi Gurjari"
+      },
+      "location": {
+        "gu": "ગાંધીનગર, ગુજરાત",
+        "en": "Gandhinagar, Gujarat"
+      },
+      "craft": {
+        "gu": "ગુજરાતની હાથશાળ અને હસ્તકળા",
+        "en": "Handlooms and crafts of Gujarat"
+      },
+      "about": {
+        "gu": "ગરવી ગુર્જરી ગુજરાત રાજ્ય હાથશાળ અને હસ્તકળા વિકાસ નિગમનું નામ છે, જે ગુજરાત સરકારનું સાહસ છે. તે રાજ્યભરના કારીગરોની બનાવેલી વસ્તુઓ પોતાનાં એમ્પોરિયમ અને ઓનલાઇન દુકાન દ્વારા વેચે છે.",
+        "en": "Garvi Gurjari is the brand of the Gujarat State Handloom and Handicrafts Development Corporation, a Government of Gujarat undertaking. It sells work by artisans from across the state through its emporiums and its online shop."
+      },
+      "references": [
+        "Garvi Gurjari shop - https://garvigurjari.gujarat.gov.in/shop"
+      ],
+      "products": [
+        "gg-sadeli-pen-stand",
+        "gg-sadeli-octagonal-box",
+        "gg-sadeli-dryfruit-box",
+        "gg-agate-bowl",
+        "gg-agate-candle-holder",
+        "gg-tangaliya-kurta-material",
+        "gg-mata-ni-pachedi-framed",
+        "gg-mata-ni-pachedi",
+        "gg-pithora-sun-moon",
+        "gg-rogan-blue",
+        "gg-rogan-green",
+        "gg-kutchi-embroidered-toran",
+        "gg-beaded-toran",
+        "gg-warli-blue",
+        "gg-warli-brown",
+        "gg-single-ikat-patola-dupatta",
+        "gg-single-ikat-patola-dupatta-small",
+        "gg-semi-ikat-patola-saree",
+        "gg-single-ikat-patola-saree",
+        "gg-sankheda-dandiya",
+        "gg-khadi-patchwork-stole"
+      ],
+      "crafts": [
+        "lp-khadi",
+        "lp-khambhat-agate",
+        "lp-kutch-embroidery",
+        "lp-kutch-rogan",
+        "lp-mata-ni-pachedi",
+        "lp-pithora",
+        "lp-sadeli",
+        "lp-sankheda-furniture",
+        "lp-tangaliya",
+        "lp-warli"
+      ]
+    },
+    {
+      "id": "vasant-chitara",
+      "name": {
+        "gu": "વસંત મનુભાઈ ચિતારા",
+        "en": "Vasant Manubhai Chitara"
+      },
+      "location": {
+        "gu": "વાસણા, અમદાવાદ",
+        "en": "Vasna, Ahmedabad"
+      },
+      "craft": {
+        "gu": "માતાની પછેડી",
+        "en": "Mata ni pachedi"
+      },
+      "region": "centralGujarat",
+      "about": {
+        "gu": "વાસણા, અમદાવાદના વસંતભાઈ માતાની પછેડી બનાવતા પરિવારની આઠમી પેઢીના કલાકાર છે. તેમણે દસ વર્ષની ઉંમરે પિતા પાસેથી આ કળા શીખવાની શરૂઆત કરી; પિતાએ તે પોતાના દાદા પાસેથી મેળવી હતી.",
+        "en": "Vasant Manubhai Chitara of Vasna, Ahmedabad, is an eighth-generation Mata ni pachedi artist. He began learning at the age of ten from his father, who had learned it from his own grandfather."
+      },
+      "crafts": [
+        "lp-mata-ni-pachedi"
+      ],
+      "references": [
+        "MeMeraki - https://www.memeraki.com/products/colourful-pigments-in-mata-ni-pachedi-by-vasant-manubhai-chitara"
+      ],
+      "products": [
+        "vasant-chitara-monochrome-tree-of-life",
+        "vasant-chitara-colourful-tree-of-life"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "gg-sadeli-pen-stand",
+      "name": {
+        "gu": "સાદેલી કામનું પેન સ્ટેન્ડ",
+        "en": "Sadeli work pen stand"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "description": {
+        "gu": "ભૌમિતિક સાદેલી ભાતવાળું લાકડાનું પેન સ્ટેન્ડ, ૬ × ૬ × ૮ સેમી.",
+        "en": "A wooden pen stand with geometric sadeli inlay, 6 × 6 × 8 cm."
+      },
+      "materials": [
+        {
+          "gu": "લાકડું",
+          "en": "Wood"
+        }
+      ],
+      "makingProcess": {
+        "gu": "પાતળી સળીઓને ભૌમિતિક ભાતમાં ગોઠવીને લાકડા પર જડવામાં આવે છે.",
+        "en": "Thin strips are fitted together in geometric patterns and inlaid on wood."
+      },
+      "price": {
+        "gu": "₹૨૯૨, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૫૮૪). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹292 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹584). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 292,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggchswp01-handmade-sadeli-work-pen-stand-88767"
+      ],
+      "craftCategory": {
+        "gu": "સુરતનું સાદેલી કામ",
+        "en": "Surat sadeli work"
+      },
+      "craft": "lp-sadeli"
+    },
+    {
+      "id": "gg-sadeli-octagonal-box",
+      "name": {
+        "gu": "સાદેલી કામની અષ્ટકોણ ડબ્બી",
+        "en": "Sadeli work octagonal box"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "description": {
+        "gu": "અષ્ટકોણ આકારની, સાદેલી ભાતવાળી લાકડાની નાની ડબ્બી, ૫.૫ × ૫.૫ × ૨.૫ ઇંચ.",
+        "en": "A small eight-sided wooden box with sadeli inlay, 5.5 × 5.5 × 2.5 inches."
+      },
+      "materials": [
+        {
+          "gu": "લાકડું",
+          "en": "Wood"
+        }
+      ],
+      "makingProcess": {
+        "gu": "પાતળી સળીઓને ભૌમિતિક ભાતમાં ગોઠવીને લાકડા પર જડવામાં આવે છે.",
+        "en": "Thin strips are fitted together in geometric patterns and inlaid on wood."
+      },
+      "price": {
+        "gu": "₹૧,૦૯૩, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૨,૧૮૭). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹1,093 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹2,187). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 1093,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcsogsb01-handmade-sadeli-work-wooden-octagonal-box-88598"
+      ],
+      "craftCategory": {
+        "gu": "સુરતનું સાદેલી કામ",
+        "en": "Surat sadeli work"
+      },
+      "craft": "lp-sadeli"
+    },
+    {
+      "id": "gg-sadeli-dryfruit-box",
+      "name": {
+        "gu": "સાદેલી કામનો સૂકા મેવાનો ડબ્બો",
+        "en": "Sadeli work dry-fruit box"
+      },
+      "location": {
+        "gu": "સુરત",
+        "en": "Surat"
+      },
+      "description": {
+        "gu": "સાદેલી ભાતથી શણગારેલો લાકડાનો ડબ્બો, ૧૨ × ૯ × ૨.૩ ઇંચ; ઘરેણાં કે ભેટ માટે પણ.",
+        "en": "A wooden box decorated with sadeli inlay, 12 × 9 × 2.3 inches, also for jewellery or gifts."
+      },
+      "materials": [
+        {
+          "gu": "લાકડું",
+          "en": "Wood"
+        }
+      ],
+      "makingProcess": {
+        "gu": "પાતળી સળીઓને ભૌમિતિક ભાતમાં ગોઠવીને લાકડા પર જડવામાં આવે છે.",
+        "en": "Thin strips are fitted together in geometric patterns and inlaid on wood."
+      },
+      "price": {
+        "gu": "₹૩,૧૫૧, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૬,૩૦૧). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹3,151 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹6,301). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 3151,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcnscb02-handmade-sadeli-work-decorative-dryfruit-wooden-box-210641"
+      ],
+      "craftCategory": {
+        "gu": "સુરતનું સાદેલી કામ",
+        "en": "Surat sadeli work"
+      },
+      "craft": "lp-sadeli"
+    },
+    {
+      "id": "gg-agate-bowl",
+      "name": {
+        "gu": "અકીકનો વાટકો",
+        "en": "Agate stone bowl"
+      },
+      "location": {
+        "gu": "ખંભાત",
+        "en": "Khambhat"
+      },
+      "description": {
+        "gu": "કુદરતી અકીકમાંથી ઘડેલો ચમકદાર વાટકો, ૬ ઇંચ વ્યાસ અને ૩ ઇંચ ઊંચો. કુદરતી પથ્થર હોવાથી દરેકનો રંગ અને ભાત જુદાં.",
+        "en": "A polished bowl carved from natural agate, 6 inches across and 3 inches high. Being natural stone, each one differs in colour and pattern."
+      },
+      "materials": [
+        {
+          "gu": "અકીક",
+          "en": "Agate"
+        }
+      ],
+      "makingProcess": {
+        "gu": "ખાણો અને નદીપટમાંથી મળેલા અકીકને ખંભાતના કારીગરો કાપીને, ઘસીને ચમકાવે છે.",
+        "en": "Agate gathered from mines and riverbeds is cut, ground and polished by the artisans of Khambhat."
+      },
+      "price": {
+        "gu": "₹૫,૬૭૦, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૧૧,૩૪૦). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹5,670 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹11,340). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 5670,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcab02-handcrafted-natural-agate-stone-bowl-210504"
+      ],
+      "craftCategory": {
+        "gu": "ખંભાતના અકીક",
+        "en": "Agates of Khambhat"
+      },
+      "craft": "lp-khambhat-agate"
+    },
+    {
+      "id": "gg-agate-candle-holder",
+      "name": {
+        "gu": "અકીકનું મીણબત્તી સ્ટેન્ડ",
+        "en": "Agate candle holder"
+      },
+      "location": {
+        "gu": "ખંભાત",
+        "en": "Khambhat"
+      },
+      "description": {
+        "gu": "સોનેરી કિનારવાળું, અષ્ટકોણ અકીકનું મીણબત્તી સ્ટેન્ડ, ૩ ઇંચ વ્યાસ.",
+        "en": "An eight-sided agate candle holder with gold-edged rim, 3 inches across."
+      },
+      "materials": [
+        {
+          "gu": "અકીક",
+          "en": "Agate"
+        }
+      ],
+      "makingProcess": {
+        "gu": "ખાણો અને નદીપટમાંથી મળેલા અકીકને ખંભાતના કારીગરો કાપીને, ઘસીને ચમકાવે છે.",
+        "en": "Agate gathered from mines and riverbeds is cut, ground and polished by the artisans of Khambhat."
+      },
+      "price": {
+        "gu": "₹૪૯૧, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૫૪૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹491 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹546). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 491,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcach01-handcrafted-natural-agate-stone-candle-holder-204795"
+      ],
+      "craftCategory": {
+        "gu": "ખંભાતના અકીક",
+        "en": "Agates of Khambhat"
+      },
+      "craft": "lp-khambhat-agate"
+    },
+    {
+      "id": "gg-tangaliya-kurta-material",
+      "name": {
+        "gu": "પુરુષોના ઝભ્ભા માટે ટાંગલિયા કાપડ",
+        "en": "Tangaliya cotton kurta material (men's)"
+      },
+      "location": {
+        "gu": "સુરેન્દ્રનગર જિલ્લો",
+        "en": "Surendranagar district"
+      },
+      "description": {
+        "gu": "ઝભ્ભો સીવવા માટે હાથવણાટનું ટાંગલિયા સુતરાઉ કાપડ, ૨.૮ મીટર × ૦.૯૫ મીટર.",
+        "en": "Handwoven Tangaliya cotton for stitching a kurta, 2.8 m × 0.95 m."
+      },
+      "materials": [
+        {
+          "gu": "સુતર",
+          "en": "Cotton"
+        }
+      ],
+      "makingProcess": {
+        "gu": "વણાટ વખતે તાણાના તાર પર વધારાની ગાંઠો વાળીને ટપકાંની ભાત બનાવાય છે.",
+        "en": "Extra knots are twisted onto the warp while weaving, to make the dotted motifs."
+      },
+      "price": {
+        "gu": "₹૧,૩૩૮, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૧,૯૧૧). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹1,338 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹1,911). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 1338,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcmtkm03-handwoven-men-s-tangaliya-cotton-kurta-material-221048"
+      ],
+      "craftCategory": {
+        "gu": "ટાંગલિયા",
+        "en": "Tangaliya"
+      },
+      "craft": "lp-tangaliya"
+    },
+    {
+      "id": "gg-mata-ni-pachedi-framed",
+      "name": {
+        "gu": "ફ્રેમવાળી માતાની પછેડી",
+        "en": "Framed Mata ni pachedi"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "description": {
+        "gu": "સુતરાઉ કાપડ પર કુદરતી રંગોથી હાથે દોરેલી પછેડી, ફ્રેમ સાથે, ૫૦ × ૪૦ સેમી.",
+        "en": "Hand-painted in natural pigments on cotton, framed, 50 × 40 cm."
+      },
+      "materials": [
+        {
+          "gu": "સુતરાઉ કાપડ",
+          "en": "Cotton"
+        },
+        {
+          "gu": "કુદરતી રંગો",
+          "en": "Natural pigments"
+        }
+      ],
+      "makingProcess": {
+        "gu": "સુતરાઉ કાપડ પર કુદરતી રંગોથી દેવીનાં ચિત્રો પગલે પગલે દોરાય છે.",
+        "en": "The goddess and her stories are painted on cotton step by step in natural colours."
+      },
+      "price": {
+        "gu": "₹૪,૯૪૩, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૫,૪૯૨). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹4,943 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹5,492). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 4943,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggchmpf01-handpainted-mata-ni-pacchedi-with-frame-173078"
+      ],
+      "craftCategory": {
+        "gu": "માતાની પછેડી",
+        "en": "Mata ni pachedi"
+      },
+      "craft": "lp-mata-ni-pachedi"
+    },
+    {
+      "id": "gg-mata-ni-pachedi",
+      "name": {
+        "gu": "માતાની પછેડી (કથ્થાઈ, વાદળી, સફેદ)",
+        "en": "Mata ni pachedi in brown, blue and off-white"
+      },
+      "location": {
+        "gu": "અમદાવાદ",
+        "en": "Ahmedabad"
+      },
+      "description": {
+        "gu": "કથ્થાઈ, વાદળી અને સફેદ રંગની હાથે દોરેલી પછેડી, ૧૫.૫ × ૧૯ ઇંચ, ફ્રેમ વગર.",
+        "en": "A hand-painted pachedi in brown, blue and off-white, 15.5 × 19 inches, unframed."
+      },
+      "materials": [
+        {
+          "gu": "સુતરાઉ કાપડ",
+          "en": "Cotton"
+        }
+      ],
+      "makingProcess": {
+        "gu": "સુતરાઉ કાપડ પર કુદરતી રંગોથી દેવીનાં ચિત્રો પગલે પગલે દોરાય છે.",
+        "en": "The goddess and her stories are painted on cotton step by step in natural colours."
+      },
+      "price": {
+        "gu": "₹૨,૯૪૦, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૫,૮૮૦). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹2,940 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹5,880). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 2940,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcmnp01-handmade-mata-ni-pachedi-88756"
+      ],
+      "craftCategory": {
+        "gu": "માતાની પછેડી",
+        "en": "Mata ni pachedi"
+      },
+      "craft": "lp-mata-ni-pachedi"
+    },
+    {
+      "id": "gg-pithora-sun-moon",
+      "name": {
+        "gu": "સૂરજ-ચંદ્રનું પિઠોરા ચિત્ર",
+        "en": "Sun and moon Pithora painting"
+      },
+      "location": {
+        "gu": "છોટા ઉદેપુર જિલ્લો",
+        "en": "Chhota Udepur district"
+      },
+      "description": {
+        "gu": "જાડા કાગળ પર દોરેલું પિઠોરા ચિત્ર, ૨૨.૫ × ૧૭ ઇંચ, ફ્રેમ વગર.",
+        "en": "A Pithora painting on thick art paper, 22.5 × 17 inches, unframed."
+      },
+      "materials": [
+        {
+          "gu": "જાડો કાગળ",
+          "en": "Thick art paper"
+        },
+        {
+          "gu": "શાહી અને એક્રેલિક રંગ",
+          "en": "Ink and acrylic colours"
+        }
+      ],
+      "makingProcess": {
+        "gu": "રાઠવા કલાકારો શુભ પ્રસંગે દોરાતી પિઠોરાની ભાત કાગળ પર ઉતારે છે.",
+        "en": "Rathwa artists bring the Pithora imagery, painted for auspicious occasions, onto paper."
+      },
+      "price": {
+        "gu": "₹૫૬૭, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૧,૨૬૦). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹567 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹1,260). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 567,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcspsmp030-handpainted-sun-moon-pithora-art-painting-88772"
+      ],
+      "craftCategory": {
+        "gu": "પિઠોરા ચિત્ર",
+        "en": "Pithora painting"
+      },
+      "craft": "lp-pithora"
+    },
+    {
+      "id": "gg-rogan-blue",
+      "name": {
+        "gu": "રોગાન ચિત્ર (વાદળી)",
+        "en": "Rogan painting, blue"
+      },
+      "location": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "description": {
+        "gu": "સુતરાઉ કાપડ પર દોરેલું રોગાન ચિત્ર, ૧૭ × ૨૪.૫ ઇંચ.",
+        "en": "A rogan painting on cotton, 17 × 24.5 inches."
+      },
+      "materials": [
+        {
+          "gu": "સુતરાઉ કાપડ",
+          "en": "Cotton"
+        },
+        {
+          "gu": "દિવેલના રોગાન રંગ",
+          "en": "Castor-oil rogan paste"
+        }
+      ],
+      "makingProcess": {
+        "gu": "દિવેલને બે દિવસ ઉકાળીને બનેલી ઘટ્ટ લૂગદીમાં રંગ ભેળવીને કાપડ પર સળીથી ભાત દોરાય છે.",
+        "en": "Colour mixed into a thick paste of castor oil boiled for two days is drawn onto cloth with a stick."
+      },
+      "price": {
+        "gu": "₹૪,૮૭૩, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૫,૭૩૩). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹4,873 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹5,733). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 4873,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggchrp07-handmade-rogan-painting-blue-104986"
+      ],
+      "craftCategory": {
+        "gu": "કચ્છનું રોગાન",
+        "en": "Kutch rogan art"
+      },
+      "craft": "lp-kutch-rogan"
+    },
+    {
+      "id": "gg-rogan-green",
+      "name": {
+        "gu": "રોગાન ચિત્ર (લીલું)",
+        "en": "Rogan painting, green"
+      },
+      "location": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "description": {
+        "gu": "સુતરાઉ કાપડ પર દોરેલું રોગાન ચિત્ર, ૨૫ × ૧૪ ઇંચ.",
+        "en": "A rogan painting on cotton, 25 × 14 inches."
+      },
+      "materials": [
+        {
+          "gu": "સુતરાઉ કાપડ",
+          "en": "Cotton"
+        },
+        {
+          "gu": "દિવેલના રોગાન રંગ",
+          "en": "Castor-oil rogan paste"
+        }
+      ],
+      "makingProcess": {
+        "gu": "દિવેલને બે દિવસ ઉકાળીને બનેલી ઘટ્ટ લૂગદીમાં રંગ ભેળવીને કાપડ પર સળીથી ભાત દોરાય છે.",
+        "en": "Colour mixed into a thick paste of castor oil boiled for two days is drawn onto cloth with a stick."
+      },
+      "price": {
+        "gu": "₹૫,૪૫૩, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૬,૪૧૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹5,453 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹6,416). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 5453,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggchrp24-handmade-rogan-painting-green-167331"
+      ],
+      "craftCategory": {
+        "gu": "કચ્છનું રોગાન",
+        "en": "Kutch rogan art"
+      },
+      "craft": "lp-kutch-rogan"
+    },
+    {
+      "id": "gg-kutchi-embroidered-toran",
+      "name": {
+        "gu": "કચ્છી ભરતકામનું તોરણ",
+        "en": "Kutchi embroidered door toran"
+      },
+      "location": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "description": {
+        "gu": "ભૌમિતિક ભાત અને ઝૂમખાંવાળું, રંગબેરંગી દોરાનું ભરતકામ કરેલું તોરણ, ૩૬ × ૧૨ ઇંચ.",
+        "en": "A door toran embroidered in many-coloured thread with geometric motifs and tassels, 36 × 12 inches."
+      },
+      "materials": [
+        {
+          "gu": "સુતરાઉ કાપડ",
+          "en": "Cotton"
+        }
+      ],
+      "makingProcess": {
+        "gu": "કાપડ પર રંગીન દોરાથી હાથે ભરતકામ અને ભાત ટાંકાય છે.",
+        "en": "Motifs are embroidered by hand on cloth with coloured thread."
+      },
+      "price": {
+        "gu": "₹૯૨૧, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૧,૦૨૪). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹921 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹1,024). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 921,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggckedt01-handcrafted-kutchi-embroidered-door-toran-219780"
+      ],
+      "craftCategory": {
+        "gu": "કચ્છી ભરતકામ",
+        "en": "Kutch embroidery"
+      },
+      "craft": "lp-kutch-embroidery"
+    },
+    {
+      "id": "gg-beaded-toran",
+      "name": {
+        "gu": "મોતી ભરતનું તોરણ",
+        "en": "Glass-bead toran"
+      },
+      "location": {
+        "gu": "ગુજરાત",
+        "en": "Gujarat"
+      },
+      "description": {
+        "gu": "કાચના મણકાની રંગબેરંગી ભાતવાળું તોરણ, ૪૧ × ૬.૫ ઇંચ.",
+        "en": "A door toran worked in coloured glass beads, 41 × 6.5 inches."
+      },
+      "materials": [
+        {
+          "gu": "કાચના મણકા",
+          "en": "Glass beads"
+        },
+        {
+          "gu": "સુતરાઉ કાપડ",
+          "en": "Cotton"
+        }
+      ],
+      "makingProcess": {
+        "gu": "દોરામાં કાચના મણકા પરોવીને ભાત બનાવાય છે; ગુજરાતમાં તે મોતી ભરત તરીકે ઓળખાય છે.",
+        "en": "Glass beads are strung on thread into patterns; in Gujarat this is known as moti bharat."
+      },
+      "price": {
+        "gu": "₹૩,૦૭૧, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૩,૪૧૨). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹3,071 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹3,412). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 3071,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcbwt13-handmade-glass-beaded-toran-door-hanging-204138"
+      ],
+      "craftCategory": {
+        "gu": "મોતી ભરત",
+        "en": "Beadwork (moti bharat)"
+      }
+    },
+    {
+      "id": "gg-warli-blue",
+      "name": {
+        "gu": "વારલી ચિત્ર (વાદળી)",
+        "en": "Warli painting, blue"
+      },
+      "location": {
+        "gu": "ડાંગ",
+        "en": "Dang"
+      },
+      "description": {
+        "gu": "ડાંગના કલાકારોનું કેનવાસ પર એક્રેલિક રંગે દોરેલું વારલી ચિત્ર, ૧૫ × ૨૨ ઇંચ, ફ્રેમ વગર.",
+        "en": "A Warli painting in acrylic on canvas by artists of the Dang, 15 × 22 inches, unframed."
+      },
+      "materials": [
+        {
+          "gu": "કેનવાસ",
+          "en": "Canvas"
+        },
+        {
+          "gu": "એક્રેલિક રંગ",
+          "en": "Acrylic colours"
+        }
+      ],
+      "makingProcess": {
+        "gu": "રેખા, વર્તુળ, ત્રિકોણ અને ચોરસથી આકૃતિઓ દોરાય છે.",
+        "en": "Figures are built from lines, circles, triangles and squares."
+      },
+      "price": {
+        "gu": "₹૩,૯૩૮, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૭,૮૭૫). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹3,938 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹7,875). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 3938,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/gshhdcl10-handmade-blue-warli-painting-88629"
+      ],
+      "craftCategory": {
+        "gu": "વારલી ચિત્ર",
+        "en": "Warli painting"
+      },
+      "craft": "lp-warli"
+    },
+    {
+      "id": "gg-warli-brown",
+      "name": {
+        "gu": "વારલી ચિત્ર (કથ્થાઈ)",
+        "en": "Warli painting, brown"
+      },
+      "location": {
+        "gu": "ડાંગ",
+        "en": "Dang"
+      },
+      "description": {
+        "gu": "કેનવાસ પર એક્રેલિક રંગે દોરેલું વારલી ચિત્ર, ૧૩ × ૧૭ ઇંચ, ફ્રેમ વગર.",
+        "en": "A Warli painting in acrylic on canvas, 13 × 17 inches, unframed."
+      },
+      "materials": [
+        {
+          "gu": "કેનવાસ",
+          "en": "Canvas"
+        },
+        {
+          "gu": "એક્રેલિક રંગ",
+          "en": "Acrylic colours"
+        }
+      ],
+      "makingProcess": {
+        "gu": "રેખા, વર્તુળ, ત્રિકોણ અને ચોરસથી આકૃતિઓ દોરાય છે.",
+        "en": "Figures are built from lines, circles, triangles and squares."
+      },
+      "price": {
+        "gu": "₹૫૫૧, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૧,૧૦૨). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹551 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹1,102). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 551,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/gshhdcl103-handmade-brown-warli-painting-88631"
+      ],
+      "craftCategory": {
+        "gu": "વારલી ચિત્ર",
+        "en": "Warli painting"
+      },
+      "craft": "lp-warli"
+    },
+    {
+      "id": "gg-single-ikat-patola-dupatta",
+      "name": {
+        "gu": "સિંગલ ઇકત પટોળાનો દુપટ્ટો",
+        "en": "Single ikat patola silk dupatta"
+      },
+      "location": {
+        "gu": "ગુજરાત",
+        "en": "Gujarat"
+      },
+      "description": {
+        "gu": "રેશમનો સિંગલ ઇકત પટોળાનો દુપટ્ટો, ૨.૪ મીટર × ૪૪ ઇંચ. દુકાન તે કયા ગામમાં વણાયો તે કહેતી નથી.",
+        "en": "A single ikat patola dupatta in silk, 2.4 m × 44 inches. The shop does not say where it was woven."
+      },
+      "materials": [
+        {
+          "gu": "રેશમ",
+          "en": "Silk"
+        }
+      ],
+      "makingProcess": {
+        "gu": "વણતાં પહેલાં રેશમના તાર પર ભાત મુજબ બાંધીને રંગાય છે; વણાટમાં એ ભાત ઊપસી આવે છે.",
+        "en": "The silk yarn is tied and dyed in the pattern before weaving, so the design appears as it is woven."
+      },
+      "price": {
+        "gu": "₹૩,૮૨૨, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૫,૪૬૦). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹3,822 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹5,460). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 3822,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcsipsd160-handloom-single-ikat-patola-silk-dupatta-221012"
+      ],
+      "craftCategory": {
+        "gu": "પટોળું",
+        "en": "Patola"
+      }
+    },
+    {
+      "id": "gg-single-ikat-patola-dupatta-small",
+      "name": {
+        "gu": "સિંગલ ઇકત પટોળાનો નાનો દુપટ્ટો",
+        "en": "Single ikat patola silk dupatta, shorter"
+      },
+      "location": {
+        "gu": "ગુજરાત",
+        "en": "Gujarat"
+      },
+      "description": {
+        "gu": "રેશમનો સિંગલ ઇકત પટોળાનો દુપટ્ટો, ૨.૧૫ મીટર × ૩૬ ઇંચ. દુકાન તે કયા ગામમાં વણાયો તે કહેતી નથી.",
+        "en": "A single ikat patola dupatta in silk, 2.15 m × 36 inches. The shop does not say where it was woven."
+      },
+      "materials": [
+        {
+          "gu": "રેશમ",
+          "en": "Silk"
+        }
+      ],
+      "makingProcess": {
+        "gu": "વણતાં પહેલાં રેશમના તાર પર ભાત મુજબ બાંધીને રંગાય છે; વણાટમાં એ ભાત ઊપસી આવે છે.",
+        "en": "The silk yarn is tied and dyed in the pattern before weaving, so the design appears as it is woven."
+      },
+      "price": {
+        "gu": "₹૨,૨૯૩, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૩,૨૭૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹2,293 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹3,276). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 2293,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcsipsd230-handloom-single-ikat-patola-silk-dupatta-221280"
+      ],
+      "craftCategory": {
+        "gu": "પટોળું",
+        "en": "Patola"
+      }
+    },
+    {
+      "id": "gg-semi-ikat-patola-saree",
+      "name": {
+        "gu": "સેમી ઇકત પટોળાની સાડી",
+        "en": "Semi ikat silk patola saree"
+      },
+      "location": {
+        "gu": "ગુજરાત",
+        "en": "Gujarat"
+      },
+      "description": {
+        "gu": "રેશમની સેમી ઇકત પટોળાની સાડી, ૫.૩ મીટર, બ્લાઉઝના કાપડ સાથે.",
+        "en": "A semi ikat patola saree in silk, 5.3 m, with a blouse piece."
+      },
+      "materials": [
+        {
+          "gu": "રેશમ",
+          "en": "Silk"
+        }
+      ],
+      "makingProcess": {
+        "gu": "વણતાં પહેલાં રેશમના તાર પર ભાત મુજબ બાંધીને રંગાય છે; વણાટમાં એ ભાત ઊપસી આવે છે.",
+        "en": "The silk yarn is tied and dyed in the pattern before weaving, so the design appears as it is woven."
+      },
+      "price": {
+        "gu": "₹૧૩,૬૦૮, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૧૭,૦૧૦). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹13,608 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹17,010). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 13608,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggchsikps08-hancrafted-semi-ikat-silk-patola-saree-227189"
+      ],
+      "craftCategory": {
+        "gu": "પટોળું",
+        "en": "Patola"
+      }
+    },
+    {
+      "id": "gg-single-ikat-patola-saree",
+      "name": {
+        "gu": "સિંગલ ઇકત પટોળાની સાડી",
+        "en": "Single ikat silk patola saree"
+      },
+      "location": {
+        "gu": "ગુજરાત",
+        "en": "Gujarat"
+      },
+      "description": {
+        "gu": "હાથશાળે વણેલી રેશમની સિંગલ ઇકત પટોળાની સાડી, ૫.૩ મીટર, બ્લાઉઝના કાપડ સાથે.",
+        "en": "A handloom single ikat patola saree in silk, 5.3 m, with a blouse piece."
+      },
+      "materials": [
+        {
+          "gu": "રેશમ",
+          "en": "Silk"
+        }
+      ],
+      "makingProcess": {
+        "gu": "વણતાં પહેલાં રેશમના તાર પર ભાત મુજબ બાંધીને રંગાય છે; વણાટમાં એ ભાત ઊપસી આવે છે.",
+        "en": "The silk yarn is tied and dyed in the pattern before weaving, so the design appears as it is woven."
+      },
+      "price": {
+        "gu": "₹૮,૯૩૦, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૧૨,૭૫૮). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹8,930 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹12,758). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 8930,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcspss100-handloom-single-ikat-silk-patola-saree-227237"
+      ],
+      "craftCategory": {
+        "gu": "પટોળું",
+        "en": "Patola"
+      }
+    },
+    {
+      "id": "gg-sankheda-dandiya",
+      "name": {
+        "gu": "સંખેડાના દાંડિયા (જોડ)",
+        "en": "Sankheda dandiya sticks (pair)"
+      },
+      "location": {
+        "gu": "વડોદરા જિલ્લો",
+        "en": "Vadodara district"
+      },
+      "description": {
+        "gu": "હાથે ચિત્ર દોરી લાખ ચડાવેલા લાકડાના દાંડિયાની જોડ, આશરે ૧૪ થી ૧૬ ઇંચ લાંબા; નવરાત્રિના રાસ માટે.",
+        "en": "A pair of hand-painted, lacquered wooden dandiya sticks, about 14 to 16 inches long, for Navratri raas."
+      },
+      "materials": [
+        {
+          "gu": "લાકડું",
+          "en": "Wood"
+        },
+        {
+          "gu": "લાખ",
+          "en": "Lacquer"
+        }
+      ],
+      "makingProcess": {
+        "gu": "ખરાદે ઉતારેલા લાકડા પર હાથે ચિત્ર દોરી લાખનો ચળકતો પડ ચડાવાય છે.",
+        "en": "Turned wood is hand-painted and finished with a glossy coat of lacquer."
+      },
+      "price": {
+        "gu": "₹૧૧૦ જોડના, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૧૨૩). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹110 a pair on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹123). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 110,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcwds01-handmade-wooden-sankheda-dandiya-stick-210458"
+      ],
+      "craftCategory": {
+        "gu": "સંખેડાનું લાખકામ",
+        "en": "Sankheda lacquer work"
+      },
+      "craft": "lp-sankheda-furniture"
+    },
+    {
+      "id": "gg-khadi-patchwork-stole",
+      "name": {
+        "gu": "ભરવાડ પેચવર્કવાળી ખાદીની ઓઢણી",
+        "en": "Khadi stole with Bharwad patchwork"
+      },
+      "location": {
+        "gu": "ગુજરાત",
+        "en": "Gujarat"
+      },
+      "description": {
+        "gu": "સફેદ ખાદીની ઓઢણી, ભરવાડ બહેનોના પેચવર્ક, નાના આભલા અને રંગીન ઝૂમખાં સાથે, ૧.૭૫ × ૦.૫ મીટર.",
+        "en": "An off-white khadi stole with patchwork in the Bharwad tradition, small mirrors and coloured tassels, 1.75 × 0.5 m."
+      },
+      "materials": [
+        {
+          "gu": "ખાદી",
+          "en": "Khadi"
+        }
+      ],
+      "makingProcess": {
+        "gu": "રંગબેરંગી કાપડના ટુકડા ભૌમિતિક આકારમાં કાપી મૂળ કાપડ પર ટાંકાય છે.",
+        "en": "Pieces of coloured cloth are cut into geometric shapes and sewn onto the base fabric."
+      },
+      "price": {
+        "gu": "₹૯૮૬, ગરવી ગુર્જરીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬; વેચાણ ભાવ, મૂળ ₹૧,૧૬૦). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત વેચનાર નક્કી કરશે.",
+        "en": "₹986 on Garvi Gurjari's shop (22 Dec 2026; a sale price, usually ₹1,160). The seller sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "garvi-gurjari",
+      "sellable": false,
+      "priceInr": 986,
+      "references": [
+        "Garvi Gurjari - https://garvigurjari.gujarat.gov.in/shop/ggcoks01-handcrafted-off-white-khadi-patch-work-stole-with-tassels-219691"
+      ],
+      "craftCategory": {
+        "gu": "ખાદી",
+        "en": "Khadi"
+      },
+      "craft": "lp-khadi"
+    },
+    {
+      "id": "vasant-chitara-monochrome-tree-of-life",
+      "name": {
+        "gu": "કાળી રેખાઓમાં જીવનવૃક્ષ",
+        "en": "Tree of Life in black line"
+      },
+      "craftCategory": {
+        "gu": "માતાની પછેડી",
+        "en": "Mata ni pachedi"
+      },
+      "location": {
+        "gu": "વાસણા, અમદાવાદ",
+        "en": "Vasna, Ahmedabad"
+      },
+      "description": {
+        "gu": "કોરા કાપડ પર ફક્ત કાળી રેખાઓથી દોરેલું જીવનવૃક્ષ: ડાળીઓ પર પંખી, એક બાજુ હરણ અને બીજી બાજુ સિંહ. ઓર્ડર પ્રમાણે બને છે.",
+        "en": "A Tree of Life drawn only in black line on unbleached cloth, with birds in the branches, deer on one side and a lion on the other. Made to order."
+      },
+      "materials": [
+        {
+          "gu": "કાપડ",
+          "en": "Cloth"
+        },
+        {
+          "gu": "કુદરતી રંગો",
+          "en": "Natural colours"
+        }
+      ],
+      "makingProcess": {
+        "gu": "સુતરાઉ કાપડ પર કુદરતી રંગોથી દેવીનાં ચિત્રો પગલે પગલે દોરાય છે.",
+        "en": "The goddess and her stories are painted on cotton step by step in natural colours."
+      },
+      "price": {
+        "gu": "₹૨૨,૦૦૦, મેમેરાકીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કલાકાર નક્કી કરશે.",
+        "en": "₹22,000 on MeMeraki's shop (22 Dec 2026). The artist sets the price once it is sold in the app."
+      },
+      "availability": "madeToOrder",
+      "artisan": "vasant-chitara",
+      "craft": "lp-mata-ni-pachedi",
+      "sellable": false,
+      "priceInr": 22000,
+      "references": [
+        "MeMeraki - https://www.memeraki.com/products/monochrome-tree-of-life-in-mata-ni-pachedi-by-vasant-manubhai-chitara"
+      ]
+    },
+    {
+      "id": "vasant-chitara-colourful-tree-of-life",
+      "name": {
+        "gu": "રંગીન જીવનવૃક્ષ અને બે બકરાં",
+        "en": "Coloured Tree of Life with two goats"
+      },
+      "craftCategory": {
+        "gu": "માતાની પછેડી",
+        "en": "Mata ni pachedi"
+      },
+      "location": {
+        "gu": "વાસણા, અમદાવાદ",
+        "en": "Vasna, Ahmedabad"
+      },
+      "description": {
+        "gu": "લાલ પૃષ્ઠભૂમિ પર ફીરોઝી, લીલા, પીળા અને નારંગી રંગનું ફૂલેલું જીવનવૃક્ષ, બંને બાજુ કૂદતાં બકરાં. ઓર્ડર પ્રમાણે બને છે.",
+        "en": "A flowering Tree of Life in turquoise, green, yellow and orange on a red ground, with a leaping goat on each side. Made to order."
+      },
+      "materials": [
+        {
+          "gu": "કાપડ",
+          "en": "Cloth"
+        },
+        {
+          "gu": "કુદરતી રંગો",
+          "en": "Natural colours"
+        }
+      ],
+      "makingProcess": {
+        "gu": "સુતરાઉ કાપડ પર કુદરતી રંગોથી દેવીનાં ચિત્રો પગલે પગલે દોરાય છે.",
+        "en": "The goddess and her stories are painted on cotton step by step in natural colours."
+      },
+      "price": {
+        "gu": "₹૨૪,૦૦૦, મેમેરાકીની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કલાકાર નક્કી કરશે.",
+        "en": "₹24,000 on MeMeraki's shop (22 Dec 2026). The artist sets the price once it is sold in the app."
+      },
+      "availability": "madeToOrder",
+      "artisan": "vasant-chitara",
+      "craft": "lp-mata-ni-pachedi",
+      "sellable": false,
+      "priceInr": 24000,
+      "references": [
+        "MeMeraki - https://www.memeraki.com/products/colourful-pigments-in-mata-ni-pachedi-by-vasant-manubhai-chitara"
+      ]
+    }
+  ]
+}
