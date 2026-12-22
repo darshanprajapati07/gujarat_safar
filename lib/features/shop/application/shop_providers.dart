@@ -10,6 +10,7 @@ import '../../../services/firebase/firebase_providers.dart';
 import '../../artisans/application/artisan_providers.dart';
 import '../../auth/application/auth_controller.dart';
 import '../../products/application/product_providers.dart';
+import '../data/sample_shop.dart';
 import '../data/shop_repository.dart';
 import '../domain/shop.dart';
 
@@ -25,9 +26,10 @@ final shopListingsProvider = FutureProvider.autoDispose<List<ProductItem>>((
   ref,
 ) async {
   ref.keepAlive();
-  final List<ProductItem> all = await ref
-      .watch(shopRepositoryProvider)
-      .listings();
+  final List<ProductItem> all = <ProductItem>[
+    ...await ref.watch(shopRepositoryProvider).listings(),
+    if (ref.watch(sampleModeProvider)) ...sampleItems,
+  ];
   return all.where((ProductItem p) => p.priceInr != null).toList()
     ..sort((ProductItem a, ProductItem b) {
       if (a.canBuy != b.canBuy) return a.canBuy ? -1 : 1;
@@ -38,9 +40,12 @@ final shopListingsProvider = FutureProvider.autoDispose<List<ProductItem>>((
 /// Items for sale of one craft or local product.
 final shopListingsForProvider = FutureProvider.autoDispose
     .family<List<ProductItem>, String>((ref, cultureId) async {
-      final List<ProductItem> all = await ref
-          .watch(shopRepositoryProvider)
-          .listingsFor(cultureId);
+      final List<ProductItem> all = <ProductItem>[
+        ...await ref.watch(shopRepositoryProvider).listingsFor(cultureId),
+        if (ref.watch(sampleModeProvider))
+          for (final ProductItem p in sampleItems)
+            if (p.craft?.id == cultureId) p,
+      ];
       return all.where((ProductItem p) => p.priceInr != null).toList();
     });
 

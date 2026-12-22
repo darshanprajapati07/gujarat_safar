@@ -6873,4 +6873,15 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bzOpen => 'Open the Haat bazaar';
+
+  @override
+  String get shopSampleMode => 'Show sample items';
+
+  @override
+  String get shopSampleModeHelp =>
+      '12 sample items to try the Haat bazaar. They are not real, are only on this phone, and cannot be ordered.';
+
+  @override
+  String get shopSampleNoOrder =>
+      'These are sample items, so no order can be placed. Every step up to here works as it does for a real order.';
 }

@@ -11881,6 +11881,24 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'હાટ બજાર ખોલો'**
   String get bzOpen;
+
+  /// No description provided for @shopSampleMode.
+  ///
+  /// In gu, this message translates to:
+  /// **'નમૂનાની વસ્તુઓ બતાવો'**
+  String get shopSampleMode;
+
+  /// No description provided for @shopSampleModeHelp.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાટ બજાર ચકાસવા માટે ૧૨ નમૂનાની વસ્તુઓ. તે સાચી નથી, ફક્ત આ ફોન પર છે અને તેનો ઓર્ડર આપી શકાતો નથી.'**
+  String get shopSampleModeHelp;
+
+  /// No description provided for @shopSampleNoOrder.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ નમૂનાની વસ્તુઓ છે, તેથી ઓર્ડર આપી શકાતો નથી. અહીં સુધીનાં બધાં પગલાં સાચા ઓર્ડર જેવાં જ છે.'**
+  String get shopSampleNoOrder;
 }
 
 class _AppLocalizationsDelegate

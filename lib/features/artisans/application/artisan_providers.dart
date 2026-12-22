@@ -7,6 +7,7 @@ import '../data/empty_artisan_repository.dart';
 import '../domain/artisan_repository.dart';
 import '../../../services/firebase/firebase_providers.dart';
 import '../data/firestore_artisan_repository.dart';
+import '../../shop/data/sample_shop.dart';
 
 final artisanRepositoryProvider = Provider<ArtisanRepository>((ref) {
   if (!ref.watch(firebaseAvailableProvider)) {
@@ -33,5 +34,7 @@ final artisanDirectoryProvider = FutureProvider.autoDispose<List<ArtisanItem>>((
 
 final artisanItemProvider = FutureProvider.autoDispose
     .family<ArtisanItem?, String>(
-      (ref, id) => ref.watch(artisanRepositoryProvider).load(id),
+      (ref, id) async => id == sampleMakerId
+          ? (ref.watch(sampleModeProvider) ? sampleMaker : null)
+          : ref.watch(artisanRepositoryProvider).load(id),
     );

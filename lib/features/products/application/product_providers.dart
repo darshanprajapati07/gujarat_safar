@@ -5,6 +5,7 @@ import '../data/empty_product_repository.dart';
 import '../domain/product_repository.dart';
 import '../../../services/firebase/firebase_providers.dart';
 import '../data/firestore_product_repository.dart';
+import '../../shop/data/sample_shop.dart';
 
 final productRepositoryProvider = Provider<ProductRepository>((ref) {
   if (!ref.watch(firebaseAvailableProvider)) {
@@ -15,5 +16,7 @@ final productRepositoryProvider = Provider<ProductRepository>((ref) {
 
 final productItemProvider = FutureProvider.autoDispose
     .family<ProductItem?, String>(
-      (ref, id) => ref.watch(productRepositoryProvider).load(id),
+      (ref, id) async => isSampleId(id)
+          ? (ref.watch(sampleModeProvider) ? sampleItem(id) : null)
+          : ref.watch(productRepositoryProvider).load(id),
     );

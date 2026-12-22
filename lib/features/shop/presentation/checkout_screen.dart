@@ -16,6 +16,7 @@ import '../../../models/artisan_item.dart';
 import '../../auth/application/auth_controller.dart';
 import '../../festivals/presentation/festival_presentation.dart'
     show localDigits;
+import '../data/sample_shop.dart';
 import '../application/shop_providers.dart';
 import '../domain/shop.dart';
 import 'address_form.dart';
@@ -80,6 +81,8 @@ class _CheckoutScreenState extends ConsumerState<CheckoutScreen> {
     final Address? address = _address;
     final PaymentMethod? method = _method;
     if (user == null || address == null || method == null) return;
+    // Never send a sample item to the database.
+    if (group.items.any((CartItem i) => isSampleId(i.product.id))) return;
     final AppLocalizations l10n = AppLocalizations.of(context);
     final String lang = Localizations.localeOf(context).languageCode;
     setState(() {
@@ -200,7 +203,34 @@ class _CheckoutScreenState extends ConsumerState<CheckoutScreen> {
               AppSpacing.screenHorizontal,
               AppSpacing.xl,
             ),
-            children: <Widget>[page],
+            children: <Widget>[
+              if (group.sellerId == sampleMakerId)
+                Container(
+                  margin: const EdgeInsets.only(bottom: AppSpacing.sm),
+                  padding: const EdgeInsets.all(AppSpacing.sm),
+                  decoration: BoxDecoration(
+                    color: AppColors.lightGold,
+                    borderRadius: BorderRadius.circular(AppRadius.small),
+                    border: Border.all(color: AppColors.gold),
+                  ),
+                  child: Row(
+                    children: <Widget>[
+                      const Icon(
+                        Icons.science_outlined,
+                        color: AppColors.maroon,
+                      ),
+                      const SizedBox(width: AppSpacing.xs),
+                      Expanded(
+                        child: Text(
+                          AppLocalizations.of(context).shopSampleNoOrder,
+                          style: AppTextStyles.bodySmall,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              page,
+            ],
           ),
         ),
         SafeArea(
@@ -230,7 +260,11 @@ class _CheckoutScreenState extends ConsumerState<CheckoutScreen> {
                   )
                 else
                   FilledButton.icon(
-                    onPressed: canNext ? () => _place(group) : null,
+                    // Sample items go through every step but are never
+                    // sent to the database.
+                    onPressed: canNext && group.sellerId != sampleMakerId
+                        ? () => _place(group)
+                        : null,
                     icon: _placing
                         ? const SizedBox.square(
                             dimension: 16,
