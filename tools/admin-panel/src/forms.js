@@ -188,6 +188,21 @@ const BY_COL = {
     names: { featured: 'Recommended by the team', about: 'Meaning and story', audioUrl: 'Recording', imageUrl: 'Cover photo', imageDescription: 'Cover photo description' },
     hints: { audioUrl: 'An .mp3, .m4a or .ogg file. Only recordings we have permission to use.', featured: 'Marks a song the team recommends.' },
   },
+  regions: {
+    names: {
+      tagline: 'One line about the region', grouping: 'Which districts, and why', land: 'The land (paragraphs)',
+      rivers: 'Rivers', nature: 'Wildlife and protected areas', history: 'Through the ages (timeline)',
+      speech: 'Language and dialects (paragraphs)', facts: 'Did you know', districts: 'Districts',
+      places: 'Places to show first', crafts: 'Traditions to show first',
+    },
+    hints: {
+      grouping: 'Gujarat has no official regions. Say which districts this page counts, and that the grouping is customary.',
+      history: 'Oldest first. Each step: when (e.g. "c. 940–1244"), then what happened, from a source.',
+      districts: 'Name, headquarters, date formed, area (km²) and 2011 Census population, from a source. The map point is the headquarters town.',
+      places: 'Optional. The page already lists every published place, heritage site, festival and craft of this region.',
+      references: 'One link per line. Every fact on the page must come from one of these.',
+    },
+  },
   stalls: {
     names: { featured: 'Show first', name: 'Name of the stall or shop', story: 'Its story' },
     hints: { featured: 'Shows this stall before the others.' },
@@ -214,6 +229,8 @@ const GROUPS = [
   ['Product details', LP_FIELDS, 'culture'],
   ['Person or book', PS_FIELDS, 'culture'],
   ['Folk tale', ST_FIELDS, 'stories'],
+  ['About the region', ['tagline', 'intro', 'grouping', 'land', 'rivers', 'nature', 'history', 'speech', 'facts'], 'regions'],
+  ['Districts', ['districts'], 'regions'],
   ['Recording and permission', ['audioUrl', 'durationSeconds', 'rightsNote', 'downloadable'], 'tracks'],
   ['Song details', ['album', 'releaseYear', 'recordingYear', 'traditional', 'live', 'lyricist', 'composer',
     'place', 'language', 'instruments', 'lyrics']],
@@ -513,6 +530,100 @@ function youtubeW() {
 }
 
 /** Ingredients: name, how much, and optionally which part of the recipe. */
+/** A timeline: when, then what happened, in both languages. */
+function stepsW() {
+  const box = h('div', { class: 'images' });
+  const rows = [];
+  const add = (v = {}) => {
+    const wg = h('input', { type: 'text', placeholder: 'ક્યારે, દા.ત. ઈ.સ. ૯૪૦–૧૨૪૪' });
+    const we = h('input', { type: 'text', placeholder: 'When, e.g. c. 940–1244' });
+    const gu = h('textarea', { rows: 2, placeholder: 'શું થયું (ગુજરાતી)' });
+    const en = h('textarea', { rows: 2, placeholder: 'What happened (English)' });
+    const row = { wg, we, gu, en };
+    const el = h('div', { class: 'imgrow' }, h('div', {},
+      h('div', { class: 'row' }, wg, we),
+      h('div', { class: 'row' }, gu, en, h('button', {
+        type: 'button',
+        class: 'btn small ghost danger',
+        onclick: () => { rows.splice(rows.indexOf(row), 1); el.remove(); },
+      }, 'Remove'))));
+    wg.value = (v.when && v.when.gu) || '';
+    we.value = (v.when && v.when.en) || '';
+    gu.value = v.gu || '';
+    en.value = v.en || '';
+    rows.push(row);
+    box.append(el);
+  };
+  return {
+    el: h('div', {}, box, h('button', { type: 'button', class: 'btn small ghost', onclick: () => add() }, '+ Add a step')),
+    get() {
+      const out = rows.filter((r) => [r.wg, r.we, r.gu, r.en].some((i) => i.value.trim())).map((r) => {
+        const v = { gu: r.gu.value.trim(), when: { gu: r.wg.value.trim() } };
+        if (r.en.value.trim()) v.en = r.en.value.trim();
+        if (r.we.value.trim()) v.when.en = r.we.value.trim();
+        return v;
+      });
+      return out.length ? out : undefined;
+    },
+    set(v) { box.replaceChildren(); rows.length = 0; (v || []).forEach(add); },
+  };
+}
+
+/** Districts: name, headquarters, date formed, size and map point. */
+function districtsW() {
+  const box = h('div', { class: 'images' });
+  const rows = [];
+  const num = (ph, step = '1') => h('input', { type: 'number', min: '0', step, placeholder: ph });
+  const add = (v = {}) => {
+    const gu = h('input', { type: 'text', placeholder: 'જિલ્લો, દા.ત. કચ્છ' });
+    const en = h('input', { type: 'text', placeholder: 'District, e.g. Kutch' });
+    const hg = h('input', { type: 'text', placeholder: 'મુખ્ય મથક, દા.ત. ભુજ' });
+    const he = h('input', { type: 'text', placeholder: 'Headquarters, e.g. Bhuj' });
+    const formed = h('input', { type: 'date', title: 'Date formed' });
+    const area = num('Area, km²');
+    const people = num('People, 2011 Census');
+    const lat = num('Map: latitude', 'any');
+    const lng = num('Map: longitude', 'any');
+    const row = { gu, en, hg, he, formed, area, people, lat, lng };
+    const el = h('div', { class: 'imgrow' }, h('div', {},
+      h('div', { class: 'row' }, gu, en),
+      h('div', { class: 'row' }, hg, he, formed),
+      h('div', { class: 'row' }, area, people, lat, lng, h('button', {
+        type: 'button',
+        class: 'btn small ghost danger',
+        onclick: () => { rows.splice(rows.indexOf(row), 1); el.remove(); },
+      }, 'Remove'))));
+    gu.value = v.gu || '';
+    en.value = v.en || '';
+    hg.value = (v.hq && v.hq.gu) || '';
+    he.value = (v.hq && v.hq.en) || '';
+    formed.value = v.formed || '';
+    area.value = v.areaKm2 ?? '';
+    people.value = v.people2011 ?? '';
+    lat.value = v.lat ?? '';
+    lng.value = v.lng ?? '';
+    rows.push(row);
+    box.append(el);
+  };
+  return {
+    el: h('div', {}, box, h('button', { type: 'button', class: 'btn small ghost', onclick: () => add() }, '+ Add a district')),
+    get() {
+      const out = rows.filter((r) => [r.gu, r.en].some((i) => i.value.trim())).map((r) => {
+        const v = { gu: r.gu.value.trim() };
+        if (r.en.value.trim()) v.en = r.en.value.trim();
+        if (r.hg.value.trim()) v.hq = r.he.value.trim() ? { gu: r.hg.value.trim(), en: r.he.value.trim() } : { gu: r.hg.value.trim() };
+        if (r.formed.value) v.formed = r.formed.value;
+        if (r.area.value !== '') v.areaKm2 = Number(r.area.value);
+        if (r.people.value !== '') v.people2011 = Number(r.people.value);
+        if (r.lat.value !== '' && r.lng.value !== '') { v.lat = Number(r.lat.value); v.lng = Number(r.lng.value); }
+        return v;
+      });
+      return out.length ? out : undefined;
+    },
+    set(v) { box.replaceChildren(); rows.length = 0; (v || []).forEach(add); },
+  };
+}
+
 function amountsW() {
   const box = h('div', { class: 'images' });
   const rows = [];
@@ -780,6 +891,8 @@ function make(name, type, ctx) {
     if (type === 'pastYear') return intW(true, 1);
     if (type === 'lat' || type === 'lng' || type === 'num') return degW();
     if (type === 'amounts') return amountsW();
+    if (type === 'steps') return stepsW();
+    if (type === 'districts') return districtsW();
     if (type === 'ints') return intsW();
     if (type === 'bool') return boolW(name, ctx.label(name));
     if (type === 'date') return dateW();

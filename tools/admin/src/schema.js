@@ -182,13 +182,25 @@ const manyOf = (...values) => ({ manyOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
 // 'int', 'count' (a whole number from 0), 'ints' (list), 'num' (a positive number, decimals allowed), 'year' (1900 to this year), 'histYear' (500 to this year), 'founded' (a year from 1500), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
-// 'paras' (texts, up to 3000), 'youtube' ([{url, by, title?}]), 'amounts' ([{gu, en?, qty?, qtyTo?, unit?, part?}]), oneOf, manyOf (a list of choices), ref, refs.
+// 'paras' (texts, up to 3000), 'youtube' ([{url, by, title?}]), 'amounts' ([{gu, en?, qty?, qtyTo?, unit?, part?}]),
+// 'steps' ([{when: {gu, en?}, gu, en?}], a timeline), 'districts' ([{gu, en?, hq?, formed?, areaKm2?, people2011?, lat?, lng?}]),
+// oneOf, manyOf (a list of choices), ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
   regions: {
     kind: null,
     fields: {
+      tagline: 'text',
       intro: 'text',
+      grouping: 'text',
+      land: 'paras',
+      rivers: 'texts',
+      nature: 'texts',
+      history: 'steps',
+      speech: 'paras',
+      facts: 'texts',
+      districts: 'districts',
+      references: 'strs',
       places: refs('place'),
       crafts: refs('culture'),
       artisans: refs('artisan'),

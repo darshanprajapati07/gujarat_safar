@@ -254,6 +254,56 @@ function checkAmount(v, path, errors) {
   return out;
 }
 
+/** One step of a timeline: when, and what happened. */
+function checkStep(v, path, errors) {
+  if (!isObj(v)) {
+    errors.push(`${path}: must look like {"when": {"gu": "...", "en": "..."}, "gu": "...", "en": "..."}`);
+    return undefined;
+  }
+  const { when, ...text } = v;
+  const out = checkText(text, path, errors);
+  const w = checkText(when, `${path}.when`, errors);
+  if (!out || !w) return undefined;
+  out.when = w;
+  return out;
+}
+
+const isCount = (x) => Number.isInteger(x) && x >= 0 && x < 1e9;
+
+/** One district: its name, headquarters, when it was formed, its size. */
+function checkDistrict(v, path, errors) {
+  if (!isObj(v)) {
+    errors.push(`${path}: must look like {"gu": "કચ્છ", "en": "Kutch", "hq": {"gu": "ભુજ", "en": "Bhuj"}}`);
+    return undefined;
+  }
+  const { hq, formed, areaKm2, people2011, lat, lng, ...name } = v;
+  const out = checkText(name, path, errors);
+  if (!out) return undefined;
+  if (hq !== undefined) {
+    const t = checkText(hq, `${path}.hq`, errors);
+    if (t) out.hq = t;
+  }
+  if (formed !== undefined) {
+    const m = typeof formed === 'string' && /^(\d{4})-(\d{2})-(\d{2})$/.exec(formed);
+    const d = m && new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+    if (d && d.getUTCMonth() === +m[2] - 1 && +m[1] >= 1900 && d <= new Date()) out.formed = formed;
+    else errors.push(`${path}.formed: must be a past date written YYYY-MM-DD`);
+  }
+  for (const [k, x] of [['areaKm2', areaKm2], ['people2011', people2011]]) {
+    if (x === undefined) continue;
+    if (isCount(x) && x > 0) out[k] = x;
+    else errors.push(`${path}.${k}: must be a whole number above 0`);
+  }
+  if ((lat === undefined) !== (lng === undefined)) errors.push(`${path}: give both lat and lng, or neither`);
+  else if (lat !== undefined) {
+    if (typeof lat === 'number' && lat >= 20 && lat <= 25 && typeof lng === 'number' && lng >= 68 && lng <= 75) {
+      out.lat = lat;
+      out.lng = lng;
+    } else errors.push(`${path}: lat and lng must be inside Gujarat`);
+  }
+  return out;
+}
+
 function checkField(type, v, path, errors) {
   if (typeof type === 'string') {
     switch (type) {
@@ -353,6 +403,10 @@ function checkField(type, v, path, errors) {
         return checkList(v, path, errors, (x, p) => checkYoutube(x, p, errors));
       case 'amounts':
         return checkList(v, path, errors, (x, p) => checkAmount(x, p, errors));
+      case 'steps':
+        return checkList(v, path, errors, (x, p) => checkStep(x, p, errors));
+      case 'districts':
+        return checkList(v, path, errors, (x, p) => checkDistrict(x, p, errors));
       default:
         throw new Error(`schema bug: unknown type ${type}`);
     }

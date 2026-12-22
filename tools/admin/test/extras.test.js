@@ -369,3 +369,24 @@ test('shop: a contact may carry the UPI ID and workshop address', async () => {
   assert.equal(pub.upi, 'maker@okbank');
   assert.equal(pub.address, 'Test street, Test village');
 });
+
+test('regions: a timeline step needs when and text; a district needs a name', () => {
+  const { validateDoc } = require('../src/validate');
+  const ok = validateDoc('regions', 'kutch', {
+    intro: { gu: 'પરિચય' },
+    history: [{ when: { gu: '૧૦મી સદી', en: '10th century' }, gu: 'ઘટના', en: 'Event' }],
+    districts: [{ gu: 'કચ્છ', en: 'Kutch', hq: { gu: 'ભુજ', en: 'Bhuj' }, formed: '1960-05-01', areaKm2: 45652, people2011: 2090313, lat: 23.25, lng: 69.67 }],
+    references: ['https://example.com/a'],
+  });
+  assert.deepEqual(ok.errors, []);
+  assert.equal(ok.clean.districts[0].hq.en, 'Bhuj');
+  assert.equal(ok.clean.history[0].when.en, '10th century');
+  const bad = validateDoc('regions', 'kutch', {
+    history: [{ gu: 'no when' }],
+    districts: [{ gu: 'x', formed: '2999-01-01' }, { gu: 'y', lat: 40, lng: 72 }, { gu: 'z', lat: 23 }, { gu: 'w', areaKm2: -3 }],
+  }).errors;
+  for (const want of ['history[0].when', 'districts[0].formed', 'districts[1]: lat', 'districts[2]: give both', 'districts[3].areaKm2']) {
+    assert.ok(bad.some((e) => e.includes(want)), want);
+  }
+  assert.ok(validateDoc('regions', 'gujarat', {}).errors.some((e) => e.includes('id must be one of')));
+});
