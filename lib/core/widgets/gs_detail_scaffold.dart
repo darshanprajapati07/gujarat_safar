@@ -27,6 +27,7 @@ class GSDetailScaffold extends StatelessWidget {
     this.shareSubject,
     this.onAddToTrip,
     this.suggestTarget,
+    this.bottomBar,
   });
 
   final Widget hero;
@@ -45,11 +46,15 @@ class GSDetailScaffold extends StatelessWidget {
   /// Adds "Suggest a correction to this page" at the bottom when given.
   final SuggestionTarget? suggestTarget;
 
+  /// Kept at the bottom of the screen, such as a buy bar.
+  final Widget? bottomBar;
+
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context);
     return Scaffold(
       backgroundColor: Colors.transparent,
+      bottomNavigationBar: bottomBar,
       body: CustomScrollView(
         slivers: <Widget>[
           SliverAppBar(

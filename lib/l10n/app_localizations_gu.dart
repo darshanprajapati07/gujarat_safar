@@ -6627,4 +6627,62 @@ class AppLocalizationsGu extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String shopBarFrom(String price) {
+    return '₹$priceથી';
+  }
+
+  @override
+  String shopBarMakers(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count કારીગરો વેચે છે',
+      one: '૧ કારીગર વેચે છે',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get shopBarNotYet => 'હજી વેચાણમાં નથી';
+
+  @override
+  String get shopBarNotYetBody => 'કહો કે તમારે જોઈએ છે, અમે કારીગર શોધીશું.';
+
+  @override
+  String get shopWantIt => 'મારે ખરીદવું છે';
+
+  @override
+  String get shopIMakeIt => 'હું આ બનાવું છું';
+
+  @override
+  String shopWantText(String name) {
+    return 'મારે $name ખરીદવું છે. કોઈ કારીગર એપમાં વેચે તો મને ગમશે.';
+  }
+
+  @override
+  String shopMakeText(String name) {
+    return 'હું $name બનાવું છું અને ગુજરાત સફરમાં વેચવા માંગું છું. મારું નામ, ગામ અને ફોન:';
+  }
+
+  @override
+  String get shopChooseTitle => 'કારીગર પસંદ કરો';
+
+  @override
+  String get shopChooseBody => 'દરેક કારીગરે પોતાની કિંમત નક્કી કરી છે.';
+
+  @override
+  String get shopSellHereTitle => 'તમે કારીગર છો?';
+
+  @override
+  String get shopSellHereBody =>
+      'તમારી વસ્તુ અહીં વેચો. કિંમત તમે નક્કી કરો, પૈસા સીધા તમને મળે, કોઈ કમિશન નહીં.';
+
+  @override
+  String get shopSellHere => 'અહીં વેચવા જોડાઓ';
+
+  @override
+  String get shopSellText =>
+      'હું કારીગર છું અને ગુજરાત સફરમાં મારી વસ્તુ વેચવા માંગું છું. મારું નામ, ગામ, શું બનાવું છું અને ફોન:';
 }

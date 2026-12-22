@@ -22,7 +22,15 @@ import 'suggest_widgets.dart';
 /// Send the team a correction to [target], or (without a target) a place,
 /// tradition or artisan to add. Needs a signed-in user.
 class SuggestScreen extends ConsumerStatefulWidget {
-  const SuggestScreen({super.key, this.target, this.initialKind});
+  const SuggestScreen({
+    super.key,
+    this.target,
+    this.initialKind,
+    this.initialText,
+  });
+
+  /// Words already written in the message (the user can change them).
+  final String? initialText;
 
   final SuggestionTarget? target;
 
@@ -37,7 +45,9 @@ class _SuggestScreenState extends ConsumerState<SuggestScreen> {
   final GlobalKey<FormState> _form = GlobalKey<FormState>();
   final TextEditingController _name = TextEditingController();
   final TextEditingController _place = TextEditingController();
-  final TextEditingController _text = TextEditingController();
+  late final TextEditingController _text = TextEditingController(
+    text: widget.initialText,
+  );
   final TextEditingController _source = TextEditingController();
   late SuggestionKind _kind = widget.target != null
       ? SuggestionKind.correction
@@ -61,12 +71,12 @@ class _SuggestScreenState extends ConsumerState<SuggestScreen> {
   /// Something typed that would be lost by leaving.
   bool get _dirty =>
       !_sent &&
-      <TextEditingController>[
-        _name,
-        _place,
-        _text,
-        _source,
-      ].any((TextEditingController c) => c.text.trim().isNotEmpty);
+      (<TextEditingController>[
+            _name,
+            _place,
+            _source,
+          ].any((TextEditingController c) => c.text.trim().isNotEmpty) ||
+          _text.text.trim() != (widget.initialText ?? '').trim());
 
   @override
   void initState() {

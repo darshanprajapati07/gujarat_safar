@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../shop/presentation/buy_bar.dart';
 import '../../../models/food_stall.dart';
 import '../../food/application/stall_providers.dart';
 import '../../food/presentation/stall_widgets.dart' show WhereToEat;
@@ -105,6 +106,7 @@ class CultureDetailView extends ConsumerWidget {
           .read(savedCultureIdsProvider.notifier)
           .toggle(item.id, title: item.title),
       body: _Body(item: item, banner: banner),
+      bottomBar: item.localProduct == null ? null : LpBuyBar(item: item),
     );
   }
 }

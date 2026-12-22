@@ -434,6 +434,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                       title: q['title'],
                     ),
               initialKind: SuggestionKind.values.asNameMap()[q['kind']],
+              initialText: q['text'],
             ),
           );
         },

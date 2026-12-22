@@ -6711,4 +6711,63 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String shopBarFrom(String price) {
+    return 'From ₹$price';
+  }
+
+  @override
+  String shopBarMakers(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count makers sell it',
+      one: '1 maker sells it',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get shopBarNotYet => 'Not on sale yet';
+
+  @override
+  String get shopBarNotYetBody =>
+      'Say you want it and we will look for a maker.';
+
+  @override
+  String get shopWantIt => 'I want to buy this';
+
+  @override
+  String get shopIMakeIt => 'I make this';
+
+  @override
+  String shopWantText(String name) {
+    return 'I want to buy $name. Please add a maker who sells it in the app.';
+  }
+
+  @override
+  String shopMakeText(String name) {
+    return 'I make $name and would like to sell it in Gujarat Safar. My name, village and phone:';
+  }
+
+  @override
+  String get shopChooseTitle => 'Choose a maker';
+
+  @override
+  String get shopChooseBody => 'Each maker sets their own price.';
+
+  @override
+  String get shopSellHereTitle => 'Are you a maker?';
+
+  @override
+  String get shopSellHereBody =>
+      'Sell your work here. You set the price, the money comes straight to you, no commission.';
+
+  @override
+  String get shopSellHere => 'Join to sell here';
+
+  @override
+  String get shopSellText =>
+      'I am a maker and would like to sell my work in Gujarat Safar. My name, village, what I make and phone:';
 }

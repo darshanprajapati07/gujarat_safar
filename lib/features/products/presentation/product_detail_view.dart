@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../shop/presentation/buy_bar.dart';
 import '../../../core/widgets/gs_network_image.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_spacing.dart';
@@ -96,6 +97,10 @@ class ProductDetailView extends ConsumerWidget {
         banner: banner,
         previewCommerce: previewCommerce,
       ),
+      // Kept in reach while reading: only for a verified item the maker sells.
+      bottomBar: ContentPolicy.canShowPrice(item.status) && item.canBuy
+          ? ProductBuyBar(product: item)
+          : null,
     );
   }
 }

@@ -11629,6 +11629,90 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'{count, plural, other{{count} પ્રકાર}}'**
   String savedKindsCount(int count);
+
+  /// No description provided for @shopBarFrom.
+  ///
+  /// In gu, this message translates to:
+  /// **'₹{price}થી'**
+  String shopBarFrom(String price);
+
+  /// No description provided for @shopBarMakers.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =1{૧ કારીગર વેચે છે} other{{count} કારીગરો વેચે છે}}'**
+  String shopBarMakers(int count);
+
+  /// No description provided for @shopBarNotYet.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી વેચાણમાં નથી'**
+  String get shopBarNotYet;
+
+  /// No description provided for @shopBarNotYetBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કહો કે તમારે જોઈએ છે, અમે કારીગર શોધીશું.'**
+  String get shopBarNotYetBody;
+
+  /// No description provided for @shopWantIt.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારે ખરીદવું છે'**
+  String get shopWantIt;
+
+  /// No description provided for @shopIMakeIt.
+  ///
+  /// In gu, this message translates to:
+  /// **'હું આ બનાવું છું'**
+  String get shopIMakeIt;
+
+  /// No description provided for @shopWantText.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારે {name} ખરીદવું છે. કોઈ કારીગર એપમાં વેચે તો મને ગમશે.'**
+  String shopWantText(String name);
+
+  /// No description provided for @shopMakeText.
+  ///
+  /// In gu, this message translates to:
+  /// **'હું {name} બનાવું છું અને ગુજરાત સફરમાં વેચવા માંગું છું. મારું નામ, ગામ અને ફોન:'**
+  String shopMakeText(String name);
+
+  /// No description provided for @shopChooseTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર પસંદ કરો'**
+  String get shopChooseTitle;
+
+  /// No description provided for @shopChooseBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક કારીગરે પોતાની કિંમત નક્કી કરી છે.'**
+  String get shopChooseBody;
+
+  /// No description provided for @shopSellHereTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે કારીગર છો?'**
+  String get shopSellHereTitle;
+
+  /// No description provided for @shopSellHereBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી વસ્તુ અહીં વેચો. કિંમત તમે નક્કી કરો, પૈસા સીધા તમને મળે, કોઈ કમિશન નહીં.'**
+  String get shopSellHereBody;
+
+  /// No description provided for @shopSellHere.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીં વેચવા જોડાઓ'**
+  String get shopSellHere;
+
+  /// No description provided for @shopSellText.
+  ///
+  /// In gu, this message translates to:
+  /// **'હું કારીગર છું અને ગુજરાત સફરમાં મારી વસ્તુ વેચવા માંગું છું. મારું નામ, ગામ, શું બનાવું છું અને ફોન:'**
+  String get shopSellText;
 }
 
 class _AppLocalizationsDelegate

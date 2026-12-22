@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../suggestions/domain/suggestion.dart';
 import '../../../core/router/app_routes.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_radius.dart';
@@ -223,6 +224,8 @@ class _ShopScreenState extends ConsumerState<ShopScreen> {
               ),
             ),
         ],
+        const SliverToBoxAdapter(child: SellHereCard()),
+        const SliverToBoxAdapter(child: SizedBox(height: AppSpacing.xxl)),
       ],
     );
   }
@@ -357,3 +360,81 @@ Widget _scrollCenter(Widget child) => LayoutBuilder(
     ),
   ),
 );
+
+/// An invitation for makers: their request reaches the team as a suggestion.
+class SellHereCard extends StatelessWidget {
+  const SellHereCard({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    return Container(
+      margin: const EdgeInsets.fromLTRB(
+        AppSpacing.screenHorizontal,
+        AppSpacing.md,
+        AppSpacing.screenHorizontal,
+        0,
+      ),
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(
+        color: AppColors.green,
+        borderRadius: AppRadius.cardBorder,
+        border: Border.all(color: AppColors.gold.withValues(alpha: 0.7)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          const GSCraftBand(pattern: CraftPattern.ajrakh, height: 10),
+          Padding(
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                const Icon(
+                  Icons.front_hand_outlined,
+                  color: AppColors.gold,
+                  size: 36,
+                ),
+                const SizedBox(width: AppSpacing.sm),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(
+                        l10n.shopSellHereTitle,
+                        style: AppTextStyles.title.copyWith(
+                          color: AppColors.warmWhite,
+                        ),
+                      ),
+                      const SizedBox(height: AppSpacing.xxs),
+                      Text(
+                        l10n.shopSellHereBody,
+                        style: AppTextStyles.body.copyWith(
+                          color: AppColors.lightGold,
+                        ),
+                      ),
+                      const SizedBox(height: AppSpacing.sm),
+                      FilledButton(
+                        style: FilledButton.styleFrom(
+                          backgroundColor: AppColors.gold,
+                          foregroundColor: AppColors.darkMaroon,
+                        ),
+                        onPressed: () => context.push(
+                          AppRoutes.suggestKind(
+                            SuggestionKind.artisan,
+                            text: l10n.shopSellText,
+                          ),
+                        ),
+                        child: Text(l10n.shopSellHere),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
