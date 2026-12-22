@@ -2,12 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../dev/artisan_detail_preview.dart';
-import '../../dev/culture_detail_preview.dart';
-import '../../dev/design_system_preview.dart';
-import '../../dev/product_detail_preview.dart';
-import '../../dev/story_detail_preview.dart';
-import '../../dev/video_detail_preview.dart';
 import '../../features/artisans/presentation/artisan_detail_screen.dart';
 import '../../features/auth/presentation/forgot_password_screen.dart';
 import '../../features/auth/presentation/login_screen.dart';
@@ -544,38 +538,6 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
           state,
           VideoDetailScreen(id: state.pathParameters['id']!),
         ),
-      ),
-
-      // Dev & preview routes
-      GoRoute(
-        path: AppRoutes.devArtisanPreview,
-        pageBuilder: (BuildContext context, GoRouterState state) =>
-            _fadePage(state, const ArtisanDetailPreview()),
-      ),
-      GoRoute(
-        path: AppRoutes.devProductPreview,
-        pageBuilder: (BuildContext context, GoRouterState state) =>
-            _fadePage(state, const ProductDetailPreview()),
-      ),
-      GoRoute(
-        path: AppRoutes.devStoryPreview,
-        pageBuilder: (BuildContext context, GoRouterState state) =>
-            _fadePage(state, const StoryDetailPreview()),
-      ),
-      GoRoute(
-        path: AppRoutes.devVideoPreview,
-        pageBuilder: (BuildContext context, GoRouterState state) =>
-            _fadePage(state, const VideoDetailPreview()),
-      ),
-      GoRoute(
-        path: AppRoutes.devCulturePreview,
-        pageBuilder: (BuildContext context, GoRouterState state) =>
-            _fadePage(state, const CultureDetailPreview()),
-      ),
-      GoRoute(
-        path: AppRoutes.designPreview,
-        pageBuilder: (BuildContext context, GoRouterState state) =>
-            _fadePage(state, const DesignSystemPreview()),
       ),
     ],
   );

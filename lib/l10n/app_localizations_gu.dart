@@ -6788,15 +6788,4 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get bzOpen => 'હાટ બજાર ખોલો';
-
-  @override
-  String get shopSampleMode => 'નમૂનાની વસ્તુઓ બતાવો';
-
-  @override
-  String get shopSampleModeHelp =>
-      'હાટ બજાર ચકાસવા માટે ૧૨ નમૂનાની વસ્તુઓ. તે સાચી નથી, ફક્ત આ ફોન પર છે અને તેનો ઓર્ડર આપી શકાતો નથી.';
-
-  @override
-  String get shopSampleNoOrder =>
-      'આ નમૂનાની વસ્તુઓ છે. બધાં પગલાં સાચા ઓર્ડર જેવાં જ છે, પણ છેલ્લે ઓર્ડર આપી શકાશે નહીં.';
 }

@@ -11,7 +11,6 @@ import '../application/locale_controller.dart';
 import 'widgets/profile_row.dart';
 import '../../../services/analytics/analytics_consent_controller.dart';
 import '../../../services/firebase/firebase_providers.dart';
-import '../../shop/data/sample_shop.dart';
 
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
@@ -68,18 +67,6 @@ class SettingsScreen extends ConsumerWidget {
               ),
             ],
           ),
-          if (sampleBuild) ...<Widget>[
-            const SizedBox(height: AppSpacing.xl),
-            SwitchListTile(
-              contentPadding: EdgeInsets.zero,
-              secondary: const Icon(Icons.science_outlined),
-              title: Text(l10n.shopSampleMode),
-              subtitle: Text(l10n.shopSampleModeHelp),
-              value: ref.watch(sampleModeProvider),
-              onChanged: (bool v) =>
-                  ref.read(sampleModeProvider.notifier).set(v),
-            ),
-          ],
           if (ref.watch(firebaseAvailableProvider)) ...<Widget>[
             const SizedBox(height: AppSpacing.xl),
             SwitchListTile(

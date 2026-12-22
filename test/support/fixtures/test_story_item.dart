@@ -1,9 +1,9 @@
-import '../models/featured_item.dart';
-import '../models/featured_kind.dart';
-import '../models/gallery_image.dart';
-import '../models/localized_text.dart';
-import '../models/story_item.dart';
-import '../models/verification_status.dart';
+import 'package:gujarat_safar/models/featured_item.dart';
+import 'package:gujarat_safar/models/featured_kind.dart';
+import 'package:gujarat_safar/models/gallery_image.dart';
+import 'package:gujarat_safar/models/localized_text.dart';
+import 'package:gujarat_safar/models/story_item.dart';
+import 'package:gujarat_safar/models/verification_status.dart';
 
 /// DEBUG ONLY. Placeholder story. It describes no real person or place.
 const StoryItem testStoryItem = StoryItem(

@@ -1,8 +1,9 @@
-import '../models/featured_item.dart';
-import '../models/featured_kind.dart';
-import '../models/localized_text.dart';
-import '../models/verification_status.dart';
-import '../models/video_item.dart';
+import 'package:gujarat_safar/models/featured_item.dart';
+import 'package:gujarat_safar/models/featured_kind.dart';
+import 'package:gujarat_safar/models/localized_text.dart';
+import 'package:gujarat_safar/models/verification_status.dart';
+import 'package:gujarat_safar/models/video_item.dart';
+
 import 'test_video_source.dart';
 
 /// DEBUG ONLY. Placeholder metadata around a sample clip. It describes no

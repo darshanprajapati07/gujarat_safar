@@ -2072,8 +2072,5 @@
   "bzOnCraftSome": "{count, plural, =1{1 item of this craft is on sale} other{{count} items of this craft are on sale}}",
   "@bzOnCraftSome": {"placeholders": {"count": {"type": "int"}}},
   "bzOnCraftNone": "Items by this craft's makers will be in the Haat bazaar as they join.",
-  "bzOpen": "Open the Haat bazaar",
-  "shopSampleMode": "Show sample items",
-  "shopSampleModeHelp": "12 sample items to try the Haat bazaar. They are not real, are only on this phone, and cannot be ordered.",
-  "shopSampleNoOrder": "These are sample items. Every step works as it does for a real order, but the last one will not place it."
+  "bzOpen": "Open the Haat bazaar"
 }

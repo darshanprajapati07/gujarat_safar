@@ -1,10 +1,10 @@
-import '../models/featured_item.dart';
-import '../models/featured_kind.dart';
-import '../models/gallery_image.dart';
-import '../models/localized_text.dart';
-import '../models/product_availability.dart';
-import '../models/product_item.dart';
-import '../models/verification_status.dart';
+import 'package:gujarat_safar/models/featured_item.dart';
+import 'package:gujarat_safar/models/featured_kind.dart';
+import 'package:gujarat_safar/models/gallery_image.dart';
+import 'package:gujarat_safar/models/localized_text.dart';
+import 'package:gujarat_safar/models/product_availability.dart';
+import 'package:gujarat_safar/models/product_item.dart';
+import 'package:gujarat_safar/models/verification_status.dart';
 
 /// DEBUG ONLY. Placeholder data for judging the product layout. It describes
 /// no real product, price or maker. Never reachable in release builds.

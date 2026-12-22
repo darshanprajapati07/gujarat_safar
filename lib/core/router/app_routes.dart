@@ -287,12 +287,6 @@ abstract final class AppRoutes {
   static const String profileOffline = '$profile/$offlineSegment';
 
   // Dev & Preview routes
-  static const String designPreview = '/design-preview';
-  static const String devCulturePreview = '/dev/culture-preview';
-  static const String devArtisanPreview = '/dev/artisan-preview';
-  static const String devProductPreview = '/dev/product-preview';
-  static const String devStoryPreview = '/dev/story-preview';
-  static const String devVideoPreview = '/dev/video-preview';
 }
 
 extension on Map<String, String> {
