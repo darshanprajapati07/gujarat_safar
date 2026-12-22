@@ -7,6 +7,7 @@ import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_radius.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
+import '../../../core/utils/external_links.dart';
 import '../../../core/widgets/motifs/craft_bands.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/product_item.dart';
@@ -23,8 +24,61 @@ class ProductBuyBar extends StatelessWidget {
   final ProductItem product;
 
   @override
-  Widget build(BuildContext context) =>
-      _BarFrame(child: _OnSale(items: <ProductItem>[product]));
+  Widget build(BuildContext context) => _BarFrame(
+    child: product.canBuy
+        ? _OnSale(items: <ProductItem>[product])
+        : _Elsewhere(product: product),
+  );
+}
+
+/// Not sold in the app: the price on the maker's own shop, and a way there.
+class _Elsewhere extends StatelessWidget {
+  const _Elsewhere({required this.product});
+
+  final ProductItem product;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final Locale locale = Localizations.localeOf(context);
+    final Uri? url = product.shopUrl;
+    return Row(
+      children: <Widget>[
+        Expanded(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              if (product.priceInr != null)
+                Text(
+                  rupees(product.priceInr!, locale),
+                  style: AppTextStyles.title.copyWith(
+                    color: AppColors.maroon,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+              Text(
+                l10n.bzElsewhereNote,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: AppTextStyles.caption.copyWith(
+                  color: AppColors.mutedBrown,
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(width: AppSpacing.xs),
+        if (url != null)
+          FilledButton.icon(
+            onPressed: () =>
+                openExternal(context, url, failedMessage: l10n.bzOpenFailed),
+            icon: const Icon(Icons.open_in_new, size: 18),
+            label: Text(l10n.bzOpenShop),
+          ),
+      ],
+    );
+  }
 }
 
 /// The bar's look: a bandhani edge over warm cloth, safe from the phone's

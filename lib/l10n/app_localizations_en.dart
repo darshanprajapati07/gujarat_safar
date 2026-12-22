@@ -6873,4 +6873,17 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bzOpen => 'Open the Haat bazaar';
+
+  @override
+  String get bzElsewhere => 'On the maker\'s shop';
+
+  @override
+  String get bzElsewhereNote =>
+      'Not sold in the app yet. Buy it on the maker\'s own shop.';
+
+  @override
+  String get bzOpenShop => 'Buy on maker\'s shop';
+
+  @override
+  String get bzOpenFailed => 'Could not open the shop page.';
 }

@@ -132,7 +132,9 @@ class StockNote extends StatelessWidget {
     final Locale locale = Localizations.localeOf(context);
     final int? stock = product.stock;
     final (IconData icon, String text, Color colour) = !product.sellable
-        ? (Icons.block, l10n.shopNotForSale, AppColors.mutedBrown)
+        ? product.buyElsewhere
+              ? (Icons.storefront_outlined, l10n.bzElsewhere, AppColors.blue)
+              : (Icons.block, l10n.shopNotForSale, AppColors.mutedBrown)
         : (stock == 0 ||
               product.availability == ProductAvailability.unavailable)
         ? (

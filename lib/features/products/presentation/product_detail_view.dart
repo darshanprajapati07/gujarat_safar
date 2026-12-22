@@ -98,7 +98,9 @@ class ProductDetailView extends ConsumerWidget {
         previewCommerce: previewCommerce,
       ),
       // Kept in reach while reading: only for a verified item the maker sells.
-      bottomBar: ContentPolicy.canShowPrice(item.status) && item.canBuy
+      bottomBar:
+          ContentPolicy.canShowPrice(item.status) &&
+              (item.canBuy || item.buyElsewhere)
           ? ProductBuyBar(product: item)
           : null,
     );

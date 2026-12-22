@@ -6788,4 +6788,17 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get bzOpen => 'હાટ બજાર ખોલો';
+
+  @override
+  String get bzElsewhere => 'કારીગરની દુકાને';
+
+  @override
+  String get bzElsewhereNote =>
+      'એપમાં હજી વેચાણ નથી. કારીગરની પોતાની દુકાનેથી ખરીદો.';
+
+  @override
+  String get bzOpenShop => 'દુકાનેથી ખરીદો';
+
+  @override
+  String get bzOpenFailed => 'દુકાનનું પાનું ખૂલ્યું નહીં.';
 }

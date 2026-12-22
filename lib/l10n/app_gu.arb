@@ -2207,5 +2207,9 @@
   "bzOnCraftSome": "{count, plural, =1{આ કળાની ૧ વસ્તુ વેચાણમાં છે} other{આ કળાની {count} વસ્તુઓ વેચાણમાં છે}}",
   "@bzOnCraftSome": {"placeholders": {"count": {"type": "int"}}},
   "bzOnCraftNone": "આ કળાના કારીગરોની વસ્તુઓ જોડાશે ત્યારે હાટ બજારમાં મળશે.",
-  "bzOpen": "હાટ બજાર ખોલો"
+  "bzOpen": "હાટ બજાર ખોલો",
+  "bzElsewhere": "કારીગરની દુકાને",
+  "bzElsewhereNote": "એપમાં હજી વેચાણ નથી. કારીગરની પોતાની દુકાનેથી ખરીદો.",
+  "bzOpenShop": "દુકાનેથી ખરીદો",
+  "bzOpenFailed": "દુકાનનું પાનું ખૂલ્યું નહીં."
 }

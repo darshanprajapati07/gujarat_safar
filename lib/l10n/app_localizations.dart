@@ -11881,6 +11881,30 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'હાટ બજાર ખોલો'**
   String get bzOpen;
+
+  /// No description provided for @bzElsewhere.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરની દુકાને'**
+  String get bzElsewhere;
+
+  /// No description provided for @bzElsewhereNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપમાં હજી વેચાણ નથી. કારીગરની પોતાની દુકાનેથી ખરીદો.'**
+  String get bzElsewhereNote;
+
+  /// No description provided for @bzOpenShop.
+  ///
+  /// In gu, this message translates to:
+  /// **'દુકાનેથી ખરીદો'**
+  String get bzOpenShop;
+
+  /// No description provided for @bzOpenFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'દુકાનનું પાનું ખૂલ્યું નહીં.'**
+  String get bzOpenFailed;
 }
 
 class _AppLocalizationsDelegate

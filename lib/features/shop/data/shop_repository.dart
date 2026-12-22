@@ -6,10 +6,11 @@ import '../../../services/firebase/firestore_collections.dart';
 import '../domain/shop.dart';
 
 abstract class ShopRepository {
-  /// Every published item that is for sale.
+  /// Every published item with a price: sold in the app or on the maker's
+  /// own shop.
   Future<List<ProductItem>> listings();
 
-  /// Published items for sale that belong to one craft or local product.
+  /// Published, priced items that belong to one craft or local product.
   Future<List<ProductItem>> listingsFor(String cultureId);
 
   /// Places one order and returns its id.
@@ -67,14 +68,14 @@ class FirestoreShopRepository implements ShopRepository {
 
   Query<Map<String, dynamic>> get _forSale => _db
       .collection(FirestoreCollections.products)
-      .where('status', isEqualTo: 'verified')
-      .where('sellable', isEqualTo: true);
+      .where('status', isEqualTo: 'verified');
 
+  /// Only items with a price belong in the bazaar.
   List<ProductItem> _items(QuerySnapshot<Map<String, dynamic>> snap) =>
       <ProductItem>[
         for (final QueryDocumentSnapshot<Map<String, dynamic>> d in snap.docs)
           ?ContentMappers.product(d.id, d.data()),
-      ];
+      ].where((ProductItem p) => p.priceInr != null).toList();
 
   @override
   Future<List<ProductItem>> listings() async =>

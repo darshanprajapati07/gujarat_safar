@@ -2072,5 +2072,9 @@
   "bzOnCraftSome": "{count, plural, =1{1 item of this craft is on sale} other{{count} items of this craft are on sale}}",
   "@bzOnCraftSome": {"placeholders": {"count": {"type": "int"}}},
   "bzOnCraftNone": "Items by this craft's makers will be in the Haat bazaar as they join.",
-  "bzOpen": "Open the Haat bazaar"
+  "bzOpen": "Open the Haat bazaar",
+  "bzElsewhere": "On the maker's shop",
+  "bzElsewhereNote": "Not sold in the app yet. Buy it on the maker's own shop.",
+  "bzOpenShop": "Buy on maker's shop",
+  "bzOpenFailed": "Could not open the shop page."
 }

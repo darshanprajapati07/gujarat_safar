@@ -70,6 +70,20 @@ class ProductItem {
 
   /// Can be put in the cart: published, for sale, priced, with a maker, and
   /// not sold out.
+  /// The maker's own page for this item, when its sources give one: where a
+  /// buyer can order an item that is not sold in the app.
+  Uri? get shopUrl {
+    for (final String r in references) {
+      final Match? m = RegExp(r'https://\S+').firstMatch(r);
+      final Uri? u = m == null ? null : Uri.tryParse(m.group(0)!);
+      if (u != null && u.host.isNotEmpty) return u;
+    }
+    return null;
+  }
+
+  /// Priced and published elsewhere, but not sold through the app.
+  bool get buyElsewhere => !canBuy && priceInr != null && shopUrl != null;
+
   bool get canBuy =>
       sellable &&
       priceInr != null &&

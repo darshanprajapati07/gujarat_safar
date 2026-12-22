@@ -77,4 +77,44 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('CHECKOUT maker-one'), findsOneWidget);
   });
+
+  test('maker\'s shop link comes from the first source with a web address', () {
+    const ProductItem p = ProductItem(
+      id: 'x',
+      name: LocalizedText(gu: 'TEST', en: 'TEST'),
+      priceInr: 500,
+      references: <String>[
+        'Book, page 3',
+        'Shop - https://shop.example.org/products/x',
+      ],
+    );
+    expect(p.canBuy, isFalse);
+    expect(p.shopUrl.toString(), 'https://shop.example.org/products/x');
+    expect(p.buyElsewhere, isTrue);
+    expect(
+      const ProductItem(
+        id: 'y',
+        name: LocalizedText(gu: 'TEST', en: 'TEST'),
+        priceInr: 500,
+      ).buyElsewhere,
+      isFalse,
+    );
+  });
+
+  testWidgets('not sold in the app: price and a button to the maker\'s shop', (
+    tester,
+  ) async {
+    await _pump(tester, <ProductItem>[
+      const ProductItem(
+        id: 'z',
+        name: LocalizedText(gu: 'TEST', en: 'TEST'),
+        priceInr: 1495,
+        references: <String>['Shop - https://shop.example.org/products/z'],
+      ),
+    ]);
+    expect(find.text('₹1,495'), findsOneWidget);
+    expect(find.text("Buy on maker's shop"), findsOneWidget);
+    expect(find.text('Add to cart'), findsNothing);
+    expect(find.text('Buy now'), findsNothing);
+  });
 }
