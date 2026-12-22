@@ -38,6 +38,8 @@ class ArtisanItem {
     this.shipsIndia = false,
     this.languages,
     this.visitNote,
+    this.acceptsCod = false,
+    this.shippingInr,
   });
 
   final String id;
@@ -94,6 +96,12 @@ class ArtisanItem {
 
   /// How to visit, in the artisan's words.
   final LocalizedText? visitNote;
+
+  /// The maker accepts cash on delivery.
+  final bool acceptsCod;
+
+  /// Flat shipping charge per order, in rupees. Null or 0 means free.
+  final int? shippingInr;
 
   bool get hasSupportInfo =>
       offersVisits ||

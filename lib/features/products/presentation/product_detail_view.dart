@@ -29,6 +29,7 @@ import '../../../core/widgets/gs_photo_gallery.dart';
 import '../../../core/widgets/gs_detail_scaffold.dart';
 import '../../../core/utils/share_content.dart';
 import '../../suggestions/domain/suggestion.dart';
+import '../../shop/presentation/shop_widgets.dart';
 
 // import '../../../models/saved_item.dart';
 // import '../../saved/presentation/saved_backfill.dart';
@@ -178,7 +179,10 @@ class _Body extends StatelessWidget {
     // Price and availability: verified products only (preview aside).
     final bool commerceVisible =
         ContentPolicy.canShowPrice(item.status) || previewCommerce;
-    final String? price = commerceVisible ? text(item.price) : null;
+    final bool buyable = commerceVisible && item.priceInr != null;
+    final String? price = (commerceVisible && !buyable)
+        ? text(item.price)
+        : null;
     final ProductAvailability? availability =
         (commerceVisible && item.availability != ProductAvailability.unknown)
         ? item.availability
@@ -236,7 +240,19 @@ class _Body extends StatelessWidget {
           title: l10n.productSectionCraft,
           items: <FeaturedItem>[item.craft!],
         ),
-      if (actions.isNotEmpty)
+      if (maker != null && ContentPolicy.isPublishable(maker.status))
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Text(l10n.shopMeetTitle, style: AppTextStyles.heritageH3),
+            const SizedBox(height: AppSpacing.sm),
+            MakerCardBody(
+              artisan: maker,
+              productName: item.name.resolve(locale),
+            ),
+          ],
+        )
+      else if (actions.isNotEmpty)
         Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
@@ -309,6 +325,10 @@ class _Body extends StatelessWidget {
                   _AvailabilityChip(availability: availability),
               ],
             ),
+          ],
+          if (buyable) ...<Widget>[
+            const SizedBox(height: AppSpacing.md),
+            BuyBox(product: item, maker: maker),
           ],
           if (blocks.isNotEmpty) ...<Widget>[
             const SizedBox(height: AppSpacing.xl),

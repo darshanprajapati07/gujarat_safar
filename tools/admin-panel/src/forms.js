@@ -21,7 +21,8 @@ const NAMES = {
   takesOrders: 'Takes custom orders', shipsIndia: 'Ships across India', languages: 'Languages spoken',
   visitNote: 'How to visit', images: 'Photos', craftCategory: 'Craft category', description: 'Description',
   materials: 'Materials', makingProcess: 'Making process', culturalBackground: 'Cultural background',
-  price: 'Price', availability: 'Availability', artisan: 'Artisan', summary: 'Summary', body: 'Paragraphs',
+  price: 'Price', availability: 'Availability', sellable: 'For sale in the app', priceInr: 'Price (₹, whole rupees)',
+  stock: 'Pieces in stock', acceptsCod: 'Accepts cash on delivery', shippingInr: 'Delivery charge per order (₹)', artisan: 'Artisan', summary: 'Summary', body: 'Paragraphs',
   photos: 'Photos', videos: 'Videos', artisans: 'Artisans', durationSeconds: 'Length (seconds)',
   transcript: 'Transcript', related: 'Related items', eventType: 'Type', startDate: 'Starts',
   endDate: 'Ends', culture: 'Related traditions', intro: 'Introduction', tips: 'Tips from the team',
@@ -92,7 +93,12 @@ const HINTS = {
   references: 'One per line. Required to publish: where this information came from.',
   imageDescription: 'Required when there is a main photo (read aloud by screen readers).',
   photoDescription: 'Required when there is a photo (read aloud by screen readers).',
-  price: 'Exactly as the artisan states it, or leave empty.',
+  price: 'Exactly as the artisan states it, or leave empty. For the shop, use "Price (₹)" below.',
+  sellable: 'Tick only when the maker has agreed to sell this item through the app and takes orders. It needs a price and the maker.',
+  priceInr: 'The price the maker set, in whole rupees. Orders are checked against it.',
+  stock: 'Leave empty if made to order or not counted. 0 shows "Sold out". Lower it as pieces sell.',
+  acceptsCod: 'Tick only if the maker agreed to take cash when the parcel arrives.',
+  shippingInr: 'One flat charge for each order from this maker. Leave empty for free delivery.',
   tags: 'One per line: ગુજરાતી | English (English optional).',
   startDate: 'From an official source for this year; lunar festivals move every year.',
   endDate: 'Leave empty for a one-day event.',
@@ -217,6 +223,7 @@ const GROUPS = [
     'transcript', 'tags']],
   ['Photos, video and audio', ['imageUrl', 'imageDescription', 'photoUrl', 'photoDescription', 'posterUrl',
     'images', 'gallery', 'photos', 'watchVideos', 'videoUrl', 'durationSeconds', 'audioUrl', 'narrator']],
+  ['Selling in the app', ['sellable', 'priceInr', 'stock', 'acceptsCod', 'shippingInr']],
   ['Visiting', ['bestTime', 'timings', 'entry', 'howToReach', 'mapQuery', 'offersVisits', 'takesOrders',
     'shipsIndia', 'languages', 'visitNote']],
   ['Linked items', ['makers', 'artisan', 'craft', 'crafts', 'products', 'places', 'stories', 'videos',
@@ -441,7 +448,7 @@ function imagesW(ctx) {
 function intW(isYear, from = 1900) {
   const input = h('input', isYear
     ? { type: 'number', min: String(from), max: String(new Date().getFullYear()), step: '1', placeholder: 'e.g. 1998' }
-    : { type: 'number', min: '1', step: '1' });
+    : { type: 'number', min: from === 0 ? '0' : '1', step: '1' });
   return {
     el: input,
     get: () => (input.value === '' ? undefined : Number(input.value)),
@@ -767,6 +774,7 @@ function make(name, type, ctx) {
     }
     if (type === 'url') return urlW(name, ctx);
     if (type === 'int' || type === 'year') return intW(type === 'year');
+    if (type === 'count') return intW(false, 0);
     if (type === 'founded') return intW(true, 1500);
     if (type === 'histYear') return intW(true, 500);
     if (type === 'pastYear') return intW(true, 1);

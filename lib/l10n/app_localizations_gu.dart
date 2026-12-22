@@ -6097,4 +6097,534 @@ class AppLocalizationsGu extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get shopTitle => 'હાટ બજાર';
+
+  @override
+  String get shopHeroTitle => 'કારીગરો પાસેથી સીધું';
+
+  @override
+  String get shopHeroBody =>
+      'દરેક વસ્તુ ગુજરાતના કોઈ કારીગરે હાથે બનાવી છે. કિંમત તેમણે નક્કી કરી છે અને પૈસા સીધા તેમને જાય છે.';
+
+  @override
+  String get shopEmptyTitle => 'હજી કોઈ કારીગર વેચાણ માટે જોડાયા નથી';
+
+  @override
+  String get shopEmptyBody =>
+      'કારીગરો એક પછી એક જોડાઈ રહ્યા છે. ત્યાં સુધી તેમની કળા વિશે વાંચો.';
+
+  @override
+  String get shopSeeCrafts => 'સ્થાનિક વસ્તુઓ જુઓ';
+
+  @override
+  String get shopSearchHint => 'વસ્તુ, કારીગર કે ગામ શોધો';
+
+  @override
+  String get shopNoMatch => 'આ શોધમાં કંઈ મળ્યું નહીં';
+
+  @override
+  String get shopAll => 'બધું';
+
+  @override
+  String get shopFreeShipping => 'મફત ડિલિવરી';
+
+  @override
+  String get shopShipping => 'ડિલિવરી';
+
+  @override
+  String get shopItemsTotal => 'વસ્તુઓ';
+
+  @override
+  String get shopTotal => 'કુલ';
+
+  @override
+  String get shopAddToCart => 'કાર્ટમાં ઉમેરો';
+
+  @override
+  String get shopGoToCart => 'કાર્ટ જુઓ';
+
+  @override
+  String get shopBuyNow => 'હમણાં ખરીદો';
+
+  @override
+  String get shopAdded => 'કાર્ટમાં ઉમેર્યું';
+
+  @override
+  String get shopSoldOut => 'વેચાઈ ગયું';
+
+  @override
+  String get shopNotForSale => 'હમણાં વેચાણમાં નથી';
+
+  @override
+  String shopOnlyLeft(String count) {
+    return 'ફક્ત $count બાકી';
+  }
+
+  @override
+  String get shopInStock => 'સ્ટોકમાં છે';
+
+  @override
+  String get shopMadeToOrder => 'ઓર્ડર પર બને છે';
+
+  @override
+  String get shopQty => 'સંખ્યા';
+
+  @override
+  String get shopLess => 'એક ઓછું';
+
+  @override
+  String get shopMore => 'એક વધુ';
+
+  @override
+  String shopBy(String name) {
+    return '$name દ્વારા';
+  }
+
+  @override
+  String get shopCartTitle => 'મારું કાર્ટ';
+
+  @override
+  String get shopCartTooltip => 'કાર્ટ';
+
+  @override
+  String get shopCartEmptyTitle => 'કાર્ટ ખાલી છે';
+
+  @override
+  String get shopCartEmptyBody => 'હાટ બજારમાં કારીગરોની વસ્તુઓ જુઓ.';
+
+  @override
+  String get shopBrowse => 'હાટ બજાર જુઓ';
+
+  @override
+  String shopFromMaker(String name) {
+    return '$name પાસેથી';
+  }
+
+  @override
+  String get shopOneOrderEach =>
+      'દરેક કારીગરનો ઓર્ડર અલગ બને છે, અને પૈસા સીધા તેમને જાય છે.';
+
+  @override
+  String get shopCheckoutMaker => 'આ ઓર્ડર આગળ વધારો';
+
+  @override
+  String get shopRemove => 'કાઢી નાખો';
+
+  @override
+  String shopProblemTooMany(String count) {
+    return 'એક ઓર્ડરમાં વધુમાં વધુ $count જુદી વસ્તુઓ હોઈ શકે.';
+  }
+
+  @override
+  String get shopProblemUnavailable =>
+      'કોઈ વસ્તુ હવે મળતી નથી. તેને કાઢી નાખો.';
+
+  @override
+  String get shopProblemStock => 'એટલો સ્ટોક નથી. સંખ્યા ઓછી કરો.';
+
+  @override
+  String get shopProblemClosed => 'આ કારીગર હમણાં ઓર્ડર લેતા નથી.';
+
+  @override
+  String shopMissingItems(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count વસ્તુ હવે મળતી નથી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get shopCheckoutTitle => 'ઓર્ડર કરો';
+
+  @override
+  String get shopStepAddress => 'સરનામું';
+
+  @override
+  String get shopStepPayment => 'ચુકવણી';
+
+  @override
+  String get shopStepReview => 'ખાતરી';
+
+  @override
+  String get shopSignInTitle => 'ઓર્ડર માટે સાઇન ઇન કરો';
+
+  @override
+  String get shopSignInBody =>
+      'તમારા ઓર્ડર અને તેની સ્થિતિ તમારા ખાતામાં સચવાય છે.';
+
+  @override
+  String get shopSignIn => 'સાઇન ઇન કરો';
+
+  @override
+  String get shopAddAddress => 'નવું સરનામું ઉમેરો';
+
+  @override
+  String get shopAddressName => 'પૂરું નામ';
+
+  @override
+  String get shopAddressPhone => 'મોબાઇલ નંબર';
+
+  @override
+  String get shopAddressLine1 => 'ઘર નંબર, શેરી, વિસ્તાર';
+
+  @override
+  String get shopAddressLine2 => 'સીમાચિહ્ન (ન હોય તો ખાલી)';
+
+  @override
+  String get shopAddressCity => 'ગામ કે શહેર';
+
+  @override
+  String get shopAddressDistrict => 'જિલ્લો (ન હોય તો ખાલી)';
+
+  @override
+  String get shopAddressState => 'રાજ્ય';
+
+  @override
+  String get shopAddressPin => 'પિન કોડ';
+
+  @override
+  String get shopAddressSave => 'સરનામું સાચવો';
+
+  @override
+  String get shopAddressBad =>
+      'નામ, ૧૦ અંકનો મોબાઇલ નંબર, સરનામું, ગામ કે શહેર અને ૬ અંકનો પિન કોડ ભરો.';
+
+  @override
+  String get shopAddressHint =>
+      'સરનામાં ફક્ત આ ફોનમાં રહે છે. ઓર્ડર સાથે ફક્ત પસંદ કરેલું સરનામું કારીગરને જાય છે.';
+
+  @override
+  String get shopEdit => 'બદલો';
+
+  @override
+  String get shopPayUpi => 'UPIથી કારીગરને સીધું';
+
+  @override
+  String get shopPayUpiBody =>
+      'ઓર્ડર પછી તમારી UPI એપ (GPay, PhonePe, Paytm, BHIM) ખુલશે.';
+
+  @override
+  String get shopPayCod => 'ડિલિવરી વખતે રોકડ';
+
+  @override
+  String get shopPayCodBody => 'પાર્સલ મળે ત્યારે ચૂકવો.';
+
+  @override
+  String get shopPayCard => 'કાર્ડ અને નેટબેન્કિંગ';
+
+  @override
+  String get shopPayCardSoon => 'ટૂંક સમયમાં';
+
+  @override
+  String get shopPayNone => 'આ કારીગર માટે હજી ચુકવણીની કોઈ રીત નથી.';
+
+  @override
+  String get shopNote => 'કારીગર માટે નોંધ';
+
+  @override
+  String get shopNoteHint => 'માપ, રંગ, ભેટનો સંદેશ…';
+
+  @override
+  String shopPlaceOrder(String total) {
+    return 'ઓર્ડર કરો · $total';
+  }
+
+  @override
+  String get shopPlacing => 'ઓર્ડર થઈ રહ્યો છે…';
+
+  @override
+  String get shopPlaceFailed =>
+      'ઓર્ડર થઈ શક્યો નહીં. કિંમત કે સ્ટોક બદલાયો હોય; કાર્ટ ફરી જુઓ.';
+
+  @override
+  String get shopNext => 'આગળ';
+
+  @override
+  String get shopTerms =>
+      'ઓર્ડર કરીને તમે કારીગર પાસેથી સીધું ખરીદો છો. ગુજરાત સફર ફક્ત તમને જોડે છે.';
+
+  @override
+  String get shopOrdersTitle => 'મારા ઓર્ડર';
+
+  @override
+  String get shopOrdersEmptyTitle => 'હજી કોઈ ઓર્ડર નથી';
+
+  @override
+  String get shopOrdersEmptyBody =>
+      'કારીગર પાસેથી કંઈ ખરીદશો ત્યારે તે અહીં દેખાશે.';
+
+  @override
+  String shopOrderTitle(String id) {
+    return 'ઓર્ડર $id';
+  }
+
+  @override
+  String get shopOrderPlacedTitle => 'ઓર્ડર થઈ ગયો!';
+
+  @override
+  String shopOrderPlacedBody(String name) {
+    return '$nameને તમારો ઓર્ડર મળ્યો છે. દરેક પગલું અહીં દેખાશે.';
+  }
+
+  @override
+  String get shopStatusPlaced => 'ઓર્ડર થયો';
+
+  @override
+  String get shopStatusConfirmed => 'કારીગરે સ્વીકાર્યો';
+
+  @override
+  String get shopStatusPacked => 'પેક થયો';
+
+  @override
+  String get shopStatusShipped => 'રવાના થયો';
+
+  @override
+  String get shopStatusDelivered => 'મળી ગયો';
+
+  @override
+  String get shopStatusCancelled => 'રદ થયો';
+
+  @override
+  String get shopPaymentPending => 'ચુકવણી બાકી';
+
+  @override
+  String get shopPaymentClaimed => 'ચુકવણી ચકાસાય છે';
+
+  @override
+  String get shopPaymentPaid => 'ચૂકવાઈ ગયું';
+
+  @override
+  String get shopPaymentRefunded => 'પૈસા પાછા આપ્યા';
+
+  @override
+  String get shopPaymentCodDue => 'પાર્સલ મળે ત્યારે ચૂકવવાનું';
+
+  @override
+  String shopPayNowTitle(String amount) {
+    return '$amount ચૂકવો';
+  }
+
+  @override
+  String shopPayNowBody(String name) {
+    return 'પૈસા સીધા $nameના UPI ખાતામાં જશે. ચૂકવ્યા પછી UPI રેફરન્સ નંબર (UTR) અહીં લખો.';
+  }
+
+  @override
+  String get shopOpenUpi => 'UPI એપ ખોલો';
+
+  @override
+  String get shopCopyUpi => 'UPI ID કૉપિ કરો';
+
+  @override
+  String get shopCopied => 'કૉપિ થયું';
+
+  @override
+  String get shopNoUpiApp =>
+      'આ ફોનમાં UPI એપ ન મળી. UPI ID કૉપિ કરીને કોઈ પણ UPI એપથી ચૂકવો.';
+
+  @override
+  String get shopUpiMissing =>
+      'કારીગરનું UPI ID મળ્યું નહીં. તેમનો સંપર્ક કરો.';
+
+  @override
+  String get shopUtr => 'UPI રેફરન્સ નંબર (UTR)';
+
+  @override
+  String get shopUtrHint => 'ચુકવણીની વિગતમાં ૧૨ અંકનો નંબર';
+
+  @override
+  String get shopUtrBad => '૬ થી ૩૦ અક્ષર કે અંક લખો.';
+
+  @override
+  String get shopIPaid => 'મેં ચૂકવી દીધું';
+
+  @override
+  String get shopClaimedBody =>
+      'કારીગર કે ટીમ ચુકવણી ચકાસશે, પછી ઓર્ડર આગળ વધશે.';
+
+  @override
+  String get shopCancel => 'ઓર્ડર રદ કરો';
+
+  @override
+  String get shopCancelAsk => 'આ ઓર્ડર રદ કરવો છે?';
+
+  @override
+  String get shopCancelYes => 'હા, રદ કરો';
+
+  @override
+  String get shopCancelNo => 'ના';
+
+  @override
+  String get shopCancelPaidNote =>
+      'UPIથી ચૂકવી દીધું હોય તો પૈસા પાછા મેળવવા કારીગરનો સંપર્ક કરો.';
+
+  @override
+  String get shopActionFailed => 'થઈ શક્યું નહીં. ફરી પ્રયાસ કરો.';
+
+  @override
+  String get shopDeliverTo => 'મોકલવાનું સરનામું';
+
+  @override
+  String get shopTrackingTitle => 'પાર્સલ ક્યાં છે';
+
+  @override
+  String get shopMakerNote => 'કારીગરની નોંધ';
+
+  @override
+  String get shopYourNote => 'તમારી નોંધ';
+
+  @override
+  String shopPlacedOn(String date) {
+    return '$dateએ ઓર્ડર કર્યો';
+  }
+
+  @override
+  String shopPieces(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count વસ્તુ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get shopMethodUpi => 'UPI';
+
+  @override
+  String get shopMethodCod => 'ડિલિવરી વખતે રોકડ';
+
+  @override
+  String get shopSafeTitle => 'ભરોસાની ખરીદી';
+
+  @override
+  String get shopSafe1 => 'કિંમત કારીગરે નક્કી કરી છે; વચ્ચે કોઈ નથી.';
+
+  @override
+  String get shopSafe2 => 'દરેક કારીગરની ઓળખ ટીમે ચકાસી છે.';
+
+  @override
+  String get shopSafe3 => 'ઓર્ડરનું દરેક પગલું અહીં જુઓ.';
+
+  @override
+  String get shopMeetTitle => 'કારીગરને મળો';
+
+  @override
+  String get shopMeetMakersTitle => 'કારીગરોને મળો';
+
+  @override
+  String get shopBuyFromTitle => 'કારીગરો પાસેથી ખરીદો';
+
+  @override
+  String get shopBuyFromBody =>
+      'આ કળાના કારીગરોની વસ્તુઓ, તેમણે નક્કી કરેલી કિંમતે.';
+
+  @override
+  String get shopNoSellersFor =>
+      'આ કળાના કોઈ કારીગર હજી વેચાણ માટે જોડાયા નથી. કોઈને ઓળખો છો? અમને જણાવો.';
+
+  @override
+  String get shopSuggestMaker => 'કારીગર સૂચવો';
+
+  @override
+  String get shopVisits => 'વર્કશોપ પર મળવા જઈ શકાય';
+
+  @override
+  String get shopTakesOrders => 'ઓર્ડર લે છે';
+
+  @override
+  String get shopShipsIndia => 'આખા ભારતમાં મોકલે છે';
+
+  @override
+  String get shopCod => 'ડિલિવરી વખતે રોકડ ચાલે';
+
+  @override
+  String get shopWorkshop => 'વર્કશોપનું સરનામું';
+
+  @override
+  String get shopDirections => 'રસ્તો બતાવો';
+
+  @override
+  String get shopSeeMaker => 'કારીગરનું પાનું';
+
+  @override
+  String shopGenerations(String count) {
+    return '$count પેઢીથી';
+  }
+
+  @override
+  String shopYearsActive(String count) {
+    return '$count વર્ષથી';
+  }
+
+  @override
+  String shopLanguages(String langs) {
+    return 'બોલે છે: $langs';
+  }
+
+  @override
+  String get shopMoreFromMaker => 'આ કારીગરની બીજી વસ્તુઓ';
+
+  @override
+  String get shopContactHint =>
+      'મળવા જતાં પહેલાં ફોન કે સંદેશાથી સમય નક્કી કરો.';
+
+  @override
+  String get savedChestTitle => 'મારો પટારો';
+
+  @override
+  String get savedChestBody =>
+      'ગમેલી પરંપરા, જગ્યા, વાનગી, કારીગર અને વાર્તા, બધું એક જ પટારામાં.';
+
+  @override
+  String get savedSearchHint => 'સાચવેલામાં શોધો';
+
+  @override
+  String get savedFilterAll => 'બધું';
+
+  @override
+  String get savedSortNewest => 'નવું પહેલાં';
+
+  @override
+  String get savedSortName => 'નામ પ્રમાણે';
+
+  @override
+  String get savedShare => 'યાદી મોકલો';
+
+  @override
+  String get savedShareSubject => 'મારી ગુજરાત યાદી';
+
+  @override
+  String get savedShareIntro => 'ગુજરાત સફરમાં મેં સાચવેલું:';
+
+  @override
+  String get savedMine => 'મારું બીજું બધું';
+
+  @override
+  String get savedNoMatch => 'આ શોધમાં કંઈ મળ્યું નહીં';
+
+  @override
+  String savedOn(String date) {
+    return '$dateએ સાચવ્યું';
+  }
+
+  @override
+  String get savedExplore => 'શોધ શરૂ કરો';
+
+  @override
+  String get savedSwipeHint => 'કાઢવા માટે ડાબે સરકાવો';
+
+  @override
+  String savedKindsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count પ્રકાર',
+    );
+    return '$_temp0';
+  }
 }

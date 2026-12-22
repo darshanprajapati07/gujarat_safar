@@ -25,6 +25,9 @@ class ProductItem {
     this.artisan,
     this.craft,
     this.references = const <String>[],
+    this.priceInr,
+    this.stock,
+    this.sellable = false,
   });
 
   final String id;
@@ -54,4 +57,23 @@ class ProductItem {
   final FeaturedItem? craft;
 
   final List<String> references;
+
+  /// The price in whole rupees, as the maker set it. Used by the cart and
+  /// checkout; the database rules check every order against it.
+  final int? priceInr;
+
+  /// Pieces in stock, when the maker counts them. Null means not counted.
+  final int? stock;
+
+  /// True when the maker sells this through the app.
+  final bool sellable;
+
+  /// Can be put in the cart: published, for sale, priced, with a maker, and
+  /// not sold out.
+  bool get canBuy =>
+      sellable &&
+      priceInr != null &&
+      artisan != null &&
+      (stock == null || stock! > 0) &&
+      availability != ProductAvailability.unavailable;
 }

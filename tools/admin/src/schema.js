@@ -181,7 +181,7 @@ const oneOf = (...values) => ({ oneOf: values });
 const manyOf = (...values) => ({ manyOf: values });
 
 // Field types: 'text' ({gu, en?}), 'texts', 'str', 'strs', 'url' (https only),
-// 'int', 'ints' (list), 'num' (a positive number, decimals allowed), 'year' (1900 to this year), 'histYear' (500 to this year), 'founded' (a year from 1500), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
+// 'int', 'count' (a whole number from 0), 'ints' (list), 'num' (a positive number, decimals allowed), 'year' (1900 to this year), 'histYear' (500 to this year), 'founded' (a year from 1500), 'bool', 'date' ("YYYY-MM-DD"), 'images' ([{url, description}]),
 // 'paras' (texts, up to 3000), 'youtube' ([{url, by, title?}]), 'amounts' ([{gu, en?, qty?, qtyTo?, unit?, part?}]), oneOf, manyOf (a list of choices), ref, refs.
 // This is the contract with the Dart mappers (see the Phase 14 table).
 const SCHEMAS = {
@@ -429,6 +429,9 @@ const SCHEMAS = {
       shipsIndia: 'bool',
       languages: 'text',
       visitNote: 'text',
+      // Selling through the app's shop (only what the maker agreed to).
+      acceptsCod: 'bool',
+      shippingInr: 'int',
       references: 'strs',
     },
   },
@@ -458,6 +461,10 @@ const SCHEMAS = {
       availability: oneOf(...AVAILABILITY),
       artisan: ref('artisan'),
       craft: ref('culture'),
+      // The shop: whole rupees set by the maker, pieces in stock.
+      sellable: 'bool',
+      priceInr: 'int',
+      stock: 'count',
       references: 'strs',
     },
   },

@@ -290,6 +290,10 @@ function checkField(type, v, path, errors) {
         if (Number.isInteger(v) && v > 0 && v < 1e7) return v;
         errors.push(`${path}: must be a positive whole number`);
         return undefined;
+      case 'count':
+        if (Number.isInteger(v) && v >= 0 && v < 1e7) return v;
+        errors.push(`${path}: must be a whole number (0 or more)`);
+        return undefined;
       case 'num':
         if (typeof v === 'number' && Number.isFinite(v) && v > 0 && v < 1e7) return v;
         errors.push(`${path}: must be a positive number`);
@@ -463,6 +467,22 @@ function checkPl(clean, at, errors) {
 }
 
 /** Local product details: only on local products; a GI year needs its number. */
+// The shop (lib/features/shop): the app and the database rules treat a
+// price above 10 lakh as no price, so the limits match.
+function checkShop(collection, clean, at, errors) {
+  if (collection === 'products') {
+    if (clean.priceInr !== undefined && clean.priceInr > 1000000) {
+      errors.push(`${at}.priceInr: at most 10,00,000 rupees`);
+    }
+    if (clean.sellable) {
+      if (clean.priceInr === undefined) errors.push(`${at}.priceInr: an item for sale needs its price (whole rupees)`);
+      if (!clean.artisan) errors.push(`${at}.artisan: an item for sale needs its maker`);
+    }
+  } else if (clean.shippingInr !== undefined && clean.shippingInr > 5000) {
+    errors.push(`${at}.shippingInr: at most 5,000 rupees per order`);
+  }
+}
+
 function checkLp(clean, at, errors) {
   if (clean.category !== 'localProducts') {
     const stray = LP_FIELDS.filter((f) => f in clean);
@@ -592,6 +612,7 @@ function validateDoc(collection, id, raw) {
   if (collection === 'culture') checkLp(clean, at, errors);
   if (collection === 'culture') checkPs(clean, at, errors);
   if (collection === 'stories') checkTale(clean, at, errors);
+  if (collection === 'products' || collection === 'artisans') checkShop(collection, clean, at, errors);
   return { errors, clean };
 }
 

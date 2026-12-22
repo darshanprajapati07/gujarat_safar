@@ -64,6 +64,8 @@ class FirestoreArtisanRepository implements ArtisanRepository {
         whatsapp: DocParsing.str(d['whatsapp']),
         email: DocParsing.str(d['email']),
         website: DocParsing.str(d['website']),
+        upi: DocParsing.str(d['upi']),
+        address: DocParsing.str(d['address']),
       );
       return contact.hasAny ? contact : null;
     } catch (_) {

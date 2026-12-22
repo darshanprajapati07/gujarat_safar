@@ -10705,6 +10705,930 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'{count, plural, other{{count} GI}}'**
   String lpStatGi(int count);
+
+  /// No description provided for @shopTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાટ બજાર'**
+  String get shopTitle;
+
+  /// No description provided for @shopHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરો પાસેથી સીધું'**
+  String get shopHeroTitle;
+
+  /// No description provided for @shopHeroBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક વસ્તુ ગુજરાતના કોઈ કારીગરે હાથે બનાવી છે. કિંમત તેમણે નક્કી કરી છે અને પૈસા સીધા તેમને જાય છે.'**
+  String get shopHeroBody;
+
+  /// No description provided for @shopEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી કોઈ કારીગર વેચાણ માટે જોડાયા નથી'**
+  String get shopEmptyTitle;
+
+  /// No description provided for @shopEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરો એક પછી એક જોડાઈ રહ્યા છે. ત્યાં સુધી તેમની કળા વિશે વાંચો.'**
+  String get shopEmptyBody;
+
+  /// No description provided for @shopSeeCrafts.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થાનિક વસ્તુઓ જુઓ'**
+  String get shopSeeCrafts;
+
+  /// No description provided for @shopSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'વસ્તુ, કારીગર કે ગામ શોધો'**
+  String get shopSearchHint;
+
+  /// No description provided for @shopNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ શોધમાં કંઈ મળ્યું નહીં'**
+  String get shopNoMatch;
+
+  /// No description provided for @shopAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું'**
+  String get shopAll;
+
+  /// No description provided for @shopFreeShipping.
+  ///
+  /// In gu, this message translates to:
+  /// **'મફત ડિલિવરી'**
+  String get shopFreeShipping;
+
+  /// No description provided for @shopShipping.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડિલિવરી'**
+  String get shopShipping;
+
+  /// No description provided for @shopItemsTotal.
+  ///
+  /// In gu, this message translates to:
+  /// **'વસ્તુઓ'**
+  String get shopItemsTotal;
+
+  /// No description provided for @shopTotal.
+  ///
+  /// In gu, this message translates to:
+  /// **'કુલ'**
+  String get shopTotal;
+
+  /// No description provided for @shopAddToCart.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાર્ટમાં ઉમેરો'**
+  String get shopAddToCart;
+
+  /// No description provided for @shopGoToCart.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાર્ટ જુઓ'**
+  String get shopGoToCart;
+
+  /// No description provided for @shopBuyNow.
+  ///
+  /// In gu, this message translates to:
+  /// **'હમણાં ખરીદો'**
+  String get shopBuyNow;
+
+  /// No description provided for @shopAdded.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાર્ટમાં ઉમેર્યું'**
+  String get shopAdded;
+
+  /// No description provided for @shopSoldOut.
+  ///
+  /// In gu, this message translates to:
+  /// **'વેચાઈ ગયું'**
+  String get shopSoldOut;
+
+  /// No description provided for @shopNotForSale.
+  ///
+  /// In gu, this message translates to:
+  /// **'હમણાં વેચાણમાં નથી'**
+  String get shopNotForSale;
+
+  /// No description provided for @shopOnlyLeft.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફક્ત {count} બાકી'**
+  String shopOnlyLeft(String count);
+
+  /// No description provided for @shopInStock.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્ટોકમાં છે'**
+  String get shopInStock;
+
+  /// No description provided for @shopMadeToOrder.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર પર બને છે'**
+  String get shopMadeToOrder;
+
+  /// No description provided for @shopQty.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંખ્યા'**
+  String get shopQty;
+
+  /// No description provided for @shopLess.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક ઓછું'**
+  String get shopLess;
+
+  /// No description provided for @shopMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક વધુ'**
+  String get shopMore;
+
+  /// No description provided for @shopBy.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name} દ્વારા'**
+  String shopBy(String name);
+
+  /// No description provided for @shopCartTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારું કાર્ટ'**
+  String get shopCartTitle;
+
+  /// No description provided for @shopCartTooltip.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાર્ટ'**
+  String get shopCartTooltip;
+
+  /// No description provided for @shopCartEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાર્ટ ખાલી છે'**
+  String get shopCartEmptyTitle;
+
+  /// No description provided for @shopCartEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાટ બજારમાં કારીગરોની વસ્તુઓ જુઓ.'**
+  String get shopCartEmptyBody;
+
+  /// No description provided for @shopBrowse.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાટ બજાર જુઓ'**
+  String get shopBrowse;
+
+  /// No description provided for @shopFromMaker.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name} પાસેથી'**
+  String shopFromMaker(String name);
+
+  /// No description provided for @shopOneOrderEach.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક કારીગરનો ઓર્ડર અલગ બને છે, અને પૈસા સીધા તેમને જાય છે.'**
+  String get shopOneOrderEach;
+
+  /// No description provided for @shopCheckoutMaker.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ઓર્ડર આગળ વધારો'**
+  String get shopCheckoutMaker;
+
+  /// No description provided for @shopRemove.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાઢી નાખો'**
+  String get shopRemove;
+
+  /// No description provided for @shopProblemTooMany.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક ઓર્ડરમાં વધુમાં વધુ {count} જુદી વસ્તુઓ હોઈ શકે.'**
+  String shopProblemTooMany(String count);
+
+  /// No description provided for @shopProblemUnavailable.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ વસ્તુ હવે મળતી નથી. તેને કાઢી નાખો.'**
+  String get shopProblemUnavailable;
+
+  /// No description provided for @shopProblemStock.
+  ///
+  /// In gu, this message translates to:
+  /// **'એટલો સ્ટોક નથી. સંખ્યા ઓછી કરો.'**
+  String get shopProblemStock;
+
+  /// No description provided for @shopProblemClosed.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ કારીગર હમણાં ઓર્ડર લેતા નથી.'**
+  String get shopProblemClosed;
+
+  /// No description provided for @shopMissingItems.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} વસ્તુ હવે મળતી નથી}}'**
+  String shopMissingItems(int count);
+
+  /// No description provided for @shopCheckoutTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર કરો'**
+  String get shopCheckoutTitle;
+
+  /// No description provided for @shopStepAddress.
+  ///
+  /// In gu, this message translates to:
+  /// **'સરનામું'**
+  String get shopStepAddress;
+
+  /// No description provided for @shopStepPayment.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચુકવણી'**
+  String get shopStepPayment;
+
+  /// No description provided for @shopStepReview.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખાતરી'**
+  String get shopStepReview;
+
+  /// No description provided for @shopSignInTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર માટે સાઇન ઇન કરો'**
+  String get shopSignInTitle;
+
+  /// No description provided for @shopSignInBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા ઓર્ડર અને તેની સ્થિતિ તમારા ખાતામાં સચવાય છે.'**
+  String get shopSignInBody;
+
+  /// No description provided for @shopSignIn.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાઇન ઇન કરો'**
+  String get shopSignIn;
+
+  /// No description provided for @shopAddAddress.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવું સરનામું ઉમેરો'**
+  String get shopAddAddress;
+
+  /// No description provided for @shopAddressName.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂરું નામ'**
+  String get shopAddressName;
+
+  /// No description provided for @shopAddressPhone.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોબાઇલ નંબર'**
+  String get shopAddressPhone;
+
+  /// No description provided for @shopAddressLine1.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઘર નંબર, શેરી, વિસ્તાર'**
+  String get shopAddressLine1;
+
+  /// No description provided for @shopAddressLine2.
+  ///
+  /// In gu, this message translates to:
+  /// **'સીમાચિહ્ન (ન હોય તો ખાલી)'**
+  String get shopAddressLine2;
+
+  /// No description provided for @shopAddressCity.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગામ કે શહેર'**
+  String get shopAddressCity;
+
+  /// No description provided for @shopAddressDistrict.
+  ///
+  /// In gu, this message translates to:
+  /// **'જિલ્લો (ન હોય તો ખાલી)'**
+  String get shopAddressDistrict;
+
+  /// No description provided for @shopAddressState.
+  ///
+  /// In gu, this message translates to:
+  /// **'રાજ્ય'**
+  String get shopAddressState;
+
+  /// No description provided for @shopAddressPin.
+  ///
+  /// In gu, this message translates to:
+  /// **'પિન કોડ'**
+  String get shopAddressPin;
+
+  /// No description provided for @shopAddressSave.
+  ///
+  /// In gu, this message translates to:
+  /// **'સરનામું સાચવો'**
+  String get shopAddressSave;
+
+  /// No description provided for @shopAddressBad.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ, ૧૦ અંકનો મોબાઇલ નંબર, સરનામું, ગામ કે શહેર અને ૬ અંકનો પિન કોડ ભરો.'**
+  String get shopAddressBad;
+
+  /// No description provided for @shopAddressHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'સરનામાં ફક્ત આ ફોનમાં રહે છે. ઓર્ડર સાથે ફક્ત પસંદ કરેલું સરનામું કારીગરને જાય છે.'**
+  String get shopAddressHint;
+
+  /// No description provided for @shopEdit.
+  ///
+  /// In gu, this message translates to:
+  /// **'બદલો'**
+  String get shopEdit;
+
+  /// No description provided for @shopPayUpi.
+  ///
+  /// In gu, this message translates to:
+  /// **'UPIથી કારીગરને સીધું'**
+  String get shopPayUpi;
+
+  /// No description provided for @shopPayUpiBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર પછી તમારી UPI એપ (GPay, PhonePe, Paytm, BHIM) ખુલશે.'**
+  String get shopPayUpiBody;
+
+  /// No description provided for @shopPayCod.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડિલિવરી વખતે રોકડ'**
+  String get shopPayCod;
+
+  /// No description provided for @shopPayCodBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાર્સલ મળે ત્યારે ચૂકવો.'**
+  String get shopPayCodBody;
+
+  /// No description provided for @shopPayCard.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાર્ડ અને નેટબેન્કિંગ'**
+  String get shopPayCard;
+
+  /// No description provided for @shopPayCardSoon.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટૂંક સમયમાં'**
+  String get shopPayCardSoon;
+
+  /// No description provided for @shopPayNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ કારીગર માટે હજી ચુકવણીની કોઈ રીત નથી.'**
+  String get shopPayNone;
+
+  /// No description provided for @shopNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર માટે નોંધ'**
+  String get shopNote;
+
+  /// No description provided for @shopNoteHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'માપ, રંગ, ભેટનો સંદેશ…'**
+  String get shopNoteHint;
+
+  /// No description provided for @shopPlaceOrder.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર કરો · {total}'**
+  String shopPlaceOrder(String total);
+
+  /// No description provided for @shopPlacing.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર થઈ રહ્યો છે…'**
+  String get shopPlacing;
+
+  /// No description provided for @shopPlaceFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર થઈ શક્યો નહીં. કિંમત કે સ્ટોક બદલાયો હોય; કાર્ટ ફરી જુઓ.'**
+  String get shopPlaceFailed;
+
+  /// No description provided for @shopNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગળ'**
+  String get shopNext;
+
+  /// No description provided for @shopTerms.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર કરીને તમે કારીગર પાસેથી સીધું ખરીદો છો. ગુજરાત સફર ફક્ત તમને જોડે છે.'**
+  String get shopTerms;
+
+  /// No description provided for @shopOrdersTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારા ઓર્ડર'**
+  String get shopOrdersTitle;
+
+  /// No description provided for @shopOrdersEmptyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી કોઈ ઓર્ડર નથી'**
+  String get shopOrdersEmptyTitle;
+
+  /// No description provided for @shopOrdersEmptyBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર પાસેથી કંઈ ખરીદશો ત્યારે તે અહીં દેખાશે.'**
+  String get shopOrdersEmptyBody;
+
+  /// No description provided for @shopOrderTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર {id}'**
+  String shopOrderTitle(String id);
+
+  /// No description provided for @shopOrderPlacedTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર થઈ ગયો!'**
+  String get shopOrderPlacedTitle;
+
+  /// No description provided for @shopOrderPlacedBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name}ને તમારો ઓર્ડર મળ્યો છે. દરેક પગલું અહીં દેખાશે.'**
+  String shopOrderPlacedBody(String name);
+
+  /// No description provided for @shopStatusPlaced.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર થયો'**
+  String get shopStatusPlaced;
+
+  /// No description provided for @shopStatusConfirmed.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરે સ્વીકાર્યો'**
+  String get shopStatusConfirmed;
+
+  /// No description provided for @shopStatusPacked.
+  ///
+  /// In gu, this message translates to:
+  /// **'પેક થયો'**
+  String get shopStatusPacked;
+
+  /// No description provided for @shopStatusShipped.
+  ///
+  /// In gu, this message translates to:
+  /// **'રવાના થયો'**
+  String get shopStatusShipped;
+
+  /// No description provided for @shopStatusDelivered.
+  ///
+  /// In gu, this message translates to:
+  /// **'મળી ગયો'**
+  String get shopStatusDelivered;
+
+  /// No description provided for @shopStatusCancelled.
+  ///
+  /// In gu, this message translates to:
+  /// **'રદ થયો'**
+  String get shopStatusCancelled;
+
+  /// No description provided for @shopPaymentPending.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચુકવણી બાકી'**
+  String get shopPaymentPending;
+
+  /// No description provided for @shopPaymentClaimed.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચુકવણી ચકાસાય છે'**
+  String get shopPaymentClaimed;
+
+  /// No description provided for @shopPaymentPaid.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચૂકવાઈ ગયું'**
+  String get shopPaymentPaid;
+
+  /// No description provided for @shopPaymentRefunded.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૈસા પાછા આપ્યા'**
+  String get shopPaymentRefunded;
+
+  /// No description provided for @shopPaymentCodDue.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાર્સલ મળે ત્યારે ચૂકવવાનું'**
+  String get shopPaymentCodDue;
+
+  /// No description provided for @shopPayNowTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'{amount} ચૂકવો'**
+  String shopPayNowTitle(String amount);
+
+  /// No description provided for @shopPayNowBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૈસા સીધા {name}ના UPI ખાતામાં જશે. ચૂકવ્યા પછી UPI રેફરન્સ નંબર (UTR) અહીં લખો.'**
+  String shopPayNowBody(String name);
+
+  /// No description provided for @shopOpenUpi.
+  ///
+  /// In gu, this message translates to:
+  /// **'UPI એપ ખોલો'**
+  String get shopOpenUpi;
+
+  /// No description provided for @shopCopyUpi.
+  ///
+  /// In gu, this message translates to:
+  /// **'UPI ID કૉપિ કરો'**
+  String get shopCopyUpi;
+
+  /// No description provided for @shopCopied.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૉપિ થયું'**
+  String get shopCopied;
+
+  /// No description provided for @shopNoUpiApp.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ફોનમાં UPI એપ ન મળી. UPI ID કૉપિ કરીને કોઈ પણ UPI એપથી ચૂકવો.'**
+  String get shopNoUpiApp;
+
+  /// No description provided for @shopUpiMissing.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરનું UPI ID મળ્યું નહીં. તેમનો સંપર્ક કરો.'**
+  String get shopUpiMissing;
+
+  /// No description provided for @shopUtr.
+  ///
+  /// In gu, this message translates to:
+  /// **'UPI રેફરન્સ નંબર (UTR)'**
+  String get shopUtr;
+
+  /// No description provided for @shopUtrHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચુકવણીની વિગતમાં ૧૨ અંકનો નંબર'**
+  String get shopUtrHint;
+
+  /// No description provided for @shopUtrBad.
+  ///
+  /// In gu, this message translates to:
+  /// **'૬ થી ૩૦ અક્ષર કે અંક લખો.'**
+  String get shopUtrBad;
+
+  /// No description provided for @shopIPaid.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેં ચૂકવી દીધું'**
+  String get shopIPaid;
+
+  /// No description provided for @shopClaimedBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર કે ટીમ ચુકવણી ચકાસશે, પછી ઓર્ડર આગળ વધશે.'**
+  String get shopClaimedBody;
+
+  /// No description provided for @shopCancel.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર રદ કરો'**
+  String get shopCancel;
+
+  /// No description provided for @shopCancelAsk.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ઓર્ડર રદ કરવો છે?'**
+  String get shopCancelAsk;
+
+  /// No description provided for @shopCancelYes.
+  ///
+  /// In gu, this message translates to:
+  /// **'હા, રદ કરો'**
+  String get shopCancelYes;
+
+  /// No description provided for @shopCancelNo.
+  ///
+  /// In gu, this message translates to:
+  /// **'ના'**
+  String get shopCancelNo;
+
+  /// No description provided for @shopCancelPaidNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'UPIથી ચૂકવી દીધું હોય તો પૈસા પાછા મેળવવા કારીગરનો સંપર્ક કરો.'**
+  String get shopCancelPaidNote;
+
+  /// No description provided for @shopActionFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'થઈ શક્યું નહીં. ફરી પ્રયાસ કરો.'**
+  String get shopActionFailed;
+
+  /// No description provided for @shopDeliverTo.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોકલવાનું સરનામું'**
+  String get shopDeliverTo;
+
+  /// No description provided for @shopTrackingTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાર્સલ ક્યાં છે'**
+  String get shopTrackingTitle;
+
+  /// No description provided for @shopMakerNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરની નોંધ'**
+  String get shopMakerNote;
+
+  /// No description provided for @shopYourNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી નોંધ'**
+  String get shopYourNote;
+
+  /// No description provided for @shopPlacedOn.
+  ///
+  /// In gu, this message translates to:
+  /// **'{date}એ ઓર્ડર કર્યો'**
+  String shopPlacedOn(String date);
+
+  /// No description provided for @shopPieces.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} વસ્તુ}}'**
+  String shopPieces(int count);
+
+  /// No description provided for @shopMethodUpi.
+  ///
+  /// In gu, this message translates to:
+  /// **'UPI'**
+  String get shopMethodUpi;
+
+  /// No description provided for @shopMethodCod.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડિલિવરી વખતે રોકડ'**
+  String get shopMethodCod;
+
+  /// No description provided for @shopSafeTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ભરોસાની ખરીદી'**
+  String get shopSafeTitle;
+
+  /// No description provided for @shopSafe1.
+  ///
+  /// In gu, this message translates to:
+  /// **'કિંમત કારીગરે નક્કી કરી છે; વચ્ચે કોઈ નથી.'**
+  String get shopSafe1;
+
+  /// No description provided for @shopSafe2.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક કારીગરની ઓળખ ટીમે ચકાસી છે.'**
+  String get shopSafe2;
+
+  /// No description provided for @shopSafe3.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડરનું દરેક પગલું અહીં જુઓ.'**
+  String get shopSafe3;
+
+  /// No description provided for @shopMeetTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરને મળો'**
+  String get shopMeetTitle;
+
+  /// No description provided for @shopMeetMakersTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરોને મળો'**
+  String get shopMeetMakersTitle;
+
+  /// No description provided for @shopBuyFromTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરો પાસેથી ખરીદો'**
+  String get shopBuyFromTitle;
+
+  /// No description provided for @shopBuyFromBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ કળાના કારીગરોની વસ્તુઓ, તેમણે નક્કી કરેલી કિંમતે.'**
+  String get shopBuyFromBody;
+
+  /// No description provided for @shopNoSellersFor.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ કળાના કોઈ કારીગર હજી વેચાણ માટે જોડાયા નથી. કોઈને ઓળખો છો? અમને જણાવો.'**
+  String get shopNoSellersFor;
+
+  /// No description provided for @shopSuggestMaker.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર સૂચવો'**
+  String get shopSuggestMaker;
+
+  /// No description provided for @shopVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'વર્કશોપ પર મળવા જઈ શકાય'**
+  String get shopVisits;
+
+  /// No description provided for @shopTakesOrders.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓર્ડર લે છે'**
+  String get shopTakesOrders;
+
+  /// No description provided for @shopShipsIndia.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખા ભારતમાં મોકલે છે'**
+  String get shopShipsIndia;
+
+  /// No description provided for @shopCod.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડિલિવરી વખતે રોકડ ચાલે'**
+  String get shopCod;
+
+  /// No description provided for @shopWorkshop.
+  ///
+  /// In gu, this message translates to:
+  /// **'વર્કશોપનું સરનામું'**
+  String get shopWorkshop;
+
+  /// No description provided for @shopDirections.
+  ///
+  /// In gu, this message translates to:
+  /// **'રસ્તો બતાવો'**
+  String get shopDirections;
+
+  /// No description provided for @shopSeeMaker.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરનું પાનું'**
+  String get shopSeeMaker;
+
+  /// No description provided for @shopGenerations.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count} પેઢીથી'**
+  String shopGenerations(String count);
+
+  /// No description provided for @shopYearsActive.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count} વર્ષથી'**
+  String shopYearsActive(String count);
+
+  /// No description provided for @shopLanguages.
+  ///
+  /// In gu, this message translates to:
+  /// **'બોલે છે: {langs}'**
+  String shopLanguages(String langs);
+
+  /// No description provided for @shopMoreFromMaker.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ કારીગરની બીજી વસ્તુઓ'**
+  String get shopMoreFromMaker;
+
+  /// No description provided for @shopContactHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'મળવા જતાં પહેલાં ફોન કે સંદેશાથી સમય નક્કી કરો.'**
+  String get shopContactHint;
+
+  /// No description provided for @savedChestTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારો પટારો'**
+  String get savedChestTitle;
+
+  /// No description provided for @savedChestBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગમેલી પરંપરા, જગ્યા, વાનગી, કારીગર અને વાર્તા, બધું એક જ પટારામાં.'**
+  String get savedChestBody;
+
+  /// No description provided for @savedSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવેલામાં શોધો'**
+  String get savedSearchHint;
+
+  /// No description provided for @savedFilterAll.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધું'**
+  String get savedFilterAll;
+
+  /// No description provided for @savedSortNewest.
+  ///
+  /// In gu, this message translates to:
+  /// **'નવું પહેલાં'**
+  String get savedSortNewest;
+
+  /// No description provided for @savedSortName.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ પ્રમાણે'**
+  String get savedSortName;
+
+  /// No description provided for @savedShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદી મોકલો'**
+  String get savedShare;
+
+  /// No description provided for @savedShareSubject.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી ગુજરાત યાદી'**
+  String get savedShareSubject;
+
+  /// No description provided for @savedShareIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફરમાં મેં સાચવેલું:'**
+  String get savedShareIntro;
+
+  /// No description provided for @savedMine.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારું બીજું બધું'**
+  String get savedMine;
+
+  /// No description provided for @savedNoMatch.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ શોધમાં કંઈ મળ્યું નહીં'**
+  String get savedNoMatch;
+
+  /// No description provided for @savedOn.
+  ///
+  /// In gu, this message translates to:
+  /// **'{date}એ સાચવ્યું'**
+  String savedOn(String date);
+
+  /// No description provided for @savedExplore.
+  ///
+  /// In gu, this message translates to:
+  /// **'શોધ શરૂ કરો'**
+  String get savedExplore;
+
+  /// No description provided for @savedSwipeHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાઢવા માટે ડાબે સરકાવો'**
+  String get savedSwipeHint;
+
+  /// No description provided for @savedKindsCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, other{{count} પ્રકાર}}'**
+  String savedKindsCount(int count);
 }
 
 class _AppLocalizationsDelegate

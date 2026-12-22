@@ -173,6 +173,122 @@ service cloud.firestore {
         && request.resource.data.get('reviewNote', '').size() <= 1000;
     }
 
+    // Orders from the app's shop: one maker per order, paid to the maker's
+    // own UPI ID or in cash on delivery. There is no server, so these rules
+    // check everything a changed app could fake: each line's price against
+    // the published item, the totals, the maker's delivery charge and that
+    // the maker takes orders and accepts the payment method. At most 5 lines
+    // (each is one document read; the limit is 10 per request).
+    match /orders/{id} {
+      function idOk(s) { return s is string && s.matches('[A-Za-z0-9_-]{1,100}'); }
+      function strOk(v, min, max) { return v is string && v.size() >= min && v.size() <= max; }
+      function productOk(p, l, seller) {
+        return p.status == 'verified'
+          && p.get('sellable', false) == true
+          && p.get('priceInr', -1) == l.price
+          && p.artisan.id == seller
+          && p.get('availability', '') != 'unavailable'
+          && (!('stock' in p) || p.stock >= l.qty);
+      }
+      function lineValid(l, seller) {
+        return l is map
+          && l.keys().hasAll(['pid', 'name', 'price', 'qty'])
+          && l.keys().hasOnly(['pid', 'name', 'price', 'qty'])
+          && idOk(l.pid)
+          && strOk(l.name, 1, 120)
+          && l.qty is int && l.qty >= 1 && l.qty <= 10
+          && l.price is int
+          && productOk(get(/databases/$(database)/documents/products/$(l.pid)).data, l, seller);
+      }
+      function lineOk(d, i) { return i >= d.lines.size() || lineValid(d.lines[i], d.sellerId); }
+      function lineSum(d, i) { return i < d.lines.size() ? d.lines[i].price * d.lines[i].qty : 0; }
+      function addressOk(a) {
+        return a is map
+          && a.keys().hasAll(['name', 'phone', 'line1', 'city', 'state', 'pin'])
+          && a.keys().hasOnly(['name', 'phone', 'line1', 'line2', 'city', 'district', 'state', 'pin'])
+          && strOk(a.name, 2, 60)
+          && a.phone is string && a.phone.matches('[6-9][0-9]{9}')
+          && strOk(a.line1, 3, 120)
+          && (!('line2' in a) || strOk(a.line2, 1, 120))
+          && strOk(a.city, 2, 60)
+          && (!('district' in a) || strOk(a.district, 1, 60))
+          && strOk(a.state, 2, 40)
+          && a.pin is string && a.pin.matches('[1-9][0-9]{5}');
+      }
+      function upiOk(sellerId) {
+        let c = get(/databases/$(database)/documents/artisan_contacts/$(sellerId)).data;
+        return c.consent == true && c.get('upi', '') is string && c.get('upi', '').size() > 3;
+      }
+      function validNew() {
+        let d = request.resource.data;
+        let seller = get(/databases/$(database)/documents/artisans/$(d.sellerId)).data;
+        return request.auth != null
+          && d.keys().hasAll(['uid', 'sellerId', 'sellerName', 'lines', 'itemsTotal',
+                              'shipping', 'total', 'method', 'status', 'payment',
+                              'address', 'lang', 'createdAt', 'updatedAt'])
+          && d.keys().hasOnly(['uid', 'sellerId', 'sellerName', 'lines', 'itemsTotal',
+                               'shipping', 'total', 'method', 'status', 'payment',
+                               'address', 'lang', 'note', 'createdAt', 'updatedAt'])
+          && d.uid == request.auth.uid
+          && idOk(d.sellerId)
+          && strOk(d.sellerName, 1, 120)
+          && d.lines is list && d.lines.size() >= 1 && d.lines.size() <= 5
+          && lineOk(d, 0) && lineOk(d, 1) && lineOk(d, 2) && lineOk(d, 3) && lineOk(d, 4)
+          && d.itemsTotal == lineSum(d, 0) + lineSum(d, 1) + lineSum(d, 2)
+                             + lineSum(d, 3) + lineSum(d, 4)
+          && seller.status == 'verified'
+          && seller.get('takesOrders', false) == true
+          && d.shipping == seller.get('shippingInr', 0)
+          && d.total == d.itemsTotal + d.shipping
+          && ((d.method == 'cod' && seller.get('acceptsCod', false) == true)
+              || (d.method == 'upi' && upiOk(d.sellerId)))
+          && d.status == 'placed'
+          && d.payment == 'pending'
+          && addressOk(d.address)
+          && (!('note' in d) || strOk(d.note, 1, 300))
+          && d.lang in ['gu', 'en']
+          && d.createdAt == request.time
+          && d.updatedAt == request.time;
+      }
+      function buyer() { return request.auth != null && resource.data.uid == request.auth.uid; }
+      function changed() { return request.resource.data.diff(resource.data).affectedKeys(); }
+
+      allow create: if validNew();
+      // Lists must filter by uid == the buyer (or be staff).
+      allow read: if buyer() || isStaff();
+      // The buyer may cancel while the maker has not yet confirmed ...
+      allow update: if buyer()
+        && resource.data.status == 'placed'
+        && changed().hasOnly(['status', 'cancelReason', 'updatedAt'])
+        && request.resource.data.status == 'cancelled'
+        && (!('cancelReason' in request.resource.data)
+            || strOk(request.resource.data.cancelReason, 1, 200))
+        && request.resource.data.updatedAt == request.time;
+      // ... and say they paid by UPI, with the reference number.
+      allow update: if buyer()
+        && resource.data.method == 'upi'
+        && resource.data.payment == 'pending'
+        && resource.data.status != 'cancelled'
+        && changed().hasOnly(['payment', 'utr', 'updatedAt'])
+        && request.resource.data.payment == 'claimed'
+        && request.resource.data.utr is string
+        && request.resource.data.utr.matches('[A-Za-z0-9]{6,30}')
+        && request.resource.data.updatedAt == request.time;
+      // The team moves the order along and records the payment.
+      allow update: if isStaff()
+        && changed().hasOnly(['status', 'payment', 'courier', 'tracking',
+                              'sellerNote', 'updatedAt', 'updatedBy'])
+        && request.resource.data.status in ['placed', 'confirmed', 'packed',
+                                            'shipped', 'delivered', 'cancelled']
+        && request.resource.data.payment in ['pending', 'claimed', 'paid', 'refunded']
+        && (!('courier' in request.resource.data) || strOk(request.resource.data.courier, 0, 80))
+        && (!('tracking' in request.resource.data) || strOk(request.resource.data.tracking, 0, 80))
+        && (!('sellerNote' in request.resource.data) || strOk(request.resource.data.sellerNote, 0, 500))
+        && request.resource.data.updatedBy == me()
+        && request.resource.data.updatedAt == request.time;
+      allow delete: if false;
+    }
+
     match /{document=**} { allow read, write: if false; }
   }
 }

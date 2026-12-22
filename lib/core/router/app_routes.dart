@@ -233,6 +233,19 @@ abstract final class AppRoutes {
   static const String artisanRoute = '/artisan/:id';
   static String artisanItem(String id) => '/artisan/${Uri.encodeComponent(id)}';
 
+  // Shop: the bazaar, the cart, checkout (one maker at a time), orders.
+  static const String shop = '/shop';
+  static const String cart = '/cart';
+  static const String checkoutRoute = '/checkout/:seller';
+  static String checkout(String sellerId) =>
+      '/checkout/${Uri.encodeComponent(sellerId)}';
+  static const String orders = '/orders';
+  static const String orderRoute = '/orders/:id';
+  static String orderItem(String id, {bool placed = false}) => Uri(
+    path: '/orders/${Uri.encodeComponent(id)}',
+    queryParameters: placed ? <String, String>{'placed': '1'} : null,
+  ).toString();
+
   // Product detail
   static const String productRoute = '/product/:id';
   static String productItem(String id) => '/product/${Uri.encodeComponent(id)}';

@@ -342,3 +342,30 @@ test('local product drafts are valid, sourced, and link only to what exists', ()
   }
   assert.ok(culture.filter((e) => e.lpGiNo).length >= 25, 'every Gujarat GI');
 });
+
+test('shop: an item for sale needs a price and a maker; stock may be 0', () => {
+  const { validateDoc } = require('../src/validate');
+  const base = { name: { gu: 'ઘડો' }, references: ['https://example.com/a'] };
+  const maker = { id: 'maker-one' };
+  assert.deepEqual(validateDoc('products', 'pot-one', { ...base, sellable: true, priceInr: 450, stock: 0, artisan: maker }).errors, []);
+  assert.ok(validateDoc('products', 'pot-one', { ...base, sellable: true, artisan: maker }).errors.some((e) => e.includes('priceInr')));
+  assert.ok(validateDoc('products', 'pot-one', { ...base, sellable: true, priceInr: 450 }).errors.some((e) => e.includes('artisan')));
+  assert.ok(validateDoc('products', 'pot-one', { ...base, priceInr: 2000000 }).errors.some((e) => e.includes('10,00,000')));
+  assert.ok(validateDoc('products', 'pot-one', { ...base, stock: -1 }).errors.some((e) => e.includes('stock')));
+  const maker1 = { name: { gu: 'કારીગર' }, references: ['https://example.com/a'] };
+  assert.deepEqual(validateDoc('artisans', 'maker-one', { ...maker1, takesOrders: true, acceptsCod: true, shippingInr: 80 }).errors, []);
+  assert.ok(validateDoc('artisans', 'maker-one', { ...maker1, shippingInr: 9000 }).errors.some((e) => e.includes('shippingInr')));
+});
+
+test('shop: a contact may carry the UPI ID and workshop address', async () => {
+  const c = ctx();
+  await cmd.importBundle(c, { artisans: [{ id: 'maker-one', name: t('કારીગર'), references: ['S'] }] }, { apply: true, by: 'A' });
+  const consent = { givenAt: '2025-05-01', method: 'written', givenBy: 'TEST PERSON' };
+  const bad = await cmd.contactSet(c, { artisanId: 'maker-one', upi: 'not an id', consent }, { apply: true, by: 'A' });
+  assert.ok(bad.errors.some((e) => e.startsWith('upi')));
+  const ok = await cmd.contactSet(c, { artisanId: 'maker-one', upi: 'maker@okbank', address: 'Test street, Test village', consent }, { apply: true, by: 'A' });
+  assert.deepEqual(ok.errors, []);
+  const pub = await c.store.get('artisan_contacts', 'maker-one');
+  assert.equal(pub.upi, 'maker@okbank');
+  assert.equal(pub.address, 'Test street, Test village');
+});

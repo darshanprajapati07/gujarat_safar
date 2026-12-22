@@ -28,6 +28,7 @@ import '../domain/local_products.dart';
 import 'lp_art.dart';
 import 'lp_presentation.dart';
 import 'lp_widgets.dart';
+import '../../shop/presentation/shop_widgets.dart' show CartButton;
 
 const EdgeInsets _side = EdgeInsets.symmetric(
   horizontal: AppSpacing.screenHorizontal,
@@ -87,6 +88,12 @@ class _LocalProductsScreenState extends ConsumerState<LocalProductsScreen> {
             icon: const Icon(Icons.search),
             onPressed: () => context.push(AppRoutes.localProductsList()),
           ),
+          IconButton(
+            tooltip: l10n.shopTitle,
+            icon: const Icon(Icons.storefront_outlined),
+            onPressed: () => context.push(AppRoutes.shop),
+          ),
+          const CartButton(),
         ],
       ),
       body: body,
@@ -398,6 +405,11 @@ class _Hero extends StatelessWidget {
                         onTap: () =>
                             context.push(AppRoutes.localProductsList()),
                       ),
+                    _HeroButton(
+                      icon: Icons.storefront_outlined,
+                      label: l10n.shopTitle,
+                      onTap: () => context.push(AppRoutes.shop),
+                    ),
                     if (onQuiz != null)
                       _HeroButton(
                         icon: Icons.quiz_outlined,

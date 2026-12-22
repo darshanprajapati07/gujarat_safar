@@ -6177,4 +6177,538 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get shopTitle => 'Haat bazaar';
+
+  @override
+  String get shopHeroTitle => 'Straight from the makers';
+
+  @override
+  String get shopHeroBody =>
+      'Every piece is handmade by a maker in Gujarat. They set the price, and the money goes straight to them.';
+
+  @override
+  String get shopEmptyTitle => 'No makers are selling here yet';
+
+  @override
+  String get shopEmptyBody =>
+      'Makers are joining one by one. Meanwhile, read about their crafts.';
+
+  @override
+  String get shopSeeCrafts => 'See local products';
+
+  @override
+  String get shopSearchHint => 'Search an item, maker or village';
+
+  @override
+  String get shopNoMatch => 'Nothing matches this search';
+
+  @override
+  String get shopAll => 'All';
+
+  @override
+  String get shopFreeShipping => 'Free delivery';
+
+  @override
+  String get shopShipping => 'Delivery';
+
+  @override
+  String get shopItemsTotal => 'Items';
+
+  @override
+  String get shopTotal => 'Total';
+
+  @override
+  String get shopAddToCart => 'Add to cart';
+
+  @override
+  String get shopGoToCart => 'Go to cart';
+
+  @override
+  String get shopBuyNow => 'Buy now';
+
+  @override
+  String get shopAdded => 'Added to cart';
+
+  @override
+  String get shopSoldOut => 'Sold out';
+
+  @override
+  String get shopNotForSale => 'Not for sale right now';
+
+  @override
+  String shopOnlyLeft(String count) {
+    return 'Only $count left';
+  }
+
+  @override
+  String get shopInStock => 'In stock';
+
+  @override
+  String get shopMadeToOrder => 'Made to order';
+
+  @override
+  String get shopQty => 'Quantity';
+
+  @override
+  String get shopLess => 'One less';
+
+  @override
+  String get shopMore => 'One more';
+
+  @override
+  String shopBy(String name) {
+    return 'by $name';
+  }
+
+  @override
+  String get shopCartTitle => 'My cart';
+
+  @override
+  String get shopCartTooltip => 'Cart';
+
+  @override
+  String get shopCartEmptyTitle => 'Your cart is empty';
+
+  @override
+  String get shopCartEmptyBody =>
+      'Browse the makers\' work in the haat bazaar.';
+
+  @override
+  String get shopBrowse => 'Browse the bazaar';
+
+  @override
+  String shopFromMaker(String name) {
+    return 'From $name';
+  }
+
+  @override
+  String get shopOneOrderEach =>
+      'Each maker gets a separate order, and you pay them directly.';
+
+  @override
+  String get shopCheckoutMaker => 'Check out this order';
+
+  @override
+  String get shopRemove => 'Remove';
+
+  @override
+  String shopProblemTooMany(String count) {
+    return 'One order can have at most $count different items.';
+  }
+
+  @override
+  String get shopProblemUnavailable =>
+      'An item is no longer available. Remove it to continue.';
+
+  @override
+  String get shopProblemStock => 'Not that many in stock. Lower the quantity.';
+
+  @override
+  String get shopProblemClosed => 'This maker is not taking orders right now.';
+
+  @override
+  String shopMissingItems(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items are no longer available',
+      one: '1 item is no longer available',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get shopCheckoutTitle => 'Checkout';
+
+  @override
+  String get shopStepAddress => 'Address';
+
+  @override
+  String get shopStepPayment => 'Payment';
+
+  @override
+  String get shopStepReview => 'Review';
+
+  @override
+  String get shopSignInTitle => 'Sign in to order';
+
+  @override
+  String get shopSignInBody =>
+      'Your orders and their progress are kept in your account.';
+
+  @override
+  String get shopSignIn => 'Sign in';
+
+  @override
+  String get shopAddAddress => 'Add a new address';
+
+  @override
+  String get shopAddressName => 'Full name';
+
+  @override
+  String get shopAddressPhone => 'Mobile number';
+
+  @override
+  String get shopAddressLine1 => 'House no., street, area';
+
+  @override
+  String get shopAddressLine2 => 'Landmark (optional)';
+
+  @override
+  String get shopAddressCity => 'Village or city';
+
+  @override
+  String get shopAddressDistrict => 'District (optional)';
+
+  @override
+  String get shopAddressState => 'State';
+
+  @override
+  String get shopAddressPin => 'PIN code';
+
+  @override
+  String get shopAddressSave => 'Save address';
+
+  @override
+  String get shopAddressBad =>
+      'Fill in the name, a 10-digit mobile number, the address, the village or city and a 6-digit PIN code.';
+
+  @override
+  String get shopAddressHint =>
+      'Addresses stay on this phone. Only the one you pick goes to the maker with the order.';
+
+  @override
+  String get shopEdit => 'Edit';
+
+  @override
+  String get shopPayUpi => 'UPI, straight to the maker';
+
+  @override
+  String get shopPayUpiBody =>
+      'After you order, your UPI app (GPay, PhonePe, Paytm, BHIM) opens.';
+
+  @override
+  String get shopPayCod => 'Cash on delivery';
+
+  @override
+  String get shopPayCodBody => 'Pay when the parcel arrives.';
+
+  @override
+  String get shopPayCard => 'Card and netbanking';
+
+  @override
+  String get shopPayCardSoon => 'Coming soon';
+
+  @override
+  String get shopPayNone => 'There is no way to pay this maker yet.';
+
+  @override
+  String get shopNote => 'Note for the maker';
+
+  @override
+  String get shopNoteHint => 'Size, colour, a gift message…';
+
+  @override
+  String shopPlaceOrder(String total) {
+    return 'Place order · $total';
+  }
+
+  @override
+  String get shopPlacing => 'Placing the order…';
+
+  @override
+  String get shopPlaceFailed =>
+      'The order could not be placed. The price or stock may have changed; check the cart again.';
+
+  @override
+  String get shopNext => 'Next';
+
+  @override
+  String get shopTerms =>
+      'By ordering you buy directly from the maker. Gujarat Safar only connects you.';
+
+  @override
+  String get shopOrdersTitle => 'My orders';
+
+  @override
+  String get shopOrdersEmptyTitle => 'No orders yet';
+
+  @override
+  String get shopOrdersEmptyBody =>
+      'When you buy from a maker, the order shows up here.';
+
+  @override
+  String shopOrderTitle(String id) {
+    return 'Order $id';
+  }
+
+  @override
+  String get shopOrderPlacedTitle => 'Order placed!';
+
+  @override
+  String shopOrderPlacedBody(String name) {
+    return '$name has your order. Every step shows up here.';
+  }
+
+  @override
+  String get shopStatusPlaced => 'Placed';
+
+  @override
+  String get shopStatusConfirmed => 'Confirmed';
+
+  @override
+  String get shopStatusPacked => 'Packed';
+
+  @override
+  String get shopStatusShipped => 'Shipped';
+
+  @override
+  String get shopStatusDelivered => 'Delivered';
+
+  @override
+  String get shopStatusCancelled => 'Cancelled';
+
+  @override
+  String get shopPaymentPending => 'Payment due';
+
+  @override
+  String get shopPaymentClaimed => 'Payment being checked';
+
+  @override
+  String get shopPaymentPaid => 'Paid';
+
+  @override
+  String get shopPaymentRefunded => 'Refunded';
+
+  @override
+  String get shopPaymentCodDue => 'Pay when it arrives';
+
+  @override
+  String shopPayNowTitle(String amount) {
+    return 'Pay $amount';
+  }
+
+  @override
+  String shopPayNowBody(String name) {
+    return 'The money goes straight to $name\'s UPI account. After paying, enter the UPI reference number (UTR) here.';
+  }
+
+  @override
+  String get shopOpenUpi => 'Open UPI app';
+
+  @override
+  String get shopCopyUpi => 'Copy UPI ID';
+
+  @override
+  String get shopCopied => 'Copied';
+
+  @override
+  String get shopNoUpiApp =>
+      'No UPI app was found on this phone. Copy the UPI ID and pay from any UPI app.';
+
+  @override
+  String get shopUpiMissing =>
+      'The maker\'s UPI ID could not be loaded. Please contact them.';
+
+  @override
+  String get shopUtr => 'UPI reference number (UTR)';
+
+  @override
+  String get shopUtrHint => 'The 12-digit number in the payment details';
+
+  @override
+  String get shopUtrBad => 'Enter 6 to 30 letters or digits.';
+
+  @override
+  String get shopIPaid => 'I have paid';
+
+  @override
+  String get shopClaimedBody =>
+      'The maker or the team will check the payment, then your order moves ahead.';
+
+  @override
+  String get shopCancel => 'Cancel order';
+
+  @override
+  String get shopCancelAsk => 'Cancel this order?';
+
+  @override
+  String get shopCancelYes => 'Yes, cancel';
+
+  @override
+  String get shopCancelNo => 'No';
+
+  @override
+  String get shopCancelPaidNote =>
+      'If you already paid by UPI, contact the maker to get the money back.';
+
+  @override
+  String get shopActionFailed => 'That did not work. Please try again.';
+
+  @override
+  String get shopDeliverTo => 'Deliver to';
+
+  @override
+  String get shopTrackingTitle => 'Parcel tracking';
+
+  @override
+  String get shopMakerNote => 'Note from the maker';
+
+  @override
+  String get shopYourNote => 'Your note';
+
+  @override
+  String shopPlacedOn(String date) {
+    return 'Ordered on $date';
+  }
+
+  @override
+  String shopPieces(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pieces',
+      one: '1 piece',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get shopMethodUpi => 'UPI';
+
+  @override
+  String get shopMethodCod => 'Cash on delivery';
+
+  @override
+  String get shopSafeTitle => 'Buying with trust';
+
+  @override
+  String get shopSafe1 => 'The maker sets the price; there is no middleman.';
+
+  @override
+  String get shopSafe2 => 'The team has checked who every maker is.';
+
+  @override
+  String get shopSafe3 => 'Follow every step of your order here.';
+
+  @override
+  String get shopMeetTitle => 'Meet the maker';
+
+  @override
+  String get shopMeetMakersTitle => 'Meet the makers';
+
+  @override
+  String get shopBuyFromTitle => 'Buy from the makers';
+
+  @override
+  String get shopBuyFromBody =>
+      'Pieces by makers of this craft, at the prices they set.';
+
+  @override
+  String get shopNoSellersFor =>
+      'No maker of this craft sells here yet. Know one? Tell us.';
+
+  @override
+  String get shopSuggestMaker => 'Suggest a maker';
+
+  @override
+  String get shopVisits => 'Visitors welcome at the workshop';
+
+  @override
+  String get shopTakesOrders => 'Takes orders';
+
+  @override
+  String get shopShipsIndia => 'Ships across India';
+
+  @override
+  String get shopCod => 'Cash on delivery';
+
+  @override
+  String get shopWorkshop => 'Workshop address';
+
+  @override
+  String get shopDirections => 'Directions';
+
+  @override
+  String get shopSeeMaker => 'Maker\'s page';
+
+  @override
+  String shopGenerations(String count) {
+    return '$count generations';
+  }
+
+  @override
+  String shopYearsActive(String count) {
+    return '$count years at it';
+  }
+
+  @override
+  String shopLanguages(String langs) {
+    return 'Speaks: $langs';
+  }
+
+  @override
+  String get shopMoreFromMaker => 'More from this maker';
+
+  @override
+  String get shopContactHint =>
+      'Fix a time by phone or message before you visit.';
+
+  @override
+  String get savedChestTitle => 'My treasure chest';
+
+  @override
+  String get savedChestBody =>
+      'The traditions, places, dishes, makers and stories you love, all in one chest.';
+
+  @override
+  String get savedSearchHint => 'Search what you saved';
+
+  @override
+  String get savedFilterAll => 'All';
+
+  @override
+  String get savedSortNewest => 'Newest first';
+
+  @override
+  String get savedSortName => 'By name';
+
+  @override
+  String get savedShare => 'Share the list';
+
+  @override
+  String get savedShareSubject => 'My Gujarat list';
+
+  @override
+  String get savedShareIntro => 'What I saved in Gujarat Safar:';
+
+  @override
+  String get savedMine => 'More of mine';
+
+  @override
+  String get savedNoMatch => 'Nothing matches this search';
+
+  @override
+  String savedOn(String date) {
+    return 'Saved $date';
+  }
+
+  @override
+  String get savedExplore => 'Start exploring';
+
+  @override
+  String get savedSwipeHint => 'Swipe left to remove';
+
+  @override
+  String savedKindsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kinds',
+      one: '1 kind',
+    );
+    return '$_temp0';
+  }
 }

@@ -468,6 +468,8 @@ abstract final class ContentMappers {
       shipsIndia: d['shipsIndia'] == true,
       languages: _text(d['languages']),
       visitNote: _text(d['visitNote']),
+      acceptsCod: d['acceptsCod'] == true,
+      shippingInr: DocParsing.positiveInt(d['shippingInr']),
     );
   }
 
@@ -498,8 +500,17 @@ abstract final class ContentMappers {
       ),
       craft: DocParsing.featured(d['craft'], fallbackKind: _culture),
       references: DocParsing.strings(d['references']),
+      priceInr: _price(d['priceInr']),
+      stock: d['stock'] is int && (d['stock'] as int) >= 0
+          ? d['stock'] as int
+          : null,
+      sellable: d['sellable'] == true,
     );
   }
+
+  /// Whole rupees, 1 to 10 lakh. Anything else is treated as no price.
+  static int? _price(Object? v) =>
+      (v is int && v > 0 && v <= 1000000) ? v : null;
 
   static StoryItem? story(String id, Doc d) {
     final LocalizedText? title = _text(d['title']);

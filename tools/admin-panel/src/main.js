@@ -45,7 +45,7 @@ const ctx = { store: clientStore, now: () => new Date().toISOString() };
 const state = {
   user: null, role: null, selfVerify: false, view: 'home',
   rows: [], live: new Map(), selected: new Set(), edit: null, activity: [], msg: null,
-  suggestions: [], suggestFilter: 'new', suggestKind: 'all',
+  suggestions: [], suggestFilter: 'new', suggestKind: 'all', orders: [], orderFilter: 'open',
   filter: { type: 'all', stage: 'all', q: '' }, calendar: 'upcoming', music: 'tracks', food: 'dishes', loaded: false,
 };
 
@@ -216,6 +216,14 @@ async function go(view) {
   state.view = view;
   state.msg = null;
   state.selected.clear();
+  if (view === 'orders') {
+    try {
+      const snap = await getDocs(query(collection(db, 'orders'), orderBy('createdAt', 'desc'), limit(300)));
+      state.orders = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    } catch (e) {
+      state.msg = { type: 'err', lines: [friendly(e)] };
+    }
+  }
   if (view === 'activity') {
     try {
       const snap = await getDocs(query(collection(db, 'admin_audit'), orderBy('at', 'desc'), limit(80)));
@@ -327,6 +335,7 @@ function renderShell(content) {
     ['music', 'Music', 'music'],
     ['food', 'Food and stalls', 'food'],
     ['suggestions', 'Suggestions', 'chat', waiting],
+    ['orders', 'Shop orders', 'check'],
     ...(state.role === 'verifier' ? [['contacts', 'Artisan contacts', 'person']] : []),
     ['activity', 'Activity log', 'history'],
   ];
@@ -777,6 +786,83 @@ function renderSuggestions() {
     list.length ? list.map(card) : h('div', { class: 'empty' }, 'Nothing here.'));
 }
 
+/* ---------- shop orders ---------- */
+const ORDER_STATUS = {
+  placed: 'New', confirmed: 'Confirmed', packed: 'Packed', shipped: 'Shipped', delivered: 'Delivered', cancelled: 'Cancelled',
+};
+const PAYMENT = { pending: 'Not paid yet', claimed: 'Buyer says paid (check UTR)', paid: 'Paid', refunded: 'Refunded' };
+const rs = (n) => `₹${Number(n || 0).toLocaleString('en-IN')}`;
+
+async function saveOrder(o, changes) {
+  try {
+    await updateDoc(doc(db, 'orders', o.id), { ...changes, updatedBy: by(), updatedAt: serverTimestamp() });
+    Object.assign(o, changes);
+    setMsg('ok', [`Order GS-${o.id.slice(0, 6).toUpperCase()} saved.`,
+      changes.status === 'confirmed' ? 'Remember to lower the stock of its items (edit the item, then publish).' : '']
+      .filter(Boolean));
+    render();
+  } catch (e) {
+    setMsg('err', [friendly(e)]);
+  }
+}
+
+function renderOrders() {
+  const f = state.orderFilter;
+  const open = (o) => !['delivered', 'cancelled'].includes(o.status);
+  const list = state.orders.filter((o) => (f === 'all' ? true : f === 'open' ? open(o) : o.status === f));
+  const when = (t) => (t && t.toDate ? t.toDate().toISOString().replace('T', ' ').slice(0, 16) : '');
+  const seg = (v, t) => h('button', { class: `seg${f === v ? ' on' : ''}`, onclick: () => { state.orderFilter = v; render(); } },
+    t, ` (${state.orders.filter((o) => (v === 'all' ? true : v === 'open' ? open(o) : o.status === v)).length})`);
+  const card = (o) => {
+    const status = h('select', {}, ...Object.entries(ORDER_STATUS).map(([v, t]) => h('option', { value: v, selected: v === o.status }, t)));
+    const payment = h('select', {}, ...Object.entries(PAYMENT).map(([v, t]) => h('option', { value: v, selected: v === o.payment }, t)));
+    const courier = h('input', { type: 'text', placeholder: 'Courier, e.g. India Post', value: o.courier || '', maxlength: 80 });
+    const tracking = h('input', { type: 'text', placeholder: 'Tracking number', value: o.tracking || '', maxlength: 80 });
+    const note = h('input', { type: 'text', placeholder: 'Note to the buyer (shown in their app)', value: o.sellerNote || '', maxlength: 500 });
+    const a = o.address || {};
+    const sum = (o.lines || []).reduce((s, l) => s + l.price * l.qty, 0);
+    return h('div', { class: `card sug ${o.status}` },
+      h('div', { class: 'sughead' },
+        h('strong', {}, `GS-${o.id.slice(0, 6).toUpperCase()}`),
+        h('span', { class: 'hint' }, `${when(o.createdAt)} · ${o.lang === 'en' ? 'English' : 'ગુજરાતી'}`),
+        h('span', { class: 'grow' }),
+        pill(ORDER_STATUS[o.status] || o.status, { placed: 'review', delivered: 'ok', cancelled: 'muted' }[o.status] || 'draft'),
+        pill(PAYMENT[o.payment] || o.payment, o.payment === 'paid' ? 'ok' : o.payment === 'claimed' ? 'review' : 'muted')),
+      h('p', {}, 'Maker: ', h('strong', {}, o.sellerName || o.sellerId), ' ', h('span', { class: 'mono hint' }, `(artisans/${o.sellerId})`)),
+      h('table', { class: 'items' },
+        h('tbody', {}, ...(o.lines || []).map((l) => h('tr', {},
+          h('td', {}, l.name), h('td', { class: 'mono hint' }, l.pid), h('td', {}, `${l.qty} × ${rs(l.price)}`), h('td', {}, rs(l.price * l.qty)))),
+          h('tr', {}, h('td', {}, 'Delivery'), h('td', {}), h('td', {}), h('td', {}, rs(o.shipping))),
+          h('tr', {}, h('td', {}, h('strong', {}, 'Total')), h('td', {}), h('td', {}), h('td', {}, h('strong', {}, rs(o.total)))))),
+      sum + (o.shipping || 0) !== o.total && h('div', { class: 'msg err' }, 'The total does not add up. Do not ship; check with the buyer.'),
+      h('dl', { class: 'facts' },
+        h('dt', {}, 'Payment'), h('dd', {}, `${o.method === 'cod' ? 'Cash on delivery' : 'UPI to the maker'}${o.utr ? ` · UTR ${o.utr}` : ''}`),
+        h('dt', {}, 'Deliver to'), h('dd', {}, `${a.name || ''}, ${[a.line1, a.line2, a.city, a.district, a.state, a.pin].filter(Boolean).join(', ')}`),
+        h('dt', {}, 'Phone'), h('dd', {}, a.phone || ''),
+        o.note && h('dt', {}, 'Buyer\'s note'), o.note && h('dd', {}, o.note),
+        o.cancelReason && h('dt', {}, 'Why cancelled'), o.cancelReason && h('dd', {}, o.cancelReason)),
+      h('p', { class: 'hint' }, 'The buyer\'s address and phone are only for this delivery. Share them with the maker, and no one else.'),
+      h('div', { class: 'toolbar' }, status, payment),
+      h('div', { class: 'toolbar' }, courier, tracking),
+      h('div', { class: 'toolbar' }, note,
+        h('button', {
+          class: 'btn',
+          onclick: () => saveOrder(o, {
+            status: status.value, payment: payment.value,
+            courier: courier.value.trim(), tracking: tracking.value.trim(), sellerNote: note.value.trim(),
+          }),
+        }, 'Save')),
+      o.updatedBy && h('p', { class: 'hint' }, `Last changed by ${o.updatedBy}`));
+  };
+  return h('div', {},
+    head('Shop orders', 'Orders placed in the app. Check a UPI payment with the maker (match the UTR) before marking it paid.',
+      h('button', { class: 'btn ghost', onclick: () => go('orders') }, '↻ Refresh')),
+    h('div', { class: 'toolbar' },
+      h('div', { class: 'segs' }, seg('open', 'Open'), seg('placed', 'New'), seg('shipped', 'Shipped'), seg('delivered', 'Delivered'),
+        seg('cancelled', 'Cancelled'), seg('all', 'All'))),
+    list.length ? list.map(card) : h('div', { class: 'empty' }, 'No orders here.'));
+}
+
 /* ---------- editor ---------- */
 function renderEditor() {
   const { col, id, rec, prefill, back } = state.edit;
@@ -824,7 +910,7 @@ function renderContacts() {
 
   const saveContact = () => {
     const body = { artisanId: inputs.artisanId.value.trim() };
-    for (const k of ['phone', 'whatsapp', 'email', 'website']) {
+    for (const k of ['phone', 'whatsapp', 'email', 'website', 'upi', 'address']) {
       if (inputs[k].value.trim()) body[k] = inputs[k].value.trim();
     }
     body.consent = { givenAt: inputs.givenAt.value, method: method.value, givenBy: inputs.givenBy.value.trim() };
@@ -842,6 +928,8 @@ function renderContacts() {
         field('Artisan', pick('artisanId')),
         h('div', { class: 'pair' }, field('Phone', input('phone', '+91…')), field('WhatsApp', input('whatsapp', '+91…'))),
         h('div', { class: 'pair' }, field('Email', input('email', 'name@example.com', 'email')), field('Website', input('website', 'https://…', 'url'))),
+        h('div', { class: 'pair' }, field('UPI ID (for shop orders)', input('upi', 'name@okbank')), field('Workshop address (for visitors)', input('address', 'Street, village, district'))),
+        h('p', { class: 'hint' }, 'The UPI ID is shown only to a buyer paying an order. A UPI business ID works best: some UPI apps limit payments to personal IDs.'),
         h('div', { class: 'pair' }, field('Consent given on', input('givenAt', '', 'date')), field('How', method)),
         field('Given by', input('givenBy', 'The artisan, or the family member who agreed')),
         field('Where the record is kept', input('note', 'Signed form, recording…')),
@@ -880,7 +968,7 @@ function render() {
   }
   if (!state.loaded) return renderShell(h('div', { class: 'loading' }, h('div', { class: 'garba' }), 'Loading…'));
   const views = {
-    home: renderHome, items: renderItems, edit: renderEditor, events: renderEvents, routes: renderRoutes, music: renderMusic, food: renderFood,
+    home: renderHome, items: renderItems, orders: renderOrders, edit: renderEditor, events: renderEvents, routes: renderRoutes, music: renderMusic, food: renderFood,
     suggestions: renderSuggestions, contacts: renderContacts, activity: renderActivity,
   };
   return renderShell((views[state.view] || renderHome)());

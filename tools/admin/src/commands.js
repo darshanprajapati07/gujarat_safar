@@ -230,7 +230,7 @@ async function contactSet(ctx, input, { apply, by }) {
   if (apply && !by) errors.push('--by is required');
   if (!isObj(input)) return { errors: [...errors, 'the file must contain a JSON object'], notes: [] };
 
-  const allowed = new Set(['artisanId', 'phone', 'whatsapp', 'email', 'website', 'consent']);
+  const allowed = new Set(['artisanId', 'phone', 'whatsapp', 'email', 'website', 'upi', 'address', 'consent']);
   for (const k of Object.keys(input)) {
     if (!allowed.has(k) && !k.startsWith('_')) errors.push(`${k}: unknown field`);
   }
@@ -255,7 +255,18 @@ async function contactSet(ctx, input, { apply, by }) {
     if (u) contact.website = u;
     else errors.push('website: must be an https link');
   }
-  if (!Object.keys(contact).length) errors.push('give at least one of phone, whatsapp, email, website');
+  if (input.upi !== undefined) {
+    // The maker's own UPI ID, for buyers to pay their orders (shop).
+    const u = typeof input.upi === 'string' ? input.upi.trim() : '';
+    if (/^[A-Za-z0-9._-]{2,256}@[A-Za-z]{2,64}$/.test(u)) contact.upi = u;
+    else errors.push('upi: a UPI ID such as "name@okbank"');
+  }
+  if (input.address !== undefined) {
+    const a = typeof input.address === 'string' ? input.address.trim() : '';
+    if (a.length >= 5 && a.length <= 300) contact.address = a;
+    else errors.push('address: the workshop address, 5 to 300 characters');
+  }
+  if (!Object.keys(contact).length) errors.push('give at least one of phone, whatsapp, email, website, upi, address');
 
   const c = input.consent;
   if (!isObj(c)) {

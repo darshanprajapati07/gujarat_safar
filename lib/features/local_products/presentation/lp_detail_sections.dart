@@ -19,6 +19,14 @@ import 'lp_art.dart';
 import 'lp_presentation.dart';
 import 'lp_widgets.dart';
 
+import 'package:go_router/go_router.dart';
+
+import '../../../core/router/app_routes.dart';
+import '../../../models/product_item.dart';
+import '../../shop/application/shop_providers.dart';
+import '../../shop/presentation/shop_widgets.dart';
+import '../../suggestions/domain/suggestion.dart';
+
 Widget _heading(String text) =>
     Semantics(header: true, child: Text(text, style: AppTextStyles.heritageH3));
 
@@ -170,6 +178,7 @@ Widget? lpFacts(BuildContext context, CultureItem item) {
 List<Widget> lpSections(CultureItem item) {
   final LocalProductInfo i = item.localProduct!;
   return <Widget>[
+    _Makers(item: item),
     if (i.materials.isNotEmpty) _Materials(item: item),
     if (i.steps.isNotEmpty) _Steps(item: item),
     if (i.spot.isNotEmpty) _Spot(item: item),
@@ -541,6 +550,92 @@ class _More extends ConsumerWidget {
           const SizedBox(height: AppSpacing.sm),
           LpShelf(entries: sameKind),
         ],
+      ],
+    );
+  }
+}
+
+/// Items for sale by makers of this product, and the makers themselves.
+/// Until a maker joins, an invitation to suggest one.
+class _Makers extends ConsumerWidget {
+  const _Makers({required this.item});
+
+  final CultureItem item;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final List<ProductItem>? items = ref
+        .watch(shopListingsForProvider(item.id))
+        .value;
+    if (items == null) return const SizedBox.shrink();
+    final List<String> makers = <String>{
+      for (final ProductItem p in items)
+        if (p.artisan != null) p.artisan!.id,
+    }.toList();
+    if (items.isEmpty) {
+      return Container(
+        padding: const EdgeInsets.all(AppSpacing.md),
+        decoration: BoxDecoration(
+          color: AppColors.lightGold,
+          borderRadius: AppRadius.cardBorder,
+          border: Border.all(color: AppColors.gold.withValues(alpha: 0.6)),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Row(
+              children: <Widget>[
+                const Icon(Icons.storefront_outlined, color: AppColors.maroon),
+                const SizedBox(width: AppSpacing.xs),
+                Expanded(child: _heading(l10n.shopBuyFromTitle)),
+              ],
+            ),
+            const SizedBox(height: AppSpacing.xs),
+            Text(l10n.shopNoSellersFor, style: AppTextStyles.body),
+            const SizedBox(height: AppSpacing.sm),
+            Wrap(
+              spacing: AppSpacing.xs,
+              runSpacing: AppSpacing.xs,
+              children: <Widget>[
+                OutlinedButton.icon(
+                  onPressed: () => context.push(
+                    AppRoutes.suggestKind(SuggestionKind.artisan),
+                  ),
+                  icon: const Icon(Icons.person_add_alt),
+                  label: Text(l10n.shopSuggestMaker),
+                ),
+                TextButton.icon(
+                  onPressed: () => context.push(AppRoutes.shop),
+                  icon: const Icon(Icons.storefront_outlined),
+                  label: Text(l10n.shopBrowse),
+                ),
+              ],
+            ),
+          ],
+        ),
+      );
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        _heading(l10n.shopBuyFromTitle),
+        Text(
+          l10n.shopBuyFromBody,
+          style: AppTextStyles.bodySmall.copyWith(color: AppColors.mutedBrown),
+        ),
+        const SizedBox(height: AppSpacing.sm),
+        ListingShelf(products: items),
+        const SizedBox(height: AppSpacing.lg),
+        _heading(
+          makers.length == 1 ? l10n.shopMeetTitle : l10n.shopMeetMakersTitle,
+        ),
+        const SizedBox(height: AppSpacing.sm),
+        for (final String id in makers)
+          Padding(
+            padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+            child: MeetMakerCard(artisanId: id),
+          ),
       ],
     );
   }

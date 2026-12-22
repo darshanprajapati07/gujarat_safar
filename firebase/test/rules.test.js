@@ -331,3 +331,122 @@ test('the literature shelf can be backed up', async () => {
 test('the music library can be backed up', async () => {
   await assertSucceeds(setDoc(doc(asUser('alice'), 'users/alice'), backup({ music_library_v1: '[]' })));
 });
+
+/* ---------- shop orders ---------- */
+const buyerDb = (uid = 'buyer') => env.authenticatedContext(uid).firestore();
+const staffDb = () => env.authenticatedContext('staff', { role: 'verifier', email: 'v@team.test' }).firestore();
+
+async function seedShop() {
+  await env.withSecurityRulesDisabled(async (ctx) => {
+    const db = ctx.firestore();
+    const maker = { id: 'seller', title: { gu: 'કારીગર' }, kind: 'artisan' };
+    await setDoc(doc(db, 'artisans/seller'), { status: 'verified', takesOrders: true, acceptsCod: true, shippingInr: 50 });
+    await setDoc(doc(db, 'artisans/nocod'), { status: 'verified', takesOrders: true });
+    await setDoc(doc(db, 'artisans/closed'), { status: 'verified', takesOrders: false, acceptsCod: true });
+    await setDoc(doc(db, 'artisan_contacts/seller'), { consent: true, upi: 'maker@okbank' });
+    await setDoc(doc(db, 'products/p1'), { status: 'verified', sellable: true, priceInr: 500, stock: 3, artisan: maker });
+    await setDoc(doc(db, 'products/p2'), { status: 'verified', sellable: true, priceInr: 1200, artisan: maker });
+    await setDoc(doc(db, 'products/pu'), { status: 'unverified', sellable: true, priceInr: 100, artisan: maker });
+    await setDoc(doc(db, 'products/pn'), { status: 'verified', sellable: false, priceInr: 100, artisan: maker });
+    await setDoc(doc(db, 'products/po'), { status: 'verified', sellable: true, priceInr: 300, artisan: { id: 'nocod', title: { gu: 'બીજા' } } });
+    await setDoc(doc(db, 'products/pc'), { status: 'verified', sellable: true, priceInr: 300, artisan: { id: 'closed', title: { gu: 'બંધ' } } });
+  });
+}
+
+const address = { name: 'Test Buyer', phone: '9876543210', line1: '12 Test Street', city: 'Testpur', state: 'Gujarat', pin: '380001' };
+function order(over = {}) {
+  const lines = over.lines || [
+    { pid: 'p1', name: 'One', price: 500, qty: 2 },
+    { pid: 'p2', name: 'Two', price: 1200, qty: 1 },
+  ];
+  const itemsTotal = lines.reduce((s, l) => s + l.price * l.qty, 0);
+  return {
+    uid: 'buyer', sellerId: 'seller', sellerName: 'કારીગર', lines, itemsTotal,
+    shipping: 50, total: itemsTotal + 50, method: 'upi', status: 'placed',
+    payment: 'pending', address, lang: 'gu',
+    createdAt: serverTimestamp(), updatedAt: serverTimestamp(),
+    ...over,
+  };
+}
+const place = (data, db = buyerDb()) => setDoc(doc(db, 'orders/o1'), data);
+
+test('orders: a correct order by UPI or cash on delivery is accepted', async () => {
+  await seedShop();
+  await assertSucceeds(place(order()));
+  await assertSucceeds(setDoc(doc(buyerDb(), 'orders/o2'), order({ method: 'cod', note: 'Gift wrap' })));
+});
+
+test('orders: prices, totals and delivery must match the published items', async () => {
+  await seedShop();
+  await assertFails(place(order({ lines: [{ pid: 'p1', name: 'One', price: 1, qty: 1 }] })));
+  await assertFails(place(order({ total: 10 })));
+  await assertFails(place(order({ itemsTotal: 2200, total: 2250, lines: [{ pid: 'p1', name: 'One', price: 500, qty: 2 }] })));
+  await assertFails(place(order({ shipping: 0, total: 2200 })));
+});
+
+test('orders: only published items for sale, from this maker, in stock', async () => {
+  await seedShop();
+  await assertFails(place(order({ lines: [{ pid: 'p1', name: 'One', price: 500, qty: 4 }] })));
+  await assertFails(place(order({ lines: [{ pid: 'pu', name: 'U', price: 100, qty: 1 }] })));
+  await assertFails(place(order({ lines: [{ pid: 'pn', name: 'N', price: 100, qty: 1 }] })));
+  await assertFails(place(order({ lines: [{ pid: 'po', name: 'O', price: 300, qty: 1 }] })));
+  await assertFails(place(order({ lines: [{ pid: 'nope', name: 'X', price: 300, qty: 1 }] })));
+  const six = Array.from({ length: 6 }, () => ({ pid: 'p2', name: 'Two', price: 1200, qty: 1 }));
+  await assertFails(place(order({ lines: six })));
+});
+
+test('orders: the maker must take orders and accept the payment method', async () => {
+  await seedShop();
+  const other = (sellerId, pid, method) => order({
+    sellerId, method, shipping: 0, total: 300, itemsTotal: 300,
+    lines: [{ pid, name: 'O', price: 300, qty: 1 }],
+  });
+  await assertFails(place(other('nocod', 'po', 'cod')));
+  await assertFails(place(other('nocod', 'po', 'upi'))); // no UPI ID recorded
+  await assertFails(place(other('closed', 'pc', 'cod')));
+  await assertFails(place(order({ method: 'razorpay' })));
+});
+
+test('orders: the buyer, status and address are checked', async () => {
+  await seedShop();
+  await assertFails(place(order({ uid: 'someone' })));
+  await assertFails(place(order(), anon()));
+  await assertFails(place(order({ status: 'shipped' })));
+  await assertFails(place(order({ payment: 'paid' })));
+  await assertFails(place(order({ address: { ...address, pin: '012345' } })));
+  await assertFails(place(order({ address: { ...address, phone: '12345' } })));
+  await assertFails(place(order({ extra: 1 })));
+});
+
+test('orders: only the buyer and the team can read an order', async () => {
+  await seedShop();
+  await place(order());
+  await assertSucceeds(getDoc(doc(buyerDb(), 'orders/o1')));
+  await assertSucceeds(getDocs(query(collection(buyerDb(), 'orders'), where('uid', '==', 'buyer'))));
+  await assertFails(getDoc(doc(buyerDb('other'), 'orders/o1')));
+  await assertFails(getDocs(collection(buyerDb(), 'orders')));
+  await assertSucceeds(getDoc(doc(staffDb(), 'orders/o1')));
+});
+
+test('orders: the buyer can cancel before it is confirmed, and report a UPI payment', async () => {
+  await seedShop();
+  await place(order());
+  const ref = doc(buyerDb(), 'orders/o1');
+  await assertFails(updateDoc(ref, { payment: 'paid', updatedAt: serverTimestamp() }));
+  await assertFails(updateDoc(ref, { payment: 'claimed', utr: 'x', updatedAt: serverTimestamp() }));
+  await assertSucceeds(updateDoc(ref, { payment: 'claimed', utr: '412345678901', updatedAt: serverTimestamp() }));
+  await assertFails(updateDoc(ref, { status: 'shipped', updatedAt: serverTimestamp() }));
+  await assertSucceeds(updateDoc(ref, { status: 'cancelled', updatedAt: serverTimestamp() }));
+  await assertFails(deleteDoc(ref));
+});
+
+test('orders: once confirmed, only the team moves it along', async () => {
+  await seedShop();
+  await place(order());
+  const staff = doc(staffDb(), 'orders/o1');
+  await assertFails(updateDoc(staff, { status: 'confirmed', updatedBy: 'someone@else', updatedAt: serverTimestamp() }));
+  await assertSucceeds(updateDoc(staff, { status: 'confirmed', payment: 'paid', updatedBy: 'v@team.test', updatedAt: serverTimestamp() }));
+  await assertFails(updateDoc(staff, { total: 1, updatedBy: 'v@team.test', updatedAt: serverTimestamp() }));
+  await assertFails(updateDoc(doc(buyerDb(), 'orders/o1'), { status: 'cancelled', updatedAt: serverTimestamp() }));
+  await assertSucceeds(updateDoc(staff, { status: 'shipped', courier: 'India Post', tracking: 'EE123456789IN', updatedBy: 'v@team.test', updatedAt: serverTimestamp() }));
+});

@@ -229,6 +229,16 @@ class ProfileScreen extends ConsumerWidget {
                 onTap: () => context.go(AppRoutes.saved),
               ),
               ProfileRow(
+                icon: Icons.receipt_long_outlined,
+                title: l10n.shopOrdersTitle,
+                onTap: () => context.push(AppRoutes.orders),
+              ),
+              ProfileRow(
+                icon: Icons.shopping_bag_outlined,
+                title: l10n.shopCartTitle,
+                onTap: () => context.push(AppRoutes.cart),
+              ),
+              ProfileRow(
                 icon: Icons.forum_outlined,
                 title: l10n.mySuggestionsTitle,
                 onTap: () => context.push(AppRoutes.mySuggestions),

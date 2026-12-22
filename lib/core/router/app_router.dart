@@ -68,6 +68,10 @@ import '../../features/profile/presentation/profile_screen.dart';
 import '../../features/profile/presentation/settings_screen.dart';
 import '../../features/regions/presentation/region_screen.dart';
 import '../../features/saved/presentation/saved_screen.dart';
+import '../../features/shop/presentation/cart_screen.dart';
+import '../../features/shop/presentation/checkout_screen.dart';
+import '../../features/shop/presentation/orders_screen.dart';
+import '../../features/shop/presentation/shop_screen.dart';
 import '../../features/shell/presentation/app_shell.dart';
 import '../../features/splash/presentation/splash_screen.dart';
 import '../../features/stories/presentation/story_detail_screen.dart';
@@ -433,6 +437,38 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
             ),
           );
         },
+      ),
+      GoRoute(
+        path: AppRoutes.shop,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const ShopScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.cart,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const CartScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.checkoutRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          CheckoutScreen(sellerId: state.pathParameters['seller']!),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.orders,
+        pageBuilder: (BuildContext context, GoRouterState state) =>
+            _slidePage(state, const OrdersScreen()),
+      ),
+      GoRoute(
+        path: AppRoutes.orderRoute,
+        pageBuilder: (BuildContext context, GoRouterState state) => _slidePage(
+          state,
+          OrderScreen(
+            id: state.pathParameters['id']!,
+            justPlaced: state.uri.queryParameters['placed'] == '1',
+          ),
+        ),
       ),
       GoRoute(
         path: AppRoutes.mySuggestions,
