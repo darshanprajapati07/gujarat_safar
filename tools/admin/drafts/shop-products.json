@@ -1,0 +1,1366 @@
+{
+  "_about": "Real products from Khamir's public shop (shop.khamir.org) and the artisans it names, read on 22 Dec 2026. Descriptions are written fresh from the shop's product facts; no photos are copied. Every item has sellable=false: it is NOT for sale in the app until the maker agrees, gives a UPI ID with consent, and the team sets the price they choose. priceInr is the price on Khamir's shop on that day.",
+  "artisans": [
+    {
+      "id": "aarif-khatri",
+      "name": {
+        "gu": "આરિફ ખત્રી",
+        "en": "Aarif Khatri"
+      },
+      "location": {
+        "gu": "ભુજ, કચ્છ",
+        "en": "Bhuj, Kutch"
+      },
+      "craft": {
+        "gu": "બાંધણી",
+        "en": "Bandhani"
+      },
+      "region": "kutch",
+      "about": {
+        "gu": "ભુજના આરિફ ખત્રી બાંધણી બનાવતા પરિવારની ચોથી પેઢીના કારીગર છે. તેઓ કાપડ પર હાથે ગાંઠો બાંધીને રંગવાની પરિવારની કળા આગળ ધપાવે છે.",
+        "en": "Aarif Khatri of Bhuj is a fourth-generation bandhani artisan. He carries on his family's craft of tying fabric by hand and dyeing it."
+      },
+      "crafts": [
+        "lp-kutch-bandhani"
+      ],
+      "references": [
+        "Khamir - https://shop.khamir.org/collections/aarif-khatri-fourth-generation-bandhani-artisan-from-bhuj-kutch"
+      ],
+      "products": [
+        "aarif-traditional-bandhej-dupatta",
+        "aarif-hand-tied-bandhani-dupatta",
+        "aarif-artisan-bandhani-dupatta"
+      ]
+    },
+    {
+      "id": "babubhai-padhiyar",
+      "name": {
+        "gu": "બાબુભાઈ લાધુભાઈ પઢિયાર",
+        "en": "Babubhai Ladhubhai Padhiyar"
+      },
+      "location": {
+        "gu": "કંઢેરાઈ, કચ્છ",
+        "en": "Kandherai, Kutch"
+      },
+      "craft": {
+        "gu": "વણાટ",
+        "en": "Weaving"
+      },
+      "region": "kutch",
+      "about": {
+        "gu": "બાબુભાઈનો જન્મ કંઢેરાઈ ગામના વણકર પરિવારમાં થયો; આ ગામ વણકરોના ગામ તરીકે ઓળખાય છે. નાનપણથી વણાટ શીખી તેમણે પરંપરાગત રીતો સાથે નવા પ્રયોગો પણ કર્યા.",
+        "en": "Babubhai was born into a Vankar (weaver) family in Kandherai, a village known for its weavers. He learned weaving as a child, and went on to try new methods alongside the traditional ones."
+      },
+      "crafts": [
+        "lp-kachchh-shawl",
+        "lp-tangaliya",
+        "lp-kala-cotton"
+      ],
+      "references": [
+        "Khamir - https://shop.khamir.org/collections/artisan-of-the-month-babu-ladhu"
+      ],
+      "products": [
+        "babubhai-black-tangaliya-stole",
+        "babubhai-terracotta-wool-shawl",
+        "babubhai-grey-wool-shawl",
+        "babubhai-rust-magenta-wool-shawl",
+        "babubhai-kala-cotton-tussar-saree"
+      ]
+    },
+    {
+      "id": "ramjibhai-maheshwari",
+      "name": {
+        "gu": "રામજીભાઈ મહેશ્વરી",
+        "en": "Ramjibhai Maheshwari"
+      },
+      "location": {
+        "gu": "નિંગાળ, અંજાર પાસે, કચ્છ",
+        "en": "Ningad, near Anjar, Kutch"
+      },
+      "craft": {
+        "gu": "વણાટ",
+        "en": "Weaving"
+      },
+      "region": "kutch",
+      "about": {
+        "gu": "રામજીભાઈ વણકર પરિવારમાં જન્મ્યા અને પિતા તથા દાદા સાથે સાળ પર રમતાં રમતાં વણાટ શીખ્યા. તેમનો પરિવાર અંજાર પાસેના નિંગાળ ગામનો છે; આગલી પેઢીઓ સ્થાનિક આહીર અને રબારી સમુદાયો માટે વણાટ કરતી.",
+        "en": "Ramjibhai was born into a weaving family and learned on the looms with his father and grandfather. His family comes from Ningad near Anjar; earlier generations wove for the local Ahir and Rabari communities."
+      },
+      "crafts": [
+        "lp-kala-cotton"
+      ],
+      "references": [
+        "Khamir - https://shop.khamir.org/collections/artisan-of-the-month-ramjibhai-maheshwari"
+      ],
+      "products": [
+        "ramjibhai-blue-kala-cotton-stole"
+      ]
+    },
+    {
+      "id": "khamir",
+      "name": {
+        "gu": "ખમીર",
+        "en": "Khamir"
+      },
+      "location": {
+        "gu": "કુકમા, ભુજ, કચ્છ",
+        "en": "Kukma, Bhuj, Kutch"
+      },
+      "craft": {
+        "gu": "કચ્છની હસ્તકળાઓ",
+        "en": "Crafts of Kutch"
+      },
+      "region": "kutch",
+      "about": {
+        "gu": "ખમીર કચ્છની હસ્તકળા, વારસા અને સંસ્કૃતિ માટેનું મંચ છે, જે ૨૦૦૧ના ભૂકંપ પછી શરૂ થયું. તેની દુકાન કચ્છના કારીગરોની બનાવેલી વસ્તુઓ વેચે છે.",
+        "en": "Khamir is a platform for the crafts, heritage and culture of Kachchh, set up after the 2001 earthquake. Its shop sells work made by artisans of Kutch."
+      },
+      "crafts": [
+        "lp-copper-bells",
+        "lp-khavda-pottery",
+        "lp-ajrakh",
+        "lp-tangaliya",
+        "lp-kutch-leather",
+        "lp-kutch-lacquer",
+        "lp-mashru",
+        "lp-kala-cotton"
+      ],
+      "references": [
+        "Khamir - https://www.khamir.org/",
+        "Khamir contact - https://www.khamir.org/contact/"
+      ],
+      "products": [
+        "khamir-jumar-bell-chime",
+        "khamir-oval-double-bell-chime",
+        "khamir-bell-wheel-chime",
+        "khamir-terracotta-bottle",
+        "khamir-harappan-glass",
+        "khamir-harappan-glass-glazed",
+        "khamir-indigo-ajrakh-stole",
+        "khamir-indigo-ajrakh-kala-cotton",
+        "khamir-grey-floral-ajrakh-fabric",
+        "khamir-maroon-tangaliya-fabric",
+        "khamir-sage-tangaliya-fabric",
+        "khamir-flamingo-laptop-sleeve",
+        "khamir-lacquer-rolling-pin",
+        "khamir-lacquer-spatula",
+        "khamir-lacquer-spoon",
+        "khamir-mashru-waistcoat",
+        "khamir-mashru-kaftan",
+        "khamir-indigo-kala-cotton-pants",
+        "khamir-orange-angarakha"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "khamir-jumar-bell-chime",
+      "name": {
+        "gu": "જુમર ભાતની ઘંટડી",
+        "en": "\"Jumar\" pattern bell chime"
+      },
+      "craftCategory": {
+        "gu": "કચ્છની તાંબાની ઘંટડીઓ",
+        "en": "Copper bells of Kutch"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "ઘંટડીઓનું ઝુમ્મર. તેની ભાત ધોળાવીરાના ખોદકામમાં મળેલાં રંગીન ચિત્રો પરથી લેવાઈ છે.",
+        "en": "A hanging chandelier of bells. Its design is taken from painted motifs found in the excavations at Dholavira."
+      },
+      "materials": [
+        {
+          "gu": "તાંબાનો લેપ ચડાવેલું લોખંડ",
+          "en": "Copper-coated iron"
+        }
+      ],
+      "makingProcess": {
+        "gu": "લુહાર કારીગરો લોખંડના પતરાને હાથે ટીપીને ઘંટડીનો આકાર આપે છે, તેના પર તાંબા અને પિત્તળનો લેપ ચડાવે છે અને ભઠ્ઠીમાં શેકે છે.",
+        "en": "Luhar artisans hammer iron sheet into shape by hand, coat it with copper and brass, and bake it in a furnace."
+      },
+      "price": {
+        "gu": "₹૧,૪૯૫, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹1,495 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-copper-bells",
+      "sellable": false,
+      "priceInr": 1495,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/copper-bell-chandelier-wind-chime"
+      ]
+    },
+    {
+      "id": "khamir-oval-double-bell-chime",
+      "name": {
+        "gu": "અંડાકાર બે ઘંટડીવાળું તોરણ",
+        "en": "Oval double-bell wall chime"
+      },
+      "craftCategory": {
+        "gu": "કચ્છની તાંબાની ઘંટડીઓ",
+        "en": "Copper bells of Kutch"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "અંડાકાર ચોકઠાની વચ્ચે એક ઘંટડી અને નીચે બીજી ઘંટડી. પિત્તળ જેવી સોનેરી ઝાંય.",
+        "en": "One bell hangs inside an oval frame and a second below it, with a brass-gold finish."
+      },
+      "materials": [
+        {
+          "gu": "તાંબાનો લેપ ચડાવેલો રિસાઇકલ લોખંડનો તાર",
+          "en": "Recycled iron wire with a copper coat"
+        }
+      ],
+      "makingProcess": {
+        "gu": "લુહાર કારીગરો લોખંડના પતરાને હાથે ટીપીને ઘંટડીનો આકાર આપે છે, તેના પર તાંબા અને પિત્તળનો લેપ ચડાવે છે અને ભઠ્ઠીમાં શેકે છે.",
+        "en": "Luhar artisans hammer iron sheet into shape by hand, coat it with copper and brass, and bake it in a furnace."
+      },
+      "price": {
+        "gu": "₹૩૬૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹360 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-copper-bells",
+      "sellable": false,
+      "priceInr": 360,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/oval-double-bell-copper-wind-chime-wall-hanging"
+      ]
+    },
+    {
+      "id": "khamir-bell-wheel-chime",
+      "name": {
+        "gu": "ચક્રવાળી ઘંટડી",
+        "en": "Bell wheel chime"
+      },
+      "craftCategory": {
+        "gu": "કચ્છની તાંબાની ઘંટડીઓ",
+        "en": "Copper bells of Kutch"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "ગોળ ચક્રના આરા પર છ ધાતુની ચકતીઓ અને નીચે એક કચ્છી ઘંટડી. ઉપર ટાંગવાની કડી.",
+        "en": "A round wheel with six metal discs on its spokes and a single Kutch bell below, with a loop to hang it."
+      },
+      "materials": [
+        {
+          "gu": "લોખંડનું પતરું",
+          "en": "Iron sheet"
+        },
+        {
+          "gu": "તાંબા-પિત્તળનો લેપ",
+          "en": "Copper and brass coat"
+        }
+      ],
+      "makingProcess": {
+        "gu": "લુહાર કારીગરો લોખંડના પતરાને હાથે ટીપીને ઘંટડીનો આકાર આપે છે, તેના પર તાંબા અને પિત્તળનો લેપ ચડાવે છે અને ભઠ્ઠીમાં શેકે છે.",
+        "en": "Luhar artisans hammer iron sheet into shape by hand, coat it with copper and brass, and bake it in a furnace."
+      },
+      "price": {
+        "gu": "₹૪૯૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹490 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-copper-bells",
+      "sellable": false,
+      "priceInr": 490,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/handcrafted-copper-bell-wheel-wind-chime"
+      ]
+    },
+    {
+      "id": "khamir-terracotta-bottle",
+      "name": {
+        "gu": "માટીની પાણીની બોટલ",
+        "en": "Terracotta water bottle"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી માટીકામ",
+        "en": "Kutchi pottery"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "હાથે ચિત્ર દોરેલી કચ્છી માટીની બોટલ, ૧૧ ઇંચ ઊંચી અને ૩ ઇંચ પહોળી. દુકાન મુજબ માટી પાણીને ૧૦ થી ૧૪ °C ઠંડું રાખે છે.",
+        "en": "A hand-painted Kutchi clay bottle, 11 inches tall and 3 inches across. The shop says the clay keeps water 10 to 14 °C cooler."
+      },
+      "materials": [
+        {
+          "gu": "પકવેલી માટી",
+          "en": "Fired terracotta clay"
+        },
+        {
+          "gu": "માટીના રંગો",
+          "en": "Clay colours"
+        }
+      ],
+      "makingProcess": {
+        "gu": "સ્થાનિક માટીને હાથે કે ચાકડા પર ઘડાય છે, સૂકવીને માટીના જ રંગોથી ચિત્ર દોરાય છે, પછી ભઠ્ઠીમાં પકવાય છે.",
+        "en": "Local clay is shaped by hand or on the wheel, dried, painted with colours made from clay and stone, then fired."
+      },
+      "price": {
+        "gu": "₹૮૫૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹850 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-khavda-pottery",
+      "sellable": false,
+      "priceInr": 850,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/kutchi-terracotta-pottery-bottle"
+      ]
+    },
+    {
+      "id": "khamir-harappan-glass",
+      "name": {
+        "gu": "હડપ્પન ભાતનો માટીનો ગ્લાસ",
+        "en": "Harappan-style clay glass"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી માટીકામ",
+        "en": "Kutchi pottery"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "સિંધુ ખીણની સંસ્કૃતિનાં સ્થળોએ મળેલાં વાસણો પરથી ઘડેલો ગ્લાસ, ૪ ઇંચ ઊંચો.",
+        "en": "A glass shaped after vessels found at Indus Valley sites, 4 inches tall."
+      },
+      "materials": [
+        {
+          "gu": "પકવેલી માટી",
+          "en": "Fired terracotta clay"
+        }
+      ],
+      "makingProcess": {
+        "gu": "સ્થાનિક માટીને હાથે કે ચાકડા પર ઘડાય છે, સૂકવીને માટીના જ રંગોથી ચિત્ર દોરાય છે, પછી ભઠ્ઠીમાં પકવાય છે.",
+        "en": "Local clay is shaped by hand or on the wheel, dried, painted with colours made from clay and stone, then fired."
+      },
+      "price": {
+        "gu": "₹૧૯૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹190 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-khavda-pottery",
+      "sellable": false,
+      "priceInr": 190,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/harappan-glass-kutchi-pottery"
+      ]
+    },
+    {
+      "id": "khamir-harappan-glass-glazed",
+      "name": {
+        "gu": "હડપ્પન ભાતનો ચમકદાર માટીનો ગ્લાસ",
+        "en": "Glazed Harappan-style clay glass"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી માટીકામ",
+        "en": "Kutchi pottery"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "એ જ હડપ્પન ભાતનો ગ્લાસ, પકવ્યા પછી ચમકનો લેપ ચડાવેલો. ૪ ઇંચ ઊંચો.",
+        "en": "The same Harappan-style glass, glazed after firing. 4 inches tall."
+      },
+      "materials": [
+        {
+          "gu": "પકવેલી માટી",
+          "en": "Fired terracotta clay"
+        },
+        {
+          "gu": "ચમકનો લેપ",
+          "en": "Glaze"
+        }
+      ],
+      "makingProcess": {
+        "gu": "સ્થાનિક માટીને હાથે કે ચાકડા પર ઘડાય છે, સૂકવીને માટીના જ રંગોથી ચિત્ર દોરાય છે, પછી ભઠ્ઠીમાં પકવાય છે.",
+        "en": "Local clay is shaped by hand or on the wheel, dried, painted with colours made from clay and stone, then fired."
+      },
+      "price": {
+        "gu": "₹૨૫૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹250 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-khavda-pottery",
+      "sellable": false,
+      "priceInr": 250,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/harappan-glass-glazed-kutchi-pottery"
+      ]
+    },
+    {
+      "id": "khamir-indigo-ajrakh-stole",
+      "name": {
+        "gu": "ગળીના રંગની અજરખ ઓઢણી",
+        "en": "Indigo ajrakh stole"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી અજરખ",
+        "en": "Kutch ajrakh"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "કુદરતી રંગોમાં બીબાં-છાપેલી સુતરાઉ ઓઢણી, ઝૂમખાં સાથે. આશરે ૭૮ × ૨૧.૫ ઇંચ.",
+        "en": "A cotton stole block-printed in natural dyes, with tassels. About 78 × 21.5 inches."
+      },
+      "materials": [
+        {
+          "gu": "સુતરાઉ કાપડ",
+          "en": "Cotton"
+        },
+        {
+          "gu": "કુદરતી રંગો",
+          "en": "Natural dyes"
+        }
+      ],
+      "makingProcess": {
+        "gu": "લાકડાનાં બીબાંથી કાપડ પર હાથે છાપકામ થાય છે અને કુદરતી રંગોમાં રંગાય છે.",
+        "en": "The cloth is printed by hand with carved wooden blocks and dyed in natural colours."
+      },
+      "price": {
+        "gu": "₹૯૫૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹950 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-ajrakh",
+      "sellable": false,
+      "priceInr": 950,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/indigo-ajrakh-block-print-stole"
+      ]
+    },
+    {
+      "id": "khamir-indigo-ajrakh-kala-cotton",
+      "name": {
+        "gu": "ગળીના રંગનું અજરખ છાપેલું કાળા કપાસનું કાપડ",
+        "en": "Indigo ajrakh print on kala cotton"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી અજરખ",
+        "en": "Kutch ajrakh"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "હાથશાળે વણેલું કાળા કપાસનું કાપડ, બીબાંથી અજરખ છાપેલું. ૪૪-૪૬ ઇંચ પહોળું, મીટરના ભાવે.",
+        "en": "Handwoven kala cotton, block-printed with ajrakh. 44-46 inches wide, sold by the metre."
+      },
+      "materials": [
+        {
+          "gu": "હાથશાળનું કાળા કપાસનું કાપડ",
+          "en": "Handwoven kala cotton"
+        }
+      ],
+      "makingProcess": {
+        "gu": "લાકડાનાં બીબાંથી કાપડ પર હાથે છાપકામ થાય છે અને કુદરતી રંગોમાં રંગાય છે.",
+        "en": "The cloth is printed by hand with carved wooden blocks and dyed in natural colours."
+      },
+      "price": {
+        "gu": "₹૮૫૦ પ્રતિ મીટર, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹850 a metre on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-ajrakh",
+      "sellable": false,
+      "priceInr": 850,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/indigo-ajrakh-handblock-printed-fabric"
+      ]
+    },
+    {
+      "id": "khamir-grey-floral-ajrakh-fabric",
+      "name": {
+        "gu": "રાખોડી ફૂલભાતનું અજરખ કાપડ",
+        "en": "Grey floral ajrakh fabric"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી અજરખ",
+        "en": "Kutch ajrakh"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "ફૂલની ભાતવાળું, કુદરતી રંગે છાપેલું સુતરાઉ કાપડ. ૪૪ ઇંચ પહોળું, મીટરના ભાવે.",
+        "en": "Cotton printed with floral motifs in natural dyes. 44 inches wide, sold by the metre."
+      },
+      "materials": [
+        {
+          "gu": "સુતરાઉ કાપડ",
+          "en": "Cotton"
+        },
+        {
+          "gu": "કુદરતી રંગો",
+          "en": "Natural dyes"
+        }
+      ],
+      "makingProcess": {
+        "gu": "લાકડાનાં બીબાંથી કાપડ પર હાથે છાપકામ થાય છે અને કુદરતી રંગોમાં રંગાય છે.",
+        "en": "The cloth is printed by hand with carved wooden blocks and dyed in natural colours."
+      },
+      "price": {
+        "gu": "₹૪૫૦ પ્રતિ મીટર, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹450 a metre on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-ajrakh",
+      "sellable": false,
+      "priceInr": 450,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/grey-floral-motifs-ajrakh-block-printed-fabric"
+      ]
+    },
+    {
+      "id": "khamir-maroon-tangaliya-fabric",
+      "name": {
+        "gu": "કથ્થાઈ ટાંગલિયા કાપડ, પાંચ ટપકાંની ભાત",
+        "en": "Maroon Tangaliya fabric, five-dot motif"
+      },
+      "craftCategory": {
+        "gu": "ટાંગલિયા",
+        "en": "Tangaliya"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "સો ટકા ઓર્ગેનિક કાળા કપાસનું, ટાંગલિયાનાં પાંચ ટપકાંની ભાતવાળું હાથવણાટ કાપડ. ૪૨-૪૪ ઇંચ પહોળું, મીટરના ભાવે.",
+        "en": "Handwoven 100% organic kala cotton with five-dot Tangaliya motifs. 42-44 inches wide, sold by the metre."
+      },
+      "materials": [
+        {
+          "gu": "ઓર્ગેનિક કાળો કપાસ",
+          "en": "Organic kala cotton"
+        }
+      ],
+      "makingProcess": {
+        "gu": "વણાટ વખતે તાણાના તાર પર વધારાનો દોરો વીંટીને ઉપસેલાં ટપકાં બનાવાય છે.",
+        "en": "Extra weft thread is twisted around the warp while weaving, to raise small dots on the cloth."
+      },
+      "price": {
+        "gu": "₹૧,૪૫૦ પ્રતિ મીટર, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹1,450 a metre on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-tangaliya",
+      "sellable": false,
+      "priceInr": 1450,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/handwoven-maroon-kala-cotton-tangliya-fabric-with-5-dot-motifs"
+      ]
+    },
+    {
+      "id": "khamir-sage-tangaliya-fabric",
+      "name": {
+        "gu": "આછું લીલું ટાંગલિયા કાપડ, સાત ટપકાંની ભાત",
+        "en": "Sage green Tangaliya fabric, seven-dot motif"
+      },
+      "craftCategory": {
+        "gu": "ટાંગલિયા",
+        "en": "Tangaliya"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "સો ટકા ઓર્ગેનિક કાળા કપાસનું, ટાંગલિયાનાં સાત ટપકાંની ભાતવાળું હાથવણાટ કાપડ. ૪૨-૪૪ ઇંચ પહોળું, મીટરના ભાવે.",
+        "en": "Handwoven 100% organic kala cotton with seven-dot Tangaliya motifs. 42-44 inches wide, sold by the metre."
+      },
+      "materials": [
+        {
+          "gu": "ઓર્ગેનિક કાળો કપાસ",
+          "en": "Organic kala cotton"
+        }
+      ],
+      "makingProcess": {
+        "gu": "વણાટ વખતે તાણાના તાર પર વધારાનો દોરો વીંટીને ઉપસેલાં ટપકાં બનાવાય છે.",
+        "en": "Extra weft thread is twisted around the warp while weaving, to raise small dots on the cloth."
+      },
+      "price": {
+        "gu": "₹૧,૫૫૦ પ્રતિ મીટર, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹1,550 a metre on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-tangaliya",
+      "sellable": false,
+      "priceInr": 1550,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/light-sage-green-kala-cotton-tangliya-fabric-7-dot-motifs"
+      ]
+    },
+    {
+      "id": "babubhai-black-tangaliya-stole",
+      "name": {
+        "gu": "કાળી ટાંગલિયા ઓઢણી",
+        "en": "Black Tangaliya stole"
+      },
+      "craftCategory": {
+        "gu": "ટાંગલિયા",
+        "en": "Tangaliya"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "હાથે કાંતેલા કાળા કપાસની, વનસ્પતિ રંગે રંગેલી અને ટાંગલિયા ભાતથી વણેલી ઓઢણી. ખમીરની દુકાને બાબુભાઈના સંગ્રહમાં.",
+        "en": "A stole of handspun kala cotton, dyed with vegetable colours and woven with Tangaliya motifs. In Babubhai's collection on Khamir's shop."
+      },
+      "materials": [
+        {
+          "gu": "હાથે કાંતેલો કાળો કપાસ",
+          "en": "Handspun kala cotton"
+        },
+        {
+          "gu": "વનસ્પતિ રંગો",
+          "en": "Vegetable dyes"
+        }
+      ],
+      "makingProcess": {
+        "gu": "વણાટ વખતે તાણાના તાર પર વધારાનો દોરો વીંટીને ઉપસેલાં ટપકાં બનાવાય છે.",
+        "en": "Extra weft thread is twisted around the warp while weaving, to raise small dots on the cloth."
+      },
+      "price": {
+        "gu": "₹૧,૯૯૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹1,990 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "babubhai-padhiyar",
+      "craft": "lp-tangaliya",
+      "sellable": false,
+      "priceInr": 1990,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/black-kala-cotton-tangliya-stole",
+        "Khamir - https://shop.khamir.org/collections/artisan-of-the-month-babu-ladhu"
+      ]
+    },
+    {
+      "id": "babubhai-terracotta-wool-shawl",
+      "name": {
+        "gu": "કથ્થાઈ-સોનેરી પટ્ટાવાળી દેશી ઊનની શાલ",
+        "en": "Desi wool shawl, terracotta maroon and golden yellow stripes"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી શાલ",
+        "en": "Kachchh shawl"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "સો ટકા દેશી ઘેટાંના ઊનની, હાથે કાંતીને હાથશાળ પર વણેલી શાલ. ૩૮ × ૮૬ ઇંચ. ખમીરની દુકાને બાબુભાઈના સંગ્રહમાં.",
+        "en": "A shawl of 100% desi sheep wool, hand-spun and woven on a handloom. 38 × 86 inches. In Babubhai's collection on Khamir's shop."
+      },
+      "materials": [
+        {
+          "gu": "દેશી ઘેટાંનું ઊન",
+          "en": "Desi sheep wool"
+        }
+      ],
+      "makingProcess": {
+        "gu": "દેશી ઘેટાંના ઊનને હાથે કાંતીને પરંપરાગત હાથશાળ પર વણાય છે.",
+        "en": "Desi sheep wool is spun by hand and woven on a traditional handloom."
+      },
+      "price": {
+        "gu": "₹૪,૯૫૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹4,950 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "babubhai-padhiyar",
+      "craft": "lp-kachchh-shawl",
+      "sellable": false,
+      "priceInr": 4950,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/handwoven-kutchi-desi-wool-shawl-terracotta-maroon-golden-yellow-stripes",
+        "Khamir - https://shop.khamir.org/collections/artisan-of-the-month-babu-ladhu"
+      ]
+    },
+    {
+      "id": "babubhai-grey-wool-shawl",
+      "name": {
+        "gu": "રાખોડી ભૌમિતિક ભાતની દેશી ઊનની શાલ",
+        "en": "Desi wool shawl, grey with geometric motifs"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી શાલ",
+        "en": "Kachchh shawl"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "સો ટકા દેશી ઘેટાંના ઊનની, હાથે કાંતીને હાથશાળ પર વણેલી શાલ. ૩૮ × ૮૬ ઇંચ. ખમીરની દુકાને બાબુભાઈના સંગ્રહમાં.",
+        "en": "A shawl of 100% desi sheep wool, hand-spun and woven on a handloom. 38 × 86 inches. In Babubhai's collection on Khamir's shop."
+      },
+      "materials": [
+        {
+          "gu": "દેશી ઘેટાંનું ઊન",
+          "en": "Desi sheep wool"
+        }
+      ],
+      "makingProcess": {
+        "gu": "દેશી ઘેટાંના ઊનને હાથે કાંતીને પરંપરાગત હાથશાળ પર વણાય છે.",
+        "en": "Desi sheep wool is spun by hand and woven on a traditional handloom."
+      },
+      "price": {
+        "gu": "₹૪,૬૫૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹4,650 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "babubhai-padhiyar",
+      "craft": "lp-kachchh-shawl",
+      "sellable": false,
+      "priceInr": 4650,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/handwoven-kutchi-desi-wool-shawl-grey-with-geometric-extra-weft-motifs",
+        "Khamir - https://shop.khamir.org/collections/artisan-of-the-month-babu-ladhu"
+      ]
+    },
+    {
+      "id": "babubhai-rust-magenta-wool-shawl",
+      "name": {
+        "gu": "કાટ-રંગી અને જાંબલી પટ્ટાવાળી દેશી ઊનની શાલ",
+        "en": "Desi wool shawl, rust and magenta stripes with pink motifs"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી શાલ",
+        "en": "Kachchh shawl"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "સો ટકા દેશી ઘેટાંના ઊનની, હાથે કાંતીને હાથશાળ પર વણેલી શાલ. ૩૮ × ૮૬ ઇંચ. ખમીરની દુકાને બાબુભાઈના સંગ્રહમાં.",
+        "en": "A shawl of 100% desi sheep wool, hand-spun and woven on a handloom. 38 × 86 inches. In Babubhai's collection on Khamir's shop."
+      },
+      "materials": [
+        {
+          "gu": "દેશી ઘેટાંનું ઊન",
+          "en": "Desi sheep wool"
+        }
+      ],
+      "makingProcess": {
+        "gu": "દેશી ઘેટાંના ઊનને હાથે કાંતીને પરંપરાગત હાથશાળ પર વણાય છે.",
+        "en": "Desi sheep wool is spun by hand and woven on a traditional handloom."
+      },
+      "price": {
+        "gu": "₹૪,૬૫૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹4,650 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "babubhai-padhiyar",
+      "craft": "lp-kachchh-shawl",
+      "sellable": false,
+      "priceInr": 4650,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/handwoven-kutchi-desi-wool-shawl-rust-magenta-striped-with-pink-extra-weft-motifs",
+        "Khamir - https://shop.khamir.org/collections/artisan-of-the-month-babu-ladhu"
+      ]
+    },
+    {
+      "id": "aarif-traditional-bandhej-dupatta",
+      "name": {
+        "gu": "પરંપરાગત કચ્છી બાંધણીનો દુપટ્ટો",
+        "en": "Traditional Kutch bandhej dupatta"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી બાંધણી",
+        "en": "Kutch bandhani"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "ગજ્જી રેશમનો, હજારો નાની ગાંઠો હાથે બાંધીને પરંપરાગત રીતે રંગેલો દુપટ્ટો, આશરે ૯૦ ઇંચ લાંબો. હાથબનાવટ હોવાથી દરેકમાં રંગ અને ભાત થોડાં જુદાં હોય. ખમીરની દુકાને આરિફભાઈના સંગ્રહમાં.",
+        "en": "A gajji silk dupatta, about 90 inches long, tied by hand in thousands of tiny knots and dyed the traditional way. Being handmade, each one varies a little in colour and pattern. In Aarif's collection on Khamir's shop."
+      },
+      "materials": [
+        {
+          "gu": "ગજ્જી રેશમ",
+          "en": "Gajji silk"
+        }
+      ],
+      "makingProcess": {
+        "gu": "કાપડ પર હજારો નાની ગાંઠો હાથે બાંધીને રંગાય છે; ગાંઠો ખોલતાં ભાત ઊપસી આવે છે.",
+        "en": "Thousands of tiny knots are tied by hand before dyeing; opening them reveals the pattern."
+      },
+      "price": {
+        "gu": "₹૭,૨૦૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹7,200 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "aarif-khatri",
+      "craft": "lp-kutch-bandhani",
+      "sellable": false,
+      "priceInr": 7200,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/traditional-kutch-bandhej-dupatta",
+        "Khamir - https://shop.khamir.org/collections/aarif-khatri-fourth-generation-bandhani-artisan-from-bhuj-kutch"
+      ]
+    },
+    {
+      "id": "aarif-hand-tied-bandhani-dupatta",
+      "name": {
+        "gu": "હાથે બાંધેલી બાંધણીનો દુપટ્ટો",
+        "en": "Hand-tied bandhani dupatta"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી બાંધણી",
+        "en": "Kutch bandhani"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "ગજ્જી રેશમનો, હજારો નાની ગાંઠો હાથે બાંધીને પરંપરાગત રીતે રંગેલો દુપટ્ટો, આશરે ૯૦ ઇંચ લાંબો. હાથબનાવટ હોવાથી દરેકમાં રંગ અને ભાત થોડાં જુદાં હોય. ખમીરની દુકાને આરિફભાઈના સંગ્રહમાં.",
+        "en": "A gajji silk dupatta, about 90 inches long, tied by hand in thousands of tiny knots and dyed the traditional way. Being handmade, each one varies a little in colour and pattern. In Aarif's collection on Khamir's shop."
+      },
+      "materials": [
+        {
+          "gu": "ગજ્જી રેશમ",
+          "en": "Gajji silk"
+        }
+      ],
+      "makingProcess": {
+        "gu": "કાપડ પર હજારો નાની ગાંઠો હાથે બાંધીને રંગાય છે; ગાંઠો ખોલતાં ભાત ઊપસી આવે છે.",
+        "en": "Thousands of tiny knots are tied by hand before dyeing; opening them reveals the pattern."
+      },
+      "price": {
+        "gu": "₹૭,૨૦૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹7,200 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "aarif-khatri",
+      "craft": "lp-kutch-bandhani",
+      "sellable": false,
+      "priceInr": 7200,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/hand-tied-bandhani-dupatta",
+        "Khamir - https://shop.khamir.org/collections/aarif-khatri-fourth-generation-bandhani-artisan-from-bhuj-kutch"
+      ]
+    },
+    {
+      "id": "aarif-artisan-bandhani-dupatta",
+      "name": {
+        "gu": "બાંધણીનો દુપટ્ટો",
+        "en": "Traditional artisan bandhani dupatta"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી બાંધણી",
+        "en": "Kutch bandhani"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "ગજ્જી રેશમનો, હજારો નાની ગાંઠો હાથે બાંધીને પરંપરાગત રીતે રંગેલો દુપટ્ટો, આશરે ૯૦ ઇંચ લાંબો. હાથબનાવટ હોવાથી દરેકમાં રંગ અને ભાત થોડાં જુદાં હોય. ખમીરની દુકાને આરિફભાઈના સંગ્રહમાં.",
+        "en": "A gajji silk dupatta, about 90 inches long, tied by hand in thousands of tiny knots and dyed the traditional way. Being handmade, each one varies a little in colour and pattern. In Aarif's collection on Khamir's shop."
+      },
+      "materials": [
+        {
+          "gu": "ગજ્જી રેશમ",
+          "en": "Gajji silk"
+        }
+      ],
+      "makingProcess": {
+        "gu": "કાપડ પર હજારો નાની ગાંઠો હાથે બાંધીને રંગાય છે; ગાંઠો ખોલતાં ભાત ઊપસી આવે છે.",
+        "en": "Thousands of tiny knots are tied by hand before dyeing; opening them reveals the pattern."
+      },
+      "price": {
+        "gu": "₹૫,૬૦૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹5,600 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "aarif-khatri",
+      "craft": "lp-kutch-bandhani",
+      "sellable": false,
+      "priceInr": 5600,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/traditional-artisan-bandhani-dupatta",
+        "Khamir - https://shop.khamir.org/collections/aarif-khatri-fourth-generation-bandhani-artisan-from-bhuj-kutch"
+      ]
+    },
+    {
+      "id": "khamir-flamingo-laptop-sleeve",
+      "name": {
+        "gu": "સુરખાબ ટાંકેલું ચામડાનું લેપટોપ કવર",
+        "en": "Leather laptop sleeve with flamingo stitching"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી ચામડાકામ",
+        "en": "Kutch leatherwork"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "રિસાઇકલ ચામડાનું કવર, આગળ ત્રણ સુરખાબ (ફ્લેમિંગો) ટાંકેલાં અને પિત્તળનાં ચુંબકીય બટન. ૩૪ × ૨૬ × ૧ સેમી.",
+        "en": "A sleeve of upcycled leather with three flamingos stitched on the front and magnetic brass snaps. 34 × 26 × 1 cm."
+      },
+      "materials": [
+        {
+          "gu": "રિસાઇકલ ચામડું",
+          "en": "Upcycled leather"
+        },
+        {
+          "gu": "પિત્તળ",
+          "en": "Brass"
+        }
+      ],
+      "makingProcess": {
+        "gu": "ચામડું હાથે કાપીને સીવાય છે અને તેના પર ભાત ટાંકાય છે.",
+        "en": "The leather is cut and stitched by hand, and the motifs are sewn on."
+      },
+      "price": {
+        "gu": "₹૨,૯૯૯, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹2,999 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-kutch-leather",
+      "sellable": false,
+      "priceInr": 2999,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/handcrafted-leather-laptop-sleeve-with-flamingo-stitching"
+      ]
+    },
+    {
+      "id": "khamir-lacquer-rolling-pin",
+      "name": {
+        "gu": "લાખકામવાળું વેલણ",
+        "en": "Lacquered rolling pin"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી લાખકામ",
+        "en": "Kutch lacquer work"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "ખરાદે ઉતારેલું, રંગીન લાખવાળું લાકડાનું વેલણ, ૧૪ ઇંચ લાંબું.",
+        "en": "A turned wooden rolling pin with coloured lacquer, 14 inches long."
+      },
+      "materials": [
+        {
+          "gu": "લાકડું",
+          "en": "Wood"
+        },
+        {
+          "gu": "લાખ",
+          "en": "Lac"
+        }
+      ],
+      "makingProcess": {
+        "gu": "હાથથી ચાલતા ખરાદ પર લાકડું ફેરવતાં ઘર્ષણની ગરમીથી રંગીન લાખ ચડાવાય છે.",
+        "en": "Wood is turned on a hand lathe while coloured lac is pressed on and melted by the heat of the turning."
+      },
+      "price": {
+        "gu": "₹૨૯૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹290 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-kutch-lacquer",
+      "sellable": false,
+      "priceInr": 290,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/kutchi-lacquered-wooden-rolling-pin"
+      ]
+    },
+    {
+      "id": "khamir-lacquer-spatula",
+      "name": {
+        "gu": "લાખકામવાળો તાવેથો (મધ્યમ)",
+        "en": "Lacquered spatula, medium"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી લાખકામ",
+        "en": "Kutch lacquer work"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "લાખના રંગીન હાથાવાળો લાકડાનો તાવેથો, ૧૦.૫ ઇંચ લાંબો.",
+        "en": "A wooden spatula with a coloured lacquer handle, 10.5 inches long."
+      },
+      "materials": [
+        {
+          "gu": "લાકડું",
+          "en": "Wood"
+        },
+        {
+          "gu": "લાખ",
+          "en": "Lac"
+        }
+      ],
+      "makingProcess": {
+        "gu": "હાથથી ચાલતા ખરાદ પર લાકડું ફેરવતાં ઘર્ષણની ગરમીથી રંગીન લાખ ચડાવાય છે.",
+        "en": "Wood is turned on a hand lathe while coloured lac is pressed on and melted by the heat of the turning."
+      },
+      "price": {
+        "gu": "₹૨૯૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹290 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-kutch-lacquer",
+      "sellable": false,
+      "priceInr": 290,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/kutchi-lacquered-wooden-spatula-medium"
+      ]
+    },
+    {
+      "id": "khamir-lacquer-spoon",
+      "name": {
+        "gu": "લાખકામના હાથાવાળી સ્ટીલની ચમચી",
+        "en": "Steel spoon with a lacquered handle"
+      },
+      "craftCategory": {
+        "gu": "કચ્છી લાખકામ",
+        "en": "Kutch lacquer work"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "સ્ટીલની ચમચી, લાખકામવાળા લાકડાના હાથા સાથે, ૭.૫ ઇંચ લાંબી.",
+        "en": "A steel spoon with a lacquered wooden handle, 7.5 inches long."
+      },
+      "materials": [
+        {
+          "gu": "લાકડું",
+          "en": "Wood"
+        },
+        {
+          "gu": "લાખ",
+          "en": "Lac"
+        },
+        {
+          "gu": "સ્ટીલ",
+          "en": "Steel"
+        }
+      ],
+      "makingProcess": {
+        "gu": "હાથથી ચાલતા ખરાદ પર લાકડું ફેરવતાં ઘર્ષણની ગરમીથી રંગીન લાખ ચડાવાય છે.",
+        "en": "Wood is turned on a hand lathe while coloured lac is pressed on and melted by the heat of the turning."
+      },
+      "price": {
+        "gu": "₹૬૦૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹600 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-kutch-lacquer",
+      "sellable": false,
+      "priceInr": 600,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/kutchi-lacquered-wooden-steel-spoon"
+      ]
+    },
+    {
+      "id": "khamir-mashru-waistcoat",
+      "name": {
+        "gu": "મશરૂની સફેદ બંડી",
+        "en": "Off-white mashru waistcoat"
+      },
+      "craftCategory": {
+        "gu": "મશરૂ",
+        "en": "Mashru"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "કચ્છના મહેશ્વરી વણકરોએ વણેલા મશરૂની, V ગળા અને આગળ બટનવાળી બંડી.",
+        "en": "A V-neck waistcoat with front buttons, in mashru woven by Maheshwari weavers of Kutch."
+      },
+      "materials": [
+        {
+          "gu": "સુતર અને વિસ્કોસ",
+          "en": "Cotton and viscose"
+        }
+      ],
+      "makingProcess": {
+        "gu": "હાથશાળ પર બે જાતના તારથી વણાય છે, તેથી કાપડને આછી ચમક મળે છે.",
+        "en": "Woven on a handloom from two kinds of yarn, which gives the cloth its soft sheen."
+      },
+      "price": {
+        "gu": "₹૩,૪૫૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹3,450 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-mashru",
+      "sellable": false,
+      "priceInr": 3450,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/off-white-handwoven-mashru-waistcoat"
+      ]
+    },
+    {
+      "id": "khamir-mashru-kaftan",
+      "name": {
+        "gu": "લીલા-લાલ પટ્ટાવાળો મશરૂ કફતાન",
+        "en": "Green and red striped mashru kaftan"
+      },
+      "craftCategory": {
+        "gu": "મશરૂ",
+        "en": "Mashru"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "લીલા, લાલ, કાળા અને સફેદ પટ્ટાવાળો ઢીલો કફતાન, મહેશ્વરી વણકરોએ વણેલા મશરૂનો.",
+        "en": "A loose kaftan in green, red, black and off-white stripes, in mashru woven by Maheshwari weavers."
+      },
+      "materials": [
+        {
+          "gu": "સુતર અને વિસ્કોસ",
+          "en": "Cotton and viscose"
+        }
+      ],
+      "makingProcess": {
+        "gu": "હાથશાળ પર બે જાતના તારથી વણાય છે, તેથી કાપડને આછી ચમક મળે છે.",
+        "en": "Woven on a handloom from two kinds of yarn, which gives the cloth its soft sheen."
+      },
+      "price": {
+        "gu": "₹૩,૪૯૯, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹3,499 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-mashru",
+      "sellable": false,
+      "priceInr": 3499,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/green-red-striped-handwoven-mashru-kaftan"
+      ]
+    },
+    {
+      "id": "khamir-indigo-kala-cotton-pants",
+      "name": {
+        "gu": "ગળીના રંગનું કાળા કપાસનું પાટલૂન",
+        "en": "Indigo kala cotton pleated pants"
+      },
+      "craftCategory": {
+        "gu": "કાળા કપાસ",
+        "en": "Kala cotton"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "આગળ પાટલીઓ અને બાજુમાં ખિસ્સાંવાળું, ઢીલું પાટલૂન. સાઇઝ S થી XXL.",
+        "en": "Relaxed pants with front pleats and side pockets. Sizes S to XXL."
+      },
+      "materials": [
+        {
+          "gu": "કાળો કપાસ",
+          "en": "Kala cotton"
+        }
+      ],
+      "makingProcess": {
+        "gu": "કચ્છના વરસાદ આધારિત દેશી કાળા કપાસને કાંતીને હાથશાળ પર વણાય છે.",
+        "en": "Kutch's rain-fed native kala cotton is spun and woven on a handloom."
+      },
+      "price": {
+        "gu": "₹૨,૫૮૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹2,580 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-kala-cotton",
+      "sellable": false,
+      "priceInr": 2580,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/indigo-kala-cotton-relaxed-pleated-pants-with-side-pockets"
+      ]
+    },
+    {
+      "id": "khamir-orange-angarakha",
+      "name": {
+        "gu": "કાળા કપાસનું કેસરી અંગરખું",
+        "en": "Orange kala cotton angarakha"
+      },
+      "craftCategory": {
+        "gu": "કાળા કપાસ",
+        "en": "Kala cotton"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "ત્રાંસા પડવાળું, દોરીથી બંધાતું, લાંબી બાંયનું મહિલાઓ માટેનું અંગરખું. સાઇઝ S થી XXL.",
+        "en": "A women's angarakha top with a wrap front, tie fastenings and full sleeves. Sizes S to XXL."
+      },
+      "materials": [
+        {
+          "gu": "કાળો કપાસ",
+          "en": "Kala cotton"
+        }
+      ],
+      "makingProcess": {
+        "gu": "કચ્છના વરસાદ આધારિત દેશી કાળા કપાસને કાંતીને હાથશાળ પર વણાય છે.",
+        "en": "Kutch's rain-fed native kala cotton is spun and woven on a handloom."
+      },
+      "price": {
+        "gu": "₹૩,૪૫૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹3,450 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "khamir",
+      "craft": "lp-kala-cotton",
+      "sellable": false,
+      "priceInr": 3450,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/handcrafted-kala-cotton-orange-angarakha"
+      ]
+    },
+    {
+      "id": "ramjibhai-blue-kala-cotton-stole",
+      "name": {
+        "gu": "વાદળી પટ્ટાવાળી કાળા કપાસની ઓઢણી",
+        "en": "Blue striped kala cotton stole"
+      },
+      "craftCategory": {
+        "gu": "કાળા કપાસ",
+        "en": "Kala cotton"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "કચ્છની બહેનોએ હાથે કાંતેલા કાળા કપાસની, હાથે વણેલી ઓઢણી, ગળીના રંગની કચ્છી ભાત સાથે. ખમીરની દુકાને રામજીભાઈના સંગ્રહમાં.",
+        "en": "A handwoven stole of kala cotton handspun by women in Kutch, with an indigo extra-weft Kutch motif. In Ramjibhai's collection on Khamir's shop."
+      },
+      "materials": [
+        {
+          "gu": "હાથે કાંતેલો કાળો કપાસ",
+          "en": "Handspun kala cotton"
+        },
+        {
+          "gu": "વનસ્પતિ રંગો",
+          "en": "Vegetable dyes"
+        }
+      ],
+      "makingProcess": {
+        "gu": "કચ્છના વરસાદ આધારિત દેશી કાળા કપાસને કાંતીને હાથશાળ પર વણાય છે.",
+        "en": "Kutch's rain-fed native kala cotton is spun and woven on a handloom."
+      },
+      "price": {
+        "gu": "₹૭૪૯, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹749 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "ramjibhai-maheshwari",
+      "craft": "lp-kala-cotton",
+      "sellable": false,
+      "priceInr": 749,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/blue-traditional-handwoven-striped-kala-cotton-stole",
+        "Khamir - https://shop.khamir.org/collections/artisan-of-the-month-ramjibhai-maheshwari"
+      ]
+    },
+    {
+      "id": "babubhai-kala-cotton-tussar-saree",
+      "name": {
+        "gu": "કાળા કપાસ અને ટસર રેશમની સાડી",
+        "en": "Kala cotton and tussar silk saree"
+      },
+      "craftCategory": {
+        "gu": "કાળા કપાસ",
+        "en": "Kala cotton"
+      },
+      "location": {
+        "gu": "કચ્છ, ગુજરાત",
+        "en": "Kutch, Gujarat"
+      },
+      "description": {
+        "gu": "તાણામાં કાળો કપાસ અને વાણામાં ટસર રેશમ વાપરીને હાથે વણેલી સાડી. ખમીરની દુકાને બાબુભાઈના સંગ્રહમાં.",
+        "en": "A handwoven saree with kala cotton in the warp and tussar silk in the weft. In Babubhai's collection on Khamir's shop."
+      },
+      "materials": [
+        {
+          "gu": "કાળો કપાસ",
+          "en": "Kala cotton"
+        },
+        {
+          "gu": "ટસર રેશમ",
+          "en": "Tussar silk"
+        }
+      ],
+      "makingProcess": {
+        "gu": "કચ્છના વરસાદ આધારિત દેશી કાળા કપાસને કાંતીને હાથશાળ પર વણાય છે.",
+        "en": "Kutch's rain-fed native kala cotton is spun and woven on a handloom."
+      },
+      "price": {
+        "gu": "₹૧૮,૭૫૦, ખમીરની દુકાન પર (૨૨ ડિસેમ્બર ૨૦૨૬). એપમાં વેચાણ શરૂ થાય ત્યારે કિંમત કારીગર નક્કી કરશે.",
+        "en": "₹18,750 on Khamir's shop (22 Dec 2026). The maker sets the price once it is sold in the app."
+      },
+      "availability": "available",
+      "artisan": "babubhai-padhiyar",
+      "craft": "lp-kala-cotton",
+      "sellable": false,
+      "priceInr": 18750,
+      "references": [
+        "Khamir shop - https://shop.khamir.org/products/authentic-kutch-handwoven-kala-cotton-silk-saree",
+        "Khamir - https://shop.khamir.org/collections/artisan-of-the-month-babu-ladhu"
+      ]
+    }
+  ]
+}
