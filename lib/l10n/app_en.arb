@@ -2075,5 +2075,5 @@
   "bzOpen": "Open the Haat bazaar",
   "shopSampleMode": "Show sample items",
   "shopSampleModeHelp": "12 sample items to try the Haat bazaar. They are not real, are only on this phone, and cannot be ordered.",
-  "shopSampleNoOrder": "These are sample items, so no order can be placed. Every step up to here works as it does for a real order."
+  "shopSampleNoOrder": "These are sample items. Every step works as it does for a real order, but the last one will not place it."
 }

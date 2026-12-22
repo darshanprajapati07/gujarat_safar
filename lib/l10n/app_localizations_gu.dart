@@ -6798,5 +6798,5 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get shopSampleNoOrder =>
-      'આ નમૂનાની વસ્તુઓ છે, તેથી ઓર્ડર આપી શકાતો નથી. અહીં સુધીનાં બધાં પગલાં સાચા ઓર્ડર જેવાં જ છે.';
+      'આ નમૂનાની વસ્તુઓ છે. બધાં પગલાં સાચા ઓર્ડર જેવાં જ છે, પણ છેલ્લે ઓર્ડર આપી શકાશે નહીં.';
 }

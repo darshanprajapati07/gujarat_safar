@@ -6883,5 +6883,5 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get shopSampleNoOrder =>
-      'These are sample items, so no order can be placed. Every step up to here works as it does for a real order.';
+      'These are sample items. Every step works as it does for a real order, but the last one will not place it.';
 }

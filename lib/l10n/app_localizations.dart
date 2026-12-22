@@ -11897,7 +11897,7 @@ abstract class AppLocalizations {
   /// No description provided for @shopSampleNoOrder.
   ///
   /// In gu, this message translates to:
-  /// **'આ નમૂનાની વસ્તુઓ છે, તેથી ઓર્ડર આપી શકાતો નથી. અહીં સુધીનાં બધાં પગલાં સાચા ઓર્ડર જેવાં જ છે.'**
+  /// **'આ નમૂનાની વસ્તુઓ છે. બધાં પગલાં સાચા ઓર્ડર જેવાં જ છે, પણ છેલ્લે ઓર્ડર આપી શકાશે નહીં.'**
   String get shopSampleNoOrder;
 }
 
