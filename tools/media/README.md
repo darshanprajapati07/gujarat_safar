@@ -6,9 +6,11 @@ site in the same project, so it needs no paid plan and no card.
 ## Add songs or photos
 
 1. Put the files in `media/inbox` (made on the first run). Songs: .mp3, .m4a or .ogg, up to 30 MB;
-   128 kbps is plenty. Photos: .jpg or .png, up to 5 MB.
+   128 kbps is plenty. Photos: .jpg, .png or .webp straight from the camera, up to 40 MB. Each photo is
+   turned the right way up, shrunk to at most 1600 pixels on its longest side (about 150-300 KB) and
+   saved as JPEG; only a PNG with see-through parts stays PNG. The original stays in `media/originals`.
 2. Double-click `tools/media/Add songs.cmd`.
-3. In the admin panel, open the song and press **Choose a recording**.
+3. In the admin panel, open the song and press **Choose a recording**, or the item and press **Choose a photo**.
 
 Only add recordings we have permission to use: **files here are public as soon as they are added**, even
 before the song is published. The place a photo or recording was made is removed from the file first.
