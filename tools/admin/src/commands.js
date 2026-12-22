@@ -1,6 +1,6 @@
 'use strict';
 
-const { SCHEMAS, KIND_COLLECTION, refFields } = require('./schema');
+const { SCHEMAS, REGIONS, KIND_COLLECTION, refFields } = require('./schema');
 const {
   ID_RE, parseBundle, validateDoc, httpsUrl, phoneOk, emailOk, isObj,
 } = require('./validate');
@@ -18,8 +18,11 @@ const CONSENT_METHODS = ['written', 'recorded-verbal', 'in-person-form'];
 const draftId = (collection, id) => `${collection}__${id}`;
 
 function parseKey(key) {
-  const m = /^([a-z]+)\/([a-z0-9-]+)$/.exec(key);
-  return m && SCHEMAS[m[1]] ? { collection: m[1], id: m[2] } : null;
+  const m = /^([a-z]+)\/([A-Za-z0-9-]+)$/.exec(key);
+  if (!m || !SCHEMAS[m[1]]) return null;
+  // Region documents use the app's own ids (northGujarat …); others are lowercase.
+  const ok = m[1] === 'regions' ? REGIONS.includes(m[2]) : /^[a-z0-9-]+$/.test(m[2]);
+  return ok ? { collection: m[1], id: m[2] } : null;
 }
 
 async function loadDraft(ctx, key) {

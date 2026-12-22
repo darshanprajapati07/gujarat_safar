@@ -105,6 +105,28 @@ class RegionInfo {
     return total;
   }
 
+  /// The same region with [places] in place of its own list; every other
+  /// field is kept.
+  RegionInfo withPlaces(List<FeaturedItem> places) => RegionInfo(
+    region: region,
+    status: status,
+    tagline: tagline,
+    intro: intro,
+    grouping: grouping,
+    land: land,
+    rivers: rivers,
+    nature: nature,
+    history: history,
+    speech: speech,
+    facts: facts,
+    districts: districts,
+    references: references,
+    places: places,
+    crafts: crafts,
+    artisans: artisans,
+    stories: stories,
+  );
+
   bool get hasProfile =>
       tagline != null ||
       intro != null ||

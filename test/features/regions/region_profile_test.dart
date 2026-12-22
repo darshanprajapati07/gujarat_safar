@@ -11,6 +11,7 @@ import 'package:gujarat_safar/features/regions/application/region_providers.dart
 import 'package:gujarat_safar/features/regions/domain/region_repository.dart';
 import 'package:gujarat_safar/features/regions/presentation/region_screen.dart';
 import 'package:gujarat_safar/l10n/app_localizations.dart';
+import 'package:gujarat_safar/models/featured_item.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:gujarat_safar/models/region.dart';
 import 'package:gujarat_safar/models/region_info.dart';
@@ -109,6 +110,62 @@ void main() {
     expect(info.hasProfile, isTrue);
     expect(DocParsing.steps('x'), isEmpty);
   });
+
+  test(
+    'adding places keeps every other field (the Firestore reader does this)',
+    () {
+      final RegionInfo info = ContentMappers.region(
+        Region.kutch,
+        <String, dynamic>{
+          'status': 'verified',
+          'tagline': <String, dynamic>{'gu': 'લીટી'},
+          'intro': <String, dynamic>{'gu': 'પરિચય'},
+          'grouping': <String, dynamic>{'gu': 'જૂથ'},
+          'land': <dynamic>[
+            <String, dynamic>{'gu': 'જમીન'},
+          ],
+          'rivers': <dynamic>[
+            <String, dynamic>{'gu': 'નદી'},
+          ],
+          'nature': <dynamic>[
+            <String, dynamic>{'gu': 'વન'},
+          ],
+          'speech': <dynamic>[
+            <String, dynamic>{'gu': 'બોલી'},
+          ],
+          'facts': <dynamic>[
+            <String, dynamic>{'gu': 'હકીકત'},
+          ],
+          'history': <dynamic>[
+            <String, dynamic>{
+              'when': <String, dynamic>{'gu': 'ક'},
+              'gu': 'ખ',
+            },
+          ],
+          'districts': <dynamic>[
+            <String, dynamic>{'gu': 'એક'},
+          ],
+          'references': <dynamic>['https://example.com/a'],
+        },
+      );
+      final RegionInfo out = info.withPlaces(const <FeaturedItem>[
+        FeaturedItem(id: 'p', title: _t1),
+      ]);
+      expect(out.places.single.id, 'p');
+      expect(out.status, VerificationStatus.verified);
+      expect(out.tagline?.gu, 'લીટી');
+      expect(out.intro?.gu, 'પરિચય');
+      expect(out.grouping?.gu, 'જૂથ');
+      expect(out.land, hasLength(1));
+      expect(out.rivers, hasLength(1));
+      expect(out.nature, hasLength(1));
+      expect(out.speech, hasLength(1));
+      expect(out.facts, hasLength(1));
+      expect(out.history, hasLength(1));
+      expect(out.districts, hasLength(1));
+      expect(out.references, hasLength(1));
+    },
+  );
 
   test('a total only when every district gives the number', () {
     RegionInfo of(List<RegionDistrict> d) =>

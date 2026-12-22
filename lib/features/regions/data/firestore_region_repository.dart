@@ -103,15 +103,7 @@ class FirestoreRegionRepository implements RegionRepository {
       final RegionInfo baseInfo = ContentMappers.region(region, data);
       final List<FeaturedItem> places = await _resolvePlaces(region, data);
 
-      return RegionInfo(
-        region: baseInfo.region,
-        status: baseInfo.status,
-        intro: baseInfo.intro,
-        places: places.isNotEmpty ? places : baseInfo.places,
-        crafts: baseInfo.crafts,
-        artisans: baseInfo.artisans,
-        stories: baseInfo.stories,
-      );
+      return baseInfo.withPlaces(places.isNotEmpty ? places : baseInfo.places);
     });
     return info ?? RegionInfo(region: region);
   }

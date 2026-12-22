@@ -390,3 +390,12 @@ test('regions: a timeline step needs when and text; a district needs a name', ()
   }
   assert.ok(validateDoc('regions', 'gujarat', {}).errors.some((e) => e.includes('id must be one of')));
 });
+
+test('parseKey: region ids keep their capitals; other ids stay lowercase', () => {
+  const { parseKey } = require('../src/commands');
+  assert.deepEqual(parseKey('regions/northGujarat'), { collection: 'regions', id: 'northGujarat' });
+  assert.deepEqual(parseKey('regions/kutch'), { collection: 'regions', id: 'kutch' });
+  assert.equal(parseKey('regions/nowhere'), null);
+  assert.equal(parseKey('culture/RaniKiVav'), null);
+  assert.deepEqual(parseKey('culture/rani-ki-vav'), { collection: 'culture', id: 'rani-ki-vav' });
+});
