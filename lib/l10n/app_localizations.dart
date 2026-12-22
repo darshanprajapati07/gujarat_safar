@@ -11675,7 +11675,7 @@ abstract class AppLocalizations {
   /// No description provided for @shopMakeText.
   ///
   /// In gu, this message translates to:
-  /// **'હું {name} બનાવું છું અને ગુજરાત સફરમાં વેચવા માંગું છું. મારું નામ, ગામ અને ફોન:'**
+  /// **'હું {name} બનાવું છું અને ગુજરાત સફરમાં વેચવા માંગું છું. મારું નામ અને ગામ:'**
   String shopMakeText(String name);
 
   /// No description provided for @shopChooseTitle.
@@ -11711,7 +11711,7 @@ abstract class AppLocalizations {
   /// No description provided for @shopSellText.
   ///
   /// In gu, this message translates to:
-  /// **'હું કારીગર છું અને ગુજરાત સફરમાં મારી વસ્તુ વેચવા માંગું છું. મારું નામ, ગામ, શું બનાવું છું અને ફોન:'**
+  /// **'હું કારીગર છું અને ગુજરાત સફરમાં મારી વસ્તુ વેચવા માંગું છું. મારું નામ, ગામ અને હું શું બનાવું છું:'**
   String get shopSellText;
 }
 

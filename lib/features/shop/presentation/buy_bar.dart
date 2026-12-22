@@ -181,51 +181,59 @@ class _NotYet extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context);
-    return Row(
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
-        Expanded(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: <Widget>[
-              Text(
-                l10n.shopBarNotYet,
-                style: AppTextStyles.body.copyWith(
+        Text.rich(
+          TextSpan(
+            children: <InlineSpan>[
+              TextSpan(
+                text: '${l10n.shopBarNotYet} · ',
+                style: const TextStyle(
                   fontWeight: FontWeight.w700,
                   color: AppColors.deepBrown,
                 ),
               ),
-              Text(
-                l10n.shopBarNotYetBody,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: AppTextStyles.caption.copyWith(
-                  color: AppColors.mutedBrown,
-                ),
-              ),
+              TextSpan(text: l10n.shopBarNotYetBody),
             ],
           ),
+          style: AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
         ),
-        const SizedBox(width: AppSpacing.xs),
-        IconButton(
-          tooltip: l10n.shopIMakeIt,
-          icon: const Icon(Icons.front_hand_outlined, color: AppColors.green),
-          onPressed: () => context.push(
-            AppRoutes.suggestKind(
-              SuggestionKind.artisan,
-              text: l10n.shopMakeText(name),
+        const SizedBox(height: AppSpacing.xs),
+        Row(
+          children: <Widget>[
+            Expanded(
+              flex: 3,
+              child: FilledButton.icon(
+                onPressed: () => context.push(
+                  AppRoutes.suggestKind(
+                    SuggestionKind.artisan,
+                    text: l10n.shopWantText(name),
+                  ),
+                ),
+                icon: const Icon(Icons.favorite_border),
+                label: Text(l10n.shopWantIt),
+              ),
             ),
-          ),
-        ),
-        FilledButton.icon(
-          onPressed: () => context.push(
-            AppRoutes.suggestKind(
-              SuggestionKind.artisan,
-              text: l10n.shopWantText(name),
+            const SizedBox(width: AppSpacing.xs),
+            Expanded(
+              flex: 2,
+              child: OutlinedButton.icon(
+                onPressed: () => context.push(
+                  AppRoutes.suggestKind(
+                    SuggestionKind.artisan,
+                    text: l10n.shopMakeText(name),
+                  ),
+                ),
+                icon: const Icon(
+                  Icons.front_hand_outlined,
+                  color: AppColors.green,
+                ),
+                label: Text(l10n.shopIMakeIt),
+              ),
             ),
-          ),
-          icon: const Icon(Icons.favorite_border),
-          label: Text(l10n.shopWantIt),
+          ],
         ),
       ],
     );

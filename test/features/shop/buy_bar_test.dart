@@ -24,7 +24,10 @@ ProductItem _p(String id, String maker, int price) => ProductItem(
   name: LocalizedText(gu: 'TEST $id', en: 'TEST $id'),
   priceInr: price,
   sellable: true,
-  artisan: FeaturedItem(id: maker, title: LocalizedText(gu: maker, en: maker)),
+  artisan: FeaturedItem(
+    id: maker,
+    title: LocalizedText(gu: maker, en: maker),
+  ),
 );
 
 Future<GoRouter> _pump(WidgetTester tester, List<ProductItem> items) async {
@@ -75,10 +78,17 @@ void main() {
     tester,
   ) async {
     await _pump(tester, const <ProductItem>[]);
-    expect(find.text('Not on sale yet'), findsOneWidget);
+    expect(
+      find.textContaining('Not on sale yet', findRichText: true),
+      findsOneWidget,
+    );
+    expect(find.text('I make this'), findsOneWidget);
     await tester.tap(find.text('I want to buy this'));
     await tester.pumpAndSettle();
-    expect(find.textContaining('SUGGEST I want to buy TEST CRAFT'), findsOneWidget);
+    expect(
+      find.textContaining('SUGGEST I want to buy TEST CRAFT'),
+      findsOneWidget,
+    );
   });
 
   testWidgets('one maker: price, add to cart, then buy now goes to checkout', (

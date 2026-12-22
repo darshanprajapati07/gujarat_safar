@@ -6663,7 +6663,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String shopMakeText(String name) {
-    return 'હું $name બનાવું છું અને ગુજરાત સફરમાં વેચવા માંગું છું. મારું નામ, ગામ અને ફોન:';
+    return 'હું $name બનાવું છું અને ગુજરાત સફરમાં વેચવા માંગું છું. મારું નામ અને ગામ:';
   }
 
   @override
@@ -6684,5 +6684,5 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get shopSellText =>
-      'હું કારીગર છું અને ગુજરાત સફરમાં મારી વસ્તુ વેચવા માંગું છું. મારું નામ, ગામ, શું બનાવું છું અને ફોન:';
+      'હું કારીગર છું અને ગુજરાત સફરમાં મારી વસ્તુ વેચવા માંગું છું. મારું નામ, ગામ અને હું શું બનાવું છું:';
 }

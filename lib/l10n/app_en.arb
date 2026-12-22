@@ -2035,12 +2035,12 @@
   "shopIMakeIt": "I make this",
   "shopWantText": "I want to buy {name}. Please add a maker who sells it in the app.",
   "@shopWantText": {"placeholders": {"name": {"type": "String"}}},
-  "shopMakeText": "I make {name} and would like to sell it in Gujarat Safar. My name, village and phone:",
+  "shopMakeText": "I make {name} and would like to sell it in Gujarat Safar. My name and village:",
   "@shopMakeText": {"placeholders": {"name": {"type": "String"}}},
   "shopChooseTitle": "Choose a maker",
   "shopChooseBody": "Each maker sets their own price.",
   "shopSellHereTitle": "Are you a maker?",
   "shopSellHereBody": "Sell your work here. You set the price, the money comes straight to you, no commission.",
   "shopSellHere": "Join to sell here",
-  "shopSellText": "I am a maker and would like to sell my work in Gujarat Safar. My name, village, what I make and phone:"
+  "shopSellText": "I am a maker and would like to sell my work in Gujarat Safar. My name, village and what I make:"
 }
