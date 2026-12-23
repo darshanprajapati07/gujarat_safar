@@ -330,9 +330,9 @@ class RemindersTile extends ConsumerWidget {
     final bool on = ref.watch(remindersOnProvider);
     return Material(
       color: AppColors.warmWhite,
-      shape: RoundedRectangleBorder(
+      shape: const RoundedRectangleBorder(
         borderRadius: AppRadius.cardBorder,
-        side: const BorderSide(color: AppColors.border),
+        side: BorderSide(color: AppColors.border),
       ),
       clipBehavior: Clip.antiAlias,
       child: SwitchListTile(
