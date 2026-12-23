@@ -1,0 +1,1467 @@
+{
+  "_about": "Photos from Wikimedia Commons for items, with credits (23 Dec 2026).",
+  "culture": [
+    {
+      "id": "hajipir-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "હાજીપીરનો મેળો",
+        "en": "Hajipir Fair"
+      },
+      "location": {
+        "gu": "હાજીપીર, કચ્છ",
+        "en": "Hajipir, Kutch"
+      },
+      "about": {
+        "gu": "કચ્છના સંત હાજીપીરની દરગાહે વાર્ષિક મેળો. આખા ગુજરાતમાંથી લોકો આવે છે અને પાસેની કરોલ પીરની દરગાહે પણ જાય છે.",
+        "en": "The yearly fair at the shrine of the saint Hajipir in Kutch. People come from all over Gujarat and also visit the nearby Karol Pir dargah."
+      },
+      "history": {
+        "gu": "માન્યતા છે કે તેઓ શહાબુદ્દીન ઘોરીની સેનામાં સિપાહી તરીકે આવ્યા, નિવૃત્ત થઈ નારામાં વસ્યા અને બહારવટિયાઓથી ગાયોને બચાવતાં શહીદ થયા. હજ કરી હોવાથી \"હાજી પીર\"; તેઓ ઝિંદા પીર કે વલી પીર તરીકે પણ ઓળખાય છે.",
+        "en": "He is believed to have come as a soldier in Shahabuddin Ghori's army, settled at Nara after leaving service, and died saving cows from raiders. Having made the Hajj, he was called Haji Pir; he is also known as Zinda Pir or Vali Pir."
+      },
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B9%E0%AA%BE%E0%AA%9C%E0%AB%80%E0%AA%AA%E0%AB%80%E0%AA%B0",
+        "Wikipedia - https://en.wikipedia.org/wiki/Hajipir",
+        "Photo: nooruddin, CC BY 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Haji_Peer_Dargah_from_far_back_-_panoramio.jpg"
+      ],
+      "mapQuery": "Hajipir Dargah Kutch",
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festWhen": {
+        "gu": "ચૈત્ર મહિનાના પહેલા સોમવારે.",
+        "en": "On the first Monday of the month of Chaitra."
+      },
+      "festFaiths": [
+        "muslim",
+        "hindu"
+      ],
+      "festRegions": [
+        "kutch"
+      ],
+      "festMotif": "crescent",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/hajipir-melo-42677ed0e3.jpg",
+      "imageDescription": {
+        "en": "Hajipir Fair",
+        "gu": "હાજીપીરનો મેળો"
+      }
+    },
+    {
+      "id": "kutchi-dabeli",
+      "category": "food",
+      "featured": true,
+      "title": {
+        "gu": "કચ્છી દાબેલી",
+        "en": "Kutchi Dabeli"
+      },
+      "location": {
+        "gu": "માંડવી, કચ્છ",
+        "en": "Mandvi, Kutch"
+      },
+      "about": {
+        "gu": "પાઉંમાં મસાલેદાર બટાકો, મસાલા સિંગ, દાડમ, સેવ અને બે ચટણી. \"દાબેલી\" એટલે દબાવેલી.",
+        "en": "A bun packed with spiced potato, masala peanuts, pomegranate, sev and two chutneys. \"Dabeli\" means pressed."
+      },
+      "history": {
+        "gu": "કચ્છ જિલ્લા તંત્ર મુજબ માંડવીના કેશવજી ગાભા ચુડાસમા (\"કેશા માલમ\")એ 1960ના દાયકામાં દાબેલી બનાવી. ત્યારે એક આનામાં મળતી.",
+        "en": "The Kachchh district administration credits Keshavji Gabha Chudasama of Mandvi, known as Kesha Malam, with creating it in the 1960s. It sold for one anna."
+      },
+      "watchVideos": [
+        {
+          "url": "https://www.youtube.com/watch?v=u4h6fIZxeMY",
+          "by": "Your Food Lab",
+          "title": {
+            "gu": "કચ્છી દાબેલી",
+            "en": "Kutchi Dabeli"
+          }
+        }
+      ],
+      "references": [
+        "Kachchh District Administration - https://kachchh.nic.in/culinary-delights/",
+        "Gujarat Tourism, Gujarati cuisine - https://gujarattourism.com/gujarati-cuisines/dabeli.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Dabeli",
+        "Dassana's Veg Recipes - https://www.vegrecipesofindia.com/dabeli-recipe-kutchi-dabeli-recipe/",
+        "Photo: Kanikatwl, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Daabeli.JPG"
+      ],
+      "foodType": "farsan",
+      "foodLook": "bun",
+      "foodColour": "orange",
+      "tastes": [
+        "sweet",
+        "hot",
+        "sour"
+      ],
+      "cookMethod": "roasted",
+      "foodRegion": "kutch",
+      "foodDiet": "veg",
+      "otherNames": {
+        "gu": "ડબલ રોટી",
+        "en": "Double roti"
+      },
+      "servedWith": [
+        {
+          "gu": "સેવ",
+          "en": "Sev"
+        },
+        {
+          "gu": "ચા",
+          "en": "Tea"
+        }
+      ],
+      "ingredients": [
+        {
+          "gu": "આખાં લાલ મરચાં",
+          "en": "Dried red chillies",
+          "qty": 1,
+          "unit": "piece",
+          "part": {
+            "gu": "દાબેલી મસાલો",
+            "en": "Dabeli masala"
+          }
+        },
+        {
+          "gu": "આખા ધાણા",
+          "en": "Coriander seeds",
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "gu": "તજ",
+          "en": "Cinnamon",
+          "qty": 0.5,
+          "unit": "inch"
+        },
+        {
+          "gu": "લવિંગ",
+          "en": "Cloves",
+          "qty": 2,
+          "qtyTo": 3,
+          "unit": "piece"
+        },
+        {
+          "gu": "જીરું",
+          "en": "Cumin",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "gu": "આખાં લાલ મરચાં",
+          "en": "Dried red chillies",
+          "qty": 1,
+          "qtyTo": 2,
+          "unit": "piece",
+          "part": {
+            "gu": "લાલ મરચાં-લસણની ચટણી",
+            "en": "Red chilli-garlic chutney"
+          }
+        },
+        {
+          "gu": "લસણ",
+          "en": "Garlic",
+          "qty": 0.3333,
+          "unit": "cup"
+        },
+        {
+          "gu": "લીંબુનો રસ",
+          "en": "Lemon juice",
+          "qty": 0.5,
+          "unit": "tbsp"
+        },
+        {
+          "gu": "મીઠું",
+          "en": "Salt"
+        },
+        {
+          "gu": "બટાકા",
+          "en": "Potatoes",
+          "qty": 3,
+          "unit": "piece",
+          "part": {
+            "gu": "પૂરણ",
+            "en": "Filling"
+          }
+        },
+        {
+          "gu": "ડુંગળી",
+          "en": "Onion",
+          "qty": 0.3333,
+          "unit": "cup"
+        },
+        {
+          "gu": "દાબેલી મસાલો",
+          "en": "Dabeli masala",
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "gu": "હિંગ",
+          "en": "Asafoetida",
+          "qty": 1,
+          "unit": "pinch"
+        },
+        {
+          "gu": "જીરું",
+          "en": "Cumin",
+          "qty": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "gu": "આમલી-ખજૂરની ચટણી",
+          "en": "Tamarind-date chutney",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "gu": "છીણેલું તાજું કોપરું",
+          "en": "Fresh grated coconut",
+          "qty": 2,
+          "qtyTo": 3,
+          "unit": "tbsp"
+        },
+        {
+          "gu": "દાડમના દાણા",
+          "en": "Pomegranate seeds",
+          "qty": 2,
+          "qtyTo": 3,
+          "unit": "tbsp"
+        },
+        {
+          "gu": "કોથમીર",
+          "en": "Coriander leaves",
+          "qty": 2,
+          "qtyTo": 3,
+          "unit": "tbsp"
+        },
+        {
+          "gu": "તેલ",
+          "en": "Oil",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "gu": "પાણી",
+          "en": "Water",
+          "qty": 2,
+          "unit": "tbsp"
+        },
+        {
+          "gu": "મીઠું",
+          "en": "Salt"
+        },
+        {
+          "gu": "પાઉં",
+          "en": "Pav buns",
+          "qty": 4,
+          "qtyTo": 5,
+          "unit": "piece",
+          "part": {
+            "gu": "ભરવા માટે",
+            "en": "To assemble"
+          }
+        },
+        {
+          "gu": "માખણ",
+          "en": "Butter"
+        },
+        {
+          "gu": "શેકેલા સિંગદાણા",
+          "en": "Roasted peanuts",
+          "qty": 0.25,
+          "unit": "cup"
+        },
+        {
+          "gu": "કોથમીર",
+          "en": "Coriander leaves",
+          "qty": 0.25,
+          "unit": "cup"
+        },
+        {
+          "gu": "ઝીણી સેવ",
+          "en": "Fine sev",
+          "qty": 0.25,
+          "unit": "cup"
+        },
+        {
+          "gu": "દાડમના દાણા",
+          "en": "Pomegranate seeds",
+          "qty": 0.25,
+          "unit": "cup"
+        }
+      ],
+      "serves": 4,
+      "prepMinutes": 45,
+      "cookMinutes": 15,
+      "cookSteps": [
+        {
+          "gu": "આખાં લાલ મરચાં, ધાણા, તજ, લવિંગ અને જીરું કોરાં શેકી, ઠરે પછી ઝીણો દાબેલી મસાલો દળો.",
+          "en": "Dry-roast the red chilli, coriander seeds, cinnamon, cloves and cumin, cool, and grind to a fine dabeli masala."
+        },
+        {
+          "gu": "પલાળેલાં લાલ મરચાં, લસણ, લીંબુ અને મીઠું વાટી લાલ ચટણી કરો.",
+          "en": "Grind the soaked red chillies with garlic, lemon juice and salt into a red chutney."
+        },
+        {
+          "gu": "બટાકા બાફી, છોલીને છૂંદો.",
+          "en": "Boil, peel and mash the potatoes."
+        },
+        {
+          "gu": "તેલમાં જીરું તતડાવી ડુંગળી નરમ થાય ત્યાં સુધી સાંતળો. હિંગ, આમલીની ચટણી, મસાલો અને થોડું પાણી નાખો.",
+          "en": "Crackle cumin in the oil, fry the onion until soft, then add asafoetida, tamarind chutney, the masala and a little water."
+        },
+        {
+          "gu": "બટાકા અને મીઠું ભેળવી સરખું હલાવો. થાળીમાં પાથરી ઉપર કોપરું, દાડમ અને કોથમીર ભભરાવો.",
+          "en": "Stir in the potato and salt until even. Spread on a plate and top with coconut, pomegranate and coriander."
+        },
+        {
+          "gu": "પાઉં વચ્ચેથી કાપી, અંદર બંને ચટણી ચોપડો, પૂરણ ભરો અને સિંગ, દાડમ મૂકો.",
+          "en": "Slit the pav, spread both chutneys inside, fill with the potato, and add peanuts and pomegranate."
+        },
+        {
+          "gu": "માખણમાં બંને બાજુ શેકો અને કિનારી સેવમાં રગદોળી ગરમ પીરસો.",
+          "en": "Toast both sides in butter, roll the edges in sev and serve hot."
+        }
+      ],
+      "recipeFrom": "Dassana's Veg Recipes - https://www.vegrecipesofindia.com/dabeli-recipe-kutchi-dabeli-recipe/",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/kutchi-dabeli-006260d7bc.jpg",
+      "imageDescription": {
+        "en": "Kutchi Dabeli",
+        "gu": "કચ્છી દાબેલી"
+      }
+    },
+    {
+      "id": "aina-mahal",
+      "category": "heritage",
+      "featured": true,
+      "title": {
+        "gu": "આયના મહેલ",
+        "en": "Aina Mahal"
+      },
+      "location": {
+        "gu": "ભુજ",
+        "en": "Bhuj"
+      },
+      "about": {
+        "gu": "ભુજના દરબારગઢમાં પ્રાગ મહેલ પાસેનો \"અરીસાઓનો મહેલ\". રામસિંહ માલમે સ્થાનિક શૈલીમાં બાંધી કાચ, અરીસા અને ટાઇલ્સથી યુરોપીય રીતે શણગાર્યો. આજે અહીં ઘડિયાળો, રમકડાં અને ચિત્રોનું મ્યુઝિયમ છે.",
+        "en": "The \"Palace of Mirrors\" in Bhuj's Darbargadh, beside the Prag Mahal. Ram Singh Malam built it in the local style and decorated it in the European way with glass, mirrors and tiles. It is now a museum of clocks, toys and paintings."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Aina_Mahal",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%88%E0%AA%A8%E0%AA%BE_%E0%AA%AE%E0%AA%B9%E0%AB%87%E0%AA%B2",
+        "Photo: Nizil Shah, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Damaged_Ainamahal_Bhuj_Kutch_Gujarat.jpg"
+      ],
+      "mapQuery": "Aina Mahal, Bhuj, Gujarat",
+      "herKind": "palace",
+      "herEra": "maratha",
+      "herBuilt": {
+        "gu": "આશરે ૧૭૫૦",
+        "en": "around 1750"
+      },
+      "herBuiltYear": 1750,
+      "herBuiltBy": {
+        "gu": "રાવ લખપતજી; કારીગર રામસિંહ માલમ",
+        "en": "Rao Lakhpatji; master craftsman Ram Singh Malam"
+      },
+      "herCity": {
+        "gu": "ભુજ",
+        "en": "Bhuj"
+      },
+      "herRegion": "kutch",
+      "herLat": 23.2553,
+      "herLng": 69.66877,
+      "herFeatures": [
+        {
+          "gu": "અરીસા ખંડ, દરબાર ખંડ અને લગ્ન ખંડ",
+          "en": "The Hall of Mirrors, the Darbar Hall and the Marriage Hall"
+        },
+        {
+          "gu": "\"યુરોપિયનેરી\" સંગ્રહ: ઘડિયાળો, યાંત્રિક રમકડાં",
+          "en": "The \"Europeanerie\" collection: clocks and mechanical toys"
+        }
+      ],
+      "herLinks": [
+        "place-005",
+        "place-009",
+        "vijay-vilas"
+      ],
+      "herMotif": "palace",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/aina-mahal-a648221d0c.jpg",
+      "imageDescription": {
+        "en": "Aina Mahal",
+        "gu": "આયના મહેલ"
+      }
+    },
+    {
+      "id": "vijay-vilas",
+      "category": "heritage",
+      "title": {
+        "gu": "વિજય વિલાસ મહેલ, માંડવી",
+        "en": "Vijaya Vilas Palace, Mandvi"
+      },
+      "location": {
+        "gu": "માંડવી",
+        "en": "Mandvi"
+      },
+      "about": {
+        "gu": "માંડવીના દરિયાકિનારે કચ્છના મહારાવનો ઉનાળુ મહેલ, યુવરાજ વિજયરાજજી માટે બંધાયો. ઓરછા અને દતિયાના મહેલો પ્રમાણેનું રાજપૂત સ્થાપત્ય: ઊંચો ઘુમ્મટ, રંગીન કાચ, પથ્થરની જાળી.",
+        "en": "The Maharao of Kutch's summer palace on the beach at Mandvi, built for the heir, Yuvraj Vijayaraji. Its Rajput design follows the palaces of Orchha and Datia: a high central dome, coloured glass and carved stone jalis."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Vijaya_Vilas_Palace",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B5%E0%AA%BF%E0%AA%9C%E0%AA%AF_%E0%AA%B5%E0%AA%BF%E0%AA%B2%E0%AA%BE%E0%AA%B8_%E0%AA%AE%E0%AA%B9%E0%AB%87%E0%AA%B2",
+        "Photo: Rajlondon01, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Vijay_Vilas_-_2009.JPG"
+      ],
+      "mapQuery": "Vijaya Vilas Palace, Mandvi, Mandvi, Gujarat",
+      "herKind": "palace",
+      "herEra": "princely",
+      "herBuilt": {
+        "gu": "૧૯૨૦-૧૯૨૯",
+        "en": "1920–1929"
+      },
+      "herBuiltYear": 1929,
+      "herBuiltBy": {
+        "gu": "મહારાવ ખેંગારજી ત્રીજા",
+        "en": "Maharao Khengarji III"
+      },
+      "herMaterial": {
+        "gu": "લાલ રેતીયો પથ્થર",
+        "en": "Red sandstone"
+      },
+      "herCity": {
+        "gu": "માંડવી",
+        "en": "Mandvi"
+      },
+      "herRegion": "kutch",
+      "herLinks": [
+        "aina-mahal"
+      ],
+      "herMotif": "palace",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/vijay-vilas-176c634008.jpg",
+      "imageDescription": {
+        "en": "Vijaya Vilas Palace, Mandvi",
+        "gu": "વિજય વિલાસ મહેલ, માંડવી"
+      }
+    },
+    {
+      "id": "lakhpat",
+      "category": "heritage",
+      "title": {
+        "gu": "લખપતનો કિલ્લો",
+        "en": "Lakhpat Fort"
+      },
+      "location": {
+        "gu": "લખપત",
+        "en": "Lakhpat"
+      },
+      "about": {
+        "gu": "કોરી ખાડીના મુખે આવેલું લખપત ૭ કિલોમીટર લાંબી ૧૮મી સદીની કિલ્લાની દીવાલોમાં બંધ છે. એક સમયે ગુજરાત અને સિંધ વચ્ચેનું મહત્ત્વનું વેપારી મથક.",
+        "en": "Lakhpat, at the mouth of Kori Creek, is enclosed by 7 km of 18th-century fort walls. It was once an important trading post between Gujarat and Sindh."
+      },
+      "history": {
+        "gu": "સિંધુ નદીનું પાણી લખપત સુધી આવતું; ચોખાની ખેતીથી ૮ લાખ કોરીની આવક થતી. ૧૮૧૯માં \"અલ્લાહબંધ\" નામનો કુદરતી બંધ બન્યો, સિંધુએ વહેણ બદલ્યું અને લખપતનું બંદર મહત્ત્વ ગુમાવ્યું.",
+        "en": "The waters of the Indus once reached Lakhpat, and rice farming brought 800,000 koris a year. In 1819 a natural dam, the Allahbund, formed; the Indus changed course and Lakhpat lost its port."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Lakhpat",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B2%E0%AA%96%E0%AA%AA%E0%AA%A4",
+        "Photo: Nizil Shah, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Lakhpat_fort_gate_2014-01-27_13-02.jpg"
+      ],
+      "mapQuery": "Lakhpat Fort, Lakhpat, Gujarat",
+      "herKind": "fort",
+      "herEra": "maratha",
+      "herBuilt": {
+        "gu": "૧૮મી સદી",
+        "en": "18th century"
+      },
+      "herCity": {
+        "gu": "લખપત",
+        "en": "Lakhpat"
+      },
+      "herRegion": "kutch",
+      "herLat": 23.82,
+      "herLng": 68.77,
+      "herFeatures": [
+        {
+          "gu": "ગુરુ નાનક દરબાર (ગુરુદ્વારા)",
+          "en": "The Guru Nanak Darbar (gurdwara)"
+        },
+        {
+          "gu": "નવ ઘુમ્મટવાળી સૈયદ પીર શાહની દરગાહ",
+          "en": "The nine-domed Sayyed Pir Shah Dargah"
+        }
+      ],
+      "herLinks": [
+        "narayan-sarovar",
+        "koteshwar",
+        "siyot-caves"
+      ],
+      "herMotif": "fort",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/lakhpat-fd654e455d.jpg",
+      "imageDescription": {
+        "en": "Lakhpat Fort",
+        "gu": "લખપતનો કિલ્લો"
+      }
+    },
+    {
+      "id": "narayan-sarovar",
+      "category": "heritage",
+      "title": {
+        "gu": "નારાયણ સરોવર",
+        "en": "Narayan Sarovar"
+      },
+      "location": {
+        "gu": "નારાયણ સરોવર, લખપત",
+        "en": "Narayan Sarovar, Lakhpat"
+      },
+      "about": {
+        "gu": "કોરી ખાડી પાસે નારાયણ સરોવર હિંદુઓનું તીર્થ છે; કોટવાળી દીવાલમાં મંદિરો છે. વૈષ્ણવ પરંપરાના ૧૦૮ અભિમાન ક્ષેત્રમાં ગણાય છે. પ્રાચીન કાળમાં તે મોટા સરોવર માટે જાણીતું હતું.",
+        "en": "Narayan Sarovar by Kori Creek is a Hindu tirtha, its temples inside a fortified wall, counted among the 108 Abhimana Kshethram of the Vaishnava tradition. In ancient times it was famous for its great lake."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Narayan_Sarovar",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A8%E0%AA%BE%E0%AA%B0%E0%AA%BE%E0%AA%AF%E0%AA%A3_%E0%AA%B8%E0%AA%B0%E0%AB%8B%E0%AA%B5%E0%AA%B0_%28%E0%AA%A4%E0%AA%BE._%E0%AA%B2%E0%AA%96%E0%AA%AA%E0%AA%A4%29",
+        "Photo: Amit.tannk, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Narayan_Sarovar,_awesome_temple.JPG"
+      ],
+      "mapQuery": "Narayan Sarovar, Narayan Sarovar, Lakhpat, Gujarat",
+      "herKind": "temple",
+      "herEra": "princely",
+      "herCity": {
+        "gu": "નારાયણ સરોવર, લખપત",
+        "en": "Narayan Sarovar, Lakhpat"
+      },
+      "herRegion": "kutch",
+      "herLat": 23.675,
+      "herLng": 68.538,
+      "herFacts": [
+        {
+          "gu": "૧૮૬૩માં મુંબઈના ભાટિયા ગોકળદાસ લીલાધર પદશાએ મુખ્ય ભૂમિ સાથે જોડતો આશરે ૩૦૦૦ ફૂટનો પથ્થરનો માર્ગ બંધાવ્યો.",
+          "en": "In 1863 Gokaldas Liladhar Padsha of Bombay built a stone causeway about 3000 feet long linking it to the mainland."
+        }
+      ],
+      "herLinks": [
+        "koteshwar",
+        "lakhpat"
+      ],
+      "herMotif": "lake",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/narayan-sarovar-8aa35dcc48.jpg",
+      "imageDescription": {
+        "en": "Narayan Sarovar",
+        "gu": "નારાયણ સરોવર"
+      }
+    },
+    {
+      "id": "koteshwar",
+      "category": "heritage",
+      "title": {
+        "gu": "કોટેશ્વર મહાદેવ",
+        "en": "Koteshwar"
+      },
+      "location": {
+        "gu": "કોટેશ્વર, લખપત",
+        "en": "Koteshwar, Lakhpat"
+      },
+      "about": {
+        "gu": "કચ્છના પશ્ચિમ છેડે કોરી ખાડીના મુખે પ્રાચીન શિવમંદિર. કોટેશ્વર એટલે \"કરોડ દેવ\". તેને હિંગળાજ માતાના ભૈરવ માનવામાં આવે છે.",
+        "en": "An ancient Shiva temple at the mouth of Kori Creek, at Kutch's western edge. Koteshwar means \"ten million gods\", and Koteshwar Mahadev is held to be the Bhairava of Hinglaj Mata."
+      },
+      "history": {
+        "gu": "સાતમી સદીમાં ચીની યાત્રી હ્યુ-એન-ત્સાંગે સિંધુ અને મહાસાગર પાસેના આ સ્થળનો ઉલ્લેખ કર્યો છે. પહેલાં મંદિર ભરતીની ખાડીઓથી લગભગ કપાયેલું હતું; આજે રસ્તાથી જોડાયેલું છે.",
+        "en": "Xuanzang in the 7th century mentioned this place near the Indus and the ocean. The temple was once almost cut off by tidal creeks; a road reaches it now."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Koteshwar%2C_Kutch",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%8B%E0%AA%9F%E0%AB%87%E0%AA%B6%E0%AB%8D%E0%AA%B5%E0%AA%B0_%28%E0%AA%A4%E0%AA%BE._%E0%AA%B2%E0%AA%96%E0%AA%AA%E0%AA%A4%29",
+        "Photo: Nizil Shah, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Koteshwar_temple_2014-01-27_13-26.jpg"
+      ],
+      "mapQuery": "Koteshwar, Koteshwar, Lakhpat, Gujarat",
+      "herKind": "temple",
+      "herEra": "ancient",
+      "herCity": {
+        "gu": "કોટેશ્વર, લખપત",
+        "en": "Koteshwar, Lakhpat"
+      },
+      "herRegion": "kutch",
+      "herLat": 23.7,
+      "herLng": 68.53333,
+      "herStories": [
+        {
+          "gu": "દંતકથા: રાવણને શિવ પાસેથી મળેલું શિવલિંગ ઉતાવળમાં અહીં પડી ગયું અને તે હજારો સરખાં લિંગ બની ગયું. રાવણ એક લઈ ગયા અને મૂળ લિંગ અહીં રહ્યું.",
+          "en": "Legend says the linga Ravana won from Shiva fell here and turned into thousands of identical ones; Ravana took one, leaving the original here."
+        }
+      ],
+      "herLinks": [
+        "narayan-sarovar"
+      ],
+      "herMotif": "shikhara",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/koteshwar-87878086b2.jpg",
+      "imageDescription": {
+        "en": "Koteshwar",
+        "gu": "કોટેશ્વર મહાદેવ"
+      }
+    },
+    {
+      "id": "siyot-caves",
+      "category": "heritage",
+      "title": {
+        "gu": "સિયોતની ગુફાઓ",
+        "en": "Siyot Caves"
+      },
+      "location": {
+        "gu": "સિયોત, લખપત",
+        "en": "Siyot, Lakhpat"
+      },
+      "about": {
+        "gu": "લખપત તાલુકાના સિયોત પાસે ખડકમાં કોતરેલી પાંચ ગુફાઓ, કાટેશ્વર બૌદ્ધ ગુફાઓ પણ કહેવાય છે. મુખ્ય ગુફા પહેલાં શિવમંદિર હોય એમ લાગે છે; પછી બૌદ્ધોએ વાપરી, તેના પુરાવા મુદ્રાઓ અને બ્રાહ્મી લેખમાં છે.",
+        "en": "Five rock-cut caves near Siyot in Lakhpat taluka, also called the Kateshwar Buddhist Caves. The main cave seems first a Shiva temple; Buddhists used it later, as seals and traces of Brahmi show."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Siyot_Caves",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AA%BF%E0%AA%AF%E0%AB%8B%E0%AA%A4_%E0%AA%B6%E0%AB%88%E0%AA%B2_%E0%AA%97%E0%AB%81%E0%AA%AB%E0%AA%BE%E0%AA%93",
+        "Photo: Ms Sarah Welch, CC0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:2nd_to_7th-century_Siyot_Caves,_Atdo_Kutch,_Gujarat_009.jpg"
+      ],
+      "mapQuery": "Siyot Caves, Siyot, Lakhpat, Gujarat",
+      "herKind": "caves",
+      "herEra": "ancient",
+      "herBuilt": {
+        "gu": "પહેલી સદી",
+        "en": "1st century AD"
+      },
+      "herCity": {
+        "gu": "સિયોત, લખપત",
+        "en": "Siyot, Lakhpat"
+      },
+      "herRegion": "kutch",
+      "herLat": 23.77389,
+      "herLng": 68.87639,
+      "herStories": [
+        {
+          "gu": "સ્થાનિક લોકો માને છે કે બહારવટિયા લૂંટનો માલ અહીં સંતાડતા.",
+          "en": "Local people believe dacoits once hid their loot here."
+        }
+      ],
+      "herLinks": [
+        "lakhpat"
+      ],
+      "herMotif": "caves",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/siyot-caves-03a849c51b.jpg",
+      "imageDescription": {
+        "en": "Siyot Caves",
+        "gu": "સિયોતની ગુફાઓ"
+      }
+    },
+    {
+      "id": "kera-shiva",
+      "category": "heritage",
+      "title": {
+        "gu": "કેરાનું શિવમંદિર",
+        "en": "Shiva temple, Kera"
+      },
+      "location": {
+        "gu": "કેરા, ભુજ પાસે",
+        "en": "Kera, near Bhuj"
+      },
+      "about": {
+        "gu": "ભુજ પાસે કેરાકોટનું લાખેશ્વર મંદિર સોલંકી કાળમાં બંધાયેલું શિવમંદિર છે. ૧૮૧૯ અને ૨૦૦૧ના ભૂકંપોમાં ભારે નુકસાન થયું, છતાં શિખર, ગર્ભગૃહ અને શિલ્પો આજે પણ સુંદર છે.",
+        "en": "The Lakheshwara temple of Kerakot near Bhuj is a Shiva temple of the Chaulukya age. The earthquakes of 1819 and 2001 damaged it badly, yet its spire, sanctum and sculptures remain fine."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Shiva_temple%2C_Kera",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AA%BF%E0%AA%B5_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%95%E0%AB%87%E0%AA%B0%E0%AA%BE",
+        "Photo: Nizil Shah, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Ruined_Shiva_Temple_Kera_Kutch_Gujarat.jpg"
+      ],
+      "mapQuery": "Shiva temple, Kera, Kera, near Bhuj, Gujarat",
+      "herKind": "temple",
+      "herEra": "solanki",
+      "herBuilt": {
+        "gu": "૧૦મી સદીનો પાછલો ભાગ",
+        "en": "later 10th century"
+      },
+      "herCity": {
+        "gu": "કેરા, ભુજ પાસે",
+        "en": "Kera, near Bhuj"
+      },
+      "herRegion": "kutch",
+      "herLat": 23.08814,
+      "herLng": 69.59368,
+      "herLinks": [
+        "aina-mahal",
+        "kanthkot"
+      ],
+      "herMotif": "shikhara",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/kera-shiva-5ebd899df7.jpg",
+      "imageDescription": {
+        "en": "Shiva temple, Kera",
+        "gu": "કેરાનું શિવમંદિર"
+      }
+    },
+    {
+      "id": "kanthkot",
+      "category": "heritage",
+      "title": {
+        "gu": "કંથકોટનો કિલ્લો",
+        "en": "Kanthkot Fort"
+      },
+      "location": {
+        "gu": "કંથકોટ, ભચાઉ",
+        "en": "Kanthkot, Bhachau"
+      },
+      "about": {
+        "gu": "ભચાઉ પાસે એકલી ખડકાળ ટેકરી પર આશરે પાંચ કિલોમીટર ઘેરાવાનો જૂનો કિલ્લો, મોટા પથ્થરોની દીવાલો. કહેવાય છે કે આઠમી સદીમાં તે કાઠીઓની રાજધાની હતું, જે ચાવડાઓએ જીતી લીધું.",
+        "en": "An old fort on an isolated rocky hill near Bhachau, about 5 km round, with walls of massive blocks. In the 8th century it is said to have been the capital of the Kathis, taken from them by the Chavdas."
+      },
+      "history": {
+        "gu": "દસમી સદીના મધ્યમાં \"કંથદુર્ગ\" નામે આ સ્થળ દેખાય છે, જ્યાં સોલંકી રાજા મૂળરાજ દબાણમાં આવી આશ્રય લેવા આવ્યા હતા.",
+        "en": "In the mid-10th century, as Kanthadurg, it was where the Chaulukya king Mularaja fled when hard pressed."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Kanthkot_Fort",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%82%E0%AA%A5%E0%AA%95%E0%AB%8B%E0%AA%9F_%28%E0%AA%A4%E0%AA%BE._%E0%AA%AD%E0%AA%9A%E0%AA%BE%E0%AA%89_%29",
+        "Photo: Kutchimadu, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Kanthkot_Fort_Entrance_Gate.jpg"
+      ],
+      "mapQuery": "Kanthkot Fort, Kanthkot, Bhachau, Gujarat",
+      "herKind": "fort",
+      "herEra": "ancient",
+      "herBuilt": {
+        "gu": "સ્થાનિક કથા પ્રમાણે ૮૪૩ (સંવત ૯૦૦)",
+        "en": "by local story begun 843 (Samvat 900)"
+      },
+      "herCity": {
+        "gu": "કંથકોટ, ભચાઉ",
+        "en": "Kanthkot, Bhachau"
+      },
+      "herRegion": "kutch",
+      "herLat": 23.48389,
+      "herLng": 70.46194,
+      "herStories": [
+        {
+          "gu": "કથા: દીવાલ મહાન તપસ્વી કંથડનાથની ધૂણી પરથી પસાર થઈ, તેમણે ગુસ્સે થઈ તોડી પાડી. બાંધનારાઓએ કિલ્લાને તેમનું નામ આપી તેમને મનાવ્યા.",
+          "en": "The story goes that a wall crossed the fireplace of the ascetic Kanthadnath, who destroyed it in anger; the builders named the fort after him and were allowed to finish."
+        }
+      ],
+      "herLinks": [
+        "kera-shiva",
+        "place-002"
+      ],
+      "herMotif": "fort",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/kanthkot-4bdc803c83.jpg",
+      "imageDescription": {
+        "en": "Kanthkot Fort",
+        "gu": "કંથકોટનો કિલ્લો"
+      }
+    },
+    {
+      "id": "dholavira",
+      "category": "heritage",
+      "featured": true,
+      "title": {
+        "gu": "ધોળાવીરા",
+        "en": "Dholavira"
+      },
+      "location": {
+        "gu": "ખડીર બેટ, ભચાઉ",
+        "en": "Khadir Bet, Bhachau"
+      },
+      "about": {
+        "gu": "કચ્છના મોટા રણમાં ખડીર બેટ પર ધોળાવીરા હડપ્પા સંસ્કૃતિનું દક્ષિણનું કેન્દ્ર હતું: કિલ્લેબંધ નગર અને કબ્રસ્તાન. ૨૭ જુલાઈ ૨૦૨૧ના રોજ \"ધોળાવીરા: એક હડપ્પીય નગર\" નામે યુનેસ્કો વિશ્વ વારસો બન્યું.",
+        "en": "Dholavira, on Khadir Bet island in the Great Rann of Kutch, was the southern centre of the Harappan Civilization: a fortified city and a cemetery. It became a UNESCO World Heritage Site, as \"Dholavira: a Harappan City\", on 27 July 2021."
+      },
+      "history": {
+        "gu": "ગામના રહેવાસી શંભુદાન ગઢવીએ ૧૯૬૦ના દાયકામાં આ સ્થળ શોધી સરકારનું ધ્યાન દોર્યું. પુરાતત્ત્વ સર્વેક્ષણના જે. પી. જોશીએ ૧૯૬૭-૬૮માં તેને સત્તાવાર રીતે શોધ્યું અને ૧૯૯૦થી ખોદકામ ચાલે છે.",
+        "en": "Shambhudan Gadhvi of Dholavira village found the site in the early 1960s and brought it to the government's notice. J. P. Joshi of the ASI \"officially\" discovered it in 1967 or 1968, and the ASI has excavated it since 1990."
+      },
+      "references": [
+        "UNESCO - https://whc.unesco.org/en/list/1645/",
+        "Wikipedia - https://en.wikipedia.org/wiki/Dholavira",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A7%E0%AB%8B%E0%AA%B3%E0%AA%BE%E0%AA%B5%E0%AB%80%E0%AA%B0%E0%AA%BE",
+        "Photo: Lalit Gajjer, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:DHOLAVIRA_SITE_(24).jpg"
+      ],
+      "mapQuery": "Dholavira, Khadir Bet, Bhachau, Gujarat",
+      "herKind": "archaeological",
+      "herEra": "harappan",
+      "herStatus": "unesco",
+      "herStatusYear": 2021,
+      "herBuilt": {
+        "gu": "ઈ.સ. પૂર્વે ૩૦૦૦-૧૫૦૦",
+        "en": "3000–1500 BCE"
+      },
+      "herCity": {
+        "gu": "ખડીર બેટ, ભચાઉ",
+        "en": "Khadir Bet, Bhachau"
+      },
+      "herRegion": "kutch",
+      "herLat": 23.88861,
+      "herLng": 70.21364,
+      "herFeatures": [
+        {
+          "gu": "પથ્થરની નહેરો અને જળાશયો: પાણી સાચવવાની વિશ્વની સૌથી જૂની જાણીતી વ્યવસ્થા",
+          "en": "Stone channels and reservoirs, the earliest water conservation system found anywhere"
+        },
+        {
+          "gu": "કિલ્લો (સિટાડેલ) અને તેની પૂર્વ-દક્ષિણે જળાશયોની હાર",
+          "en": "The citadel, with a series of reservoirs to its east and south"
+        },
+        {
+          "gu": "છ પ્રકારની સ્મારક-કબરોવાળું મોટું કબ્રસ્તાન",
+          "en": "A large cemetery with cenotaphs of six types"
+        },
+        {
+          "gu": "મણકા બનાવવાનાં કારખાનાં",
+          "en": "Bead processing workshops"
+        }
+      ],
+      "herFacts": [
+        {
+          "gu": "ધોળાવીરા કર્કવૃત્ત પર આવેલું છે.",
+          "en": "Dholavira lies on the Tropic of Cancer."
+        },
+        {
+          "gu": "શહેર ૪૭ હેક્ટરનું ચતુષ્કોણ હતું, મનસર અને મનહર નામનાં બે મોસમી ઝરણાં વચ્ચે.",
+          "en": "The city was a 47-hectare quadrangle between two seasonal streams, the Mansar and the Manhar."
+        },
+        {
+          "gu": "સ્થાનિક લોકો તેને \"કોટડા ટીંબો\" કહે છે.",
+          "en": "Locally it is known as Kotada timba."
+        }
+      ],
+      "herLinks": [
+        "place-002",
+        "lothal",
+        "kanthkot"
+      ],
+      "herMotif": "ruins",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/dholavira-87ff955bd4.jpg",
+      "imageDescription": {
+        "en": "Dholavira",
+        "gu": "ધોળાવીરા"
+      }
+    },
+    {
+      "id": "lp-kutch-embroidery",
+      "category": "localProducts",
+      "featured": true,
+      "title": {
+        "gu": "કચ્છી ભરતકામ",
+        "en": "Kutch embroidery"
+      },
+      "location": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "about": {
+        "gu": "કચ્છની સ્ત્રીઓનું રંગીન ભરતકામ, જેમાં ભૌમિતિક ભાત પર નાનાં આભલાં ટાંકાય અને ચમકી ઊઠે. રબારી, ગરાસિયા જત, મુતવા જેવા સમાજોની દરેકની પોતાની શૈલી છે: સૂફ, ખારેક, પાકો, રબારી, ગરાસિયા જત અને મુતવા.",
+        "en": "The colourful embroidery of Kutch's women, where small mirrors (abhla) sewn over geometric designs make it sparkle. Communities such as the Rabari, Garasia Jat and Mutava each have their own style: Suf, Khaarek, Paako, Rabari, Garasia Jat and Mutava."
+      },
+      "history": {
+        "gu": "તેનાં મૂળ ૧૬મી-૧૭મી સદી સુધી જાય છે. કહેવાય છે કે સિંધના સૂફી સંતોએ મોચી કારીગરોને આ કળા શીખવી. સમય જતાં તે સ્ત્રીઓનો વ્યવસાય બની અને મા પાસેથી દીકરીને મળતી રહી.",
+        "en": "It traces to the 16th and 17th centuries. Mochi cobblers are said to have been taught the art by Sufi saints of Sindh. It became a living for the women of Kutch, passed from mother to daughter."
+      },
+      "references": [
+        "GI Registry - https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/103",
+        "Wikipedia - https://en.wikipedia.org/wiki/Kutch_embroidery",
+        "Photo: Jainamishra, CC BY 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Antique_Kutch_Embroidery.jpg"
+      ],
+      "lpKind": "embroidery",
+      "lpGiNo": 103,
+      "lpGiYear": 2008,
+      "lpGiHolder": {
+        "gu": "વિકાસ કમિશનર (હસ્તકલા)",
+        "en": "Development Commissioner (Handicrafts)"
+      },
+      "lpTown": {
+        "gu": "અબડાસા, અંજાર, ભચાઉ, ભુજ, લખપત, માંડવી, મુંદ્રા, નખત્રાણા, રાપર",
+        "en": "Abdasa, Anjar, Bhachau, Bhuj, Lakhpat, Mandvi, Mundra, Nakhatrana and Rapar"
+      },
+      "lpDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "lpRegion": "kutch",
+      "lpMakers": {
+        "gu": "રબારી, ગરાસિયા જત, મુતવા અને બીજા સમાજોની સ્ત્રીઓ",
+        "en": "Women of the Rabari, Garasia Jat, Mutava and other communities"
+      },
+      "lpSince": {
+        "gu": "૧૬મી-૧૭મી સદીથી",
+        "en": "since the 16th and 17th centuries"
+      },
+      "lpMaterials": [
+        {
+          "gu": "સુતરાઉ કાપડ, ક્યારેક રેશમ અને સાટિન",
+          "en": "Cotton cloth, sometimes silk and satin"
+        },
+        {
+          "gu": "સુતરાઉ કે રેશમી દોરા",
+          "en": "Cotton or silk thread"
+        },
+        {
+          "gu": "આભલાં",
+          "en": "Small mirrors (abhla)"
+        }
+      ],
+      "lpFacts": [
+        {
+          "gu": "ટાંકા: ચોરસ ચેઇન, ડબલ બટનહોલ, પેટર્ન ડાર્નિંગ, રનિંગ, સાટિન અને સીધા ટાંકા.",
+          "en": "Its stitches: square chain, double buttonhole, pattern darning, running, satin and straight stitches."
+        }
+      ],
+      "lpLinks": [
+        "pl-bhuj",
+        "lp-suf"
+      ],
+      "lpMotif": "mirror",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/lp-kutch-embroidery-b8929c1f07.jpg",
+      "imageDescription": {
+        "en": "Kutch embroidery",
+        "gu": "કચ્છી ભરતકામ"
+      }
+    },
+    {
+      "id": "ps-shyamji-krishna-varma",
+      "category": "people",
+      "title": {
+        "gu": "શ્યામજી કૃષ્ણ વર્મા",
+        "en": "Shyamji Krishna Varma"
+      },
+      "location": {
+        "gu": "માંડવી, કચ્છ",
+        "en": "Mandvi, Kutch"
+      },
+      "about": {
+        "gu": "ક્રાંતિકારી, વકીલ અને પત્રકાર, જેમણે લંડનમાં ઇન્ડિયન હોમ રૂલ સોસાયટી, ઇન્ડિયા હાઉસ અને \"ધ ઇન્ડિયન સોશિયોલોજિસ્ટ\" સ્થાપ્યાં. સંસ્કૃતના જાણીતા વિદ્વાન હતા.",
+        "en": "Revolutionary, lawyer and journalist who founded the Indian Home Rule Society, India House and The Indian Sociologist in London. He was a noted Sanskrit scholar."
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Shyamji_Krishna_Varma",
+        "https://gu.wikipedia.org/wiki/શ્યામજી_કૃષ્ણ_વર્મા",
+        "Photo: UnknownUnknown, CC BY 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Shyamji_Krishna_Verma.jpg"
+      ],
+      "psKind": "person",
+      "psRoles": [
+        "freedom"
+      ],
+      "psBorn": 1857,
+      "psDied": 1930,
+      "psBirthplace": {
+        "gu": "માંડવી, કચ્છ",
+        "en": "Mandvi, Kutch"
+      },
+      "psRegion": "kutch",
+      "psFacts": [
+        {
+          "gu": "ઓક્સફર્ડની બેલિયોલ કોલેજના સ્નાતક.",
+          "en": "A graduate of Balliol College."
+        },
+        {
+          "gu": "ઘણાં દેશી રાજ્યોના દીવાન રહ્યા.",
+          "en": "He served as Diwan of a number of princely states."
+        }
+      ],
+      "imageUrl": "https://gujarat-safar-media.web.app/images/ps-shyamji-krishna-varma-a3ebc51889.jpg",
+      "imageDescription": {
+        "en": "Shyamji Krishna Varma",
+        "gu": "શ્યામજી કૃષ્ણ વર્મા"
+      }
+    },
+    {
+      "id": "pl-kalo-dungar",
+      "category": "places",
+      "featured": true,
+      "title": {
+        "gu": "કાળો ડુંગર",
+        "en": "Kalo Dungar"
+      },
+      "location": {
+        "gu": "ખાવડા પાસે, કચ્છ જિલ્લો",
+        "en": "Near Khavda, Kutch district"
+      },
+      "about": {
+        "gu": "કચ્છનું સૌથી ઊંચું સ્થળ, ૪૬૨ મીટર, પાકિસ્તાન સરહદ પાસે. અહીં આશરે ૪૦૦ વર્ષ જૂનું દત્તાત્રેય મંદિર છે.",
+        "en": "The highest point in Kutch, at 462 m, near the border with Pakistan, with a Dattatreya temple some 400 years old."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Kalo_Dungar",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B3%E0%AB%8B_%E0%AA%A1%E0%AB%81%E0%AA%82%E0%AA%97%E0%AA%B0",
+        "Photo: Superfast1111, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Rann_of_Kutch_-_Highest_Point.jpg"
+      ],
+      "mapQuery": "Kalo Dungar, Near Khavda, Gujarat",
+      "plKind": "hill",
+      "plCity": {
+        "gu": "ખાવડા પાસે",
+        "en": "Near Khavda"
+      },
+      "plDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "plRegion": "kutch",
+      "plLat": 23.93417,
+      "plLng": 69.81389,
+      "plHeight": 462,
+      "plFacts": [
+        {
+          "gu": "ઢોળાવ પર \"ચુંબકીય ટેકરી\"નો આભાસ થાય છે: વાહન જાણે ઢાળ ચડતું હોય એવું લાગે, એ દૃષ્ટિભ્રમ છે.",
+          "en": "The \"magnetic hill\" on its slope is an optical illusion: cars seem to roll uphill."
+        },
+        {
+          "gu": "ટોચે પાકિસ્તાન સરહદ પાસે લશ્કરી ચોકી છે, ત્યાં ફક્ત સૈનિકો જઈ શકે.",
+          "en": "Near the Pakistan border, an army post at the top is for soldiers only."
+        }
+      ],
+      "plStories": [
+        {
+          "gu": "દંતકથા છે કે દત્તાત્રેયે ભૂખ્યાં શિયાળોને પોતાનું શરીર ધર્યું, અને શરીર ફરી ફરી બનતું રહ્યું. એટલે ચાર સદીથી સાંજની આરતી પછી પૂજારી શિયાળોને રાંધેલા ભાતનો પ્રસાદ ખવડાવે છે.",
+          "en": "Legend says Dattatreya offered his body to starving jackals, and it kept growing back. So for four centuries the priest has fed cooked rice to the jackals after the evening aarti."
+        }
+      ],
+      "plReach": [
+        {
+          "gu": "ભુજથી ૯૭ અને ખાવડાથી ૨૫ કિ.મી.",
+          "en": "97 km from Bhuj and 25 km from Khavda"
+        }
+      ],
+      "plLinks": [
+        "place-001",
+        "pl-khavda",
+        "pl-road-to-heaven"
+      ],
+      "plMotif": "hill",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-kalo-dungar-fcf4e19a17.jpg",
+      "imageDescription": {
+        "en": "Kalo Dungar",
+        "gu": "કાળો ડુંગર"
+      }
+    },
+    {
+      "id": "pl-mata-no-madh",
+      "category": "places",
+      "title": {
+        "gu": "માતાનો મઢ",
+        "en": "Mata no Madh"
+      },
+      "location": {
+        "gu": "માતાનો મઢ, લખપત, કચ્છ જિલ્લો",
+        "en": "Mata no Madh, Lakhpat, Kutch district"
+      },
+      "about": {
+        "gu": "લખપત તાલુકાનું ગામ, નાના ઝરણાના બંને કાંઠે ડુંગરોથી ઘેરાયેલું. અહીં આશાપુરા માતાનું મંદિર છે: કચ્છના જાડેજા રાજવીઓનાં કુળદેવી અને આખા કચ્છનાં રક્ષક દેવી.",
+        "en": "A village in Lakhpat taluka, ringed by hills on both banks of a stream, with the temple of Ashapura Mata: the household goddess of the Jadeja rulers and the patron goddess of Kutch."
+      },
+      "history": {
+        "gu": "મંદિર ૧૪મી સદીમાં બે કરાડ વાણિયા, અજો અને અનગોરે બંધાવ્યું; ૧૮૨૩ (સંવત ૧૮૮૦)માં સુંદરજી શિવજી અને મહેતા વલ્લભજીએ ફરી બંધાવ્યું.",
+        "en": "Two Karad Vanias, Ajo and Anagor, built the temple in the 14th century; Sundarji Shivji and Mehta Vallabhaji rebuilt it in 1823 (Samvat 1880)."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Mata_no_Madh",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%BE%E0%AA%A4%E0%AA%BE%E0%AA%A8%E0%AB%8B_%E0%AA%AE%E0%AA%A2_%28%E0%AA%A4%E0%AA%BE._%E0%AA%B2%E0%AA%96%E0%AA%AA%E0%AA%A4%29",
+        "Photo: Raman Patel, CC BY 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Ashapura_Mata_Tempe,_Matano_Madh,_Kachchh.jpg"
+      ],
+      "mapQuery": "Mata no Madh, Mata no Madh, Lakhpat, Gujarat",
+      "plKind": "pilgrim",
+      "plCity": {
+        "gu": "માતાનો મઢ, લખપત",
+        "en": "Mata no Madh, Lakhpat"
+      },
+      "plDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "plRegion": "kutch",
+      "plLat": 23.54,
+      "plLng": 68.94,
+      "plFacts": [
+        {
+          "gu": "મૂર્તિ લાલ રંગેલો આશરે છ ફૂટ ઊંચો પથ્થર છે.",
+          "en": "The image is a red-painted stone about six feet high."
+        }
+      ],
+      "plReach": [
+        {
+          "gu": "ભુજથી આશરે ૧૦૫ કિ.મી.",
+          "en": "About 105 km from Bhuj"
+        }
+      ],
+      "plLinks": [
+        "navratri",
+        "lakhpat",
+        "koteshwar",
+        "narayan-sarovar"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-mata-no-madh-84571ff247.jpg",
+      "imageDescription": {
+        "en": "Mata no Madh",
+        "gu": "માતાનો મઢ"
+      }
+    },
+    {
+      "id": "pl-bhadreshwar",
+      "category": "places",
+      "title": {
+        "gu": "ભદ્રેશ્વર જૈન મંદિર (વસઈ)",
+        "en": "Bhadreshwar Jain Temple (Vasai)"
+      },
+      "location": {
+        "gu": "ભદ્રેશ્વર, મુંદ્રા, કચ્છ જિલ્લો",
+        "en": "Bhadreshwar, Mundra, Kutch district"
+      },
+      "about": {
+        "gu": "મુંદ્રા તાલુકાના ભદ્રેશ્વર ગામનું જૈન મંદિર, વસઈ જૈન મંદિર પણ કહેવાય. એનો પહેલો ઉલ્લેખ ૮મી સદીનો મળે છે.",
+        "en": "A Jain temple in Bhadreshwar village, Mundra taluka, also called the Vasai Jain temple. The first mention of it dates to the 8th century."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Bhadreshwar_Jain_Temple",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AA%A6%E0%AB%8D%E0%AA%B0%E0%AB%87%E0%AA%B8%E0%AA%B0_%E0%AA%9C%E0%AB%88%E0%AA%A8_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0",
+        "Photo: Nizil Shah, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Kutch_Bhadreshwar_Jain_Temple.jpg"
+      ],
+      "mapQuery": "Bhadreshwar Jain Temple (Vasai), Bhadreshwar, Mundra, Gujarat",
+      "plKind": "pilgrim",
+      "plCity": {
+        "gu": "ભદ્રેશ્વર, મુંદ્રા",
+        "en": "Bhadreshwar, Mundra"
+      },
+      "plDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "plRegion": "kutch",
+      "plLat": 22.91169,
+      "plLng": 69.90389,
+      "plFacts": [
+        {
+          "gu": "મુખ્ય દેરું ૪૮ બાય ૮૫ ફૂટનું છે, ફરતે ૫૨ નાનાં દેરાં.",
+          "en": "The main shrine is 48 by 85 feet, ringed by 52 smaller shrines."
+        },
+        {
+          "gu": "૨૬ જાન્યુઆરી ૨૦૦૧ના ભૂકંપમાં સંકુલ પૂરું નાશ પામ્યું; પછી ફરી બંધાયું.",
+          "en": "The complex was destroyed in the earthquake of 26 January 2001 and has since been rebuilt."
+        }
+      ],
+      "plLinks": [
+        "place-003"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-bhadreshwar-f8b804ed9d.jpg",
+      "imageDescription": {
+        "en": "Bhadreshwar Jain Temple (Vasai)",
+        "gu": "ભદ્રેશ્વર જૈન મંદિર (વસઈ)"
+      }
+    },
+    {
+      "id": "pl-swaminarayan-bhuj",
+      "category": "places",
+      "title": {
+        "gu": "સ્વામિનારાયણ મંદિર, ભુજ",
+        "en": "Swaminarayan Mandir, Bhuj"
+      },
+      "location": {
+        "gu": "ભુજ, કચ્છ જિલ્લો",
+        "en": "Bhuj, Kutch district"
+      },
+      "about": {
+        "gu": "સ્વામિનારાયણ સંપ્રદાયના સ્થાપક સ્વામિનારાયણે બંધાવેલું, નરનારાયણ દેવનું મંદિર.",
+        "en": "A temple to Nar Narayan, built by Swaminarayan, founder of the Swaminarayan Sampradaya."
+      },
+      "history": {
+        "gu": "૧૮૨૨માં વૈષ્ણવાનંદ સ્વામી અને સંતો ભુજ આવ્યા, મંદિરની જમીન પાસે પડાવ નાખ્યો, વિગતવાર નકશા બનાવ્યા અને એક જ વર્ષમાં મંદિર બાંધ્યું.",
+        "en": "In 1822 Vaishnavanand Swami and his fellow saints came to Bhuj, camped beside the site, drew detailed plans and built the temple within a year."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Swaminarayan_Mandir%2C_Bhuj",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%8D%E0%AA%B5%E0%AA%BE%E0%AA%AE%E0%AB%80%E0%AA%A8%E0%AA%BE%E0%AA%B0%E0%AA%BE%E0%AA%AF%E0%AA%A3_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%AD%E0%AB%81%E0%AA%9C",
+        "Photo: Wheredevelsdare (talk), CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Narnarayan.jpg"
+      ],
+      "mapQuery": "Shri Swaminarayan Mandir, Bhuj, Gujarat",
+      "plKind": "pilgrim",
+      "plCity": {
+        "gu": "ભુજ",
+        "en": "Bhuj"
+      },
+      "plDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "plRegion": "kutch",
+      "plLinks": [
+        "pl-hamirsar",
+        "aina-mahal",
+        "kalupur-swaminarayan"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-swaminarayan-bhuj-ffd6399aba.jpg",
+      "imageDescription": {
+        "en": "Swaminarayan Mandir, Bhuj",
+        "gu": "સ્વામિનારાયણ મંદિર, ભુજ"
+      }
+    },
+    {
+      "id": "pl-bhuj",
+      "category": "places",
+      "featured": true,
+      "title": {
+        "gu": "ભુજ",
+        "en": "Bhuj"
+      },
+      "location": {
+        "gu": "ભુજ, કચ્છ જિલ્લો",
+        "en": "Bhuj, Kutch district"
+      },
+      "about": {
+        "gu": "કચ્છ જિલ્લાનું મુખ્ય મથક અને કચ્છ રાજ્યની જૂની રાજધાની. કચ્છ ભારતનો સૌથી મોટો જિલ્લો છે.",
+        "en": "The headquarters of Kutch, India's largest district, and the old capital of Kutch State."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Bhuj",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AB%81%E0%AA%9C",
+        "Photo: Nizil Shah, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Pragmahal_Bhuj_Kutch_Gujarat.jpg"
+      ],
+      "mapQuery": "Bhuj, Bhuj, Gujarat",
+      "plKind": "city",
+      "plCity": {
+        "gu": "ભુજ",
+        "en": "Bhuj"
+      },
+      "plDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "plRegion": "kutch",
+      "plLat": 23.25,
+      "plLng": 69.67,
+      "plFacts": [
+        {
+          "gu": "શહેરનો કોટ રાવ ગોડજી પહેલાએ ૧૭૨૩માં બાંધ્યો; ભુજિયો કિલ્લો રાવ દેશળજી પહેલા (૧૭૧૮-૧૭૪૧)ના સમયમાં.",
+          "en": "Rao Godji I built the city walls in 1723; Bhujia Fort went up in the time of Rao Deshalji I (1718–1741)."
+        }
+      ],
+      "plLinks": [
+        "aina-mahal",
+        "place-005",
+        "place-009",
+        "place-010",
+        "pl-hamirsar",
+        "pl-bhujia",
+        "pl-swaminarayan-bhuj"
+      ],
+      "plMotif": "city",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-bhuj-28550da998.jpg",
+      "imageDescription": {
+        "en": "Bhuj",
+        "gu": "ભુજ"
+      }
+    },
+    {
+      "id": "pl-kutch-bustard",
+      "category": "places",
+      "title": {
+        "gu": "કચ્છ ઘોરાડ અભયારણ્ય (લાલા-પરજણ)",
+        "en": "Kutch Bustard Sanctuary (Lala–Parjan)"
+      },
+      "location": {
+        "gu": "જખૌ, અબડાસા, કચ્છ જિલ્લો",
+        "en": "Jakhau, Abdasa, Kutch district"
+      },
+      "about": {
+        "gu": "જખૌ પાસે ઘોરાડ, ઊડી શકતાં સૌથી ભારે પક્ષી, ના રક્ષણ માટે જુલાઈ ૧૯૯૨માં જાહેર અભયારણ્ય. કાયદેસર ફક્ત ૨૦૨.૮૬ હેક્ટર: દેશનું સૌથી નાનું અભયારણ્ય.",
+        "en": "A sanctuary near Jakhau declared in July 1992 for the great Indian bustard, the heaviest flying bird. It legally covers only 202.86 hectares, the smallest sanctuary in the country."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Kutch_Bustard_Sanctuary",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%9A%E0%AB%8D%E0%AA%9B_%E0%AA%98%E0%AB%8B%E0%AA%B0%E0%AA%BE%E0%AA%A1_%E0%AA%85%E0%AA%AD%E0%AA%AF%E0%AA%BE%E0%AA%B0%E0%AA%A3%E0%AB%8D%E0%AA%AF",
+        "Photo: Prajwalkm, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Great_Indian_bustard.jpg"
+      ],
+      "mapQuery": "Kutch Bustard Sanctuary (Lala–Parjan), Jakhau, Abdasa, Gujarat",
+      "plKind": "wildlife",
+      "plBadges": [
+        "sanctuary"
+      ],
+      "plCity": {
+        "gu": "જખૌ, અબડાસા",
+        "en": "Jakhau, Abdasa"
+      },
+      "plDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "plRegion": "kutch",
+      "plLat": 23.219,
+      "plLng": 68.714,
+      "plFacts": [
+        {
+          "gu": "ઉત્તરે જખૌની ખાડીઓ છે; સૂકાં ઘાસિયાં મેદાન અને છૂટીછવાઈ ઝાડી.",
+          "en": "Jakhau's creeks bound it to the north; it is dry grassland with scattered bushes."
+        },
+        {
+          "gu": "વરસાદ ઓછો અને અનિશ્ચિત: વર્ષે સરેરાશ ૩૮૪ મિ.મી.",
+          "en": "Rain is low and erratic, averaging 384 mm a year."
+        }
+      ],
+      "plLinks": [
+        "pl-gaga",
+        "pl-narayan-sarovar-wls"
+      ],
+      "plMotif": "desert",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-kutch-bustard-2f1a65754a.jpg",
+      "imageDescription": {
+        "en": "Kutch Bustard Sanctuary (Lala–Parjan)",
+        "gu": "કચ્છ ઘોરાડ અભયારણ્ય (લાલા-પરજણ)"
+      }
+    },
+    {
+      "id": "pl-bhujia",
+      "category": "places",
+      "title": {
+        "gu": "ભુજિયો ડુંગર",
+        "en": "Bhujia Hill"
+      },
+      "location": {
+        "gu": "ભુજ, કચ્છ જિલ્લો",
+        "en": "Bhuj, Kutch district"
+      },
+      "about": {
+        "gu": "ભુજ શહેરની સીમાએ ડુંગર; ટોચનો ભુજિયો કિલ્લો શહેર પર નજર રાખે છે. ૨૦૦૧ના ભૂકંપના મૃતકોની યાદમાં સ્મૃતિવન અહીં બન્યું.",
+        "en": "A hill on the edge of Bhuj, with Bhujia Fort on top looking over the town. Smritivan, the memorial to those who died in the 2001 earthquake, was built here."
+      },
+      "history": {
+        "gu": "દેશળજી પહેલા (૧૭૧૮-૧૭૪૦)ના સમયમાં કિલ્લેબંધી સાથે નાગ મંદિર બંધાયું. નાગની પૂજા કરતા નાગા સાધુઓની મદદથી જીતેલા યુદ્ધ પછી ૧૭૨૩માં તેના પર છત્રી બંધાઈ.",
+        "en": "A snake temple was built when the hill was fortified under Deshalji I (1718–1740). After a battle won with the help of the Naga Sadhus, who worship the snake god, a chhatri was raised over it in 1723."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Bhujia_Hill",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AD%E0%AB%81%E0%AA%9C%E0%AA%BF%E0%AA%AF%E0%AB%8B_%E0%AA%A1%E0%AB%81%E0%AA%82%E0%AA%97%E0%AA%B0",
+        "Photo: Nizil Shah, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Bhujang_Naga_Temple,_Bhujia_Hill,_Bhuj,_Kutch_Gujarat.jpg"
+      ],
+      "mapQuery": "Bhujia Hill, Bhuj, Gujarat",
+      "plKind": "hill",
+      "plCity": {
+        "gu": "ભુજ",
+        "en": "Bhuj"
+      },
+      "plDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "plRegion": "kutch",
+      "plLat": 23.24655,
+      "plLng": 69.69074,
+      "plLinks": [
+        "place-010",
+        "pl-bhuj"
+      ],
+      "plMotif": "hill",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-bhujia-bfa1577cca.jpg",
+      "imageDescription": {
+        "en": "Bhujia Hill",
+        "gu": "ભુજિયો ડુંગર"
+      }
+    },
+    {
+      "id": "pl-dhordo",
+      "category": "places",
+      "featured": true,
+      "title": {
+        "gu": "ધોરડો",
+        "en": "Dhordo"
+      },
+      "location": {
+        "gu": "ધોરડો, ભુજ તાલુકો, કચ્છ જિલ્લો",
+        "en": "Dhordo, Bhuj taluka, Kutch district"
+      },
+      "about": {
+        "gu": "ભારત-પાકિસ્તાન સરહદની કિનારીએ, ભુજથી આશરે ૮૬ કિ.મી.નું નાનું ગામ. દર વર્ષે ત્રણ મહિનાનો રણ ઉત્સવ અહીં ભરાય છે.",
+        "en": "A small village on the edge of the India–Pakistan border, about 86 km from Bhuj, home to the three-month Rann Utsav each year."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Dhordo",
+        "Photo: NandaMunish, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Sunset_at_Rann_of_Kutch,_Dhordo,_Gujarat.jpg"
+      ],
+      "mapQuery": "Dhordo, Dhordo, Bhuj taluka, Gujarat",
+      "plKind": "village",
+      "plCity": {
+        "gu": "ધોરડો, ભુજ તાલુકો",
+        "en": "Dhordo, Bhuj taluka"
+      },
+      "plDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "plRegion": "kutch",
+      "plMonths": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "plFacts": [
+        {
+          "gu": "ઑક્ટોબર ૨૦૨૩માં યુએન વિશ્વ પ્રવાસન સંગઠને ધોરડોને \"શ્રેષ્ઠ પ્રવાસન ગામ\" જાહેર કર્યું.",
+          "en": "In October 2023 the UN World Tourism Organization named Dhordo a \"Best Tourism Village\"."
+        }
+      ],
+      "plLinks": [
+        "rann-utsav",
+        "place-001",
+        "pl-hodka",
+        "pl-banni"
+      ],
+      "plMotif": "desert",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-dhordo-39092e0a04.jpg",
+      "imageDescription": {
+        "en": "Dhordo",
+        "gu": "ધોરડો"
+      }
+    },
+    {
+      "id": "pl-madhapar",
+      "category": "places",
+      "title": {
+        "gu": "માધાપર",
+        "en": "Madhapar"
+      },
+      "location": {
+        "gu": "માધાપર, ભુજ પાસે, કચ્છ જિલ્લો",
+        "en": "Madhapar, near Bhuj, Kutch district"
+      },
+      "about": {
+        "gu": "ભુજ પાસેનું ગામ, બૅન્ક થાપણની દૃષ્ટિએ ભારતનું સૌથી ધનવાન ગામ: આશરે ૨૦,૦૦૦ ઘર અને ₹૭૦૦૦ કરોડની થાપણ.",
+        "en": "A village near Bhuj, the richest in India by bank deposits: around 20,000 households and ₹7,000 crore in deposits."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Madhapar",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%BE%E0%AA%A7%E0%AA%BE%E0%AA%AA%E0%AA%B0_%28%E0%AA%A4%E0%AA%BE._%E0%AA%AD%E0%AB%81%E0%AA%9C%29",
+        "Photo: Vijay8808, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Madhapar_Gate.jpg"
+      ],
+      "mapQuery": "Madhapar, Madhapar, near Bhuj, Gujarat",
+      "plKind": "village",
+      "plCity": {
+        "gu": "માધાપર, ભુજ પાસે",
+        "en": "Madhapar, near Bhuj"
+      },
+      "plDistrict": {
+        "gu": "કચ્છ",
+        "en": "Kutch"
+      },
+      "plRegion": "kutch",
+      "plLat": 23.23013,
+      "plLng": 69.71082,
+      "plFacts": [
+        {
+          "gu": "કચ્છ રાજ્યે અહીં પહેલી સરકારી છોકરાઓની શાળા ૧૮૮૪માં શરૂ કરી; છોકરીઓની પહેલી શાળા ૧૯૦૦માં.",
+          "en": "Kutch State opened the first government boys' school here in 1884; the first girls' school followed in 1900."
+        }
+      ],
+      "plLinks": [
+        "pl-bhuj"
+      ],
+      "plMotif": "village",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-madhapar-322c4df988.jpg",
+      "imageDescription": {
+        "en": "Madhapar",
+        "gu": "માધાપર"
+      }
+    }
+  ]
+}

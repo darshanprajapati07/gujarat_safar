@@ -1,0 +1,1973 @@
+{
+  "_about": "Photos from Wikimedia Commons for items, with credits (23 Dec 2026).",
+  "culture": [
+    {
+      "id": "shamlaji-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "શામળાજીનો મેળો",
+        "en": "Shamlaji Fair"
+      },
+      "location": {
+        "gu": "શામળાજી, ભિલોડા તાલુકો, અરવલ્લી જિલ્લો",
+        "en": "Shamlaji, Bhiloda taluka, Aravalli district"
+      },
+      "about": {
+        "gu": "અરવલ્લીના પ્રાચીન યાત્રાધામ શામળાજીમાં ભરાતો વિશાળ મેળો, જેમાં આદિવાસીઓ મોટી સંખ્યામાં આવે છે.",
+        "en": "A huge fair at the ancient pilgrimage town of Shamlaji in the Aravallis, drawing Adivasis in large numbers."
+      },
+      "history": {
+        "gu": "મેળા વિશેનું લોકગીત ખૂબ જાણીતું છે: \"શામળાજીના મેળે રે રણઝણિયું વાગે!\"",
+        "en": "A well-known folk song is about this fair: \"Shamlaji na mele re ranjhaniyu vage!\", at the Shamlaji fair the anklets ring."
+      },
+      "references": [
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AA%BE%E0%AA%AE%E0%AA%B3%E0%AA%BE%E0%AA%9C%E0%AB%80",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%BE%E0%AA%B0%E0%AA%A4%E0%AA%95_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "Wikipedia - https://en.wikipedia.org/wiki/Shamlaji",
+        "Photo: Snehrashmi, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Shamlaji_Temple2_(cropped).jpg"
+      ],
+      "mapQuery": "Shamlaji temple",
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "kartak",
+      "festPaksha": "sud",
+      "festTithi": 11,
+      "festGregMonths": [
+        11,
+        12
+      ],
+      "festWhen": {
+        "gu": "દેવઊઠી અગિયારસે શરૂ, કારતકી પૂનમે સૌથી મોટો; લગભગ ત્રણ અઠવાડિયાં ચાલે.",
+        "en": "Starts on Dev Uthi Agiyaras, biggest on Kartak Purnima, and runs about three weeks."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "આદિવાસીઓ મોટી સંખ્યામાં",
+        "en": "Large numbers of Adivasis"
+      },
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "મેશ્વો નદીમાં સ્નાનનું વિશેષ મહત્ત્વ.",
+          "en": "Bathing in the Meshwo river is especially meritorious."
+        },
+        {
+          "gu": "શામળિયા ભગવાનનાં દર્શન.",
+          "en": "Darshan of Shamaliya, the dark Lord, at the temple."
+        }
+      ],
+      "festMotif": "fair",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/shamlaji-melo-d729b10a71.jpg",
+      "imageDescription": {
+        "en": "Shamlaji Fair",
+        "gu": "શામળાજીનો મેળો"
+      }
+    },
+    {
+      "id": "uttarardh-mahotsav",
+      "category": "festivals",
+      "title": {
+        "gu": "ઉત્તરાર્ધ મહોત્સવ, મોઢેરા",
+        "en": "Uttarardh Mahotsav, Modhera"
+      },
+      "location": {
+        "gu": "સૂર્ય મંદિર, મોઢેરા, મહેસાણા જિલ્લો",
+        "en": "Sun Temple, Modhera, Mehsana district"
+      },
+      "about": {
+        "gu": "સોલંકી યુગના મોઢેરા સૂર્ય મંદિરના પ્રાંગણમાં ત્રણ દિવસનો શાસ્ત્રીય નૃત્ય મહોત્સવ. રંગીન પ્રકાશમાં કોતરણીવાળું મંદિર નર્તકોની પશ્ચાદભૂ બને છે.",
+        "en": "A three-day dance festival in the grounds of the Solanki-era Sun Temple at Modhera, its carved stone lit up behind the dancers."
+      },
+      "history": {
+        "gu": "ગુજરાત પ્રવાસન નિગમ ૧૯૯૨થી આ મહોત્સવ યોજે છે. એનું નામ સૂર્યની ખગોળીય સ્થિતિ પરથી પડ્યું છે.",
+        "en": "The Tourism Corporation of Gujarat has held it since 1992. Its name comes from the sun's position in the sky at this time of year."
+      },
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/modhera-dance-festival.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Sun_Temple%2C_Modhera",
+        "Photo: Musafir kanya, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Surya_mandhir.jpg"
+      ],
+      "mapQuery": "Sun Temple Modhera",
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festDays": 3,
+      "festGregMonths": [
+        1
+      ],
+      "festWhen": {
+        "gu": "ઉત્તરાયણ પછી, જાન્યુઆરીના ત્રીજા સપ્તાહાંતે ત્રણ દિવસ.",
+        "en": "Three days on the third weekend of January, after Uttarayan."
+      },
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "દેશભરનાં નૃત્યવૃંદો પોતાનાં શાસ્ત્રીય અને પ્રાદેશિક નૃત્યો રજૂ કરે છે.",
+          "en": "Dance troupes from across India perform classical and regional forms."
+        }
+      ],
+      "festLinks": [
+        "uttarayan"
+      ],
+      "festMotif": "sun",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/modhera-sun-temple-d39883094a.jpg",
+      "imageDescription": {
+        "en": "Uttarardh Mahotsav, Modhera",
+        "gu": "ઉત્તરાર્ધ મહોત્સવ, મોઢેરા"
+      }
+    },
+    {
+      "id": "chitra-vichitra-melo",
+      "category": "festivals",
+      "title": {
+        "gu": "ચિત્ર-વિચિત્રનો મેળો",
+        "en": "Chitra Vichitra Fair"
+      },
+      "location": {
+        "gu": "ગુણભાખરી, પોશીના, સાબરકાંઠા",
+        "en": "Gunbhakhari, Poshina, Sabarkantha"
+      },
+      "about": {
+        "gu": "સાબરમતી, આકુળ અને વ્યાકુળ નદીના ત્રિવેણી સંગમે ભરાતો આદિવાસી મેળો — શોક અને ઉત્સવ બંને એક સાથે. લગભગ ૬૦,૦૦૦ લોકો આવે છે.",
+        "en": "A tribal fair where three rivers meet, the Sabarmati, Akul and Vyakul: mourning and celebration together. About 60,000 people come."
+      },
+      "history": {
+        "gu": "નામ મહાભારતના ચિત્રવીર્ય અને વિચિત્રવીર્ય પરથી પડ્યું: માન્યતા છે કે તેઓ અહીં વસ્યા અને અહીંના પાણીથી રોગમુક્ત થયા.",
+        "en": "It is named after Chitravirya and Vichitravirya of the Mahabharata, who are believed to have settled here and been cured by its waters."
+      },
+      "significance": {
+        "gu": "જે પરિવારોએ વર્ષમાં સ્વજન ગુમાવ્યું હોય તે અમાસની આગલી રાતે નદીમાં અસ્થિ પધરાવી આખી રાત શોક કરે; બીજે દિવસે રંગ અને ઢોલ સાથે મેળો.",
+        "en": "Families who lost someone that year immerse the ashes and mourn through the night of the new moon; the next day the fair bursts into colour and drums."
+      },
+      "references": [
+        "Gujarat Tourism - https://gujarattourism.com/fair-and-festival/chitra-vichitra-fair-.html",
+        "Wikipedia - https://en.wikipedia.org/wiki/Chitra_Vichitra_Fair",
+        "Photo: Unknown author, GODL-India, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Visitor_to_Chitra_Vichitra_Fair.png"
+      ],
+      "mapQuery": "Gunbhakhari Sabarkantha",
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "fagan",
+      "festPaksha": "vad",
+      "festTithi": 15,
+      "festDays": 2,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festWhen": {
+        "gu": "હોળી પછીની પહેલી અમાસની આગલી સાંજથી બે દિવસ.",
+        "en": "Two days from the eve of the first new moon after Holi."
+      },
+      "festFaiths": [
+        "hindu"
+      ],
+      "festPeople": {
+        "gu": "ગુજરાત-રાજસ્થાનના આદિવાસી",
+        "en": "Adivasis of Gujarat and Rajasthan"
+      },
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festRituals": [
+        {
+          "gu": "દરેક જૂથ પોતાનો ઢોલ લાવે; મુખ્ય મંદિર પાસે ગીત અને નૃત્ય.",
+          "en": "Every group brings its own drum; songs and dances near the main temple."
+        },
+        {
+          "gu": "સ્ત્રીઓ ૨૦ ગજ ઘેરના ઘાઘરા અને ભારે ચાંદીનાં ઘરેણાં પહેરે.",
+          "en": "Women wear skirts up to 20 yards round and heavy silver jewellery."
+        }
+      ],
+      "festMotif": "drum",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/chitra-vichitra-melo-8d2832d206.png",
+      "imageDescription": {
+        "en": "Chitra Vichitra Fair",
+        "gu": "ચિત્ર-વિચિત્રનો મેળો"
+      }
+    },
+    {
+      "id": "bahucharaji-chaitri-punam",
+      "category": "festivals",
+      "title": {
+        "gu": "બહુચરાજીનો ચૈત્રી પૂનમનો મેળો",
+        "en": "Bahucharaji Chaitri Punam Fair"
+      },
+      "location": {
+        "gu": "બહુચરાજી, મહેસાણા જિલ્લો",
+        "en": "Becharaji, Mehsana district"
+      },
+      "about": {
+        "gu": "ચૈત્ર સુદ પૂનમે બહુચર માતાના ધામ બહુચરાજીમાં પ્રસિદ્ધ ચૈત્રી પૂનમનો મેળો.",
+        "en": "The famous Chaitri Punam fair at Becharaji, the shrine of Bahuchara Mata, on the full moon of Chaitra."
+      },
+      "history": {
+        "gu": "આસપાસનાં ગામો વડોદરા રાજ્ય હસ્તક ગયાં અને મંદિરને વાર્ષિક ભથ્થું મળતું. આજે મંદિરનો વહીવટ રાજ્ય સરકાર કરે છે.",
+        "en": "The villages around were taken over by Baroda State, which paid the temple a yearly allowance. Today the state government manages the temple."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Becharaji",
+        "Wikipedia - https://en.wikipedia.org/wiki/Bahuchara_Mata",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%88%E0%AA%A4%E0%AB%8D%E0%AA%B0_%E0%AA%B8%E0%AB%81%E0%AA%A6_%E0%AB%A7%E0%AB%AB",
+        "Photo: Sumita Roy Dutta, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Bahuchara_Mata_Temple_complex_in_Mehsana_district_P_20180121_142243.jpg"
+      ],
+      "mapQuery": "Bahucharaji Temple",
+      "festKind": "mela",
+      "festCalendar": "lunar",
+      "festMonth": "chaitra",
+      "festPaksha": "sud",
+      "festTithi": 15,
+      "festGregMonths": [
+        3,
+        4
+      ],
+      "festFaiths": [
+        "hindu"
+      ],
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festMotif": "fair",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/bahucharaji-chaitri-punam-c537c4d6c7.jpg",
+      "imageDescription": {
+        "en": "Bahucharaji Chaitri Punam Fair",
+        "gu": "બહુચરાજીનો ચૈત્રી પૂનમનો મેળો"
+      }
+    },
+    {
+      "id": "polo-utsav",
+      "category": "festivals",
+      "title": {
+        "gu": "પોળો ઉત્સવ",
+        "en": "Polo Festival"
+      },
+      "location": {
+        "gu": "પોળો જંગલ, વિજયનગર, સાબરકાંઠા",
+        "en": "Polo Forest, Vijaynagar, Sabarkantha"
+      },
+      "about": {
+        "gu": "સાબરકાંઠાના પોળો જંગલમાં, પ્રાચીન મંદિરોના ખંડેરો વચ્ચે, ગુજરાત સરકાર દર વર્ષે પોળો ઉત્સવ યોજે છે.",
+        "en": "Each year the Government of Gujarat holds the Polo Festival in the Polo Forest of Sabarkantha, among the ruins of old temples."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Polo_Forest",
+        "Photo: Naresh Darji, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Polo_Forest_Area.jpg"
+      ],
+      "mapQuery": "Polo Forest Vijaynagar",
+      "festKind": "utsav",
+      "festCalendar": "gregorian",
+      "festWhen": {
+        "gu": "દર વર્ષે; તારીખ ગુજરાત સરકાર જાહેર કરે છે.",
+        "en": "Every year; the Government of Gujarat announces the dates."
+      },
+      "festRegions": [
+        "northGujarat"
+      ],
+      "festMotif": "sun",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-polo-forest-b5e012677f.jpg",
+      "imageDescription": {
+        "en": "Polo Festival",
+        "gu": "પોળો ઉત્સવ"
+      }
+    },
+    {
+      "id": "rani-ki-vav",
+      "category": "heritage",
+      "featured": true,
+      "title": {
+        "gu": "રાણકી વાવ",
+        "en": "Rani ki Vav"
+      },
+      "location": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "about": {
+        "gu": "પાટણમાં સરસ્વતી નદીના કાંઠે આવેલી રાણકી વાવ પાણીની પવિત્રતા દર્શાવતું ઊંધું મંદિર છે: સાત માળનાં પગથિયાં, ૫૦૦થી વધુ મુખ્ય અને હજારથી વધુ નાનાં શિલ્પો. ૨૦૧૪થી તે યુનેસ્કો વિશ્વ વારસો છે.",
+        "en": "Rani ki Vav stands on the banks of the Saraswati River in Patan: a stepwell designed as an inverted temple to the sanctity of water, seven levels of stairs and more than 500 principal sculptures with over a thousand minor ones. It has been a UNESCO World Heritage Site since 2014."
+      },
+      "history": {
+        "gu": "પ્રબંધચિંતામણિ પ્રમાણે ખેંગારની પુત્રી ઉદયમતીએ આ વાવ બંધાવી; કામ ૧૦૬૩માં શરૂ થઈ ૨૦ વર્ષે પૂરું થયું. પછી સરસ્વતીનાં પૂરથી વાવ કાંપમાં દટાઈ ગઈ. ૧૯૪૦ના દાયકામાં વડોદરા રાજ્યના ખોદકામમાં મળી અને ભારતીય પુરાતત્ત્વ સર્વેક્ષણે ૧૯૮૧થી ૧૯૮૭ સુધી તેનું સમારકામ કર્યું.",
+        "en": "The Prabandha-Chintamani says Udayamati, daughter of Khengara, built this stepwell, begun in 1063 and completed after 20 years. Later the Saraswati flooded it and it silted over. Excavations under the Baroda State revealed it in the 1940s, and the Archaeological Survey of India restored it between 1981 and 1987."
+      },
+      "references": [
+        "UNESCO - https://whc.unesco.org/en/list/922/",
+        "Wikipedia - https://en.wikipedia.org/wiki/Rani_ki_Vav",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AA%BE%E0%AA%A3%E0%AA%95%E0%AB%80_%E0%AA%B5%E0%AA%BE%E0%AA%B5",
+        "Photo: Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Rani_ki_vav_02.jpg"
+      ],
+      "mapQuery": "Rani ki Vav, Patan, Gujarat",
+      "herKind": "stepwell",
+      "herEra": "solanki",
+      "herStatus": "unesco",
+      "herStatusYear": 2014,
+      "herBuilt": {
+        "gu": "ઈ.સ. ૧૦૬૩માં શરૂ, ૧૧મી સદી",
+        "en": "begun 1063, 11th century"
+      },
+      "herBuiltYear": 1063,
+      "herBuiltBy": {
+        "gu": "રાણી ઉદયમતી, સોલંકી રાજા ભીમદેવ પહેલાનાં રાણી",
+        "en": "Queen Udayamati, wife of the Chaulukya king Bhima I"
+      },
+      "herStyle": {
+        "gu": "મારુ-ગુર્જર શૈલી",
+        "en": "Maru-Gurjara"
+      },
+      "herMaterial": {
+        "gu": "રેતીયો પથ્થર",
+        "en": "Sandstone"
+      },
+      "herCity": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "herRegion": "northGujarat",
+      "herLat": 23.85889,
+      "herLng": 72.10167,
+      "herFeatures": [
+        {
+          "gu": "સાત માળનાં પગથિયાં, દરેક માળે શિલ્પોની હરોળ",
+          "en": "Seven levels of stairs, each with sculptural panels"
+        },
+        {
+          "gu": "વિષ્ણુના અવતારો, દેવીઓ, અપ્સરાઓ અને નાગકન્યાઓનાં શિલ્પ",
+          "en": "Sculptures of Hindu deities, apsaras and nagakanyas"
+        },
+        {
+          "gu": "૨૧૨ સ્તંભો અને સ્તંભવાળા મંડપ",
+          "en": "212 pillars and pillared pavilions"
+        },
+        {
+          "gu": "પશ્ચિમ છેડે ૧૦ મીટર પહોળો અને ૩૦ મીટર ઊંડો કૂવો",
+          "en": "At the western end, the well shaft, 10 metres across and 30 metres deep"
+        }
+      ],
+      "herFacts": [
+        {
+          "gu": "વાવ આશરે ૬૫ મીટર લાંબી, ૨૦ મીટર પહોળી અને ૨૮ મીટર ઊંડી છે.",
+          "en": "The stepwell is about 65 metres long, 20 metres wide and 28 metres deep."
+        },
+        {
+          "gu": "૨૦૧૬માં તેને ભારતનું સૌથી સ્વચ્છ \"આઇકોનિક સ્થળ\" જાહેર કરાયું.",
+          "en": "In 2016 it was named India's \"Cleanest Iconic Place\"."
+        },
+        {
+          "gu": "૧૮૯૦ના દાયકામાં અહીં ફક્ત કૂવો અને થોડા સ્તંભ જ દેખાતા, બાકી બધું દટાયેલું હતું.",
+          "en": "In the 1890s only the well shaft and a few pillars could be seen; the rest was buried."
+        }
+      ],
+      "herLinks": [
+        "sahastralinga-talav",
+        "modhera-sun-temple"
+      ],
+      "herMotif": "stepwell",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-patan-16068dc3c2.jpg",
+      "imageDescription": {
+        "en": "Rani ki Vav",
+        "gu": "રાણકી વાવ"
+      }
+    },
+    {
+      "id": "sahastralinga-talav",
+      "category": "heritage",
+      "title": {
+        "gu": "સહસ્ત્રલિંગ તળાવ",
+        "en": "Sahastralinga Tank"
+      },
+      "location": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "about": {
+        "gu": "પાટણનું સહસ્ત્રલિંગ તળાવ સોલંકી યુગનું માનવસર્જિત જળાશય છે. આજે સૂકું છે, પણ એક સમયે ગુજરાતનાં સૌથી મોટાં તળાવોમાંનું એક હતું; કાંઠે હજારથી વધુ શિવલિંગનાં નાનાં મંદિરો હતાં.",
+        "en": "Sahastralinga Tank in Patan is a now-defunct artificial water tank of the Chaulukya (Solanki) age, once one of the largest and grandest; little temples on its banks held over 1000 shiva-lingams."
+      },
+      "history": {
+        "gu": "અહીં પહેલાં દુર્લભરાજે બંધાવેલું નાનું દુર્લભ સરોવર હતું. ૧૨મી સદીની શરૂઆતમાં સિદ્ધરાજ જયસિંહે તેને મોટું કરી મંદિરો, કુંડ, ઘાટ, મહેલ, શાળાઓ અને ધર્મશાળાઓથી શણગાર્યું. સરસ્વતી નદીનું પાણી નહેરથી આવતું.",
+        "en": "The smaller Durlabh Sarovar, built by Durlabharaja, stood here first. In the early 12th century Jayasimha Siddharaja expanded it and decorated it with temples, kunds, ghats, a palace, educational institutions and dharmashalas. A canal brought water from the Saraswati river."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Sahasralinga_Tank",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AA%B9%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%8D%E0%AA%B0%E0%AA%B2%E0%AA%BF%E0%AA%82%E0%AA%97_%E0%AA%A4%E0%AA%B3%E0%AA%BE%E0%AA%B5",
+        "Photo: Snehrashmi, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Sahasralinga_Talav.jpg"
+      ],
+      "mapQuery": "Sahastralinga Tank, Patan, Gujarat",
+      "herKind": "lake",
+      "herEra": "solanki",
+      "herStatus": "national",
+      "herBuilt": {
+        "gu": "૧૨મી સદીની શરૂઆત",
+        "en": "early 12th century"
+      },
+      "herBuiltBy": {
+        "gu": "સિદ્ધરાજ જયસિંહ",
+        "en": "Jayasimha Siddharaja"
+      },
+      "herCity": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "herRegion": "northGujarat",
+      "herLat": 23.8625,
+      "herLng": 72.09722,
+      "herFeatures": [
+        {
+          "gu": "ઈંટ અને પથ્થરના પગથિયાંવાળા કાંઠા",
+          "en": "The embankment of brick faced with stone steps"
+        },
+        {
+          "gu": "રુદ્રકૂપ: નદીના પાણીનો વેગ ધીમો કરતો કુંડ, ત્યાંથી ત્રણ નહેર (ત્રિવેણી)",
+          "en": "Rudra-Kupa, the reservoir that slowed the river water, and its three channels, the Triveni"
+        },
+        {
+          "gu": "પૂર્વ કાંઠે જૂના શિવમંદિરના અવશેષ અને ૪૮ સ્તંભોની હરોળ",
+          "en": "On the eastern embankment, the remains of an old Shiva temple with a colonnade of 48 pillars"
+        }
+      ],
+      "herFacts": [
+        {
+          "gu": "સિદ્ધરાજ જયસિંહ શિવલિંગો અમરકંટકથી લાવ્યા હતા.",
+          "en": "Jayasimha Siddharaja brought the shiva-lingams from Amarkantak."
+        }
+      ],
+      "herLinks": [
+        "rani-ki-vav"
+      ],
+      "herMotif": "lake",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/sahastralinga-talav-3e70059fde.jpg",
+      "imageDescription": {
+        "en": "Sahastralinga Tank",
+        "gu": "સહસ્ત્રલિંગ તળાવ"
+      }
+    },
+    {
+      "id": "modhera-sun-temple",
+      "category": "heritage",
+      "featured": true,
+      "title": {
+        "gu": "મોઢેરાનું સૂર્યમંદિર",
+        "en": "Sun Temple, Modhera"
+      },
+      "location": {
+        "gu": "મોઢેરા",
+        "en": "Modhera"
+      },
+      "about": {
+        "gu": "મહેસાણા જિલ્લાના મોઢેરામાં પુષ્પાવતી નદીના કાંઠે સૂર્યદેવનું આ મંદિર ૧૧મી સદીમાં બંધાયું. આજે અહીં પૂજા થતી નથી; ભારતીય પુરાતત્ત્વ સર્વેક્ષણ તેને સાચવે છે. ડિસેમ્બર ૨૦૨૨માં યુનેસ્કોની સંભવિત યાદીમાં ઉમેરાયું.",
+        "en": "This temple to the sun god Surya stands at Modhera in Mehsana district, on the bank of the river Pushpavati, built in the 11th century. No worship is offered now; the Archaeological Survey of India protects it. It joined UNESCO's tentative list in December 2022."
+      },
+      "history": {
+        "gu": "૧૦૨૪-૨૫માં મહમૂદ ગઝનીએ ભીમદેવના રાજ્ય પર ચડાઈ કરી ત્યારે મોઢેરામાં આશરે ૨૦,૦૦૦ સૈનિકોએ તેને રોકવા પ્રયત્ન કર્યો હતો. ગર્ભગૃહની દીવાલે ઊંધો લખાયેલો \"વિક્રમ સંવત ૧૦૮૩\" (ઈ.સ. ૧૦૨૬-૨૭) લેખ છે. કુંડ ૧૧મી સદીની શરૂઆતમાં, મંદિર ૧૦૨૬ પછી અને સભામંડપ કર્ણદેવના સમયમાં બંધાયો.",
+        "en": "In 1024–1025 Mahmud of Ghazni invaded Bhima's kingdom, and around 20,000 soldiers tried to check him at Modhera. An upside-down inscription, \"Vikram Samvat 1083\" (1026–1027 CE), is on the cella wall. The Kunda came first, early in the 11th century; the temple proper shortly after 1026 CE; the dancing hall was added in the reign of Karna."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Sun_Temple%2C_Modhera",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%82%E0%AA%B0%E0%AB%8D%E0%AA%AF%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%AE%E0%AB%8B%E0%AA%A2%E0%AB%87%E0%AA%B0%E0%AA%BE",
+        "UNESCO - https://whc.unesco.org/en/statesparties/in",
+        "Photo: Musafir kanya, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Surya_mandhir.jpg"
+      ],
+      "mapQuery": "Sun Temple, Modhera, Modhera, Gujarat",
+      "herKind": "temple",
+      "herEra": "solanki",
+      "herStatus": "unescoTentative",
+      "herStatusYear": 2022,
+      "herBuilt": {
+        "gu": "૧૧મી સદી (ઈ.સ. ૧૦૨૬ પછી)",
+        "en": "11th century (after 1026 CE)"
+      },
+      "herBuiltYear": 1026,
+      "herBuiltBy": {
+        "gu": "સોલંકી રાજાઓ ભીમદેવ પહેલા અને કર્ણદેવ",
+        "en": "The Chaulukya kings Bhima I and Karna I"
+      },
+      "herStyle": {
+        "gu": "મારુ-ગુર્જર (સોલંકી) શૈલી",
+        "en": "Maru-Gurjara (Chaulukya) style"
+      },
+      "herCity": {
+        "gu": "મોઢેરા",
+        "en": "Modhera"
+      },
+      "herRegion": "northGujarat",
+      "herLat": 23.58381,
+      "herLng": 72.13269,
+      "herFeatures": [
+        {
+          "gu": "ગૂઢમંડપ: ગર્ભગૃહ સાથેનો મંડપ",
+          "en": "The Gudhamandapa, the shrine hall"
+        },
+        {
+          "gu": "સભામંડપ: નકશીદાર સ્તંભોવાળો સભાખંડ",
+          "en": "The Sabhamandapa, the assembly hall with carved pillars"
+        },
+        {
+          "gu": "સૂર્યકુંડ: પગથિયાંવાળું જળાશય અને તેમાંનાં નાનાં મંદિરો",
+          "en": "The Kunda, the stepped reservoir with its many small shrines"
+        }
+      ],
+      "herFacts": [
+        {
+          "gu": "મંદિર લગભગ ૨૩.૬° અક્ષાંશ પર, કર્કવૃત્તની નજીક છે.",
+          "en": "The temple is built on 23.6° latitude, near the Tropic of Cancer."
+        },
+        {
+          "gu": "સ્થાનિક લોકો આ જગ્યાને \"સીતા ની ચૌરી\" અને \"રામકુંડ\" પણ કહેતા.",
+          "en": "The place was known locally as Sita ni Chauri and Ramkund."
+        }
+      ],
+      "herLinks": [
+        "rani-ki-vav",
+        "rudra-mahalaya"
+      ],
+      "herMotif": "shikhara",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/modhera-sun-temple-d39883094a.jpg",
+      "imageDescription": {
+        "en": "Sun Temple, Modhera",
+        "gu": "મોઢેરાનું સૂર્યમંદિર"
+      }
+    },
+    {
+      "id": "kirti-toran",
+      "category": "heritage",
+      "title": {
+        "gu": "કીર્તિ તોરણ",
+        "en": "Kirti Toran"
+      },
+      "location": {
+        "gu": "વડનગર",
+        "en": "Vadnagar"
+      },
+      "about": {
+        "gu": "વડનગરમાં શર્મિષ્ઠા તળાવના કાંઠે ૧૨મી સદીનાં બે તોરણ, આશરે ૪૦ ફૂટ ઊંચાં. પૂર્વ તરફનું તોરણ આજે ગુજરાતનું પ્રતીક બની ગયું છે.",
+        "en": "Two 12th-century toranas, ornamental gateways about 40 feet tall, stand by Sharmistha Lake in Vadnagar. The eastern one has become a symbol of Gujarat in recent times."
+      },
+      "history": {
+        "gu": "એક તોરણ અખંડ હતું અને બીજું તૂટેલું; તૂટેલું ભારતીય પુરાતત્ત્વ સર્વેક્ષણે ૨૦૦૭માં ફરી ઊભું કર્યું. તોરણ કદાચ મોટા મંદિરનું પ્રવેશદ્વાર હતાં, પણ એવા મંદિરના અવશેષ મળ્યા નથી.",
+        "en": "One torana was intact and the other ruined; the ruined one was re-erected in 2007 by the Archaeological Survey of India. They may have been the entrance to a large temple complex, but no remains of one have been found."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Kirti_Toran",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%80%E0%AA%B0%E0%AB%8D%E0%AA%A4%E0%AA%BF_%E0%AA%A4%E0%AB%8B%E0%AA%B0%E0%AA%A3",
+        "Photo: Purvang.d, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Vadnagar%27s_Kirti_Toran_full_shot_with_beautiful_clouds.JPG"
+      ],
+      "mapQuery": "Kirti Toran, Vadnagar, Gujarat",
+      "herKind": "other",
+      "herEra": "solanki",
+      "herStatus": "national",
+      "herBuilt": {
+        "gu": "૧૨મી સદી",
+        "en": "12th century"
+      },
+      "herStyle": {
+        "gu": "મારુ-ગુર્જર શૈલી",
+        "en": "Maru-Gurjara"
+      },
+      "herMaterial": {
+        "gu": "લાલ અને પીળો રેતીયો પથ્થર",
+        "en": "Red and yellow sandstone"
+      },
+      "herCity": {
+        "gu": "વડનગર",
+        "en": "Vadnagar"
+      },
+      "herRegion": "northGujarat",
+      "herLat": 23.7908,
+      "herLng": 72.6422,
+      "herFeatures": [
+        {
+          "gu": "યુદ્ધ અને શિકારનાં દ્રશ્યોની નકશી",
+          "en": "Carvings of battle and hunting scenes"
+        },
+        {
+          "gu": "ટોચ પર ગણેશ અને મકર સાથે બેઠેલા કાર્તિકેય",
+          "en": "At the top, a seated Kartikeya flanked by Ganesh and Makara"
+        }
+      ],
+      "herStories": [
+        {
+          "gu": "લોકો આ તોરણને \"નરસિંહ મહેતાની ચૌરી\" કહેતા અને દંતકથા તેને નરસિંહ મહેતા સાથે જોડે છે.",
+          "en": "Locally they were called Narsinh Mehta's Chauri, and legend linked them to the poet Narsinh Mehta."
+        }
+      ],
+      "herLinks": [
+        "vadnagar"
+      ],
+      "herMotif": "gate",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/kirti-toran-03c268a74c.jpg",
+      "imageDescription": {
+        "en": "Kirti Toran",
+        "gu": "કીર્તિ તોરણ"
+      }
+    },
+    {
+      "id": "taranga",
+      "category": "heritage",
+      "title": {
+        "gu": "તારંગા જૈન તીર્થ",
+        "en": "Taranga Jain temples"
+      },
+      "location": {
+        "gu": "તારંગા, ખેરાળુ પાસે",
+        "en": "Taranga, near Kheralu"
+      },
+      "about": {
+        "gu": "મહેસાણા જિલ્લાની તારંગા ટેકરી પર જૈન મંદિરોના બે સમૂહ છે: શ્વેતાંબર પરિસરમાં ચૌદ મંદિર અને દિગંબરનાં પાંચ. મુખ્ય અજિતનાથ મંદિર ૧૧૬૧માં કુમારપાળે બંધાવ્યું.",
+        "en": "Taranga hill in Mehsana district has two compounds of Jain temples: fourteen in the Svetambara compound and five Digambara temples. The main Ajitnatha temple was built in 1161 by Kumarapala."
+      },
+      "history": {
+        "gu": "૧૨મી સદીમાં તારંગા મહત્ત્વનું જૈન તીર્થ બન્યું. કુમારપાળ (૧૧૪૩-૧૧૭૪) હેમચંદ્રાચાર્યના પ્રભાવથી જૈન ધર્મના અનુયાયી બન્યા પછી અજિતનાથ મંદિર બંધાવ્યું.",
+        "en": "Taranga became an important Jain pilgrimage site in the 12th century. Kumarapala (1143–1174) built the Ajitanatha temple after he became a follower of Jainism under Acharya Hemchandra."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Taranga_Jain_temple",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A4%E0%AA%BE%E0%AA%B0%E0%AA%82%E0%AA%97%E0%AA%BE",
+        "Photo: Kshitij Charania, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Taranga_Temple_2017.jpg"
+      ],
+      "mapQuery": "Taranga Jain temples, Taranga, near Kheralu, Gujarat",
+      "herKind": "jainTemple",
+      "herEra": "solanki",
+      "herBuilt": {
+        "gu": "૧૧૬૧ (અજિતનાથ મંદિર)",
+        "en": "1161 (Ajitnatha temple)"
+      },
+      "herBuiltYear": 1161,
+      "herBuiltBy": {
+        "gu": "સોલંકી રાજા કુમારપાળ, આચાર્ય હેમચંદ્રની સલાહથી",
+        "en": "The Solanki king Kumarapala, on the advice of Acharya Hemachandra"
+      },
+      "herStyle": {
+        "gu": "મારુ-ગુર્જર શૈલી",
+        "en": "Maru-Gurjara"
+      },
+      "herCity": {
+        "gu": "તારંગા, ખેરાળુ પાસે",
+        "en": "Taranga, near Kheralu"
+      },
+      "herRegion": "northGujarat",
+      "herLat": 23.96639,
+      "herLng": 72.75472,
+      "herStories": [
+        {
+          "gu": "કુમારપાળ પ્રતિબોધ કહે છે કે બૌદ્ધ રાજા વેણી વત્સરાજ અને જૈન મુનિ ખપુટાચાર્યે અહીં તારાદેવીનું મંદિર બાંધ્યું, તેથી નગરનું નામ તારાપુર પડ્યું.",
+          "en": "The Kumarapal Pratibodha says the Buddhist king Veni Vatsaraja and the Jain monk Khaputacharya built a temple to the goddess Tara, so the town was named Tarapur."
+        }
+      ],
+      "herMotif": "shikhara",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/taranga-4127b0a887.jpg",
+      "imageDescription": {
+        "en": "Taranga Jain temples",
+        "gu": "તારંગા જૈન તીર્થ"
+      }
+    },
+    {
+      "id": "rudra-mahalaya",
+      "category": "heritage",
+      "title": {
+        "gu": "રુદ્રમહાલય",
+        "en": "Rudra Mahalaya"
+      },
+      "location": {
+        "gu": "સિદ્ધપુર",
+        "en": "Siddhpur"
+      },
+      "about": {
+        "gu": "સિદ્ધપુરનું રુદ્રમહાલય (રુદ્રમાળ) સોલંકી યુગનું ભવ્ય શિવમંદિર હતું. આજે બે તોરણ અને મૂળ મંદિરના ચાર સ્તંભ ઊભા છે; પશ્ચિમનો ભાગ જામા મસ્જિદ તરીકે વપરાય છે.",
+        "en": "The Rudra Mahalaya, or Rudramal, at Siddhpur was a great Shiva temple complex of the Chaulukyas. Two torans and four pillars of the central structure still stand, and the western part is used as a congregational mosque."
+      },
+      "history": {
+        "gu": "બાંધકામ ૯૪૩માં મૂળરાજે શરૂ કર્યું અને ૧૧૪૦માં સિદ્ધરાજ જયસિંહે પ્રતિષ્ઠા કરી. અલાઉદ્દીન ખલજીએ મંદિર તોડ્યું અને પછી ગુજરાતના સુલતાન અહમદશાહ પહેલાએ તેનો મોટો ભાગ તોડી મસ્જિદમાં ફેરવ્યો.",
+        "en": "Mularaja began it in 943 CE and Jayasimha Siddharaja consecrated it in 1140 CE. Alauddin Khalji destroyed the temple, and later the Sultan of Gujarat, Ahmed Shah I, demolished much of it and converted part into the city's Jami Masjid."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Rudra_Mahalaya_Temple",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B0%E0%AB%81%E0%AA%A6%E0%AB%8D%E0%AA%B0%E0%AA%AE%E0%AA%B9%E0%AA%BE%E0%AA%B2%E0%AA%AF_%28%E0%AA%B8%E0%AA%BF%E0%AA%A6%E0%AB%8D%E0%AA%A7%E0%AA%AA%E0%AB%81%E0%AA%B0%29",
+        "Photo: Bourne & Shepherd, Public domain, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Ruins_of_the_Rudra_Mala_at_Siddhpur,_Gujarat,_retouched.jpg"
+      ],
+      "mapQuery": "Rudra Mahalaya, Siddhpur, Gujarat",
+      "herKind": "temple",
+      "herEra": "solanki",
+      "herBuilt": {
+        "gu": "૯૪૩માં શરૂ, ૧૧૪૦માં પૂર્ણ",
+        "en": "begun 943, completed 1140"
+      },
+      "herBuiltYear": 943,
+      "herBuiltBy": {
+        "gu": "મૂળરાજ સોલંકીએ શરૂ કર્યું, સિદ્ધરાજ જયસિંહે પૂરું કર્યું",
+        "en": "Begun by Mularaja, completed by Jayasimha Siddharaja"
+      },
+      "herCity": {
+        "gu": "સિદ્ધપુર",
+        "en": "Siddhpur"
+      },
+      "herRegion": "northGujarat",
+      "herLat": 23.91917,
+      "herLng": 72.37917,
+      "herLinks": [
+        "modhera-sun-temple",
+        "kirti-toran"
+      ],
+      "herMotif": "shikhara",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/rudra-mahalaya-765f99cdf1.jpg",
+      "imageDescription": {
+        "en": "Rudra Mahalaya",
+        "gu": "રુદ્રમહાલય"
+      }
+    },
+    {
+      "id": "shamlaji",
+      "category": "heritage",
+      "title": {
+        "gu": "શામળાજી",
+        "en": "Shamlaji"
+      },
+      "location": {
+        "gu": "શામળાજી, અરવલ્લી",
+        "en": "Shamlaji, Aravalli"
+      },
+      "about": {
+        "gu": "અરવલ્લી જિલ્લામાં મેશ્વો નદીના કાંઠે વિષ્ણુનું શામળાજી મંદિર મોટું યાત્રાધામ છે. આસપાસ જૂનાં મંદિરો, અવશેષો અને બૌદ્ધ સ્થળ છે. દર વર્ષે કારતકી પૂનમે મોટો મેળો ભરાય છે.",
+        "en": "The Shamlaji temple to Vishnu, on the banks of the Meshvo river in Aravalli district, is a major pilgrimage centre, with older temples, ruins and a Buddhist site nearby. A large fair is held every year on Kartik Purnima."
+      },
+      "history": {
+        "gu": "મંદિર કદાચ ૧૧મી સદીમાં ચૌલુક્ય શૈલીમાં શરૂ થયું, પણ હાલનું બાંધકામ ૧૫મી-૧૬મી સદીનું છે. ગર્ભગૃહની વિષ્ણુ મૂર્તિ કદાચ સાતમી-આઠમી સદીની છે. છઠ્ઠી સદીમાં શામળાજી શિલ્પકારોનું કેન્દ્ર હતું.",
+        "en": "The temple was perhaps started in the 11th century in Chaulukya style, but the present structure dates from the 15th-16th centuries. The Vishnu sculpture in the sanctuary is probably seventh-8th century. In the sixth century Shamlaji was probably home to a sculpture workshop."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Shamlaji",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AA%BE%E0%AA%AE%E0%AA%B3%E0%AA%BE%E0%AA%9C%E0%AB%80",
+        "Photo: Snehrashmi, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Shamlaji_Temple2_(cropped).jpg"
+      ],
+      "mapQuery": "Shamlaji, Shamlaji, Aravalli, Gujarat",
+      "herKind": "temple",
+      "herEra": "sultanate",
+      "herBuilt": {
+        "gu": "હાલનું મંદિર ૧૫મી-૧૬મી સદી",
+        "en": "present temple 15th–16th century"
+      },
+      "herCity": {
+        "gu": "શામળાજી, અરવલ્લી",
+        "en": "Shamlaji, Aravalli"
+      },
+      "herRegion": "northGujarat",
+      "herLat": 23.68806,
+      "herLng": 73.38694,
+      "herFeatures": [
+        {
+          "gu": "નવમી સદીનું નાનું હરિશ્ચંદ્રની ચૌરી મંદિર, સૌથી જૂનું અખંડ મંદિર",
+          "en": "The small ninth-century Harishchandrani Chauri Temple, the oldest intact one"
+        },
+        {
+          "gu": "સામેના નાના મંદિરમાં છઠ્ઠી સદીનું શિવ શિલ્પ",
+          "en": "A sixth-century Shiva sculpture in the small temple opposite"
+        }
+      ],
+      "herFacts": [
+        {
+          "gu": "બે કિલોમીટર દૂર દેવની મોરીનો ચોથી સદીનો બૌદ્ધ મઠ અને સ્તૂપ આજે મેશ્વો જળાશયના પાણીમાં છે.",
+          "en": "The fourth-century Buddhist monastery and stupa at Devnimori, two kilometres away, now lie under the Meshvo Reservoir."
+        }
+      ],
+      "herMotif": "shikhara",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/shamlaji-melo-d729b10a71.jpg",
+      "imageDescription": {
+        "en": "Shamlaji",
+        "gu": "શામળાજી"
+      }
+    },
+    {
+      "id": "mahudi",
+      "category": "heritage",
+      "title": {
+        "gu": "મહુડી જૈન તીર્થ",
+        "en": "Mahudi Jain temple"
+      },
+      "location": {
+        "gu": "મહુડી, માણસા",
+        "en": "Mahudi, Mansa"
+      },
+      "about": {
+        "gu": "ગાંધીનગર જિલ્લામાં મધુમતી નદીકાંઠે મહુડીમાં ઘંટાકર્ણ મહાવીર અને પદ્મપ્રભુનું જૈન મંદિર છે, જ્યાં જૈનો ઉપરાંત બીજા સમાજના લોકો પણ દર્શને આવે છે.",
+        "en": "At Mahudi, on the Madhumati river in Gandhinagar district, stands the temple of the Jain deity Ghantakarna Mahavir and Padmaprabhu, visited by Jains and other communities."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Mahudi",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AB%81%E0%AA%A1%E0%AB%80",
+        "Photo: Maitrikvora21, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Mahudi_Temple.jpg"
+      ],
+      "mapQuery": "Mahudi Jain temple, Mahudi, Mansa, Gujarat",
+      "herKind": "jainTemple",
+      "herEra": "princely",
+      "herBuilt": {
+        "gu": "૧૯૧૭ (માગશર સુદ ૬, વિ.સં. ૧૯૭૪)",
+        "en": "1917 (Magshar sud 6, Vikram Samvat 1974)"
+      },
+      "herBuiltYear": 1917,
+      "herBuiltBy": {
+        "gu": "જૈન મુનિ બુદ્ધિસાગરસૂરિ",
+        "en": "The Jain monk Buddhisagar Suri"
+      },
+      "herCity": {
+        "gu": "મહુડી, માણસા",
+        "en": "Mahudi, Mansa"
+      },
+      "herRegion": "northGujarat",
+      "herLat": 23.48333,
+      "herLng": 72.78333,
+      "herFacts": [
+        {
+          "gu": "ઘંટાકર્ણ મહાવીરને સુખડી ધરાય છે અને તે મંદિર પરિસરમાં જ ખાઈ લેવાય છે.",
+          "en": "Devotees offer sukhadi to Ghantakarna Mahavir and eat it within the temple complex."
+        },
+        {
+          "gu": "દર કાળી ચૌદશે હજારો ભક્તો અહીં હવનમાં આવે છે.",
+          "en": "Every Kali Chaudas thousands of devotees come for a Havan."
+        }
+      ],
+      "herMotif": "shikhara",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/mahudi-3a1fb6d41d.jpg",
+      "imageDescription": {
+        "en": "Mahudi Jain temple",
+        "gu": "મહુડી જૈન તીર્થ"
+      }
+    },
+    {
+      "id": "adalaj-vav",
+      "category": "heritage",
+      "featured": true,
+      "title": {
+        "gu": "અડાલજની વાવ",
+        "en": "Adalaj Stepwell"
+      },
+      "location": {
+        "gu": "અડાલજ, ગાંધીનગર",
+        "en": "Adalaj, Gandhinagar"
+      },
+      "about": {
+        "gu": "ગાંધીનગર પાસે અડાલજની પાંચ માળ ઊંડી નકશીદાર વાવ ૧૪૯૮માં મહમૂદ બેગડાના રાજમાં બંધાઈ. ગુજરાતની ૧૨૦થી વધુ વાવોમાંથી તે સૌથી લોકપ્રિય છે.",
+        "en": "The intricately carved Adalaj stepwell near Gandhinagar, five storeys deep, was built in 1498 in the reign of Mahmud Begada. Of over 120 stepwells in Gujarat, it is one of the most popular."
+      },
+      "history": {
+        "gu": "પહેલા માળે આરસની તકતી પર સંસ્કૃત લેખ છે: \"સંવત ૧૫૫૫, મહા સુદ પાંચમ, બુધવાર, મહમૂદ પાદશાહના રાજમાં\" વીરસિંહનાં રાણી રૂડાએ આ વાવ બંધાવી; ખર્ચ ૫,૦૦,૧૧૧ ટંકા.",
+        "en": "A Sanskrit inscription on a marble slab on the first floor says that in Samvat 1555, on the fifth of the bright half of Magha, a Wednesday, in the reign of Mahmud, Rooda, Virsinh's queen, built this well, at a cost of 5,00,111 tankas."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Adalaj_Stepwell",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%A1%E0%AA%BE%E0%AA%B2%E0%AA%9C%E0%AA%A8%E0%AB%80_%E0%AA%B5%E0%AA%BE%E0%AA%B5",
+        "Photo: AnupGandhe, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Adalaj_ki_Vav_Gujarat_240A1370_72.jpg"
+      ],
+      "mapQuery": "Adalaj Stepwell, Adalaj, Gandhinagar, Gujarat",
+      "herKind": "stepwell",
+      "herEra": "sultanate",
+      "herBuilt": {
+        "gu": "૧૪૯૮-૯૯ (વિ.સં. ૧૫૫૫)",
+        "en": "1498–99 (Samvat 1555)"
+      },
+      "herBuiltYear": 1498,
+      "herBuiltBy": {
+        "gu": "વાઘેલા સરદાર વીરસિંહનાં રાણી રૂડા (રૂડાબાઈ)",
+        "en": "Rooda (Rudabai), queen of the Vaghela chief Virsinh"
+      },
+      "herMaterial": {
+        "gu": "રેતીયો પથ્થર",
+        "en": "Sandstone"
+      },
+      "herCity": {
+        "gu": "અડાલજ, ગાંધીનગર",
+        "en": "Adalaj, Gandhinagar"
+      },
+      "herRegion": "northGujarat",
+      "herFeatures": [
+        {
+          "gu": "પાંચ માળ ઊંડે ઊતરતાં નકશીદાર સ્તંભો અને ઝરૂખા",
+          "en": "Five storeys of carved pillars and balconies going down"
+        },
+        {
+          "gu": "પહેલા માળનો સંસ્કૃત શિલાલેખ",
+          "en": "The Sanskrit inscription on the first floor"
+        }
+      ],
+      "herFacts": [
+        {
+          "gu": "ગુજરાતીમાં વાવ, ઉત્તર ભારતમાં તેને બાવડી કે બાઓલી કહે છે.",
+          "en": "Gujarati calls it a vav; in Hindi-speaking North India it is a baoli."
+        },
+        {
+          "gu": "વાવ પાણી પીવા, નહાવા અને ધોવા માટે, તેમ જ તહેવારો અને વિધિઓ માટે પણ વપરાતી.",
+          "en": "Stepwells gave water for drinking, washing and bathing, and were venues for festivals and rituals."
+        }
+      ],
+      "herLinks": [
+        "dada-harir-vav",
+        "rani-ki-vav"
+      ],
+      "herMotif": "stepwell",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/adalaj-vav-e1f21f1b55.jpg",
+      "imageDescription": {
+        "en": "Adalaj Stepwell",
+        "gu": "અડાલજની વાવ"
+      }
+    },
+    {
+      "id": "zinzuwada",
+      "category": "heritage",
+      "title": {
+        "gu": "ઝીંઝુવાડાનો કિલ્લો",
+        "en": "Zinzuwada Fort"
+      },
+      "location": {
+        "gu": "ઝીંઝુવાડા, દસાડા",
+        "en": "Zinzuwada, Dasada"
+      },
+      "about": {
+        "gu": "સુરેન્દ્રનગર જિલ્લાના ઝીંઝુવાડા ગામની ફરતે સોલંકી કાળનો કિલ્લો છે. તેની દીવાલો પર સિદ્ધરાજ જયસિંહના મંત્રી ઉદયનના લેખ છે.",
+        "en": "Zinzuwada in Surendranagar district is ringed by a fort of the Chaulukya age, with inscriptions on its walls ascribed to Udayana, minister of Jayasimha Siddharaja."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Zinzuwada",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%9D%E0%AB%80%E0%AA%82%E0%AA%9D%E0%AB%81%E0%AA%B5%E0%AA%BE%E0%AA%A1%E0%AA%BE_%28%E0%AA%A4%E0%AA%BE._%E0%AA%A6%E0%AA%B8%E0%AA%BE%E0%AA%A1%E0%AA%BE%29",
+        "Photo: Alexander Kinloch Forbes (1856)       Râs Mâlâ: Or, Hindoo Annals of the Province of Goozerat, in Western India, Richardson Bros., p. iv, Public domain, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Gate_at_Zinzuwada_Gujarat.jpg"
+      ],
+      "mapQuery": "Zinzuwada Fort, Zinzuwada, Dasada, Gujarat",
+      "herKind": "fort",
+      "herEra": "solanki",
+      "herBuilt": {
+        "gu": "૧૧મી સદી",
+        "en": "11th century"
+      },
+      "herCity": {
+        "gu": "ઝીંઝુવાડા, દસાડા",
+        "en": "Zinzuwada, Dasada"
+      },
+      "herRegion": "northGujarat",
+      "herLat": 23.35,
+      "herLng": 71.7,
+      "herStories": [
+        {
+          "gu": "દંતકથા: ઝાંઝ લાંબરિયાએ રાણી મીનળદેવીને રણના ટાપુ પરના સાધુના આશીર્વાદ લેવા કહ્યું; પછી જન્મેલા સિદ્ધરાજે તેમના નામે ગામનું નામ ઝીંઝુવાડા રાખ્યું.",
+          "en": "Legend says Zanz Lambariya told Queen Mayanalla Devi to seek a hermit's blessing on an island in the Rann; her son Jayasimha Siddharaja named the place after him."
+        }
+      ],
+      "herLinks": [
+        "dabhoi"
+      ],
+      "herMotif": "gate",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/zinzuwada-8163e976ee.jpg",
+      "imageDescription": {
+        "en": "Zinzuwada Fort",
+        "gu": "ઝીંઝુવાડાનો કિલ્લો"
+      }
+    },
+    {
+      "id": "ps-vanraj-chavda",
+      "category": "people",
+      "title": {
+        "gu": "વનરાજ ચાવડા",
+        "en": "Vanraj Chavda"
+      },
+      "about": {
+        "gu": "ચાવડા વંશના સૌથી જાણીતા રાજા, જેમણે આશરે ૭૪૬થી ૭૮૦ સુધી ગુજરાત પર રાજ કર્યું.",
+        "en": "The most prominent king of the Chavda dynasty, who ruled Gujarat from about 746 to 780."
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Vanaraja_Chavda",
+        "https://gu.wikipedia.org/wiki/વનરાજ_ચાવડા",
+        "Photo: Nabhas Chandra, CC BY 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Vanar%C4%81ja_C%C4%81va%E1%B8%8D%C4%81_and_his_wives_at_Pa%C3%B1c%C4%81sara_P%C4%81r%C5%9Bvan%C4%81tha_Patan.jpg"
+      ],
+      "psKind": "person",
+      "psRoles": [
+        "ruler"
+      ],
+      "psYearsNote": {
+        "gu": "રાજ્યકાળ આશરે ૭૪૬–૭૮૦",
+        "en": "Reigned c. 746–780"
+      },
+      "psRegion": "northGujarat",
+      "psFacts": [
+        {
+          "gu": "\"રત્નમાલા\" (આશરે ૧૨૩૦) મુજબ, પંચાસરના રાજા જયશેખર યુદ્ધમાં માર્યા ગયા એ પહેલાં તેમણે સગર્ભા રાણી રૂપસુંદરીને જંગલમાં મોકલી દીધાં હતાં.",
+          "en": "According to the Ratnamala (c. 1230), Jayashekhara of Panchasara sent his pregnant queen Rupasundari to the forest before he was killed in battle."
+        }
+      ],
+      "psLinks": [
+        "ps-mularaja"
+      ],
+      "imageUrl": "https://gujarat-safar-media.web.app/images/ps-vanraj-chavda-a047db79f9.jpg",
+      "imageDescription": {
+        "en": "Vanraj Chavda",
+        "gu": "વનરાજ ચાવડા"
+      }
+    },
+    {
+      "id": "ps-kumarapala",
+      "category": "people",
+      "title": {
+        "gu": "કુમારપાળ",
+        "en": "Kumarapala"
+      },
+      "about": {
+        "gu": "ચૌલુક્ય (સોલંકી) વંશના રાજા, જેમણે પાટણથી ગુજરાત પર રાજ કર્યું. શિલાલેખો અને જૈન ગ્રંથો બંને તેમને કળા અને સ્થાપત્યના ઉદાર આશ્રયદાતા તરીકે વર્ણવે છે.",
+        "en": "A Chaulukya (Solanki) king who ruled Gujarat from Patan. Both inscriptions and Jain texts describe him as a generous patron of art and architecture."
+      },
+      "references": [
+        "https://en.wikipedia.org/wiki/Kumarapala_%28Chaulukya_dynasty%29",
+        "https://gu.wikipedia.org/wiki/કુમારપાળ",
+        "Photo: CNG Coins, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Chaulukyas_of_Anahillapataka_King_Kumarapala_Circa_1145-1171.jpg"
+      ],
+      "psKind": "person",
+      "psRoles": [
+        "ruler"
+      ],
+      "psDied": 1172,
+      "psRegion": "northGujarat",
+      "psFacts": [
+        {
+          "gu": "સિદ્ધરાજ જયસિંહના અવસાન પછી ગાદીએ આવ્યા.",
+          "en": "He came to the throne after Jayasimha Siddharaja died."
+        },
+        {
+          "gu": "પછીના જૈન ગ્રંથો કહે છે કે તેમણે રાજ્યમાં પ્રાણીહત્યા બંધ કરાવી.",
+          "en": "Later Jain texts say he banned the killing of animals in his kingdom."
+        }
+      ],
+      "psLinks": [
+        "ps-hemachandra",
+        "ps-siddharaj"
+      ],
+      "imageUrl": "https://gujarat-safar-media.web.app/images/ps-kumarapala-7b241b1895.jpg",
+      "imageDescription": {
+        "en": "Kumarapala",
+        "gu": "કુમારપાળ"
+      }
+    },
+    {
+      "id": "pl-polo-forest",
+      "category": "places",
+      "featured": true,
+      "title": {
+        "gu": "પોળોનું જંગલ",
+        "en": "Polo Forest"
+      },
+      "location": {
+        "gu": "અભાપુર, વિજયનગર, સાબરકાંઠા જિલ્લો",
+        "en": "Abhapur, Vijaynagar, Sabarkantha district"
+      },
+      "about": {
+        "gu": "અરવલ્લીની તળેટીમાં, બારે માસ વહેતી હરણાવ નદીના કાંઠે ૪૦૦ ચો. કિ.મી.માં ફેલાયેલું સૂકું મિશ્ર પાનખર જંગલ. વિજયનગરનું જંગલ પણ કહેવાય છે.",
+        "en": "A dry mixed deciduous forest of 400 km² at the foot of the Aravallis, on the banks of the ever-flowing Harnav river. It is also called the Vijaynagar forest."
+      },
+      "history": {
+        "gu": "ઈડરના પરિહાર રાજાઓએ આશરે ૧૦મી સદીમાં હરણાવના કાંઠે નગર વસાવ્યું. જંગલમાં એ સમયનાં હિંદુ અને જૈન મંદિરોના અવશેષ છે.",
+        "en": "The Parihar kings of Idar founded a town by the Harnav, probably in the 10th century. Ruined Hindu and Jain temples of that age stand in the forest."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Polo_Forest",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AB%8B%E0%AA%B3%E0%AB%8B%E0%AA%A8%E0%AB%81%E0%AA%82_%E0%AA%9C%E0%AA%82%E0%AA%97%E0%AA%B2",
+        "Photo: Naresh Darji, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Polo_Forest_Area.jpg"
+      ],
+      "mapQuery": "Polo Forest, Abhapur, Vijaynagar, Gujarat",
+      "plKind": "wildlife",
+      "plCity": {
+        "gu": "અભાપુર, વિજયનગર",
+        "en": "Abhapur, Vijaynagar"
+      },
+      "plDistrict": {
+        "gu": "સાબરકાંઠા",
+        "en": "Sabarkantha"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.98506,
+      "plLng": 73.26876,
+      "plMonths": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "plArea": 400,
+      "plThings": [
+        {
+          "gu": "જંગલમાં પ્રાચીન મંદિરોના અવશેષ",
+          "en": "The ruins of old temples in the forest"
+        },
+        {
+          "gu": "શિયાળામાં સ્થળાંતર કરીને આવતાં પક્ષી",
+          "en": "Migratory birds in winter"
+        }
+      ],
+      "plFacts": [
+        {
+          "gu": "ચોમાસા પછી, સપ્ટેમ્બરથી ડિસેમ્બર, જંગલ સૌથી લીલુંછમ હોય છે.",
+          "en": "After the monsoon, from September to December, the forest is at its greenest."
+        }
+      ],
+      "plLinks": [
+        "polo-utsav"
+      ],
+      "plMotif": "hill",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-polo-forest-b5e012677f.jpg",
+      "imageDescription": {
+        "en": "Polo Forest",
+        "gu": "પોળોનું જંગલ"
+      }
+    },
+    {
+      "id": "pl-dharoi",
+      "category": "places",
+      "title": {
+        "gu": "ધરોઈ બંધ",
+        "en": "Dharoi Dam"
+      },
+      "location": {
+        "gu": "ધરોઈ, સતલાસણા, મહેસાણા જિલ્લો",
+        "en": "Dharoi, Satlasana, Mehsana district"
+      },
+      "about": {
+        "gu": "ઉત્તર ગુજરાતમાં સાબરમતી નદી પરનો ગ્રેવિટી બંધ, ૧૯૭૮માં પૂરો થયો: સિંચાઈ, વીજળી અને પૂર નિયંત્રણ માટે.",
+        "en": "A gravity dam on the Sabarmati in North Gujarat, completed in 1978 for irrigation, power and flood control."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Dharoi_dam",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A7%E0%AA%B0%E0%AB%8B%E0%AA%88_%E0%AA%AC%E0%AA%82%E0%AA%A7",
+        "Photo: Nizil Shah, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Dharoi_dam_04_(cropped).jpg"
+      ],
+      "mapQuery": "Dharoi Dam, Dharoi, Satlasana, Gujarat",
+      "plKind": "dam",
+      "plCity": {
+        "gu": "ધરોઈ, સતલાસણા",
+        "en": "Dharoi, Satlasana"
+      },
+      "plDistrict": {
+        "gu": "મહેસાણા",
+        "en": "Mehsana"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 24.00444,
+      "plLng": 72.85361,
+      "plLinks": [
+        "pl-polo-forest",
+        "taranga"
+      ],
+      "plMotif": "dam",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-dharoi-7245674fa5.jpg",
+      "imageDescription": {
+        "en": "Dharoi Dam",
+        "gu": "ધરોઈ બંધ"
+      }
+    },
+    {
+      "id": "pl-thol",
+      "category": "places",
+      "title": {
+        "gu": "થોળ તળાવ પક્ષી અભયારણ્ય",
+        "en": "Thol Lake Bird Sanctuary"
+      },
+      "location": {
+        "gu": "થોળ, કડી, મહેસાણા જિલ્લો",
+        "en": "Thol, Kadi, Mehsana district"
+      },
+      "about": {
+        "gu": "કડી તાલુકાના થોળ ગામ પાસે કળણથી ઘેરાયેલું મીઠા પાણીનું તળાવ, ૧૯૧૨માં ગાયકવાડ રાજે સિંચાઈ માટે બંધાવ્યું. ૧૯૮૮માં પક્ષી અભયારણ્ય અને ૨૦૨૧માં રામસર સ્થળ જાહેર થયું.",
+        "en": "A freshwater lake ringed by marsh near Thol village in Kadi taluka, built by the Gaekwads in 1912 as an irrigation tank. It became a bird sanctuary in 1988 and a Ramsar site in 2021."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Thol_Lake",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%A5%E0%AB%8B%E0%AA%B3_%E0%AA%AA%E0%AA%95%E0%AB%8D%E0%AA%B7%E0%AB%80_%E0%AA%85%E0%AA%AD%E0%AA%AF%E0%AA%BE%E0%AA%B0%E0%AA%A3%E0%AB%8D%E0%AA%AF",
+        "Wikipedia - https://en.wikipedia.org/wiki/Thol_Lake_Bird_Sanctuary",
+        "Photo: Emmanuel DYAN from Paris, France, CC BY 2.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Thol_Lake_-_Gujarat,_India_-_Flickr_-_Emmanuel_Dyan_(12).jpg"
+      ],
+      "mapQuery": "Thol Lake Bird Sanctuary, Thol, Kadi, Gujarat",
+      "plKind": "birds",
+      "plBadges": [
+        "sanctuary",
+        "ramsar"
+      ],
+      "plCity": {
+        "gu": "થોળ, કડી",
+        "en": "Thol, Kadi"
+      },
+      "plDistrict": {
+        "gu": "મહેસાણા",
+        "en": "Mehsana"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.375,
+      "plLng": 72.625,
+      "plMonths": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "plThings": [
+        {
+          "gu": "૧૫૦ જાતનાં પક્ષી, એમાંનાં આશરે ૬૦ ટકા જળપક્ષી; સુરખાબ અને સારસ સૌથી જાણીતાં",
+          "en": "150 kinds of birds, about 60% of them waterbirds; flamingos and sarus cranes are the best known"
+        }
+      ],
+      "plFacts": [
+        {
+          "gu": "અભયારણ્ય મધ્ય એશિયાના પક્ષીમાર્ગ (સેન્ટ્રલ એશિયન ફ્લાયવે) પર છે.",
+          "en": "The sanctuary lies on the Central Asian Flyway."
+        },
+        {
+          "gu": "અહીં આર્કટિક સાઇબિરિયાનો લાલ છાતીવાળો હંસ પણ જોવા મળ્યો છે.",
+          "en": "The red-breasted goose of Arctic Siberia has been seen here."
+        }
+      ],
+      "plReach": [
+        {
+          "gu": "કલોલથી ૨૦, અમદાવાદથી ૪૦ (ઉત્તર-પશ્ચિમે) અને મહેસાણાથી ૭૫ કિ.મી.",
+          "en": "20 km from Kalol, 40 km north-west of Ahmedabad and 75 km from Mehsana"
+        }
+      ],
+      "plLinks": [
+        "pl-nal-sarovar",
+        "adalaj-vav"
+      ],
+      "plMotif": "flamingo",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-thol-79fbbf5c20.jpg",
+      "imageDescription": {
+        "en": "Thol Lake Bird Sanctuary",
+        "gu": "થોળ તળાવ પક્ષી અભયારણ્ય"
+      }
+    },
+    {
+      "id": "pl-balaram-ambaji",
+      "category": "places",
+      "title": {
+        "gu": "બાલારામ-અંબાજી અભયારણ્ય",
+        "en": "Balaram Ambaji Wildlife Sanctuary"
+      },
+      "location": {
+        "gu": "બાલારામ, પાલનપુર પાસે, બનાસકાંઠા જિલ્લો",
+        "en": "Balaram, near Palanpur, Banaskantha district"
+      },
+      "about": {
+        "gu": "બનાસ અને સાબરમતીના સ્રાવ વિસ્તારમાં, રાજસ્થાન સરહદે માઉન્ટ આબુ પાસેનું ૫૪૨ ચો. કિ.મી.નું અભયારણ્ય.",
+        "en": "A sanctuary of 542 km² in the catchment of the Banas and Sabarmati, on the Rajasthan border near Mount Abu."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Balaram_Ambaji_Wildlife_Sanctuary",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AC%E0%AA%BE%E0%AA%B2%E0%AA%BE%E0%AA%B0%E0%AA%BE%E0%AA%AE_%E0%AA%85%E0%AA%82%E0%AA%AC%E0%AA%BE%E0%AA%9C%E0%AB%80_%E0%AA%B5%E0%AA%A8%E0%AB%8D%E0%AA%AF%E0%AA%9C%E0%AB%80%E0%AA%B5_%E0%AA%85%E0%AA%AD%E0%AA%AF%E0%AA%BE%E0%AA%B0%E0%AA%A3%E0%AB%8D%E0%AA%AF",
+        "Photo: વિહંગ, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:AViewOfPeaksOnTheWayToAmbaji.JPG"
+      ],
+      "mapQuery": "Balaram Ambaji Wildlife Sanctuary, Balaram, near Palanpur, Gujarat",
+      "plKind": "wildlife",
+      "plBadges": [
+        "sanctuary"
+      ],
+      "plCity": {
+        "gu": "બાલારામ, પાલનપુર પાસે",
+        "en": "Balaram, near Palanpur"
+      },
+      "plDistrict": {
+        "gu": "બનાસકાંઠા",
+        "en": "Banaskantha"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 24.3561,
+      "plLng": 72.6427,
+      "plMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12
+      ],
+      "plArea": 542,
+      "plFacts": [
+        {
+          "gu": "અહીં ૪૮૩ જાતની વનસ્પતિ છે.",
+          "en": "It has 483 kinds of plants."
+        },
+        {
+          "gu": "ઑક્ટોબરથી મે સુધી જવાનો સારો સમય ગણાય છે.",
+          "en": "October to May is thought the best time to go."
+        }
+      ],
+      "plLinks": [
+        "pl-ambaji",
+        "pl-jessore"
+      ],
+      "plMotif": "hill",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-balaram-ambaji-22cd8068fb.jpg",
+      "imageDescription": {
+        "en": "Balaram Ambaji Wildlife Sanctuary",
+        "gu": "બાલારામ-અંબાજી અભયારણ્ય"
+      }
+    },
+    {
+      "id": "pl-ambaji",
+      "category": "places",
+      "featured": true,
+      "title": {
+        "gu": "અંબાજી",
+        "en": "Ambaji"
+      },
+      "location": {
+        "gu": "અંબાજી, બનાસકાંઠા જિલ્લો",
+        "en": "Ambaji, Banaskantha district"
+      },
+      "about": {
+        "gu": "અરવલ્લીના દક્ષિણ-પશ્ચિમ છેડે આરાસુરના ડુંગર પર, ૪૮૦ મીટર ઊંચે આરાસુરી અંબાનું મંદિર: શક્તિપીઠોમાંનું એક મુખ્ય સ્થાન. ગર્ભગૃહમાં મૂર્તિ નથી; પૂજા વીસા યંત્રની થાય છે.",
+        "en": "The temple of Arasuri Amba on the Arasur ridge at the south-west end of the Aravallis, 480 m up, one of the chief Shakti Peeths. There is no idol in the sanctum: worship is of the Visa Yantra."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Ambaji_Mata_Temple",
+        "Photo: Ms Sarah Welch, CC0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:0081323_Arasuri_Ambaji_mandir,_Shakti_Peeth,_north_Gujarat_037.jpg"
+      ],
+      "mapQuery": "Ambaji, Ambaji, Gujarat",
+      "plKind": "pilgrim",
+      "plBadges": [
+        "shaktiPeeth"
+      ],
+      "plCity": {
+        "gu": "અંબાજી",
+        "en": "Ambaji"
+      },
+      "plDistrict": {
+        "gu": "બનાસકાંઠા",
+        "en": "Banaskantha"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 24.33,
+      "plLng": 72.85,
+      "plMonths": [
+        9
+      ],
+      "plThings": [
+        {
+          "gu": "ગબ્બર ડુંગર: ગામથી ૪.૫ કિ.મી. દક્ષિણ-પશ્ચિમે, માતાનું મૂળ સ્થાન. ૯૯૯ પગથિયાં અથવા રોપ-વેથી ચડાય; ઉપર ચરણપાદુકા અને અખંડ જ્યોત.",
+          "en": "Gabbar hill, 4.5 km south-west of the town, the goddess's first seat: 999 steps or a ropeway up, with her footprints and an eternal flame on top."
+        },
+        {
+          "gu": "ભાદરવી પૂનમનો મેળો: પૂનમ સુધીના પાંચથી સાત દિવસ, વર્ષનો સૌથી મોટો યાત્રા સમય.",
+          "en": "The Bhadarvi Poonam fair, five to seven days up to the full moon of Bhadarvo, the busiest pilgrimage of the year."
+        }
+      ],
+      "plFacts": [
+        {
+          "gu": "મંદિર મારુ-ગુર્જર શૈલીમાં બંધાયેલું છે.",
+          "en": "The temple is built in the Maru-Gurjara style."
+        },
+        {
+          "gu": "૧૪મી સદીથી ૧૯૪૮ સુધી દાંતા રાજ્યના પરમાર રાજપૂતો મંદિરના વારસાગત સેવક હતા; અંબા તેમની કુળદેવી.",
+          "en": "From the 14th century until 1948 the Parmar Rajputs of Danta State served the shrine by right of birth; Amba was their clan goddess."
+        }
+      ],
+      "plTips": [
+        {
+          "gu": "યંત્ર પરદા પાછળ રહે છે અને રોજ વસ્ત્ર-આભૂષણથી શણગારાય છે, એટલે દર્શનમાં માતાનું રૂપ દેખાય છે.",
+          "en": "The yantra stays veiled and is dressed each day in clothes and jewels, so at darshan you see the goddess's dressed form."
+        }
+      ],
+      "plLinks": [
+        "ambaji-bhadarvi-punam",
+        "pl-kumbharia",
+        "pl-balaram-ambaji"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-ambaji-584336e7f0.jpg",
+      "imageDescription": {
+        "en": "Ambaji",
+        "gu": "અંબાજી"
+      }
+    },
+    {
+      "id": "pl-akshardham",
+      "category": "places",
+      "featured": true,
+      "title": {
+        "gu": "અક્ષરધામ, ગાંધીનગર",
+        "en": "Swaminarayan Akshardham, Gandhinagar"
+      },
+      "location": {
+        "gu": "ગાંધીનગર, ગાંધીનગર જિલ્લો",
+        "en": "Gandhinagar, Gandhinagar district"
+      },
+      "about": {
+        "gu": "૨૩ એકરનું મંદિર સંકુલ, યોગીજી મહારાજની પ્રેરણાથી અને પ્રમુખસ્વામી મહારાજે ૧૩ વર્ષમાં બંધાવ્યું. વચ્ચેનું મંદિર રાજસ્થાનના ૬૦૦૦ મેટ્રિક ટન ગુલાબી પથ્થરનું છે.",
+        "en": "A 23-acre temple complex, inspired by Yogiji Maharaj and built over 13 years by Pramukh Swami Maharaj. The central temple is made of 6,000 tonnes of pink sandstone from Rajasthan."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_%28Gandhinagar%29",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%95%E0%AB%8D%E0%AA%B7%E0%AA%B0%E0%AA%A7%E0%AA%BE%E0%AA%AE_%28%E0%AA%97%E0%AA%BE%E0%AA%82%E0%AA%A7%E0%AB%80%E0%AA%A8%E0%AA%97%E0%AA%B0%29",
+        "Photo: Harsh4101991, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Akshardham_Gandhinagar_Gujarat.jpg"
+      ],
+      "mapQuery": "Swaminarayan Akshardham, Gandhinagar, Gandhinagar, Gujarat",
+      "plKind": "pilgrim",
+      "plCity": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "plDistrict": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.22917,
+      "plLng": 72.67417,
+      "plFacts": [
+        {
+          "gu": "મંદિર ૧૦૮ ફૂટ ઊંચું, ૧૩૧ ફૂટ પહોળું અને ૨૪૦ ફૂટ લાંબું: ૯૭ કોતરેલા સ્તંભ, ૧૭ ઘુમ્મટ અને ૨૬૪ શિલ્પ.",
+          "en": "The temple is 108 ft high, 131 ft wide and 240 ft long, with 97 carved pillars, 17 domes and 264 sculpted figures."
+        },
+        {
+          "gu": "શિલાન્યાસ ૧૪ ડિસેમ્બર ૧૯૭૯; સંકુલનું ઉદ્ઘાટન ૪ નવેમ્બર ૧૯૯૨.",
+          "en": "The foundation stone was laid on 14 December 1979; the complex opened on 4 November 1992."
+        }
+      ],
+      "plLinks": [
+        "pl-gandhinagar",
+        "pl-indroda",
+        "adalaj-vav"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-akshardham-a82133cf14.jpg",
+      "imageDescription": {
+        "en": "Swaminarayan Akshardham, Gandhinagar",
+        "gu": "અક્ષરધામ, ગાંધીનગર"
+      }
+    },
+    {
+      "id": "pl-shankheshwar",
+      "category": "places",
+      "title": {
+        "gu": "શંખેશ્વર",
+        "en": "Shankheshwar"
+      },
+      "location": {
+        "gu": "શંખેશ્વર, પાટણ જિલ્લો",
+        "en": "Shankheshwar, Patan district"
+      },
+      "about": {
+        "gu": "શંખેશ્વર નગરની વચ્ચે પાર્શ્વનાથનું શ્વેતાંબર જૈન તીર્થ, જૈનો માટે મહત્ત્વનું યાત્રાધામ.",
+        "en": "A Shwetambar Jain tirth to Parshvanath in the middle of Shankheshwar town, an important pilgrimage for Jains."
+      },
+      "history": {
+        "gu": "સંવત ૧૧૫૫ (૧૦૯૮)માં સજ્જન શાહે રૂપેણ નદીના કાંઠે મંદિર ફરી બંધાવ્યું. સંવત ૧૭૬૦ (૧૭૦૩)માં સંઘે નવું મંદિર બાંધ્યું; આજનું મંદિર ૧૮૧૧નું છે.",
+        "en": "In Samvat 1155 (1098) Sajjan Shah rebuilt the temple on the Rupen river. The community built a new one in Samvat 1760 (1703); the present temple dates from 1811."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Shankheshwar_Jain_Temple",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B6%E0%AA%82%E0%AA%96%E0%AB%87%E0%AA%B6%E0%AB%8D%E0%AA%B5%E0%AA%B0_%E0%AA%9C%E0%AB%88%E0%AA%A8_%E0%AA%A4%E0%AB%80%E0%AA%B0%E0%AB%8D%E0%AA%A5",
+        "Photo: Sanket Oswal, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Sankeshwarji.jpg"
+      ],
+      "mapQuery": "Shankheshwar, Shankheshwar, Gujarat",
+      "plKind": "pilgrim",
+      "plCity": {
+        "gu": "શંખેશ્વર",
+        "en": "Shankheshwar"
+      },
+      "plDistrict": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.50814,
+      "plLng": 71.78767,
+      "plFacts": [
+        {
+          "gu": "મૂળનાયક પાર્શ્વનાથની સફેદ, પદ્માસનમાં બેઠેલી મૂર્તિ આશરે ૧૮૨ સે.મી. ઊંચી છે.",
+          "en": "The main image, a white seated Parshvanath, is about 182 cm high."
+        }
+      ],
+      "plLinks": [
+        "paryushan",
+        "pl-little-rann"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-shankheshwar-124fe67a54.jpg",
+      "imageDescription": {
+        "en": "Shankheshwar",
+        "gu": "શંખેશ્વર"
+      }
+    },
+    {
+      "id": "pl-unjha",
+      "category": "places",
+      "title": {
+        "gu": "ઉમિયા માતા, ઊંઝા",
+        "en": "Umiya Mata Temple, Unjha"
+      },
+      "location": {
+        "gu": "ઊંઝા, મહેસાણા જિલ્લો",
+        "en": "Unjha, Mehsana district"
+      },
+      "about": {
+        "gu": "ઊંઝા નગરની વચ્ચે ઉમિયા માતાનું મંદિર, કડવા પાટીદારોનાં કુળદેવી.",
+        "en": "The temple of the goddess Umiya, clan goddess of the Kadva Patidars, in the middle of Unjha."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Umiya_Mata_Temple",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%89%E0%AA%AE%E0%AA%BF%E0%AA%AF%E0%AA%BE_%E0%AA%AE%E0%AA%BE%E0%AA%A4%E0%AA%BE_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0",
+        "Photo: Hirenraj1992, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Unjha_umiya_mandir.jpg"
+      ],
+      "mapQuery": "Umiya Mata Temple, Unjha, Unjha, Gujarat",
+      "plKind": "pilgrim",
+      "plCity": {
+        "gu": "ઊંઝા",
+        "en": "Unjha"
+      },
+      "plDistrict": {
+        "gu": "મહેસાણા",
+        "en": "Mehsana"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.8017,
+      "plLng": 72.39509,
+      "plLinks": [
+        "pl-siddhpur",
+        "pl-bahucharaji"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-unjha-56c0728875.jpg",
+      "imageDescription": {
+        "en": "Umiya Mata Temple, Unjha",
+        "gu": "ઉમિયા માતા, ઊંઝા"
+      }
+    },
+    {
+      "id": "pl-khedbrahma",
+      "category": "places",
+      "title": {
+        "gu": "ખેડબ્રહ્મા બ્રહ્મા મંદિર",
+        "en": "Brahma Temple, Khedbrahma"
+      },
+      "location": {
+        "gu": "ખેડબ્રહ્મા, સાબરકાંઠા જિલ્લો",
+        "en": "Khedbrahma, Sabarkantha district"
+      },
+      "about": {
+        "gu": "બ્રહ્માનું મંદિર, ૧૧મી સદીના ત્રીજા ચરણમાં ચૌલુક્ય રાજા કર્ણના સમયમાં બંધાયેલું ગણાય છે. બ્રહ્માનાં મંદિર ભારતમાં બહુ ઓછાં છે.",
+        "en": "A temple to Brahma, thought to have been built in the third quarter of the 11th century under the Chaulukya king Karna. Temples to Brahma are rare in India."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Brahma_Temple%2C_Khedbrahma",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AC%E0%AB%8D%E0%AA%B0%E0%AA%B9%E0%AB%8D%E0%AA%AE%E0%AA%BE_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%2C_%E0%AA%96%E0%AB%87%E0%AA%A1%E0%AA%AC%E0%AB%8D%E0%AA%B0%E0%AA%B9%E0%AB%8D%E0%AA%AE%E0%AA%BE",
+        "Photo: Gazal world, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Brahmaji_Temple_of_Khedbrahma2.jpg"
+      ],
+      "mapQuery": "Brahma Temple, Khedbrahma, Khedbrahma, Gujarat",
+      "plKind": "pilgrim",
+      "plCity": {
+        "gu": "ખેડબ્રહ્મા",
+        "en": "Khedbrahma"
+      },
+      "plDistrict": {
+        "gu": "સાબરકાંઠા",
+        "en": "Sabarkantha"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 24.03828,
+      "plLng": 73.04822,
+      "plFacts": [
+        {
+          "gu": "ત્રણ મુખ અને ચાર હાથવાળી ઊભી બ્રહ્માની મૂર્તિ ૧.૮ મીટર ઊંચી છે.",
+          "en": "The standing three-faced, four-armed image of Brahma is 1.8 m tall."
+        },
+        {
+          "gu": "મંદિર ૫૭ ફૂટ લાંબું, ૩૦ ફૂટ પહોળું અને ૩૬ ફૂટ ઊંચું; શિખર અને મંડપ પછીથી ઈંટ-ચૂનાથી ફરી બંધાયાં.",
+          "en": "It is 57 ft long, 30 ft wide and 36 ft high; the spire and hall were later rebuilt in brick and mortar."
+        }
+      ],
+      "plLinks": [
+        "pl-polo-forest",
+        "shamlaji"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-khedbrahma-f7d80cc781.jpg",
+      "imageDescription": {
+        "en": "Brahma Temple, Khedbrahma",
+        "gu": "ખેડબ્રહ્મા બ્રહ્મા મંદિર"
+      }
+    },
+    {
+      "id": "pl-siddhpur",
+      "category": "places",
+      "title": {
+        "gu": "સિદ્ધપુર",
+        "en": "Siddhpur"
+      },
+      "location": {
+        "gu": "સિદ્ધપુર, પાટણ જિલ્લો",
+        "en": "Siddhpur, Patan district"
+      },
+      "about": {
+        "gu": "સરસ્વતી નદીના કાંઠે ઐતિહાસિક નગર. આશરે ૧૧૪૦માં મંદિર પૂરું થતાં જયસિંહ સિદ્ધરાજે તેને રાજધાની બનાવ્યું. વોરા વેપારીઓની લાકડાની, નકશીદાર હવેલીઓ નગરની ઓળખ છે.",
+        "en": "A historic town on the Saraswati. When the temple was finished around 1140, Jayasimha Siddharaja consecrated it and made the town his capital. The carved wooden mansions of the Vora merchants are its signature."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Siddhpur",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AA%BF%E0%AA%A6%E0%AB%8D%E0%AA%A7%E0%AA%AA%E0%AB%81%E0%AA%B0",
+        "Photo: Nizil Shah, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Rudra_Mahalaya_Temple_in_Siddhpur_06.jpg"
+      ],
+      "mapQuery": "Siddhpur, Siddhpur, Gujarat",
+      "plKind": "pilgrim",
+      "plCity": {
+        "gu": "સિદ્ધપુર",
+        "en": "Siddhpur"
+      },
+      "plDistrict": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.9167,
+      "plLng": 72.3833,
+      "plThings": [
+        {
+          "gu": "વોરવાડની હવેલીઓ: ઝરૂખા, નકશીદાર થાંભલા અને ઢળતાં છાપરાં",
+          "en": "The Vorwad mansions, with balconies, carved pilasters and gabled roofs"
+        },
+        {
+          "gu": "રુદ્ર મહાલયના અવશેષ",
+          "en": "The ruins of the Rudra Mahalaya"
+        }
+      ],
+      "plLinks": [
+        "rudra-mahalaya",
+        "rani-ki-vav",
+        "pl-unjha"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-siddhpur-95c5629ef5.jpg",
+      "imageDescription": {
+        "en": "Siddhpur",
+        "gu": "સિદ્ધપુર"
+      }
+    },
+    {
+      "id": "pl-kumbharia",
+      "category": "places",
+      "title": {
+        "gu": "કુંભારિયા જૈન મંદિરો",
+        "en": "Kumbharia Jain Temples"
+      },
+      "location": {
+        "gu": "કુંભારિયા, અંબાજી પાસે, બનાસકાંઠા જિલ્લો",
+        "en": "Kumbhariya, near Ambaji, Banaskantha district"
+      },
+      "about": {
+        "gu": "ચૌલુક્ય કાળમાં ૧૦૬૨થી ૧૨૩૧ વચ્ચે બંધાયેલાં પાંચ જૈન મંદિરો, ઝીણી કોતરણી માટે જાણીતાં.",
+        "en": "Five Jain temples built between 1062 and 1231 under the Chaulukyas, known for their fine carving."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Kumbharia_Jain_temples",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%81%E0%AA%82%E0%AA%AD%E0%AA%BE%E0%AA%B0%E0%AA%BF%E0%AA%AF%E0%AA%BE_%E0%AA%9C%E0%AB%88%E0%AA%A8_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0%E0%AB%8B",
+        "Photo: Ms Sarah Welch, CC0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Kumbhariya_Jain_Derasar_complex,_Ambaji_Gujarat_240.jpg"
+      ],
+      "mapQuery": "Kumbharia Jain Temples, Kumbhariya, near Ambaji, Gujarat",
+      "plKind": "pilgrim",
+      "plCity": {
+        "gu": "કુંભારિયા, અંબાજી પાસે",
+        "en": "Kumbhariya, near Ambaji"
+      },
+      "plDistrict": {
+        "gu": "બનાસકાંઠા",
+        "en": "Banaskantha"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 24.32417,
+      "plLng": 72.86278,
+      "plThings": [
+        {
+          "gu": "મહાવીર મંદિર (૧૦૬૨)",
+          "en": "The Mahavira temple (1062)"
+        },
+        {
+          "gu": "શાંતિનાથ મંદિર (૧૦૮૨)",
+          "en": "The Shantinath temple (1082)"
+        },
+        {
+          "gu": "પાર્શ્વનાથ મંદિર (૧૦૯૪), જયસિંહ સિદ્ધરાજે બંધાવેલું",
+          "en": "The Parshvanath temple (1094), built by Jayasimha Siddharaja"
+        },
+        {
+          "gu": "નેમિનાથ મંદિર (૧૧૩૬)",
+          "en": "The Neminath temple (1136)"
+        },
+        {
+          "gu": "સંભવનાથ મંદિર (૧૨૩૧)",
+          "en": "The Sambhavanath temple (1231)"
+        }
+      ],
+      "plStories": [
+        {
+          "gu": "કહેવાય છે કે અહીં ક્યારેક ૩૬૦ મંદિર હતાં, જેમાંથી પાંચ જ બચ્યાં.",
+          "en": "It is said 360 temples once stood here, of which only five remain."
+        }
+      ],
+      "plLinks": [
+        "pl-ambaji",
+        "taranga"
+      ],
+      "plMotif": "temple",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-kumbharia-beafd24e47.jpg",
+      "imageDescription": {
+        "en": "Kumbharia Jain Temples",
+        "gu": "કુંભારિયા જૈન મંદિરો"
+      }
+    },
+    {
+      "id": "pl-gandhinagar",
+      "category": "places",
+      "title": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "location": {
+        "gu": "ગાંધીનગર, ગાંધીનગર જિલ્લો",
+        "en": "Gandhinagar, Gandhinagar district"
+      },
+      "about": {
+        "gu": "ગુજરાતની રાજધાની, સાબરમતીના પશ્ચિમ કાંઠે, અમદાવાદથી આશરે ૨૩ કિ.મી. ઉત્તરે. તેને સંપૂર્ણ ભારતીય યોજના બનાવવાનો નિર્ધાર હતો.",
+        "en": "Gujarat's capital, on the west bank of the Sabarmati, about 23 km north of Ahmedabad, planned from the start as a wholly Indian enterprise."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Gandhinagar",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AA%BE%E0%AA%82%E0%AA%A7%E0%AB%80%E0%AA%A8%E0%AA%97%E0%AA%B0",
+        "Photo: Harsh4101991, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Akshardham_Gandhinagar_Gujarat.jpg"
+      ],
+      "mapQuery": "Gandhinagar, Gandhinagar, Gujarat",
+      "plKind": "city",
+      "plCity": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "plDistrict": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.223,
+      "plLng": 72.65,
+      "plLinks": [
+        "pl-akshardham",
+        "pl-mahatma-mandir",
+        "pl-indroda",
+        "adalaj-vav"
+      ],
+      "plMotif": "city",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-akshardham-a82133cf14.jpg",
+      "imageDescription": {
+        "en": "Gandhinagar",
+        "gu": "ગાંધીનગર"
+      }
+    },
+    {
+      "id": "pl-patan",
+      "category": "places",
+      "title": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "location": {
+        "gu": "પાટણ, પાટણ જિલ્લો",
+        "en": "Patan, Patan district"
+      },
+      "about": {
+        "gu": "સરસ્વતી નદીના કાંઠે મધ્યકાળની ચાવડા અને ચૌલુક્ય રાજધાની. ચાવડા રાજા વનરાજે ૨૮ માર્ચ ૭૪૬ના રોજ \"અણહિલપાટક\" નામે વસાવ્યું.",
+        "en": "The medieval capital of the Chavdas and Chaulukyas, on the Saraswati, founded by the Chavda king Vanraj on 28 March 746 as Anahilapataka."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Patan%2C_Gujarat",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AA%BE%E0%AA%9F%E0%AA%A3",
+        "Photo: Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Rani_ki_vav_02.jpg"
+      ],
+      "mapQuery": "Patan, Patan, Gujarat",
+      "plKind": "city",
+      "plCity": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "plDistrict": {
+        "gu": "પાટણ",
+        "en": "Patan"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.85,
+      "plLng": 72.125,
+      "plThings": [
+        {
+          "gu": "પંચાસરા પાર્શ્વનાથ જૈન મંદિર",
+          "en": "The Panchasara Parshvanath Jain temple"
+        },
+        {
+          "gu": "પટોળાં: એક સાડી બનતાં ૪થી ૬ મહિના લાગે",
+          "en": "Patola saris, each taking 4 to 6 months to weave"
+        }
+      ],
+      "plLinks": [
+        "rani-ki-vav",
+        "sahastralinga-talav",
+        "pl-siddhpur"
+      ],
+      "plMotif": "city",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-patan-16068dc3c2.jpg",
+      "imageDescription": {
+        "en": "Patan",
+        "gu": "પાટણ"
+      }
+    },
+    {
+      "id": "pl-indroda",
+      "category": "places",
+      "title": {
+        "gu": "ઈન્દ્રોડા ડાયનાસોર અને અશ્મિ ઉદ્યાન",
+        "en": "Indroda Dinosaur and Fossil Park"
+      },
+      "location": {
+        "gu": "ગાંધીનગર, ગાંધીનગર જિલ્લો",
+        "en": "Gandhinagar, Gandhinagar district"
+      },
+      "about": {
+        "gu": "ગાંધીનગરનો ૪૨૮ હેક્ટરનો ઉદ્યાન, ડાયનાસોરનાં અશ્મિ અને પથ્થર બનેલાં ઈંડાં સાથે. \"ભારતનો જુરાસિક પાર્ક\" કહેવાય છે. જિઓલૉજિકલ સર્વે ઑફ ઇન્ડિયાએ સ્થાપ્યો.",
+        "en": "A 428-hectare park in Gandhinagar with dinosaur fossils and petrified eggs, called \"India's Jurassic Park\", set up by the Geological Survey of India."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Indroda_Dinosaur_and_Fossil_Park",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%88%E0%AA%82%E0%AA%A6%E0%AB%8D%E0%AA%B0%E0%AB%8B%E0%AA%A1%E0%AA%BE_%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AA%95%E0%AB%83%E0%AA%A4%E0%AA%BF_%E0%AA%B6%E0%AA%BF%E0%AA%95%E0%AB%8D%E0%AA%B7%E0%AA%A3_%E0%AA%85%E0%AA%AD%E0%AA%AF%E0%AA%BE%E0%AA%B0%E0%AA%A3%E0%AB%8D%E0%AA%AF",
+        "Photo: FabSubeject, CC BY-SA 3.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Dinosaur_and_Fossil_Park.jpg"
+      ],
+      "mapQuery": "Indroda Dinosaur and Fossil Park, Gandhinagar, Gujarat",
+      "plKind": "garden",
+      "plCity": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "plDistrict": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.192,
+      "plLng": 72.648,
+      "plArea": 4.28,
+      "plFacts": [
+        {
+          "gu": "ઈંડાં અને અશ્મિ બાલાસિનોરના રૈયોલીથી આવ્યાં છે: દુનિયાનું ત્રીજું સૌથી મોટું ડાયનાસોર અશ્મિ સ્થળ.",
+          "en": "The eggs and fossils come from Raiyoli, Balasinor, the world's third-largest dinosaur fossil site."
+        },
+        {
+          "gu": "આ માનવસર્જિત ઉદ્યાન છે, ડાયનાસોરનું મૂળ માળાનું સ્થળ નથી.",
+          "en": "It is a man-made park, not the place where the dinosaurs nested."
+        }
+      ],
+      "plLinks": [
+        "pl-gandhinagar",
+        "pl-akshardham"
+      ],
+      "plMotif": "garden",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-indroda-9ddd15ad2a.jpg",
+      "imageDescription": {
+        "en": "Indroda Dinosaur and Fossil Park",
+        "gu": "ઈન્દ્રોડા ડાયનાસોર અને અશ્મિ ઉદ્યાન"
+      }
+    },
+    {
+      "id": "pl-mahatma-mandir",
+      "category": "places",
+      "title": {
+        "gu": "મહાત્મા મંદિર",
+        "en": "Mahatma Mandir"
+      },
+      "location": {
+        "gu": "સેક્ટર ૧૩, ગાંધીનગર, ગાંધીનગર જિલ્લો",
+        "en": "Sector 13, Gandhinagar, Gandhinagar district"
+      },
+      "about": {
+        "gu": "ગાંધીજીના જીવન અને વિચારથી પ્રેરિત, ૩૪ એકરનું સંમેલન અને પ્રદર્શન કેન્દ્ર: ભારતનાં સૌથી મોટાં સંમેલન કેન્દ્રમાંનું એક. અહીં વાઇબ્રન્ટ ગુજરાત સમિટ ભરાય છે.",
+        "en": "A 34-acre convention and exhibition centre inspired by Gandhi's life and thought, one of India's largest, where the Vibrant Gujarat summits are held."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Mahatma_Mandir",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%B9%E0%AA%BE%E0%AA%A4%E0%AB%8D%E0%AA%AE%E0%AA%BE_%E0%AA%AE%E0%AA%82%E0%AA%A6%E0%AA%BF%E0%AA%B0",
+        "Photo: 92saeedshaikh, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Mahatma_Mandir-Gandhinagar.jpg"
+      ],
+      "mapQuery": "Mahatma Mandir, Sector 13, Gandhinagar, Gujarat",
+      "plKind": "landmark",
+      "plCity": {
+        "gu": "સેક્ટર ૧૩, ગાંધીનગર",
+        "en": "Sector 13, Gandhinagar"
+      },
+      "plDistrict": {
+        "gu": "ગાંધીનગર",
+        "en": "Gandhinagar"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.23056,
+      "plLng": 72.63417,
+      "plThings": [
+        {
+          "gu": "દાંડીકૂચની યાદમાં ઝૂલતો પુલ",
+          "en": "A suspension bridge in memory of the Dandi March"
+        }
+      ],
+      "plLinks": [
+        "dandi",
+        "pl-gandhinagar"
+      ],
+      "plMotif": "landmark",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-mahatma-mandir-8c86611013.jpg",
+      "imageDescription": {
+        "en": "Mahatma Mandir",
+        "gu": "મહાત્મા મંદિર"
+      }
+    },
+    {
+      "id": "pl-punsari",
+      "category": "places",
+      "title": {
+        "gu": "પુંસરી",
+        "en": "Punsari"
+      },
+      "location": {
+        "gu": "પુંસરી, તલોદ, સાબરકાંઠા જિલ્લો",
+        "en": "Punsari, Talod, Sabarkantha district"
+      },
+      "about": {
+        "gu": "ગાંધીનગરથી આશરે ૮૦ કિ.મી.નું ગામ, પંચાયતના કામથી આધુનિક ગામ તરીકે જાણીતું. ડેરી મુખ્ય ધંધો.",
+        "en": "A village about 80 km from Gandhinagar, known for how its panchayat transformed it. Dairy is the main work besides farming."
+      },
+      "references": [
+        "Wikipedia - https://en.wikipedia.org/wiki/Punsari",
+        "ગુજરાતી વિકિપીડિયા - https://gu.wikipedia.org/wiki/%E0%AA%AA%E0%AB%81%E0%AA%82%E0%AA%B8%E0%AA%B0%E0%AB%80_%28%E0%AA%A4%E0%AA%BE._%E0%AA%A4%E0%AA%B2%E0%AB%8B%E0%AA%A6%29",
+        "Photo: Snehrashmi, CC BY-SA 4.0, Wikimedia Commons - https://commons.wikimedia.org/wiki/File:Entrance_gate_of_Punsari_Village_-_Punsari_-_Sabarkantha_DSC001.jpg"
+      ],
+      "mapQuery": "Punsari, Punsari, Talod, Gujarat",
+      "plKind": "village",
+      "plCity": {
+        "gu": "પુંસરી, તલોદ",
+        "en": "Punsari, Talod"
+      },
+      "plDistrict": {
+        "gu": "સાબરકાંઠા",
+        "en": "Sabarkantha"
+      },
+      "plRegion": "northGujarat",
+      "plLat": 23.34985,
+      "plLng": 73.1368,
+      "plFacts": [
+        {
+          "gu": "નવેમ્બર ૨૦૧૧માં તેને ગુજરાતની શ્રેષ્ઠ ગ્રામ પંચાયતનો પુરસ્કાર મળ્યો.",
+          "en": "In November 2011 it won the award for the best gram panchayat in Gujarat."
+        }
+      ],
+      "plMotif": "village",
+      "imageUrl": "https://gujarat-safar-media.web.app/images/pl-punsari-73956b6f06.jpg",
+      "imageDescription": {
+        "en": "Punsari",
+        "gu": "પુંસરી"
+      }
+    }
+  ]
+}
