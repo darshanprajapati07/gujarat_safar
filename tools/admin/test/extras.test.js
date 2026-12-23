@@ -73,11 +73,16 @@ test('the drafts in the repository are valid, with a source for each item', () =
   const fs = require('node:fs');
   const path = require('node:path');
   const { parseBundle } = require('../src/validate');
+  const { SCHEMAS } = require('../src/schema');
   const dir = path.join(__dirname, '..', 'drafts');
   for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
     const r = parseBundle(JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
     assert.deepEqual(r.errors, [], f);
-    for (const i of r.items) assert.ok(i.clean.references?.length, `${f}: ${i.key} has no source`);
+    for (const i of r.items) {
+      // Routes are built from published entries, which carry the sources.
+      if (SCHEMAS[i.collection].needsReferences === false) continue;
+      assert.ok(i.clean.references?.length, `${f}: ${i.key} has no source`);
+    }
   }
 });
 

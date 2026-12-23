@@ -53,7 +53,7 @@ void main() {
     expect(find.text('વાર્તાઓ ભેગી થઈ રહી છે'), findsOneWidget);
     expect(find.text('હસ્તકલા'), findsOneWidget);
     expect(find.text('સ્થાનિક વસ્તુઓ'), findsOneWidget);
-    expect(find.text('તમારી ગુજરાત સફર'), findsOneWidget);
+    expect(find.text('તમારી ગુજરાત યાત્રા'), findsOneWidget);
   });
 
   testWidgets('with content: shows the section and hides the empty state', (

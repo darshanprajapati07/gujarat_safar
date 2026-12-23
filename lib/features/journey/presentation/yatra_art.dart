@@ -7,8 +7,9 @@ import '../../../core/theme/app_colors.dart';
 
 /// The Yatra tab's painted scene: dusk over a hill temple, like the hill
 /// shrines of Gujarat that pilgrims climb on foot. The temple's flag (dhaja)
-/// waves, and diyas light up one by one along the path to the top.
-/// Still when the system asks for less motion.
+/// waves, and diyas light up one by one along the path to the top. It plays
+/// three times and then rests; it is still when the system asks for less
+/// motion.
 class GSYatraScene extends StatefulWidget {
   const GSYatraScene({super.key, this.height = 168});
 
@@ -24,6 +25,7 @@ class _GSYatraSceneState extends State<GSYatraScene>
     vsync: this,
     duration: const Duration(seconds: 6),
   );
+  bool _started = false;
 
   @override
   void didChangeDependencies() {
@@ -32,8 +34,10 @@ class _GSYatraSceneState extends State<GSYatraScene>
       _c
         ..stop()
         ..value = 1;
-    } else if (!_c.isAnimating) {
-      _c.repeat();
+    } else if (!_started) {
+      // Plays a few times, then rests with every diya lit.
+      _started = true;
+      _c.repeat(count: 3);
     }
   }
 

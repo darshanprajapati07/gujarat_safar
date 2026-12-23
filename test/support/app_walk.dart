@@ -57,10 +57,10 @@ Future<void> walkTheApp(WidgetTester tester) async {
   await tester.pumpAndSettle();
   expect(find.text('શ્રેણીઓ'), findsOneWidget);
 
-  // Journey, Saved, Profile.
-  await tester.tap(tab('સફર'));
+  // Yatra, Saved, Profile.
+  await tester.tap(tab('યાત્રા'));
   await tester.pumpAndSettle();
-  expect(find.bySemanticsLabel('પ્રદેશ: 0/6'), findsOneWidget);
+  expect(find.text('તમારી પહેલી યાત્રા ગોઠવો'), findsOneWidget);
 
   await tester.tap(tab('સાચવેલું'));
   await tester.pumpAndSettle();

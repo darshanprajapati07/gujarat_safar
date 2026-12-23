@@ -116,7 +116,7 @@ void main() {
     Future<void> see(String text) =>
         tester.scrollUntilVisible(find.text(text), 200, scrollable: list);
 
-    await see('0 / 6 પ્રદેશ શોધ્યા');
+    await see('હજી કોઈ યાત્રા નથી · હજી કોઈ મુલાકાત નથી');
     await see('1 વસ્તુ સાચવી');
     // Contact is disabled and says so.
     await see('સંપર્ક માહિતી ટૂંક સમયમાં ઉમેરાશે');
