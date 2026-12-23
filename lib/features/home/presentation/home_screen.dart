@@ -19,8 +19,9 @@ import '../../../core/widgets/gs_search_bar.dart';
 import '../../../core/widgets/gs_section_header.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/culture_category.dart';
-import '../../../models/region.dart';
 import '../../journey/application/journey_controller.dart';
+import '../../journey/application/visited_places_controller.dart';
+import '../../trips/application/trips_controller.dart';
 import '../../profile/application/user_profile_providers.dart';
 import '../application/home_providers.dart';
 import '../domain/home_content.dart';
@@ -351,10 +352,11 @@ class _JourneyCard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context);
-    final int explored = ref.watch(exploredRegionsProvider).length;
-    final String body = explored == 0
+    final int trips = ref.watch(tripsProvider).length;
+    final int visited = ref.watch(visitedPlacesProvider).length;
+    final String body = trips == 0 && visited == 0
         ? l10n.homeJourneyBody
-        : l10n.journeyProgress(explored, Region.values.length);
+        : l10n.yatraHomeStats(trips, visited);
     return Container(
       padding: const EdgeInsets.all(AppSpacing.lg),
       foregroundDecoration: const _StitchDecoration(),

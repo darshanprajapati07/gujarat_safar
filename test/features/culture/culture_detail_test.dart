@@ -4,7 +4,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
 import 'package:gujarat_safar/core/theme/app_theme.dart';
 import 'package:gujarat_safar/core/utils/content_policy.dart';
+
 import '../../support/fixtures/test_culture_item.dart';
+
 import 'package:gujarat_safar/features/culture/application/culture_providers.dart';
 import 'package:gujarat_safar/features/culture/domain/culture_repository.dart';
 import 'package:gujarat_safar/features/culture/presentation/culture_detail_screen.dart';

@@ -6,9 +6,11 @@ import 'package:gujarat_safar/core/widgets/video/gs_video_section.dart';
 import 'package:gujarat_safar/core/theme/app_theme.dart';
 import 'package:gujarat_safar/core/utils/content_policy.dart';
 import 'package:gujarat_safar/core/utils/video_source.dart';
+
 import '../../support/fixtures/test_culture_item.dart';
 import '../../support/fixtures/test_story_item.dart';
 import '../../support/fixtures/test_video_item.dart';
+
 import 'package:gujarat_safar/features/culture/presentation/culture_detail_view.dart';
 import 'package:gujarat_safar/features/stories/application/story_providers.dart';
 import 'package:gujarat_safar/features/stories/domain/story_repository.dart';

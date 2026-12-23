@@ -12,15 +12,14 @@ import '../../../core/theme/app_text_styles.dart';
 import '../../../core/widgets/gs_medallion.dart';
 import '../../sync/application/library_sync_controller.dart';
 import '../../../l10n/app_localizations.dart';
-import '../../../models/region.dart';
 import '../../auth/application/auth_controller.dart';
-import '../../journey/application/journey_controller.dart';
 import '../../saved/application/saved_items_provider.dart';
 import '../application/profile_name_controller.dart';
 import 'widgets/profile_row.dart';
 import 'widgets/profile_header.dart';
 import '../../auth/presentation/widgets/auth_widgets.dart';
 import '../../journey/application/visited_places_controller.dart';
+import '../../trips/application/trips_controller.dart';
 import '../application/user_profile_providers.dart';
 import '../domain/user_profile.dart';
 import '../../../core/widgets/motifs/toran.dart';
@@ -167,7 +166,7 @@ class ProfileScreen extends ConsumerWidget {
     );
     final UserProfile? profile = profileState.value;
 
-    final int explored = ref.watch(exploredRegionsProvider).length;
+    final int trips = ref.watch(tripsProvider).length;
     final int saved = ref.watch(savedItemsProvider).length;
     final int visited = ref.watch(visitedPlacesProvider).length;
 
@@ -207,7 +206,7 @@ class ProfileScreen extends ConsumerWidget {
             ],
           ],
           const SizedBox(height: AppSpacing.md),
-          _StatsRow(explored: explored, saved: saved, visited: visited),
+          _StatsRow(trips: trips, saved: saved, visited: visited),
           if (profile != null) ...<Widget>[
             const SizedBox(height: AppSpacing.lg),
             ProfileDetailsCard(profile: profile, email: user?.email),
@@ -218,8 +217,8 @@ class ProfileScreen extends ConsumerWidget {
             rows: <Widget>[
               ProfileRow(
                 icon: Icons.route_outlined,
-                title: l10n.homeJourneyTitle,
-                subtitle: l10n.journeyProgress(explored, Region.values.length),
+                title: l10n.yatraTitle,
+                subtitle: l10n.yatraHomeStats(trips, visited),
                 onTap: () => context.go(AppRoutes.journey),
               ),
               ProfileRow(
@@ -492,12 +491,12 @@ class _CompleteProfileCard extends StatelessWidget {
 
 class _StatsRow extends StatelessWidget {
   const _StatsRow({
-    required this.explored,
+    required this.trips,
     required this.saved,
     required this.visited,
   });
 
-  final int explored;
+  final int trips;
   final int saved;
   final int visited;
 
@@ -545,9 +544,9 @@ class _StatsRow extends StatelessWidget {
     return Row(
       children: <Widget>[
         tile(
-          explored,
-          l10n.profileStatRegions,
-          Icons.map_outlined,
+          trips,
+          l10n.profileStatTrips,
+          Icons.luggage_outlined,
           () => context.go(AppRoutes.journey),
         ),
         const SizedBox(width: AppSpacing.xs),

@@ -103,19 +103,27 @@ String tripShareText(BuildContext context, Trip t) {
   return b.toString();
 }
 
-/// Asks for a trip name; null when cancelled.
-Future<String?> askTripName(BuildContext context, {String? initial}) =>
-    showDialog<String>(
-      context: context,
-      builder: (BuildContext context) => _TripNameDialog(initial: initial),
-    );
+/// Asks for a trip name; null when cancelled. [initial] renames a trip;
+/// [suggested] fills in a name for a new one.
+Future<String?> askTripName(
+  BuildContext context, {
+  String? initial,
+  String? suggested,
+}) => showDialog<String>(
+  context: context,
+  builder: (BuildContext context) =>
+      _TripNameDialog(initial: initial, suggested: suggested),
+);
 
 /// Owns its text field, so the field lives until the dialog has closed.
 class _TripNameDialog extends StatefulWidget {
-  const _TripNameDialog({this.initial});
+  const _TripNameDialog({this.initial, this.suggested});
 
   /// Null when making a new trip.
   final String? initial;
+
+  /// The name offered for a new trip.
+  final String? suggested;
 
   @override
   State<_TripNameDialog> createState() => _TripNameDialogState();
@@ -128,7 +136,10 @@ class _TripNameDialogState extends State<_TripNameDialog> {
   void didChangeDependencies() {
     super.didChangeDependencies();
     _text ??= TextEditingController(
-      text: widget.initial ?? AppLocalizations.of(context).tripDefaultName,
+      text:
+          widget.initial ??
+          widget.suggested ??
+          AppLocalizations.of(context).tripDefaultName,
     );
   }
 

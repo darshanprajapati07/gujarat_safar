@@ -54,7 +54,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navExplore => 'Explore';
 
   @override
-  String get navJourney => 'Journey';
+  String get navJourney => 'Yatra';
 
   @override
   String get navSaved => 'Saved';
@@ -103,14 +103,14 @@ class AppLocalizationsEn extends AppLocalizations {
       'Crafts, artisans and stories from every corner of Gujarat are being added. Please check back soon.';
 
   @override
-  String get homeJourneyTitle => 'Your Gujarat journey';
+  String get homeJourneyTitle => 'Your Gujarat yatra';
 
   @override
   String get homeJourneyBody =>
-      'Your journey hasn\'t started yet. What you discover and save will appear here on your map.';
+      'Plan a trip day by day, pick a ready-made yatra, and keep the places you\'ve been in your diary.';
 
   @override
-  String get homeJourneyOpen => 'Open journey';
+  String get homeJourneyOpen => 'Open Yatra';
 
   @override
   String get homeLoadError => 'Couldn\'t load content';
@@ -462,7 +462,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get journeyClearBody =>
-      'This removes your history of opened pages and regions, so passport stamps and points go down too. Saved items, places you\'ve visited and trips stay.';
+      'This removes your history of opened pages (Home\'s “recently viewed”). Your trips, want-to-go list, visits, diary and passport stay.';
 
   @override
   String get journeyClearConfirm => 'Clear';
@@ -6968,4 +6968,232 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get regionFactsTitle => 'Did you know?';
+
+  @override
+  String get yatraTitle => 'Yatra';
+
+  @override
+  String get yatraSubtitle =>
+      'Plan where to go in Gujarat, and keep your travels.';
+
+  @override
+  String get yatraPrivacy =>
+      'Your trips, want-to-go list, visits and diary are kept on this phone. Sign in to back them up (photos stay on the phone).';
+
+  @override
+  String get yatraPrivacyBackedUp =>
+      'Your trips, want-to-go list, visits and diary notes are backed up to your account. Diary photos stay on this phone only.';
+
+  @override
+  String get yatraStartTitle => 'Plan your first yatra';
+
+  @override
+  String get yatraNoDate => 'Your next trip has no dates yet';
+
+  @override
+  String get yatraStartBody =>
+      'Plan places day by day, start from a ready-made yatra below, or keep the places you want to see on a list.';
+
+  @override
+  String get yatraBrowsePlaces => 'Browse places';
+
+  @override
+  String get yatraNextTrip => 'NEXT TRIP';
+
+  @override
+  String yatraMyTrips(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'My trips ($count)',
+      one: 'My trip',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get yatraAllTrips => 'All trips';
+
+  @override
+  String get yatraThisMonth => 'This month in Gujarat';
+
+  @override
+  String get yatraAllFestivals => 'All festivals';
+
+  @override
+  String get yatraThisMonthNote =>
+      'Fairs and festivals this month and next. Festivals that follow the tithi move to a different date each year.';
+
+  @override
+  String get yatraWishTripName => 'My want-to-go list';
+
+  @override
+  String yatraWantTitle(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Want to go ($count)',
+      zero: 'Want to go',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get yatraWantEmpty =>
+      'Tap “Want to go” on any place or heritage page and it comes here.';
+
+  @override
+  String get yatraWantNote =>
+      'After your visit, tap “I\'ve been here” on the place and it moves to your diary.';
+
+  @override
+  String get yatraWantRemove => 'Remove from the list';
+
+  @override
+  String get yatraWantMakeTrip => 'Make a trip from this list';
+
+  @override
+  String yatraBeenTitle(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Been there ($count)',
+      zero: 'Been there',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String yatraBeenRegions(int done, int total) {
+    return 'Visited in $done of $total regions';
+  }
+
+  @override
+  String get yatraMapNote =>
+      'A hand-made, artistic map: shapes and borders are approximate and not to scale. Regions you\'ve visited are joined by a thread. Tap a region to see it.';
+
+  @override
+  String get yatraBeenEmpty =>
+      'When you visit a place, tap “I\'ve been here” on its page. Your diary grows here: add your own photo and a note, and your passport gets a stamp.';
+
+  @override
+  String get yatraDiaryOpen => 'Open the diary';
+
+  @override
+  String yatraHomeStats(int trips, int visits) {
+    String _temp0 = intl.Intl.pluralLogic(
+      trips,
+      locale: localeName,
+      other: '$trips trips',
+      one: '1 trip',
+      zero: 'No trips yet',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      visits,
+      locale: localeName,
+      other: '$visits places visited',
+      one: '1 place visited',
+      zero: 'no places visited yet',
+    );
+    return '$_temp0 · $_temp1';
+  }
+
+  @override
+  String get profileStatTrips => 'Trips';
+
+  @override
+  String get yatraDiaryNoPhoto => 'No photo was added';
+
+  @override
+  String get yatraDiarySaved => 'Saved in your diary';
+
+  @override
+  String get yatraRemoveVisitTitle => 'Remove this visit?';
+
+  @override
+  String get yatraRemoveVisitBody =>
+      'The place leaves “Been there”, together with its note, photo and passport stamp.';
+
+  @override
+  String get yatraRemoveVisit => 'Remove visit';
+
+  @override
+  String get yatraDiaryTitle => 'YATRA DIARY';
+
+  @override
+  String get yatraDiaryPhotoHint => 'Add a photo of your own here';
+
+  @override
+  String get yatraDiaryGallery => 'From gallery';
+
+  @override
+  String get yatraDiaryCamera => 'Take a photo';
+
+  @override
+  String get yatraDiaryRemovePhoto => 'Remove photo';
+
+  @override
+  String get yatraDiaryNote => 'My note';
+
+  @override
+  String get yatraDiaryNoteHint =>
+      'Who you went with, what you liked, what you ate…';
+
+  @override
+  String get yatraDiarySave => 'Save';
+
+  @override
+  String get yatraDiaryOpenPlace => 'Place page';
+
+  @override
+  String get yatraDiaryPrivacy =>
+      'The photo stays on this phone only and is never uploaded.';
+
+  @override
+  String yatraWantFull(int count) {
+    return 'The list is full ($count places). Remove one and try again.';
+  }
+
+  @override
+  String get yatraWantRemoved => 'Removed from Want to go';
+
+  @override
+  String get yatraWantAdded => 'Added to Want to go. See it on the Yatra tab.';
+
+  @override
+  String get yatraWantOn => 'Want to go ✓';
+
+  @override
+  String get yatraWantMark => 'Want to go';
+
+  @override
+  String get passportEntryVisits => 'A stamp for every place you visit';
+
+  @override
+  String passportShareVisits(int visits, int regions, String names) {
+    return 'My Gujarat Safar passport: $visits places visited, in $regions of 6 regions. $names';
+  }
+
+  @override
+  String get passportEmptyVisits =>
+      'Your passport is still empty. Visit a place in Gujarat and tap “I\'ve been here” on its page to get your first stamp.';
+
+  @override
+  String get passportPlanYatra => 'Plan a yatra';
+
+  @override
+  String get passportNoteVisits =>
+      'Every stamp is a real visit: only places marked “I\'ve been here”. Opening pages in the app earns nothing. A region\'s visa is stamped on the day of your first visit there.';
+
+  @override
+  String get msTenVisits => '10 places visited';
+
+  @override
+  String get msTwentyFiveVisits => '25 places visited';
+
+  @override
+  String get msThreeVisitRegions => 'Visited 3 regions';
+
+  @override
+  String get msAllVisitRegions => 'All of Gujarat: visited all 6 regions';
 }

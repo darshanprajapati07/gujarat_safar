@@ -1,34 +1,16 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
-import 'package:gujarat_safar/features/journey/domain/traveller_level.dart';
-import 'package:gujarat_safar/features/passport/domain/passport.dart';
 import 'package:gujarat_safar/features/trips/application/trips_controller.dart';
 import 'package:gujarat_safar/features/trips/presentation/region_trip_card.dart';
 import 'package:gujarat_safar/features/trips/presentation/trip_helpers.dart';
 import 'package:gujarat_safar/l10n/app_localizations_en.dart';
 import 'package:gujarat_safar/models/featured_item.dart';
-import 'package:gujarat_safar/models/journey_entry.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:gujarat_safar/models/trip.dart';
-import 'package:gujarat_safar/models/visited_place.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 // Test data only: nothing here names a real craft, place or person.
-JourneyEntry _e(JourneyKind k, String id, {String? cat}) => JourneyEntry(
-  kind: k,
-  id: id,
-  title: k == JourneyKind.region ? null : LocalizedText(gu: 'ટ-$id'),
-  category: cat,
-  visitedAt: DateTime(2026, 12, 1),
-);
-
-VisitedPlace _v(String id) => VisitedPlace(
-  id: id,
-  title: LocalizedText(gu: 'સ્થળ $id'),
-  visitedOn: DateTime(2026, 12, 2),
-);
-
 TripStop _s(String id, {String? img}) => TripStop(
   kind: TripStopKind.culture,
   id: id,
@@ -37,54 +19,6 @@ TripStop _s(String id, {String? img}) => TripStop(
 );
 
 void main() {
-  group('traveller level', () {
-    test('a new user is level 1 with no points', () {
-      final TravellerProgress p = TravellerProgress.from(
-        Passport.from(const <JourneyEntry>[], const <VisitedPlace>[]),
-      );
-      expect(p.points, 0);
-      expect(p.level, 0);
-      expect(p.toNext, 5);
-      expect(p.levelFraction, 0);
-    });
-
-    test('regions, categories, visits and pages add up', () {
-      final TravellerProgress p = TravellerProgress.from(
-        Passport.from(
-          <JourneyEntry>[
-            _e(JourneyKind.region, 'kutch'),
-            _e(JourneyKind.region, 'saurashtra'),
-            _e(JourneyKind.culture, 'c1', cat: 'crafts'),
-            _e(JourneyKind.culture, 'c2', cat: 'crafts'),
-            _e(JourneyKind.culture, 'c3', cat: 'food'),
-            _e(JourneyKind.artisan, 'a1'),
-          ],
-          <VisitedPlace>[_v('p1')],
-        ),
-      );
-      // 2 regions × 3 + 2 categories × 2 + 1 visit × 4 + 3 traditions
-      // + 1 artisan + 1 tradition stamp for the visit.
-      expect(p.regions, 2);
-      expect(p.categories, 2);
-      expect(p.visits, 1);
-      expect(p.points, 6 + 4 + 4 + 3 + 1);
-      expect(p.level, 2); // 15+ points
-      expect(p.toNext, 30 - p.points);
-    });
-
-    test('the top level has nothing left to reach', () {
-      final TravellerProgress p = TravellerProgress.from(
-        Passport.from(const <JourneyEntry>[], <VisitedPlace>[
-          for (int i = 0; i < 25; i++) _v('p$i'),
-        ]),
-      );
-      expect(p.points, greaterThanOrEqualTo(80));
-      expect(p.isTop, isTrue);
-      expect(p.toNext, 0);
-      expect(p.levelFraction, 1);
-    });
-  });
-
   group('trip countdown', () {
     final Trip trip = Trip(
       id: 't',

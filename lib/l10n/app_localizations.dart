@@ -179,7 +179,7 @@ abstract class AppLocalizations {
   /// No description provided for @navJourney.
   ///
   /// In gu, this message translates to:
-  /// **'સફર'**
+  /// **'યાત્રા'**
   String get navJourney;
 
   /// No description provided for @navSaved.
@@ -275,19 +275,19 @@ abstract class AppLocalizations {
   /// No description provided for @homeJourneyTitle.
   ///
   /// In gu, this message translates to:
-  /// **'તમારી ગુજરાત સફર'**
+  /// **'તમારી ગુજરાત યાત્રા'**
   String get homeJourneyTitle;
 
   /// No description provided for @homeJourneyBody.
   ///
   /// In gu, this message translates to:
-  /// **'તમારી સફર હજી શરૂ થઈ નથી. જે જુઓ અને સાચવો તે અહીં નકશા પર દેખાશે.'**
+  /// **'દિવસ પ્રમાણે યાત્રા ગોઠવો, તૈયાર યાત્રા પસંદ કરો, અને જ્યાં ગયા તે સ્થળો ડાયરીમાં સાચવો.'**
   String get homeJourneyBody;
 
   /// No description provided for @homeJourneyOpen.
   ///
   /// In gu, this message translates to:
-  /// **'સફર ખોલો'**
+  /// **'યાત્રા ખોલો'**
   String get homeJourneyOpen;
 
   /// No description provided for @homeLoadError.
@@ -929,7 +929,7 @@ abstract class AppLocalizations {
   /// No description provided for @journeyClearBody.
   ///
   /// In gu, this message translates to:
-  /// **'આ તમે ખોલેલાં પાનાં અને પ્રદેશોનો ઇતિહાસ કાઢી નાખશે, એટલે પાસપોર્ટના સિક્કા અને પોઇન્ટ પણ ઘટશે. સાચવેલી વસ્તુઓ, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ રહેશે.'**
+  /// **'આ તમે ખોલેલાં પાનાંનો ઇતિહાસ કાઢી નાખશે (હોમ પરના “તાજેતરમાં જોયેલું”). યાત્રાઓ, જવાની યાદી, મુલાકાતો, ડાયરી અને પાસપોર્ટ રહેશે.'**
   String get journeyClearBody;
 
   /// No description provided for @journeyClearConfirm.
@@ -2429,7 +2429,7 @@ abstract class AppLocalizations {
   /// No description provided for @passportStamps.
   ///
   /// In gu, this message translates to:
-  /// **'{count} સિક્કા'**
+  /// **'{count, plural, =1{1 સિક્કો} other{{count} સિક્કા}}'**
   String passportStamps(int count);
 
   /// No description provided for @passportEntrySubtitle.
@@ -12031,6 +12031,342 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'શું તમે જાણો છો?'**
   String get regionFactsTitle;
+
+  /// No description provided for @yatraTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા'**
+  String get yatraTitle;
+
+  /// No description provided for @yatraSubtitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતમાં ક્યાં જવું તે નક્કી કરો, અને તમારી મુસાફરી સાચવો.'**
+  String get yatraSubtitle;
+
+  /// No description provided for @yatraPrivacy.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રાઓ, જવાની યાદી, મુલાકાતો અને ડાયરી આ ફોનમાં રહે છે. સાઇન ઇન કરશો તો તેનો બેકઅપ પણ લેવાશે (ફોટા ફોનમાં જ રહે છે).'**
+  String get yatraPrivacy;
+
+  /// No description provided for @yatraPrivacyBackedUp.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રાઓ, જવાની યાદી, મુલાકાતો અને ડાયરીની નોંધોનો તમારા ખાતામાં બેકઅપ લેવાય છે. ડાયરીના ફોટા ફક્ત આ ફોનમાં રહે છે.'**
+  String get yatraPrivacyBackedUp;
+
+  /// No description provided for @yatraStartTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી પહેલી યાત્રા ગોઠવો'**
+  String get yatraStartTitle;
+
+  /// No description provided for @yatraNoDate.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી આગલી યાત્રાની તારીખ નક્કી નથી'**
+  String get yatraNoDate;
+
+  /// No description provided for @yatraStartBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ પ્રમાણે સ્થળો ગોઠવો, નીચેની તૈયાર યાત્રામાંથી એક પસંદ કરો, અથવા જ્યાં જવું છે તે સ્થળો યાદીમાં રાખો.'**
+  String get yatraStartBody;
+
+  /// No description provided for @yatraBrowsePlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળો જુઓ'**
+  String get yatraBrowsePlaces;
+
+  /// No description provided for @yatraNextTrip.
+  ///
+  /// In gu, this message translates to:
+  /// **'આગલી યાત્રા'**
+  String get yatraNextTrip;
+
+  /// No description provided for @yatraMyTrips.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =1{મારી યાત્રા} other{મારી યાત્રાઓ ({count})}}'**
+  String yatraMyTrips(int count);
+
+  /// No description provided for @yatraAllTrips.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધી યાત્રાઓ'**
+  String get yatraAllTrips;
+
+  /// No description provided for @yatraThisMonth.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મહિને ગુજરાતમાં'**
+  String get yatraThisMonth;
+
+  /// No description provided for @yatraAllFestivals.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધા તહેવાર'**
+  String get yatraAllFestivals;
+
+  /// No description provided for @yatraThisMonthNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મહિને અને આવતા મહિને આવતા મેળા અને તહેવાર. તિથિ પ્રમાણેના તહેવારોની તારીખ દર વર્ષે બદલાય છે.'**
+  String get yatraThisMonthNote;
+
+  /// No description provided for @yatraWishTripName.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી જવાની યાદી'**
+  String get yatraWishTripName;
+
+  /// No description provided for @yatraWantTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{જ્યાં જવું છે} other{જ્યાં જવું છે ({count})}}'**
+  String yatraWantTitle(int count);
+
+  /// No description provided for @yatraWantEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ પણ સ્થળ કે વારસાના પાના પર “જવું છે” દબાવો, તે અહીં આવશે.'**
+  String get yatraWantEmpty;
+
+  /// No description provided for @yatraWantNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાત લીધા પછી સ્થળ પર “મેં અહીં મુલાકાત લીધી છે” દબાવો, એટલે તે ડાયરીમાં જશે.'**
+  String get yatraWantNote;
+
+  /// No description provided for @yatraWantRemove.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદીમાંથી કાઢો'**
+  String get yatraWantRemove;
+
+  /// No description provided for @yatraWantMakeTrip.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાદીમાંથી યાત્રા બનાવો'**
+  String get yatraWantMakeTrip;
+
+  /// No description provided for @yatraBeenTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{જ્યાં ગયા છો} other{જ્યાં ગયા છો ({count})}}'**
+  String yatraBeenTitle(int count);
+
+  /// No description provided for @yatraBeenRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'{total}માંથી {done} પ્રદેશમાં મુલાકાત'**
+  String yatraBeenRegions(int done, int total);
+
+  /// No description provided for @yatraMapNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાથે બનાવેલો કલાત્મક નકશો: આકાર અને સરહદો અંદાજે છે, માપસર નથી. જ્યાં તમે ગયા છો તે પ્રદેશો દોરાથી જોડાય છે. પ્રદેશ જોવા તેને દબાવો.'**
+  String get yatraMapNote;
+
+  /// No description provided for @yatraBeenEmpty.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રવાસમાં કોઈ સ્થળ જુઓ ત્યારે તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો. અહીં તમારી ડાયરી બનશે: પોતાનો ફોટો અને નોંધ ઉમેરી શકશો, અને પાસપોર્ટમાં સિક્કો લાગશે.'**
+  String get yatraBeenEmpty;
+
+  /// No description provided for @yatraDiaryOpen.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાયરી ખોલો'**
+  String get yatraDiaryOpen;
+
+  /// No description provided for @yatraHomeStats.
+  ///
+  /// In gu, this message translates to:
+  /// **'{trips, plural, =0{હજી કોઈ યાત્રા નથી} =1{1 યાત્રા} other{{trips} યાત્રાઓ}} · {visits, plural, =0{હજી કોઈ મુલાકાત નથી} other{{visits} સ્થળોની મુલાકાત}}'**
+  String yatraHomeStats(int trips, int visits);
+
+  /// No description provided for @profileStatTrips.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા'**
+  String get profileStatTrips;
+
+  /// No description provided for @yatraDiaryNoPhoto.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોટો ઉમેરાયો નહીં'**
+  String get yatraDiaryNoPhoto;
+
+  /// No description provided for @yatraDiarySaved.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડાયરીમાં સાચવ્યું'**
+  String get yatraDiarySaved;
+
+  /// No description provided for @yatraRemoveVisitTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ મુલાકાત કાઢી નાખવી?'**
+  String get yatraRemoveVisitTitle;
+
+  /// No description provided for @yatraRemoveVisitBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ સ્થળ “જ્યાં ગયા છો”માંથી નીકળી જશે, અને તેની નોંધ, ફોટો અને પાસપોર્ટનો સિક્કો પણ.'**
+  String get yatraRemoveVisitBody;
+
+  /// No description provided for @yatraRemoveVisit.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાત કાઢો'**
+  String get yatraRemoveVisit;
+
+  /// No description provided for @yatraDiaryTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા ડાયરી'**
+  String get yatraDiaryTitle;
+
+  /// No description provided for @yatraDiaryPhotoHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીં તમારો પોતાનો ફોટો ઉમેરો'**
+  String get yatraDiaryPhotoHint;
+
+  /// No description provided for @yatraDiaryGallery.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગેલેરીમાંથી'**
+  String get yatraDiaryGallery;
+
+  /// No description provided for @yatraDiaryCamera.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોટો પાડો'**
+  String get yatraDiaryCamera;
+
+  /// No description provided for @yatraDiaryRemovePhoto.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોટો કાઢો'**
+  String get yatraDiaryRemovePhoto;
+
+  /// No description provided for @yatraDiaryNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી નોંધ'**
+  String get yatraDiaryNote;
+
+  /// No description provided for @yatraDiaryNoteHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોની સાથે ગયા, શું ગમ્યું, શું ખાધું…'**
+  String get yatraDiaryNoteHint;
+
+  /// No description provided for @yatraDiarySave.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવો'**
+  String get yatraDiarySave;
+
+  /// No description provided for @yatraDiaryOpenPlace.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળનું પાનું'**
+  String get yatraDiaryOpenPlace;
+
+  /// No description provided for @yatraDiaryPrivacy.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોટો ફક્ત આ ફોનમાં રહે છે અને ક્યાંય મોકલાતો નથી.'**
+  String get yatraDiaryPrivacy;
+
+  /// No description provided for @yatraWantFull.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદી ભરાઈ ગઈ છે ({count} સ્થળ). કોઈ સ્થળ કાઢીને ફરી પ્રયત્ન કરો.'**
+  String yatraWantFull(int count);
+
+  /// No description provided for @yatraWantRemoved.
+  ///
+  /// In gu, this message translates to:
+  /// **'“જવું છે” યાદીમાંથી કાઢ્યું'**
+  String get yatraWantRemoved;
+
+  /// No description provided for @yatraWantAdded.
+  ///
+  /// In gu, this message translates to:
+  /// **'“જવું છે” યાદીમાં ઉમેર્યું. યાત્રા ટૅબમાં જુઓ.'**
+  String get yatraWantAdded;
+
+  /// No description provided for @yatraWantOn.
+  ///
+  /// In gu, this message translates to:
+  /// **'જવું છે ✓'**
+  String get yatraWantOn;
+
+  /// No description provided for @yatraWantMark.
+  ///
+  /// In gu, this message translates to:
+  /// **'જવું છે'**
+  String get yatraWantMark;
+
+  /// No description provided for @passportEntryVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'જ્યાં ગયા છો તે દરેક સ્થળનો સિક્કો'**
+  String get passportEntryVisits;
+
+  /// No description provided for @passportShareVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારો ગુજરાત સફર પાસપોર્ટ: {visits} સ્થળોની મુલાકાત, 6માંથી {regions} પ્રદેશમાં. {names}'**
+  String passportShareVisits(int visits, int regions, String names);
+
+  /// No description provided for @passportEmptyVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાસપોર્ટ હજી ખાલી છે. ગુજરાતમાં કોઈ સ્થળની મુલાકાત લો અને તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો: પહેલો સિક્કો લાગશે.'**
+  String get passportEmptyVisits;
+
+  /// No description provided for @passportPlanYatra.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા ગોઠવો'**
+  String get passportPlanYatra;
+
+  /// No description provided for @passportNoteVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક સિક્કો એક સાચી મુલાકાત છે: ફક્ત “મેં અહીં મુલાકાત લીધી છે” દબાવેલાં સ્થળો. એપમાં પાનાં ખોલવાથી સિક્કો મળતો નથી. પ્રદેશનો વિઝા ત્યાંની પહેલી મુલાકાતના દિવસે લાગે છે.'**
+  String get passportNoteVisits;
+
+  /// No description provided for @msTenVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'10 સ્થળોની મુલાકાત'**
+  String get msTenVisits;
+
+  /// No description provided for @msTwentyFiveVisits.
+  ///
+  /// In gu, this message translates to:
+  /// **'25 સ્થળોની મુલાકાત'**
+  String get msTwentyFiveVisits;
+
+  /// No description provided for @msThreeVisitRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'3 પ્રદેશમાં મુલાકાત'**
+  String get msThreeVisitRegions;
+
+  /// No description provided for @msAllVisitRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખું ગુજરાત: 6 પ્રદેશમાં મુલાકાત'**
+  String get msAllVisitRegions;
 }
 
 class _AppLocalizationsDelegate

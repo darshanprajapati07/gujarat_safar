@@ -12,7 +12,8 @@ import 'package:gujarat_safar/features/home/domain/home_repository.dart';
 import 'package:gujarat_safar/features/home/presentation/home_screen.dart';
 import 'package:gujarat_safar/features/journey/application/journey_controller.dart';
 import 'package:gujarat_safar/features/journey/application/visited_places_controller.dart';
-import 'package:gujarat_safar/features/journey/presentation/journey_screen.dart';
+import 'package:gujarat_safar/features/journey/application/want_to_go_controller.dart';
+import 'package:gujarat_safar/features/journey/presentation/yatra_screen.dart';
 import 'package:gujarat_safar/l10n/app_localizations.dart';
 import 'package:gujarat_safar/models/culture_category.dart';
 import 'package:gujarat_safar/models/culture_item.dart';
@@ -64,6 +65,11 @@ Future<SharedPreferences> _pump(
         locale: const Locale('gu'),
         supportedLocales: AppLocalizations.supportedLocales,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
+        // The Yatra scene loops; tests settle with animations off.
+        builder: (BuildContext context, Widget? child) => MediaQuery(
+          data: MediaQuery.of(context).copyWith(disableAnimations: true),
+          child: child!,
+        ),
         home: Scaffold(body: home),
       ),
     ),
@@ -146,7 +152,7 @@ void main() {
     expect(find.text('મેં અહીં મુલાકાત લીધી છે'), findsOneWidget);
   });
 
-  testWidgets('marking a place shows the date and adds it to Journey', (
+  testWidgets('marking a place shows the date and adds it to Yatra', (
     tester,
   ) async {
     final SharedPreferences prefs = await _pump(
@@ -158,12 +164,12 @@ void main() {
     expect(find.textContaining('મુલાકાત લીધી ·'), findsOneWidget);
 
     final String stored = prefs.getString(VisitedPlacesController.storageKey)!;
-    await _pump(tester, const JourneyScreen(), <String, Object>{
+    await _pump(tester, const YatraScreen(), <String, Object>{
       VisitedPlacesController.storageKey: stored,
     });
-    expect(find.text('મેં મુલાકાત લીધેલાં સ્થળો'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('ટેસ્ટ સ્થળ'), 200);
+    expect(find.text('જ્યાં ગયા છો (1)'), findsOneWidget);
     expect(find.text('ટેસ્ટ સ્થળ'), findsOneWidget);
-    expect(find.bySemanticsLabel('મુલાકાતો: 1'), findsOneWidget);
   });
 
   testWidgets('tapping a visited place again removes it', (tester) async {
@@ -176,11 +182,39 @@ void main() {
     expect(find.text('મુલાકાત લીધેલાં સ્થળોમાંથી કાઢ્યું'), findsOneWidget);
   });
 
-  testWidgets('Journey explains how to add places when none are visited', (
+  testWidgets('Yatra explains how to add places when none are visited', (
     tester,
   ) async {
-    await _pump(tester, const JourneyScreen());
-    expect(find.textContaining('પ્રવાસ ડાયરીમાં ઉમેરાશે'), findsOneWidget);
+    await _pump(tester, const YatraScreen());
+    final Finder hint = find.textContaining('અહીં તમારી ડાયરી બનશે');
+    await tester.scrollUntilVisible(hint, 200);
+    expect(hint, findsOneWidget);
+  });
+
+  testWidgets('"Want to go" keeps a place until it is visited', (tester) async {
+    final SharedPreferences prefs = await _pump(
+      tester,
+      const CultureDetailView(item: _place),
+    );
+    await tester.tap(find.text('જવું છે'));
+    await tester.pumpAndSettle();
+    expect(find.text('જવું છે ✓'), findsOneWidget);
+    expect(
+      prefs.getString(WantToGoController.storageKey),
+      contains('test-place'),
+    );
+
+    // Marking the visit takes it off the list, and the button goes away.
+    await tester.tap(find.text('મેં અહીં મુલાકાત લીધી છે'));
+    await tester.pumpAndSettle();
+    expect(prefs.getString(WantToGoController.storageKey), isNull);
+    expect(find.text('જવું છે ✓'), findsNothing);
+    expect(find.text('જવું છે'), findsNothing);
+  });
+
+  testWidgets('crafts have no "Want to go"', (tester) async {
+    await _pump(tester, const CultureDetailView(item: _craft));
+    expect(find.text('જવું છે'), findsNothing);
   });
 
   testWidgets('Home lists recently discovered pages, not regions', (

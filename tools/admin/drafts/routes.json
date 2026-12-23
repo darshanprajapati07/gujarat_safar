@@ -1,0 +1,593 @@
+{
+ "_about": "Ready-made yatras for the Yatra tab, written on 23 Dec 2026 only from places and heritage sites already published in the app. Distances are straight lines between the map points of those entries, rounded to 5 km; roads are longer. Best seasons come from the entries (for example Gir and Dhordo months) or the general cool season. Prose written fresh.",
+ "routes": [
+  {
+   "id": "route-dwarka-somnath",
+   "title": {
+    "gu": "દ્વારકાથી સોમનાથ: દરિયાકાંઠાની યાત્રા",
+    "en": "Dwarka to Somnath along the coast"
+   },
+   "region": "saurashtra",
+   "summary": {
+    "gu": "સૌરાષ્ટ્રના પશ્ચિમ કાંઠે ત્રણ દિવસ: દ્વારકાધીશ, નાગેશ્વર અને બેટ દ્વારકા, શિવરાજપુરનો દરિયો, ગાંધીજીનું પોરબંદર, માધવપુર અને છેલ્લે સોમનાથ તથા ભાલકા તીર્થ.",
+    "en": "Three days down Saurashtra's western coast: Dwarkadhish, Nageshwar and Bet Dwarka, the sea at Shivrajpur, Gandhiji's Porbandar, Madhavpur, and finally Somnath and Bhalka Tirtha."
+   },
+   "bestTime": {
+    "gu": "ઑક્ટોબરથી માર્ચ, ગુજરાતની ઠંડી ઋતુ. ચોમાસામાં દરિયો તોફાની રહે છે.",
+    "en": "October to March, Gujarat's cool season. The sea is rough in the monsoon."
+   },
+   "tips": {
+    "gu": "બેટ દ્વારકા જવા ઓખા બાજુથી જવાનું થાય છે. મંદિરોમાં દર્શનનો સમય નક્કી હોય છે, એટલે જતાં પહેલાં તપાસી લો.\n\nઅંતર: દિવસ 1 → 2: બેટ દ્વારકાથી શિવરાજપુર બીચ આશરે 20 કિ.મી. (સીધી લીટીમાં); દિવસ 2 → 3: પોરબંદર પક્ષી અભયારણ્યથી માધવપુર ઘેડ આશરે 55 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "Bet Dwarka is reached from the Okha side. Temples keep fixed darshan hours, so check them before you go.\n\nDistances: Day 1 → 2: Bet Dwarka to Shivrajpur Beach, about 20 km in a straight line; Day 2 → 3: Porbandar Bird Sanctuary to Madhavpur Ghed, about 55 km in a straight line. The road is always longer."
+   },
+   "featured": true,
+   "day1": [
+    {
+     "id": "dwarkadhish",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-nageshwar",
+     "kind": "culture"
+    },
+    {
+     "id": "bet-dwarka",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "pl-shivrajpur",
+     "kind": "culture"
+    },
+    {
+     "id": "kirti-mandir-porbandar",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-porbandar-birds",
+     "kind": "culture"
+    }
+   ],
+   "day3": [
+    {
+     "id": "pl-madhavpur",
+     "kind": "culture"
+    },
+    {
+     "id": "somnath",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-bhalka",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-junagadh-gir",
+   "title": {
+    "gu": "જૂનાગઢ, ગિરનાર અને ગીર",
+    "en": "Junagadh, Girnar and Gir"
+   },
+   "region": "saurashtra",
+   "summary": {
+    "gu": "ત્રણ દિવસ: ઉપરકોટ, અડી કડી વાવ, નવઘણ કૂવો અને મહાબત મકબરા સાથે જૂનું જૂનાગઢ; ગિરનારની ચડાઈ અને સક્કરબાગ; અને છેલ્લે ગીરમાં એશિયાઈ સિંહનું ઘર.",
+    "en": "Three days: old Junagadh with Uparkot, Adi Kadi Vav, Navghan Kuvo and the Mahabat Maqbara; the climb up Girnar and Sakkarbaug; and last, Gir, the home of the Asiatic lion."
+   },
+   "bestTime": {
+    "gu": "નવેમ્બરથી મે. ગીર ચોમાસામાં (જૂનના મધ્યથી ઑક્ટોબરના મધ્ય સુધી) બંધ રહે છે.",
+    "en": "November to May. Gir is closed in the monsoon (mid-June to mid-October)."
+   },
+   "tips": {
+    "gu": "ગીરની જંગલ સફારીની પરમિટ સત્તાવાર વેબસાઇટ પરથી અગાઉથી લેવી પડે છે. ગિરનારના પગથિયાં લાંબાં છે: વહેલી સવારે શરૂ કરો અને પાણી સાથે રાખો.\n\nઅંતર: દિવસ 1 → 2: મહાબત મકબરોથી ગિરનાર આશરે 5 કિ.મી. (સીધી લીટીમાં); દિવસ 2 → 3: સક્કરબાગ પ્રાણીસંગ્રહાલયથી ગીર રાષ્ટ્રીય ઉદ્યાન આશરે 55 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "Permits for the Gir jungle safari are booked in advance on the official website. The Girnar steps are long: start early in the morning and carry water.\n\nDistances: Day 1 → 2: Mahabat Maqbara to Girnar, about 5 km in a straight line; Day 2 → 3: Sakkarbaug Zoo to Gir National Park, about 55 km in a straight line. The road is always longer."
+   },
+   "featured": true,
+   "day1": [
+    {
+     "id": "uparkot",
+     "kind": "culture"
+    },
+    {
+     "id": "adi-kadi-vav",
+     "kind": "culture"
+    },
+    {
+     "id": "navghan-kuvo",
+     "kind": "culture"
+    },
+    {
+     "id": "uparkot-caves",
+     "kind": "culture"
+    },
+    {
+     "id": "mahabat-maqbara",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "girnar",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-sakkarbaug",
+     "kind": "culture"
+    }
+   ],
+   "day3": [
+    {
+     "id": "pl-gir",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-bhavnagar-palitana",
+   "title": {
+    "gu": "ભાવનગર, પાલિતાણા અને વેળાવદર",
+    "en": "Bhavnagar, Palitana and Velavadar"
+   },
+   "region": "saurashtra",
+   "summary": {
+    "gu": "બે દિવસ: શેત્રુંજય પર પાલિતાણાનાં જૈન મંદિરો અને તળાજાની ગુફાઓ; પછી વેળાવદરમાં કાળિયારનું ઘાસનું મેદાન અને ભાવનગર.",
+    "en": "Two days: the Jain temples of Palitana on Shatrunjaya and the Talaja caves; then the blackbuck grasslands of Velavadar, and Bhavnagar."
+   },
+   "bestTime": {
+    "gu": "ઑક્ટોબરથી માર્ચ, ગુજરાતની ઠંડી ઋતુ.",
+    "en": "October to March, Gujarat's cool season."
+   },
+   "tips": {
+    "gu": "પાલિતાણાની ચડાઈ વહેલી સવારે શરૂ થાય છે, અને ડુંગર પર ખાવાનું લઈ જવાતું નથી. વેળાવદર ચોમાસામાં બંધ રહે છે, એટલે જતાં પહેલાં તપાસી લો.\n\nઅંતર: દિવસ 1 → 2: તળાજાની ગુફાઓથી વેળાવદર કાળિયાર રાષ્ટ્રીય ઉદ્યાન આશરે 75 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "The Palitana climb starts early in the morning, and no food is taken up the hill. Velavadar closes in the monsoon, so check before you go.\n\nDistances: Day 1 → 2: Talaja Caves to Blackbuck National Park, Velavadar, about 75 km in a straight line. The road is always longer."
+   },
+   "day1": [
+    {
+     "id": "palitana",
+     "kind": "culture"
+    },
+    {
+     "id": "talaja",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "pl-velavadar",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-bhavnagar",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-bhuj-white-rann",
+   "title": {
+    "gu": "ભુજ અને સફેદ રણ",
+    "en": "Bhuj and the White Rann"
+   },
+   "region": "kutch",
+   "summary": {
+    "gu": "ચાર દિવસ: આયના મહેલ, પ્રાગ મહેલ, કચ્છ મ્યુઝિયમ અને સ્મૃતિવન સાથે ભુજ; બન્નીનાં ગામો હોડકા અને ધોરડો, અને સાંજે સફેદ રણ; કાળો ડુંગર અને ખાવડા; છેલ્લે ધોળાવીરા.",
+    "en": "Four days: Bhuj with the Aina Mahal, Prag Mahal, Kachchh Museum and Smritivan; the Banni villages of Hodka and Dhordo, and the White Rann at sunset; Kalo Dungar and Khavda; and last, Dholavira."
+   },
+   "bestTime": {
+    "gu": "નવેમ્બરથી ફેબ્રુઆરી, જ્યારે રણ સુકાઈને સફેદ થાય છે.",
+    "en": "November to February, when the Rann dries out white."
+   },
+   "tips": {
+    "gu": "સફેદ રણ જવા માટે પરમિટ જોઈએ છે, એટલે જતાં પહેલાં હાલના નિયમ તપાસો. ધોળાવીરા ભુજથી ઘણું દૂર છે: તેને માટે આખો દિવસ રાખો.\n\nઅંતર: દિવસ 1 → 2: સ્મૃતિવન ભૂકંપ સ્મારક અને મ્યુઝિયમથી હોડકો આશરે 50 કિ.મી. (સીધી લીટીમાં); દિવસ 2 → 3: હોડકોથી કાળો ડુંગર આશરે 35 કિ.મી. (સીધી લીટીમાં); દિવસ 3 → 4: ખાવડાથી ધોળાવીરા આશરે 50 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "A permit is needed for the White Rann, so check the current rules before you go. Dholavira is far from Bhuj: keep a whole day for it.\n\nDistances: Day 1 → 2: Smritivan Earthquake Memorial and Museum to Hodka, about 50 km in a straight line; Day 2 → 3: Hodka to Kalo Dungar, about 35 km in a straight line; Day 3 → 4: Khavda to Dholavira, about 50 km in a straight line. The road is always longer."
+   },
+   "featured": true,
+   "day1": [
+    {
+     "id": "aina-mahal",
+     "kind": "culture"
+    },
+    {
+     "id": "place-005",
+     "kind": "culture"
+    },
+    {
+     "id": "place-009",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-hamirsar",
+     "kind": "culture"
+    },
+    {
+     "id": "place-010",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "pl-hodka",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-dhordo",
+     "kind": "culture"
+    },
+    {
+     "id": "place-001",
+     "kind": "culture"
+    }
+   ],
+   "day3": [
+    {
+     "id": "pl-kalo-dungar",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-khavda",
+     "kind": "culture"
+    }
+   ],
+   "day4": [
+    {
+     "id": "dholavira",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-west-kutch",
+   "title": {
+    "gu": "પશ્ચિમ કચ્છ: માતાનો મઢ, લખપત અને નારાયણ સરોવર",
+    "en": "West Kutch: Mata no Madh, Lakhpat and Narayan Sarovar"
+   },
+   "region": "kutch",
+   "summary": {
+    "gu": "બે દિવસ દેશની પશ્ચિમ સરહદ તરફ: માતાનો મઢ, લખપતનો કિલ્લો અને સિયોતની ગુફાઓ; પછી નારાયણ સરોવર અને દરિયાકાંઠે કોટેશ્વર.",
+    "en": "Two days towards the country's western edge: Mata no Madh, Lakhpat Fort and the Siyot caves; then Narayan Sarovar and Koteshwar on the coast."
+   },
+   "bestTime": {
+    "gu": "નવેમ્બરથી ફેબ્રુઆરી, કચ્છની ઠંડી ઋતુ.",
+    "en": "November to February, Kutch's cool season."
+   },
+   "tips": {
+    "gu": "આ સરહદ પાસેનો વિસ્તાર છે અને રસ્તામાં ગામ ઓછાં છે: પાણી અને ઈંધણ ભુજથી જ લઈ લો.\n\nઅંતર: દિવસ 1 → 2: સિયોતની ગુફાઓથી નારાયણ સરોવર આશરે 35 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "This is a border area with few villages on the way: take water and fuel from Bhuj.\n\nDistances: Day 1 → 2: Siyot Caves to Narayan Sarovar, about 35 km in a straight line. The road is always longer."
+   },
+   "day1": [
+    {
+     "id": "pl-mata-no-madh",
+     "kind": "culture"
+    },
+    {
+     "id": "lakhpat",
+     "kind": "culture"
+    },
+    {
+     "id": "siyot-caves",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "narayan-sarovar",
+     "kind": "culture"
+    },
+    {
+     "id": "koteshwar",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-patan-modhera-vadnagar",
+   "title": {
+    "gu": "પાટણ, મોઢેરા અને વડનગર",
+    "en": "Patan, Modhera and Vadnagar"
+   },
+   "region": "northGujarat",
+   "summary": {
+    "gu": "બે દિવસ સોલંકી કાળના ગુજરાતમાં: મોઢેરાનું સૂર્યમંદિર, પાટણની રાણકી વાવ અને સહસ્ત્રલિંગ તળાવ; પછી સિદ્ધપુરનો રુદ્ર મહાલય, વડનગરનું કીર્તિ તોરણ અને મ્યુઝિયમ.",
+    "en": "Two days in Solanki-era Gujarat: the Sun Temple at Modhera, Patan's Rani ki Vav and Sahastralinga Tank; then the Rudra Mahalaya at Siddhpur, and Vadnagar's Kirti Toran and museum."
+   },
+   "bestTime": {
+    "gu": "ઑક્ટોબરથી માર્ચ. જાન્યુઆરીમાં મોઢેરામાં ઉત્તરાર્ધ મહોત્સવ યોજાય છે.",
+    "en": "October to March. The Uttarardh festival is held at Modhera in January."
+   },
+   "tips": {
+    "gu": "રાણકી વાવ યુનેસ્કોની વિશ્વ વારસો યાદીમાં છે. સ્મારકોમાં ટિકિટ અને સમય નક્કી હોય છે, એટલે જતાં પહેલાં તપાસી લો.\n\nઅંતર: દિવસ 1 → 2: સહસ્ત્રલિંગ તળાવથી રુદ્રમહાલય આશરે 30 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "Rani ki Vav is a UNESCO World Heritage Site. Monuments keep set ticket hours, so check before you go.\n\nDistances: Day 1 → 2: Sahastralinga Tank to Rudra Mahalaya, about 30 km in a straight line. The road is always longer."
+   },
+   "featured": true,
+   "day1": [
+    {
+     "id": "modhera-sun-temple",
+     "kind": "culture"
+    },
+    {
+     "id": "rani-ki-vav",
+     "kind": "culture"
+    },
+    {
+     "id": "sahastralinga-talav",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "rudra-mahalaya",
+     "kind": "culture"
+    },
+    {
+     "id": "vadnagar",
+     "kind": "culture"
+    },
+    {
+     "id": "kirti-toran",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-vadnagar-museum",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-ambaji-polo-shamlaji",
+   "title": {
+    "gu": "અંબાજી, પોળોનું જંગલ અને શામળાજી",
+    "en": "Ambaji, Polo Forest and Shamlaji"
+   },
+   "region": "northGujarat",
+   "summary": {
+    "gu": "બે દિવસ અરવલ્લીની ટેકરીઓમાં: અંબાજી અને કુંભારિયાનાં જૈન મંદિરો, ખેડબ્રહ્માનું બ્રહ્મા મંદિર; પછી પોળોનું જંગલ અને શામળાજી.",
+    "en": "Two days in the Aravalli hills: Ambaji and the Kumbharia Jain temples, the Brahma temple at Khedbrahma; then Polo Forest and Shamlaji."
+   },
+   "bestTime": {
+    "gu": "સપ્ટેમ્બરથી ડિસેમ્બર, જ્યારે પોળોનું જંગલ ચોમાસા પછી લીલું હોય છે.",
+    "en": "September to December, when Polo Forest is green after the monsoon."
+   },
+   "tips": {
+    "gu": "ભાદરવી પૂનમના મેળા વખતે અંબાજીમાં બહુ ભીડ હોય છે. મંદિરોમાં દર્શનનો સમય તપાસી લો.\n\nઅંતર: દિવસ 1 → 2: ખેડબ્રહ્મા બ્રહ્મા મંદિરથી પોળોનું જંગલ આશરે 25 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "Ambaji is very crowded at the Bhadarvi Poonam fair. Check the temples' darshan hours.\n\nDistances: Day 1 → 2: Brahma Temple, Khedbrahma to Polo Forest, about 25 km in a straight line. The road is always longer."
+   },
+   "day1": [
+    {
+     "id": "pl-ambaji",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-kumbharia",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-khedbrahma",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "pl-polo-forest",
+     "kind": "culture"
+    },
+    {
+     "id": "shamlaji",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-ahmedabad-heritage",
+   "title": {
+    "gu": "અમદાવાદની વારસો યાત્રા",
+    "en": "Heritage Ahmedabad"
+   },
+   "region": "centralGujarat",
+   "summary": {
+    "gu": "બે દિવસ ભારતના પહેલા વિશ્વ વારસો શહેરમાં: ભદ્રનો કિલ્લો, ત્રણ દરવાજા, જામા મસ્જિદ, રાણીનો હજીરો, સીદી સૈયદની જાળી, પોળો અને હઠીસિંહનાં દેરાં; પછી સાબરમતી આશ્રમ, સરખેજ રોજા, અડાલજની વાવ અને કાંકરિયા.",
+    "en": "Two days in India's first World Heritage City: Bhadra Fort, Teen Darwaza, the Jama Masjid, Rani no Hajiro, the Sidi Saiyyed screen, the pols and the Hutheesing temple; then Sabarmati Ashram, Sarkhej Roza, the Adalaj stepwell and Kankaria."
+   },
+   "bestTime": {
+    "gu": "નવેમ્બરથી ફેબ્રુઆરી. જાન્યુઆરીમાં ઉત્તરાયણ વખતે આખું શહેર ધાબે હોય છે.",
+    "en": "November to February. At Uttarayan in January the whole city is up on the rooftops."
+   },
+   "tips": {
+    "gu": "જૂના શહેરમાં ગાડી નહીં પણ પગપાળા ફરવું સહેલું છે. મસ્જિદો અને મંદિરોમાં માથું ઢાંકવાના અને પગરખાં ઉતારવાના નિયમ પાળો.\n\nઅંતર: દિવસ 1 → 2: હઠીસિંહનાં દેરાંથી સરખેજ રોજા આશરે 10 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "The old city is easier on foot than by car. Follow the rules in mosques and temples about covering your head and taking off your shoes.\n\nDistances: Day 1 → 2: Hutheesing Jain Temple to Sarkhej Roza, about 10 km in a straight line. The road is always longer."
+   },
+   "featured": true,
+   "day1": [
+    {
+     "id": "bhadra-fort",
+     "kind": "culture"
+    },
+    {
+     "id": "teen-darwaza",
+     "kind": "culture"
+    },
+    {
+     "id": "jama-masjid-ahmedabad",
+     "kind": "culture"
+    },
+    {
+     "id": "rani-no-hajiro",
+     "kind": "culture"
+    },
+    {
+     "id": "sidi-saiyyed-jali",
+     "kind": "culture"
+    },
+    {
+     "id": "pol",
+     "kind": "culture"
+    },
+    {
+     "id": "hutheesing-temple",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "sabarmati-ashram",
+     "kind": "culture"
+    },
+    {
+     "id": "sarkhej-roza",
+     "kind": "culture"
+    },
+    {
+     "id": "adalaj-vav",
+     "kind": "culture"
+    },
+    {
+     "id": "kankaria",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-champaner-unity",
+   "title": {
+    "gu": "વડોદરા, ચાંપાનેર-પાવાગઢ અને સ્ટેચ્યૂ ઑફ યુનિટી",
+    "en": "Vadodara, Champaner-Pavagadh and the Statue of Unity"
+   },
+   "region": "eastGujarat",
+   "summary": {
+    "gu": "ત્રણ દિવસ: વડોદરાનો લક્ષ્મી વિલાસ મહેલ, કીર્તિ મંદિર અને સયાજી બાગ; ચાંપાનેરની જામી મસ્જિદ અને પાવાગઢ પર મહાકાળી માતા; પછી કેવડિયામાં સ્ટેચ્યૂ ઑફ યુનિટી અને સરદાર સરોવર બંધ.",
+    "en": "Three days: Vadodara's Lakshmi Vilas Palace, Kirti Mandir and Sayaji Baug; the Jami Masjid at Champaner and Mahakali Mata on Pavagadh; then the Statue of Unity and the Sardar Sarovar Dam at Kevadia."
+   },
+   "bestTime": {
+    "gu": "ઑક્ટોબરથી માર્ચ. ચોમાસામાં પાવાગઢ લીલોછમ હોય છે, પણ રસ્તે લપસણું હોય છે.",
+    "en": "October to March. Pavagadh is green in the monsoon, but the path gets slippery."
+   },
+   "tips": {
+    "gu": "ચાંપાનેર-પાવાગઢ યુનેસ્કોની વિશ્વ વારસો યાદીમાં છે. સ્ટેચ્યૂ ઑફ યુનિટીની ટિકિટ સત્તાવાર વેબસાઇટ પર અગાઉથી મળે છે, અને તે અમુક દિવસે બંધ હોઈ શકે: જતાં પહેલાં તપાસો.\n\nઅંતર: દિવસ 1 → 2: સયાજી બાગ (કમાટી બાગ)થી ચાંપાનેર-પાવાગઢ આશરે 40 કિ.મી. (સીધી લીટીમાં); દિવસ 2 → 3: પાવાગઢ મહાકાળી મંદિરથી સ્ટેચ્યુ ઓફ યુનિટી આશરે 75 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "Champaner-Pavagadh is a UNESCO World Heritage Site. Tickets for the Statue of Unity are sold in advance on its official website, and it may be closed on some days: check before you go.\n\nDistances: Day 1 → 2: Sayaji Baug (Kamati Baug) to Champaner-Pavagadh Archaeological Park, about 40 km in a straight line; Day 2 → 3: Mahakali Mata Temple, Pavagadh to Statue of Unity, about 75 km in a straight line. The road is always longer."
+   },
+   "featured": true,
+   "day1": [
+    {
+     "id": "lakshmi-vilas",
+     "kind": "culture"
+    },
+    {
+     "id": "kirti-mandir-vadodara",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-sayaji-baug",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "champaner-pavagadh",
+     "kind": "culture"
+    },
+    {
+     "id": "champaner-jama-masjid",
+     "kind": "culture"
+    },
+    {
+     "id": "pavagadh-kalika",
+     "kind": "culture"
+    }
+   ],
+   "day3": [
+    {
+     "id": "statue-of-unity",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-sardar-sarovar",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-saputara-dang",
+   "title": {
+    "gu": "સાપુતારા અને ડાંગનાં જંગલ",
+    "en": "Saputara and the Dang forests"
+   },
+   "region": "southGujarat",
+   "summary": {
+    "gu": "બે દિવસ ગુજરાતના જાણીતા ગિરિમથક અને ડાંગમાં: સાપુતારા; પછી ગીરા ધોધ અને વાંસદા નેશનલ પાર્ક.",
+    "en": "Two days at Gujarat's best-known hill station and in the Dangs: Saputara; then Gira Falls and Vansda National Park."
+   },
+   "bestTime": {
+    "gu": "ચોમાસું અને તે પછી, જૂનથી નવેમ્બર, જ્યારે ધોધ ભરાયેલા હોય છે. સાપુતારા ઑક્ટોબરથી ફેબ્રુઆરી સુધી ઠંડુ રહે છે.",
+    "en": "The monsoon and after, June to November, when the falls are full. Saputara stays cool from October to February."
+   },
+   "tips": {
+    "gu": "ભારે વરસાદમાં ઘાટના રસ્તા અને ધોધ પાસે સાવચેતી રાખો, અને ધોધના પાણીમાં ન ઊતરો.\n\nઅંતર: દિવસ 1 → 2: સાપુતારાથી વાંસદા રાષ્ટ્રીય ઉદ્યાન આશરે 35 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "In heavy rain take care on the ghat roads and near the falls, and don't go into the water at the falls.\n\nDistances: Day 1 → 2: Saputara to Vansda National Park, about 35 km in a straight line. The road is always longer."
+   },
+   "day1": [
+    {
+     "id": "pl-saputara",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "pl-gira-falls",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-vansda",
+     "kind": "culture"
+    }
+   ]
+  },
+  {
+   "id": "route-surat-dandi-udvada",
+   "title": {
+    "gu": "સુરત, દાંડી અને ઉદવાડા",
+    "en": "Surat, Dandi and Udvada"
+   },
+   "region": "southGujarat",
+   "summary": {
+    "gu": "બે દિવસ દક્ષિણ ગુજરાતના કાંઠે: સુરતનો કિલ્લો, ગોપી તળાવ અને ડુમસ; પછી મીઠાના સત્યાગ્રહનું દાંડી સ્મારક, ઉદવાડાનું ઈરાનશાહ આતશ બહેરામ અને તીથલનો દરિયો.",
+    "en": "Two days on the south Gujarat coast: Surat Castle, Gopi Talav and Dumas; then the Salt Satyagraha memorial at Dandi, the Iranshah Atash Behram at Udvada, and the sea at Tithal."
+   },
+   "bestTime": {
+    "gu": "ઑક્ટોબરથી માર્ચ, ગુજરાતની ઠંડી ઋતુ.",
+    "en": "October to March, Gujarat's cool season."
+   },
+   "tips": {
+    "gu": "ઉદવાડાના આતશ બહેરામમાં ફક્ત પારસી અને ઈરાની જરથોસ્તીઓ જ અંદર જઈ શકે છે; બીજા મુલાકાતીઓ ગામ અને તેનો વારસો બહારથી જુએ છે.\n\nઅંતર: દિવસ 1 → 2: ડુમસ બીચથી રાષ્ટ્રીય મીઠા સત્યાગ્રહ સ્મારક, દાંડી આશરે 25 કિ.મી. (સીધી લીટીમાં). રસ્તે અંતર આનાથી વધારે હોય છે.",
+    "en": "Only Parsi and Irani Zoroastrians may enter the Atash Behram at Udvada; other visitors see the village and its heritage from outside.\n\nDistances: Day 1 → 2: Dumas Beach to National Salt Satyagraha Memorial, Dandi, about 25 km in a straight line. The road is always longer."
+   },
+   "day1": [
+    {
+     "id": "surat-castle",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-gopi-talav",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-dumas",
+     "kind": "culture"
+    }
+   ],
+   "day2": [
+    {
+     "id": "dandi",
+     "kind": "culture"
+    },
+    {
+     "id": "udvada-iranshah",
+     "kind": "culture"
+    },
+    {
+     "id": "pl-tithal",
+     "kind": "culture"
+    }
+   ]
+  }
+ ]
+}

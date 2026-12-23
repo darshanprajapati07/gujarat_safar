@@ -54,7 +54,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get navExplore => 'શોધો';
 
   @override
-  String get navJourney => 'સફર';
+  String get navJourney => 'યાત્રા';
 
   @override
   String get navSaved => 'સાચવેલું';
@@ -103,14 +103,14 @@ class AppLocalizationsGu extends AppLocalizations {
       'ગુજરાતના દરેક ખૂણેથી કળા, કારીગરો અને વાર્તાઓ ઉમેરાઈ રહ્યાં છે. જલ્દી પાછા આવજો.';
 
   @override
-  String get homeJourneyTitle => 'તમારી ગુજરાત સફર';
+  String get homeJourneyTitle => 'તમારી ગુજરાત યાત્રા';
 
   @override
   String get homeJourneyBody =>
-      'તમારી સફર હજી શરૂ થઈ નથી. જે જુઓ અને સાચવો તે અહીં નકશા પર દેખાશે.';
+      'દિવસ પ્રમાણે યાત્રા ગોઠવો, તૈયાર યાત્રા પસંદ કરો, અને જ્યાં ગયા તે સ્થળો ડાયરીમાં સાચવો.';
 
   @override
-  String get homeJourneyOpen => 'સફર ખોલો';
+  String get homeJourneyOpen => 'યાત્રા ખોલો';
 
   @override
   String get homeLoadError => 'સામગ્રી લોડ થઈ શકી નહીં';
@@ -460,7 +460,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get journeyClearBody =>
-      'આ તમે ખોલેલાં પાનાં અને પ્રદેશોનો ઇતિહાસ કાઢી નાખશે, એટલે પાસપોર્ટના સિક્કા અને પોઇન્ટ પણ ઘટશે. સાચવેલી વસ્તુઓ, મુલાકાત લીધેલાં સ્થળો અને યાત્રાઓ રહેશે.';
+      'આ તમે ખોલેલાં પાનાંનો ઇતિહાસ કાઢી નાખશે (હોમ પરના “તાજેતરમાં જોયેલું”). યાત્રાઓ, જવાની યાદી, મુલાકાતો, ડાયરી અને પાસપોર્ટ રહેશે.';
 
   @override
   String get journeyClearConfirm => 'સાફ કરો';
@@ -1361,7 +1361,13 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String passportStamps(int count) {
-    return '$count સિક્કા';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count સિક્કા',
+      one: '1 સિક્કો',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -6883,4 +6889,230 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get regionFactsTitle => 'શું તમે જાણો છો?';
+
+  @override
+  String get yatraTitle => 'યાત્રા';
+
+  @override
+  String get yatraSubtitle =>
+      'ગુજરાતમાં ક્યાં જવું તે નક્કી કરો, અને તમારી મુસાફરી સાચવો.';
+
+  @override
+  String get yatraPrivacy =>
+      'યાત્રાઓ, જવાની યાદી, મુલાકાતો અને ડાયરી આ ફોનમાં રહે છે. સાઇન ઇન કરશો તો તેનો બેકઅપ પણ લેવાશે (ફોટા ફોનમાં જ રહે છે).';
+
+  @override
+  String get yatraPrivacyBackedUp =>
+      'યાત્રાઓ, જવાની યાદી, મુલાકાતો અને ડાયરીની નોંધોનો તમારા ખાતામાં બેકઅપ લેવાય છે. ડાયરીના ફોટા ફક્ત આ ફોનમાં રહે છે.';
+
+  @override
+  String get yatraStartTitle => 'તમારી પહેલી યાત્રા ગોઠવો';
+
+  @override
+  String get yatraNoDate => 'તમારી આગલી યાત્રાની તારીખ નક્કી નથી';
+
+  @override
+  String get yatraStartBody =>
+      'દિવસ પ્રમાણે સ્થળો ગોઠવો, નીચેની તૈયાર યાત્રામાંથી એક પસંદ કરો, અથવા જ્યાં જવું છે તે સ્થળો યાદીમાં રાખો.';
+
+  @override
+  String get yatraBrowsePlaces => 'સ્થળો જુઓ';
+
+  @override
+  String get yatraNextTrip => 'આગલી યાત્રા';
+
+  @override
+  String yatraMyTrips(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'મારી યાત્રાઓ ($count)',
+      one: 'મારી યાત્રા',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get yatraAllTrips => 'બધી યાત્રાઓ';
+
+  @override
+  String get yatraThisMonth => 'આ મહિને ગુજરાતમાં';
+
+  @override
+  String get yatraAllFestivals => 'બધા તહેવાર';
+
+  @override
+  String get yatraThisMonthNote =>
+      'આ મહિને અને આવતા મહિને આવતા મેળા અને તહેવાર. તિથિ પ્રમાણેના તહેવારોની તારીખ દર વર્ષે બદલાય છે.';
+
+  @override
+  String get yatraWishTripName => 'મારી જવાની યાદી';
+
+  @override
+  String yatraWantTitle(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'જ્યાં જવું છે ($count)',
+      zero: 'જ્યાં જવું છે',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get yatraWantEmpty =>
+      'કોઈ પણ સ્થળ કે વારસાના પાના પર “જવું છે” દબાવો, તે અહીં આવશે.';
+
+  @override
+  String get yatraWantNote =>
+      'મુલાકાત લીધા પછી સ્થળ પર “મેં અહીં મુલાકાત લીધી છે” દબાવો, એટલે તે ડાયરીમાં જશે.';
+
+  @override
+  String get yatraWantRemove => 'યાદીમાંથી કાઢો';
+
+  @override
+  String get yatraWantMakeTrip => 'આ યાદીમાંથી યાત્રા બનાવો';
+
+  @override
+  String yatraBeenTitle(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'જ્યાં ગયા છો ($count)',
+      zero: 'જ્યાં ગયા છો',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String yatraBeenRegions(int done, int total) {
+    return '$totalમાંથી $done પ્રદેશમાં મુલાકાત';
+  }
+
+  @override
+  String get yatraMapNote =>
+      'હાથે બનાવેલો કલાત્મક નકશો: આકાર અને સરહદો અંદાજે છે, માપસર નથી. જ્યાં તમે ગયા છો તે પ્રદેશો દોરાથી જોડાય છે. પ્રદેશ જોવા તેને દબાવો.';
+
+  @override
+  String get yatraBeenEmpty =>
+      'પ્રવાસમાં કોઈ સ્થળ જુઓ ત્યારે તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો. અહીં તમારી ડાયરી બનશે: પોતાનો ફોટો અને નોંધ ઉમેરી શકશો, અને પાસપોર્ટમાં સિક્કો લાગશે.';
+
+  @override
+  String get yatraDiaryOpen => 'ડાયરી ખોલો';
+
+  @override
+  String yatraHomeStats(int trips, int visits) {
+    String _temp0 = intl.Intl.pluralLogic(
+      trips,
+      locale: localeName,
+      other: '$trips યાત્રાઓ',
+      one: '1 યાત્રા',
+      zero: 'હજી કોઈ યાત્રા નથી',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      visits,
+      locale: localeName,
+      other: '$visits સ્થળોની મુલાકાત',
+      zero: 'હજી કોઈ મુલાકાત નથી',
+    );
+    return '$_temp0 · $_temp1';
+  }
+
+  @override
+  String get profileStatTrips => 'યાત્રા';
+
+  @override
+  String get yatraDiaryNoPhoto => 'ફોટો ઉમેરાયો નહીં';
+
+  @override
+  String get yatraDiarySaved => 'ડાયરીમાં સાચવ્યું';
+
+  @override
+  String get yatraRemoveVisitTitle => 'આ મુલાકાત કાઢી નાખવી?';
+
+  @override
+  String get yatraRemoveVisitBody =>
+      'આ સ્થળ “જ્યાં ગયા છો”માંથી નીકળી જશે, અને તેની નોંધ, ફોટો અને પાસપોર્ટનો સિક્કો પણ.';
+
+  @override
+  String get yatraRemoveVisit => 'મુલાકાત કાઢો';
+
+  @override
+  String get yatraDiaryTitle => 'યાત્રા ડાયરી';
+
+  @override
+  String get yatraDiaryPhotoHint => 'અહીં તમારો પોતાનો ફોટો ઉમેરો';
+
+  @override
+  String get yatraDiaryGallery => 'ગેલેરીમાંથી';
+
+  @override
+  String get yatraDiaryCamera => 'ફોટો પાડો';
+
+  @override
+  String get yatraDiaryRemovePhoto => 'ફોટો કાઢો';
+
+  @override
+  String get yatraDiaryNote => 'મારી નોંધ';
+
+  @override
+  String get yatraDiaryNoteHint => 'કોની સાથે ગયા, શું ગમ્યું, શું ખાધું…';
+
+  @override
+  String get yatraDiarySave => 'સાચવો';
+
+  @override
+  String get yatraDiaryOpenPlace => 'સ્થળનું પાનું';
+
+  @override
+  String get yatraDiaryPrivacy =>
+      'ફોટો ફક્ત આ ફોનમાં રહે છે અને ક્યાંય મોકલાતો નથી.';
+
+  @override
+  String yatraWantFull(int count) {
+    return 'યાદી ભરાઈ ગઈ છે ($count સ્થળ). કોઈ સ્થળ કાઢીને ફરી પ્રયત્ન કરો.';
+  }
+
+  @override
+  String get yatraWantRemoved => '“જવું છે” યાદીમાંથી કાઢ્યું';
+
+  @override
+  String get yatraWantAdded => '“જવું છે” યાદીમાં ઉમેર્યું. યાત્રા ટૅબમાં જુઓ.';
+
+  @override
+  String get yatraWantOn => 'જવું છે ✓';
+
+  @override
+  String get yatraWantMark => 'જવું છે';
+
+  @override
+  String get passportEntryVisits => 'જ્યાં ગયા છો તે દરેક સ્થળનો સિક્કો';
+
+  @override
+  String passportShareVisits(int visits, int regions, String names) {
+    return 'મારો ગુજરાત સફર પાસપોર્ટ: $visits સ્થળોની મુલાકાત, 6માંથી $regions પ્રદેશમાં. $names';
+  }
+
+  @override
+  String get passportEmptyVisits =>
+      'પાસપોર્ટ હજી ખાલી છે. ગુજરાતમાં કોઈ સ્થળની મુલાકાત લો અને તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો: પહેલો સિક્કો લાગશે.';
+
+  @override
+  String get passportPlanYatra => 'યાત્રા ગોઠવો';
+
+  @override
+  String get passportNoteVisits =>
+      'દરેક સિક્કો એક સાચી મુલાકાત છે: ફક્ત “મેં અહીં મુલાકાત લીધી છે” દબાવેલાં સ્થળો. એપમાં પાનાં ખોલવાથી સિક્કો મળતો નથી. પ્રદેશનો વિઝા ત્યાંની પહેલી મુલાકાતના દિવસે લાગે છે.';
+
+  @override
+  String get msTenVisits => '10 સ્થળોની મુલાકાત';
+
+  @override
+  String get msTwentyFiveVisits => '25 સ્થળોની મુલાકાત';
+
+  @override
+  String get msThreeVisitRegions => '3 પ્રદેશમાં મુલાકાત';
+
+  @override
+  String get msAllVisitRegions => 'આખું ગુજરાત: 6 પ્રદેશમાં મુલાકાત';
 }

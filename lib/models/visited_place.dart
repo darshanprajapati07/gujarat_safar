@@ -1,4 +1,5 @@
 import 'localized_text.dart';
+import 'region.dart';
 
 /// A place the user marked "I've been here". Kept on the device only.
 ///
@@ -10,12 +11,17 @@ class VisitedPlace {
     required this.title,
     required this.visitedOn,
     this.location,
+    this.region,
   });
 
   final String id;
   final LocalizedText title;
   final LocalizedText? location;
   final DateTime visitedOn;
+
+  /// The place's region when it was marked, for the passport's region
+  /// visas. Null for marks made before regions were kept.
+  final Region? region;
 
   Map<String, Object?> toJson() => <String, Object?>{
     'id': id,
@@ -24,6 +30,7 @@ class VisitedPlace {
     if (location != null) 'locGu': location!.gu,
     if (location?.en != null) 'locEn': location!.en,
     'on': visitedOn.millisecondsSinceEpoch,
+    if (region != null) 'r': region!.name,
   };
 
   /// Returns `null` for anything malformed, so bad stored data is dropped.
@@ -45,6 +52,7 @@ class VisitedPlace {
           ? LocalizedText(gu: locGu, en: locEn is String ? locEn : null)
           : null,
       visitedOn: DateTime.fromMillisecondsSinceEpoch(on),
+      region: Region.values.asNameMap()[json['r']],
     );
   }
 }

@@ -5,15 +5,14 @@ import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 import 'package:share_plus/share_plus.dart';
 
-import '../../../core/presentation/category_presentation.dart';
 import '../../../core/router/app_routes.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_decorations.dart';
 import '../../../core/theme/app_radius.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
+import '../../../core/widgets/gs_textile_background.dart';
 import '../../../l10n/app_localizations.dart';
-import '../../../models/culture_category.dart';
 import '../../../models/region.dart';
 import '../../auth/application/auth_controller.dart';
 import '../../explore/presentation/region_presentation.dart';
@@ -48,16 +47,21 @@ class PassportScreen extends ConsumerWidget {
     final Locale locale = Localizations.localeOf(context);
     final Passport p = ref.watch(passportProvider);
 
-    void share() => SharePlus.instance.share(
-      ShareParams(
-        text: l10n.passportShare(
-          p.stampCount,
-          p.regions.length,
-          p.traditions.length,
-          p.visits.length,
+    void share() {
+      final List<String> regionNames = <String>[
+        for (final Region r in Region.values)
+          if (p.regions.containsKey(r)) r.label(l10n),
+      ];
+      SharePlus.instance.share(
+        ShareParams(
+          text: l10n.passportShareVisits(
+            p.visits.length,
+            p.regions.length,
+            regionNames.join(', '),
+          ),
         ),
-      ),
-    );
+      );
+    }
 
     Widget section(String title, {String? trailing}) => Padding(
       padding: const EdgeInsets.only(
@@ -81,142 +85,113 @@ class PassportScreen extends ConsumerWidget {
       ),
     );
 
-    final List<CultureCategory> stamped = <CultureCategory>[
-      for (final CultureCategory c in stampCategories)
-        if (p.traditionsIn(c).isNotEmpty) c,
-    ];
-    final List<CultureCategory> toFind = <CultureCategory>[
-      for (final CultureCategory c in stampCategories)
-        if (p.traditionsIn(c).isEmpty) c,
-    ];
-    final List<Widget> traditionGroups = <Widget>[
-      for (final CultureCategory c in stamped)
-        _TraditionGroup(
-          label: c.label(l10n),
-          color: c.accent,
-          icon: c.icon,
-          stamps: p.traditionsIn(c),
-        ),
-      if (p.otherTraditions.isNotEmpty)
-        _TraditionGroup(
-          label: l10n.passportOther,
-          color: AppColors.maroon,
-          icon: Icons.auto_awesome_outlined,
-          stamps: p.otherTraditions,
-        ),
-      // Categories with no stamp yet, together: each opens its category.
-      if (toFind.isNotEmpty) ...<Widget>[
-        Text(
-          l10n.passportStillToFind,
-          style: AppTextStyles.title.copyWith(color: AppColors.mutedBrown),
-        ),
-        const SizedBox(height: AppSpacing.sm),
-        _StampWrap(
-          children: <Widget>[
-            for (final CultureCategory c in toFind)
-              _StampTile(
-                label: c.label(l10n),
-                onTap: () => context.go(AppRoutes.exploreCategory(c)),
-                painter: EmptyStampPainter(c.accent),
-                tilt: 0,
-                semantics: l10n.passportDiscover(c.label(l10n)),
-                muted: true,
+    Widget postmarks(List<Stamp> stamps, Color color) => _StampWrap(
+      children: <Widget>[
+        for (final Stamp s in stamps)
+          _StampTile(
+            label: s.title.resolve(locale),
+            onTap: () => context.push(AppRoutes.cultureItem(s.id)),
+            painter: VisitStampPainter(
+              color: color,
+              date: _stampDate(context, s.earnedOn),
+              seed: stampSeed(s.id),
+            ),
+            tilt: stampTilt(s.id),
+            semantics:
+                '${s.title.resolve(locale)}, '
+                '${_stampDate(context, s.earnedOn)}',
+          ),
+      ],
+    );
+
+    return GSTextileBackground(
+      child: Scaffold(
+        backgroundColor: Colors.transparent,
+        appBar: AppBar(
+          title: Text(l10n.passportTitle),
+          actions: <Widget>[
+            if (!p.isEmpty)
+              IconButton(
+                tooltip: l10n.share,
+                icon: const Icon(Icons.share_outlined),
+                onPressed: share,
               ),
           ],
         ),
-      ],
-    ];
-
-    return Scaffold(
-      backgroundColor: Colors.transparent,
-      appBar: AppBar(
-        title: Text(l10n.passportTitle),
-        actions: <Widget>[
-          if (!p.isEmpty)
-            IconButton(
-              tooltip: l10n.share,
-              icon: const Icon(Icons.share_outlined),
-              onPressed: share,
-            ),
-        ],
-      ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(
-          AppSpacing.screenHorizontal,
-          AppSpacing.sm,
-          AppSpacing.screenHorizontal,
-          AppSpacing.xxl,
-        ),
-        children: <Widget>[
-          _Cover(passport: p),
-          if (p.isEmpty) ...<Widget>[
-            const SizedBox(height: AppSpacing.lg),
-            Text(l10n.passportEmpty, style: AppTextStyles.body),
-          ],
-          section(
-            l10n.passportRegions,
-            trailing: '${p.regions.length} / ${Region.values.length}',
+        body: ListView(
+          padding: const EdgeInsets.fromLTRB(
+            AppSpacing.screenHorizontal,
+            AppSpacing.sm,
+            AppSpacing.screenHorizontal,
+            AppSpacing.xxl,
           ),
-          _Visas(passport: p),
-          section(l10n.passportTraditions, trailing: '${p.traditions.length}'),
-          ...traditionGroups,
-          section(l10n.passportVisits, trailing: '${p.visits.length}'),
-          if (p.visits.isEmpty)
+          children: <Widget>[
+            _Cover(passport: p),
+            if (p.isEmpty) ...<Widget>[
+              const SizedBox(height: AppSpacing.lg),
+              Container(
+                padding: const EdgeInsets.all(AppSpacing.md),
+                decoration: AppDecorations.card(),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    Text(l10n.passportEmptyVisits, style: AppTextStyles.body),
+                    const SizedBox(height: AppSpacing.sm),
+                    FilledButton.icon(
+                      onPressed: () => context.go(AppRoutes.journey),
+                      icon: const Icon(Icons.route_outlined),
+                      label: Text(l10n.passportPlanYatra),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+            section(
+              l10n.passportRegions,
+              trailing: '${p.regions.length} / ${Region.values.length}',
+            ),
+            _Visas(passport: p),
+            section(l10n.passportVisits, trailing: '${p.visits.length}'),
+            if (p.visits.isEmpty)
+              Text(
+                l10n.passportVisitsEmpty,
+                style: AppTextStyles.bodySmall.copyWith(
+                  color: AppColors.mutedBrown,
+                ),
+              )
+            else ...<Widget>[
+              for (final Region r in Region.values)
+                if (p.visitsIn(r).isNotEmpty)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: AppSpacing.lg),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: <Widget>[
+                        Text(
+                          r.label(l10n),
+                          style: AppTextStyles.title.copyWith(
+                            color: visaInk(r),
+                          ),
+                        ),
+                        const SizedBox(height: AppSpacing.sm),
+                        postmarks(p.visitsIn(r), visaInk(r)),
+                      ],
+                    ),
+                  ),
+              if (p.visitsWithoutRegion.isNotEmpty)
+                postmarks(p.visitsWithoutRegion, AppColors.green),
+            ],
+            section(l10n.passportMilestones),
+            for (final Milestone m in p.milestones) _MilestoneRow(m: m),
+            const SizedBox(height: AppSpacing.lg),
             Text(
-              l10n.passportVisitsEmpty,
-              style: AppTextStyles.bodySmall.copyWith(
+              l10n.passportNoteVisits,
+              style: AppTextStyles.caption.copyWith(
                 color: AppColors.mutedBrown,
               ),
-            )
-          else
-            _StampWrap(
-              children: <Widget>[
-                for (final Stamp s in p.visits)
-                  _StampTile(
-                    label: s.title.resolve(locale),
-                    onTap: () => context.push(AppRoutes.cultureItem(s.id)),
-                    painter: VisitStampPainter(
-                      color: AppColors.green,
-                      date: _stampDate(context, s.earnedOn),
-                      seed: stampSeed(s.id),
-                    ),
-                    tilt: stampTilt(s.id),
-                    semantics:
-                        '${s.title.resolve(locale)}, '
-                        '${_stampDate(context, s.earnedOn)}',
-                  ),
-              ],
-            ),
-          if (p.artisans.isNotEmpty) ...<Widget>[
-            section(l10n.passportArtisans, trailing: '${p.artisans.length}'),
-            _StampWrap(
-              children: <Widget>[
-                for (final Stamp s in p.artisans)
-                  _StampTile(
-                    label: s.title.resolve(locale),
-                    onTap: () => context.push(AppRoutes.artisanItem(s.id)),
-                    painter: TraditionStampPainter(
-                      color: AppColors.blue,
-                      icon: Icons.handyman_outlined,
-                      date: _stampDate(context, s.earnedOn),
-                      seed: stampSeed(s.id),
-                    ),
-                    tilt: stampTilt(s.id),
-                    semantics:
-                        '${s.title.resolve(locale)}, '
-                        '${_stampDate(context, s.earnedOn)}',
-                  ),
-              ],
             ),
           ],
-          section(l10n.passportMilestones),
-          for (final Milestone m in p.milestones) _MilestoneRow(m: m),
-          const SizedBox(height: AppSpacing.lg),
-          Text(
-            l10n.passportNote,
-            style: AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
-          ),
-        ],
+        ),
       ),
     );
   }
@@ -357,64 +332,6 @@ class _Visa extends StatelessWidget {
   }
 }
 
-class _TraditionGroup extends StatelessWidget {
-  const _TraditionGroup({
-    required this.label,
-    required this.color,
-    required this.icon,
-    required this.stamps,
-  });
-
-  final String label;
-  final Color color;
-  final IconData icon;
-  final List<Stamp> stamps;
-
-  @override
-  Widget build(BuildContext context) {
-    final Locale locale = Localizations.localeOf(context);
-    return Padding(
-      padding: const EdgeInsets.only(bottom: AppSpacing.lg),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Row(
-            children: <Widget>[
-              Icon(icon, size: 18, color: color),
-              const SizedBox(width: AppSpacing.xs),
-              Expanded(
-                child: Text(
-                  label,
-                  style: AppTextStyles.title.copyWith(color: color),
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: AppSpacing.sm),
-          _StampWrap(
-            children: <Widget>[
-              for (final Stamp s in stamps)
-                _StampTile(
-                  label: s.title.resolve(locale),
-                  onTap: () => context.push(AppRoutes.cultureItem(s.id)),
-                  painter: TraditionStampPainter(
-                    color: color,
-                    icon: icon,
-                    date: _stampDate(context, s.earnedOn),
-                    seed: stampSeed(s.id),
-                  ),
-                  tilt: stampTilt(s.id),
-                  semantics:
-                      '${s.title.resolve(locale)}, ${_stampDate(context, s.earnedOn)}',
-                ),
-            ],
-          ),
-        ],
-      ),
-    );
-  }
-}
-
 class _StampWrap extends StatelessWidget {
   const _StampWrap({required this.children});
 
@@ -436,7 +353,6 @@ class _StampTile extends StatelessWidget {
     required this.painter,
     required this.tilt,
     required this.semantics,
-    this.muted = false,
   });
 
   static const double size = 92;
@@ -446,7 +362,6 @@ class _StampTile extends StatelessWidget {
   final CustomPainter painter;
   final double tilt;
   final String semantics;
-  final bool muted;
 
   @override
   Widget build(BuildContext context) {
@@ -477,8 +392,8 @@ class _StampTile extends StatelessWidget {
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: AppTextStyles.caption.copyWith(
-                    color: muted ? AppColors.mutedBrown : AppColors.deepBrown,
-                    fontWeight: muted ? FontWeight.w400 : FontWeight.w600,
+                    color: AppColors.deepBrown,
+                    fontWeight: FontWeight.w600,
                   ),
                 ),
               ],
@@ -499,14 +414,12 @@ class _MilestoneRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context);
     final String title = switch (m.kind) {
-      MilestoneKind.firstStamp => l10n.msFirstStamp,
-      MilestoneKind.threeRegions => l10n.msThreeRegions,
-      MilestoneKind.allRegions => l10n.msAllRegions,
-      MilestoneKind.fiveTraditions => l10n.msFiveTraditions,
-      MilestoneKind.tenTraditions => l10n.msTenTraditions,
-      MilestoneKind.everyCategory => l10n.msEveryCategory,
       MilestoneKind.firstVisit => l10n.msFirstVisit,
       MilestoneKind.fiveVisits => l10n.msFiveVisits,
+      MilestoneKind.tenVisits => l10n.msTenVisits,
+      MilestoneKind.twentyFiveVisits => l10n.msTwentyFiveVisits,
+      MilestoneKind.threeRegions => l10n.msThreeVisitRegions,
+      MilestoneKind.allRegions => l10n.msAllVisitRegions,
     };
     return Padding(
       padding: const EdgeInsets.only(bottom: AppSpacing.sm),

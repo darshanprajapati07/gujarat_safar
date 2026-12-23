@@ -5,12 +5,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
 import 'package:gujarat_safar/core/theme/app_theme.dart';
+import 'package:gujarat_safar/core/widgets/gs_textile_background.dart';
 import 'package:gujarat_safar/features/journey/application/journey_controller.dart';
 import 'package:gujarat_safar/features/journey/application/visited_places_controller.dart';
 import 'package:gujarat_safar/features/passport/domain/passport.dart';
 import 'package:gujarat_safar/features/passport/presentation/passport_screen.dart';
 import 'package:gujarat_safar/l10n/app_localizations.dart';
-import 'package:gujarat_safar/models/culture_category.dart';
 import 'package:gujarat_safar/models/journey_entry.dart';
 import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:gujarat_safar/models/region.dart';
@@ -36,47 +36,79 @@ JourneyEntry _e(
 );
 
 void main() {
-  test('stamps come from the journey and real visits', () {
+  test('stamps come only from real visits, with their regions', () {
     final Passport p = Passport.from(
-      <JourneyEntry>[
-        _e(JourneyKind.region, 'kutch'),
-        _e(JourneyKind.region, 'not-a-region'),
-        _e(JourneyKind.culture, 'c2', cat: 'folkMusic', day: 3),
-        _e(JourneyKind.culture, 'c1', cat: 'crafts', day: 2),
-        _e(JourneyKind.culture, 'old'), // recorded before categories were kept
-        _e(JourneyKind.culture, 'p1', cat: 'places', place: true),
-        _e(JourneyKind.culture, 'x', cat: 'localProducts'),
-        _e(JourneyKind.artisan, 'a1'),
-        _e(JourneyKind.story, 's1'),
-      ],
       <VisitedPlace>[
         VisitedPlace(
+          id: 'p2',
+          title: const LocalizedText(gu: 'સ્થળ 2'),
+          visitedOn: DateTime(2026, 12, 9),
+          region: Region.kutch,
+        ),
+        VisitedPlace(
           id: 'p1',
-          title: const LocalizedText(gu: 'સ્થળ'),
+          title: const LocalizedText(gu: 'સ્થળ 1'),
           visitedOn: DateTime(2026, 12, 5),
+          region: Region.kutch,
+        ),
+        // Marked before visits kept their region: found from the region's
+        // list of places.
+        VisitedPlace(
+          id: 'old',
+          title: const LocalizedText(gu: 'જૂનું'),
+          visitedOn: DateTime(2026, 12, 7),
+        ),
+        VisitedPlace(
+          id: 'lost',
+          title: const LocalizedText(gu: 'ખોવાયેલું'),
+          visitedOn: DateTime(2026, 12, 8),
         ),
       ],
+      regionOf: const <String, Region>{'old': Region.saurashtra},
     );
-    expect(p.regions.keys, <Region>[Region.kutch]);
-    expect(p.traditions.map((Stamp s) => s.id), <String>['old', 'c1', 'c2']);
-    expect(p.traditionsIn(CultureCategory.crafts).single.id, 'c1');
-    expect(p.otherTraditions.single.id, 'old');
-    expect(p.visits.single.id, 'p1'); // opening a place isn't a visit
-    expect(p.artisans.single.id, 'a1');
-    expect(p.storiesAndVideos, 1);
-    expect(p.stampCount, 1 + 3 + 1 + 1);
-    expect(p.categoriesStamped, 2);
+    expect(p.visits.map((Stamp s) => s.id), <String>[
+      'p1',
+      'old',
+      'lost',
+      'p2',
+    ]);
+    expect(p.stampCount, 4);
+    // A region's visa carries the day of the first visit there.
+    expect(p.regions[Region.kutch], DateTime(2026, 12, 5));
+    expect(p.regions[Region.saurashtra], DateTime(2026, 12, 7));
+    expect(p.regions.length, 2);
+    expect(p.visitsIn(Region.kutch).map((Stamp s) => s.id), <String>[
+      'p1',
+      'p2',
+    ]);
+    expect(p.visitsWithoutRegion.single.id, 'lost');
 
     final Map<MilestoneKind, Milestone> m = <MilestoneKind, Milestone>{
       for (final Milestone x in p.milestones) x.kind: x,
     };
-    expect(m[MilestoneKind.firstStamp]!.earned, isTrue);
     expect(m[MilestoneKind.firstVisit]!.earned, isTrue);
-    expect(m[MilestoneKind.threeRegions]!.progress, 1);
+    expect(m[MilestoneKind.fiveVisits]!.progress, 4);
+    expect(m[MilestoneKind.threeRegions]!.progress, 2);
     expect(m[MilestoneKind.allRegions]!.goal, 6);
+    expect(Passport.from(const <VisitedPlace>[]).isEmpty, isTrue);
+  });
+
+  test('a visit keeps its region through storage', () {
+    final VisitedPlace v = VisitedPlace(
+      id: 'p',
+      title: const LocalizedText(gu: 'સ્થળ'),
+      visitedOn: DateTime(2026, 12, 5),
+      region: Region.southGujarat,
+    );
+    expect(VisitedPlace.tryFromJson(v.toJson())!.region, Region.southGujarat);
     expect(
-      Passport.from(const <JourneyEntry>[], const <VisitedPlace>[]).isEmpty,
-      isTrue,
+      VisitedPlace.tryFromJson(<String, Object?>{
+        'id': 'p',
+        'gu': 'સ્થળ',
+        'on': 1,
+        'r': 'nowhere',
+      })!.region,
+      isNull,
     );
   });
 
@@ -106,15 +138,16 @@ void main() {
     expect(back.category, 'crafts');
   });
 
-  testWidgets('passport page shows visas, stamps, empty slots, milestones', (
+  testWidgets('passport page: visas and postmarks from visits only', (
     tester,
   ) async {
     tester.view.physicalSize = const Size(400, 4000);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     SharedPreferences.setMockInitialValues(<String, Object>{
+      // Opening pages earns nothing.
       JourneyController.storageKey: jsonEncode(<Object?>[
-        _e(JourneyKind.region, 'kutch').toJson(),
+        _e(JourneyKind.region, 'saurashtra').toJson(),
         _e(JourneyKind.culture, 'c1', cat: 'crafts').toJson(),
       ]),
       VisitedPlacesController.storageKey: jsonEncode(<Object?>[
@@ -122,6 +155,7 @@ void main() {
           id: 'p1',
           title: const LocalizedText(gu: 'ટેસ્ટ સ્થળ'),
           visitedOn: DateTime(2026, 12, 5),
+          region: Region.kutch,
         ).toJson(),
       ]),
     });
@@ -141,16 +175,35 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('મારો ગુજરાત પાસપોર્ટ'), findsOneWidget);
-    expect(find.text('3 સિક્કા'), findsOneWidget);
+    expect(find.text('1 સિક્કો'), findsOneWidget);
     expect(find.text('1 / 6'), findsOneWidget);
     expect(find.bySemanticsLabel(RegExp(r'^કચ્છ, પ્રવેશ, ')), findsOneWidget);
-    expect(find.text('ટ-c1'), findsOneWidget);
+    expect(find.bySemanticsLabel(RegExp(r'^સૌરાષ્ટ્ર, પ્રવેશ')), findsNothing);
+    expect(find.text('ટ-c1'), findsNothing);
     expect(find.text('ટેસ્ટ સ્થળ'), findsOneWidget);
-    // Categories with no stamp yet offer a way to find one.
-    expect(find.text('હજી શોધવાનું'), findsOneWidget);
-    expect(find.bySemanticsLabel('લોકસંગીત શોધો'), findsOneWidget);
-    expect(find.bySemanticsLabel(RegExp('હસ્તકલા શોધો')), findsNothing);
-    expect(find.text('પહેલો સિક્કો'), findsOneWidget);
+    expect(find.text('પહેલી સાચી મુલાકાત'), findsOneWidget);
     expect(find.byTooltip('શેર કરો'), findsOneWidget);
+    // Not black: the cloth background is drawn behind the page.
+    expect(find.byType(GSTextileBackground), findsOneWidget);
+  });
+
+  testWidgets('an empty passport invites a yatra', (tester) async {
+    SharedPreferences.setMockInitialValues(<String, Object>{});
+    final SharedPreferences prefs = await SharedPreferences.getInstance();
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [sharedPreferencesProvider.overrideWithValue(prefs)],
+        child: MaterialApp(
+          theme: AppTheme.light,
+          locale: const Locale('en'),
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          home: const PassportScreen(),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Plan a yatra'), findsOneWidget);
+    expect(find.byTooltip('Share'), findsNothing);
   });
 }

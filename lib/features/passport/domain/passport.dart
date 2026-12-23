@@ -1,34 +1,29 @@
-import '../../../models/culture_category.dart';
-import '../../../models/journey_entry.dart';
 import '../../../models/localized_text.dart';
 import '../../../models/region.dart';
 import '../../../models/visited_place.dart';
 
-/// One stamp in the passport.
+/// One postmark: a place the user marked "I've been here".
 class Stamp {
   const Stamp({
     required this.id,
     required this.title,
     required this.earnedOn,
-    this.category,
+    this.region,
   });
 
   final String id;
   final LocalizedText title;
   final DateTime earnedOn;
-  final CultureCategory? category;
+  final Region? region;
 }
 
-/// Something to aim for. [progress] of [goal].
 enum MilestoneKind {
-  firstStamp,
-  threeRegions,
-  allRegions,
-  fiveTraditions,
-  tenTraditions,
-  everyCategory,
   firstVisit,
   fiveVisits,
+  tenVisits,
+  twentyFiveVisits,
+  threeRegions,
+  allRegions,
 }
 
 class Milestone {
@@ -41,115 +36,56 @@ class Milestone {
   bool get earned => progress >= goal;
 }
 
-/// The culture categories that hold traditions to stamp (places are
-/// stamped by real visits, people and products by their own pages).
-const List<CultureCategory> stampCategories = <CultureCategory>[
-  CultureCategory.crafts,
-  CultureCategory.folkMusic,
-  CultureCategory.folkDance,
-  CultureCategory.food,
-  CultureCategory.literature,
-  CultureCategory.festivals,
-  CultureCategory.heritage,
-];
-
-/// Built from what the app already keeps: the journey (pages opened) and
-/// places marked "I've been here". Nothing is invented and nothing extra is
-/// stored, so clearing the journey also clears these stamps.
+/// A souvenir of real travel. Every stamp is a place the user visited and
+/// marked; a region's visa is stamped on the day of the first visit there.
+/// Opening pages in the app earns nothing.
 class Passport {
-  Passport._({
-    required this.regions,
-    required this.traditions,
-    required this.visits,
-    required this.artisans,
-    required this.storiesAndVideos,
-  });
+  Passport._({required this.visits, required this.regions});
 
+  /// [regionOf] gives the region of older visits that were marked before
+  /// visits kept their region.
   factory Passport.from(
-    List<JourneyEntry> journey,
-    List<VisitedPlace> visited,
-  ) {
+    List<VisitedPlace> visited, {
+    Map<String, Region> regionOf = const <String, Region>{},
+  }) {
+    final List<Stamp> visits = <Stamp>[
+      for (final VisitedPlace v in visited)
+        Stamp(
+          id: v.id,
+          title: v.title,
+          earnedOn: v.visitedOn,
+          region: v.region ?? regionOf[v.id],
+        ),
+    ]..sort((Stamp a, Stamp b) => a.earnedOn.compareTo(b.earnedOn));
     final Map<Region, DateTime> regions = <Region, DateTime>{};
-    final List<Stamp> traditions = <Stamp>[];
-    final List<Stamp> artisans = <Stamp>[];
-    int media = 0;
-    for (final JourneyEntry e in journey) {
-      switch (e.kind) {
-        case JourneyKind.region:
-          final Region? r = Region.values.asNameMap()[e.id];
-          if (r != null) regions[r] = e.firstAt;
-        case JourneyKind.culture:
-          if (e.isPlace || e.title == null) continue;
-          final CultureCategory? c = CultureCategory.values
-              .asNameMap()[e.category];
-          if (c != null && !stampCategories.contains(c)) continue;
-          traditions.add(
-            Stamp(id: e.id, title: e.title!, earnedOn: e.firstAt, category: c),
-          );
-        case JourneyKind.artisan:
-          if (e.title == null) continue;
-          artisans.add(Stamp(id: e.id, title: e.title!, earnedOn: e.firstAt));
-        case JourneyKind.story:
-        case JourneyKind.video:
-          media++;
-      }
+    for (final Stamp s in visits) {
+      final Region? r = s.region;
+      if (r != null) regions.putIfAbsent(r, () => s.earnedOn);
     }
-    int byDate(Stamp a, Stamp b) => a.earnedOn.compareTo(b.earnedOn);
-    return Passport._(
-      regions: regions,
-      traditions: traditions..sort(byDate),
-      visits: <Stamp>[
-        for (final VisitedPlace v in visited)
-          Stamp(id: v.id, title: v.title, earnedOn: v.visitedOn),
-      ]..sort(byDate),
-      artisans: artisans..sort(byDate),
-      storiesAndVideos: media,
-    );
+    return Passport._(visits: visits, regions: regions);
   }
 
-  /// Explored regions and the day each was first opened.
-  final Map<Region, DateTime> regions;
-
-  /// Crafts, music, dance, food... opened, oldest first.
-  final List<Stamp> traditions;
-
-  /// Places the user marked as visited in person.
+  /// Visits, oldest first.
   final List<Stamp> visits;
 
-  final List<Stamp> artisans;
-  final int storiesAndVideos;
+  /// Region -> the day of the first visit there.
+  final Map<Region, DateTime> regions;
 
-  int get stampCount =>
-      regions.length + traditions.length + visits.length + artisans.length;
+  int get stampCount => visits.length;
+  bool get isEmpty => visits.isEmpty;
 
-  bool get isEmpty => stampCount == 0;
+  List<Stamp> visitsIn(Region r) =>
+      visits.where((Stamp s) => s.region == r).toList();
 
-  /// Traditions in [c] (unknown-category ones count as crafts' neighbours
-  /// under [otherTraditions]).
-  List<Stamp> traditionsIn(CultureCategory c) =>
-      traditions.where((Stamp s) => s.category == c).toList();
-
-  List<Stamp> get otherTraditions =>
-      traditions.where((Stamp s) => s.category == null).toList();
-
-  int get categoriesStamped => stampCategories
-      .where(
-        (CultureCategory c) => traditions.any((Stamp s) => s.category == c),
-      )
-      .length;
+  List<Stamp> get visitsWithoutRegion =>
+      visits.where((Stamp s) => s.region == null).toList();
 
   List<Milestone> get milestones => <Milestone>[
-    Milestone(MilestoneKind.firstStamp, stampCount.clamp(0, 1), 1),
-    Milestone(MilestoneKind.threeRegions, regions.length.clamp(0, 3), 3),
-    Milestone(MilestoneKind.allRegions, regions.length, Region.values.length),
-    Milestone(MilestoneKind.fiveTraditions, traditions.length.clamp(0, 5), 5),
-    Milestone(MilestoneKind.tenTraditions, traditions.length.clamp(0, 10), 10),
-    Milestone(
-      MilestoneKind.everyCategory,
-      categoriesStamped,
-      stampCategories.length,
-    ),
     Milestone(MilestoneKind.firstVisit, visits.length.clamp(0, 1), 1),
     Milestone(MilestoneKind.fiveVisits, visits.length.clamp(0, 5), 5),
+    Milestone(MilestoneKind.tenVisits, visits.length.clamp(0, 10), 10),
+    Milestone(MilestoneKind.twentyFiveVisits, visits.length.clamp(0, 25), 25),
+    Milestone(MilestoneKind.threeRegions, regions.length.clamp(0, 3), 3),
+    Milestone(MilestoneKind.allRegions, regions.length, Region.values.length),
   ];
 }

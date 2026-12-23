@@ -10,7 +10,7 @@ import 'package:gujarat_safar/features/passport/presentation/passport_screen.dar
 import 'package:gujarat_safar/features/offline/presentation/offline_packs_screen.dart';
 import 'package:gujarat_safar/features/explore/presentation/search_screen.dart';
 import 'package:gujarat_safar/features/home/presentation/home_screen.dart';
-import 'package:gujarat_safar/features/journey/presentation/journey_screen.dart';
+import 'package:gujarat_safar/features/journey/presentation/yatra_screen.dart';
 import 'package:gujarat_safar/features/profile/presentation/privacy_screen.dart';
 import 'package:gujarat_safar/features/profile/presentation/profile_screen.dart';
 import 'package:gujarat_safar/features/profile/presentation/settings_screen.dart';
@@ -35,7 +35,7 @@ void main() {
     'Send a suggestion': const SuggestScreen(),
     'My suggestions': const MySuggestionsScreen(),
     'Meet the artisans': const ArtisansScreen(),
-    'Journey': const JourneyScreen(),
+    'Yatra': const YatraScreen(),
     'Saved': const SavedScreen(),
     'Shop': const ShopScreen(),
     'Cart': const CartScreen(),

@@ -395,14 +395,15 @@ class _Body extends ConsumerWidget {
               ],
             ),
           ],
-          if (item.isPlace) ...<Widget>[
+          if (item.isVisitable) ...<Widget>[
             const SizedBox(height: AppSpacing.md),
             Align(
               alignment: AlignmentDirectional.centerStart,
-              child: VisitedButton(
+              child: PlaceMarkButtons(
                 placeId: item.id,
                 title: item.title,
                 location: item.location,
+                region: item.place?.region ?? item.heritage?.region,
               ),
             ),
           ],

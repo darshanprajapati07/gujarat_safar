@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gujarat_safar/features/explore/presentation/explore_screen.dart';
 import 'package:gujarat_safar/features/home/presentation/home_screen.dart';
-import 'package:gujarat_safar/features/journey/presentation/journey_screen.dart';
+import 'package:gujarat_safar/features/journey/presentation/yatra_screen.dart';
 import 'package:gujarat_safar/features/profile/presentation/profile_screen.dart';
 import 'package:gujarat_safar/features/profile/presentation/settings_screen.dart';
 import 'package:gujarat_safar/features/saved/presentation/saved_screen.dart';
@@ -17,7 +17,7 @@ void main() {
   final Map<String, Widget> screens = <String, Widget>{
     'Home': const HomeScreen(),
     'Explore': const ExploreScreen(),
-    'Journey': const JourneyScreen(),
+    'Yatra': const YatraScreen(),
     'Saved': const SavedScreen(),
     'Shop': const ShopScreen(),
     'Cart': const CartScreen(),

@@ -1,5 +1,3 @@
-import 'dart:convert';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -10,11 +8,8 @@ import 'package:gujarat_safar/core/utils/media_url.dart';
 import 'package:gujarat_safar/core/constants/textile_constants.dart';
 import 'package:gujarat_safar/core/widgets/gs_references.dart';
 import 'package:gujarat_safar/core/widgets/textile/textile_painters.dart';
-import 'package:gujarat_safar/features/journey/presentation/journey_screen.dart';
 import 'package:gujarat_safar/l10n/app_localizations.dart';
 import 'package:gujarat_safar/models/featured_kind.dart';
-import 'package:gujarat_safar/models/journey_entry.dart';
-import 'package:gujarat_safar/models/localized_text.dart';
 import 'package:gujarat_safar/services/firebase/content_mappers.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -139,23 +134,5 @@ void main() {
     expect(find.text('tourist-place › rann'), findsOneWidget);
     expect(find.byIcon(Icons.open_in_new_rounded), findsOneWidget);
     expect(find.text('TEST BOOK, page 12'), findsOneWidget);
-  });
-
-  testWidgets('Journey labels a place as a place', (tester) async {
-    final String log = jsonEncode(<Object?>[
-      JourneyEntry(
-        kind: JourneyKind.culture,
-        id: 'p',
-        title: const LocalizedText(gu: 'ટેસ્ટ સ્થળ'),
-        visitedAt: DateTime(2026),
-        isPlace: true,
-      ).toJson(),
-    ]);
-    await _pump(tester, const JourneyScreen(), <String, Object>{
-      'journey_log_v1': log,
-    });
-    // "Place · <when>", never "Culture".
-    expect(find.textContaining(RegExp('^સ્થળ · ')), findsWidgets);
-    expect(find.textContaining('સંસ્કૃતિ'), findsNothing);
   });
 }

@@ -4,7 +4,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:gujarat_safar/core/storage/shared_preferences_provider.dart';
 import 'package:gujarat_safar/core/theme/app_theme.dart';
 import 'package:gujarat_safar/core/utils/content_policy.dart';
+
 import '../../support/fixtures/test_artisan_item.dart';
+
 import 'package:gujarat_safar/features/artisans/application/artisan_providers.dart';
 import 'package:gujarat_safar/features/artisans/domain/artisan_repository.dart';
 import 'package:gujarat_safar/features/artisans/domain/contact_links.dart';

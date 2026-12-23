@@ -68,6 +68,7 @@ class VisitedPlacesController extends Notifier<List<VisitedPlace>> {
     String id, {
     required LocalizedText title,
     LocalizedText? location,
+    Region? region,
   }) async {
     final bool visited = state.any((VisitedPlace p) => p.id == id);
     final List<VisitedPlace> next = visited
@@ -77,6 +78,7 @@ class VisitedPlacesController extends Notifier<List<VisitedPlace>> {
               id: id,
               title: title,
               location: location,
+              region: region,
               visitedOn: DateTime.now(),
             ),
             ...state,

@@ -14,6 +14,8 @@ import '../../../services/firebase/firebase_providers.dart';
 import '../../auth/application/auth_controller.dart';
 import '../../journey/application/journey_controller.dart';
 import '../../journey/application/visited_places_controller.dart';
+import '../../journey/application/want_to_go_controller.dart';
+import '../../journey/application/yatra_diary_controller.dart';
 import '../../saved/application/saved_artisan_controller.dart';
 import '../../saved/application/saved_culture_controller.dart';
 import '../../saved/application/saved_product_controller.dart';
@@ -85,6 +87,8 @@ class LibrarySyncController extends Notifier<SyncStatus> {
         savedSnapshotsProvider,
         journeyProvider,
         visitedPlacesProvider,
+        wantToGoProvider,
+        yatraDiaryProvider,
         tripsProvider,
         musicLibraryProvider,
       ];
@@ -237,6 +241,8 @@ class LibrarySyncController extends Notifier<SyncStatus> {
         ..invalidate(savedSnapshotsProvider)
         ..invalidate(journeyProvider)
         ..invalidate(visitedPlacesProvider)
+        ..invalidate(wantToGoProvider)
+        ..invalidate(yatraDiaryProvider)
         ..invalidate(tripsProvider)
         ..invalidate(musicLibraryProvider);
       // Let the providers rebuild before listening for local changes again.

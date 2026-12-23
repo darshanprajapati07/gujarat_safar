@@ -47,7 +47,7 @@ import '../../features/explore/presentation/category_screen.dart';
 import '../../features/explore/presentation/explore_screen.dart';
 import '../../features/explore/presentation/search_screen.dart';
 import '../../features/home/presentation/home_screen.dart';
-import '../../features/journey/presentation/journey_screen.dart';
+import '../../features/journey/presentation/yatra_screen.dart';
 import '../../features/music/domain/music.dart';
 import '../../features/music/presentation/music_lists.dart';
 import '../../features/music/presentation/music_player_screen.dart';
@@ -224,7 +224,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
               ),
             ],
           ),
-          _branch(AppRoutes.journey, (_) => const JourneyScreen()),
+          _branch(AppRoutes.journey, (_) => const YatraScreen()),
           _branch(AppRoutes.saved, (_) => const SavedScreen()),
           _branch(
             AppRoutes.profile,
