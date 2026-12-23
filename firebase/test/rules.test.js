@@ -161,6 +161,11 @@ test('backup: shape is fixed', async () => {
   await assertFails(setDoc(doc(db, 'users/alice'), backup({ notes: 'x' })));
   await assertSucceeds(setDoc(doc(db, 'users/alice'),
     backup({ trips_v1: '[]', visited_places_v1: '[]' })));
+  await assertSucceeds(setDoc(doc(db, 'users/alice'),
+    backup({ want_to_go_v1: '[]', yatra_diary_v1: '[]' })));
+  // Diary photos stay on the phone: their key is never backed up.
+  await assertFails(setDoc(doc(db, 'users/alice'),
+    backup({ yatra_diary_photos_v1: '{}' })));
   await assertFails(setDoc(doc(db, 'users/alice'), { ...backup(), schema: 2 }));
   await assertFails(setDoc(doc(db, 'users/alice'),
     { schema: 1, library: {}, updatedAt: new Date(0) }));
