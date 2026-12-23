@@ -112,6 +112,12 @@ class YatraScreen extends ConsumerWidget {
 }
 
 /// The painted dusk scene under a toran, with the tab's name.
+/// A soft dark edge under the hero's words, so they stay readable over any
+/// part of the painted sky.
+const List<Shadow> _shade = <Shadow>[
+  Shadow(color: Color(0xCC2A0E14), blurRadius: 6),
+];
+
 class _Hero extends StatelessWidget {
   const _Hero();
 
@@ -143,6 +149,7 @@ class _Hero extends StatelessWidget {
                     l10n.yatraTitle,
                     style: AppTextStyles.heritageH1.copyWith(
                       color: AppColors.cream,
+                      shadows: _shade,
                     ),
                   ),
                 ),
@@ -150,6 +157,7 @@ class _Hero extends StatelessWidget {
                   l10n.yatraSubtitle,
                   style: AppTextStyles.bodySmall.copyWith(
                     color: AppColors.lightGold,
+                    shadows: _shade,
                   ),
                 ),
               ],

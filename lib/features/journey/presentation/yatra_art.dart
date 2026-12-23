@@ -116,8 +116,9 @@ class YatraScenePainter extends CustomPainter {
       );
     }
 
-    // The setting sun behind the far hills.
-    final Offset sun = Offset(w * 0.22, h * 0.66);
+    // The setting sun behind the far hills, right of the title so the
+    // words never sit on its bright disc.
+    final Offset sun = Offset(w * 0.64, h * 0.7);
     canvas.drawCircle(
       sun,
       h * 0.2,
