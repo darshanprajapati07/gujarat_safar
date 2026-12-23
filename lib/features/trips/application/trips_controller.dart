@@ -64,8 +64,9 @@ class TripsController extends Notifier<List<Trip>> {
   /// region's places) and returns its id, or null when the limit is reached.
   Future<String?> createWithDays(
     String title,
-    List<List<TripStop>> days,
-  ) async {
+    List<List<TripStop>> days, {
+    DateTime? startDate,
+  }) async {
     if (state.length >= maxTrips) return null;
     final DateTime now = clock();
     final List<List<TripStop>> kept = <List<TripStop>>[
@@ -76,6 +77,9 @@ class TripsController extends Notifier<List<Trip>> {
       id: 't${now.microsecondsSinceEpoch.toRadixString(36)}',
       title: title.trim(),
       days: kept.isEmpty ? const <List<TripStop>>[<TripStop>[]] : kept,
+      startDate: startDate == null
+          ? null
+          : DateTime(startDate.year, startDate.month, startDate.day),
       updatedAt: now,
     );
     await _save(<Trip>[trip, ...state]);
@@ -94,6 +98,14 @@ class TripsController extends Notifier<List<Trip>> {
         ? t.copyWith(clearStartDate: true)
         : t.copyWith(startDate: DateTime(date.year, date.month, date.day)),
   );
+
+  /// Ticks a stop off on the way, or unticks it.
+  Future<void> setDone(String id, TripStop stop, bool done) =>
+      _update(id, (Trip t) {
+        final Set<String> next = <String>{...t.done};
+        done ? next.add(stop.key) : next.remove(stop.key);
+        return t.copyWith(done: next);
+      });
 
   Future<void> setNotes(String id, String notes) =>
       _update(id, (Trip t) => t.copyWith(notes: notes));

@@ -7196,4 +7196,677 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get msAllVisitRegions => 'All of Gujarat: visited all 6 regions';
+
+  @override
+  String get checksTitle => 'Before you go';
+
+  @override
+  String checksWarnings(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n warnings',
+      one: '1 warning',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get checksAllFine => 'Nothing to warn about for these dates.';
+
+  @override
+  String get checksNote =>
+      'These checks come from the places\' pages, their map points and your dates. Check timings, fees and rules with the official source before you go.';
+
+  @override
+  String get checkNoDates =>
+      'Set the trip\'s dates to also check seasons, closures and festivals on the way.';
+
+  @override
+  String checkClosed(String stop, int day, String from, String to) {
+    return '$stop is closed on day $day: it shuts every year from $from to $to.';
+  }
+
+  @override
+  String checkOffSeason(String stop, String months, int day) {
+    return 'The good months for $stop are $months; day $day falls outside them.';
+  }
+
+  @override
+  String checkLongDay(int day, int km) {
+    return 'Day $day covers about $km km in a straight line. Roads are longer, so start early or split the day.';
+  }
+
+  @override
+  String checkLongHop(int day, int next, int km) {
+    return 'From day $day to day $next is about $km km in a straight line. Keep enough time for the drive.';
+  }
+
+  @override
+  String get checkPermitGir =>
+      'Gir safari: book the permit only on the official site; booking opens three months ahead and fills up fast.';
+
+  @override
+  String get checkPermitVelavadar =>
+      'Velavadar: book the visit on the forest department\'s official site.';
+
+  @override
+  String get checkPermitRann =>
+      'White Rann: an entry permit is needed. Indian citizens can get it online on the official site.';
+
+  @override
+  String get checkOfficialSite => 'Official site';
+
+  @override
+  String get checkLinkFailed => 'Couldn\'t open the website';
+
+  @override
+  String get checkHeat =>
+      'April to June is very hot, more so in Kutch and Saurashtra. Keep outdoor visits for early morning and evening, and carry water.';
+
+  @override
+  String get checkMonsoon =>
+      'July to September is the monsoon: paths get slippery and the sea is rough. Check the roads before you go.';
+
+  @override
+  String checkFestival(String name) {
+    return '$name falls on your dates: expect crowds and busy roads around it.';
+  }
+
+  @override
+  String get checkTemples =>
+      'There are temples on the way: dress modestly, and check darshan timings before you go.';
+
+  @override
+  String tripDayKm(int km) {
+    return 'about $km km';
+  }
+
+  @override
+  String get kitTitle => 'Trip toolkit';
+
+  @override
+  String get kitPacking => 'Packing';
+
+  @override
+  String get kitBudget => 'Budget';
+
+  @override
+  String get kitBookings => 'Bookings';
+
+  @override
+  String get kitPackingStart => 'Make a list';
+
+  @override
+  String get kitBudgetStart => 'Note spending';
+
+  @override
+  String get kitBookingsStart => 'Keep PNRs';
+
+  @override
+  String kitBookingsCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n bookings',
+      one: '1 booking',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String kitPackedOf(int done, int total) {
+    return '$done of $total packed';
+  }
+
+  @override
+  String get kitPackingIntro =>
+      'What to take. The ready-made list comes from the trip\'s months and places; add or remove anything.';
+
+  @override
+  String get kitPackingReadyMade => 'Add the ready-made list';
+
+  @override
+  String get kitPackingAddMore => 'Check the list again';
+
+  @override
+  String get kitPackingWhy =>
+      'Without dates it adds things for every season. Temples, wildlife, the desert, beaches or hills add their own things too.';
+
+  @override
+  String get kitPackingAddHint => 'Add something else';
+
+  @override
+  String get kitAdd => 'Add';
+
+  @override
+  String get kitRemove => 'Remove';
+
+  @override
+  String get kitSave => 'Save';
+
+  @override
+  String get packIdCard => 'ID card (the original)';
+
+  @override
+  String get packCharger => 'Phone charger';
+
+  @override
+  String get packPowerBank => 'Power bank';
+
+  @override
+  String get packMedicines => 'Daily medicines and a first-aid kit';
+
+  @override
+  String get packWater => 'Water bottle';
+
+  @override
+  String get packCash => 'Some cash (useful in villages)';
+
+  @override
+  String get packWoollens => 'Warm clothes: nights get cold';
+
+  @override
+  String get packSunHat => 'Sun hat or umbrella';
+
+  @override
+  String get packSunscreen => 'Sunscreen';
+
+  @override
+  String get packCotton => 'Loose cotton clothes';
+
+  @override
+  String get packUmbrella => 'Umbrella or raincoat';
+
+  @override
+  String get packRainShoes => 'Shoes that can get wet';
+
+  @override
+  String get packTempleClothes => 'Modest clothes for temples';
+
+  @override
+  String get packSlipOns => 'Shoes that slip off easily';
+
+  @override
+  String get packBinoculars => 'Binoculars';
+
+  @override
+  String get packSafariPermit => 'Safari permit (printed or on the phone)';
+
+  @override
+  String get packEarthColours => 'Dull, earthy colours for the forest';
+
+  @override
+  String get packSunglasses => 'Sunglasses: the white Rann is dazzling';
+
+  @override
+  String get packLipBalm => 'Lip balm and moisturiser';
+
+  @override
+  String get packRannPermit => 'Rann entry permit';
+
+  @override
+  String get packSwimwear => 'A change of clothes for the sea';
+
+  @override
+  String get packWalkingShoes => 'Sturdy walking shoes';
+
+  @override
+  String get kitTotal => 'Spent in all';
+
+  @override
+  String kitPerPerson(String amount) {
+    return '$amount each';
+  }
+
+  @override
+  String kitPerDay(String amount) {
+    return '$amount a day';
+  }
+
+  @override
+  String kitPeople(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n people',
+      one: '1 person',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get kitEditPeople => 'Who\'s coming';
+
+  @override
+  String get kitPeopleNote => 'Every expense is shared equally by everyone.';
+
+  @override
+  String get kitPeopleWarn =>
+      'Names only. If you take someone off, what they paid moves to the first person.';
+
+  @override
+  String get kitMe => 'Me';
+
+  @override
+  String kitPersonN(int n) {
+    return 'Person $n';
+  }
+
+  @override
+  String get kitAddPerson => 'Add a person';
+
+  @override
+  String kitPaid(String amount) {
+    return 'paid $amount';
+  }
+
+  @override
+  String kitPaidBy(String name) {
+    return 'paid by $name';
+  }
+
+  @override
+  String get kitSettleTitle => 'To settle up';
+
+  @override
+  String get kitSettledUp => 'Everyone is even.';
+
+  @override
+  String kitOwes(String from, String to, String amount) {
+    return '$from pays $to $amount';
+  }
+
+  @override
+  String get kitByKind => 'Where it went';
+
+  @override
+  String get kitNoSpend =>
+      'No spending noted yet. Note bus, stay, food, tickets and shopping here.';
+
+  @override
+  String get kitAddSpend => 'Add spending';
+
+  @override
+  String get kitEditSpend => 'Change spending';
+
+  @override
+  String get kitSpendWhat => 'What for';
+
+  @override
+  String get kitSpendAmount => 'Amount (rupees)';
+
+  @override
+  String get kitWhoPaid => 'Who paid';
+
+  @override
+  String get spendTravel => 'Travel';
+
+  @override
+  String get spendStay => 'Stay';
+
+  @override
+  String get spendFood => 'Food';
+
+  @override
+  String get spendTickets => 'Tickets';
+
+  @override
+  String get spendShopping => 'Shopping';
+
+  @override
+  String get spendOther => 'Other';
+
+  @override
+  String get kitBookingsPrivate =>
+      'Bookings stay on this phone only; they are not in the account backup. Never write Aadhaar, card or bank numbers here.';
+
+  @override
+  String get kitNoBookings =>
+      'Keep the PNR of a bus, train or flight, and hotel, safari or permit numbers here, to find them quickly on the way.';
+
+  @override
+  String get kitAddBooking => 'Add a booking';
+
+  @override
+  String get kitBookingWhat => 'What it is (e.g. Ahmedabad → Bhuj bus)';
+
+  @override
+  String get kitBookingRef => 'PNR or booking number';
+
+  @override
+  String get kitBookingRefHelp =>
+      'The booking number only. Not an ID, card or bank number.';
+
+  @override
+  String get kitBookingIdWarn =>
+      'This looks like an ID, card or bank number. Don\'t keep it here.';
+
+  @override
+  String get kitBookingNote => 'Note (time, place)';
+
+  @override
+  String get kitCopyRef => 'Copy the number';
+
+  @override
+  String kitCopied(String ref) {
+    return 'Copied $ref';
+  }
+
+  @override
+  String get bookBus => 'Bus';
+
+  @override
+  String get bookTrain => 'Train';
+
+  @override
+  String get bookFlight => 'Flight';
+
+  @override
+  String get bookStay => 'Stay';
+
+  @override
+  String get bookSafari => 'Safari';
+
+  @override
+  String get bookPermit => 'Permit';
+
+  @override
+  String get bookOther => 'Other';
+
+  @override
+  String todayBadge(int day) {
+    return 'Today · day $day';
+  }
+
+  @override
+  String get todayOpenTrip => 'Open trip';
+
+  @override
+  String get todayNothing => 'Nothing planned for today.';
+
+  @override
+  String todaySeenOf(int seen, int total) {
+    return '$seen of $total seen';
+  }
+
+  @override
+  String get todayAllSeen => 'All of today seen. Well done!';
+
+  @override
+  String get todayNext => 'Next';
+
+  @override
+  String get todayGoNext => 'Go to the next stop';
+
+  @override
+  String get todayRoute => 'Today\'s route';
+
+  @override
+  String get todaySee => 'Seen it';
+
+  @override
+  String get todayUnsee => 'Not seen yet';
+
+  @override
+  String get todaySeenSnack => 'Seen, and added to “I\'ve been here”';
+
+  @override
+  String get todayAddNote => 'Add a note';
+
+  @override
+  String get finderTitle => 'Find a yatra for me';
+
+  @override
+  String get finderTile => 'Tell it your days, city and likes';
+
+  @override
+  String get finderIntro =>
+      'Pick how many days, from where, when and what you like. The app shows ready-made yatras and places within reach that are good that month; pick some and make a trip.';
+
+  @override
+  String get finderHowLong => 'How many days';
+
+  @override
+  String finderDays(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get finderDaysMore => '5+ days';
+
+  @override
+  String get finderFrom => 'Starting from';
+
+  @override
+  String get finderAnywhere => 'Anywhere';
+
+  @override
+  String get finderWhen => 'Which month';
+
+  @override
+  String get finderLikes => 'What you like';
+
+  @override
+  String get finderTemples => 'Temples and tirthas';
+
+  @override
+  String get finderWildlife => 'Wildlife and birds';
+
+  @override
+  String get finderHeritage => 'Heritage';
+
+  @override
+  String get finderNature => 'Hills, falls, lakes';
+
+  @override
+  String get finderBeaches => 'Beaches';
+
+  @override
+  String get finderDesert => 'Desert';
+
+  @override
+  String get finderVillages => 'Villages and museums';
+
+  @override
+  String get finderReadyMade => 'Ready-made yatras that fit';
+
+  @override
+  String finderPlaces(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n places',
+      one: '1 place',
+      zero: 'No places',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get finderPickHelp =>
+      'Tick the places you like, then make a trip below. Pick a city to see distances too.';
+
+  @override
+  String get finderKmNote =>
+      'Distances are straight lines; roads are longer. Tick the places you like.';
+
+  @override
+  String get finderNone =>
+      'No place fits this choice. Try more days, another month or other likes.';
+
+  @override
+  String finderKm(int km) {
+    return 'about $km km';
+  }
+
+  @override
+  String get finderPick => 'Take on the trip';
+
+  @override
+  String finderMakeTrip(int n, int days) {
+    return 'Make a $days-day trip with $n places';
+  }
+
+  @override
+  String finderTripName(int days) {
+    return '$days-day Gujarat yatra';
+  }
+
+  @override
+  String finderTripNameFrom(int days, String city) {
+    return '$days days from $city';
+  }
+
+  @override
+  String get qrShowMenu => 'Share by QR code';
+
+  @override
+  String get qrShowTitle => 'Copy this trip to another phone';
+
+  @override
+  String get qrShowHelp =>
+      'On the other phone open Gujarat Safar: Yatra → Scan a trip. Only the days and places go across; notes, spending and bookings stay on this phone.';
+
+  @override
+  String get qrTooBig =>
+      'This trip is too big for one QR code. Remove a few places, or share it as text.';
+
+  @override
+  String get qrScanTitle => 'Scan a trip';
+
+  @override
+  String get qrScanTile => 'Scan family\'s QR code to get the same plan';
+
+  @override
+  String get qrScanHelp =>
+      'On the other phone open the trip and tap “Share by QR code”, then hold the code inside this frame.';
+
+  @override
+  String get qrNotATrip => 'This isn\'t a Gujarat Safar trip code.';
+
+  @override
+  String get qrCameraFailed =>
+      'Couldn\'t open the camera. Allow camera access in the phone\'s settings.';
+
+  @override
+  String qrFoundSummary(int days, int stops) {
+    return '$days days · $stops stops';
+  }
+
+  @override
+  String get qrSave => 'Add to my trips';
+
+  @override
+  String get remindTitle => 'Reminders';
+
+  @override
+  String get remindBody =>
+      'The phone reminds you 3 days before a trip and the evening before, and 2 days before a saved fair or festival.';
+
+  @override
+  String get remindRefused =>
+      'The phone didn\'t allow notifications. Turn them on for Gujarat Safar in the phone\'s settings.';
+
+  @override
+  String remindTripSoonTitle(String title) {
+    return 'In 3 days: $title';
+  }
+
+  @override
+  String get remindTripSoonBody =>
+      'Check the packing list, permits and bookings.';
+
+  @override
+  String remindTripTomorrowTitle(String title) {
+    return 'Tomorrow: $title';
+  }
+
+  @override
+  String get remindTripTomorrowBody =>
+      'Have a good yatra! Charge the phone and save the trip for offline.';
+
+  @override
+  String remindFairTitle(String name) {
+    return 'In 2 days: $name';
+  }
+
+  @override
+  String get remindFairBody => 'A fair or festival you saved is coming up.';
+
+  @override
+  String get memoryTitle => 'YATRA MEMORIES';
+
+  @override
+  String memoryDays(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'days',
+      one: 'day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String memorySeen(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'places seen',
+      one: 'place seen',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String memoryRegions(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'regions',
+      one: 'region',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get memoryKm => 'km (straight line)';
+
+  @override
+  String get memoryFooter => 'Gujarat Safar · my yatra';
+
+  @override
+  String get memoryShare => 'Share the memory';
+
+  @override
+  String memoryShareText(String title) {
+    return 'My yatra: $title';
+  }
+
+  @override
+  String get offlineTripMenu => 'Save for offline';
+
+  @override
+  String get offlineTripNone =>
+      'The regions of this trip\'s places aren\'t known yet. Save them from Profile → Offline regions.';
+
+  @override
+  String offlineTripStarted(String regions) {
+    return 'Saving for offline: $regions';
+  }
+
+  @override
+  String get offlineTripDone => 'Trip saved for offline';
+
+  @override
+  String offlineTripSome(int ok, int total) {
+    return '$ok of $total regions saved. Try again with a better connection.';
+  }
 }

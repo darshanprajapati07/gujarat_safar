@@ -272,4 +272,42 @@ void main() {
     expect(ok, isFalse);
     expect(c.read(wantToGoProvider).length, WantToGoController.maxPlaces);
   });
+
+  testWidgets('travel day: stops of the day tick off and are marked visited', (
+    tester,
+  ) async {
+    final DateTime today = DateTime.now();
+    TripStop stop(String id) => TripStop(
+      kind: TripStopKind.culture,
+      id: id,
+      title: LocalizedText(gu: 'સ્થળ $id', en: 'STOP $id'),
+      isPlace: true,
+    );
+    final Trip on = Trip(
+      id: 'on',
+      title: 'ON TRIP',
+      startDate: DateTime(today.year, today.month, today.day),
+      days: <List<TripStop>>[
+        <TripStop>[stop('a'), stop('b')],
+      ],
+      updatedAt: DateTime(2026),
+    );
+    final (_, ProviderContainer c) = await _pump(tester, <String, Object>{
+      TripsController.storageKey: jsonEncode(<Object?>[on.toJson()]),
+    });
+    expect(find.text('Today · day 1'), findsOneWidget);
+    expect(find.text('0 of 2 seen'), findsOneWidget);
+    expect(find.text('Next'), findsOneWidget);
+    await tester.tap(find.text('STOP a').first);
+    await tester.pumpAndSettle();
+    expect(find.text('1 of 2 seen'), findsOneWidget);
+    expect(c.read(tripsProvider).single.isDone(stop('a')), isTrue);
+    expect(
+      c.read(visitedPlacesProvider).map((VisitedPlace p) => p.id),
+      contains('a'),
+    );
+    await tester.tap(find.text('STOP b').first);
+    await tester.pumpAndSettle();
+    expect(find.text('All of today seen. Well done!'), findsOneWidget);
+  });
 }

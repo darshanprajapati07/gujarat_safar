@@ -37,6 +37,7 @@ import 'journey_map.dart';
 import 'visited_button.dart';
 import 'yatra_art.dart';
 import 'yatra_diary_sheet.dart';
+import 'yatra_tools.dart';
 
 /// How many rows a list shows before "Show all".
 const int _shortList = 4;
@@ -67,8 +68,11 @@ class YatraScreen extends ConsumerWidget {
           const GSCraftBand(pattern: CraftPattern.lippan, height: 12),
           const SizedBox(height: AppSpacing.md),
           const _Hero(),
+          const YatraToday(),
           const SizedBox(height: AppSpacing.md),
           const _NextTrip(),
+          const SizedBox(height: AppSpacing.md),
+          const YatraToolsRow(),
           const SizedBox(height: AppSpacing.xl),
           const _MyTrips(),
           const RoutesShelf(padding: EdgeInsets.only(top: AppSpacing.xl)),
@@ -78,6 +82,8 @@ class YatraScreen extends ConsumerWidget {
           const SizedBox(height: AppSpacing.xl),
           const _BeenThere(),
           const SizedBox(height: AppSpacing.xl),
+          const RemindersTile(),
+          const SizedBox(height: AppSpacing.md),
           Container(
             padding: const EdgeInsets.all(AppSpacing.md),
             decoration: BoxDecoration(
@@ -111,13 +117,13 @@ class YatraScreen extends ConsumerWidget {
   }
 }
 
-/// The painted dusk scene under a toran, with the tab's name.
 /// A soft dark edge under the hero's words, so they stay readable over any
 /// part of the painted sky.
 const List<Shadow> _shade = <Shadow>[
   Shadow(color: Color(0xCC2A0E14), blurRadius: 6),
 ];
 
+/// The painted dusk scene under a toran, with the tab's name.
 class _Hero extends StatelessWidget {
   const _Hero();
 

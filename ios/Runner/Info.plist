@@ -76,5 +76,9 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>The camera scans a trip's QR code and takes photos for your yatra diary.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose a photo for your yatra diary.</string>
 </dict>
 </plist>

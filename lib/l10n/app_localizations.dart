@@ -12367,6 +12367,1056 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'આખું ગુજરાત: 6 પ્રદેશમાં મુલાકાત'**
   String get msAllVisitRegions;
+
+  /// No description provided for @checksTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'જતાં પહેલાં'**
+  String get checksTitle;
+
+  /// No description provided for @checksWarnings.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 ચેતવણી} other{{n} ચેતવણી}}'**
+  String checksWarnings(int n);
+
+  /// No description provided for @checksAllFine.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ તારીખો માટે ચેતવવા જેવું કંઈ દેખાયું નથી.'**
+  String get checksAllFine;
+
+  /// No description provided for @checksNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ચકાસણી સ્થળોનાં પાનાં, નકશા પરનાં બિંદુઓ અને તારીખો પરથી થાય છે. સમય, ફી અને નિયમો જતાં પહેલાં સત્તાવાર જગ્યાએ તપાસી લો.'**
+  String get checksNote;
+
+  /// No description provided for @checkNoDates.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રાની તારીખો નક્કી કરો, તો ઋતુ, બંધ રહેવાના દિવસો અને રસ્તામાં આવતા તહેવારો પણ ચકાસી શકાશે.'**
+  String get checkNoDates;
+
+  /// No description provided for @checkClosed.
+  ///
+  /// In gu, this message translates to:
+  /// **'{stop} દિવસ {day}એ બંધ રહેશે: દર વર્ષે {from}થી {to} સુધી બંધ રહે છે.'**
+  String checkClosed(String stop, int day, String from, String to);
+
+  /// No description provided for @checkOffSeason.
+  ///
+  /// In gu, this message translates to:
+  /// **'{stop} જોવા માટે સારા મહિના {months} છે; દિવસ {day} તેની બહાર આવે છે.'**
+  String checkOffSeason(String stop, String months, int day);
+
+  /// No description provided for @checkLongDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ {day}માં સીધી લીટીમાં આશરે {km} કિ.મી. થાય છે. રસ્તે અંતર વધારે હોય છે, એટલે વહેલા નીકળો અથવા દિવસ વહેંચી દો.'**
+  String checkLongDay(int day, int km);
+
+  /// No description provided for @checkLongHop.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ {day}થી દિવસ {next} સુધી સીધી લીટીમાં આશરે {km} કિ.મી. છે. મુસાફરી માટે પૂરતો સમય રાખો.'**
+  String checkLongHop(int day, int next, int km);
+
+  /// No description provided for @checkPermitGir.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગીર સફારી: પરમિટ ફક્ત સત્તાવાર વેબસાઇટ પરથી લો; બુકિંગ ત્રણ મહિના અગાઉથી ખૂલે છે અને જલદી ભરાઈ જાય છે.'**
+  String get checkPermitGir;
+
+  /// No description provided for @checkPermitVelavadar.
+  ///
+  /// In gu, this message translates to:
+  /// **'વેળાવદર: મુલાકાતની પરમિટ વન વિભાગની સત્તાવાર વેબસાઇટ પરથી લો.'**
+  String get checkPermitVelavadar;
+
+  /// No description provided for @checkPermitRann.
+  ///
+  /// In gu, this message translates to:
+  /// **'સફેદ રણ: પ્રવેશ પરમિટ જોઈએ છે. ભારતીય નાગરિકો સત્તાવાર વેબસાઇટ પરથી ઓનલાઇન લઈ શકે છે.'**
+  String get checkPermitRann;
+
+  /// No description provided for @checkOfficialSite.
+  ///
+  /// In gu, this message translates to:
+  /// **'સત્તાવાર વેબસાઇટ'**
+  String get checkOfficialSite;
+
+  /// No description provided for @checkLinkFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'વેબસાઇટ ખોલી ન શકાઈ'**
+  String get checkLinkFailed;
+
+  /// No description provided for @checkHeat.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપ્રિલથી જૂન બહુ ગરમી હોય છે, ખાસ કરીને કચ્છ અને સૌરાષ્ટ્રમાં. બહારની મુલાકાતો વહેલી સવારે અને સાંજે રાખો, અને પાણી સાથે રાખો.'**
+  String get checkHeat;
+
+  /// No description provided for @checkMonsoon.
+  ///
+  /// In gu, this message translates to:
+  /// **'જુલાઈથી સપ્ટેમ્બર ચોમાસું છે: રસ્તા લપસણા થાય છે અને દરિયો તોફાની હોય છે. જતાં પહેલાં રસ્તાની સ્થિતિ તપાસો.'**
+  String get checkMonsoon;
+
+  /// No description provided for @checkFestival.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name} તમારી તારીખોમાં આવે છે: આસપાસ ભીડ અને ભારે ટ્રાફિકની તૈયારી રાખો.'**
+  String checkFestival(String name);
+
+  /// No description provided for @checkTemples.
+  ///
+  /// In gu, this message translates to:
+  /// **'રસ્તામાં મંદિરો છે: મર્યાદિત પહેરવેશ રાખો, અને દર્શનનો સમય જતાં પહેલાં તપાસી લો.'**
+  String get checkTemples;
+
+  /// No description provided for @tripDayKm.
+  ///
+  /// In gu, this message translates to:
+  /// **'આશરે {km} કિ.મી.'**
+  String tripDayKm(int km);
+
+  /// No description provided for @kitTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રાનો સામાન'**
+  String get kitTitle;
+
+  /// No description provided for @kitPacking.
+  ///
+  /// In gu, this message translates to:
+  /// **'સામાન'**
+  String get kitPacking;
+
+  /// No description provided for @kitBudget.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખર્ચ'**
+  String get kitBudget;
+
+  /// No description provided for @kitBookings.
+  ///
+  /// In gu, this message translates to:
+  /// **'બુકિંગ'**
+  String get kitBookings;
+
+  /// No description provided for @kitPackingStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદી બનાવો'**
+  String get kitPackingStart;
+
+  /// No description provided for @kitBudgetStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખર્ચ લખો'**
+  String get kitBudgetStart;
+
+  /// No description provided for @kitBookingsStart.
+  ///
+  /// In gu, this message translates to:
+  /// **'PNR સાચવો'**
+  String get kitBookingsStart;
+
+  /// No description provided for @kitBookingsCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 બુકિંગ} other{{n} બુકિંગ}}'**
+  String kitBookingsCount(int n);
+
+  /// No description provided for @kitPackedOf.
+  ///
+  /// In gu, this message translates to:
+  /// **'{total}માંથી {done} સાથે લીધું'**
+  String kitPackedOf(int done, int total);
+
+  /// No description provided for @kitPackingIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું સાથે લેવું તેની યાદી. તૈયાર યાદી યાત્રાના મહિના અને સ્થળો પરથી બને છે; તમે તેમાં ઉમેરી કે કાઢી શકો છો.'**
+  String get kitPackingIntro;
+
+  /// No description provided for @kitPackingReadyMade.
+  ///
+  /// In gu, this message translates to:
+  /// **'તૈયાર યાદી ઉમેરો'**
+  String get kitPackingReadyMade;
+
+  /// No description provided for @kitPackingAddMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદી ફરી તપાસો'**
+  String get kitPackingAddMore;
+
+  /// No description provided for @kitPackingWhy.
+  ///
+  /// In gu, this message translates to:
+  /// **'તારીખો ન હોય તો દરેક ઋતુની વસ્તુઓ આવે છે. મંદિરો, જંગલ, રણ, દરિયો કે ડુંગર હોય તો તેની વસ્તુઓ પણ આવે છે.'**
+  String get kitPackingWhy;
+
+  /// No description provided for @kitPackingAddHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજી વસ્તુ ઉમેરો'**
+  String get kitPackingAddHint;
+
+  /// No description provided for @kitAdd.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉમેરો'**
+  String get kitAdd;
+
+  /// No description provided for @kitRemove.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાઢી નાખો'**
+  String get kitRemove;
+
+  /// No description provided for @kitSave.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાચવો'**
+  String get kitSave;
+
+  /// No description provided for @packIdCard.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓળખપત્ર (અસલ)'**
+  String get packIdCard;
+
+  /// No description provided for @packCharger.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોનનું ચાર્જર'**
+  String get packCharger;
+
+  /// No description provided for @packPowerBank.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાવર બેંક'**
+  String get packPowerBank;
+
+  /// No description provided for @packMedicines.
+  ///
+  /// In gu, this message translates to:
+  /// **'રોજની દવાઓ અને પ્રાથમિક સારવારની કિટ'**
+  String get packMedicines;
+
+  /// No description provided for @packWater.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાણીની બોટલ'**
+  String get packWater;
+
+  /// No description provided for @packCash.
+  ///
+  /// In gu, this message translates to:
+  /// **'થોડા રોકડા પૈસા (ગામડાંમાં કામ લાગે)'**
+  String get packCash;
+
+  /// No description provided for @packWoollens.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગરમ કપડાં: રાત્રે ઠંડી પડે છે'**
+  String get packWoollens;
+
+  /// No description provided for @packSunHat.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટોપી કે છત્રી'**
+  String get packSunHat;
+
+  /// No description provided for @packSunscreen.
+  ///
+  /// In gu, this message translates to:
+  /// **'સનસ્ક્રીન'**
+  String get packSunscreen;
+
+  /// No description provided for @packCotton.
+  ///
+  /// In gu, this message translates to:
+  /// **'સુતરાઉ, ઢીલાં કપડાં'**
+  String get packCotton;
+
+  /// No description provided for @packUmbrella.
+  ///
+  /// In gu, this message translates to:
+  /// **'છત્રી કે રેઇનકોટ'**
+  String get packUmbrella;
+
+  /// No description provided for @packRainShoes.
+  ///
+  /// In gu, this message translates to:
+  /// **'પાણીમાં ચાલે તેવાં ચંપલ'**
+  String get packRainShoes;
+
+  /// No description provided for @packTempleClothes.
+  ///
+  /// In gu, this message translates to:
+  /// **'મંદિર માટે મર્યાદિત કપડાં'**
+  String get packTempleClothes;
+
+  /// No description provided for @packSlipOns.
+  ///
+  /// In gu, this message translates to:
+  /// **'સહેલાઈથી કાઢી શકાય તેવાં ચંપલ'**
+  String get packSlipOns;
+
+  /// No description provided for @packBinoculars.
+  ///
+  /// In gu, this message translates to:
+  /// **'દૂરબીન'**
+  String get packBinoculars;
+
+  /// No description provided for @packSafariPermit.
+  ///
+  /// In gu, this message translates to:
+  /// **'સફારી પરમિટ (છાપેલી કે ફોનમાં)'**
+  String get packSafariPermit;
+
+  /// No description provided for @packEarthColours.
+  ///
+  /// In gu, this message translates to:
+  /// **'જંગલ માટે ઝાંખા, માટી જેવા રંગનાં કપડાં'**
+  String get packEarthColours;
+
+  /// No description provided for @packSunglasses.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગોગલ્સ: સફેદ રણ આંખ આંજી દે છે'**
+  String get packSunglasses;
+
+  /// No description provided for @packLipBalm.
+  ///
+  /// In gu, this message translates to:
+  /// **'લિપ બામ અને મોઇશ્ચરાઇઝર'**
+  String get packLipBalm;
+
+  /// No description provided for @packRannPermit.
+  ///
+  /// In gu, this message translates to:
+  /// **'રણની પ્રવેશ પરમિટ'**
+  String get packRannPermit;
+
+  /// No description provided for @packSwimwear.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરિયા માટે બદલવાનાં કપડાં'**
+  String get packSwimwear;
+
+  /// No description provided for @packWalkingShoes.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચાલવા માટેના મજબૂત બૂટ'**
+  String get packWalkingShoes;
+
+  /// No description provided for @kitTotal.
+  ///
+  /// In gu, this message translates to:
+  /// **'કુલ ખર્ચ'**
+  String get kitTotal;
+
+  /// No description provided for @kitPerPerson.
+  ///
+  /// In gu, this message translates to:
+  /// **'માથાદીઠ {amount}'**
+  String kitPerPerson(String amount);
+
+  /// No description provided for @kitPerDay.
+  ///
+  /// In gu, this message translates to:
+  /// **'રોજના {amount}'**
+  String kitPerDay(String amount);
+
+  /// No description provided for @kitPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 વ્યક્તિ} other{{n} વ્યક્તિ}}'**
+  String kitPeople(int n);
+
+  /// No description provided for @kitEditPeople.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાથીઓ'**
+  String get kitEditPeople;
+
+  /// No description provided for @kitPeopleNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક ખર્ચ બધા વચ્ચે સરખે ભાગે વહેંચાય છે.'**
+  String get kitPeopleNote;
+
+  /// No description provided for @kitPeopleWarn.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફક્ત નામ જ લખો. કોઈને કાઢો તો તેમણે ચૂકવેલો ખર્ચ પહેલી વ્યક્તિના નામે જાય છે.'**
+  String get kitPeopleWarn;
+
+  /// No description provided for @kitMe.
+  ///
+  /// In gu, this message translates to:
+  /// **'હું'**
+  String get kitMe;
+
+  /// No description provided for @kitPersonN.
+  ///
+  /// In gu, this message translates to:
+  /// **'વ્યક્તિ {n}'**
+  String kitPersonN(int n);
+
+  /// No description provided for @kitAddPerson.
+  ///
+  /// In gu, this message translates to:
+  /// **'વ્યક્તિ ઉમેરો'**
+  String get kitAddPerson;
+
+  /// No description provided for @kitPaid.
+  ///
+  /// In gu, this message translates to:
+  /// **'{amount} ચૂકવ્યા'**
+  String kitPaid(String amount);
+
+  /// No description provided for @kitPaidBy.
+  ///
+  /// In gu, this message translates to:
+  /// **'{name}એ ચૂકવ્યા'**
+  String kitPaidBy(String name);
+
+  /// No description provided for @kitSettleTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હિસાબ સરખો કરવા'**
+  String get kitSettleTitle;
+
+  /// No description provided for @kitSettledUp.
+  ///
+  /// In gu, this message translates to:
+  /// **'બધાનો હિસાબ સરખો છે.'**
+  String get kitSettledUp;
+
+  /// No description provided for @kitOwes.
+  ///
+  /// In gu, this message translates to:
+  /// **'{from} → {to}: {amount}'**
+  String kitOwes(String from, String to, String amount);
+
+  /// No description provided for @kitByKind.
+  ///
+  /// In gu, this message translates to:
+  /// **'શેમાં ખર્ચ થયો'**
+  String get kitByKind;
+
+  /// No description provided for @kitNoSpend.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી કોઈ ખર્ચ લખ્યો નથી. બસ, રહેવા, જમવા, ટિકિટ અને ખરીદીનો ખર્ચ અહીં લખો.'**
+  String get kitNoSpend;
+
+  /// No description provided for @kitAddSpend.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખર્ચ ઉમેરો'**
+  String get kitAddSpend;
+
+  /// No description provided for @kitEditSpend.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખર્ચ બદલો'**
+  String get kitEditSpend;
+
+  /// No description provided for @kitSpendWhat.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાનો ખર્ચ'**
+  String get kitSpendWhat;
+
+  /// No description provided for @kitSpendAmount.
+  ///
+  /// In gu, this message translates to:
+  /// **'રકમ (રૂપિયા)'**
+  String get kitSpendAmount;
+
+  /// No description provided for @kitWhoPaid.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોણે ચૂકવ્યા'**
+  String get kitWhoPaid;
+
+  /// No description provided for @spendTravel.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુસાફરી'**
+  String get spendTravel;
+
+  /// No description provided for @spendStay.
+  ///
+  /// In gu, this message translates to:
+  /// **'રહેવું'**
+  String get spendStay;
+
+  /// No description provided for @spendFood.
+  ///
+  /// In gu, this message translates to:
+  /// **'જમવું'**
+  String get spendFood;
+
+  /// No description provided for @spendTickets.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટિકિટ'**
+  String get spendTickets;
+
+  /// No description provided for @spendShopping.
+  ///
+  /// In gu, this message translates to:
+  /// **'ખરીદી'**
+  String get spendShopping;
+
+  /// No description provided for @spendOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજું'**
+  String get spendOther;
+
+  /// No description provided for @kitBookingsPrivate.
+  ///
+  /// In gu, this message translates to:
+  /// **'બુકિંગ ફક્ત આ ફોનમાં રહે છે; ખાતાના બેકઅપમાં જતાં નથી. અહીં આધાર, કાર્ડ કે બેંક નંબર ક્યારેય ન લખો.'**
+  String get kitBookingsPrivate;
+
+  /// No description provided for @kitNoBookings.
+  ///
+  /// In gu, this message translates to:
+  /// **'બસ, ટ્રેન કે ફ્લાઇટનો PNR, હોટલ, સફારી કે પરમિટનો નંબર અહીં રાખો, જેથી રસ્તામાં તરત મળે.'**
+  String get kitNoBookings;
+
+  /// No description provided for @kitAddBooking.
+  ///
+  /// In gu, this message translates to:
+  /// **'બુકિંગ ઉમેરો'**
+  String get kitAddBooking;
+
+  /// No description provided for @kitBookingWhat.
+  ///
+  /// In gu, this message translates to:
+  /// **'શાનું બુકિંગ (દા.ત. અમદાવાદ → ભુજ બસ)'**
+  String get kitBookingWhat;
+
+  /// No description provided for @kitBookingRef.
+  ///
+  /// In gu, this message translates to:
+  /// **'PNR કે બુકિંગ નંબર'**
+  String get kitBookingRef;
+
+  /// No description provided for @kitBookingRefHelp.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફક્ત બુકિંગનો નંબર. ઓળખપત્ર, કાર્ડ કે બેંકનો નંબર નહીં.'**
+  String get kitBookingRefHelp;
+
+  /// No description provided for @kitBookingIdWarn.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ઓળખપત્ર, કાર્ડ કે બેંક નંબર જેવો લાગે છે. તે અહીં ન રાખો.'**
+  String get kitBookingIdWarn;
+
+  /// No description provided for @kitBookingNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'નોંધ (સમય, સ્થળ)'**
+  String get kitBookingNote;
+
+  /// No description provided for @kitCopyRef.
+  ///
+  /// In gu, this message translates to:
+  /// **'નંબર કૉપિ કરો'**
+  String get kitCopyRef;
+
+  /// No description provided for @kitCopied.
+  ///
+  /// In gu, this message translates to:
+  /// **'{ref} કૉપિ થયો'**
+  String kitCopied(String ref);
+
+  /// No description provided for @bookBus.
+  ///
+  /// In gu, this message translates to:
+  /// **'બસ'**
+  String get bookBus;
+
+  /// No description provided for @bookTrain.
+  ///
+  /// In gu, this message translates to:
+  /// **'ટ્રેન'**
+  String get bookTrain;
+
+  /// No description provided for @bookFlight.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફ્લાઇટ'**
+  String get bookFlight;
+
+  /// No description provided for @bookStay.
+  ///
+  /// In gu, this message translates to:
+  /// **'રહેવાનું'**
+  String get bookStay;
+
+  /// No description provided for @bookSafari.
+  ///
+  /// In gu, this message translates to:
+  /// **'સફારી'**
+  String get bookSafari;
+
+  /// No description provided for @bookPermit.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરમિટ'**
+  String get bookPermit;
+
+  /// No description provided for @bookOther.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજું'**
+  String get bookOther;
+
+  /// No description provided for @todayBadge.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજે · દિવસ {day}'**
+  String todayBadge(int day);
+
+  /// No description provided for @todayOpenTrip.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા ખોલો'**
+  String get todayOpenTrip;
+
+  /// No description provided for @todayNothing.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજે કંઈ ગોઠવ્યું નથી.'**
+  String get todayNothing;
+
+  /// No description provided for @todaySeenOf.
+  ///
+  /// In gu, this message translates to:
+  /// **'{total}માંથી {seen} જોયાં'**
+  String todaySeenOf(int seen, int total);
+
+  /// No description provided for @todayAllSeen.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજનું બધું જોઈ લીધું. શાબાશ!'**
+  String get todayAllSeen;
+
+  /// No description provided for @todayNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'હવે'**
+  String get todayNext;
+
+  /// No description provided for @todayGoNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'હવે પછીના સ્થળે જાઓ'**
+  String get todayGoNext;
+
+  /// No description provided for @todayRoute.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજનો રસ્તો'**
+  String get todayRoute;
+
+  /// No description provided for @todaySee.
+  ///
+  /// In gu, this message translates to:
+  /// **'જોઈ લીધું'**
+  String get todaySee;
+
+  /// No description provided for @todayUnsee.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી જોયું નથી'**
+  String get todayUnsee;
+
+  /// No description provided for @todaySeenSnack.
+  ///
+  /// In gu, this message translates to:
+  /// **'જોઈ લીધું, અને “મેં અહીં મુલાકાત લીધી છે”માં ઉમેર્યું'**
+  String get todaySeenSnack;
+
+  /// No description provided for @todayAddNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'નોંધ લખો'**
+  String get todayAddNote;
+
+  /// No description provided for @finderTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારા માટે યાત્રા શોધો'**
+  String get finderTitle;
+
+  /// No description provided for @finderTile.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસો, શહેર અને ગમતું કહો'**
+  String get finderTile;
+
+  /// No description provided for @finderIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેટલા દિવસ, ક્યાંથી, ક્યારે અને શું ગમે છે તે પસંદ કરો. એપ તૈયાર યાત્રાઓ અને તે મહિને જોવા જેવાં નજીકનાં સ્થળો બતાવશે; ગમે તે પસંદ કરી યાત્રા બનાવો.'**
+  String get finderIntro;
+
+  /// No description provided for @finderHowLong.
+  ///
+  /// In gu, this message translates to:
+  /// **'કેટલા દિવસ'**
+  String get finderHowLong;
+
+  /// No description provided for @finderDays.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{1 દિવસ} other{{n} દિવસ}}'**
+  String finderDays(int n);
+
+  /// No description provided for @finderDaysMore.
+  ///
+  /// In gu, this message translates to:
+  /// **'5+ દિવસ'**
+  String get finderDaysMore;
+
+  /// No description provided for @finderFrom.
+  ///
+  /// In gu, this message translates to:
+  /// **'ક્યાંથી'**
+  String get finderFrom;
+
+  /// No description provided for @finderAnywhere.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગમે ત્યાંથી'**
+  String get finderAnywhere;
+
+  /// No description provided for @finderWhen.
+  ///
+  /// In gu, this message translates to:
+  /// **'કયા મહિને'**
+  String get finderWhen;
+
+  /// No description provided for @finderLikes.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું ગમે છે'**
+  String get finderLikes;
+
+  /// No description provided for @finderTemples.
+  ///
+  /// In gu, this message translates to:
+  /// **'મંદિર અને તીર્થ'**
+  String get finderTemples;
+
+  /// No description provided for @finderWildlife.
+  ///
+  /// In gu, this message translates to:
+  /// **'જંગલ અને પક્ષી'**
+  String get finderWildlife;
+
+  /// No description provided for @finderHeritage.
+  ///
+  /// In gu, this message translates to:
+  /// **'વારસો'**
+  String get finderHeritage;
+
+  /// No description provided for @finderNature.
+  ///
+  /// In gu, this message translates to:
+  /// **'ડુંગર, ધોધ, તળાવ'**
+  String get finderNature;
+
+  /// No description provided for @finderBeaches.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરિયાકાંઠો'**
+  String get finderBeaches;
+
+  /// No description provided for @finderDesert.
+  ///
+  /// In gu, this message translates to:
+  /// **'રણ'**
+  String get finderDesert;
+
+  /// No description provided for @finderVillages.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગામ અને સંગ્રહાલય'**
+  String get finderVillages;
+
+  /// No description provided for @finderReadyMade.
+  ///
+  /// In gu, this message translates to:
+  /// **'બંધબેસતી તૈયાર યાત્રાઓ'**
+  String get finderReadyMade;
+
+  /// No description provided for @finderPlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =0{કોઈ સ્થળ નથી} =1{1 સ્થળ} other{{n} સ્થળો}}'**
+  String finderPlaces(int n);
+
+  /// No description provided for @finderPickHelp.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગમતાં સ્થળો પર ✓ કરો, પછી નીચેથી યાત્રા બનાવો. શહેર પસંદ કરો તો અંતર પણ દેખાશે.'**
+  String get finderPickHelp;
+
+  /// No description provided for @finderKmNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'અંતર સીધી લીટીમાં છે; રસ્તે વધારે થાય છે. ગમતાં સ્થળો પર ✓ કરો.'**
+  String get finderKmNote;
+
+  /// No description provided for @finderNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પસંદગીમાં કોઈ સ્થળ બંધબેસતું નથી. વધુ દિવસ, બીજો મહિનો કે બીજી પસંદ અજમાવો.'**
+  String get finderNone;
+
+  /// No description provided for @finderKm.
+  ///
+  /// In gu, this message translates to:
+  /// **'આશરે {km} કિ.મી.'**
+  String finderKm(int km);
+
+  /// No description provided for @finderPick.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રામાં લો'**
+  String get finderPick;
+
+  /// No description provided for @finderMakeTrip.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n} સ્થળો સાથે {days} દિવસની યાત્રા બનાવો'**
+  String finderMakeTrip(int n, int days);
+
+  /// No description provided for @finderTripName.
+  ///
+  /// In gu, this message translates to:
+  /// **'{days} દિવસની ગુજરાત યાત્રા'**
+  String finderTripName(int days);
+
+  /// No description provided for @finderTripNameFrom.
+  ///
+  /// In gu, this message translates to:
+  /// **'{city}થી {days} દિવસની યાત્રા'**
+  String finderTripNameFrom(int days, String city);
+
+  /// No description provided for @qrShowMenu.
+  ///
+  /// In gu, this message translates to:
+  /// **'QR કોડથી મોકલો'**
+  String get qrShowMenu;
+
+  /// No description provided for @qrShowTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાત્રા બીજા ફોનમાં લો'**
+  String get qrShowTitle;
+
+  /// No description provided for @qrShowHelp.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજા ફોનમાં ગુજરાત સફર ખોલો: યાત્રા → યાત્રા સ્કેન કરો. ફક્ત દિવસો અને સ્થળો જાય છે; નોંધો, ખર્ચ અને બુકિંગ આ ફોનમાં જ રહે છે.'**
+  String get qrShowHelp;
+
+  /// No description provided for @qrTooBig.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાત્રા એક QR કોડમાં સમાય એટલી નાની નથી. થોડાં સ્થળો ઓછાં કરો, અથવા લખાણ તરીકે શેર કરો.'**
+  String get qrTooBig;
+
+  /// No description provided for @qrScanTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા સ્કેન કરો'**
+  String get qrScanTitle;
+
+  /// No description provided for @qrScanTile.
+  ///
+  /// In gu, this message translates to:
+  /// **'કુટુંબનો QR કોડ સ્કેન કરી એ જ યાત્રા મેળવો'**
+  String get qrScanTile;
+
+  /// No description provided for @qrScanHelp.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજા ફોનમાં યાત્રા ખોલી “QR કોડથી મોકલો” દબાવો, અને કોડને આ ચોકઠામાં રાખો.'**
+  String get qrScanHelp;
+
+  /// No description provided for @qrNotATrip.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ગુજરાત સફરની યાત્રાનો કોડ નથી.'**
+  String get qrNotATrip;
+
+  /// No description provided for @qrCameraFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૅમેરા ખોલી ન શકાયો. ફોનના સેટિંગ્સમાં કૅમેરાની પરવાનગી આપો.'**
+  String get qrCameraFailed;
+
+  /// No description provided for @qrFoundSummary.
+  ///
+  /// In gu, this message translates to:
+  /// **'{days} દિવસ · {stops} સ્થળો'**
+  String qrFoundSummary(int days, int stops);
+
+  /// No description provided for @qrSave.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી યાત્રાઓમાં ઉમેરો'**
+  String get qrSave;
+
+  /// No description provided for @remindTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદ અપાવો'**
+  String get remindTitle;
+
+  /// No description provided for @remindBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રાના 3 દિવસ પહેલાં અને આગલી સાંજે, અને સાચવેલા મેળા-તહેવારના 2 દિવસ પહેલાં ફોન યાદ અપાવશે.'**
+  String get remindBody;
+
+  /// No description provided for @remindRefused.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફોને સૂચનાઓની પરવાનગી ન આપી. ફોનના સેટિંગ્સમાં ગુજરાત સફર માટે સૂચનાઓ ચાલુ કરો.'**
+  String get remindRefused;
+
+  /// No description provided for @remindTripSoonTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'3 દિવસમાં: {title}'**
+  String remindTripSoonTitle(String title);
+
+  /// No description provided for @remindTripSoonBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'સામાનની યાદી, પરમિટ અને બુકિંગ તપાસી લો.'**
+  String get remindTripSoonBody;
+
+  /// No description provided for @remindTripTomorrowTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કાલે: {title}'**
+  String remindTripTomorrowTitle(String title);
+
+  /// No description provided for @remindTripTomorrowBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'શુભ યાત્રા! ફોન ચાર્જ કરો અને સફરને ઓફલાઇન સાચવી લો.'**
+  String get remindTripTomorrowBody;
+
+  /// No description provided for @remindFairTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'2 દિવસમાં: {name}'**
+  String remindFairTitle(String name);
+
+  /// No description provided for @remindFairBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે સાચવેલો મેળો કે તહેવાર નજીક છે.'**
+  String get remindFairBody;
+
+  /// No description provided for @memoryTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રાની યાદ'**
+  String get memoryTitle;
+
+  /// No description provided for @memoryDays.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{દિવસ} other{દિવસ}}'**
+  String memoryDays(int n);
+
+  /// No description provided for @memorySeen.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{સ્થળ જોયું} other{સ્થળો જોયાં}}'**
+  String memorySeen(int n);
+
+  /// No description provided for @memoryRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'{n, plural, =1{પ્રદેશ} other{પ્રદેશો}}'**
+  String memoryRegions(int n);
+
+  /// No description provided for @memoryKm.
+  ///
+  /// In gu, this message translates to:
+  /// **'કિ.મી. (સીધી લીટીમાં)'**
+  String get memoryKm;
+
+  /// No description provided for @memoryFooter.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાત સફર · મારી યાત્રા'**
+  String get memoryFooter;
+
+  /// No description provided for @memoryShare.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદ શેર કરો'**
+  String get memoryShare;
+
+  /// No description provided for @memoryShareText.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારી યાત્રા: {title}'**
+  String memoryShareText(String title);
+
+  /// No description provided for @offlineTripMenu.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓફલાઇન માટે સાચવો'**
+  String get offlineTripMenu;
+
+  /// No description provided for @offlineTripNone.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ યાત્રાનાં સ્થળોનો પ્રદેશ હજી જાણીતો નથી. પ્રોફાઇલ → ઓફલાઇન પ્રદેશોમાંથી સાચવો.'**
+  String get offlineTripNone;
+
+  /// No description provided for @offlineTripStarted.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઓફલાઇન માટે સાચવી રહ્યા છીએ: {regions}'**
+  String offlineTripStarted(String regions);
+
+  /// No description provided for @offlineTripDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા ઓફલાઇન માટે સાચવાઈ ગઈ'**
+  String get offlineTripDone;
+
+  /// No description provided for @offlineTripSome.
+  ///
+  /// In gu, this message translates to:
+  /// **'{total}માંથી {ok} પ્રદેશ સાચવાયા. નેટ સારું હોય ત્યારે ફરી પ્રયત્ન કરો.'**
+  String offlineTripSome(int ok, int total);
 }
 
 class _AppLocalizationsDelegate

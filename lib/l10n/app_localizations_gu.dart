@@ -7115,4 +7115,677 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get msAllVisitRegions => 'આખું ગુજરાત: 6 પ્રદેશમાં મુલાકાત';
+
+  @override
+  String get checksTitle => 'જતાં પહેલાં';
+
+  @override
+  String checksWarnings(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ચેતવણી',
+      one: '1 ચેતવણી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get checksAllFine => 'આ તારીખો માટે ચેતવવા જેવું કંઈ દેખાયું નથી.';
+
+  @override
+  String get checksNote =>
+      'આ ચકાસણી સ્થળોનાં પાનાં, નકશા પરનાં બિંદુઓ અને તારીખો પરથી થાય છે. સમય, ફી અને નિયમો જતાં પહેલાં સત્તાવાર જગ્યાએ તપાસી લો.';
+
+  @override
+  String get checkNoDates =>
+      'યાત્રાની તારીખો નક્કી કરો, તો ઋતુ, બંધ રહેવાના દિવસો અને રસ્તામાં આવતા તહેવારો પણ ચકાસી શકાશે.';
+
+  @override
+  String checkClosed(String stop, int day, String from, String to) {
+    return '$stop દિવસ $dayએ બંધ રહેશે: દર વર્ષે $fromથી $to સુધી બંધ રહે છે.';
+  }
+
+  @override
+  String checkOffSeason(String stop, String months, int day) {
+    return '$stop જોવા માટે સારા મહિના $months છે; દિવસ $day તેની બહાર આવે છે.';
+  }
+
+  @override
+  String checkLongDay(int day, int km) {
+    return 'દિવસ $dayમાં સીધી લીટીમાં આશરે $km કિ.મી. થાય છે. રસ્તે અંતર વધારે હોય છે, એટલે વહેલા નીકળો અથવા દિવસ વહેંચી દો.';
+  }
+
+  @override
+  String checkLongHop(int day, int next, int km) {
+    return 'દિવસ $dayથી દિવસ $next સુધી સીધી લીટીમાં આશરે $km કિ.મી. છે. મુસાફરી માટે પૂરતો સમય રાખો.';
+  }
+
+  @override
+  String get checkPermitGir =>
+      'ગીર સફારી: પરમિટ ફક્ત સત્તાવાર વેબસાઇટ પરથી લો; બુકિંગ ત્રણ મહિના અગાઉથી ખૂલે છે અને જલદી ભરાઈ જાય છે.';
+
+  @override
+  String get checkPermitVelavadar =>
+      'વેળાવદર: મુલાકાતની પરમિટ વન વિભાગની સત્તાવાર વેબસાઇટ પરથી લો.';
+
+  @override
+  String get checkPermitRann =>
+      'સફેદ રણ: પ્રવેશ પરમિટ જોઈએ છે. ભારતીય નાગરિકો સત્તાવાર વેબસાઇટ પરથી ઓનલાઇન લઈ શકે છે.';
+
+  @override
+  String get checkOfficialSite => 'સત્તાવાર વેબસાઇટ';
+
+  @override
+  String get checkLinkFailed => 'વેબસાઇટ ખોલી ન શકાઈ';
+
+  @override
+  String get checkHeat =>
+      'એપ્રિલથી જૂન બહુ ગરમી હોય છે, ખાસ કરીને કચ્છ અને સૌરાષ્ટ્રમાં. બહારની મુલાકાતો વહેલી સવારે અને સાંજે રાખો, અને પાણી સાથે રાખો.';
+
+  @override
+  String get checkMonsoon =>
+      'જુલાઈથી સપ્ટેમ્બર ચોમાસું છે: રસ્તા લપસણા થાય છે અને દરિયો તોફાની હોય છે. જતાં પહેલાં રસ્તાની સ્થિતિ તપાસો.';
+
+  @override
+  String checkFestival(String name) {
+    return '$name તમારી તારીખોમાં આવે છે: આસપાસ ભીડ અને ભારે ટ્રાફિકની તૈયારી રાખો.';
+  }
+
+  @override
+  String get checkTemples =>
+      'રસ્તામાં મંદિરો છે: મર્યાદિત પહેરવેશ રાખો, અને દર્શનનો સમય જતાં પહેલાં તપાસી લો.';
+
+  @override
+  String tripDayKm(int km) {
+    return 'આશરે $km કિ.મી.';
+  }
+
+  @override
+  String get kitTitle => 'યાત્રાનો સામાન';
+
+  @override
+  String get kitPacking => 'સામાન';
+
+  @override
+  String get kitBudget => 'ખર્ચ';
+
+  @override
+  String get kitBookings => 'બુકિંગ';
+
+  @override
+  String get kitPackingStart => 'યાદી બનાવો';
+
+  @override
+  String get kitBudgetStart => 'ખર્ચ લખો';
+
+  @override
+  String get kitBookingsStart => 'PNR સાચવો';
+
+  @override
+  String kitBookingsCount(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n બુકિંગ',
+      one: '1 બુકિંગ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String kitPackedOf(int done, int total) {
+    return '$totalમાંથી $done સાથે લીધું';
+  }
+
+  @override
+  String get kitPackingIntro =>
+      'શું સાથે લેવું તેની યાદી. તૈયાર યાદી યાત્રાના મહિના અને સ્થળો પરથી બને છે; તમે તેમાં ઉમેરી કે કાઢી શકો છો.';
+
+  @override
+  String get kitPackingReadyMade => 'તૈયાર યાદી ઉમેરો';
+
+  @override
+  String get kitPackingAddMore => 'યાદી ફરી તપાસો';
+
+  @override
+  String get kitPackingWhy =>
+      'તારીખો ન હોય તો દરેક ઋતુની વસ્તુઓ આવે છે. મંદિરો, જંગલ, રણ, દરિયો કે ડુંગર હોય તો તેની વસ્તુઓ પણ આવે છે.';
+
+  @override
+  String get kitPackingAddHint => 'બીજી વસ્તુ ઉમેરો';
+
+  @override
+  String get kitAdd => 'ઉમેરો';
+
+  @override
+  String get kitRemove => 'કાઢી નાખો';
+
+  @override
+  String get kitSave => 'સાચવો';
+
+  @override
+  String get packIdCard => 'ઓળખપત્ર (અસલ)';
+
+  @override
+  String get packCharger => 'ફોનનું ચાર્જર';
+
+  @override
+  String get packPowerBank => 'પાવર બેંક';
+
+  @override
+  String get packMedicines => 'રોજની દવાઓ અને પ્રાથમિક સારવારની કિટ';
+
+  @override
+  String get packWater => 'પાણીની બોટલ';
+
+  @override
+  String get packCash => 'થોડા રોકડા પૈસા (ગામડાંમાં કામ લાગે)';
+
+  @override
+  String get packWoollens => 'ગરમ કપડાં: રાત્રે ઠંડી પડે છે';
+
+  @override
+  String get packSunHat => 'ટોપી કે છત્રી';
+
+  @override
+  String get packSunscreen => 'સનસ્ક્રીન';
+
+  @override
+  String get packCotton => 'સુતરાઉ, ઢીલાં કપડાં';
+
+  @override
+  String get packUmbrella => 'છત્રી કે રેઇનકોટ';
+
+  @override
+  String get packRainShoes => 'પાણીમાં ચાલે તેવાં ચંપલ';
+
+  @override
+  String get packTempleClothes => 'મંદિર માટે મર્યાદિત કપડાં';
+
+  @override
+  String get packSlipOns => 'સહેલાઈથી કાઢી શકાય તેવાં ચંપલ';
+
+  @override
+  String get packBinoculars => 'દૂરબીન';
+
+  @override
+  String get packSafariPermit => 'સફારી પરમિટ (છાપેલી કે ફોનમાં)';
+
+  @override
+  String get packEarthColours => 'જંગલ માટે ઝાંખા, માટી જેવા રંગનાં કપડાં';
+
+  @override
+  String get packSunglasses => 'ગોગલ્સ: સફેદ રણ આંખ આંજી દે છે';
+
+  @override
+  String get packLipBalm => 'લિપ બામ અને મોઇશ્ચરાઇઝર';
+
+  @override
+  String get packRannPermit => 'રણની પ્રવેશ પરમિટ';
+
+  @override
+  String get packSwimwear => 'દરિયા માટે બદલવાનાં કપડાં';
+
+  @override
+  String get packWalkingShoes => 'ચાલવા માટેના મજબૂત બૂટ';
+
+  @override
+  String get kitTotal => 'કુલ ખર્ચ';
+
+  @override
+  String kitPerPerson(String amount) {
+    return 'માથાદીઠ $amount';
+  }
+
+  @override
+  String kitPerDay(String amount) {
+    return 'રોજના $amount';
+  }
+
+  @override
+  String kitPeople(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n વ્યક્તિ',
+      one: '1 વ્યક્તિ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get kitEditPeople => 'સાથીઓ';
+
+  @override
+  String get kitPeopleNote => 'દરેક ખર્ચ બધા વચ્ચે સરખે ભાગે વહેંચાય છે.';
+
+  @override
+  String get kitPeopleWarn =>
+      'ફક્ત નામ જ લખો. કોઈને કાઢો તો તેમણે ચૂકવેલો ખર્ચ પહેલી વ્યક્તિના નામે જાય છે.';
+
+  @override
+  String get kitMe => 'હું';
+
+  @override
+  String kitPersonN(int n) {
+    return 'વ્યક્તિ $n';
+  }
+
+  @override
+  String get kitAddPerson => 'વ્યક્તિ ઉમેરો';
+
+  @override
+  String kitPaid(String amount) {
+    return '$amount ચૂકવ્યા';
+  }
+
+  @override
+  String kitPaidBy(String name) {
+    return '$nameએ ચૂકવ્યા';
+  }
+
+  @override
+  String get kitSettleTitle => 'હિસાબ સરખો કરવા';
+
+  @override
+  String get kitSettledUp => 'બધાનો હિસાબ સરખો છે.';
+
+  @override
+  String kitOwes(String from, String to, String amount) {
+    return '$from → $to: $amount';
+  }
+
+  @override
+  String get kitByKind => 'શેમાં ખર્ચ થયો';
+
+  @override
+  String get kitNoSpend =>
+      'હજી કોઈ ખર્ચ લખ્યો નથી. બસ, રહેવા, જમવા, ટિકિટ અને ખરીદીનો ખર્ચ અહીં લખો.';
+
+  @override
+  String get kitAddSpend => 'ખર્ચ ઉમેરો';
+
+  @override
+  String get kitEditSpend => 'ખર્ચ બદલો';
+
+  @override
+  String get kitSpendWhat => 'શાનો ખર્ચ';
+
+  @override
+  String get kitSpendAmount => 'રકમ (રૂપિયા)';
+
+  @override
+  String get kitWhoPaid => 'કોણે ચૂકવ્યા';
+
+  @override
+  String get spendTravel => 'મુસાફરી';
+
+  @override
+  String get spendStay => 'રહેવું';
+
+  @override
+  String get spendFood => 'જમવું';
+
+  @override
+  String get spendTickets => 'ટિકિટ';
+
+  @override
+  String get spendShopping => 'ખરીદી';
+
+  @override
+  String get spendOther => 'બીજું';
+
+  @override
+  String get kitBookingsPrivate =>
+      'બુકિંગ ફક્ત આ ફોનમાં રહે છે; ખાતાના બેકઅપમાં જતાં નથી. અહીં આધાર, કાર્ડ કે બેંક નંબર ક્યારેય ન લખો.';
+
+  @override
+  String get kitNoBookings =>
+      'બસ, ટ્રેન કે ફ્લાઇટનો PNR, હોટલ, સફારી કે પરમિટનો નંબર અહીં રાખો, જેથી રસ્તામાં તરત મળે.';
+
+  @override
+  String get kitAddBooking => 'બુકિંગ ઉમેરો';
+
+  @override
+  String get kitBookingWhat => 'શાનું બુકિંગ (દા.ત. અમદાવાદ → ભુજ બસ)';
+
+  @override
+  String get kitBookingRef => 'PNR કે બુકિંગ નંબર';
+
+  @override
+  String get kitBookingRefHelp =>
+      'ફક્ત બુકિંગનો નંબર. ઓળખપત્ર, કાર્ડ કે બેંકનો નંબર નહીં.';
+
+  @override
+  String get kitBookingIdWarn =>
+      'આ ઓળખપત્ર, કાર્ડ કે બેંક નંબર જેવો લાગે છે. તે અહીં ન રાખો.';
+
+  @override
+  String get kitBookingNote => 'નોંધ (સમય, સ્થળ)';
+
+  @override
+  String get kitCopyRef => 'નંબર કૉપિ કરો';
+
+  @override
+  String kitCopied(String ref) {
+    return '$ref કૉપિ થયો';
+  }
+
+  @override
+  String get bookBus => 'બસ';
+
+  @override
+  String get bookTrain => 'ટ્રેન';
+
+  @override
+  String get bookFlight => 'ફ્લાઇટ';
+
+  @override
+  String get bookStay => 'રહેવાનું';
+
+  @override
+  String get bookSafari => 'સફારી';
+
+  @override
+  String get bookPermit => 'પરમિટ';
+
+  @override
+  String get bookOther => 'બીજું';
+
+  @override
+  String todayBadge(int day) {
+    return 'આજે · દિવસ $day';
+  }
+
+  @override
+  String get todayOpenTrip => 'યાત્રા ખોલો';
+
+  @override
+  String get todayNothing => 'આજે કંઈ ગોઠવ્યું નથી.';
+
+  @override
+  String todaySeenOf(int seen, int total) {
+    return '$totalમાંથી $seen જોયાં';
+  }
+
+  @override
+  String get todayAllSeen => 'આજનું બધું જોઈ લીધું. શાબાશ!';
+
+  @override
+  String get todayNext => 'હવે';
+
+  @override
+  String get todayGoNext => 'હવે પછીના સ્થળે જાઓ';
+
+  @override
+  String get todayRoute => 'આજનો રસ્તો';
+
+  @override
+  String get todaySee => 'જોઈ લીધું';
+
+  @override
+  String get todayUnsee => 'હજી જોયું નથી';
+
+  @override
+  String get todaySeenSnack =>
+      'જોઈ લીધું, અને “મેં અહીં મુલાકાત લીધી છે”માં ઉમેર્યું';
+
+  @override
+  String get todayAddNote => 'નોંધ લખો';
+
+  @override
+  String get finderTitle => 'મારા માટે યાત્રા શોધો';
+
+  @override
+  String get finderTile => 'દિવસો, શહેર અને ગમતું કહો';
+
+  @override
+  String get finderIntro =>
+      'કેટલા દિવસ, ક્યાંથી, ક્યારે અને શું ગમે છે તે પસંદ કરો. એપ તૈયાર યાત્રાઓ અને તે મહિને જોવા જેવાં નજીકનાં સ્થળો બતાવશે; ગમે તે પસંદ કરી યાત્રા બનાવો.';
+
+  @override
+  String get finderHowLong => 'કેટલા દિવસ';
+
+  @override
+  String finderDays(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n દિવસ',
+      one: '1 દિવસ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get finderDaysMore => '5+ દિવસ';
+
+  @override
+  String get finderFrom => 'ક્યાંથી';
+
+  @override
+  String get finderAnywhere => 'ગમે ત્યાંથી';
+
+  @override
+  String get finderWhen => 'કયા મહિને';
+
+  @override
+  String get finderLikes => 'શું ગમે છે';
+
+  @override
+  String get finderTemples => 'મંદિર અને તીર્થ';
+
+  @override
+  String get finderWildlife => 'જંગલ અને પક્ષી';
+
+  @override
+  String get finderHeritage => 'વારસો';
+
+  @override
+  String get finderNature => 'ડુંગર, ધોધ, તળાવ';
+
+  @override
+  String get finderBeaches => 'દરિયાકાંઠો';
+
+  @override
+  String get finderDesert => 'રણ';
+
+  @override
+  String get finderVillages => 'ગામ અને સંગ્રહાલય';
+
+  @override
+  String get finderReadyMade => 'બંધબેસતી તૈયાર યાત્રાઓ';
+
+  @override
+  String finderPlaces(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n સ્થળો',
+      one: '1 સ્થળ',
+      zero: 'કોઈ સ્થળ નથી',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get finderPickHelp =>
+      'ગમતાં સ્થળો પર ✓ કરો, પછી નીચેથી યાત્રા બનાવો. શહેર પસંદ કરો તો અંતર પણ દેખાશે.';
+
+  @override
+  String get finderKmNote =>
+      'અંતર સીધી લીટીમાં છે; રસ્તે વધારે થાય છે. ગમતાં સ્થળો પર ✓ કરો.';
+
+  @override
+  String get finderNone =>
+      'આ પસંદગીમાં કોઈ સ્થળ બંધબેસતું નથી. વધુ દિવસ, બીજો મહિનો કે બીજી પસંદ અજમાવો.';
+
+  @override
+  String finderKm(int km) {
+    return 'આશરે $km કિ.મી.';
+  }
+
+  @override
+  String get finderPick => 'યાત્રામાં લો';
+
+  @override
+  String finderMakeTrip(int n, int days) {
+    return '$n સ્થળો સાથે $days દિવસની યાત્રા બનાવો';
+  }
+
+  @override
+  String finderTripName(int days) {
+    return '$days દિવસની ગુજરાત યાત્રા';
+  }
+
+  @override
+  String finderTripNameFrom(int days, String city) {
+    return '$cityથી $days દિવસની યાત્રા';
+  }
+
+  @override
+  String get qrShowMenu => 'QR કોડથી મોકલો';
+
+  @override
+  String get qrShowTitle => 'આ યાત્રા બીજા ફોનમાં લો';
+
+  @override
+  String get qrShowHelp =>
+      'બીજા ફોનમાં ગુજરાત સફર ખોલો: યાત્રા → યાત્રા સ્કેન કરો. ફક્ત દિવસો અને સ્થળો જાય છે; નોંધો, ખર્ચ અને બુકિંગ આ ફોનમાં જ રહે છે.';
+
+  @override
+  String get qrTooBig =>
+      'આ યાત્રા એક QR કોડમાં સમાય એટલી નાની નથી. થોડાં સ્થળો ઓછાં કરો, અથવા લખાણ તરીકે શેર કરો.';
+
+  @override
+  String get qrScanTitle => 'યાત્રા સ્કેન કરો';
+
+  @override
+  String get qrScanTile => 'કુટુંબનો QR કોડ સ્કેન કરી એ જ યાત્રા મેળવો';
+
+  @override
+  String get qrScanHelp =>
+      'બીજા ફોનમાં યાત્રા ખોલી “QR કોડથી મોકલો” દબાવો, અને કોડને આ ચોકઠામાં રાખો.';
+
+  @override
+  String get qrNotATrip => 'આ ગુજરાત સફરની યાત્રાનો કોડ નથી.';
+
+  @override
+  String get qrCameraFailed =>
+      'કૅમેરા ખોલી ન શકાયો. ફોનના સેટિંગ્સમાં કૅમેરાની પરવાનગી આપો.';
+
+  @override
+  String qrFoundSummary(int days, int stops) {
+    return '$days દિવસ · $stops સ્થળો';
+  }
+
+  @override
+  String get qrSave => 'મારી યાત્રાઓમાં ઉમેરો';
+
+  @override
+  String get remindTitle => 'યાદ અપાવો';
+
+  @override
+  String get remindBody =>
+      'યાત્રાના 3 દિવસ પહેલાં અને આગલી સાંજે, અને સાચવેલા મેળા-તહેવારના 2 દિવસ પહેલાં ફોન યાદ અપાવશે.';
+
+  @override
+  String get remindRefused =>
+      'ફોને સૂચનાઓની પરવાનગી ન આપી. ફોનના સેટિંગ્સમાં ગુજરાત સફર માટે સૂચનાઓ ચાલુ કરો.';
+
+  @override
+  String remindTripSoonTitle(String title) {
+    return '3 દિવસમાં: $title';
+  }
+
+  @override
+  String get remindTripSoonBody => 'સામાનની યાદી, પરમિટ અને બુકિંગ તપાસી લો.';
+
+  @override
+  String remindTripTomorrowTitle(String title) {
+    return 'કાલે: $title';
+  }
+
+  @override
+  String get remindTripTomorrowBody =>
+      'શુભ યાત્રા! ફોન ચાર્જ કરો અને સફરને ઓફલાઇન સાચવી લો.';
+
+  @override
+  String remindFairTitle(String name) {
+    return '2 દિવસમાં: $name';
+  }
+
+  @override
+  String get remindFairBody => 'તમે સાચવેલો મેળો કે તહેવાર નજીક છે.';
+
+  @override
+  String get memoryTitle => 'યાત્રાની યાદ';
+
+  @override
+  String memoryDays(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'દિવસ',
+      one: 'દિવસ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String memorySeen(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'સ્થળો જોયાં',
+      one: 'સ્થળ જોયું',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String memoryRegions(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'પ્રદેશો',
+      one: 'પ્રદેશ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get memoryKm => 'કિ.મી. (સીધી લીટીમાં)';
+
+  @override
+  String get memoryFooter => 'ગુજરાત સફર · મારી યાત્રા';
+
+  @override
+  String get memoryShare => 'યાદ શેર કરો';
+
+  @override
+  String memoryShareText(String title) {
+    return 'મારી યાત્રા: $title';
+  }
+
+  @override
+  String get offlineTripMenu => 'ઓફલાઇન માટે સાચવો';
+
+  @override
+  String get offlineTripNone =>
+      'આ યાત્રાનાં સ્થળોનો પ્રદેશ હજી જાણીતો નથી. પ્રોફાઇલ → ઓફલાઇન પ્રદેશોમાંથી સાચવો.';
+
+  @override
+  String offlineTripStarted(String regions) {
+    return 'ઓફલાઇન માટે સાચવી રહ્યા છીએ: $regions';
+  }
+
+  @override
+  String get offlineTripDone => 'યાત્રા ઓફલાઇન માટે સાચવાઈ ગઈ';
+
+  @override
+  String offlineTripSome(int ok, int total) {
+    return '$totalમાંથી $ok પ્રદેશ સાચવાયા. નેટ સારું હોય ત્યારે ફરી પ્રયત્ન કરો.';
+  }
 }

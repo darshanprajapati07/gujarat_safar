@@ -97,6 +97,7 @@ class Trip {
     required this.updatedAt,
     this.startDate,
     this.notes = '',
+    this.done = const <String>{},
   });
 
   static const int maxDays = 30;
@@ -108,6 +109,11 @@ class Trip {
   final List<List<TripStop>> days;
   final String notes;
   final DateTime updatedAt;
+
+  /// Keys ([TripStop.key]) of the stops ticked off on the way.
+  final Set<String> done;
+
+  bool isDone(TripStop stop) => done.contains(stop.key);
 
   /// The first stop photo, used as the trip's cover.
   String? get coverImage {
@@ -145,6 +151,7 @@ class Trip {
     List<List<TripStop>>? days,
     String? notes,
     DateTime? updatedAt,
+    Set<String>? done,
   }) => Trip(
     id: id,
     title: title ?? this.title,
@@ -152,6 +159,7 @@ class Trip {
     days: days ?? this.days,
     notes: notes ?? this.notes,
     updatedAt: updatedAt ?? this.updatedAt,
+    done: done ?? this.done,
   );
 
   static String _date(DateTime d) =>
@@ -182,6 +190,7 @@ class Trip {
         <Object?>[for (final TripStop s in d) s.toJson()],
     ],
     if (notes.isNotEmpty) 'notes': notes,
+    if (done.isNotEmpty) 'done': done.toList(),
   };
 
   static Trip? tryFromJson(Object? json) {
@@ -206,6 +215,11 @@ class Trip {
       days: days.isEmpty ? <List<TripStop>>[<TripStop>[]] : days,
       notes: json['notes'] is String ? json['notes'] as String : '',
       updatedAt: DateTime.fromMillisecondsSinceEpoch(at),
+      done: <String>{
+        if (json['done'] is List)
+          for (final Object? k in (json['done'] as List).take(maxStops))
+            if (k is String && k.length <= 200) k,
+      },
     );
   }
 }

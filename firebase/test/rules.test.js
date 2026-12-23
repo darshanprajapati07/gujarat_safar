@@ -162,7 +162,10 @@ test('backup: shape is fixed', async () => {
   await assertSucceeds(setDoc(doc(db, 'users/alice'),
     backup({ trips_v1: '[]', visited_places_v1: '[]' })));
   await assertSucceeds(setDoc(doc(db, 'users/alice'),
-    backup({ want_to_go_v1: '[]', yatra_diary_v1: '[]' })));
+    backup({ want_to_go_v1: '[]', yatra_diary_v1: '[]', trip_kit_v1: '[]' })));
+  // Bookings stay on the phone: their key is never backed up.
+  await assertFails(setDoc(doc(db, 'users/alice'),
+    backup({ trip_bookings_v1: '[]' })));
   // Diary photos stay on the phone: their key is never backed up.
   await assertFails(setDoc(doc(db, 'users/alice'),
     backup({ yatra_diary_photos_v1: '{}' })));

@@ -23,8 +23,13 @@ import '../../../models/trip.dart';
 import '../../events/application/events_providers.dart';
 import '../../events/presentation/event_tile.dart';
 import '../application/trips_controller.dart';
+import '../application/stop_facts_provider.dart';
+import '../application/trip_kit_controller.dart';
+import 'trip_extras.dart';
 import 'trip_helpers.dart';
+import 'trip_memory.dart';
 import 'trip_place_picker.dart';
+import 'trip_qr.dart';
 
 /// One trip, day by day: reorder and move stops, open each day's route in
 /// Maps, see festivals that fall in the trip's dates, keep notes.
@@ -37,7 +42,7 @@ class TripScreen extends ConsumerStatefulWidget {
   ConsumerState<TripScreen> createState() => _TripScreenState();
 }
 
-enum _TripAction { rename, date, clearDate, delete }
+enum _TripAction { rename, date, clearDate, qr, offline, delete }
 
 class _TripScreenState extends ConsumerState<TripScreen> {
   late final TextEditingController _notes;
@@ -97,6 +102,10 @@ class _TripScreenState extends ConsumerState<TripScreen> {
         await _pickDate(trip);
       case _TripAction.clearDate:
         await _trips.setStartDate(trip.id, null);
+      case _TripAction.qr:
+        await showTripQr(context, trip);
+      case _TripAction.offline:
+        await saveTripOffline(context, ref, trip);
       case _TripAction.delete:
         final bool yes = await _confirm(
           l10n.tripDeleteConfirm(trip.title),
@@ -104,8 +113,14 @@ class _TripScreenState extends ConsumerState<TripScreen> {
         );
         if (!yes || !mounted) return;
         _saveNotes?.cancel();
+        final TripKitsController kits = ref.read(tripKitsProvider.notifier);
+        final TripBookingsController bookings = ref.read(
+          tripBookingsProvider.notifier,
+        );
         context.pop();
         await _trips.delete(trip.id);
+        await kits.forget(trip.id);
+        await bookings.forget(trip.id);
     }
   }
 
@@ -209,6 +224,16 @@ class _TripScreenState extends ConsumerState<TripScreen> {
                         value: _TripAction.clearDate,
                         child: Text(l10n.tripClearDate),
                       ),
+                    if (trip.stopCount > 0) ...<PopupMenuEntry<_TripAction>>[
+                      PopupMenuItem<_TripAction>(
+                        value: _TripAction.qr,
+                        child: Text(l10n.qrShowMenu),
+                      ),
+                      PopupMenuItem<_TripAction>(
+                        value: _TripAction.offline,
+                        child: Text(l10n.offlineTripMenu),
+                      ),
+                    ],
                     PopupMenuItem<_TripAction>(
                       value: _TripAction.delete,
                       child: Text(
@@ -233,6 +258,16 @@ class _TripScreenState extends ConsumerState<TripScreen> {
               today: now,
               onPickDate: () => _pickDate(trip),
             ),
+            if (tripPhase(trip, now).$1 == TripPhase.finished &&
+                trip.stopCount > 0) ...<Widget>[
+              const SizedBox(height: AppSpacing.lg),
+              TripMemoryCard(trip: trip),
+            ] else if (trip.stopCount > 0) ...<Widget>[
+              const SizedBox(height: AppSpacing.lg),
+              TripChecksCard(trip: trip, during: during),
+            ],
+            const SizedBox(height: AppSpacing.md),
+            TripToolkitRow(trip: trip),
             for (int d = 0; d < trip.days.length; d++) ...<Widget>[
               const SizedBox(height: AppSpacing.lg),
               _DaySection(
@@ -507,7 +542,7 @@ class _HeroStat extends StatelessWidget {
   );
 }
 
-enum _StopAction { maps, up, down, remove }
+enum _StopAction { seen, maps, up, down, remove }
 
 class _DaySection extends ConsumerWidget {
   const _DaySection({
@@ -528,6 +563,11 @@ class _DaySection extends ConsumerWidget {
     final TripsController trips = ref.read(tripsProvider.notifier);
     final List<TripStop> stops = trip.days[day];
     final DateTime? date = trip.dateOfDay(day);
+    final String? km = dayKmText(
+      l10n,
+      stops,
+      ref.watch(stopFactsProvider).value,
+    );
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -590,9 +630,12 @@ class _DaySection extends ConsumerWidget {
                         ],
                       ],
                     ),
-                    if (date != null)
+                    if (date != null || km != null)
                       Text(
-                        formatTripDay(context, date),
+                        <String>[
+                          if (date != null) formatTripDay(context, date),
+                          ?km,
+                        ].join(' · '),
                         style: AppTextStyles.caption.copyWith(
                           color: AppColors.mutedBrown,
                         ),
@@ -721,7 +764,11 @@ class _StopTile extends ConsumerWidget {
       child: ListTile(
         contentPadding: const EdgeInsetsDirectional.only(start: 12, end: 0),
         onTap: () => context.push(tripStopRoute(stop)),
-        leading: _StopThumb(stop: stop, number: index + 1),
+        leading: _StopThumb(
+          stop: stop,
+          number: index + 1,
+          seen: trip.isDone(stop),
+        ),
         title: Text(stop.title.resolve(locale), style: AppTextStyles.body),
         subtitle: Text(
           <String>[tripStopKindLabel(l10n, stop), ?where].join(' · '),
@@ -736,6 +783,8 @@ class _StopTile extends ConsumerWidget {
               tooltip: l10n.tripMore,
               onSelected: (Object a) {
                 switch (a) {
+                  case _StopAction.seen:
+                    setStopSeen(context, ref, trip, stop, !trip.isDone(stop));
                   case _StopAction.maps:
                     openExternal(
                       context,
@@ -753,6 +802,12 @@ class _StopTile extends ConsumerWidget {
                 }
               },
               itemBuilder: (BuildContext context) => <PopupMenuEntry<Object>>[
+                PopupMenuItem<Object>(
+                  value: _StopAction.seen,
+                  child: Text(
+                    trip.isDone(stop) ? l10n.todayUnsee : l10n.todaySee,
+                  ),
+                ),
                 PopupMenuItem<Object>(
                   value: _StopAction.maps,
                   child: Text(l10n.tripOpenInMaps),
@@ -801,10 +856,15 @@ class _StopTile extends ConsumerWidget {
 
 /// The stop's photo with its number on a small badge, or just the number.
 class _StopThumb extends StatelessWidget {
-  const _StopThumb({required this.stop, required this.number});
+  const _StopThumb({
+    required this.stop,
+    required this.number,
+    this.seen = false,
+  });
 
   final TripStop stop;
   final int number;
+  final bool seen;
 
   @override
   Widget build(BuildContext context) {
@@ -814,17 +874,23 @@ class _StopThumb extends StatelessWidget {
       alignment: Alignment.center,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
-        color: AppColors.maroon,
+        color: seen ? AppColors.green : AppColors.maroon,
         border: Border.all(color: AppColors.warmWhite, width: 1.5),
       ),
-      child: Text(
-        '$number',
-        style: AppTextStyles.caption.copyWith(
-          color: AppColors.warmWhite,
-          fontWeight: FontWeight.w700,
-          height: 1.1,
-        ),
-      ),
+      child: seen
+          ? const Icon(
+              Icons.check_rounded,
+              size: 14,
+              color: AppColors.warmWhite,
+            )
+          : Text(
+              '$number',
+              style: AppTextStyles.caption.copyWith(
+                color: AppColors.warmWhite,
+                fontWeight: FontWeight.w700,
+                height: 1.1,
+              ),
+            ),
     );
     final String? image = stop.image;
     return SizedBox(

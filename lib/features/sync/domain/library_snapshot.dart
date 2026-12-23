@@ -29,6 +29,7 @@ class LibrarySnapshot {
     'literature_shelf_v1': <String>['kind', 'id'],
     'want_to_go_v1': <String>['id'],
     'yatra_diary_v1': <String>['id'],
+    'trip_kit_v1': <String>['id'],
   };
 
   static const int journeyMax = 500;

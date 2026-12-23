@@ -73,7 +73,7 @@ service cloud.firestore {
                'saved_snapshots_v1', 'journey_log_v1', 'visited_places_v1',
                'trips_v1', 'music_library_v1', 'dance_progress_v1',
                'food_progress_v1', 'literature_shelf_v1',
-               'want_to_go_v1', 'yatra_diary_v1'])
+               'want_to_go_v1', 'yatra_diary_v1', 'trip_kit_v1'])
           && d.updatedAt == request.time;
       }
       allow read, delete: if owner();
