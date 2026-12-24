@@ -7957,4 +7957,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aiChanged => 'Changed';
+
+  @override
+  String get aiWhyOff => 'AI isn\'t available right now.';
+
+  @override
+  String aiWhyLimit(int count) {
+    return 'You\'ve used today\'s $count AI requests on this phone.';
+  }
+
+  @override
+  String get aiWhyFailed => 'The AI couldn\'t answer this time.';
+
+  @override
+  String get aiThenUnchanged => 'Your trip is unchanged; try again later.';
+
+  @override
+  String get aiThenNearest => 'Showing the nearest places instead.';
 }

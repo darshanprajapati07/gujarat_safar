@@ -115,7 +115,7 @@ class AiResult<T> {
 
 /// AI calls a phone may make a day. The free quota is shared by everyone
 /// using the app, so no one phone can use it up.
-const int aiCallsPerDay = 15;
+const int aiCallsPerDay = bool.fromEnvironment('APP_CHECK_DEBUG') ? 100 : 15;
 
 class TripAi {
   TripAi(this.ref);

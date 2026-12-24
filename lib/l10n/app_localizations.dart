@@ -13567,6 +13567,36 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'બદલાયું'**
   String get aiChanged;
+
+  /// No description provided for @aiWhyOff.
+  ///
+  /// In gu, this message translates to:
+  /// **'અત્યારે AI ઉપલબ્ધ નથી.'**
+  String get aiWhyOff;
+
+  /// No description provided for @aiWhyLimit.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ ફોન પર આજની {count} AI વિનંતી વપરાઈ ગઈ.'**
+  String aiWhyLimit(int count);
+
+  /// No description provided for @aiWhyFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વખતે AI જવાબ આપી શક્યું નહીં.'**
+  String get aiWhyFailed;
+
+  /// No description provided for @aiThenUnchanged.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી યાત્રા બદલાઈ નથી; પછી ફરી પ્રયત્ન કરો.'**
+  String get aiThenUnchanged;
+
+  /// No description provided for @aiThenNearest.
+  ///
+  /// In gu, this message translates to:
+  /// **'તેના બદલે સૌથી નજીકનાં સ્થળ બતાવ્યાં છે.'**
+  String get aiThenNearest;
 }
 
 class _AppLocalizationsDelegate

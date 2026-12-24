@@ -7876,4 +7876,21 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get aiChanged => 'બદલાયું';
+
+  @override
+  String get aiWhyOff => 'અત્યારે AI ઉપલબ્ધ નથી.';
+
+  @override
+  String aiWhyLimit(int count) {
+    return 'આ ફોન પર આજની $count AI વિનંતી વપરાઈ ગઈ.';
+  }
+
+  @override
+  String get aiWhyFailed => 'આ વખતે AI જવાબ આપી શક્યું નહીં.';
+
+  @override
+  String get aiThenUnchanged => 'તમારી યાત્રા બદલાઈ નથી; પછી ફરી પ્રયત્ન કરો.';
+
+  @override
+  String get aiThenNearest => 'તેના બદલે સૌથી નજીકનાં સ્થળ બતાવ્યાં છે.';
 }

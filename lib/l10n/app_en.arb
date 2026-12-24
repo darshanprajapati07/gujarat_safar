@@ -2852,5 +2852,10 @@
   "aiRearrangeSame": "Your plan is already the best order. The AI kept it, see why below.",
   "aiRearrangeSaves": "Saves about {km} km of driving.",
   "aiRearrangeBetterOrder": "About the same distance, in a better order for the day.",
-  "aiChanged": "Changed"
+  "aiChanged": "Changed",
+  "aiWhyOff": "AI isn't available right now.",
+  "aiWhyLimit": "You've used today's {count} AI requests on this phone.",
+  "aiWhyFailed": "The AI couldn't answer this time.",
+  "aiThenUnchanged": "Your trip is unchanged; try again later.",
+  "aiThenNearest": "Showing the nearest places instead."
 }

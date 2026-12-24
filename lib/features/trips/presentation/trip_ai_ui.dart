@@ -33,12 +33,32 @@ AiPlace aiPlaceOfStop(TripStop s, StopFacts f) =>
 AiPlace aiPlaceOfFinder(FinderPlace p) =>
     AiPlace(id: p.id, name: _english(p.title), facts: p.facts);
 
-/// Why the app's own planner was used instead.
-String aiMissText(AppLocalizations l10n, AiMiss miss) => switch (miss) {
-  AiMiss.off => l10n.aiOff,
-  AiMiss.limit => l10n.aiLimit(aiCallsPerDay),
-  AiMiss.failed => l10n.aiFailed,
-};
+/// What the app does when the AI doesn't answer.
+enum AiFallback { planned, unchanged, nearest }
+
+/// Why the AI didn't answer, and what the app did instead.
+String aiMissText(
+  AppLocalizations l10n,
+  AiMiss miss, [
+  AiFallback then = AiFallback.planned,
+]) {
+  if (then == AiFallback.planned) {
+    return switch (miss) {
+      AiMiss.off => l10n.aiOff,
+      AiMiss.limit => l10n.aiLimit(aiCallsPerDay),
+      AiMiss.failed => l10n.aiFailed,
+    };
+  }
+  final String why = switch (miss) {
+    AiMiss.off => l10n.aiWhyOff,
+    AiMiss.limit => l10n.aiWhyLimit(aiCallsPerDay),
+    AiMiss.failed => l10n.aiWhyFailed,
+  };
+  final String next = then == AiFallback.unchanged
+      ? l10n.aiThenUnchanged
+      : l10n.aiThenNearest;
+  return '$why $next';
+}
 
 /// Shows the garba loader while [work] runs.
 Future<T> withAiProgress<T>(BuildContext context, Future<T> work) async {
@@ -369,7 +389,11 @@ Future<void> rearrangeTripWithAi(
   if (!context.mounted) return;
   if (plan == null) {
     messenger.showSnackBar(
-      SnackBar(content: Text(aiMissText(l10n, r.miss ?? AiMiss.failed))),
+      SnackBar(
+        content: Text(
+          aiMissText(l10n, r.miss ?? AiMiss.failed, AiFallback.unchanged),
+        ),
+      ),
     );
     return;
   }
@@ -568,7 +592,11 @@ Future<void> writeDayNotesWithAi(
   final List<String>? notes = r.value;
   if (notes == null) {
     messenger.showSnackBar(
-      SnackBar(content: Text(aiMissText(l10n, r.miss ?? AiMiss.failed))),
+      SnackBar(
+        content: Text(
+          aiMissText(l10n, r.miss ?? AiMiss.failed, AiFallback.unchanged),
+        ),
+      ),
     );
     return;
   }
@@ -637,7 +665,7 @@ Future<void> fillDayWithAi(
       day: day,
       picks: shown,
       byId: byId,
-      note: miss == null ? null : aiMissText(l10n, miss),
+      note: miss == null ? null : aiMissText(l10n, miss, AiFallback.nearest),
     ),
   );
 }

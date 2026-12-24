@@ -4081,5 +4081,17 @@
     }
   },
   "aiRearrangeBetterOrder": "અંતર લગભગ સરખું, પણ દિવસ માટે વધુ સારો ક્રમ.",
-  "aiChanged": "બદલાયું"
+  "aiChanged": "બદલાયું",
+  "aiWhyOff": "અત્યારે AI ઉપલબ્ધ નથી.",
+  "aiWhyLimit": "આ ફોન પર આજની {count} AI વિનંતી વપરાઈ ગઈ.",
+  "@aiWhyLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiWhyFailed": "આ વખતે AI જવાબ આપી શક્યું નહીં.",
+  "aiThenUnchanged": "તમારી યાત્રા બદલાઈ નથી; પછી ફરી પ્રયત્ન કરો.",
+  "aiThenNearest": "તેના બદલે સૌથી નજીકનાં સ્થળ બતાવ્યાં છે."
 }
