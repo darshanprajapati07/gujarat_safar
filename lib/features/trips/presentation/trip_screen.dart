@@ -479,21 +479,26 @@ class _TripHero extends StatelessWidget {
             ),
             child: Row(
               children: <Widget>[
-                _HeroStat(
-                  icon: Icons.event_outlined,
-                  text: formatTripDates(context, trip),
+                Expanded(
+                  child: Wrap(
+                    spacing: AppSpacing.md,
+                    runSpacing: 4,
+                    children: <Widget>[
+                      _HeroStat(
+                        icon: Icons.event_outlined,
+                        text: formatTripDates(context, trip),
+                      ),
+                      _HeroStat(
+                        icon: Icons.wb_sunny_outlined,
+                        text: l10n.tripDays(trip.days.length),
+                      ),
+                      _HeroStat(
+                        icon: Icons.place_outlined,
+                        text: l10n.tripStops(trip.stopCount),
+                      ),
+                    ],
+                  ),
                 ),
-                const SizedBox(width: AppSpacing.md),
-                _HeroStat(
-                  icon: Icons.wb_sunny_outlined,
-                  text: l10n.tripDays(trip.days.length),
-                ),
-                const SizedBox(width: AppSpacing.md),
-                _HeroStat(
-                  icon: Icons.place_outlined,
-                  text: l10n.tripStops(trip.stopCount),
-                ),
-                const Spacer(),
                 IconButton(
                   tooltip: trip.startDate == null
                       ? l10n.tripSetDate
@@ -521,24 +526,22 @@ class _HeroStat extends StatelessWidget {
   final String text;
 
   @override
-  Widget build(BuildContext context) => Flexible(
-    child: Row(
-      mainAxisSize: MainAxisSize.min,
-      children: <Widget>[
-        Icon(icon, size: 16, color: AppColors.terracotta),
-        const SizedBox(width: 4),
-        Flexible(
-          child: Text(
-            text,
-            maxLines: 2,
-            style: AppTextStyles.caption.copyWith(
-              color: AppColors.deepBrown,
-              fontWeight: FontWeight.w600,
-            ),
+  Widget build(BuildContext context) => Row(
+    mainAxisSize: MainAxisSize.min,
+    children: <Widget>[
+      Icon(icon, size: 16, color: AppColors.terracotta),
+      const SizedBox(width: 4),
+      Flexible(
+        child: Text(
+          text,
+          maxLines: 2,
+          style: AppTextStyles.caption.copyWith(
+            color: AppColors.deepBrown,
+            fontWeight: FontWeight.w600,
           ),
         ),
-      ],
-    ),
+      ),
+    ],
   );
 }
 
