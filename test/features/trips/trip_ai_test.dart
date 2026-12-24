@@ -286,6 +286,37 @@ void main() {
     });
   });
 
+  test('rearrange sends the current days; planKm adds the hops', () {
+    final String prompt = planPrompt(
+      places: <AiPlace>[_p('a', 23.0, 72.5), _p('b', 21.0, 70.5)],
+      days: 2,
+      lang: AiLang.en,
+      rearrange: true,
+      currentDays: <List<String>>[
+        <String>['b'],
+        <String>['a'],
+      ],
+    );
+    expect(prompt, contains('"currentDays":[["b"],["a"]]'));
+    expect(prompt, contains('already the best'));
+    final Map<String, StopFacts> facts = <String, StopFacts>{
+      'a': const StopFacts(lat: 23.0, lng: 72.5),
+      'b': const StopFacts(lat: 23.0, lng: 72.6),
+      'c': const StopFacts(lat: 23.0, lng: 72.5),
+    };
+    final double km = planKm(<List<String>>[
+      <String>['a', 'b'],
+      <String>['c'],
+    ], facts)!;
+    expect(km, closeTo(20.5, 1));
+    expect(
+      planKm(<List<String>>[
+        <String>['a'],
+      ], facts),
+      isNull,
+    );
+  });
+
   test('day notes disappear once the day changes', () async {
     final ProviderContainer c = await _container(null);
     final AiDayNotes notes = c.read(aiDayNotesProvider.notifier);
