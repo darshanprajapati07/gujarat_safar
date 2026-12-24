@@ -21,8 +21,12 @@ import '../../places/domain/places.dart';
 import '../../routes/application/routes_providers.dart';
 import '../../routes/presentation/route_card.dart';
 import '../../trips/application/stop_facts_provider.dart';
+import '../../trips/application/trip_ai.dart';
 import '../../trips/application/trips_controller.dart';
+import '../../trips/domain/ai_plan.dart';
+import '../../../models/trip.dart';
 import '../../trips/domain/trip_checks.dart';
+import '../../trips/presentation/trip_ai_ui.dart';
 import '../../trips/presentation/trip_helpers.dart';
 import '../application/want_to_go_controller.dart';
 import '../domain/yatra_finder.dart';
@@ -114,15 +118,46 @@ class _YatraFinderScreenState extends ConsumerState<YatraFinderScreen> {
           : l10n.finderTripNameFrom(_days, fromName),
     );
     if (name == null || !mounted) return;
-    final String? id = await ref
-        .read(tripsProvider.notifier)
-        .createWithDays(name, planDays(picked, days: _days, from: from));
-    if (id == null) {
+    if (ref.read(tripsProvider).length >= TripsController.maxTrips) {
       messenger.showSnackBar(
         SnackBar(content: Text(l10n.tripLimitTrips(TripsController.maxTrips))),
       );
       return;
     }
+    // The AI plans the days; the app's own planner if it can't.
+    final ({List<List<TripStop>> days, AiPlan? ai, AiMiss? miss}) plan =
+        await planFinderTrip(
+          context,
+          ref,
+          picked: picked,
+          days: _days,
+          month: _month,
+          from: from,
+          fromName: fromName,
+        );
+    if (!mounted) return;
+    final String? id = await ref
+        .read(tripsProvider.notifier)
+        .createWithDays(name, plan.days);
+    if (id == null || !mounted) return;
+    final AiPlan? ai = plan.ai;
+    if (ai != null) {
+      await ref.read(aiDayNotesProvider.notifier).setAll(id, <List<String>>[
+        for (final List<TripStop> d in plan.days)
+          <String>[for (final TripStop s in d) s.id],
+      ], ai.notes);
+    }
+    if (!mounted) return;
+    final Locale locale = Localizations.localeOf(context);
+    final Map<String, FinderPlace> byId = <String, FinderPlace>{
+      for (final FinderPlace p in picked) p.id: p,
+    };
+    await showPlanOutcome(
+      context,
+      ai: ai,
+      miss: plan.miss,
+      name: (String pid) => byId[pid]?.title.resolve(locale) ?? pid,
+    );
     if (mounted) context.push(AppRoutes.tripItem(id));
   }
 

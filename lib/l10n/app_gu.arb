@@ -1,15 +1,12 @@
 {
   "@@locale": "gu",
-
   "appName": "ગુજરાત સફર",
   "@appName": {
     "description": "Primary brand name. Must always remain 'ગુજરાત સફર'."
   },
-
   "onboardingSkip": "છોડો",
   "onboardingNext": "આગળ",
   "onboardingStart": "શરૂ કરો",
-
   "onboardingPageOf": "પાનું {current} / {total}",
   "@onboardingPageOf": {
     "placeholders": {
@@ -21,78 +18,77 @@
       }
     }
   },
-
   "onboarding1Title": "ગુજરાતને ફરીથી શોધો",
   "onboarding1Body": "દરેક ખૂણાની પરંપરા, કળા અને વાર્તાઓ, એક જ જગ્યાએ.",
-
   "onboarding2Title": "કળા પાછળના લોકોને મળો",
   "onboarding2Body": "દરેક પરંપરા પાછળ એક કારીગર અને એક પરિવાર છે. તેમની વાર્તા જાણો.",
-
   "onboarding3Title": "તમારી ગુજરાત સફર શરૂ કરો",
   "onboarding3Body": "સ્થળો સાચવો, વાર્તાઓ જુઓ અને તમારી પોતાની સફરનો નકશો બનાવો.",
   "navHome": "હોમ",
   "navExplore": "શોધો",
   "navJourney": "યાત્રા",
-    "navSaved": "સાચવેલું",
-    "navProfile": "પ્રોફાઇલ",
-    "comingSoonBody": "આ વિભાગ ટૂંક સમયમાં આવશે.",
-    "commonLoading": "લોડ થઈ રહ્યું છે",
-    "homeGreeting": "નમસ્તે",
-    "homeHeadline": "ગુજરાતને ફરીથી શોધો",
-    "homeSearchHint": "પરંપરા, કળા, કારીગર કે સ્થળ શોધો",
-    "homeExploreTitle": "ગુજરાત શોધો",
-    "homeSeeAll": "બધું જુઓ",
-    "homeSectionStories": "ખાસ વાર્તા",
-    "homeSectionCrafts": "ખાસ કળા",
-    "homeSectionArtisans": "ખાસ કારીગર",
-    "homeSectionPlaces": "ખાસ સ્થળ",
-    "homeEmptyTitle": "વાર્તાઓ ભેગી થઈ રહી છે",
-    "homeEmptyBody": "ગુજરાતના દરેક ખૂણેથી કળા, કારીગરો અને વાર્તાઓ ઉમેરાઈ રહ્યાં છે. જલ્દી પાછા આવજો.",
-    "homeJourneyTitle": "તમારી ગુજરાત યાત્રા",
-    "homeJourneyBody": "દિવસ પ્રમાણે યાત્રા ગોઠવો, તૈયાર યાત્રા પસંદ કરો, અને જ્યાં ગયા તે સ્થળો ડાયરીમાં સાચવો.",
-    "homeJourneyOpen": "યાત્રા ખોલો",
-    "homeLoadError": "સામગ્રી લોડ થઈ શકી નહીં",
-    "homeRetry": "ફરી પ્રયત્ન કરો",
-    "catCrafts": "હસ્તકલા",
-    "catFolkMusic": "લોકસંગીત",
-    "catFolkDance": "લોકનૃત્ય",
-    "catFood": "ખાણીપીણી",
-    "catLiterature": "સાહિત્ય",
-    "catFestivals": "તહેવારો",
-    "catHeritage": "વારસો",
-    "catPlaces": "સ્થળો",
-    "catPeople": "લોકો અને વાર્તાઓ",
-    "catLocalProducts": "સ્થાનિક વસ્તુઓ",
-      "exploreTitle": "શોધો",
-      "exploreSubtitle": "ગુજરાતની પરંપરાઓ, કળા અને લોકોને જાણો.",
-      "exploreCategoriesTitle": "શ્રેણીઓ",
-      "exploreRegionsTitle": "પ્રદેશ પ્રમાણે",
-      "regionKutch": "કચ્છ",
-      "regionNorthGujarat": "ઉત્તર ગુજરાત",
-      "regionCentralGujarat": "મધ્ય ગુજરાત",
-      "regionEastGujarat": "પૂર્વ ગુજરાત (પંચમહાલ)",
-      "regionSaurashtra": "સૌરાષ્ટ્ર",
-      "regionSouthGujarat": "દક્ષિણ ગુજરાત",
-      "exploreEmptyTitle": "સામગ્રી ભેગી થઈ રહી છે",
-      "categoryEmptyBody": "આ વિભાગમાં ચકાસેલી માહિતી ઉમેરાઈ રહી છે. જલ્દી પાછા આવજો.",
-      "regionEmptyBody": "આ પ્રદેશની ચકાસેલી કળા, લોકો અને વાર્તાઓ ઉમેરાઈ રહી છે. જલ્દી પાછા આવજો.",
-      "searchFieldHint": "શોધો",
-      "searchClear": "સાફ કરો",
-      "searchPromptTitle": "શું શોધવું છે?",
-      "searchPromptBody": "કળા, કારીગર કે સ્થળનું નામ લખો, અથવા નીચેની શ્રેણી પસંદ કરો.",
-      "searchNoResultsTitle": "કંઈ મળ્યું નહીં",
-      "searchNoResultsBody": "“{query}” માટે પરિણામ મળ્યું નથી. બીજા શબ્દથી શોધો અથવા શ્રેણીઓ જુઓ. સામગ્રી હજી ઉમેરાઈ રહી છે.",
-      "@searchNoResultsBody": {
-        "placeholders": {
-          "query": { "type": "String" }
-        }
-      },
-      "searchError": "શોધ થઈ શકી નહીં",
-       "regionOverline": "ગુજરાતનો પ્રદેશ",
-       "regionDraftBadge": "ડ્રાફ્ટ · ચકાસણી બાકી",
-       "regionSectionArtisans": "કારીગરો",
-       "regionSectionStories": "વાર્તાઓ",
-       "regionOtherRegions": "બીજા પ્રદેશો શોધો",
+  "navSaved": "સાચવેલું",
+  "navProfile": "પ્રોફાઇલ",
+  "comingSoonBody": "આ વિભાગ ટૂંક સમયમાં આવશે.",
+  "commonLoading": "લોડ થઈ રહ્યું છે",
+  "homeGreeting": "નમસ્તે",
+  "homeHeadline": "ગુજરાતને ફરીથી શોધો",
+  "homeSearchHint": "પરંપરા, કળા, કારીગર કે સ્થળ શોધો",
+  "homeExploreTitle": "ગુજરાત શોધો",
+  "homeSeeAll": "બધું જુઓ",
+  "homeSectionStories": "ખાસ વાર્તા",
+  "homeSectionCrafts": "ખાસ કળા",
+  "homeSectionArtisans": "ખાસ કારીગર",
+  "homeSectionPlaces": "ખાસ સ્થળ",
+  "homeEmptyTitle": "વાર્તાઓ ભેગી થઈ રહી છે",
+  "homeEmptyBody": "ગુજરાતના દરેક ખૂણેથી કળા, કારીગરો અને વાર્તાઓ ઉમેરાઈ રહ્યાં છે. જલ્દી પાછા આવજો.",
+  "homeJourneyTitle": "તમારી ગુજરાત યાત્રા",
+  "homeJourneyBody": "દિવસ પ્રમાણે યાત્રા ગોઠવો, તૈયાર યાત્રા પસંદ કરો, અને જ્યાં ગયા તે સ્થળો ડાયરીમાં સાચવો.",
+  "homeJourneyOpen": "યાત્રા ખોલો",
+  "homeLoadError": "સામગ્રી લોડ થઈ શકી નહીં",
+  "homeRetry": "ફરી પ્રયત્ન કરો",
+  "catCrafts": "હસ્તકલા",
+  "catFolkMusic": "લોકસંગીત",
+  "catFolkDance": "લોકનૃત્ય",
+  "catFood": "ખાણીપીણી",
+  "catLiterature": "સાહિત્ય",
+  "catFestivals": "તહેવારો",
+  "catHeritage": "વારસો",
+  "catPlaces": "સ્થળો",
+  "catPeople": "લોકો અને વાર્તાઓ",
+  "catLocalProducts": "સ્થાનિક વસ્તુઓ",
+  "exploreTitle": "શોધો",
+  "exploreSubtitle": "ગુજરાતની પરંપરાઓ, કળા અને લોકોને જાણો.",
+  "exploreCategoriesTitle": "શ્રેણીઓ",
+  "exploreRegionsTitle": "પ્રદેશ પ્રમાણે",
+  "regionKutch": "કચ્છ",
+  "regionNorthGujarat": "ઉત્તર ગુજરાત",
+  "regionCentralGujarat": "મધ્ય ગુજરાત",
+  "regionEastGujarat": "પૂર્વ ગુજરાત (પંચમહાલ)",
+  "regionSaurashtra": "સૌરાષ્ટ્ર",
+  "regionSouthGujarat": "દક્ષિણ ગુજરાત",
+  "exploreEmptyTitle": "સામગ્રી ભેગી થઈ રહી છે",
+  "categoryEmptyBody": "આ વિભાગમાં ચકાસેલી માહિતી ઉમેરાઈ રહી છે. જલ્દી પાછા આવજો.",
+  "regionEmptyBody": "આ પ્રદેશની ચકાસેલી કળા, લોકો અને વાર્તાઓ ઉમેરાઈ રહી છે. જલ્દી પાછા આવજો.",
+  "searchFieldHint": "શોધો",
+  "searchClear": "સાફ કરો",
+  "searchPromptTitle": "શું શોધવું છે?",
+  "searchPromptBody": "કળા, કારીગર કે સ્થળનું નામ લખો, અથવા નીચેની શ્રેણી પસંદ કરો.",
+  "searchNoResultsTitle": "કંઈ મળ્યું નહીં",
+  "searchNoResultsBody": "“{query}” માટે પરિણામ મળ્યું નથી. બીજા શબ્દથી શોધો અથવા શ્રેણીઓ જુઓ. સામગ્રી હજી ઉમેરાઈ રહી છે.",
+  "@searchNoResultsBody": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "searchError": "શોધ થઈ શકી નહીં",
+  "regionOverline": "ગુજરાતનો પ્રદેશ",
+  "regionDraftBadge": "ડ્રાફ્ટ · ચકાસણી બાકી",
+  "regionSectionArtisans": "કારીગરો",
+  "regionSectionStories": "વાર્તાઓ",
+  "regionOtherRegions": "બીજા પ્રદેશો શોધો",
   "cultureSectionAbout": "પરિચય",
   "cultureSectionHistory": "ઇતિહાસ",
   "cultureSectionHowMade": "કેવી રીતે બને છે",
@@ -126,13 +122,17 @@
   "artisanGenerations": "{count, plural, =0{{count} પેઢી} other{{count} પેઢી}}",
   "@artisanGenerations": {
     "placeholders": {
-      "count": { "type": "int" }
+      "count": {
+        "type": "int"
+      }
     }
   },
   "artisanYears": "{count, plural, =0{{count} વર્ષનો અનુભવ} other{{count} વર્ષનો અનુભવ}}",
   "@artisanYears": {
     "placeholders": {
-      "count": { "type": "int" }
+      "count": {
+        "type": "int"
+      }
     }
   },
   "productOverline": "વસ્તુ",
@@ -163,8 +163,12 @@
   "journeyProgress": "{explored} / {total} પ્રદેશ શોધ્યા",
   "@journeyProgress": {
     "placeholders": {
-      "explored": { "type": "int" },
-      "total": { "type": "int" }
+      "explored": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "journeyRegionsTitle": "મારી સફરનો નકશો",
@@ -185,7 +189,9 @@
   "savedCount": "{count, plural, =0{{count} વસ્તુ સાચવી} other{{count} વસ્તુ સાચવી}}",
   "@savedCount": {
     "placeholders": {
-      "count": { "type": "int" }
+      "count": {
+        "type": "int"
+      }
     }
   },
   "savedEmptyTitle": "હજી કંઈ સાચવ્યું નથી",
@@ -199,7 +205,11 @@
   "savedUndo": "પાછું લાવો",
   "homeGreetingNamed": "નમસ્તે, {name}",
   "@homeGreetingNamed": {
-    "placeholders": { "name": { "type": "String" } }
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
   },
   "profileTitle": "મારી પ્રોફાઇલ",
   "profileNameLabel": "તમારું નામ",
@@ -220,7 +230,11 @@
   "settingsReplayOnboarding": "પરિચય ફરી જુઓ",
   "aboutVersion": "સંસ્કરણ {version}",
   "@aboutVersion": {
-    "placeholders": { "version": { "type": "String" } }
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
   },
   "aboutPurpose": "ગુજરાત સફર ગુજરાતના દરેક ભાગની સંસ્કૃતિને શોધવા, નોંધવા, સાચવવા, જોડવા અને ફેલાવવા માટેની એપ છે.",
   "aboutMission": "ગુજરાતના દરેક ખૂણાની ઓળખ, ગુજરાતના દરેક ઘર સુધી.",
@@ -291,7 +305,6 @@
   "homeRecentTitle": "તાજેતરમાં શોધ્યું",
   "homeHeroTitle": "ગુજરાતના દરેક ખૂણાની ઓળખ",
   "journeyKindPlace": "સ્થળ",
-
   "syncBackedUp": "તમારા એકાઉન્ટમાં બેકઅપ લેવાયો",
   "syncSyncing": "બેકઅપ લઈ રહ્યાં છીએ…",
   "syncFailed": "બેકઅપ લઈ શકાયો નહીં. ફરી પ્રયાસ કરવા ટૅપ કરો.",
@@ -302,7 +315,6 @@
   "accountDeleteRelogin": "તમારી સુરક્ષા માટે, સાઇન આઉટ કરી ફરી સાઇન ઇન કરો, પછી કાઢી નાખો.",
   "accountDeleted": "તમારું એકાઉન્ટ કાઢી નખાયું",
   "accountDeleteFailed": "એકાઉન્ટ કાઢી શકાયું નહીં. ફરી પ્રયાસ કરો.",
-
   "placeVisitTitle": "મુલાકાતનું આયોજન",
   "placeBestTime": "મુલાકાતનો શ્રેષ્ઠ સમય",
   "placeTimings": "સમય",
@@ -312,7 +324,6 @@
   "placeMapsFailed": "નકશો ખોલી શકાયો નહીં",
   "placeSectionHighlights": "વિશેષતા",
   "placeWatchVideo": "વિડિઓ જુઓ",
-
   "searchFilterAll": "બધું",
   "searchFilterPlaces": "સ્થળો",
   "searchFilterCulture": "સંસ્કૃતિ",
@@ -322,7 +333,6 @@
   "searchRecentTitle": "તાજેતરની શોધ",
   "searchRecentClear": "બધું સાફ કરો",
   "searchResultCount": "{count, plural, =0{{count} પરિણામ} =1{1 પરિણામ} other{{count} પરિણામ}}",
-
   "eventsTitle": "ઉત્સવ કેલેન્ડર",
   "eventsSubtitle": "ગુજરાતભરના મેળા અને ઉત્સવો",
   "eventsNow": "હાલ ચાલુ છે",
@@ -340,10 +350,8 @@
   "eventsRelated": "સંબંધિત સંસ્કૃતિ",
   "eventsDatesNote": "તારીખો આયોજકોએ જાહેર કર્યા મુજબ છે. પ્રવાસ પહેલાં ખાતરી કરી લો.",
   "homeEventsTitle": "આ મોસમમાં ગુજરાત",
-
   "journeyMapNotYet": "હજી શોધવાનું બાકી",
   "journeyMapSea": "અરબી સમુદ્ર",
-
   "tripAdd": "યાત્રામાં ઉમેરો",
   "tripAddTitle": "કઈ યાત્રામાં ઉમેરવું?",
   "tripNew": "નવી યાત્રા",
@@ -351,28 +359,70 @@
   "tripDefaultName": "મારી ગુજરાત યાત્રા",
   "tripCreate": "બનાવો",
   "tripAdded": "{trip}માં ઉમેર્યું",
-  "@tripAdded": {"placeholders": {"trip": {"type": "String"}}},
+  "@tripAdded": {
+    "placeholders": {
+      "trip": {
+        "type": "String"
+      }
+    }
+  },
   "tripAlready": "{trip}માં પહેલેથી છે",
-  "@tripAlready": {"placeholders": {"trip": {"type": "String"}}},
+  "@tripAlready": {
+    "placeholders": {
+      "trip": {
+        "type": "String"
+      }
+    }
+  },
   "tripFull": "આ યાત્રા ભરાઈ ગઈ છે ({max} સ્થળ).",
-  "@tripFull": {"placeholders": {"max": {"type": "int"}}},
+  "@tripFull": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
   "tripView": "જુઓ",
   "tripsTitle": "મારી યાત્રાઓ",
   "tripsSubtitle": "ગુજરાતમાં તમારા દિવસોનું આયોજન",
   "tripsEmptyTitle": "હજી કોઈ યાત્રા નથી",
   "tripsEmptyBody": "યાત્રા બનાવો, પછી કોઈ પણ સ્થળ, કળા, કારીગર કે ઉત્સવના પાના પર “યાત્રામાં ઉમેરો” ટૅપ કરો.",
   "tripStops": "{count, plural, =0{હજી કોઈ સ્થળ નથી} other{{count} સ્થળ}}",
-  "@tripStops": {"placeholders": {"count": {"type": "int"}}},
+  "@tripStops": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "tripDays": "{count, plural, =0{{count} દિવસ} other{{count} દિવસ}}",
-  "@tripDays": {"placeholders": {"count": {"type": "int"}}},
+  "@tripDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "tripDay": "દિવસ {n}",
-  "@tripDay": {"placeholders": {"n": {"type": "int"}}},
+  "@tripDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "tripAddDay": "દિવસ ઉમેરો",
   "tripRemoveDay": "આ દિવસ દૂર કરો",
   "tripRemoveDayConfirm": "આ દિવસ અને તેનાં સ્થળો દૂર કરવાં?",
   "tripRemove": "દૂર કરો",
   "tripMoveTo": "દિવસ {n}માં ખસેડો",
-  "@tripMoveTo": {"placeholders": {"n": {"type": "int"}}},
+  "@tripMoveTo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "tripMoveUp": "ઉપર ખસેડો",
   "tripMoveDown": "નીચે ખસેડો",
   "tripRoute": "નકશામાં માર્ગ",
@@ -386,7 +436,13 @@
   "tripRename": "નામ બદલો",
   "tripDelete": "યાત્રા કાઢી નાખો",
   "tripDeleteConfirm": "“{trip}” કાઢી નાખવી? આ પાછું નહીં થાય.",
-  "@tripDeleteConfirm": {"placeholders": {"trip": {"type": "String"}}},
+  "@tripDeleteConfirm": {
+    "placeholders": {
+      "trip": {
+        "type": "String"
+      }
+    }
+  },
   "tripDuring": "તમારી યાત્રા દરમિયાનના ઉત્સવો",
   "tripNotes": "નોંધ",
   "tripNotesHint": "બુકિંગ, મળવાના લોકો, સાથે લેવાની વસ્તુઓ…",
@@ -395,20 +451,46 @@
   "tripChooseDay": "કયા દિવસે?",
   "tripKindEvent": "ઉત્સવ / મેળો",
   "tripLimitTrips": "તમે વધુમાં વધુ {max} યાત્રાઓ રાખી શકો.",
-  "@tripLimitTrips": {"placeholders": {"max": {"type": "int"}}},
+  "@tripLimitTrips": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
   "tripRouteNote": "નકશો તમે જ્યાં છો ત્યાંથી માર્ગ બતાવે છે. જતાં પહેલાં સમય અને ખુલવાના કલાકો તપાસી લો.",
-
   "supportBuyDirect": "ગુજરાત સફર કંઈ વેચતું નથી કે કમિશન લેતું નથી. તમે સીધો કારીગર સાથે વ્યવહાર કરો છો, એટલે ચૂકવણી પહેલાં કિંમત, ડિલિવરી અને પરત આપવા વિશે નક્કી કરી લો.",
   "supportMessageArtisan": "નમસ્તે {name}, મેં ગુજરાત સફર એપમાં તમારું કામ જોયું અને વધુ જાણવા માગું છું.",
-  "@supportMessageArtisan": {"placeholders": {"name": {"type": "String"}}},
+  "@supportMessageArtisan": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "supportMessageProduct": "નમસ્તે {name}, મેં ગુજરાત સફર એપમાં તમારું “{product}” જોયું. શું તે ઉપલબ્ધ છે? કિંમત અને ડિલિવરી વિશે જણાવશો?",
-  "@supportMessageProduct": {"placeholders": {"name": {"type": "String"}, "product": {"type": "String"}}},
+  "@supportMessageProduct": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "product": {
+        "type": "String"
+      }
+    }
+  },
   "supportTitle": "સહયોગ કરવાની રીતો",
   "supportVisits": "કાર્યશાળાની મુલાકાત આવકાર્ય",
   "supportOrders": "ઓર્ડર પર બનાવી આપે છે",
   "supportShips": "આખા ભારતમાં મોકલે છે",
   "supportLanguages": "બોલે છે: {languages}",
-  "@supportLanguages": {"placeholders": {"languages": {"type": "String"}}},
+  "@supportLanguages": {
+    "placeholders": {
+      "languages": {
+        "type": "String"
+      }
+    }
+  },
   "supportVisitNote": "મુલાકાત કેવી રીતે",
   "supportAgreed": "કારીગરની સંમતિથી દર્શાવેલ.",
   "supportShare": "તેમની વાર્તા શેર કરો",
@@ -422,11 +504,22 @@
   "artisansEmptyBody": "દરેક માહિતી કારીગરની સંમતિથી ઉમેરાય છે અને અમારી ટીમ ચકાસે છે.",
   "artisansNoMatch": "આ પસંદગી સાથે કોઈ કારીગર નથી.",
   "artisansCount": "{count, plural, =0{{count} કારીગર} other{{count} કારીગર}}",
-  "@artisansCount": {"placeholders": {"count": {"type": "int"}}},
-
+  "@artisansCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "listenTitle": "સાંભળો",
   "listenNarratedBy": "વાચન: {name}",
-  "@listenNarratedBy": {"placeholders": {"name": {"type": "String"}}},
+  "@listenNarratedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "listenNarration": "રેકોર્ડ કરેલું વાચન",
   "listenReadAloud": "તમારા ફોનના અવાજમાં વાંચન",
   "listenReadAloudNote": "આ કમ્પ્યુટરનો અવાજ છે, એટલે કેટલાંક નામોના ઉચ્ચાર જુદા લાગી શકે.",
@@ -434,51 +527,112 @@
   "listenPause": "થોભાવો",
   "listenClose": "સાંભળવાનું બંધ કરો",
   "listenSpeed": "ઝડપ {speed}×",
-  "@listenSpeed": {"placeholders": {"speed": {"type": "String"}}},
+  "@listenSpeed": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
   "listenNoVoice": "તમારા ફોનમાં આ ભાષાનો અવાજ નથી. ફોનના સેટિંગ્સ → ટેક્સ્ટ-ટુ-સ્પીચમાં ઉમેરો, અથવા એપની ભાષા બદલો.",
   "listenFailed": "આ ચલાવી શકાયું નથી. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.",
   "listenLoading": "તૈયાર થાય છે…",
   "listenAgain": "ફરી સાંભળો",
   "listenOpen": "પાનું ખોલો",
   "listenVoiceFailed": "તમારા ફોનનો અવાજ આ વાંચી શક્યો નહીં. આ ભાષાના અવાજને ઇન્ટરનેટ જોઈએ, અથવા તે હજી ડાઉનલોડ થયો નથી: સેટિંગ્સ → ટેક્સ્ટ-ટુ-સ્પીચ → Google સ્પીચ એન્જિન → વૉઇસ ડેટા ઇન્સ્ટૉલ કરો.",
-
   "offlineTitle": "ઑફલાઇન પ્રદેશો",
   "offlineSaveTitle": "ઑફલાઇન માટે સાચવો",
   "offlineSaveBody": "{region}નાં સ્થળો, કલા અને કારીગરો ફોટા સાથે સાચવો, જેથી ઇન્ટરનેટ વગર પણ વાંચી શકાય.",
-  "@offlineSaveBody": {"placeholders": {"region": {"type": "String"}}},
+  "@offlineSaveBody": {
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
   "offlineDownload": "ડાઉનલોડ કરો",
   "offlineSaving": "સચવાય છે…",
   "offlineSavingPhotos": "ફોટા સચવાય છે: {total}માંથી {done}",
-  "@offlineSavingPhotos": {"placeholders": {"done": {"type": "int"}, "total": {"type": "int"}}},
+  "@offlineSavingPhotos": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "offlineSaved": "ઑફલાઇન માટે સાચવેલું",
   "offlineSavedInfo": "{date}એ સાચવ્યું · {items} પાનાં · {size}",
-  "@offlineSavedInfo": {"placeholders": {"date": {"type": "String"}, "items": {"type": "int"}, "size": {"type": "String"}}},
+  "@offlineSavedInfo": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "items": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
   "offlineUpdate": "અપડેટ કરો",
   "offlineRemove": "દૂર કરો",
   "offlineFailed": "સાચવી શકાયું નહીં. ઇન્ટરનેટ તપાસીને ફરી પ્રયાસ કરો.",
   "offlinePhotosMissed": "{count} ફોટા સાચવી શકાયા નહીં. ફરી પ્રયાસ કરવા અપડેટ કરો.",
-  "@offlinePhotosMissed": {"placeholders": {"count": {"type": "int"}}},
+  "@offlinePhotosMissed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "offlineRemoved": "{region} ઑફલાઇનમાંથી દૂર કર્યું",
-  "@offlineRemoved": {"placeholders": {"region": {"type": "String"}}},
+  "@offlineRemoved": {
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
   "offlineNote": "સાચવેલાં પાનાં ડાઉનલોડ કર્યા તે દિવસનાં છે. નવું જોવા પ્રદેશ અપડેટ કરો. વિડિઓ અને રેકોર્ડિંગ માટે હજી ઇન્ટરનેટ જોઈએ.",
   "offlineTotal": "વપરાયેલી જગ્યા: {size}",
-  "@offlineTotal": {"placeholders": {"size": {"type": "String"}}},
+  "@offlineTotal": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
   "offlineNow": "તમે ઑફલાઇન છો. સાચવેલા પ્રદેશો હજી ખૂલશે.",
   "offlineNeedsNetwork": "ડાઉનલોડ કરવા ઇન્ટરનેટ ચાલુ કરો.",
   "offlineRowSubtitle": "ઇન્ટરનેટ વગર પ્રદેશો વાંચો",
-
   "passportTitle": "મારો ગુજરાત પાસપોર્ટ",
   "passportBrand": "ગુજરાત સફર · પાસપોર્ટ",
   "passportHolder": "પ્રવાસી",
   "passportStamps": "{count, plural, =1{1 સિક્કો} other{{count} સિક્કા}}",
-  "@passportStamps": {"placeholders": {"count": {"type": "int"}}},
+  "@passportStamps": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "passportEntrySubtitle": "તમે શોધેલી પરંપરાઓ અને સ્થળોના સિક્કા",
   "passportRegions": "પ્રદેશ વિઝા",
   "passportEntry": "પ્રવેશ",
   "passportTraditions": "પરંપરાઓ",
   "passportOther": "અન્ય પરંપરાઓ",
   "passportDiscover": "{category} શોધો",
-  "@passportDiscover": {"placeholders": {"category": {"type": "String"}}},
+  "@passportDiscover": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
   "passportVisits": "મેં મુલાકાત લીધેલાં સ્થળો",
   "passportVisitsEmpty": "મુસાફરી દરમિયાન સ્થળ પર “મેં મુલાકાત લીધી” દબાવો અને ટપાલ-સિક્કો મેળવો.",
   "passportArtisans": "શોધેલા કારીગરો",
@@ -486,7 +640,22 @@
   "passportEmpty": "તમારો પાસપોર્ટ ખાલી છે. પહેલો સિક્કો મેળવવા કોઈ કલા, ગીત, નૃત્ય કે પ્રદેશ ખોલો.",
   "passportNote": "સિક્કા તમે એપમાં ખોલેલાં પાનાં અને મુલાકાત લીધેલાં સ્થળો પરથી બને છે, એટલે સફર સાફ કરવાથી તે પણ સાફ થાય છે.",
   "passportShare": "મારો ગુજરાત સફર પાસપોર્ટ: {stamps} સિક્કા · 6માંથી {regions} પ્રદેશ · {traditions} પરંપરાઓ · {visits} સ્થળોની મુલાકાત.",
-  "@passportShare": {"placeholders": {"stamps": {"type": "int"}, "regions": {"type": "int"}, "traditions": {"type": "int"}, "visits": {"type": "int"}}},
+  "@passportShare": {
+    "placeholders": {
+      "stamps": {
+        "type": "int"
+      },
+      "regions": {
+        "type": "int"
+      },
+      "traditions": {
+        "type": "int"
+      },
+      "visits": {
+        "type": "int"
+      }
+    }
+  },
   "msFirstStamp": "પહેલો સિક્કો",
   "msThreeRegions": "3 પ્રદેશ શોધ્યા",
   "msAllRegions": "આખું ગુજરાત: 6 પ્રદેશ",
@@ -496,15 +665,29 @@
   "msFirstVisit": "પહેલી સાચી મુલાકાત",
   "msFiveVisits": "5 સ્થળોની મુલાકાત",
   "passportProgress": "{goal}માંથી {done}",
-  "@passportProgress": {"placeholders": {"done": {"type": "int"}, "goal": {"type": "int"}}},
+  "@passportProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
   "passportEarned": "મેળવ્યું",
   "passportStillToFind": "હજી શોધવાનું",
-
   "suggestTitle": "સૂચન મોકલો",
   "suggestCorrectionTitle": "સુધારો સૂચવો",
   "suggestFixLink": "આ પાનામાં સુધારો સૂચવો",
   "suggestAbout": "વિષય: {title}",
-  "@suggestAbout": {"placeholders": {"title": {"type": "String"}}},
+  "@suggestAbout": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "suggestKindQuestion": "તમે શું સૂચવવા માંગો છો?",
   "suggestKindPlace": "કોઈ સ્થળ",
   "suggestKindTradition": "કોઈ કલા કે પરંપરા",
@@ -534,14 +717,29 @@
   "suggestStatusDeclined": "ઉમેર્યું નથી",
   "suggestStatusDone": "એપમાં ઉમેર્યું",
   "suggestTeamNote": "ટીમ તરફથી: {note}",
-  "@suggestTeamNote": {"placeholders": {"note": {"type": "String"}}},
+  "@suggestTeamNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
   "suggestDelete": "કાઢી નાખો",
   "suggestDeleted": "સૂચન કાઢી નાખ્યું",
   "privacyItemOffline": "ઑફલાઇન માટે સાચવેલા પ્રદેશો, તેમના ફોટા સાથે",
   "privacyAccountTitle": "જો તમે સાઇન ઇન કરો",
   "privacyAccountBody": "સાઇન અપ વખતે આપેલી પ્રોફાઇલ (નામ, તમે ક્યાંથી છો, અને જો આપ્યું હોય તો શહેર, મોબાઇલ નંબર, ઉંમરનો ગાળો, રસના વિષયો અને “મારા વિશે”) Google Firebaseમાં રહે છે; ફક્ત તમે જ તે વાંચી કે બદલી શકો, ટીમ પણ નહીં. મોબાઇલ નંબરનો ઉપયોગ કૉલ કે SMS માટે થતો નથી. તમારું સાચવેલું, સફર, મુલાકાત લીધેલાં સ્થળો, યાત્રાઓ અને મારું સંગીત (ગમતાં અને હમણાં સાંભળેલાં ગીતો, ફૉલો કરેલા ગાયકો, યાદીઓ) અને નૃત્યનો અભ્યાસ પણ તમારા એકાઉન્ટમાં બેકઅપ થાય છે, જેથી નવા ફોન પર પાછાં આવે. તમે મોકલેલાં સૂચનો તમારા એકાઉન્ટ ID સાથે રહે છે, જેથી ગુજરાત સફરની ટીમ તેને તપાસી શકે. એકાઉન્ટ કાઢી નાખવાથી (પ્રોફાઇલ → એકાઉન્ટ કાઢી નાખો) પ્રોફાઇલ, બેકઅપ અને સૂચનો દૂર થાય છે.",
   "signupStepOf": "પગલું {step} / {total}",
-  "@signupStepOf": { "placeholders": { "step": { "type": "int" }, "total": { "type": "int" } } },
+  "@signupStepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "signupStepAccount": "ખાતું",
   "signupStepAbout": "તમારા વિશે",
   "signupStepInterests": "રસના વિષયો",
@@ -551,7 +749,13 @@
   "signupNext": "આગળ",
   "signupBack": "પાછળ",
   "signupWelcome": "સ્વાગત છે, {name}!",
-  "@signupWelcome": { "placeholders": { "name": { "type": "String" } } },
+  "@signupWelcome": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "signupVerifySent": "તમારા ઈમેઇલ પર ખાતરી માટેની લિંક મોકલી છે.",
   "signupProfileSaveFailed": "ખાતું બન્યું, પણ માહિતી સાચવી શકાઈ નહીં. પ્રોફાઇલમાંથી ફરી પ્રયાસ કરો.",
   "signupEditEmail": "ઈમેઇલ બદલો",
@@ -590,7 +794,13 @@
   "profileJoinBenefitInterests": "તમારા રસ મુજબ ગુજરાત શોધો",
   "profileJoinBenefitSuggest": "સુધારા અને નવાં સ્થળો સૂચવો",
   "profileMemberSince": "{date}થી સભ્ય",
-  "@profileMemberSince": { "placeholders": { "date": { "type": "String" } } },
+  "@profileMemberSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "profileEmailVerified": "ખાતરી થયેલ",
   "profileEmailNotVerified": "ઈમેઇલની ખાતરી બાકી છે",
   "profileVerifyResend": "લિંક ફરી મોકલો",
@@ -611,7 +821,13 @@
   "profileSectionAccount": "ખાતું",
   "profileChangePassword": "પાસવર્ડ બદલો",
   "profileChangePasswordBody": "{email} પર પાસવર્ડ બદલવાની લિંક મોકલીએ?",
-  "@profileChangePasswordBody": { "placeholders": { "email": { "type": "String" } } },
+  "@profileChangePasswordBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
   "profileSend": "મોકલો",
   "profileSave": "સાચવો",
   "profileSaved": "પ્રોફાઇલ સાચવી",
@@ -627,11 +843,32 @@
   "travellerLevel4": "ગુજરાતના જાણકાર",
   "travellerLevel5": "ગુજરાતના મિત્ર",
   "travellerLevelLabel": "સ્તર {level}",
-  "@travellerLevelLabel": { "placeholders": { "level": { "type": "int" } } },
+  "@travellerLevelLabel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
   "travellerPoints": "{points} પોઇન્ટ",
-  "@travellerPoints": { "placeholders": { "points": { "type": "int" } } },
+  "@travellerPoints": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
   "travellerNext": "“{name}” બનવા માટે હજી {points} પોઇન્ટ",
-  "@travellerNext": { "placeholders": { "points": { "type": "int" }, "name": { "type": "String" } } },
+  "@travellerNext": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "travellerMax": "તમે સૌથી ઊંચા સ્તરે પહોંચ્યા છો!",
   "travellerHowTitle": "પોઇન્ટ કેવી રીતે મળે?",
   "travellerHowRegion": "નવો પ્રદેશ શોધો",
@@ -644,26 +881,74 @@
   "ringVisits": "મુલાકાતો",
   "journeyRecentTitle": "તાજેતરમાં જોયેલું",
   "regionTripTitle": "{region}ની યાત્રાનું આયોજન",
-  "@regionTripTitle": { "placeholders": { "region": { "type": "String" } } },
+  "@regionTripTitle": {
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
   "regionTripBody": "અહીંનાં {places} સ્થળો {days} દિવસમાં ગોઠવીને તમારી યાત્રા બનાવીએ. પછી દિવસ, ક્રમ અને સ્થળો ગમે તેમ બદલી શકો.",
-  "@regionTripBody": { "placeholders": { "places": { "type": "int" }, "days": { "type": "int" } } },
+  "@regionTripBody": {
+    "placeholders": {
+      "places": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "regionTripButton": "મારી યાત્રા બનાવો",
   "regionTripName": "{region} યાત્રા",
-  "@regionTripName": { "placeholders": { "region": { "type": "String" } } },
+  "@regionTripName": {
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
   "regionTripCreated": "તમારી યાત્રા તૈયાર છે",
   "tripStartsIn": "{days} દિવસ પછી શરૂ",
-  "@tripStartsIn": { "placeholders": { "days": { "type": "int" } } },
+  "@tripStartsIn": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "tripStartsTomorrow": "કાલે શરૂ",
   "tripStartsToday": "આજે શરૂ",
   "tripOnDay": "આજે દિવસ {day} / {total}",
-  "@tripOnDay": { "placeholders": { "day": { "type": "int" }, "total": { "type": "int" } } },
+  "@tripOnDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "tripFinished": "યાત્રા પૂરી થઈ",
   "tripToday": "આજે",
   "tripAddPlaces": "સ્થળો ઉમેરો",
   "tripAddPlacesTo": "દિવસ {n}માં વધુ ઉમેરો",
-  "@tripAddPlacesTo": { "placeholders": { "n": { "type": "int" } } },
+  "@tripAddPlacesTo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "tripPickerTitle": "દિવસ {n}માં ઉમેરો",
-  "@tripPickerTitle": { "placeholders": { "n": { "type": "int" } } },
+  "@tripPickerTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "tripPickerSearch": "સ્થળ, પરંપરા કે કારીગર શોધો",
   "tripPickerDone": "થઈ ગયું",
   "tripPickerAdd": "ઉમેરો",
@@ -676,14 +961,32 @@
   "tripPickerRetry": "ફરી પ્રયાસ કરો",
   "journeyPrivacyBackedUp": "તમારી સફર આ ફોનમાં છે અને તમારા એકાઉન્ટમાં બેકઅપ લેવાય છે.",
   "journeyShowAll": "બધું બતાવો ({count})",
-  "@journeyShowAll": { "placeholders": { "count": { "type": "int" } } },
+  "@journeyShowAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "journeyShowLess": "ઓછું બતાવો",
   "journeyToday": "આજે",
   "journeyYesterday": "ગઈકાલે",
   "journeyDaysAgo": "{days} દિવસ પહેલાં",
-  "@journeyDaysAgo": { "placeholders": { "days": { "type": "int" } } },
+  "@journeyDaysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "journeyNextRegion": "હવે {region} શોધો",
-  "@journeyNextRegion": { "placeholders": { "region": { "type": "String" } } },
+  "@journeyNextRegion": {
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
   "journeyStartTitle": "તમારી સફર શરૂ કરો",
   "journeyStartStep1": "કોઈ પ્રદેશ, હસ્તકલા કે સ્થળ ખોલો: તે અહીં તમારી સફરમાં ઉમેરાશે.",
   "journeyStartStep2": "સ્થળે જાઓ ત્યારે “મેં અહીં મુલાકાત લીધી છે” દબાવો: પોઇન્ટ અને સિક્કા મળશે.",
@@ -695,17 +998,35 @@
   "eventsAllRegions": "બધા પ્રદેશ",
   "eventsToday": "આજે",
   "eventsThisMonth": "આ મહિને {count} ઉત્સવ-મેળા",
-  "@eventsThisMonth": { "placeholders": { "count": { "type": "int" } } },
+  "@eventsThisMonth": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "eventsNextUp": "આગળ આવી રહ્યું છે",
   "eventsPrevMonth": "પાછલો મહિનો",
   "eventsNextMonth": "આગલો મહિનો",
   "eventsBackToToday": "આ મહિને પાછા જાઓ",
   "eventsInMonth": "{month}માં",
-  "@eventsInMonth": { "placeholders": { "month": { "type": "String" } } },
+  "@eventsInMonth": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "eventsNoneInMonth": "આ મહિના માટે હજી કોઈ ઉત્સવ ઉમેરાયો નથી.",
   "eventsNoneOnDay": "આ દિવસે કોઈ ઉત્સવ નથી.",
   "eventsOnDayCount": "{count} ઉત્સવ",
-  "@eventsOnDayCount": { "placeholders": { "count": { "type": "int" } } },
+  "@eventsOnDayCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "eventsSuggest": "ઉત્સવ કે મેળો સૂચવો",
   "eventsNoMatch": "આ પસંદગી માટે કોઈ ઉત્સવ નથી.",
   "eventsClearFilters": "પસંદગી દૂર કરો",
@@ -760,7 +1081,16 @@
   "suggestSignInTitle": "સૂચન મોકલવા સાઇન ઇન કરો",
   "suggestRegister": "નવું એકાઉન્ટ બનાવો",
   "mySuggestionsCount": "{count} સૂચન · {added} એપમાં ઉમેર્યાં",
-  "@mySuggestionsCount": { "placeholders": { "count": { "type": "int" }, "added": { "type": "int" } } },
+  "@mySuggestionsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "added": {
+        "type": "int"
+      }
+    }
+  },
   "mySuggestionsFirst": "પહેલું સૂચન મોકલો",
   "mySuggestionsEmptyBody": "તમે જાણતા હો એવું સ્થળ, કલા કે કારીગર એપમાં ઉમેરવામાં મદદ કરો.",
   "suggestDeleteConfirm": "આ સૂચન કાઢી નાખવું?",
@@ -770,17 +1100,44 @@
   "routesTitle": "તૈયાર યાત્રા માર્ગ",
   "routesSubtitle": "ગુજરાત સફરની ટીમે તપાસીને બનાવેલા",
   "routesForRegion": "{region}ના તૈયાર માર્ગ",
-  "@routesForRegion": { "placeholders": { "region": { "type": "String" } } },
+  "@routesForRegion": {
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
   "routeMeta": "{days} દિવસ · {stops} સ્થળ",
-  "@routeMeta": { "placeholders": { "days": { "type": "int" }, "stops": { "type": "int" } } },
+  "@routeMeta": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "stops": {
+        "type": "int"
+      }
+    }
+  },
   "routeByTeam": "ટીમે તપાસેલો માર્ગ",
   "routeBestTime": "જવાનો સારો સમય",
   "routeTips": "ટીમની સલાહ",
   "routeDay": "દિવસ {n}",
-  "@routeDay": { "placeholders": { "n": { "type": "int" } } },
+  "@routeDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "routeCopy": "મારી યાત્રામાં ઉમેરો",
   "routeCopied": "\"{title}\" તમારી યાત્રાઓમાં ઉમેર્યો",
-  "@routeCopied": { "placeholders": { "title": { "type": "String" } } },
+  "@routeCopied": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "routeCopyFull": "યાત્રાઓની મર્યાદા પૂરી થઈ. કોઈ જૂની યાત્રા કાઢી નાખો.",
   "routeCopyNote": "તમારી નકલમાં સ્થળો ઉમેરી, કાઢી કે ફેરવી શકો છો.",
   "routeView": "જુઓ",
@@ -789,13 +1146,40 @@
   "craftsHeroTitle": "ગુજરાતની હસ્તકલા",
   "craftsHeroBody": "હાથના હુન્નર, પેઢીઓની પરંપરા: દરેક ટાંકો, દરેક છાપ એક વાર્તા કહે છે.",
   "craftsStatCrafts": "{n, plural, =0{{n} હસ્તકલા} =1{1 હસ્તકલા} other{{n} હસ્તકલા}}",
-  "@craftsStatCrafts": { "placeholders": { "n": { "type": "int" } } },
+  "@craftsStatCrafts": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "craftsStatMakers": "{n, plural, =0{{n} કારીગરો} =1{1 કારીગર} other{{n} કારીગરો}}",
-  "@craftsStatMakers": { "placeholders": { "n": { "type": "int" } } },
+  "@craftsStatMakers": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "craftsStatProducts": "{n, plural, =0{{n} ઉત્પાદનો} =1{1 ઉત્પાદન} other{{n} ઉત્પાદનો}}",
-  "@craftsStatProducts": { "placeholders": { "n": { "type": "int" } } },
+  "@craftsStatProducts": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "craftsProgress": "તમે {total}માંથી {seen} હસ્તકલા શોધી",
-  "@craftsProgress": { "placeholders": { "seen": { "type": "int" }, "total": { "type": "int" } } },
+  "@craftsProgress": {
+    "placeholders": {
+      "seen": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "craftsProgressAll": "વાહ! તમે બધી હસ્તકલા શોધી લીધી",
   "craftsProgressNone": "હસ્તકલા ખોલો અને તમારા પાસપોર્ટમાં સિક્કો મેળવો",
   "craftsPassport": "પાસપોર્ટ",
@@ -806,7 +1190,13 @@
   "craftsNoMatch": "આ પસંદગીમાં કોઈ હસ્તકલા નથી.",
   "craftsDiscovered": "શોધ્યું",
   "craftsMakersCount": "{n, plural, =0{{n} કારીગરો} =1{1 કારીગર} other{{n} કારીગરો}}",
-  "@craftsMakersCount": { "placeholders": { "n": { "type": "int" } } },
+  "@craftsMakersCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "craftsMakersTitle": "કારીગરોને મળો",
   "craftsMakersBody": "આ હુન્નર જીવંત રાખનારા લોકો.",
   "craftsSeeAll": "બધા જુઓ",
@@ -820,9 +1210,21 @@
   "musicHeroTitle": "ગુજરાતનું સંગીત",
   "musicHeroBody": "ગરબાના તાલથી હાલરડાની હૂંફ સુધી: સાંભળો, ગાયકને ઓળખો, ગીતનો અર્થ જાણો.",
   "musicStatSongs": "{n, plural, =0{{n} ગીતો} =1{1 ગીત} other{{n} ગીતો}}",
-  "@musicStatSongs": { "placeholders": { "n": { "type": "int" } } },
+  "@musicStatSongs": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "musicStatSingers": "{n, plural, =0{{n} ગાયકો} =1{1 ગાયક} other{{n} ગાયકો}}",
-  "@musicStatSingers": { "placeholders": { "n": { "type": "int" } } },
+  "@musicStatSingers": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "musicShuffleAll": "બધું મિક્સ વગાડો",
   "musicPlayAll": "વગાડો",
   "musicShuffle": "મિક્સ",
@@ -842,10 +1244,22 @@
   "musicRegions": "પ્રદેશ રેડિયો",
   "musicRegionsBody": "એક પ્રદેશ પસંદ કરો અને ત્યાંનાં ગીતો સાંભળો.",
   "musicRegionPlay": "{region} રેડિયો વગાડો",
-  "@musicRegionPlay": { "placeholders": { "region": { "type": "String" } } },
+  "@musicRegionPlay": {
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
   "musicDecades": "દાયકાઓની સફર",
   "musicDecade": "{year}નો દાયકો",
-  "@musicDecade": { "placeholders": { "year": { "type": "String" } } },
+  "@musicDecade": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "musicReading": "સંગીત વિશે જાણો",
   "musicSuggestTitle": "તમારા ગામનું કોઈ ગીત છે?",
   "musicSuggestBody": "લોકગીત, ગાયક કે મંડળી વિશે જણાવો. પરવાનગી અને સ્ત્રોત તપાસીને અમારી ટીમ ઉમેરશે.",
@@ -880,7 +1294,13 @@
   "musicOpenPlayer": "પ્લેયર ખોલો",
   "musicNowPlaying": "હમણાં વાગે છે",
   "musicPlayingFrom": "{source}માંથી",
-  "@musicPlayingFrom": { "placeholders": { "source": { "type": "String" } } },
+  "@musicPlayingFrom": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
   "musicShuffleOn": "મિક્સ ચાલુ",
   "musicShuffleOff": "મિક્સ બંધ",
   "musicRepeatOff": "ફરી વગાડવું બંધ",
@@ -890,11 +1310,23 @@
   "musicSpeedNote": "ગરબાનાં સ્ટેપ કે ગીતના શબ્દો શીખવા માટે ધીમું કરો.",
   "musicSleep": "સ્લીપ ટાઇમર",
   "musicSleepMinutes": "{n} મિનિટ",
-  "@musicSleepMinutes": { "placeholders": { "n": { "type": "int" } } },
+  "@musicSleepMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "musicSleepSong": "આ ગીત પૂરું થાય ત્યારે",
   "musicSleepOff": "ટાઇમર બંધ કરો",
   "musicSleepSet": "{n} મિનિટ પછી સંગીત બંધ થશે",
-  "@musicSleepSet": { "placeholders": { "n": { "type": "int" } } },
+  "@musicSleepSet": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "musicSleepSongSet": "આ ગીત પછી સંગીત બંધ થશે",
   "musicLyrics": "ગીતના શબ્દો",
   "musicLyricsOpen": "આખા શબ્દો જુઓ",
@@ -925,7 +1357,13 @@
   "musicFieldRights": "પરવાનગી",
   "musicFieldSources": "સ્ત્રોત",
   "musicMenu": "{title}: વધુ વિકલ્પો",
-  "@musicMenu": { "placeholders": { "title": { "type": "String" } } },
+  "@musicMenu": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "musicPlayNext": "આ પછી વગાડો",
   "musicAddQueue": "કતારમાં ઉમેરો",
   "musicQueued": "કતારમાં ઉમેર્યું",
@@ -939,10 +1377,22 @@
   "musicDownloadFailed": "ડાઉનલોડ ન થયું. ઇન્ટરનેટ તપાસો.",
   "musicDownloadRemove": "ડાઉનલોડ દૂર કરો",
   "musicGoSinger": "{name} જુઓ",
-  "@musicGoSinger": { "placeholders": { "name": { "type": "String" } } },
+  "@musicGoSinger": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "musicShare": "શેર કરો",
   "musicShareSinger": "ગાયક: {name}",
-  "@musicShareSinger": { "placeholders": { "name": { "type": "String" } } },
+  "@musicShareSinger": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "musicFailed": "આ ગીત વાગ્યું નહીં. ઇન્ટરનેટ તપાસીને ફરી પ્રયત્ન કરો.",
   "musicRetry": "ફરી પ્રયત્ન કરો",
   "musicNewPlaylist": "નવી યાદી બનાવો",
@@ -954,12 +1404,30 @@
   "musicRename": "નામ બદલો",
   "musicDelete": "યાદી કાઢી નાખો",
   "musicDeleteAsk": "\"{title}\" યાદી કાઢી નાખવી છે? ગીતો એપમાં રહેશે.",
-  "@musicDeleteAsk": { "placeholders": { "title": { "type": "String" } } },
+  "@musicDeleteAsk": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "musicDeleteYes": "કાઢી નાખો",
   "musicAddedTo": "\"{title}\"માં ઉમેર્યું",
-  "@musicAddedTo": { "placeholders": { "title": { "type": "String" } } },
+  "@musicAddedTo": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "musicAlreadyIn": "આ ગીત \"{title}\"માં છે જ",
-  "@musicAlreadyIn": { "placeholders": { "title": { "type": "String" } } },
+  "@musicAlreadyIn": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "musicPlaylistFull": "આ યાદી ભરાઈ ગઈ છે",
   "musicPlaylistLimit": "તમે 50 યાદી બનાવી શકો છો",
   "musicMyPlaylists": "મારી યાદીઓ",
@@ -976,10 +1444,22 @@
   "musicNotFound": "આ પાનું હવે ઉપલબ્ધ નથી.",
   "musicFilter": "ફિલ્ટર",
   "musicFilterCount": "ફિલ્ટર ({n})",
-  "@musicFilterCount": { "placeholders": { "n": { "type": "int" } } },
+  "@musicFilterCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "musicFilterClear": "બધું સાફ કરો",
   "musicFilterShow": "{n, plural, =0{કોઈ ગીત નથી} =1{1 ગીત બતાવો} other{{n} ગીતો બતાવો}}",
-  "@musicFilterShow": { "placeholders": { "n": { "type": "int" } } },
+  "@musicFilterShow": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "musicFilterFindSinger": "ગાયકનું નામ લખો",
   "musicFieldDecade": "દાયકો",
   "musicSort": "ક્રમ",
@@ -992,15 +1472,33 @@
   "danceHeroTitle": "તાલે તાલે ગુજરાત",
   "danceHeroBody": "ગરબાનું વર્તુળ, રાસના દાંડિયા, ગામેગામનાં લોકનૃત્યો: જાણો, તાલ પકડો અને જોડાઓ.",
   "danceStat": "{n, plural, =0{{n} નૃત્યો} =1{1 નૃત્ય} other{{n} નૃત્યો}}",
-  "@danceStat": { "placeholders": { "n": { "type": "int" } } },
+  "@danceStat": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "danceStatLearned": "{n, plural, =0{{n} આવડે છે} =1{1 આવડે છે} other{{n} આવડે છે}}",
-  "@danceStatLearned": { "placeholders": { "n": { "type": "int" } } },
+  "@danceStatLearned": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "dancePractise": "તાલ પકડો",
   "dancePractiseThis": "આ તાલનો અભ્યાસ કરો",
   "danceLampsTitle": "નવ રાતના નવ દીવા",
   "danceLampsBody": "દરરોજ એક મિનિટ અભ્યાસ કરો અને એક દીવો પ્રગટાવો.",
   "danceLampsCount": "9માંથી {n} દીવા પ્રગટ્યા",
-  "@danceLampsCount": { "placeholders": { "n": { "type": "int" } } },
+  "@danceLampsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "danceLampsDone": "વાહ! નવે નવ દીવા ઝળહળે છે.",
   "danceLampLit": "આજનો દીવો પ્રગટ્યો!",
   "danceFeatured": "ચોકમાં આજે",
@@ -1011,7 +1509,16 @@
   "danceNoMatch": "આ પસંદગીમાં કોઈ નૃત્ય નથી.",
   "danceClearFilters": "પસંદગી હટાવો",
   "danceProgress": "તમે {total}માંથી {seen} નૃત્યો શોધ્યાં",
-  "@danceProgress": { "placeholders": { "total": { "type": "int" }, "seen": { "type": "int" } } },
+  "@danceProgress": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "seen": {
+        "type": "int"
+      }
+    }
+  },
   "danceProgressAll": "વાહ! તમે બધાં નૃત્યો શોધી લીધાં",
   "danceProgressNone": "નૃત્ય ખોલો અને તમારા પાસપોર્ટમાં સિક્કો મેળવો",
   "danceSongsTitle": "રમવા માટેનાં ગીતો",
@@ -1056,7 +1563,13 @@
   "danceFactRegion": "પ્રદેશ",
   "danceTaalTitle": "તાલ",
   "danceTaalBeats": "એક આવર્તનમાં {n} માત્રા",
-  "@danceTaalBeats": { "placeholders": { "n": { "type": "int" } } },
+  "@danceTaalBeats": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "danceStepsTitle": "કેવી રીતે રમાય",
   "danceStepsNote": "સ્ટેપ ગામ અને શીખવનાર પ્રમાણે બદલાય છે.",
   "danceWearTitle": "પહેરવેશ",
@@ -1079,15 +1592,39 @@
   "practicePattern": "તાળીની ગોઠવણ",
   "practiceMoveClaps": "દીવા પર ટેપ કરો: તાળી ઉમેરો કે હટાવો. દરેક ગામ અને ગુરુની રીત જુદી હોય છે, એટલે તમારી રીત પ્રમાણે ગોઠવો.",
   "practiceBeatClap": "માત્રા {n}, તાળી",
-  "@practiceBeatClap": { "placeholders": { "n": { "type": "int" } } },
+  "@practiceBeatClap": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "practiceBeatPlain": "માત્રા {n}",
-  "@practiceBeatPlain": { "placeholders": { "n": { "type": "int" } } },
+  "@practiceBeatPlain": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "practiceBeats": "માત્રા: {n}",
-  "@practiceBeats": { "placeholders": { "n": { "type": "int" } } },
+  "@practiceBeats": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "practiceBeatsMore": "એક માત્રા વધારો",
   "practiceBeatsLess": "એક માત્રા ઘટાડો",
   "practiceTempo": "મિનિટે {n} માત્રા",
-  "@practiceTempo": { "placeholders": { "n": { "type": "int" } } },
+  "@practiceTempo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "practiceRising": "ધીમે ધીમે ઝડપ વધારો",
   "practiceRisingBody": "ગરબાની જેમ: ધીમી શરૂઆત, પછી રમઝટ.",
   "practiceSound": "અવાજ",
@@ -1095,14 +1632,26 @@
   "practiceSoundOff": "અવાજ બંધ કરો",
   "practiceBuzz": "તાળી પર ફોન ધ્રૂજે",
   "videoCredit": "વિડિઓ: {by} · YouTube",
-  "@videoCredit": { "placeholders": { "by": { "type": "String" } } },
+  "@videoCredit": {
+    "placeholders": {
+      "by": {
+        "type": "String"
+      }
+    }
+  },
   "videoOpenYouTube": "YouTube પર ખોલો",
   "videoBlocked": "આ વિડિઓ અહીં ચાલી શકતો નથી. તેને YouTube પર જોઈ શકાશે.",
   "videoMore": "બીજા વિડિઓ",
   "danceWatchTitle": "નૃત્ય જુઓ",
   "danceHasVideo": "વિડિઓ સાથે",
   "danceGroupAll": "બધાં {n} જુઓ",
-  "@danceGroupAll": { "placeholders": { "n": { "type": "int" } } },
+  "@danceGroupAll": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "danceGroupLess": "ઓછાં બતાવો",
   "danceMoreLike": "આવાં બીજાં નૃત્યો",
   "danceHandsPots": "ઘડો",
@@ -1219,21 +1768,78 @@
   "foodTimerLess": "એક મિનિટ ઘટાડો",
   "foodTimerUp": "સમય થઈ ગયો! આંચ જુઓ.",
   "foodStat": "{n, plural, =0{{n} વાનગીઓ} =1{1 વાનગી} other{{n} વાનગીઓ}}",
-  "@foodStat": { "placeholders": { "n": { "type": "int" } } },
+  "@foodStat": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodStatTasted": "{n, plural, =0{{n} ચાખી} =1{1 ચાખી} other{{n} ચાખી}}",
-  "@foodStatTasted": { "placeholders": { "n": { "type": "int" } } },
+  "@foodStatTasted": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodProgress": "તમે {total}માંથી {n} વાનગીઓ ચાખી",
-  "@foodProgress": { "placeholders": { "total": { "type": "int" }, "n": { "type": "int" } } },
+  "@foodProgress": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodCookStep": "{total}માંથી પગલું {n}",
-  "@foodCookStep": { "placeholders": { "total": { "type": "int" }, "n": { "type": "int" } } },
+  "@foodCookStep": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodTimerMinutes": "{n, plural, =0{{n} મિનિટ} =1{1 મિનિટ} other{{n} મિનિટ}}",
-  "@foodTimerMinutes": { "placeholders": { "n": { "type": "int" } } },
+  "@foodTimerMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodThaliCount": "{total}માંથી {n} જગ્યા ભરાઈ",
-  "@foodThaliCount": { "placeholders": { "total": { "type": "int" }, "n": { "type": "int" } } },
+  "@foodThaliCount": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodThaliShareText": "મારી ગુજરાતી થાળી:\n{dishes}",
-  "@foodThaliShareText": { "placeholders": { "dishes": { "type": "String" } } },
+  "@foodThaliShareText": {
+    "placeholders": {
+      "dishes": {
+        "type": "String"
+      }
+    }
+  },
   "foodThaliPlace": "{place}: ખાલી",
-  "@foodThaliPlace": { "placeholders": { "place": { "type": "String" } } },
+  "@foodThaliPlace": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
   "foodMeasureNote": "માપ રેસીપી પ્રમાણે છે. સ્વાદ પ્રમાણે મીઠું-મરચું ઓછુંવત્તું કરો. આંકડા પર ટૅપ કરી જે ઘરમાં છે તે ટિક કરો.",
   "foodToTaste": "સ્વાદ મુજબ",
   "foodHowMany": "કેટલા જણ માટે?",
@@ -1242,17 +1848,53 @@
   "foodMore": "વધારે",
   "foodTipsTitle": "રસોડાની ટીપ્સ",
   "foodRecipeFrom": "માપ: {name}",
-  "@foodRecipeFrom": { "placeholders": { "name": { "type": "String" } } },
+  "@foodRecipeFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "foodPrepTime": "તૈયારી {n} મિનિટ",
-  "@foodPrepTime": { "placeholders": { "n": { "type": "int" } } },
+  "@foodPrepTime": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodCookTime": "રાંધવું {n} મિનિટ",
-  "@foodCookTime": { "placeholders": { "n": { "type": "int" } } },
+  "@foodCookTime": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodMakes": "બને: {what}",
-  "@foodMakes": { "placeholders": { "what": { "type": "String" } } },
+  "@foodMakes": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
   "foodPeople": "{n, plural, =0{0 જણ} =1{1 જણ} other{{n} જણ}}",
-  "@foodPeople": { "placeholders": { "n": { "type": "int" } } },
+  "@foodPeople": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodTimes": "{n}×",
-  "@foodTimes": { "placeholders": { "n": { "type": "int" } } },
+  "@foodTimes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "foodUnitCup": "કપ",
   "foodUnitTbsp": "મોટી ચમચી",
   "foodUnitTsp": "નાની ચમચી",
@@ -1283,10 +1925,22 @@
   "stallWhereTitle": "ક્યાં ખાવું",
   "stallAllShort": "બધી દુકાનો",
   "stallSince": "{year} થી",
-  "@stallSince": { "placeholders": { "year": { "type": "String" } } },
+  "@stallSince": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "stallSinceLabel": "શરૂઆત",
   "stallYears": "{n, plural, =0{} =1{1 વર્ષ} other{{n} વર્ષ}}",
-  "@stallYears": { "placeholders": { "n": { "type": "int" } } },
+  "@stallYears": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "stallAddress": "સરનામું",
   "stallFounder": "શરૂ કરનાર",
   "stallRunBy": "આજે ચલાવે છે",
@@ -1299,7 +1953,13 @@
   "stallWatch": "દુકાનનો વીડિયો",
   "stallPhotos": "ફોટા",
   "stallNearby": "{city}માં બીજી દુકાનો",
-  "@stallNearby": { "placeholders": { "city": { "type": "String" } } },
+  "@stallNearby": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
   "stallSuggest": "કોઈ પ્રખ્યાત દુકાન બાકી છે? જણાવો",
   "litEraPragNarsinh": "પ્રાગ્-નરસિંહ યુગ",
   "litEraBhakti": "ભક્તિ યુગ",
@@ -1318,9 +1978,24 @@
   "litEraAlsoAdhunik": "નવા પ્રયોગો",
   "litEraAlsoAnuAdhunik": "આજનો અવાજ",
   "litYears": "{from}–{to}",
-  "@litYears": {"placeholders": {"from": {"type": "int"}, "to": {"type": "int"}}},
+  "@litYears": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
   "litYearsSince": "{from}થી આજ સુધી",
-  "@litYearsSince": {"placeholders": {"from": {"type": "int"}}},
+  "@litYearsSince": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      }
+    }
+  },
   "litKindWriter": "સર્જક",
   "litKindWork": "કૃતિ",
   "litKindForm": "સ્વરૂપ",
@@ -1366,9 +2041,21 @@
   "litHeroTitle": "ગુજરાતી સાહિત્ય",
   "litHeroBody": "હજાર વર્ષની કલમ: જૈન સાધુઓના રાસથી નરસિંહનાં પ્રભાતિયાં, સરસ્વતીચંદ્ર અને આજની ગઝલ સુધી.",
   "litStatWriters": "{n, plural, =0{{n} સર્જકો} =1{1 સર્જક} other{{n} સર્જકો}}",
-  "@litStatWriters": {"placeholders": {"n": {"type": "int"}}},
+  "@litStatWriters": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litStatWorks": "{n, plural, =0{{n} કૃતિઓ} =1{1 કૃતિ} other{{n} કૃતિઓ}}",
-  "@litStatWorks": {"placeholders": {"n": {"type": "int"}}},
+  "@litStatWorks": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litWriters": "સર્જકો",
   "litWorks": "કૃતિઓ",
   "litQuiz": "કોણે લખ્યું?",
@@ -1377,9 +2064,24 @@
   "litLineTitle": "આજની પંક્તિ",
   "litLineMeaning": "અર્થ",
   "litLineBy": "— {name}",
-  "@litLineBy": {"placeholders": {"name": {"type": "String"}}},
+  "@litLineBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "litLineShare": "{line}\n— {name}\n\nગુજરાત સફર",
-  "@litLineShare": {"placeholders": {"line": {"type": "String"}, "name": {"type": "String"}}},
+  "@litLineShare": {
+    "placeholders": {
+      "line": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "litJourneyTitle": "સાહિત્યની સફર",
   "litJourneyBody": "યુગ પસંદ કરો: તે સમયના સર્જકો અને કૃતિઓ જુઓ.",
   "litEraOpen": "આ યુગ વિશે વાંચો",
@@ -1396,11 +2098,29 @@
   "litQuizStart": "રમો",
   "litShelfTitle": "મારી છાજલી",
   "litShelfRead": "{n, plural, =0{{n} વાંચી} =1{1 વાંચી} other{{n} વાંચી}}",
-  "@litShelfRead": {"placeholders": {"n": {"type": "int"}}},
+  "@litShelfRead": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litShelfToRead": "{n, plural, =0{{n} વાંચવી છે} =1{1 વાંચવી છે} other{{n} વાંચવી છે}}",
-  "@litShelfToRead": {"placeholders": {"n": {"type": "int"}}},
+  "@litShelfToRead": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litShelfLoved": "{n, plural, =0{{n} પ્રિય સર્જકો} =1{1 પ્રિય સર્જક} other{{n} પ્રિય સર્જકો}}",
-  "@litShelfLoved": {"placeholders": {"n": {"type": "int"}}},
+  "@litShelfLoved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litShelfEmpty": "કૃતિ પર \"વાંચવી છે\" દબાવો: તે અહીં રહેશે.",
   "litMarkRead": "વાંચી",
   "litMarkToRead": "વાંચવી છે",
@@ -1413,7 +2133,13 @@
   "litFilterForm": "સ્વરૂપ",
   "litIndex": "અક્ષર પ્રમાણે",
   "litIndexLetter": "{letter}થી શરૂ થતાં નામ",
-  "@litIndexLetter": {"placeholders": {"letter": {"type": "String"}}},
+  "@litIndexLetter": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
   "litUndated": "યુગ નક્કી નથી",
   "litFactsPen": "ઉપનામ",
   "litFactsLife": "જીવન",
@@ -1427,11 +2153,32 @@
   "litFactsFounded": "સ્થાપના",
   "litFactsPlace": "સ્થળ",
   "litLifeSpan": "{born}–{died}",
-  "@litLifeSpan": {"placeholders": {"born": {"type": "int"}, "died": {"type": "int"}}},
+  "@litLifeSpan": {
+    "placeholders": {
+      "born": {
+        "type": "int"
+      },
+      "died": {
+        "type": "int"
+      }
+    }
+  },
   "litLifeBorn": "જન્મ {born}",
-  "@litLifeBorn": {"placeholders": {"born": {"type": "int"}}},
+  "@litLifeBorn": {
+    "placeholders": {
+      "born": {
+        "type": "int"
+      }
+    }
+  },
   "litLifeDied": "અવસાન {died}",
-  "@litLifeDied": {"placeholders": {"died": {"type": "int"}}},
+  "@litLifeDied": {
+    "placeholders": {
+      "died": {
+        "type": "int"
+      }
+    }
+  },
   "litFirstBadge": "પહેલી વાર",
   "litLinesTitle": "યાદગાર પંક્તિઓ",
   "litWorksTitle": "કૃતિઓ",
@@ -1453,14 +2200,38 @@
   "litQuizAskLine": "આ પંક્તિ કોની?",
   "litQuizAskPen": "આ ઉપનામ કોનું?",
   "litQuizProgress": "{total}માંથી {n}",
-  "@litQuizProgress": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}},
+  "@litQuizProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "litQuizRight": "સાચું!",
   "litQuizWrong": "જવાબ: {name}",
-  "@litQuizWrong": {"placeholders": {"name": {"type": "String"}}},
+  "@litQuizWrong": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "litQuizNext": "આગળ",
   "litQuizDone": "પૂરું!",
   "litQuizScore": "{total}માંથી {n} સાચા",
-  "@litQuizScore": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}},
+  "@litQuizScore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "litQuizAgain": "ફરી રમો",
   "litQuizTooFew": "રમત માટે હજી પૂરતા સર્જકો નથી.",
   "litQuizOpen": "કૃતિ વિશે વાંચો",
@@ -1479,13 +2250,31 @@
   "festHeroTitle": "ગુજરાતના તહેવારો",
   "festHeroBody": "તિથિએ તિથિએ ઉત્સવ: પતંગથી ગરબા, રથથી લોકમેળા સુધી — ગુજરાતનું આખું વર્ષ એક જ પાને.",
   "festStatCount": "{n, plural, =0{{n} તહેવાર} =1{1 તહેવાર} other{{n} તહેવાર}}",
-  "@festStatCount": {"placeholders": {"n": {"type": "int"}}},
+  "@festStatCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "festStatFairs": "{n, plural, =0{{n} મેળા} =1{1 મેળો} other{{n} મેળા}}",
-  "@festStatFairs": {"placeholders": {"n": {"type": "int"}}},
+  "@festStatFairs": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "festNextTitle": "આગળ આવી રહ્યું છે",
   "festNowTitle": "આ દિવસોના તહેવારો",
   "festNowBody": "{month}માં સામાન્ય રીતે આવતા તહેવારો",
-  "@festNowBody": {"placeholders": {"month": {"type": "String"}}},
+  "@festNowBody": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "festYearTitle": "ગુજરાતી વર્ષનું ચક્ર",
   "festYearBody": "વર્ષ કારતક સુદ એકમે, દિવાળીના બીજા દિવસે, શરૂ થાય છે. બાર મહિના, છ ઋતુ: મહિનો પસંદ કરો.",
   "festMonthEmpty": "આ મહિનાના તહેવારો હજી ઉમેરાયા નથી.",
@@ -1575,27 +2364,66 @@
   "festQuizBody": "તહેવાર જુઓ, ગુજરાતી મહિનો ઓળખો.",
   "festQuizStart": "રમો",
   "festQuizQuestion": "{name} કયા ગુજરાતી મહિનામાં આવે?",
-  "@festQuizQuestion": {"placeholders": {"name": {"type": "String"}}},
+  "@festQuizQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "festQuizRight": "સાચું!",
   "festQuizWrong": "એ તો {month}માં આવે.",
-  "@festQuizWrong": {"placeholders": {"month": {"type": "String"}}},
+  "@festQuizWrong": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "festQuizNext": "આગળ",
   "festQuizScore": "{right} / {total} સાચા",
-  "@festQuizScore": {"placeholders": {"right": {"type": "int"}, "total": {"type": "int"}}},
+  "@festQuizScore": {
+    "placeholders": {
+      "right": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "festQuizAgain": "ફરી રમો",
   "festQuizDone": "શાબાશ! હવે તમે ગુજરાતી પંચાંગ જાણો છો.",
   "festNowMark": "હાલ",
   "herHeroTitle": "ગુજરાતનો વારસો",
   "herHeroBody": "હડપ્પાનાં નગરોથી સોલંકી મંદિરો, સલ્તનતની મસ્જિદો, રજવાડાંના મહેલો અને ગાંધીજીના આશ્રમ સુધી: પાંચ હજાર વર્ષ, પથ્થરે પથ્થરે.",
   "herStatSites": "{n, plural, =0{{n} સ્થળ} =1{1 સ્થળ} other{{n} સ્થળ}}",
-  "@herStatSites": {"placeholders": {"n": {"type": "int"}}},
+  "@herStatSites": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "herStatUnesco": "{n, plural, =0{{n} વિશ્વ વારસો} =1{1 વિશ્વ વારસો} other{{n} વિશ્વ વારસા}}",
-  "@herStatUnesco": {"placeholders": {"n": {"type": "int"}}},
+  "@herStatUnesco": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "herSearchHint": "વાવ, કિલ્લો, મંદિર કે શહેર શોધો",
   "herUnescoTitle": "યુનેસ્કો વિશ્વ વારસો",
   "herUnescoBody": "આખી દુનિયા માટે સાચવવા જેવાં ગુજરાતનાં સ્થળ.",
   "herUnescoSince": "યાદીમાં {year}થી",
-  "@herUnescoSince": {"placeholders": {"year": {"type": "String"}}},
+  "@herUnescoSince": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "herTimeTitle": "સમયની સફર",
   "herTimeBody": "યુગ પસંદ કરો: એ સમયે બંધાયેલાં સ્થળ ખૂલશે.",
   "herKindsTitle": "શું જોવું છે?",
@@ -1605,7 +2433,13 @@
   "herFactNext": "બીજી વાત",
   "herOldestTitle": "સૌથી જૂનાં",
   "herYearsOld": "{n} વર્ષ જૂનું",
-  "@herYearsOld": {"placeholders": {"n": {"type": "String"}}},
+  "@herYearsOld": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "herAll": "બધાં સ્થળ",
   "herSeeAll": "બધું જુઓ",
   "herEmptyTitle": "વારસાનાં પાનાં તૈયાર થઈ રહ્યાં છે",
@@ -1623,13 +2457,34 @@
   "herQuizBody": "સ્થળ જુઓ, એનું શહેર ઓળખો.",
   "herQuizStart": "રમો",
   "herQuizQuestion": "{name} ક્યાં છે?",
-  "@herQuizQuestion": {"placeholders": {"name": {"type": "String"}}},
+  "@herQuizQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "herQuizRight": "સાચું!",
   "herQuizWrong": "એ તો {city}માં છે.",
-  "@herQuizWrong": {"placeholders": {"city": {"type": "String"}}},
+  "@herQuizWrong": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
   "herQuizNext": "આગળ",
   "herQuizScore": "{right} / {total} સાચા",
-  "@herQuizScore": {"placeholders": {"right": {"type": "int"}, "total": {"type": "int"}}},
+  "@herQuizScore": {
+    "placeholders": {
+      "right": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "herQuizAgain": "ફરી રમો",
   "herQuizDone": "શાબાશ! તમે ગુજરાતનો વારસો ઓળખો છો.",
   "herKindArchaeological": "પુરાતત્ત્વ સ્થળ",
@@ -1686,16 +2541,34 @@
   "herSameEra": "એ જ યુગનો બીજો વારસો",
   "herNearby": "નજીકનો વારસો",
   "herKm": "{n} કિ.મી.",
-  "@herKm": {"placeholders": {"n": {"type": "String"}}},
+  "@herKm": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "herMapTitle": "નકશા પર વારસો",
   "herMapBody": "ટપકું દબાવો: સ્થળ ખૂલશે.",
   "herDirections": "રસ્તો જુઓ",
   "plHeroTitle": "ગુજરાત, સ્થળે સ્થળે",
   "plHeroBody": "કચ્છના સફેદ રણથી ડાંગનાં જંગલો, ગીરના સાવજથી સાગરકાંઠાનાં બંદરો અને ડુંગરે બેઠેલી માતાજી સુધી: ક્યાં જવું, ક્યારે જવું, કેવી રીતે પહોંચવું.",
   "plStatPlaces": "{n, plural, =0{{n} સ્થળ} =1{1 સ્થળ} other{{n} સ્થળ}}",
-  "@plStatPlaces": {"placeholders": {"n": {"type": "int"}}},
+  "@plStatPlaces": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "plStatDistricts": "{n, plural, =0{{n} જિલ્લા} =1{1 જિલ્લો} other{{n} જિલ્લા}}",
-  "@plStatDistricts": {"placeholders": {"n": {"type": "int"}}},
+  "@plStatDistricts": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "plSearchHint": "દરિયો, ડુંગર, મંદિર, શહેર કે જિલ્લો શોધો",
   "plAll": "બધાં સ્થળ",
   "plKindsTitle": "મન શું કહે છે?",
@@ -1705,7 +2578,13 @@
   "plMonthNone": "આ મહિના માટે હજી કોઈ સ્થળની નોંધ નથી.",
   "plNow": "હમણાં",
   "plGoodInTitle": "{month}માં જવા જેવાં",
-  "@plGoodInTitle": {"placeholders": {"month": {"type": "String"}}},
+  "@plGoodInTitle": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "plWondersTitle": "ગુજરાતનાં અજાયબ સ્થળ",
   "plWondersBody": "જીવનમાં એક વાર તો જોવાં જ જોઈએ.",
   "plBadgesTitle": "ઓળખ અને સન્માન",
@@ -1733,9 +2612,21 @@
   "plQuizTitle": "કયો જિલ્લો?",
   "plQuizBody": "સ્થળ જુઓ, એનો જિલ્લો ઓળખો.",
   "plQuizQuestion": "{name} કયા જિલ્લામાં છે?",
-  "@plQuizQuestion": {"placeholders": {"name": {"type": "String"}}},
+  "@plQuizQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "plQuizWrong": "એ તો {city} જિલ્લામાં છે.",
-  "@plQuizWrong": {"placeholders": {"city": {"type": "String"}}},
+  "@plQuizWrong": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
   "plQuizDone": "શાબાશ! તમે ગુજરાતને ઓળખો છો.",
   "plKindBeach": "દરિયાકાંઠા",
   "plKindIsland": "બેટ",
@@ -1789,13 +2680,31 @@
   "plFactHeight": "ઊંચાઈ",
   "plFactArea": "વિસ્તાર",
   "plMetres": "દરિયાની સપાટીથી {n} મીટર",
-  "@plMetres": {"placeholders": {"n": {"type": "String"}}},
+  "@plMetres": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "plSqKm": "{n} ચો. કિ.મી.",
-  "@plSqKm": {"placeholders": {"n": {"type": "String"}}},
+  "@plSqKm": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "plBestMonths": "જવાનો સારો સમય",
   "plBestNowYes": "અત્યારે જવાનો સારો સમય છે",
   "plBestMonthsSaid": "જવાનો સારો સમય: {months}",
-  "@plBestMonthsSaid": {"placeholders": {"months": {"type": "String"}}},
+  "@plBestMonthsSaid": {
+    "placeholders": {
+      "months": {
+        "type": "String"
+      }
+    }
+  },
   "plThingsTitle": "શું કરવું, શું જોવું",
   "plReachTitle": "કેવી રીતે પહોંચવું",
   "plNearby": "નજીકનાં સ્થળ",
@@ -1804,9 +2713,21 @@
   "psHeroTitle": "લોકવાર્તા અને લોકો",
   "psHeroBody": "ઝવેરચંદ મેઘાણીએ ગામડે ગામડે ફરીને ભેગી કરેલી વાતો, આખી ને આખી અને એમના જ શબ્દોમાં; અને ગુજરાતને ઘડનારા લોકો.",
   "psStatTales": "{n, plural, =0{{n} વાતો} =1{1 વાત} other{{n} વાતો}}",
-  "@psStatTales": {"placeholders": {"n": {"type": "int"}}},
+  "@psStatTales": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psStatPeople": "{n, plural, =0{{n} વ્યક્તિ} =1{1 વ્યક્તિ} other{{n} વ્યક્તિ}}",
-  "@psStatPeople": {"placeholders": {"n": {"type": "int"}}},
+  "@psStatPeople": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psSearchHint": "વાર્તા કે વ્યક્તિનું નામ શોધો",
   "psAllTales": "બધી વાતો",
   "psAllPeople": "બધા લોકો",
@@ -1814,22 +2735,46 @@
   "psEmptyBody": "દરેક વાત મૂળ પુસ્તક સાથે અને દરેક વ્યક્તિ સ્રોત સાથે ચકાસીને ઉમેરાય છે. થોડા સમય પછી ફરી જુઓ.",
   "psContinueTitle": "વાંચવાનું ચાલુ રાખો",
   "psPercentRead": "{p}% વાંચ્યું",
-  "@psPercentRead": {"placeholders": {"p": {"type": "int"}}},
+  "@psPercentRead": {
+    "placeholders": {
+      "p": {
+        "type": "int"
+      }
+    }
+  },
   "psTaleOfDayTitle": "આજની વાત",
   "psTaleOfDayBody": "રોજ એક નવી વાત, મેઘાણીની પોથીમાંથી.",
   "psRead": "વાંચો",
   "psReadAgain": "ફરી વાંચો",
   "psMinutes": "{n, plural, =1{1 મિનિટ} other{{n} મિનિટ}}",
-  "@psMinutes": {"placeholders": {"n": {"type": "int"}}},
+  "@psMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psBooksTitle": "વાતોના ભંડાર",
   "psBooksBody": "પોથી ખોલો: અંદરની દરેક વાત, પુસ્તકના પોતાના ક્રમમાં.",
   "psBookTales": "{n, plural, =1{1 વાત} other{{n} વાતો}}",
-  "@psBookTales": {"placeholders": {"n": {"type": "int"}}},
+  "@psBookTales": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psShortTitle": "ટૂંકી વાતો",
   "psShortBody": "પાંચ મિનિટ કે એથી ઓછામાં પૂરી થાય એવી.",
   "psFinishedTitle": "તમે વાંચેલી",
   "psFinishedCount": "{n, plural, =1{1 વાત પૂરી વાંચી} other{{n} વાતો પૂરી વાંચી}}",
-  "@psFinishedCount": {"placeholders": {"n": {"type": "int"}}},
+  "@psFinishedCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psPeopleTitle": "ગુજરાતના લોકો",
   "psPeopleBody": "રાજા અને સંત, વીર અને વૈજ્ઞાનિક: જેમનાં નામ ગુજરાત હજી યાદ કરે છે.",
   "psPersonOfDayTitle": "આજનું વ્યક્તિત્વ",
@@ -1850,7 +2795,13 @@
   "psAgesTitle": "સદીએ સદીએ",
   "psAgesBody": "મણકો દબાવો: એ સદીમાં જન્મેલા લોકો દેખાશે.",
   "psCentury": "{n}મી સદી",
-  "@psCentury": {"placeholders": {"n": {"type": "String"}}},
+  "@psCentury": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "psRegionsTitle": "પ્રદેશ પ્રમાણે",
   "psLegendBadge": "લોકકથાનું પાત્ર",
   "psSuggestTitle": "કોઈ વાત કે વ્યક્તિ બાકી છે?",
@@ -1858,16 +2809,49 @@
   "psQuizTitle": "હું કોણ?",
   "psQuizBody": "સંકેતો વાંચો ને નામ ઓળખો.",
   "psClueBorn": "જન્મ: {year}",
-  "@psClueBorn": {"placeholders": {"year": {"type": "String"}}},
+  "@psClueBorn": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "psClueBornIn": "જન્મસ્થળ: {place}",
-  "@psClueBornIn": {"placeholders": {"place": {"type": "String"}}},
+  "@psClueBornIn": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
   "psClueRoles": "યાદ કરીએ: {roles}",
-  "@psClueRoles": {"placeholders": {"roles": {"type": "String"}}},
+  "@psClueRoles": {
+    "placeholders": {
+      "roles": {
+        "type": "String"
+      }
+    }
+  },
   "psQuizRight": "સાચું!",
   "psQuizWrong": "આ તો {name} હતા.",
-  "@psQuizWrong": {"placeholders": {"name": {"type": "String"}}},
+  "@psQuizWrong": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "psQuizScore": "{score} / {total} સાચા",
-  "@psQuizScore": {"placeholders": {"score": {"type": "int"}, "total": {"type": "int"}}},
+  "@psQuizScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "psQuizNext": "આગળ",
   "psQuizAgain": "ફરી રમો",
   "psQuizOpen": "એમના વિશે વાંચો",
@@ -1887,7 +2871,13 @@
   "psReaderOpenSource": "મૂળ પાનું જુઓ",
   "psReaderChapters": "પ્રકરણો",
   "psReaderChapterN": "પ્રકરણ {n}",
-  "@psReaderChapterN": {"placeholders": {"n": {"type": "int"}}},
+  "@psReaderChapterN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psReaderBigger": "અક્ષર મોટા",
   "psReaderSmaller": "અક્ષર નાના",
   "psReaderNext": "આગળની વાત",
@@ -1902,7 +2892,13 @@
   "psFactRoles": "યાદ કરીએ",
   "psFactRegion": "પ્રદેશ",
   "psFactLived": "{n} વર્ષ",
-  "@psFactLived": {"placeholders": {"n": {"type": "int"}}},
+  "@psFactLived": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psFactLife": "આયુષ્ય",
   "psFactBookBy": "ભેગી કરનાર",
   "psFactBookYear": "પ્રથમ આવૃત્તિ",
@@ -1910,7 +2906,13 @@
   "psFactBookTales": "વાતો",
   "psFactBookTime": "વાંચવાનો સમય",
   "psHours": "આશરે {n} કલાક",
-  "@psHours": {"placeholders": {"n": {"type": "String"}}},
+  "@psHours": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "psWorksTitle": "શું કર્યું",
   "psFactsTitle": "જાણવા જેવું",
   "psLegendsTitle": "લોકમુખે ચાલતી વાતો",
@@ -1978,17 +2980,53 @@
   "lpLinks": "આની સાથે જોડાયેલું",
   "lpSameRegion": "આ જ પ્રદેશની બીજી વસ્તુઓ",
   "lpSameKind": "આ જ પ્રકારની બીજી વસ્તુઓ",
-  "@lpGiSince": {"placeholders": {"year": {"type": "String"}}},
+  "@lpGiSince": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "lpGiNumber": "GI નં. {number}",
-  "@lpGiNumber": {"placeholders": {"number": {"type": "String"}}},
+  "@lpGiNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
   "lpSeasonTitle": "{month}માં મળે",
-  "@lpSeasonTitle": {"placeholders": {"month": {"type": "String"}}},
+  "@lpSeasonTitle": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "lpQuizQuestion": "{name} ક્યાં બને છે?",
-  "@lpQuizQuestion": {"placeholders": {"name": {"type": "String"}}},
+  "@lpQuizQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "lpStatProducts": "{count, plural, other{{count} વસ્તુઓ}}",
-  "@lpStatProducts": {"placeholders": {"count": {"type": "int"}}},
+  "@lpStatProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "lpStatGi": "{count, plural, other{{count} GI}}",
-  "@lpStatGi": {"placeholders": {"count": {"type": "int"}}},
+  "@lpStatGi": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopTitle": "હાટ બજાર",
   "shopHeroTitle": "કારીગરો પાસેથી સીધું",
   "shopHeroBody": "દરેક વસ્તુ ગુજરાતના કોઈ કારીગરે હાથે બનાવી છે. કિંમત તેમણે નક્કી કરી છે અને પૈસા સીધા તેમને જાય છે.",
@@ -2009,31 +3047,61 @@
   "shopSoldOut": "વેચાઈ ગયું",
   "shopNotForSale": "હમણાં વેચાણમાં નથી",
   "shopOnlyLeft": "ફક્ત {count} બાકી",
-  "@shopOnlyLeft": {"placeholders": {"count": {"type": "String"}}},
+  "@shopOnlyLeft": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "shopInStock": "સ્ટોકમાં છે",
   "shopMadeToOrder": "ઓર્ડર પર બને છે",
   "shopQty": "સંખ્યા",
   "shopLess": "એક ઓછું",
   "shopMore": "એક વધુ",
   "shopBy": "{name} દ્વારા",
-  "@shopBy": {"placeholders": {"name": {"type": "String"}}},
+  "@shopBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopCartTitle": "મારું કાર્ટ",
   "shopCartTooltip": "કાર્ટ",
   "shopCartEmptyTitle": "કાર્ટ ખાલી છે",
   "shopCartEmptyBody": "હાટ બજારમાં કારીગરોની વસ્તુઓ જુઓ.",
   "shopBrowse": "હાટ બજાર જુઓ",
   "shopFromMaker": "{name} પાસેથી",
-  "@shopFromMaker": {"placeholders": {"name": {"type": "String"}}},
+  "@shopFromMaker": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopOneOrderEach": "દરેક કારીગરનો ઓર્ડર અલગ બને છે, અને પૈસા સીધા તેમને જાય છે.",
   "shopCheckoutMaker": "આ ઓર્ડર આગળ વધારો",
   "shopRemove": "કાઢી નાખો",
   "shopProblemTooMany": "એક ઓર્ડરમાં વધુમાં વધુ {count} જુદી વસ્તુઓ હોઈ શકે.",
-  "@shopProblemTooMany": {"placeholders": {"count": {"type": "String"}}},
+  "@shopProblemTooMany": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "shopProblemUnavailable": "કોઈ વસ્તુ હવે મળતી નથી. તેને કાઢી નાખો.",
   "shopProblemStock": "એટલો સ્ટોક નથી. સંખ્યા ઓછી કરો.",
   "shopProblemClosed": "આ કારીગર હમણાં ઓર્ડર લેતા નથી.",
   "shopMissingItems": "{count, plural, other{{count} વસ્તુ હવે મળતી નથી}}",
-  "@shopMissingItems": {"placeholders": {"count": {"type": "int"}}},
+  "@shopMissingItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopCheckoutTitle": "ઓર્ડર કરો",
   "shopStepAddress": "સરનામું",
   "shopStepPayment": "ચુકવણી",
@@ -2064,7 +3132,13 @@
   "shopNote": "કારીગર માટે નોંધ",
   "shopNoteHint": "માપ, રંગ, ભેટનો સંદેશ…",
   "shopPlaceOrder": "ઓર્ડર કરો · {total}",
-  "@shopPlaceOrder": {"placeholders": {"total": {"type": "String"}}},
+  "@shopPlaceOrder": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
   "shopPlacing": "ઓર્ડર થઈ રહ્યો છે…",
   "shopPlaceFailed": "ઓર્ડર થઈ શક્યો નહીં. કિંમત કે સ્ટોક બદલાયો હોય; કાર્ટ ફરી જુઓ.",
   "shopNext": "આગળ",
@@ -2073,10 +3147,22 @@
   "shopOrdersEmptyTitle": "હજી કોઈ ઓર્ડર નથી",
   "shopOrdersEmptyBody": "કારીગર પાસેથી કંઈ ખરીદશો ત્યારે તે અહીં દેખાશે.",
   "shopOrderTitle": "ઓર્ડર {id}",
-  "@shopOrderTitle": {"placeholders": {"id": {"type": "String"}}},
+  "@shopOrderTitle": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
   "shopOrderPlacedTitle": "ઓર્ડર થઈ ગયો!",
   "shopOrderPlacedBody": "{name}ને તમારો ઓર્ડર મળ્યો છે. દરેક પગલું અહીં દેખાશે.",
-  "@shopOrderPlacedBody": {"placeholders": {"name": {"type": "String"}}},
+  "@shopOrderPlacedBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopStatusPlaced": "ઓર્ડર થયો",
   "shopStatusConfirmed": "કારીગરે સ્વીકાર્યો",
   "shopStatusPacked": "પેક થયો",
@@ -2089,9 +3175,21 @@
   "shopPaymentRefunded": "પૈસા પાછા આપ્યા",
   "shopPaymentCodDue": "પાર્સલ મળે ત્યારે ચૂકવવાનું",
   "shopPayNowTitle": "{amount} ચૂકવો",
-  "@shopPayNowTitle": {"placeholders": {"amount": {"type": "String"}}},
+  "@shopPayNowTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "shopPayNowBody": "પૈસા સીધા {name}ના UPI ખાતામાં જશે. ચૂકવ્યા પછી UPI રેફરન્સ નંબર (UTR) અહીં લખો.",
-  "@shopPayNowBody": {"placeholders": {"name": {"type": "String"}}},
+  "@shopPayNowBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopOpenUpi": "UPI એપ ખોલો",
   "shopCopyUpi": "UPI ID કૉપિ કરો",
   "shopCopied": "કૉપિ થયું",
@@ -2113,9 +3211,21 @@
   "shopMakerNote": "કારીગરની નોંધ",
   "shopYourNote": "તમારી નોંધ",
   "shopPlacedOn": "{date}એ ઓર્ડર કર્યો",
-  "@shopPlacedOn": {"placeholders": {"date": {"type": "String"}}},
+  "@shopPlacedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "shopPieces": "{count, plural, other{{count} વસ્તુ}}",
-  "@shopPieces": {"placeholders": {"count": {"type": "int"}}},
+  "@shopPieces": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopMethodUpi": "UPI",
   "shopMethodCod": "ડિલિવરી વખતે રોકડ",
   "shopSafeTitle": "ભરોસાની ખરીદી",
@@ -2136,11 +3246,29 @@
   "shopDirections": "રસ્તો બતાવો",
   "shopSeeMaker": "કારીગરનું પાનું",
   "shopGenerations": "{count} પેઢીથી",
-  "@shopGenerations": {"placeholders": {"count": {"type": "String"}}},
+  "@shopGenerations": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "shopYearsActive": "{count} વર્ષથી",
-  "@shopYearsActive": {"placeholders": {"count": {"type": "String"}}},
+  "@shopYearsActive": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "shopLanguages": "બોલે છે: {langs}",
-  "@shopLanguages": {"placeholders": {"langs": {"type": "String"}}},
+  "@shopLanguages": {
+    "placeholders": {
+      "langs": {
+        "type": "String"
+      }
+    }
+  },
   "shopMoreFromMaker": "આ કારીગરની બીજી વસ્તુઓ",
   "shopContactHint": "મળવા જતાં પહેલાં ફોન કે સંદેશાથી સમય નક્કી કરો.",
   "savedChestTitle": "મારો પટારો",
@@ -2155,23 +3283,59 @@
   "savedMine": "મારું બીજું બધું",
   "savedNoMatch": "આ શોધમાં કંઈ મળ્યું નહીં",
   "savedOn": "{date}એ સાચવ્યું",
-  "@savedOn": {"placeholders": {"date": {"type": "String"}}},
+  "@savedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "savedExplore": "શોધ શરૂ કરો",
   "savedSwipeHint": "કાઢવા માટે ડાબે સરકાવો",
   "savedKindsCount": "{count, plural, other{{count} પ્રકાર}}",
-  "@savedKindsCount": {"placeholders": {"count": {"type": "int"}}},
+  "@savedKindsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopBarFrom": "₹{price}થી",
-  "@shopBarFrom": {"placeholders": {"price": {"type": "String"}}},
+  "@shopBarFrom": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
   "shopBarMakers": "{count, plural, =1{૧ કારીગર વેચે છે} other{{count} કારીગરો વેચે છે}}",
-  "@shopBarMakers": {"placeholders": {"count": {"type": "int"}}},
+  "@shopBarMakers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopBarNotYet": "હજી વેચાણમાં નથી",
   "shopBarNotYetBody": "કહો કે તમારે જોઈએ છે, અમે કારીગર શોધીશું.",
   "shopWantIt": "મારે ખરીદવું છે",
   "shopIMakeIt": "હું આ બનાવું છું",
   "shopWantText": "મારે {name} ખરીદવું છે. કોઈ કારીગર એપમાં વેચે તો મને ગમશે.",
-  "@shopWantText": {"placeholders": {"name": {"type": "String"}}},
+  "@shopWantText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopMakeText": "હું {name} બનાવું છું અને ગુજરાત સફરમાં વેચવા માંગું છું. મારું નામ અને ગામ:",
-  "@shopMakeText": {"placeholders": {"name": {"type": "String"}}},
+  "@shopMakeText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopChooseTitle": "કારીગર પસંદ કરો",
   "shopChooseBody": "દરેક કારીગરે પોતાની કિંમત નક્કી કરી છે.",
   "shopSellHereTitle": "તમે કારીગર છો?",
@@ -2181,7 +3345,13 @@
   "bzTitle": "હાટ બજાર",
   "bzByCraft": "કળા પ્રમાણે ખરીદો",
   "bzItems": "{count, plural, =0{કોઈ વસ્તુ નથી} =1{૧ વસ્તુ} other{{count} વસ્તુઓ}}",
-  "@bzItems": {"placeholders": {"count": {"type": "int"}}},
+  "@bzItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "bzSort": "ક્રમ",
   "bzFilter": "ગાળો",
   "bzSortRelevance": "ભલામણ",
@@ -2205,7 +3375,13 @@
   "bzSeeAll": "બધું જુઓ",
   "bzOnCraftTitle": "હાટ બજારમાં",
   "bzOnCraftSome": "{count, plural, =1{આ કળાની ૧ વસ્તુ વેચાણમાં છે} other{આ કળાની {count} વસ્તુઓ વેચાણમાં છે}}",
-  "@bzOnCraftSome": {"placeholders": {"count": {"type": "int"}}},
+  "@bzOnCraftSome": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "bzOnCraftNone": "આ કળાના કારીગરોની વસ્તુઓ જોડાશે ત્યારે હાટ બજારમાં મળશે.",
   "bzOpen": "હાટ બજાર ખોલો",
   "bzElsewhere": "કારીગરની દુકાને",
@@ -2225,19 +3401,55 @@
   "regionSpeechTitle": "ભાષા અને બોલી",
   "regionDistrictsTitle": "જિલ્લા",
   "regionDistrictHq": "મુખ્ય મથક: {hq}",
-  "@regionDistrictHq": {"placeholders": {"hq": {"type": "String"}}},
+  "@regionDistrictHq": {
+    "placeholders": {
+      "hq": {
+        "type": "String"
+      }
+    }
+  },
   "regionDistrictFormed": "રચના: {date}",
-  "@regionDistrictFormed": {"placeholders": {"date": {"type": "String"}}},
+  "@regionDistrictFormed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "regionDistrictArea": "વિસ્તાર: {area} ચો. કિ.મી.",
-  "@regionDistrictArea": {"placeholders": {"area": {"type": "String"}}},
+  "@regionDistrictArea": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
   "regionDistrictPeople": "વસ્તી: {people} (૨૦૧૧ની વસ્તી ગણતરી)",
-  "@regionDistrictPeople": {"placeholders": {"people": {"type": "String"}}},
+  "@regionDistrictPeople": {
+    "placeholders": {
+      "people": {
+        "type": "String"
+      }
+    }
+  },
   "regionCensusNote": "વિસ્તાર અને વસ્તી ૨૦૧૧ની વસ્તી ગણતરીના છે, જે છેલ્લી સંપૂર્ણ ગણતરી છે. જેમાંથી પછી નવો જિલ્લો બન્યો તેવા જિલ્લાના આંકડા બતાવ્યા નથી, કારણ કે સ્ત્રોતો તેમનું જૂનું, મોટું કદ જ આપે છે.",
   "regionInAppTitle": "ગુજરાત સફરમાં {region}",
-  "@regionInAppTitle": {"placeholders": {"region": {"type": "String"}}},
+  "@regionInAppTitle": {
+    "placeholders": {
+      "region": {
+        "type": "String"
+      }
+    }
+  },
   "regionShelfPeople": "વ્યક્તિઓ",
   "regionShelfCount": "{count, plural, =1{1} other{{count}}}",
-  "@regionShelfCount": {"placeholders": {"count": {"type": "int"}}},
+  "@regionShelfCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "regionFactsTitle": "શું તમે જાણો છો?",
   "yatraTitle": "યાત્રા",
   "yatraSubtitle": "ગુજરાતમાં ક્યાં જવું તે નક્કી કરો, અને તમારી મુસાફરી સાચવો.",
@@ -2249,27 +3461,63 @@
   "yatraBrowsePlaces": "સ્થળો જુઓ",
   "yatraNextTrip": "આગલી યાત્રા",
   "yatraMyTrips": "{count, plural, =1{મારી યાત્રા} other{મારી યાત્રાઓ ({count})}}",
-  "@yatraMyTrips": {"placeholders": {"count": {"type": "int"}}},
+  "@yatraMyTrips": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "yatraAllTrips": "બધી યાત્રાઓ",
   "yatraThisMonth": "આ મહિને ગુજરાતમાં",
   "yatraAllFestivals": "બધા તહેવાર",
   "yatraThisMonthNote": "આ મહિને અને આવતા મહિને આવતા મેળા અને તહેવાર. તિથિ પ્રમાણેના તહેવારોની તારીખ દર વર્ષે બદલાય છે.",
   "yatraWishTripName": "મારી જવાની યાદી",
   "yatraWantTitle": "{count, plural, =0{જ્યાં જવું છે} other{જ્યાં જવું છે ({count})}}",
-  "@yatraWantTitle": {"placeholders": {"count": {"type": "int"}}},
+  "@yatraWantTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "yatraWantEmpty": "કોઈ પણ સ્થળ કે વારસાના પાના પર “જવું છે” દબાવો, તે અહીં આવશે.",
   "yatraWantNote": "મુલાકાત લીધા પછી સ્થળ પર “મેં અહીં મુલાકાત લીધી છે” દબાવો, એટલે તે ડાયરીમાં જશે.",
   "yatraWantRemove": "યાદીમાંથી કાઢો",
   "yatraWantMakeTrip": "આ યાદીમાંથી યાત્રા બનાવો",
   "yatraBeenTitle": "{count, plural, =0{જ્યાં ગયા છો} other{જ્યાં ગયા છો ({count})}}",
-  "@yatraBeenTitle": {"placeholders": {"count": {"type": "int"}}},
+  "@yatraBeenTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "yatraBeenRegions": "{total}માંથી {done} પ્રદેશમાં મુલાકાત",
-  "@yatraBeenRegions": {"placeholders": {"done": {"type": "int"}, "total": {"type": "int"}}},
+  "@yatraBeenRegions": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "yatraMapNote": "હાથે બનાવેલો કલાત્મક નકશો: આકાર અને સરહદો અંદાજે છે, માપસર નથી. જ્યાં તમે ગયા છો તે પ્રદેશો દોરાથી જોડાય છે. પ્રદેશ જોવા તેને દબાવો.",
   "yatraBeenEmpty": "પ્રવાસમાં કોઈ સ્થળ જુઓ ત્યારે તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો. અહીં તમારી ડાયરી બનશે: પોતાનો ફોટો અને નોંધ ઉમેરી શકશો, અને પાસપોર્ટમાં સિક્કો લાગશે.",
   "yatraDiaryOpen": "ડાયરી ખોલો",
   "yatraHomeStats": "{trips, plural, =0{હજી કોઈ યાત્રા નથી} =1{1 યાત્રા} other{{trips} યાત્રાઓ}} · {visits, plural, =0{હજી કોઈ મુલાકાત નથી} other{{visits} સ્થળોની મુલાકાત}}",
-  "@yatraHomeStats": {"placeholders": {"trips": {"type": "int"}, "visits": {"type": "int"}}},
+  "@yatraHomeStats": {
+    "placeholders": {
+      "trips": {
+        "type": "int"
+      },
+      "visits": {
+        "type": "int"
+      }
+    }
+  },
   "profileStatTrips": "યાત્રા",
   "yatraDiaryNoPhoto": "ફોટો ઉમેરાયો નહીં",
   "yatraDiarySaved": "ડાયરીમાં સાચવ્યું",
@@ -2287,14 +3535,32 @@
   "yatraDiaryOpenPlace": "સ્થળનું પાનું",
   "yatraDiaryPrivacy": "ફોટો ફક્ત આ ફોનમાં રહે છે અને ક્યાંય મોકલાતો નથી.",
   "yatraWantFull": "યાદી ભરાઈ ગઈ છે ({count} સ્થળ). કોઈ સ્થળ કાઢીને ફરી પ્રયત્ન કરો.",
-  "@yatraWantFull": {"placeholders": {"count": {"type": "int"}}},
+  "@yatraWantFull": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "yatraWantRemoved": "“જવું છે” યાદીમાંથી કાઢ્યું",
   "yatraWantAdded": "“જવું છે” યાદીમાં ઉમેર્યું. યાત્રા ટૅબમાં જુઓ.",
   "yatraWantOn": "જવું છે ✓",
   "yatraWantMark": "જવું છે",
   "passportEntryVisits": "જ્યાં ગયા છો તે દરેક સ્થળનો સિક્કો",
   "passportShareVisits": "મારો ગુજરાત સફર પાસપોર્ટ: {visits} સ્થળોની મુલાકાત, 6માંથી {regions} પ્રદેશમાં. {names}",
-  "@passportShareVisits": {"placeholders": {"visits": {"type": "int"}, "regions": {"type": "int"}, "names": {"type": "String"}}},
+  "@passportShareVisits": {
+    "placeholders": {
+      "visits": {
+        "type": "int"
+      },
+      "regions": {
+        "type": "int"
+      },
+      "names": {
+        "type": "String"
+      }
+    }
+  },
   "passportEmptyVisits": "પાસપોર્ટ હજી ખાલી છે. ગુજરાતમાં કોઈ સ્થળની મુલાકાત લો અને તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો: પહેલો સિક્કો લાગશે.",
   "passportPlanYatra": "યાત્રા ગોઠવો",
   "passportNoteVisits": "દરેક સિક્કો એક સાચી મુલાકાત છે: ફક્ત “મેં અહીં મુલાકાત લીધી છે” દબાવેલાં સ્થળો. એપમાં પાનાં ખોલવાથી સિક્કો મળતો નથી. પ્રદેશનો વિઝા ત્યાંની પહેલી મુલાકાતના દિવસે લાગે છે.",
@@ -2302,21 +3568,74 @@
   "msTwentyFiveVisits": "25 સ્થળોની મુલાકાત",
   "msThreeVisitRegions": "3 પ્રદેશમાં મુલાકાત",
   "msAllVisitRegions": "આખું ગુજરાત: 6 પ્રદેશમાં મુલાકાત",
-
   "checksTitle": "જતાં પહેલાં",
   "checksWarnings": "{n, plural, =1{1 ચેતવણી} other{{n} ચેતવણી}}",
-  "@checksWarnings": {"placeholders": {"n": {"type": "int"}}},
+  "@checksWarnings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "checksAllFine": "આ તારીખો માટે ચેતવવા જેવું કંઈ દેખાયું નથી.",
   "checksNote": "આ ચકાસણી સ્થળોનાં પાનાં, નકશા પરનાં બિંદુઓ અને તારીખો પરથી થાય છે. સમય, ફી અને નિયમો જતાં પહેલાં સત્તાવાર જગ્યાએ તપાસી લો.",
   "checkNoDates": "યાત્રાની તારીખો નક્કી કરો, તો ઋતુ, બંધ રહેવાના દિવસો અને રસ્તામાં આવતા તહેવારો પણ ચકાસી શકાશે.",
   "checkClosed": "{stop} દિવસ {day}એ બંધ રહેશે: દર વર્ષે {from}થી {to} સુધી બંધ રહે છે.",
-  "@checkClosed": {"placeholders": {"stop": {"type": "String"}, "day": {"type": "int"}, "from": {"type": "String"}, "to": {"type": "String"}}},
+  "@checkClosed": {
+    "placeholders": {
+      "stop": {
+        "type": "String"
+      },
+      "day": {
+        "type": "int"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
   "checkOffSeason": "{stop} જોવા માટે સારા મહિના {months} છે; દિવસ {day} તેની બહાર આવે છે.",
-  "@checkOffSeason": {"placeholders": {"stop": {"type": "String"}, "months": {"type": "String"}, "day": {"type": "int"}}},
+  "@checkOffSeason": {
+    "placeholders": {
+      "stop": {
+        "type": "String"
+      },
+      "months": {
+        "type": "String"
+      },
+      "day": {
+        "type": "int"
+      }
+    }
+  },
   "checkLongDay": "દિવસ {day}માં સીધી લીટીમાં આશરે {km} કિ.મી. થાય છે. રસ્તે અંતર વધારે હોય છે, એટલે વહેલા નીકળો અથવા દિવસ વહેંચી દો.",
-  "@checkLongDay": {"placeholders": {"day": {"type": "int"}, "km": {"type": "int"}}},
+  "@checkLongDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "km": {
+        "type": "int"
+      }
+    }
+  },
   "checkLongHop": "દિવસ {day}થી દિવસ {next} સુધી સીધી લીટીમાં આશરે {km} કિ.મી. છે. મુસાફરી માટે પૂરતો સમય રાખો.",
-  "@checkLongHop": {"placeholders": {"day": {"type": "int"}, "next": {"type": "int"}, "km": {"type": "int"}}},
+  "@checkLongHop": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "next": {
+        "type": "int"
+      },
+      "km": {
+        "type": "int"
+      }
+    }
+  },
   "checkPermitGir": "ગીર સફારી: પરમિટ ફક્ત સત્તાવાર વેબસાઇટ પરથી લો; બુકિંગ ત્રણ મહિના અગાઉથી ખૂલે છે અને જલદી ભરાઈ જાય છે.",
   "checkPermitVelavadar": "વેળાવદર: મુલાકાતની પરમિટ વન વિભાગની સત્તાવાર વેબસાઇટ પરથી લો.",
   "checkPermitRann": "સફેદ રણ: પ્રવેશ પરમિટ જોઈએ છે. ભારતીય નાગરિકો સત્તાવાર વેબસાઇટ પરથી ઓનલાઇન લઈ શકે છે.",
@@ -2325,10 +3644,22 @@
   "checkHeat": "એપ્રિલથી જૂન બહુ ગરમી હોય છે, ખાસ કરીને કચ્છ અને સૌરાષ્ટ્રમાં. બહારની મુલાકાતો વહેલી સવારે અને સાંજે રાખો, અને પાણી સાથે રાખો.",
   "checkMonsoon": "જુલાઈથી સપ્ટેમ્બર ચોમાસું છે: રસ્તા લપસણા થાય છે અને દરિયો તોફાની હોય છે. જતાં પહેલાં રસ્તાની સ્થિતિ તપાસો.",
   "checkFestival": "{name} તમારી તારીખોમાં આવે છે: આસપાસ ભીડ અને ભારે ટ્રાફિકની તૈયારી રાખો.",
-  "@checkFestival": {"placeholders": {"name": {"type": "String"}}},
+  "@checkFestival": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "checkTemples": "રસ્તામાં મંદિરો છે: મર્યાદિત પહેરવેશ રાખો, અને દર્શનનો સમય જતાં પહેલાં તપાસી લો.",
   "tripDayKm": "આશરે {km} કિ.મી.",
-  "@tripDayKm": {"placeholders": {"km": {"type": "int"}}},
+  "@tripDayKm": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
   "kitTitle": "યાત્રાનો સામાન",
   "kitPacking": "સામાન",
   "kitBudget": "ખર્ચ",
@@ -2337,9 +3668,24 @@
   "kitBudgetStart": "ખર્ચ લખો",
   "kitBookingsStart": "PNR સાચવો",
   "kitBookingsCount": "{n, plural, =1{1 બુકિંગ} other{{n} બુકિંગ}}",
-  "@kitBookingsCount": {"placeholders": {"n": {"type": "int"}}},
+  "@kitBookingsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "kitPackedOf": "{total}માંથી {done} સાથે લીધું",
-  "@kitPackedOf": {"placeholders": {"done": {"type": "int"}, "total": {"type": "int"}}},
+  "@kitPackedOf": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "kitPackingIntro": "શું સાથે લેવું તેની યાદી. તૈયાર યાદી યાત્રાના મહિના અને સ્થળો પરથી બને છે; તમે તેમાં ઉમેરી કે કાઢી શકો છો.",
   "kitPackingReadyMade": "તૈયાર યાદી ઉમેરો",
   "kitPackingAddMore": "યાદી ફરી તપાસો",
@@ -2372,26 +3718,74 @@
   "packWalkingShoes": "ચાલવા માટેના મજબૂત બૂટ",
   "kitTotal": "કુલ ખર્ચ",
   "kitPerPerson": "માથાદીઠ {amount}",
-  "@kitPerPerson": {"placeholders": {"amount": {"type": "String"}}},
+  "@kitPerPerson": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "kitPerDay": "રોજના {amount}",
-  "@kitPerDay": {"placeholders": {"amount": {"type": "String"}}},
+  "@kitPerDay": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "kitPeople": "{n, plural, =1{1 વ્યક્તિ} other{{n} વ્યક્તિ}}",
-  "@kitPeople": {"placeholders": {"n": {"type": "int"}}},
+  "@kitPeople": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "kitEditPeople": "સાથીઓ",
   "kitPeopleNote": "દરેક ખર્ચ બધા વચ્ચે સરખે ભાગે વહેંચાય છે.",
   "kitPeopleWarn": "ફક્ત નામ જ લખો. કોઈને કાઢો તો તેમણે ચૂકવેલો ખર્ચ પહેલી વ્યક્તિના નામે જાય છે.",
   "kitMe": "હું",
   "kitPersonN": "વ્યક્તિ {n}",
-  "@kitPersonN": {"placeholders": {"n": {"type": "int"}}},
+  "@kitPersonN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "kitAddPerson": "વ્યક્તિ ઉમેરો",
   "kitPaid": "{amount} ચૂકવ્યા",
-  "@kitPaid": {"placeholders": {"amount": {"type": "String"}}},
+  "@kitPaid": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "kitPaidBy": "{name}એ ચૂકવ્યા",
-  "@kitPaidBy": {"placeholders": {"name": {"type": "String"}}},
+  "@kitPaidBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "kitSettleTitle": "હિસાબ સરખો કરવા",
   "kitSettledUp": "બધાનો હિસાબ સરખો છે.",
   "kitOwes": "{from} → {to}: {amount}",
-  "@kitOwes": {"placeholders": {"from": {"type": "String"}, "to": {"type": "String"}, "amount": {"type": "String"}}},
+  "@kitOwes": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "kitByKind": "શેમાં ખર્ચ થયો",
   "kitNoSpend": "હજી કોઈ ખર્ચ લખ્યો નથી. બસ, રહેવા, જમવા, ટિકિટ અને ખરીદીનો ખર્ચ અહીં લખો.",
   "kitAddSpend": "ખર્ચ ઉમેરો",
@@ -2415,7 +3809,13 @@
   "kitBookingNote": "નોંધ (સમય, સ્થળ)",
   "kitCopyRef": "નંબર કૉપિ કરો",
   "kitCopied": "{ref} કૉપિ થયો",
-  "@kitCopied": {"placeholders": {"ref": {"type": "String"}}},
+  "@kitCopied": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
   "bookBus": "બસ",
   "bookTrain": "ટ્રેન",
   "bookFlight": "ફ્લાઇટ",
@@ -2424,11 +3824,26 @@
   "bookPermit": "પરમિટ",
   "bookOther": "બીજું",
   "todayBadge": "આજે · દિવસ {day}",
-  "@todayBadge": {"placeholders": {"day": {"type": "int"}}},
+  "@todayBadge": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
   "todayOpenTrip": "યાત્રા ખોલો",
   "todayNothing": "આજે કંઈ ગોઠવ્યું નથી.",
   "todaySeenOf": "{total}માંથી {seen} જોયાં",
-  "@todaySeenOf": {"placeholders": {"seen": {"type": "int"}, "total": {"type": "int"}}},
+  "@todaySeenOf": {
+    "placeholders": {
+      "seen": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "todayAllSeen": "આજનું બધું જોઈ લીધું. શાબાશ!",
   "todayNext": "હવે",
   "todayGoNext": "હવે પછીના સ્થળે જાઓ",
@@ -2442,7 +3857,13 @@
   "finderIntro": "કેટલા દિવસ, ક્યાંથી, ક્યારે અને શું ગમે છે તે પસંદ કરો. એપ તૈયાર યાત્રાઓ અને તે મહિને જોવા જેવાં નજીકનાં સ્થળો બતાવશે; ગમે તે પસંદ કરી યાત્રા બનાવો.",
   "finderHowLong": "કેટલા દિવસ",
   "finderDays": "{n, plural, =1{1 દિવસ} other{{n} દિવસ}}",
-  "@finderDays": {"placeholders": {"n": {"type": "int"}}},
+  "@finderDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "finderDaysMore": "5+ દિવસ",
   "finderFrom": "ક્યાંથી",
   "finderAnywhere": "ગમે ત્યાંથી",
@@ -2457,19 +3878,55 @@
   "finderVillages": "ગામ અને સંગ્રહાલય",
   "finderReadyMade": "બંધબેસતી તૈયાર યાત્રાઓ",
   "finderPlaces": "{n, plural, =0{કોઈ સ્થળ નથી} =1{1 સ્થળ} other{{n} સ્થળો}}",
-  "@finderPlaces": {"placeholders": {"n": {"type": "int"}}},
+  "@finderPlaces": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "finderPickHelp": "ગમતાં સ્થળો પર ✓ કરો, પછી નીચેથી યાત્રા બનાવો. શહેર પસંદ કરો તો અંતર પણ દેખાશે.",
   "finderKmNote": "અંતર સીધી લીટીમાં છે; રસ્તે વધારે થાય છે. ગમતાં સ્થળો પર ✓ કરો.",
   "finderNone": "આ પસંદગીમાં કોઈ સ્થળ બંધબેસતું નથી. વધુ દિવસ, બીજો મહિનો કે બીજી પસંદ અજમાવો.",
   "finderKm": "આશરે {km} કિ.મી.",
-  "@finderKm": {"placeholders": {"km": {"type": "int"}}},
+  "@finderKm": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
   "finderPick": "યાત્રામાં લો",
   "finderMakeTrip": "{n} સ્થળો સાથે {days} દિવસની યાત્રા બનાવો",
-  "@finderMakeTrip": {"placeholders": {"n": {"type": "int"}, "days": {"type": "int"}}},
+  "@finderMakeTrip": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "finderTripName": "{days} દિવસની ગુજરાત યાત્રા",
-  "@finderTripName": {"placeholders": {"days": {"type": "int"}}},
+  "@finderTripName": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "finderTripNameFrom": "{city}થી {days} દિવસની યાત્રા",
-  "@finderTripNameFrom": {"placeholders": {"days": {"type": "int"}, "city": {"type": "String"}}},
+  "@finderTripNameFrom": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "city": {
+        "type": "String"
+      }
+    }
+  },
   "qrShowMenu": "QR કોડથી મોકલો",
   "qrShowTitle": "આ યાત્રા બીજા ફોનમાં લો",
   "qrShowHelp": "બીજા ફોનમાં ગુજરાત સફર ખોલો: યાત્રા → યાત્રા સ્કેન કરો. ફક્ત દિવસો અને સ્થળો જાય છે; નોંધો, ખર્ચ અને બુકિંગ આ ફોનમાં જ રહે છે.",
@@ -2480,37 +3937,138 @@
   "qrNotATrip": "આ ગુજરાત સફરની યાત્રાનો કોડ નથી.",
   "qrCameraFailed": "કૅમેરા ખોલી ન શકાયો. ફોનના સેટિંગ્સમાં કૅમેરાની પરવાનગી આપો.",
   "qrFoundSummary": "{days} દિવસ · {stops} સ્થળો",
-  "@qrFoundSummary": {"placeholders": {"days": {"type": "int"}, "stops": {"type": "int"}}},
+  "@qrFoundSummary": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "stops": {
+        "type": "int"
+      }
+    }
+  },
   "qrSave": "મારી યાત્રાઓમાં ઉમેરો",
   "remindTitle": "યાદ અપાવો",
   "remindBody": "યાત્રાના 3 દિવસ પહેલાં અને આગલી સાંજે, અને સાચવેલા મેળા-તહેવારના 2 દિવસ પહેલાં ફોન યાદ અપાવશે.",
   "remindRefused": "ફોને સૂચનાઓની પરવાનગી ન આપી. ફોનના સેટિંગ્સમાં ગુજરાત સફર માટે સૂચનાઓ ચાલુ કરો.",
   "remindTripSoonTitle": "3 દિવસમાં: {title}",
-  "@remindTripSoonTitle": {"placeholders": {"title": {"type": "String"}}},
+  "@remindTripSoonTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "remindTripSoonBody": "સામાનની યાદી, પરમિટ અને બુકિંગ તપાસી લો.",
   "remindTripTomorrowTitle": "કાલે: {title}",
-  "@remindTripTomorrowTitle": {"placeholders": {"title": {"type": "String"}}},
+  "@remindTripTomorrowTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "remindTripTomorrowBody": "શુભ યાત્રા! ફોન ચાર્જ કરો અને સફરને ઓફલાઇન સાચવી લો.",
   "remindFairTitle": "2 દિવસમાં: {name}",
-  "@remindFairTitle": {"placeholders": {"name": {"type": "String"}}},
+  "@remindFairTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "remindFairBody": "તમે સાચવેલો મેળો કે તહેવાર નજીક છે.",
   "memoryTitle": "યાત્રાની યાદ",
   "memoryDays": "{n, plural, =1{દિવસ} other{દિવસ}}",
-  "@memoryDays": {"placeholders": {"n": {"type": "int"}}},
+  "@memoryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "memorySeen": "{n, plural, =1{સ્થળ જોયું} other{સ્થળો જોયાં}}",
-  "@memorySeen": {"placeholders": {"n": {"type": "int"}}},
+  "@memorySeen": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "memoryRegions": "{n, plural, =1{પ્રદેશ} other{પ્રદેશો}}",
-  "@memoryRegions": {"placeholders": {"n": {"type": "int"}}},
+  "@memoryRegions": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "memoryKm": "કિ.મી. (સીધી લીટીમાં)",
   "memoryFooter": "ગુજરાત સફર · મારી યાત્રા",
   "memoryShare": "યાદ શેર કરો",
   "memoryShareText": "મારી યાત્રા: {title}",
-  "@memoryShareText": {"placeholders": {"title": {"type": "String"}}},
+  "@memoryShareText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "offlineTripMenu": "ઓફલાઇન માટે સાચવો",
   "offlineTripNone": "આ યાત્રાનાં સ્થળોનો પ્રદેશ હજી જાણીતો નથી. પ્રોફાઇલ → ઓફલાઇન પ્રદેશોમાંથી સાચવો.",
   "offlineTripStarted": "ઓફલાઇન માટે સાચવી રહ્યા છીએ: {regions}",
-  "@offlineTripStarted": {"placeholders": {"regions": {"type": "String"}}},
+  "@offlineTripStarted": {
+    "placeholders": {
+      "regions": {
+        "type": "String"
+      }
+    }
+  },
   "offlineTripDone": "યાત્રા ઓફલાઇન માટે સાચવાઈ ગઈ",
   "offlineTripSome": "{total}માંથી {ok} પ્રદેશ સાચવાયા. નેટ સારું હોય ત્યારે ફરી પ્રયત્ન કરો.",
-  "@offlineTripSome": {"placeholders": {"ok": {"type": "int"}, "total": {"type": "int"}}}
+  "@offlineTripSome": {
+    "placeholders": {
+      "ok": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "aiThinking": "AI તમારી યાત્રા ગોઠવી રહ્યું છે…",
+  "aiThinkingSub": "તમારાં સ્થળોનાં અંતર, સારા મહિના અને બંધ રહેવાના સમય જોઈ રહ્યું છે.",
+  "aiMark": "AI",
+  "aiOff": "અત્યારે AI આયોજન ઉપલબ્ધ નથી, એટલે એપે અંતર પ્રમાણે ગોઠવ્યું છે.",
+  "aiLimit": "આજના {count} AI આયોજન વપરાઈ ગયા, એટલે એપે અંતર પ્રમાણે ગોઠવ્યું છે. કાલે ફરી AI અજમાવો.",
+  "@aiLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiFailed": "આ વખતે AI ગોઠવી શક્યું નહીં, એટલે એપે અંતર પ્રમાણે ગોઠવ્યું છે.",
+  "aiReadyTitle": "તમારી યાત્રા તૈયાર છે",
+  "aiLeftOut": "છોડેલાં સ્થળ",
+  "aiCheckNote": "એપની પોતાની સ્થળ-માહિતી પરથી AI એ ગોઠવ્યું છે. જતાં પહેલાં સમય, રસ્તા અને પરમિટ તપાસી લો.",
+  "aiOpenTrip": "યાત્રા ખોલો",
+  "aiNeedPlaces": "પહેલાં નકશા પર સ્થાન હોય એવાં ઓછામાં ઓછાં બે સ્થળ ઉમેરો.",
+  "aiRearrangeMenu": "AI થી ફરી ગોઠવો",
+  "aiNotesMenu": "AI થી દિવસની નોંધ",
+  "aiRearrangeTitle": "AI નું નવું આયોજન",
+  "aiKeepMine": "મારું રાખો",
+  "aiUseThis": "આ આયોજન વાપરો",
+  "aiNotesDone": "દરેક દિવસમાં નોંધ ઉમેરાઈ.",
+  "aiFillButton": "ફાજલ સમય માટે સૂચન",
+  "aiFillTitle": "દિવસ {n} માટે સૂચન",
+  "@aiFillTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "aiNoNearby": "આ દિવસનાં સ્થળોની નજીક એપમાં બીજાં સ્થળ નથી.",
+  "aiAdd": "ઉમેરો"
 }

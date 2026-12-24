@@ -25,6 +25,7 @@ import '../../events/presentation/event_tile.dart';
 import '../application/trips_controller.dart';
 import '../application/stop_facts_provider.dart';
 import '../application/trip_kit_controller.dart';
+import 'trip_ai_ui.dart';
 import 'trip_extras.dart';
 import 'trip_helpers.dart';
 import 'trip_memory.dart';
@@ -42,7 +43,16 @@ class TripScreen extends ConsumerStatefulWidget {
   ConsumerState<TripScreen> createState() => _TripScreenState();
 }
 
-enum _TripAction { rename, date, clearDate, qr, offline, delete }
+enum _TripAction {
+  rename,
+  date,
+  clearDate,
+  aiRearrange,
+  aiNotes,
+  qr,
+  offline,
+  delete,
+}
 
 class _TripScreenState extends ConsumerState<TripScreen> {
   late final TextEditingController _notes;
@@ -102,6 +112,10 @@ class _TripScreenState extends ConsumerState<TripScreen> {
         await _pickDate(trip);
       case _TripAction.clearDate:
         await _trips.setStartDate(trip.id, null);
+      case _TripAction.aiRearrange:
+        await rearrangeTripWithAi(context, ref, trip);
+      case _TripAction.aiNotes:
+        await writeDayNotesWithAi(context, ref, trip);
       case _TripAction.qr:
         await showTripQr(context, trip);
       case _TripAction.offline:
@@ -225,6 +239,14 @@ class _TripScreenState extends ConsumerState<TripScreen> {
                         child: Text(l10n.tripClearDate),
                       ),
                     if (trip.stopCount > 0) ...<PopupMenuEntry<_TripAction>>[
+                      PopupMenuItem<_TripAction>(
+                        value: _TripAction.aiRearrange,
+                        child: _AiMenuText(l10n.aiRearrangeMenu),
+                      ),
+                      PopupMenuItem<_TripAction>(
+                        value: _TripAction.aiNotes,
+                        child: _AiMenuText(l10n.aiNotesMenu),
+                      ),
                       PopupMenuItem<_TripAction>(
                         value: _TripAction.qr,
                         child: Text(l10n.qrShowMenu),
@@ -545,6 +567,21 @@ class _HeroStat extends StatelessWidget {
   );
 }
 
+class _AiMenuText extends StatelessWidget {
+  const _AiMenuText(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Row(
+    children: <Widget>[
+      const Icon(Icons.auto_awesome, size: 18, color: AppColors.terracotta),
+      const SizedBox(width: AppSpacing.sm),
+      Flexible(child: Text(text)),
+    ],
+  );
+}
+
 enum _StopAction { seen, maps, up, down, remove }
 
 class _DaySection extends ConsumerWidget {
@@ -663,6 +700,7 @@ class _DaySection extends ConsumerWidget {
           ],
         ),
         const SizedBox(height: AppSpacing.xs),
+        AiDayNote(trip: trip, day: day),
         if (stops.isEmpty)
           Container(
             padding: const EdgeInsets.all(AppSpacing.md),
@@ -719,14 +757,24 @@ class _DaySection extends ConsumerWidget {
             ),
           ),
         if (stops.isNotEmpty)
-          Align(
-            alignment: AlignmentDirectional.centerStart,
-            child: TextButton.icon(
-              onPressed: () =>
-                  showTripPlacePicker(context, tripId: trip.id, day: day),
-              icon: const Icon(Icons.add_location_alt_outlined, size: 20),
-              label: Text(l10n.tripAddPlacesTo(day + 1)),
-            ),
+          Wrap(
+            children: <Widget>[
+              TextButton.icon(
+                onPressed: () =>
+                    showTripPlacePicker(context, tripId: trip.id, day: day),
+                icon: const Icon(Icons.add_location_alt_outlined, size: 20),
+                label: Text(l10n.tripAddPlacesTo(day + 1)),
+              ),
+              if (stops.length <= 4)
+                TextButton.icon(
+                  onPressed: () => fillDayWithAi(context, ref, trip, day),
+                  style: TextButton.styleFrom(
+                    foregroundColor: AppColors.terracotta,
+                  ),
+                  icon: const Icon(Icons.auto_awesome, size: 18),
+                  label: Text(l10n.aiFillButton),
+                ),
+            ],
           ),
       ],
     );

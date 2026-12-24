@@ -13417,6 +13417,132 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'{total}માંથી {ok} પ્રદેશ સાચવાયા. નેટ સારું હોય ત્યારે ફરી પ્રયત્ન કરો.'**
   String offlineTripSome(int ok, int total);
+
+  /// No description provided for @aiThinking.
+  ///
+  /// In gu, this message translates to:
+  /// **'AI તમારી યાત્રા ગોઠવી રહ્યું છે…'**
+  String get aiThinking;
+
+  /// No description provided for @aiThinkingSub.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારાં સ્થળોનાં અંતર, સારા મહિના અને બંધ રહેવાના સમય જોઈ રહ્યું છે.'**
+  String get aiThinkingSub;
+
+  /// No description provided for @aiMark.
+  ///
+  /// In gu, this message translates to:
+  /// **'AI'**
+  String get aiMark;
+
+  /// No description provided for @aiOff.
+  ///
+  /// In gu, this message translates to:
+  /// **'અત્યારે AI આયોજન ઉપલબ્ધ નથી, એટલે એપે અંતર પ્રમાણે ગોઠવ્યું છે.'**
+  String get aiOff;
+
+  /// No description provided for @aiLimit.
+  ///
+  /// In gu, this message translates to:
+  /// **'આજના {count} AI આયોજન વપરાઈ ગયા, એટલે એપે અંતર પ્રમાણે ગોઠવ્યું છે. કાલે ફરી AI અજમાવો.'**
+  String aiLimit(int count);
+
+  /// No description provided for @aiFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ વખતે AI ગોઠવી શક્યું નહીં, એટલે એપે અંતર પ્રમાણે ગોઠવ્યું છે.'**
+  String get aiFailed;
+
+  /// No description provided for @aiReadyTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારી યાત્રા તૈયાર છે'**
+  String get aiReadyTitle;
+
+  /// No description provided for @aiLeftOut.
+  ///
+  /// In gu, this message translates to:
+  /// **'છોડેલાં સ્થળ'**
+  String get aiLeftOut;
+
+  /// No description provided for @aiCheckNote.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપની પોતાની સ્થળ-માહિતી પરથી AI એ ગોઠવ્યું છે. જતાં પહેલાં સમય, રસ્તા અને પરમિટ તપાસી લો.'**
+  String get aiCheckNote;
+
+  /// No description provided for @aiOpenTrip.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા ખોલો'**
+  String get aiOpenTrip;
+
+  /// No description provided for @aiNeedPlaces.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેલાં નકશા પર સ્થાન હોય એવાં ઓછામાં ઓછાં બે સ્થળ ઉમેરો.'**
+  String get aiNeedPlaces;
+
+  /// No description provided for @aiRearrangeMenu.
+  ///
+  /// In gu, this message translates to:
+  /// **'AI થી ફરી ગોઠવો'**
+  String get aiRearrangeMenu;
+
+  /// No description provided for @aiNotesMenu.
+  ///
+  /// In gu, this message translates to:
+  /// **'AI થી દિવસની નોંધ'**
+  String get aiNotesMenu;
+
+  /// No description provided for @aiRearrangeTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'AI નું નવું આયોજન'**
+  String get aiRearrangeTitle;
+
+  /// No description provided for @aiKeepMine.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારું રાખો'**
+  String get aiKeepMine;
+
+  /// No description provided for @aiUseThis.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ આયોજન વાપરો'**
+  String get aiUseThis;
+
+  /// No description provided for @aiNotesDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરેક દિવસમાં નોંધ ઉમેરાઈ.'**
+  String get aiNotesDone;
+
+  /// No description provided for @aiFillButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'ફાજલ સમય માટે સૂચન'**
+  String get aiFillButton;
+
+  /// No description provided for @aiFillTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ {n} માટે સૂચન'**
+  String aiFillTitle(int n);
+
+  /// No description provided for @aiNoNearby.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ દિવસનાં સ્થળોની નજીક એપમાં બીજાં સ્થળ નથી.'**
+  String get aiNoNearby;
+
+  /// No description provided for @aiAdd.
+  ///
+  /// In gu, this message translates to:
+  /// **'ઉમેરો'**
+  String get aiAdd;
 }
 
 class _AppLocalizationsDelegate

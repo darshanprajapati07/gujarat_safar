@@ -1,12 +1,9 @@
 {
   "@@locale": "en",
-
   "appName": "Gujarat Safar",
-
   "onboardingSkip": "Skip",
   "onboardingNext": "Next",
   "onboardingStart": "Get started",
-
   "onboardingPageOf": "Page {current} of {total}",
   "@onboardingPageOf": {
     "placeholders": {
@@ -18,73 +15,70 @@
       }
     }
   },
-
   "onboarding1Title": "Rediscover Gujarat",
   "onboarding1Body": "The traditions, crafts and stories of every corner, in one place.",
-
   "onboarding2Title": "Meet the people behind the craft",
   "onboarding2Body": "Behind every tradition is an artisan and a family. Hear their stories.",
-
   "onboarding3Title": "Begin your Gujarat journey",
   "onboarding3Body": "Save places, watch stories and build a map of your own journey.",
-    "navHome": "Home",
-    "navExplore": "Explore",
-    "navJourney": "Yatra",
-    "navSaved": "Saved",
-    "navProfile": "Profile",
-    "comingSoonBody": "This section is coming soon.",
-    "commonLoading": "Loading",
-    "homeGreeting": "Hello",
-    "homeHeadline": "Rediscover Gujarat",
-    "homeSearchHint": "Search crafts, artisans or places",
-    "homeExploreTitle": "Explore Gujarat",
-    "homeSeeAll": "See all",
-    "homeSectionStories": "Featured story",
-    "homeSectionCrafts": "Featured craft",
-    "homeSectionArtisans": "Featured artisan",
-    "homeSectionPlaces": "Featured place",
-    "homeEmptyTitle": "Stories are being gathered",
-    "homeEmptyBody": "Crafts, artisans and stories from every corner of Gujarat are being added. Please check back soon.",
-    "homeJourneyTitle": "Your Gujarat yatra",
-    "homeJourneyBody": "Plan a trip day by day, pick a ready-made yatra, and keep the places you've been in your diary.",
-    "homeJourneyOpen": "Open Yatra",
-    "homeLoadError": "Couldn't load content",
-    "homeRetry": "Try again",
-    "catCrafts": "Handicrafts",
-    "catFolkMusic": "Folk music",
-    "catFolkDance": "Folk dance",
-    "catFood": "Food",
-    "catLiterature": "Literature",
-    "catFestivals": "Festivals",
-    "catHeritage": "Heritage",
-    "catPlaces": "Places",
-    "catPeople": "People & stories",
-    "catLocalProducts": "Local products",
-      "exploreTitle": "Explore",
-      "exploreSubtitle": "Discover Gujarat's traditions, crafts and people.",
-      "exploreCategoriesTitle": "Categories",
-      "exploreRegionsTitle": "By region",
-      "regionKutch": "Kutch",
-      "regionNorthGujarat": "North Gujarat",
-      "regionCentralGujarat": "Central Gujarat",
-      "regionEastGujarat": "East Gujarat (Panchmahal)",
-      "regionSaurashtra": "Saurashtra",
-      "regionSouthGujarat": "South Gujarat",
-      "exploreEmptyTitle": "Content is being gathered",
-      "categoryEmptyBody": "Verified information for this section is being added. Please check back soon.",
-      "regionEmptyBody": "Verified crafts, people and stories from this region are being added. Please check back soon.",
-      "searchFieldHint": "Search",
-      "searchClear": "Clear",
-      "searchPromptTitle": "What are you looking for?",
-      "searchPromptBody": "Type the name of a craft, artisan or place, or pick a category below.",
-      "searchNoResultsTitle": "Nothing found",
-      "searchNoResultsBody": "No results for “{query}”. Try another word or browse the categories. Content is still being added.",
-      "searchError": "Search failed",
-        "regionOverline": "A region of Gujarat",
-        "regionDraftBadge": "Draft · pending verification",
-        "regionSectionArtisans": "Artisans",
-        "regionSectionStories": "Stories",
-        "regionOtherRegions": "Discover other regions",
+  "navHome": "Home",
+  "navExplore": "Explore",
+  "navJourney": "Yatra",
+  "navSaved": "Saved",
+  "navProfile": "Profile",
+  "comingSoonBody": "This section is coming soon.",
+  "commonLoading": "Loading",
+  "homeGreeting": "Hello",
+  "homeHeadline": "Rediscover Gujarat",
+  "homeSearchHint": "Search crafts, artisans or places",
+  "homeExploreTitle": "Explore Gujarat",
+  "homeSeeAll": "See all",
+  "homeSectionStories": "Featured story",
+  "homeSectionCrafts": "Featured craft",
+  "homeSectionArtisans": "Featured artisan",
+  "homeSectionPlaces": "Featured place",
+  "homeEmptyTitle": "Stories are being gathered",
+  "homeEmptyBody": "Crafts, artisans and stories from every corner of Gujarat are being added. Please check back soon.",
+  "homeJourneyTitle": "Your Gujarat yatra",
+  "homeJourneyBody": "Plan a trip day by day, pick a ready-made yatra, and keep the places you've been in your diary.",
+  "homeJourneyOpen": "Open Yatra",
+  "homeLoadError": "Couldn't load content",
+  "homeRetry": "Try again",
+  "catCrafts": "Handicrafts",
+  "catFolkMusic": "Folk music",
+  "catFolkDance": "Folk dance",
+  "catFood": "Food",
+  "catLiterature": "Literature",
+  "catFestivals": "Festivals",
+  "catHeritage": "Heritage",
+  "catPlaces": "Places",
+  "catPeople": "People & stories",
+  "catLocalProducts": "Local products",
+  "exploreTitle": "Explore",
+  "exploreSubtitle": "Discover Gujarat's traditions, crafts and people.",
+  "exploreCategoriesTitle": "Categories",
+  "exploreRegionsTitle": "By region",
+  "regionKutch": "Kutch",
+  "regionNorthGujarat": "North Gujarat",
+  "regionCentralGujarat": "Central Gujarat",
+  "regionEastGujarat": "East Gujarat (Panchmahal)",
+  "regionSaurashtra": "Saurashtra",
+  "regionSouthGujarat": "South Gujarat",
+  "exploreEmptyTitle": "Content is being gathered",
+  "categoryEmptyBody": "Verified information for this section is being added. Please check back soon.",
+  "regionEmptyBody": "Verified crafts, people and stories from this region are being added. Please check back soon.",
+  "searchFieldHint": "Search",
+  "searchClear": "Clear",
+  "searchPromptTitle": "What are you looking for?",
+  "searchPromptBody": "Type the name of a craft, artisan or place, or pick a category below.",
+  "searchNoResultsTitle": "Nothing found",
+  "searchNoResultsBody": "No results for “{query}”. Try another word or browse the categories. Content is still being added.",
+  "searchError": "Search failed",
+  "regionOverline": "A region of Gujarat",
+  "regionDraftBadge": "Draft · pending verification",
+  "regionSectionArtisans": "Artisans",
+  "regionSectionStories": "Stories",
+  "regionOtherRegions": "Discover other regions",
   "cultureSectionAbout": "About",
   "cultureSectionHistory": "History",
   "cultureSectionHowMade": "How it is made",
@@ -256,7 +250,6 @@
   "homeRecentTitle": "Recently discovered",
   "homeHeroTitle": "Every corner of Gujarat",
   "journeyKindPlace": "Place",
-
   "syncBackedUp": "Backed up to your account",
   "syncSyncing": "Backing up…",
   "syncFailed": "Couldn't back up. Tap to try again.",
@@ -267,7 +260,6 @@
   "accountDeleteRelogin": "For your safety, please sign out, sign in again, and then delete.",
   "accountDeleted": "Your account was deleted",
   "accountDeleteFailed": "Couldn't delete the account. Please try again.",
-
   "placeVisitTitle": "Plan your visit",
   "placeBestTime": "Best time to visit",
   "placeTimings": "Timings",
@@ -277,7 +269,6 @@
   "placeMapsFailed": "Couldn't open Maps",
   "placeSectionHighlights": "Highlights",
   "placeWatchVideo": "Watch the video",
-
   "searchFilterAll": "All",
   "searchFilterPlaces": "Places",
   "searchFilterCulture": "Culture",
@@ -287,7 +278,6 @@
   "searchRecentTitle": "Recent searches",
   "searchRecentClear": "Clear all",
   "searchResultCount": "{count, plural, =1{1 result} other{{count} results}}",
-
   "eventsTitle": "Festival calendar",
   "eventsSubtitle": "Fairs and festivals across Gujarat",
   "eventsNow": "Happening now",
@@ -305,10 +295,8 @@
   "eventsRelated": "Related culture",
   "eventsDatesNote": "Dates as announced by the organisers. Please confirm before you travel.",
   "homeEventsTitle": "This season in Gujarat",
-
   "journeyMapNotYet": "not explored yet",
   "journeyMapSea": "Arabian Sea",
-
   "tripAdd": "Add to trip",
   "tripAddTitle": "Add to a trip",
   "tripNew": "New trip",
@@ -353,7 +341,6 @@
   "tripKindEvent": "Festival / fair",
   "tripLimitTrips": "You can keep up to {max} trips.",
   "tripRouteNote": "Maps plans the route from where you are. Check travel times and opening hours before you go.",
-
   "supportBuyDirect": "Gujarat Safar doesn't sell anything or take a commission. You deal directly with the artisan, so agree on price, delivery and returns before you pay.",
   "supportMessageArtisan": "Hello {name}, I found your work on the Gujarat Safar app and would like to know more.",
   "supportMessageProduct": "Hello {name}, I saw your “{product}” on the Gujarat Safar app. Is it available? Could you tell me the price and delivery details?",
@@ -375,7 +362,6 @@
   "artisansEmptyBody": "Each profile is added with the artisan's agreement and checked by our team.",
   "artisansNoMatch": "No artisans match these filters.",
   "artisansCount": "{count, plural, =1{1 artisan} other{{count} artisans}}",
-
   "listenTitle": "Listen",
   "listenNarratedBy": "Narrated by {name}",
   "listenNarration": "Recorded narration",
@@ -391,7 +377,6 @@
   "listenAgain": "Play again",
   "listenOpen": "Open the page",
   "listenVoiceFailed": "Your phone's voice couldn't read this. Its voice for this language may need the internet, or may not be downloaded yet: Settings → Text-to-speech → Google speech engine → Install voice data.",
-
   "offlineTitle": "Offline regions",
   "offlineSaveTitle": "Save for offline",
   "offlineSaveBody": "Keep the places, crafts and artisans of {region}, with their photos, to read without internet.",
@@ -410,7 +395,6 @@
   "offlineNow": "You're offline. Saved regions still open.",
   "offlineNeedsNetwork": "Connect to the internet to download.",
   "offlineRowSubtitle": "Read regions without internet",
-
   "passportTitle": "My Gujarat passport",
   "passportBrand": "GUJARAT SAFAR · PASSPORT",
   "passportHolder": "Traveller",
@@ -439,7 +423,6 @@
   "passportProgress": "{done} of {goal}",
   "passportEarned": "Earned",
   "passportStillToFind": "Still to discover",
-
   "suggestTitle": "Send a suggestion",
   "suggestCorrectionTitle": "Suggest a correction",
   "suggestFixLink": "Suggest a correction to this page",
@@ -1183,9 +1166,24 @@
   "litEraAlsoAdhunik": "New experiments",
   "litEraAlsoAnuAdhunik": "Today's voices",
   "litYears": "{from}–{to}",
-  "@litYears": {"placeholders": {"from": {"type": "int"}, "to": {"type": "int"}}},
+  "@litYears": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
   "litYearsSince": "{from} to today",
-  "@litYearsSince": {"placeholders": {"from": {"type": "int"}}},
+  "@litYearsSince": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      }
+    }
+  },
   "litKindWriter": "Writer",
   "litKindWork": "Work",
   "litKindForm": "Form",
@@ -1231,9 +1229,21 @@
   "litHeroTitle": "Gujarati literature",
   "litHeroBody": "A thousand years of the pen: from the rasas of Jain monks to Narsinh's dawn songs, Saraswatichandra and today's ghazals.",
   "litStatWriters": "{n, plural, =0{{n} writers} =1{1 writer} other{{n} writers}}",
-  "@litStatWriters": {"placeholders": {"n": {"type": "int"}}},
+  "@litStatWriters": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litStatWorks": "{n, plural, =0{{n} works} =1{1 work} other{{n} works}}",
-  "@litStatWorks": {"placeholders": {"n": {"type": "int"}}},
+  "@litStatWorks": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litWriters": "Writers",
   "litWorks": "Works",
   "litQuiz": "Who wrote it?",
@@ -1242,9 +1252,24 @@
   "litLineTitle": "Line of the day",
   "litLineMeaning": "Meaning",
   "litLineBy": "— {name}",
-  "@litLineBy": {"placeholders": {"name": {"type": "String"}}},
+  "@litLineBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "litLineShare": "{line}\n— {name}\n\nGujarat Safar",
-  "@litLineShare": {"placeholders": {"line": {"type": "String"}, "name": {"type": "String"}}},
+  "@litLineShare": {
+    "placeholders": {
+      "line": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "litJourneyTitle": "A journey through the ages",
   "litJourneyBody": "Pick an age to meet its writers and works.",
   "litEraOpen": "Read about this age",
@@ -1261,11 +1286,29 @@
   "litQuizStart": "Play",
   "litShelfTitle": "My shelf",
   "litShelfRead": "{n, plural, =0{{n} read} =1{1 read} other{{n} read}}",
-  "@litShelfRead": {"placeholders": {"n": {"type": "int"}}},
+  "@litShelfRead": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litShelfToRead": "{n, plural, =0{{n} to read} =1{1 to read} other{{n} to read}}",
-  "@litShelfToRead": {"placeholders": {"n": {"type": "int"}}},
+  "@litShelfToRead": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litShelfLoved": "{n, plural, =0{{n} favourite writers} =1{1 favourite writer} other{{n} favourite writers}}",
-  "@litShelfLoved": {"placeholders": {"n": {"type": "int"}}},
+  "@litShelfLoved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "litShelfEmpty": "Tap \"To read\" on a work and it waits here.",
   "litMarkRead": "Read",
   "litMarkToRead": "To read",
@@ -1278,7 +1321,13 @@
   "litFilterForm": "Form",
   "litIndex": "By letter",
   "litIndexLetter": "Names starting with {letter}",
-  "@litIndexLetter": {"placeholders": {"letter": {"type": "String"}}},
+  "@litIndexLetter": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
   "litUndated": "Age not set",
   "litFactsPen": "Pen name",
   "litFactsLife": "Life",
@@ -1292,11 +1341,32 @@
   "litFactsFounded": "Founded",
   "litFactsPlace": "Place",
   "litLifeSpan": "{born}–{died}",
-  "@litLifeSpan": {"placeholders": {"born": {"type": "int"}, "died": {"type": "int"}}},
+  "@litLifeSpan": {
+    "placeholders": {
+      "born": {
+        "type": "int"
+      },
+      "died": {
+        "type": "int"
+      }
+    }
+  },
   "litLifeBorn": "born {born}",
-  "@litLifeBorn": {"placeholders": {"born": {"type": "int"}}},
+  "@litLifeBorn": {
+    "placeholders": {
+      "born": {
+        "type": "int"
+      }
+    }
+  },
   "litLifeDied": "died {died}",
-  "@litLifeDied": {"placeholders": {"died": {"type": "int"}}},
+  "@litLifeDied": {
+    "placeholders": {
+      "died": {
+        "type": "int"
+      }
+    }
+  },
   "litFirstBadge": "A first",
   "litLinesTitle": "Lines to remember",
   "litWorksTitle": "Works",
@@ -1318,14 +1388,38 @@
   "litQuizAskLine": "Whose line is this?",
   "litQuizAskPen": "Whose pen name is this?",
   "litQuizProgress": "{n} of {total}",
-  "@litQuizProgress": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}},
+  "@litQuizProgress": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "litQuizRight": "Right!",
   "litQuizWrong": "Answer: {name}",
-  "@litQuizWrong": {"placeholders": {"name": {"type": "String"}}},
+  "@litQuizWrong": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "litQuizNext": "Next",
   "litQuizDone": "Done!",
   "litQuizScore": "{n} of {total} right",
-  "@litQuizScore": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}},
+  "@litQuizScore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "litQuizAgain": "Play again",
   "litQuizTooFew": "Not enough writers yet to play.",
   "litQuizOpen": "Read about the work",
@@ -1344,13 +1438,31 @@
   "festHeroTitle": "Festivals of Gujarat",
   "festHeroBody": "A festival for every tithi: kites to garba, chariots to village fairs, the whole Gujarati year on one page.",
   "festStatCount": "{n, plural, =0{{n} festivals} =1{1 festival} other{{n} festivals}}",
-  "@festStatCount": {"placeholders": {"n": {"type": "int"}}},
+  "@festStatCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "festStatFairs": "{n, plural, =0{{n} fairs} =1{1 fair} other{{n} fairs}}",
-  "@festStatFairs": {"placeholders": {"n": {"type": "int"}}},
+  "@festStatFairs": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "festNextTitle": "Coming up",
   "festNowTitle": "Around this time",
   "festNowBody": "Festivals that usually fall in {month}",
-  "@festNowBody": {"placeholders": {"month": {"type": "String"}}},
+  "@festNowBody": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "festYearTitle": "The Gujarati year",
   "festYearBody": "The year starts on Kartak sud 1, the day after Diwali: twelve months, six seasons. Pick a month.",
   "festMonthEmpty": "No festivals added for this month yet.",
@@ -1440,27 +1552,66 @@
   "festQuizBody": "See the festival, name its Gujarati month.",
   "festQuizStart": "Play",
   "festQuizQuestion": "In which Gujarati month is {name}?",
-  "@festQuizQuestion": {"placeholders": {"name": {"type": "String"}}},
+  "@festQuizQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "festQuizRight": "Right!",
   "festQuizWrong": "It falls in {month}.",
-  "@festQuizWrong": {"placeholders": {"month": {"type": "String"}}},
+  "@festQuizWrong": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "festQuizNext": "Next",
   "festQuizScore": "{right} of {total} right",
-  "@festQuizScore": {"placeholders": {"right": {"type": "int"}, "total": {"type": "int"}}},
+  "@festQuizScore": {
+    "placeholders": {
+      "right": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "festQuizAgain": "Play again",
   "festQuizDone": "Well done: you know your Gujarati calendar.",
   "festNowMark": "Now",
   "herHeroTitle": "The heritage of Gujarat",
   "herHeroBody": "From Harappan cities to Solanki temples, Sultanate mosques, royal palaces and Gandhi's ashram: five thousand years, stone by stone.",
   "herStatSites": "{n, plural, =0{{n} sites} =1{1 site} other{{n} sites}}",
-  "@herStatSites": {"placeholders": {"n": {"type": "int"}}},
+  "@herStatSites": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "herStatUnesco": "{n, plural, =0{{n} World Heritage} =1{1 World Heritage} other{{n} World Heritage}}",
-  "@herStatUnesco": {"placeholders": {"n": {"type": "int"}}},
+  "@herStatUnesco": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "herSearchHint": "Search a stepwell, fort, temple or town",
   "herUnescoTitle": "UNESCO World Heritage",
   "herUnescoBody": "Gujarat's places kept for the whole world.",
   "herUnescoSince": "Listed since {year}",
-  "@herUnescoSince": {"placeholders": {"year": {"type": "String"}}},
+  "@herUnescoSince": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "herTimeTitle": "A journey through time",
   "herTimeBody": "Pick an age to see what was built in it.",
   "herKindsTitle": "What would you like to see?",
@@ -1470,7 +1621,13 @@
   "herFactNext": "Another",
   "herOldestTitle": "The oldest",
   "herYearsOld": "{n} years old",
-  "@herYearsOld": {"placeholders": {"n": {"type": "String"}}},
+  "@herYearsOld": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "herAll": "All sites",
   "herSeeAll": "See all",
   "herEmptyTitle": "The heritage pages are being prepared",
@@ -1488,13 +1645,34 @@
   "herQuizBody": "See the site, name its town.",
   "herQuizStart": "Play",
   "herQuizQuestion": "Where is {name}?",
-  "@herQuizQuestion": {"placeholders": {"name": {"type": "String"}}},
+  "@herQuizQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "herQuizRight": "Right!",
   "herQuizWrong": "It is in {city}.",
-  "@herQuizWrong": {"placeholders": {"city": {"type": "String"}}},
+  "@herQuizWrong": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
   "herQuizNext": "Next",
   "herQuizScore": "{right} of {total} right",
-  "@herQuizScore": {"placeholders": {"right": {"type": "int"}, "total": {"type": "int"}}},
+  "@herQuizScore": {
+    "placeholders": {
+      "right": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "herQuizAgain": "Play again",
   "herQuizDone": "Well done: you know Gujarat's heritage.",
   "herKindArchaeological": "Ancient sites",
@@ -1551,16 +1729,34 @@
   "herSameEra": "More from the same age",
   "herNearby": "Heritage nearby",
   "herKm": "{n} km",
-  "@herKm": {"placeholders": {"n": {"type": "String"}}},
+  "@herKm": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "herMapTitle": "Heritage on the map",
   "herMapBody": "Tap a dot to open the site.",
   "herDirections": "Directions",
   "plHeroTitle": "Gujarat, place by place",
   "plHeroBody": "From the white Rann of Kutch to the forests of the Dangs, from the lions of Gir to the ports on the coast and the goddess on her hill: where to go, when to go and how to get there.",
   "plStatPlaces": "{n, plural, =0{{n} places} =1{1 place} other{{n} places}}",
-  "@plStatPlaces": {"placeholders": {"n": {"type": "int"}}},
+  "@plStatPlaces": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "plStatDistricts": "{n, plural, =0{{n} districts} =1{1 district} other{{n} districts}}",
-  "@plStatDistricts": {"placeholders": {"n": {"type": "int"}}},
+  "@plStatDistricts": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "plSearchHint": "Search a beach, hill, temple, town or district",
   "plAll": "All places",
   "plKindsTitle": "What do you feel like?",
@@ -1570,7 +1766,13 @@
   "plMonthNone": "No place is noted for this month yet.",
   "plNow": "now",
   "plGoodInTitle": "Good in {month}",
-  "@plGoodInTitle": {"placeholders": {"month": {"type": "String"}}},
+  "@plGoodInTitle": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "plWondersTitle": "Gujarat's wonders",
   "plWondersBody": "Worth seeing at least once in a lifetime.",
   "plBadgesTitle": "Known and honoured as",
@@ -1598,9 +1800,21 @@
   "plQuizTitle": "Which district?",
   "plQuizBody": "See the place, name its district.",
   "plQuizQuestion": "Which district is {name} in?",
-  "@plQuizQuestion": {"placeholders": {"name": {"type": "String"}}},
+  "@plQuizQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "plQuizWrong": "It is in {city} district.",
-  "@plQuizWrong": {"placeholders": {"city": {"type": "String"}}},
+  "@plQuizWrong": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
   "plQuizDone": "Well done: you know Gujarat.",
   "plKindBeach": "Beaches",
   "plKindIsland": "Islands",
@@ -1654,13 +1868,31 @@
   "plFactHeight": "Height",
   "plFactArea": "Area",
   "plMetres": "{n} m above sea level",
-  "@plMetres": {"placeholders": {"n": {"type": "String"}}},
+  "@plMetres": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "plSqKm": "{n} km²",
-  "@plSqKm": {"placeholders": {"n": {"type": "String"}}},
+  "@plSqKm": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "plBestMonths": "The best months to go",
   "plBestNowYes": "Now is a good time to go",
   "plBestMonthsSaid": "Best months: {months}",
-  "@plBestMonthsSaid": {"placeholders": {"months": {"type": "String"}}},
+  "@plBestMonthsSaid": {
+    "placeholders": {
+      "months": {
+        "type": "String"
+      }
+    }
+  },
   "plThingsTitle": "What to do and see",
   "plReachTitle": "How to get there",
   "plNearby": "Places nearby",
@@ -1669,9 +1901,21 @@
   "psHeroTitle": "Tales and people",
   "psHeroBody": "Folk tales Jhaverchand Meghani gathered village by village, complete and in his own words; and the people who shaped Gujarat.",
   "psStatTales": "{n, plural, =0{{n} tales} =1{1 tale} other{{n} tales}}",
-  "@psStatTales": {"placeholders": {"n": {"type": "int"}}},
+  "@psStatTales": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psStatPeople": "{n, plural, =0{{n} people} =1{1 person} other{{n} people}}",
-  "@psStatPeople": {"placeholders": {"n": {"type": "int"}}},
+  "@psStatPeople": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psSearchHint": "Search a tale or a person",
   "psAllTales": "All tales",
   "psAllPeople": "All people",
@@ -1679,22 +1923,46 @@
   "psEmptyBody": "Every tale is checked against the original book and every person against the sources before they appear. Look again soon.",
   "psContinueTitle": "Continue reading",
   "psPercentRead": "{p}% read",
-  "@psPercentRead": {"placeholders": {"p": {"type": "int"}}},
+  "@psPercentRead": {
+    "placeholders": {
+      "p": {
+        "type": "int"
+      }
+    }
+  },
   "psTaleOfDayTitle": "Today's tale",
   "psTaleOfDayBody": "A new tale every day, from Meghani's books.",
   "psRead": "Read",
   "psReadAgain": "Read again",
   "psMinutes": "{n, plural, =1{1 min read} other{{n} min read}}",
-  "@psMinutes": {"placeholders": {"n": {"type": "int"}}},
+  "@psMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psBooksTitle": "Treasuries of tales",
   "psBooksBody": "Open a book: every tale inside, in its own order.",
   "psBookTales": "{n, plural, =1{1 tale} other{{n} tales}}",
-  "@psBookTales": {"placeholders": {"n": {"type": "int"}}},
+  "@psBookTales": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psShortTitle": "Short reads",
   "psShortBody": "Five minutes or less.",
   "psFinishedTitle": "You have read",
   "psFinishedCount": "{n, plural, =1{1 tale read to the end} other{{n} tales read to the end}}",
-  "@psFinishedCount": {"placeholders": {"n": {"type": "int"}}},
+  "@psFinishedCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psPeopleTitle": "People of Gujarat",
   "psPeopleBody": "Kings and saints, heroes and scientists: the names Gujarat still remembers.",
   "psPersonOfDayTitle": "Person of the day",
@@ -1715,7 +1983,13 @@
   "psAgesTitle": "Century by century",
   "psAgesBody": "Tap a bead to see who was born in that century.",
   "psCentury": "{n} century",
-  "@psCentury": {"placeholders": {"n": {"type": "String"}}},
+  "@psCentury": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "psRegionsTitle": "Region by region",
   "psLegendBadge": "Figure of legend",
   "psSuggestTitle": "Is a tale or a person missing?",
@@ -1723,16 +1997,49 @@
   "psQuizTitle": "Who am I?",
   "psQuizBody": "Read the clues and pick the name.",
   "psClueBorn": "Born: {year}",
-  "@psClueBorn": {"placeholders": {"year": {"type": "String"}}},
+  "@psClueBorn": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "psClueBornIn": "Born in: {place}",
-  "@psClueBornIn": {"placeholders": {"place": {"type": "String"}}},
+  "@psClueBornIn": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
   "psClueRoles": "Remembered for: {roles}",
-  "@psClueRoles": {"placeholders": {"roles": {"type": "String"}}},
+  "@psClueRoles": {
+    "placeholders": {
+      "roles": {
+        "type": "String"
+      }
+    }
+  },
   "psQuizRight": "Right!",
   "psQuizWrong": "It was {name}.",
-  "@psQuizWrong": {"placeholders": {"name": {"type": "String"}}},
+  "@psQuizWrong": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "psQuizScore": "{score} of {total} right",
-  "@psQuizScore": {"placeholders": {"score": {"type": "int"}, "total": {"type": "int"}}},
+  "@psQuizScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "psQuizNext": "Next",
   "psQuizAgain": "Play again",
   "psQuizOpen": "Read about them",
@@ -1752,7 +2059,13 @@
   "psReaderOpenSource": "See the original page",
   "psReaderChapters": "Chapters",
   "psReaderChapterN": "Chapter {n}",
-  "@psReaderChapterN": {"placeholders": {"n": {"type": "int"}}},
+  "@psReaderChapterN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psReaderBigger": "Larger text",
   "psReaderSmaller": "Smaller text",
   "psReaderNext": "Next tale",
@@ -1767,7 +2080,13 @@
   "psFactRoles": "Remembered for",
   "psFactRegion": "Region",
   "psFactLived": "{n} years",
-  "@psFactLived": {"placeholders": {"n": {"type": "int"}}},
+  "@psFactLived": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "psFactLife": "Life",
   "psFactBookBy": "Collected by",
   "psFactBookYear": "First published",
@@ -1775,7 +2094,13 @@
   "psFactBookTales": "Tales",
   "psFactBookTime": "Reading time",
   "psHours": "about {n} hours",
-  "@psHours": {"placeholders": {"n": {"type": "String"}}},
+  "@psHours": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "psWorksTitle": "What they did",
   "psFactsTitle": "Did you know",
   "psLegendsTitle": "As the legends tell it",
@@ -1843,17 +2168,53 @@
   "lpLinks": "Belongs with it",
   "lpSameRegion": "More from the same region",
   "lpSameKind": "More of the same kind",
-  "@lpGiSince": {"placeholders": {"year": {"type": "String"}}},
+  "@lpGiSince": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "lpGiNumber": "GI no. {number}",
-  "@lpGiNumber": {"placeholders": {"number": {"type": "String"}}},
+  "@lpGiNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
   "lpSeasonTitle": "In season in {month}",
-  "@lpSeasonTitle": {"placeholders": {"month": {"type": "String"}}},
+  "@lpSeasonTitle": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "lpQuizQuestion": "Where is {name} made?",
-  "@lpQuizQuestion": {"placeholders": {"name": {"type": "String"}}},
+  "@lpQuizQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "lpStatProducts": "{count, plural, =1{1 product} other{{count} products}}",
-  "@lpStatProducts": {"placeholders": {"count": {"type": "int"}}},
+  "@lpStatProducts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "lpStatGi": "{count, plural, other{{count} with GI}}",
-  "@lpStatGi": {"placeholders": {"count": {"type": "int"}}},
+  "@lpStatGi": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopTitle": "Haat bazaar",
   "shopHeroTitle": "Straight from the makers",
   "shopHeroBody": "Every piece is handmade by a maker in Gujarat. They set the price, and the money goes straight to them.",
@@ -1874,31 +2235,61 @@
   "shopSoldOut": "Sold out",
   "shopNotForSale": "Not for sale right now",
   "shopOnlyLeft": "Only {count} left",
-  "@shopOnlyLeft": {"placeholders": {"count": {"type": "String"}}},
+  "@shopOnlyLeft": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "shopInStock": "In stock",
   "shopMadeToOrder": "Made to order",
   "shopQty": "Quantity",
   "shopLess": "One less",
   "shopMore": "One more",
   "shopBy": "by {name}",
-  "@shopBy": {"placeholders": {"name": {"type": "String"}}},
+  "@shopBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopCartTitle": "My cart",
   "shopCartTooltip": "Cart",
   "shopCartEmptyTitle": "Your cart is empty",
   "shopCartEmptyBody": "Browse the makers' work in the haat bazaar.",
   "shopBrowse": "Browse the bazaar",
   "shopFromMaker": "From {name}",
-  "@shopFromMaker": {"placeholders": {"name": {"type": "String"}}},
+  "@shopFromMaker": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopOneOrderEach": "Each maker gets a separate order, and you pay them directly.",
   "shopCheckoutMaker": "Check out this order",
   "shopRemove": "Remove",
   "shopProblemTooMany": "One order can have at most {count} different items.",
-  "@shopProblemTooMany": {"placeholders": {"count": {"type": "String"}}},
+  "@shopProblemTooMany": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "shopProblemUnavailable": "An item is no longer available. Remove it to continue.",
   "shopProblemStock": "Not that many in stock. Lower the quantity.",
   "shopProblemClosed": "This maker is not taking orders right now.",
   "shopMissingItems": "{count, plural, =1{1 item is no longer available} other{{count} items are no longer available}}",
-  "@shopMissingItems": {"placeholders": {"count": {"type": "int"}}},
+  "@shopMissingItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopCheckoutTitle": "Checkout",
   "shopStepAddress": "Address",
   "shopStepPayment": "Payment",
@@ -1929,7 +2320,13 @@
   "shopNote": "Note for the maker",
   "shopNoteHint": "Size, colour, a gift message…",
   "shopPlaceOrder": "Place order · {total}",
-  "@shopPlaceOrder": {"placeholders": {"total": {"type": "String"}}},
+  "@shopPlaceOrder": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
   "shopPlacing": "Placing the order…",
   "shopPlaceFailed": "The order could not be placed. The price or stock may have changed; check the cart again.",
   "shopNext": "Next",
@@ -1938,10 +2335,22 @@
   "shopOrdersEmptyTitle": "No orders yet",
   "shopOrdersEmptyBody": "When you buy from a maker, the order shows up here.",
   "shopOrderTitle": "Order {id}",
-  "@shopOrderTitle": {"placeholders": {"id": {"type": "String"}}},
+  "@shopOrderTitle": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
   "shopOrderPlacedTitle": "Order placed!",
   "shopOrderPlacedBody": "{name} has your order. Every step shows up here.",
-  "@shopOrderPlacedBody": {"placeholders": {"name": {"type": "String"}}},
+  "@shopOrderPlacedBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopStatusPlaced": "Placed",
   "shopStatusConfirmed": "Confirmed",
   "shopStatusPacked": "Packed",
@@ -1954,9 +2363,21 @@
   "shopPaymentRefunded": "Refunded",
   "shopPaymentCodDue": "Pay when it arrives",
   "shopPayNowTitle": "Pay {amount}",
-  "@shopPayNowTitle": {"placeholders": {"amount": {"type": "String"}}},
+  "@shopPayNowTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "shopPayNowBody": "The money goes straight to {name}'s UPI account. After paying, enter the UPI reference number (UTR) here.",
-  "@shopPayNowBody": {"placeholders": {"name": {"type": "String"}}},
+  "@shopPayNowBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopOpenUpi": "Open UPI app",
   "shopCopyUpi": "Copy UPI ID",
   "shopCopied": "Copied",
@@ -1978,9 +2399,21 @@
   "shopMakerNote": "Note from the maker",
   "shopYourNote": "Your note",
   "shopPlacedOn": "Ordered on {date}",
-  "@shopPlacedOn": {"placeholders": {"date": {"type": "String"}}},
+  "@shopPlacedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "shopPieces": "{count, plural, =1{1 piece} other{{count} pieces}}",
-  "@shopPieces": {"placeholders": {"count": {"type": "int"}}},
+  "@shopPieces": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopMethodUpi": "UPI",
   "shopMethodCod": "Cash on delivery",
   "shopSafeTitle": "Buying with trust",
@@ -2001,11 +2434,29 @@
   "shopDirections": "Directions",
   "shopSeeMaker": "Maker's page",
   "shopGenerations": "{count} generations",
-  "@shopGenerations": {"placeholders": {"count": {"type": "String"}}},
+  "@shopGenerations": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "shopYearsActive": "{count} years at it",
-  "@shopYearsActive": {"placeholders": {"count": {"type": "String"}}},
+  "@shopYearsActive": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "shopLanguages": "Speaks: {langs}",
-  "@shopLanguages": {"placeholders": {"langs": {"type": "String"}}},
+  "@shopLanguages": {
+    "placeholders": {
+      "langs": {
+        "type": "String"
+      }
+    }
+  },
   "shopMoreFromMaker": "More from this maker",
   "shopContactHint": "Fix a time by phone or message before you visit.",
   "savedChestTitle": "My treasure chest",
@@ -2020,23 +2471,59 @@
   "savedMine": "More of mine",
   "savedNoMatch": "Nothing matches this search",
   "savedOn": "Saved {date}",
-  "@savedOn": {"placeholders": {"date": {"type": "String"}}},
+  "@savedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "savedExplore": "Start exploring",
   "savedSwipeHint": "Swipe left to remove",
   "savedKindsCount": "{count, plural, =1{1 kind} other{{count} kinds}}",
-  "@savedKindsCount": {"placeholders": {"count": {"type": "int"}}},
+  "@savedKindsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopBarFrom": "From ₹{price}",
-  "@shopBarFrom": {"placeholders": {"price": {"type": "String"}}},
+  "@shopBarFrom": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
   "shopBarMakers": "{count, plural, =1{1 maker sells it} other{{count} makers sell it}}",
-  "@shopBarMakers": {"placeholders": {"count": {"type": "int"}}},
+  "@shopBarMakers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "shopBarNotYet": "Not on sale yet",
   "shopBarNotYetBody": "Say you want it and we will look for a maker.",
   "shopWantIt": "I want to buy this",
   "shopIMakeIt": "I make this",
   "shopWantText": "I want to buy {name}. Please add a maker who sells it in the app.",
-  "@shopWantText": {"placeholders": {"name": {"type": "String"}}},
+  "@shopWantText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopMakeText": "I make {name} and would like to sell it in Gujarat Safar. My name and village:",
-  "@shopMakeText": {"placeholders": {"name": {"type": "String"}}},
+  "@shopMakeText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "shopChooseTitle": "Choose a maker",
   "shopChooseBody": "Each maker sets their own price.",
   "shopSellHereTitle": "Are you a maker?",
@@ -2046,7 +2533,13 @@
   "bzTitle": "Haat bazaar",
   "bzByCraft": "Shop by craft",
   "bzItems": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
-  "@bzItems": {"placeholders": {"count": {"type": "int"}}},
+  "@bzItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "bzSort": "Sort",
   "bzFilter": "Filter",
   "bzSortRelevance": "Recommended",
@@ -2070,7 +2563,13 @@
   "bzSeeAll": "See all",
   "bzOnCraftTitle": "In the Haat bazaar",
   "bzOnCraftSome": "{count, plural, =1{1 item of this craft is on sale} other{{count} items of this craft are on sale}}",
-  "@bzOnCraftSome": {"placeholders": {"count": {"type": "int"}}},
+  "@bzOnCraftSome": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "bzOnCraftNone": "Items by this craft's makers will be in the Haat bazaar as they join.",
   "bzOpen": "Open the Haat bazaar",
   "bzElsewhere": "On the maker's shop",
@@ -2154,7 +2653,6 @@
   "msTwentyFiveVisits": "25 places visited",
   "msThreeVisitRegions": "Visited 3 regions",
   "msAllVisitRegions": "All of Gujarat: visited all 6 regions",
-
   "checksTitle": "Before you go",
   "checksWarnings": "{n, plural, =1{1 warning} other{{n} warnings}}",
   "checksAllFine": "Nothing to warn about for these dates.",
@@ -2329,5 +2827,26 @@
   "offlineTripNone": "The regions of this trip's places aren't known yet. Save them from Profile → Offline regions.",
   "offlineTripStarted": "Saving for offline: {regions}",
   "offlineTripDone": "Trip saved for offline",
-  "offlineTripSome": "{ok} of {total} regions saved. Try again with a better connection."
+  "offlineTripSome": "{ok} of {total} regions saved. Try again with a better connection.",
+  "aiThinking": "AI is planning your yatra…",
+  "aiThinkingSub": "Looking at distances, good months and closures of your places.",
+  "aiMark": "AI",
+  "aiOff": "AI planning isn't available right now, so the app planned it by distance.",
+  "aiLimit": "You've used today's {count} AI plans, so the app planned it by distance. Try AI again tomorrow.",
+  "aiFailed": "The AI couldn't plan it this time, so the app planned it by distance.",
+  "aiReadyTitle": "Your yatra is ready",
+  "aiLeftOut": "Left out",
+  "aiCheckNote": "Planned by AI from the app's own place data. Check timings, roads and permits before you go.",
+  "aiOpenTrip": "Open the trip",
+  "aiNeedPlaces": "Add at least two places with a map point first.",
+  "aiRearrangeMenu": "Rearrange with AI",
+  "aiNotesMenu": "Day notes with AI",
+  "aiRearrangeTitle": "AI's new plan",
+  "aiKeepMine": "Keep mine",
+  "aiUseThis": "Use this plan",
+  "aiNotesDone": "Notes added to each day.",
+  "aiFillButton": "Ideas for free time",
+  "aiFillTitle": "Ideas for Day {n}",
+  "aiNoNearby": "No other places from the app are close to this day's stops.",
+  "aiAdd": "Add"
 }

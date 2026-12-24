@@ -7869,4 +7869,76 @@ class AppLocalizationsEn extends AppLocalizations {
   String offlineTripSome(int ok, int total) {
     return '$ok of $total regions saved. Try again with a better connection.';
   }
+
+  @override
+  String get aiThinking => 'AI is planning your yatra…';
+
+  @override
+  String get aiThinkingSub =>
+      'Looking at distances, good months and closures of your places.';
+
+  @override
+  String get aiMark => 'AI';
+
+  @override
+  String get aiOff =>
+      'AI planning isn\'t available right now, so the app planned it by distance.';
+
+  @override
+  String aiLimit(int count) {
+    return 'You\'ve used today\'s $count AI plans, so the app planned it by distance. Try AI again tomorrow.';
+  }
+
+  @override
+  String get aiFailed =>
+      'The AI couldn\'t plan it this time, so the app planned it by distance.';
+
+  @override
+  String get aiReadyTitle => 'Your yatra is ready';
+
+  @override
+  String get aiLeftOut => 'Left out';
+
+  @override
+  String get aiCheckNote =>
+      'Planned by AI from the app\'s own place data. Check timings, roads and permits before you go.';
+
+  @override
+  String get aiOpenTrip => 'Open the trip';
+
+  @override
+  String get aiNeedPlaces => 'Add at least two places with a map point first.';
+
+  @override
+  String get aiRearrangeMenu => 'Rearrange with AI';
+
+  @override
+  String get aiNotesMenu => 'Day notes with AI';
+
+  @override
+  String get aiRearrangeTitle => 'AI\'s new plan';
+
+  @override
+  String get aiKeepMine => 'Keep mine';
+
+  @override
+  String get aiUseThis => 'Use this plan';
+
+  @override
+  String get aiNotesDone => 'Notes added to each day.';
+
+  @override
+  String get aiFillButton => 'Ideas for free time';
+
+  @override
+  String aiFillTitle(int n) {
+    return 'Ideas for Day $n';
+  }
+
+  @override
+  String get aiNoNearby =>
+      'No other places from the app are close to this day\'s stops.';
+
+  @override
+  String get aiAdd => 'Add';
 }

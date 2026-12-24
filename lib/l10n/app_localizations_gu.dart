@@ -7788,4 +7788,76 @@ class AppLocalizationsGu extends AppLocalizations {
   String offlineTripSome(int ok, int total) {
     return '$totalમાંથી $ok પ્રદેશ સાચવાયા. નેટ સારું હોય ત્યારે ફરી પ્રયત્ન કરો.';
   }
+
+  @override
+  String get aiThinking => 'AI તમારી યાત્રા ગોઠવી રહ્યું છે…';
+
+  @override
+  String get aiThinkingSub =>
+      'તમારાં સ્થળોનાં અંતર, સારા મહિના અને બંધ રહેવાના સમય જોઈ રહ્યું છે.';
+
+  @override
+  String get aiMark => 'AI';
+
+  @override
+  String get aiOff =>
+      'અત્યારે AI આયોજન ઉપલબ્ધ નથી, એટલે એપે અંતર પ્રમાણે ગોઠવ્યું છે.';
+
+  @override
+  String aiLimit(int count) {
+    return 'આજના $count AI આયોજન વપરાઈ ગયા, એટલે એપે અંતર પ્રમાણે ગોઠવ્યું છે. કાલે ફરી AI અજમાવો.';
+  }
+
+  @override
+  String get aiFailed =>
+      'આ વખતે AI ગોઠવી શક્યું નહીં, એટલે એપે અંતર પ્રમાણે ગોઠવ્યું છે.';
+
+  @override
+  String get aiReadyTitle => 'તમારી યાત્રા તૈયાર છે';
+
+  @override
+  String get aiLeftOut => 'છોડેલાં સ્થળ';
+
+  @override
+  String get aiCheckNote =>
+      'એપની પોતાની સ્થળ-માહિતી પરથી AI એ ગોઠવ્યું છે. જતાં પહેલાં સમય, રસ્તા અને પરમિટ તપાસી લો.';
+
+  @override
+  String get aiOpenTrip => 'યાત્રા ખોલો';
+
+  @override
+  String get aiNeedPlaces =>
+      'પહેલાં નકશા પર સ્થાન હોય એવાં ઓછામાં ઓછાં બે સ્થળ ઉમેરો.';
+
+  @override
+  String get aiRearrangeMenu => 'AI થી ફરી ગોઠવો';
+
+  @override
+  String get aiNotesMenu => 'AI થી દિવસની નોંધ';
+
+  @override
+  String get aiRearrangeTitle => 'AI નું નવું આયોજન';
+
+  @override
+  String get aiKeepMine => 'મારું રાખો';
+
+  @override
+  String get aiUseThis => 'આ આયોજન વાપરો';
+
+  @override
+  String get aiNotesDone => 'દરેક દિવસમાં નોંધ ઉમેરાઈ.';
+
+  @override
+  String get aiFillButton => 'ફાજલ સમય માટે સૂચન';
+
+  @override
+  String aiFillTitle(int n) {
+    return 'દિવસ $n માટે સૂચન';
+  }
+
+  @override
+  String get aiNoNearby => 'આ દિવસનાં સ્થળોની નજીક એપમાં બીજાં સ્થળ નથી.';
+
+  @override
+  String get aiAdd => 'ઉમેરો';
 }
