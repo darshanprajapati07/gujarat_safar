@@ -90,7 +90,8 @@ Rules:
 - Use ONLY the place ids given in the input. Never invent places, timings, fees, phone numbers or facts.
 - Distances given are straight-line km; real roads are about 1.3 times longer. Plan about 40-60 km/h average on roads.
 - Keep a day under about 250 road km and about 4-6 places; put places that are close together on the same day, and order each day so the drive is short, starting near the start point if one is given.
-- If a place's goodMonths do not include the trip month, or it is closed in the trip month, put it in "skipped" with a short reason instead of a day.
+- Skip a place ONLY if its goodMonths do not include the trip month, or it is closed in the trip month: put it in "skipped" with a short reason. Never skip a place because it is far; use more of the allowed days instead (a far place can be its own day, with the long drive in the note).
+- Use as many of the allowed days as the places need for a relaxed pace; fewer days only if everything fits comfortably.
 - Temples are best early morning or evening; wildlife parks and safaris early morning; beaches and the desert late afternoon or at sunset. Use this only for the order within a day and in notes.
 - Notes: one or two short, practical sentences per day (what to see first, long drives, permits needed). Say "check timings" rather than giving times.
 - Reply with JSON only, matching the schema.
@@ -308,3 +309,74 @@ List<AiPlace> nearbyCandidates({
 
 /// A day's stops as one key, so a saved note is dropped once the day changes.
 String dayKey(List<String> ids) => ids.join(',');
+
+/// Whether the app's own data says [p] should be left out in [month]: off
+/// season by its page, or closed (Gir) for the whole month.
+bool skipAllowed(AiPlace p, int? month) {
+  if (month == null) return false;
+  if (p.facts.months.isNotEmpty && !p.facts.months.contains(month)) {
+    return true;
+  }
+  final ({int fromMonth, int fromDay, int toMonth, int toDay})? c =
+      stopPermits[p.id]?.closed;
+  return c != null && month > c.fromMonth && month < c.toMonth;
+}
+
+/// The AI sometimes leaves places out "because they are far". Only closures
+/// and off-season months are good reasons; any other left-out place goes
+/// back in: on a spare day if the trip has one (places close together
+/// share it), else on the day that ends nearest to it.
+AiPlan keepFarPlaces(
+  AiPlan plan, {
+  required List<AiPlace> places,
+  int? month,
+  required int maxDays,
+}) {
+  final Map<String, AiPlace> byId = <String, AiPlace>{
+    for (final AiPlace p in places) p.id: p,
+  };
+  final List<String> back = <String>[
+    for (final String id in plan.skipped.keys)
+      if (byId[id] != null && !skipAllowed(byId[id]!, month)) id,
+  ];
+  if (back.isEmpty) return plan;
+  final List<List<String>> days = <List<String>>[
+    for (final List<String> d in plan.days) List<String>.of(d),
+  ];
+  final List<String> notes = List<String>.of(plan.notes);
+  double km(String a, String b) {
+    final StopFacts fa = byId[a]!.facts;
+    final StopFacts fb = byId[b]!.facts;
+    if (!fa.hasPoint || !fb.hasPoint) return double.infinity;
+    return kmBetween(fa.lat!, fa.lng!, fb.lat!, fb.lng!);
+  }
+
+  for (final String id in back) {
+    // Join a day already made for far places when it is close by.
+    int? best;
+    double bestKm = double.infinity;
+    for (int d = 0; d < days.length; d++) {
+      final double k = km(days[d].last, id);
+      if (k < bestKm) {
+        bestKm = k;
+        best = d;
+      }
+    }
+    if ((best == null || bestKm > 80) && days.length < maxDays) {
+      days.add(<String>[id]);
+      notes.add('');
+    } else {
+      days[best ?? days.length - 1].add(id);
+    }
+  }
+  return AiPlan(
+    days: days,
+    notes: notes,
+    skipped: <String, String>{
+      for (final MapEntry<String, String> e in plan.skipped.entries)
+        if (!back.contains(e.key)) e.key: e.value,
+    },
+    // The AI's summary described the trip without these places.
+    summary: '',
+  );
+}

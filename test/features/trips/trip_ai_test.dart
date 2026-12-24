@@ -234,6 +234,58 @@ void main() {
     });
   });
 
+  group('keepFarPlaces', () {
+    final List<AiPlace> places = <AiPlace>[
+      _p('ahmedabad', 23.02, 72.57),
+      _p('pl-gir', 21.12, 70.82),
+      _p('somnath', 20.89, 70.40),
+      _p('veraval', 20.91, 70.37),
+    ];
+    const AiPlan plan = AiPlan(
+      days: <List<String>>[
+        <String>['ahmedabad'],
+      ],
+      notes: <String>['n'],
+      skipped: <String, String>{
+        'pl-gir': 'Closed',
+        'somnath': 'Too far',
+        'veraval': 'Too far',
+      },
+      summary: 'A 1-day trip',
+    );
+
+    test('only closures stay left out; far places get a spare day', () {
+      final AiPlan p = keepFarPlaces(
+        plan,
+        places: places,
+        month: 7,
+        maxDays: 3,
+      );
+      expect(p.skipped.keys, <String>['pl-gir']);
+      expect(p.days, <List<String>>[
+        <String>['ahmedabad'],
+        <String>['somnath', 'veraval'],
+      ]);
+      expect(p.notes.length, p.days.length);
+      expect(p.summary, isEmpty);
+    });
+
+    test('with no spare day they join the nearest day', () {
+      final AiPlan p = keepFarPlaces(
+        plan,
+        places: places,
+        month: 7,
+        maxDays: 1,
+      );
+      expect(p.days.single, <String>['ahmedabad', 'somnath', 'veraval']);
+    });
+
+    test('without a month nothing may be left out', () {
+      final AiPlan p = keepFarPlaces(plan, places: places, maxDays: 3);
+      expect(p.skipped, isEmpty);
+    });
+  });
+
   test('day notes disappear once the day changes', () async {
     final ProviderContainer c = await _container(null);
     final AiDayNotes notes = c.read(aiDayNotesProvider.notifier);

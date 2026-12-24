@@ -78,13 +78,16 @@ class FirebaseTripAi implements TripAiModel {
         ),
       );
 
+  /// The answer shape for [task].
+  static Schema schemaFor(AiTask task) => switch (task) {
+    AiTask.plan => _planSchema,
+    AiTask.fill => _fillSchema,
+    AiTask.notes => _notesSchema,
+  };
+
   @override
   Future<String> run(AiTask task, String prompt) async {
-    final Schema schema = switch (task) {
-      AiTask.plan => _planSchema,
-      AiTask.fill => _fillSchema,
-      AiTask.notes => _notesSchema,
-    };
+    final Schema schema = schemaFor(task);
     final GenerateContentResponse r = await _model(schema)
         .generateContent(<Content>[Content.text(prompt)]);
     final String? text = r.text;
@@ -195,7 +198,12 @@ class TripAi {
         lang: lang,
         rearrange: rearrange,
       ),
-      (String raw) => parsePlan(raw, ids: ids, maxDays: days),
+      (String raw) {
+        final AiPlan? p = parsePlan(raw, ids: ids, maxDays: days);
+        return p == null
+            ? null
+            : keepFarPlaces(p, places: places, month: month, maxDays: days);
+      },
     );
   }
 
