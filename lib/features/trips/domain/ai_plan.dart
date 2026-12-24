@@ -1,0 +1,310 @@
+import 'dart:convert';
+
+import '../../heritage/domain/heritage.dart' show kmBetween;
+import 'trip_checks.dart';
+
+/// One place handed to the AI: only the app's own checked data, never
+/// anything about the user.
+class AiPlace {
+  const AiPlace({required this.id, required this.name, required this.facts});
+
+  final String id;
+
+  /// English name (the model reasons best in English).
+  final String name;
+  final StopFacts facts;
+
+  Map<String, Object?> toJson() {
+    final StopPermit? permit = stopPermits[id];
+    return <String, Object?>{
+      'id': id,
+      'name': name,
+      if (facts.hasPoint) 'lat': _round(facts.lat!, 3),
+      if (facts.hasPoint) 'lng': _round(facts.lng!, 3),
+      if (facts.region != null) 'region': facts.region!.name,
+      if (facts.placeKind != null) 'kind': facts.placeKind!.name,
+      if (facts.heritageKind != null) 'heritage': facts.heritageKind!.name,
+      if (facts.isHoly) 'temple': true,
+      if (facts.months.isNotEmpty) 'goodMonths': facts.months,
+      if (permit != null) 'permitNeeded': permit.kind.name,
+      if (permit?.closed != null)
+        'closed':
+            '${permit!.closed!.fromDay}/${permit.closed!.fromMonth}'
+            ' to ${permit.closed!.toDay}/${permit.closed!.toMonth}',
+    };
+  }
+}
+
+double _round(double v, int places) {
+  final double f = places == 3 ? 1000 : 10;
+  return (v * f).roundToDouble() / f;
+}
+
+/// Language for the AI's notes.
+enum AiLang { gu, en }
+
+/// What the AI sent back, after the app has checked it.
+class AiPlan {
+  const AiPlan({
+    required this.days,
+    this.notes = const <String>[],
+    this.skipped = const <String, String>{},
+    this.summary = '',
+  });
+
+  /// Place ids, day by day.
+  final List<List<String>> days;
+
+  /// A short note per day (same length as [days], may be empty strings).
+  final List<String> notes;
+
+  /// Places left out, with the AI's reason.
+  final Map<String, String> skipped;
+  final String summary;
+}
+
+/// Gives the AI the straight-line distances, so it does not guess them.
+Map<String, Object?> _distances(List<AiPlace> places) {
+  final List<AiPlace> pts = places
+      .where((AiPlace p) => p.facts.hasPoint)
+      .toList();
+  if (pts.length > 30) return const <String, Object?>{};
+  final Map<String, Object?> out = <String, Object?>{};
+  for (int i = 0; i < pts.length; i++) {
+    for (int j = i + 1; j < pts.length; j++) {
+      final double km = kmBetween(
+        pts[i].facts.lat!,
+        pts[i].facts.lng!,
+        pts[j].facts.lat!,
+        pts[j].facts.lng!,
+      );
+      out['${pts[i].id}|${pts[j].id}'] = km.round();
+    }
+  }
+  return out;
+}
+
+const String aiSystemRules = '''
+You plan road trips inside Gujarat, India, for the Gujarat Safar app.
+Rules:
+- Use ONLY the place ids given in the input. Never invent places, timings, fees, phone numbers or facts.
+- Distances given are straight-line km; real roads are about 1.3 times longer. Plan about 40-60 km/h average on roads.
+- Keep a day under about 250 road km and about 4-6 places; put places that are close together on the same day, and order each day so the drive is short, starting near the start point if one is given.
+- If a place's goodMonths do not include the trip month, or it is closed in the trip month, put it in "skipped" with a short reason instead of a day.
+- Temples are best early morning or evening; wildlife parks and safaris early morning; beaches and the desert late afternoon or at sunset. Use this only for the order within a day and in notes.
+- Notes: one or two short, practical sentences per day (what to see first, long drives, permits needed). Say "check timings" rather than giving times.
+- Reply with JSON only, matching the schema.
+''';
+
+String _langLine(AiLang lang) => lang == AiLang.gu
+    ? 'Write the notes and summary in simple Gujarati (Gujarati script).'
+    : 'Write the notes and summary in simple English.';
+
+/// Prompt for making a new trip (or rearranging one) from [places].
+String planPrompt({
+  required List<AiPlace> places,
+  required int days,
+  int? month,
+  ({double lat, double lng, String name})? from,
+  required AiLang lang,
+  bool rearrange = false,
+}) {
+  final Map<String, Object?> input = <String, Object?>{
+    'task': rearrange
+        ? 'Rearrange these places of an existing trip into at most $days days.'
+        : 'Make a trip of at most $days days from these places.',
+    'maxDays': days,
+    if (month != null) 'tripMonth': month,
+    if (from != null)
+      'startFrom': <String, Object?>{
+        'name': from.name,
+        'lat': _round(from.lat, 3),
+        'lng': _round(from.lng, 3),
+      },
+    'places': <Object?>[for (final AiPlace p in places) p.toJson()],
+    'distancesKm': _distances(places),
+  };
+  return '${_langLine(lang)}\n'
+      'Every place id must appear exactly once, either in a day or in skipped.\n'
+      '${jsonEncode(input)}';
+}
+
+/// Prompt for the 1-3 places to add to a day with free time.
+String fillPrompt({
+  required List<AiPlace> day,
+  required List<AiPlace> candidates,
+  int? month,
+  required AiLang lang,
+}) {
+  final Map<String, Object?> input = <String, Object?>{
+    'task':
+        'This day of a trip has free time. Pick 1 to 3 of the candidates that '
+        'fit best with the day (close by, good in the trip month, a mix of '
+        'kinds) and give a short reason for each.',
+    if (month != null) 'tripMonth': month,
+    'dayPlaces': <Object?>[for (final AiPlace p in day) p.toJson()],
+    'candidates': <Object?>[for (final AiPlace p in candidates) p.toJson()],
+    'distancesKm': _distances(<AiPlace>[...day, ...candidates]),
+  };
+  return '${_langLine(lang)}\nUse only candidate ids.\n${jsonEncode(input)}';
+}
+
+/// Prompt for a note on each day of a trip, keeping the order.
+String notesPrompt({
+  required List<List<AiPlace>> days,
+  int? month,
+  required AiLang lang,
+}) {
+  final Map<String, Object?> input = <String, Object?>{
+    'task':
+        'Write one short practical note for each day of this trip, in the same '
+        'order. Do not change the plan.',
+    if (month != null) 'tripMonth': month,
+    'days': <Object?>[
+      for (final List<AiPlace> d in days)
+        <Object?>[for (final AiPlace p in d) p.toJson()],
+    ],
+    'distancesKm': _distances(<AiPlace>[
+      for (final List<AiPlace> d in days) ...d,
+    ]),
+  };
+  return '${_langLine(lang)}\n'
+      'Return exactly ${days.length} notes.\n${jsonEncode(input)}';
+}
+
+String _clean(Object? v, int max) {
+  if (v is! String) return '';
+  final String s = v.replaceAll(RegExp(r'\s+'), ' ').trim();
+  return s.length <= max ? s : '${s.substring(0, max - 1)}…';
+}
+
+Map<String, Object?>? _object(String raw) {
+  String s = raw.trim();
+  if (s.startsWith('```')) {
+    s = s
+        .replaceFirst(RegExp(r'^```[a-zA-Z]*'), '')
+        .replaceFirst(RegExp(r'```$'), '');
+  }
+  try {
+    final Object? j = jsonDecode(s);
+    return j is Map<String, Object?> ? j : null;
+  } on FormatException {
+    return null;
+  }
+}
+
+/// Checks the AI's trip. Returns null when it broke a rule: an unknown or
+/// repeated id, a place missing, too many days, or nothing planned.
+AiPlan? parsePlan(
+  String raw, {
+  required Set<String> ids,
+  required int maxDays,
+}) {
+  final Map<String, Object?>? j = _object(raw);
+  if (j == null) return null;
+  final Object? rawDays = j['days'];
+  if (rawDays is! List || rawDays.isEmpty || rawDays.length > maxDays) {
+    return null;
+  }
+  final Set<String> seen = <String>{};
+  final List<List<String>> days = <List<String>>[];
+  final List<String> notes = <String>[];
+  for (final Object? d in rawDays) {
+    if (d is! Map) return null;
+    final Object? stops = d['stops'];
+    if (stops is! List) return null;
+    final List<String> day = <String>[];
+    for (final Object? s in stops) {
+      if (s is! String || !ids.contains(s) || !seen.add(s)) return null;
+      day.add(s);
+    }
+    if (day.isEmpty) continue;
+    days.add(day);
+    notes.add(_clean(d['note'], 300));
+  }
+  final Map<String, String> skipped = <String, String>{};
+  final Object? rawSkip = j['skipped'];
+  if (rawSkip is List) {
+    for (final Object? s in rawSkip) {
+      if (s is! Map) return null;
+      final Object? id = s['id'];
+      if (id is! String || !ids.contains(id) || !seen.add(id)) return null;
+      skipped[id] = _clean(s['reason'], 200);
+    }
+  }
+  if (days.isEmpty || seen.length != ids.length) return null;
+  return AiPlan(
+    days: days,
+    notes: notes,
+    skipped: skipped,
+    summary: _clean(j['summary'], 400),
+  );
+}
+
+/// Checks the AI's picks for a free day: 1-3 known candidate ids.
+Map<String, String>? parseFill(String raw, {required Set<String> candidates}) {
+  final Map<String, Object?>? j = _object(raw);
+  final Object? picks = j?['picks'];
+  if (picks is! List || picks.isEmpty) return null;
+  final Map<String, String> out = <String, String>{};
+  for (final Object? p in picks.take(3)) {
+    if (p is! Map) return null;
+    final Object? id = p['id'];
+    if (id is! String || !candidates.contains(id) || out.containsKey(id)) {
+      return null;
+    }
+    out[id] = _clean(p['reason'], 200);
+  }
+  return out;
+}
+
+/// Checks the AI's day notes: exactly one per day.
+List<String>? parseNotes(String raw, {required int days}) {
+  final Map<String, Object?>? j = _object(raw);
+  final Object? notes = j?['notes'];
+  if (notes is! List || notes.length != days) return null;
+  final List<String> out = <String>[
+    for (final Object? n in notes) _clean(n, 300),
+  ];
+  return out.every((String n) => n.isEmpty) ? null : out;
+}
+
+/// Free places near a day's stops, for the "fill free time" picks: not in the
+/// trip, good in [month], within [maxKm] of one of the day's stops, nearest
+/// first.
+List<AiPlace> nearbyCandidates({
+  required List<AiPlace> day,
+  required List<AiPlace> all,
+  required Set<String> inTrip,
+  int? month,
+  double maxKm = 40,
+  int max = 15,
+}) {
+  final List<AiPlace> pts = day.where((AiPlace p) => p.facts.hasPoint).toList();
+  if (pts.isEmpty) return const <AiPlace>[];
+  final List<(AiPlace, double)> out = <(AiPlace, double)>[];
+  for (final AiPlace c in all) {
+    if (inTrip.contains(c.id) || !c.facts.hasPoint) continue;
+    if (month != null &&
+        c.facts.months.isNotEmpty &&
+        !c.facts.months.contains(month)) {
+      continue;
+    }
+    double best = double.infinity;
+    for (final AiPlace p in pts) {
+      final double km = kmBetween(
+        p.facts.lat!,
+        p.facts.lng!,
+        c.facts.lat!,
+        c.facts.lng!,
+      );
+      if (km < best) best = km;
+    }
+    if (best <= maxKm) out.add((c, best));
+  }
+  out.sort(((AiPlace, double) a, (AiPlace, double) b) => a.$2.compareTo(b.$2));
+  return <AiPlace>[for (final (AiPlace, double) x in out.take(max)) x.$1];
+}
+
+/// A day's stops as one key, so a saved note is dropped once the day changes.
+String dayKey(List<String> ids) => ids.join(',');

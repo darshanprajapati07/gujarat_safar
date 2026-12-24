@@ -86,6 +86,19 @@ class TripsController extends Notifier<List<Trip>> {
     return trip.id;
   }
 
+  /// Replaces all of a trip's days (the AI "rearrange" after the user
+  /// accepted it). Ticked-off stops stay ticked.
+  Future<void> setDays(String id, List<List<TripStop>> days) =>
+      _update(id, (Trip t) {
+        final List<List<TripStop>> kept = <List<TripStop>>[
+          for (final List<TripStop> d in days.take(Trip.maxDays))
+            List<TripStop>.unmodifiable(d.take(Trip.maxStops)),
+        ];
+        return t.copyWith(
+          days: kept.isEmpty ? const <List<TripStop>>[<TripStop>[]] : kept,
+        );
+      });
+
   Future<void> delete(String id) =>
       _save(state.where((Trip t) => t.id != id).toList());
 
