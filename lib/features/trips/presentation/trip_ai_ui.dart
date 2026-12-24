@@ -356,6 +356,13 @@ Future<void> rearrangeTripWithAi(
           month: trip.startDate?.month,
           lang: lang,
           rearrange: true,
+          currentDays: <List<String>>[
+            for (final List<TripStop> d in trip.days)
+              <String>[
+                for (final TripStop s in d)
+                  if (split.stops.containsKey(s.id)) s.id,
+              ],
+          ],
         ),
   );
   final AiPlan? plan = r.value;
@@ -378,6 +385,26 @@ Future<void> rearrangeTripWithAi(
   ];
   String name(String id) =>
       split.stops[id]?.title.resolve(Localizations.localeOf(context)) ?? id;
+  List<List<String>> ids(List<List<TripStop>> days) => <List<String>>[
+    for (final List<TripStop> d in days)
+      <String>[for (final TripStop s in d) s.id],
+  ];
+  final List<List<String>> before = ids(trip.days);
+  final List<List<String>> after = ids(next);
+  bool sameDay(int d) =>
+      d < before.length && before[d].join(',') == after[d].join(',');
+  final bool unchanged = <int>[for (int d = 0; d < after.length; d++) d]
+      .every(sameDay);
+  final double? kmBefore = planKm(before, facts);
+  final double? kmAfter = planKm(after, facts);
+  final int saved = kmBefore == null || kmAfter == null
+      ? 0
+      : (kmBefore - kmAfter).round();
+  final String verdict = unchanged
+      ? l10n.aiRearrangeSame
+      : saved >= 5
+      ? l10n.aiRearrangeSaves(saved)
+      : l10n.aiRearrangeBetterOrder;
   final bool yes =
       await showDialog<bool>(
         context: context,
@@ -394,6 +421,37 @@ Future<void> rearrangeTripWithAi(
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisSize: MainAxisSize.min,
               children: <Widget>[
+                Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.all(AppSpacing.sm),
+                  margin: const EdgeInsets.only(bottom: AppSpacing.sm),
+                  decoration: BoxDecoration(
+                    color: (unchanged ? AppColors.green : AppColors.gold)
+                        .withValues(alpha: 0.12),
+                    borderRadius: BorderRadius.circular(AppRadius.medium),
+                  ),
+                  child: Row(
+                    children: <Widget>[
+                      Icon(
+                        unchanged
+                            ? Icons.verified_outlined
+                            : Icons.alt_route_outlined,
+                        color: unchanged
+                            ? AppColors.green
+                            : AppColors.terracotta,
+                      ),
+                      const SizedBox(width: AppSpacing.sm),
+                      Expanded(
+                        child: Text(
+                          verdict,
+                          style: AppTextStyles.body.copyWith(
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
                 if (plan.summary.isNotEmpty) ...<Widget>[
                   Text(plan.summary),
                   const SizedBox(height: AppSpacing.sm),
@@ -405,12 +463,26 @@ Future<void> rearrangeTripWithAi(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: <Widget>[
-                          Text(
-                            l10n.tripDay(d + 1),
-                            style: AppTextStyles.body.copyWith(
-                              color: AppColors.maroon,
-                              fontWeight: FontWeight.w700,
-                            ),
+                          Row(
+                            children: <Widget>[
+                              Text(
+                                l10n.tripDay(d + 1),
+                                style: AppTextStyles.body.copyWith(
+                                  color: AppColors.maroon,
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                              if (!unchanged && !sameDay(d)) ...<Widget>[
+                                const SizedBox(width: AppSpacing.xs),
+                                Text(
+                                  l10n.aiChanged,
+                                  style: AppTextStyles.caption.copyWith(
+                                    color: AppColors.terracotta,
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                              ],
+                            ],
                           ),
                           Text(
                             <String>[

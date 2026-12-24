@@ -13469,7 +13469,7 @@ abstract class AppLocalizations {
   /// No description provided for @aiCheckNote.
   ///
   /// In gu, this message translates to:
-  /// **'એપની પોતાની સ્થળ-માહિતી પરથી AI એ ગોઠવ્યું છે. જતાં પહેલાં સમય, રસ્તા અને પરમિટ તપાસી લો.'**
+  /// **'એપની પોતાની સ્થળ-માહિતી પરથી Google Gemini AI એ ગોઠવ્યું છે. જતાં પહેલાં સમય, રસ્તા અને પરમિટ તપાસી લો.'**
   String get aiCheckNote;
 
   /// No description provided for @aiOpenTrip.
@@ -13543,6 +13543,30 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'ઉમેરો'**
   String get aiAdd;
+
+  /// No description provided for @aiRearrangeSame.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું આયોજન પહેલેથી શ્રેષ્ઠ ક્રમમાં છે. AI એ એ જ રાખ્યું; કારણ નીચે જુઓ.'**
+  String get aiRearrangeSame;
+
+  /// No description provided for @aiRearrangeSaves.
+  ///
+  /// In gu, this message translates to:
+  /// **'આશરે {km} કિમી ઓછું ડ્રાઇવિંગ.'**
+  String aiRearrangeSaves(int km);
+
+  /// No description provided for @aiRearrangeBetterOrder.
+  ///
+  /// In gu, this message translates to:
+  /// **'અંતર લગભગ સરખું, પણ દિવસ માટે વધુ સારો ક્રમ.'**
+  String get aiRearrangeBetterOrder;
+
+  /// No description provided for @aiChanged.
+  ///
+  /// In gu, this message translates to:
+  /// **'બદલાયું'**
+  String get aiChanged;
 }
 
 class _AppLocalizationsDelegate

@@ -7901,7 +7901,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aiCheckNote =>
-      'Planned by AI from the app\'s own place data. Check timings, roads and permits before you go.';
+      'Planned by Google Gemini AI from the app\'s own place data. Check timings, roads and permits before you go.';
 
   @override
   String get aiOpenTrip => 'Open the trip';
@@ -7941,4 +7941,20 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aiAdd => 'Add';
+
+  @override
+  String get aiRearrangeSame =>
+      'Your plan is already the best order. The AI kept it, see why below.';
+
+  @override
+  String aiRearrangeSaves(int km) {
+    return 'Saves about $km km of driving.';
+  }
+
+  @override
+  String get aiRearrangeBetterOrder =>
+      'About the same distance, in a better order for the day.';
+
+  @override
+  String get aiChanged => 'Changed';
 }

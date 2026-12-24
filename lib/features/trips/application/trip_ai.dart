@@ -186,6 +186,7 @@ class TripAi {
     ({double lat, double lng, String name})? from,
     required AiLang lang,
     bool rearrange = false,
+    List<List<String>>? currentDays,
   }) {
     final Set<String> ids = <String>{for (final AiPlace p in places) p.id};
     return _ask(
@@ -197,6 +198,7 @@ class TripAi {
         from: from,
         lang: lang,
         rearrange: rearrange,
+        currentDays: currentDays,
       ),
       (String raw) {
         final AiPlan? p = parsePlan(raw, ids: ids, maxDays: days);

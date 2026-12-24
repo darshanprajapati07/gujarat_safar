@@ -7820,7 +7820,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get aiCheckNote =>
-      'એપની પોતાની સ્થળ-માહિતી પરથી AI એ ગોઠવ્યું છે. જતાં પહેલાં સમય, રસ્તા અને પરમિટ તપાસી લો.';
+      'એપની પોતાની સ્થળ-માહિતી પરથી Google Gemini AI એ ગોઠવ્યું છે. જતાં પહેલાં સમય, રસ્તા અને પરમિટ તપાસી લો.';
 
   @override
   String get aiOpenTrip => 'યાત્રા ખોલો';
@@ -7860,4 +7860,20 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get aiAdd => 'ઉમેરો';
+
+  @override
+  String get aiRearrangeSame =>
+      'તમારું આયોજન પહેલેથી શ્રેષ્ઠ ક્રમમાં છે. AI એ એ જ રાખ્યું; કારણ નીચે જુઓ.';
+
+  @override
+  String aiRearrangeSaves(int km) {
+    return 'આશરે $km કિમી ઓછું ડ્રાઇવિંગ.';
+  }
+
+  @override
+  String get aiRearrangeBetterOrder =>
+      'અંતર લગભગ સરખું, પણ દિવસ માટે વધુ સારો ક્રમ.';
+
+  @override
+  String get aiChanged => 'બદલાયું';
 }

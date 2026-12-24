@@ -109,11 +109,19 @@ String planPrompt({
   ({double lat, double lng, String name})? from,
   required AiLang lang,
   bool rearrange = false,
+  List<List<String>>? currentDays,
 }) {
   final Map<String, Object?> input = <String, Object?>{
     'task': rearrange
-        ? 'Rearrange these places of an existing trip into at most $days days.'
+        ? 'This is an existing trip (currentDays). Improve it into at most '
+              '$days days: less driving, a sensible order within each day '
+              '(temples early or late, wildlife early, beaches and the desert '
+              'at sunset), and days balanced in effort. Change it only where '
+              'that really helps. In the summary say what you changed and '
+              'why, or, if the current plan is already the best, say so and '
+              'why.'
         : 'Make a trip of at most $days days from these places.',
+    if (rearrange && currentDays != null) 'currentDays': currentDays,
     'maxDays': days,
     if (month != null) 'tripMonth': month,
     if (from != null)
@@ -379,4 +387,24 @@ AiPlan keepFarPlaces(
     // The AI's summary described the trip without these places.
     summary: '',
   );
+}
+
+/// Straight-line km of a plan, stop to stop and day to day (null when no
+/// two stops have map points).
+double? planKm(List<List<String>> days, Map<String, StopFacts> facts) {
+  double km = 0;
+  StopFacts? last;
+  bool any = false;
+  for (final List<String> d in days) {
+    for (final String id in d) {
+      final StopFacts? f = facts[id];
+      if (f == null || !f.hasPoint) continue;
+      if (last != null) {
+        km += kmBetween(last.lat!, last.lng!, f.lat!, f.lng!);
+        any = true;
+      }
+      last = f;
+    }
+  }
+  return any ? km : null;
 }

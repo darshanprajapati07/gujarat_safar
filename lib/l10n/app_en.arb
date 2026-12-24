@@ -2836,7 +2836,7 @@
   "aiFailed": "The AI couldn't plan it this time, so the app planned it by distance.",
   "aiReadyTitle": "Your yatra is ready",
   "aiLeftOut": "Left out",
-  "aiCheckNote": "Planned by AI from the app's own place data. Check timings, roads and permits before you go.",
+  "aiCheckNote": "Planned by Google Gemini AI from the app's own place data. Check timings, roads and permits before you go.",
   "aiOpenTrip": "Open the trip",
   "aiNeedPlaces": "Add at least two places with a map point first.",
   "aiRearrangeMenu": "Rearrange with AI",
@@ -2848,5 +2848,9 @@
   "aiFillButton": "Ideas for free time",
   "aiFillTitle": "Ideas for Day {n}",
   "aiNoNearby": "No other places from the app are close to this day's stops.",
-  "aiAdd": "Add"
+  "aiAdd": "Add",
+  "aiRearrangeSame": "Your plan is already the best order. The AI kept it, see why below.",
+  "aiRearrangeSaves": "Saves about {km} km of driving.",
+  "aiRearrangeBetterOrder": "About the same distance, in a better order for the day.",
+  "aiChanged": "Changed"
 }
