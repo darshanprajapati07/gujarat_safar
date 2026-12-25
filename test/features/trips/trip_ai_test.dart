@@ -317,6 +317,29 @@ void main() {
     );
   });
 
+  test('fixed stops go to the AI with their day, and count per day', () {
+    final String prompt = planPrompt(
+      places: <AiPlace>[_p('a', 23.0, 72.5), _p('b', 23.2, 72.6)],
+      days: 2,
+      lang: AiLang.en,
+      rearrange: true,
+      currentDays: <List<String>>[
+        <String>['a', 'b'],
+        <String>[],
+      ],
+      fixedStops: const <AiFixedStop>[
+        (day: 0, name: 'Pethapur printing blocks', location: 'Pethapur'),
+      ],
+    );
+    expect(
+      prompt,
+      contains(
+        '"fixedStops":[{"day":1,"name":"Pethapur printing blocks","location":"Pethapur"}]',
+      ),
+    );
+    expect(prompt, contains('"currentStopsPerDay":[3,0]'));
+  });
+
   test('day notes disappear once the day changes', () async {
     final ProviderContainer c = await _container(null);
     final AiDayNotes notes = c.read(aiDayNotesProvider.notifier);

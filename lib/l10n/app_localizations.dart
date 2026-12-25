@@ -13597,6 +13597,24 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'તેના બદલે સૌથી નજીકનાં સ્થળ બતાવ્યાં છે.'**
   String get aiThenNearest;
+
+  /// No description provided for @aiWhatChanged.
+  ///
+  /// In gu, this message translates to:
+  /// **'શું બદલાયું'**
+  String get aiWhatChanged;
+
+  /// No description provided for @aiMoved.
+  ///
+  /// In gu, this message translates to:
+  /// **'{place}: દિવસ {from} → દિવસ {to}'**
+  String aiMoved(String place, int from, int to);
+
+  /// No description provided for @aiReordered.
+  ///
+  /// In gu, this message translates to:
+  /// **'દિવસ {n}: નવો ક્રમ'**
+  String aiReordered(int n);
 }
 
 class _AppLocalizationsDelegate

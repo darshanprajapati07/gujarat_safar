@@ -40,6 +40,10 @@ double _round(double v, int places) {
   return (v * f).roundToDouble() / f;
 }
 
+/// A stop the AI can't move (a craft, food or culture page with no map
+/// point). It stays on its day, but the AI counts it.
+typedef AiFixedStop = ({int day, String name, String? location});
+
 /// Language for the AI's notes.
 enum AiLang { gu, en }
 
@@ -110,6 +114,7 @@ String planPrompt({
   required AiLang lang,
   bool rearrange = false,
   List<List<String>>? currentDays,
+  List<AiFixedStop> fixedStops = const <AiFixedStop>[],
 }) {
   final Map<String, Object?> input = <String, Object?>{
     'task': rearrange
@@ -122,6 +127,36 @@ String planPrompt({
               'why.'
         : 'Make a trip of at most $days days from these places.',
     if (rearrange && currentDays != null) 'currentDays': currentDays,
+    if (rearrange && currentDays != null)
+      'currentStopsPerDay': <int>[
+        for (int d = 0; d < currentDays.length; d++)
+          currentDays[d].length +
+              fixedStops.where((AiFixedStop f) => f.day == d).length,
+      ],
+    if (rearrange)
+      'balanceRule':
+          'If one day has clearly more stops than another (see '
+          'currentStopsPerDay, which includes fixedStops), move movable '
+          'places that lie between or near the lighter day\'s places to that '
+          'day, so the days are even. The summary must describe only changes '
+          'you really made compared with currentDays.',
+    if (fixedStops.isNotEmpty) ...<String, Object?>{
+      'fixedStops': <Object?>[
+        for (final AiFixedStop f in fixedStops)
+          <String, Object?>{
+            'day': f.day + 1,
+            'name': f.name,
+            if (f.location != null && f.location!.isNotEmpty)
+              'location': f.location,
+          },
+      ],
+      'fixedStopsRule':
+          'fixedStops (day numbers start at 1) are also visited and stay on '
+          'their day after the planned places; you cannot move them and must '
+          'not put their names in "stops". Count them when balancing the days '
+          '(about an hour each), mention them in that day\'s note, and make '
+          'the summary describe the whole trip including them.',
+    },
     'maxDays': days,
     if (month != null) 'tripMonth': month,
     if (from != null)

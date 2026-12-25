@@ -7893,4 +7893,17 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get aiThenNearest => 'તેના બદલે સૌથી નજીકનાં સ્થળ બતાવ્યાં છે.';
+
+  @override
+  String get aiWhatChanged => 'શું બદલાયું';
+
+  @override
+  String aiMoved(String place, int from, int to) {
+    return '$place: દિવસ $from → દિવસ $to';
+  }
+
+  @override
+  String aiReordered(int n) {
+    return 'દિવસ $n: નવો ક્રમ';
+  }
 }

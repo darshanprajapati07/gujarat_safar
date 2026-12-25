@@ -4093,5 +4093,28 @@
   },
   "aiWhyFailed": "આ વખતે AI જવાબ આપી શક્યું નહીં.",
   "aiThenUnchanged": "તમારી યાત્રા બદલાઈ નથી; પછી ફરી પ્રયત્ન કરો.",
-  "aiThenNearest": "તેના બદલે સૌથી નજીકનાં સ્થળ બતાવ્યાં છે."
+  "aiThenNearest": "તેના બદલે સૌથી નજીકનાં સ્થળ બતાવ્યાં છે.",
+  "aiWhatChanged": "શું બદલાયું",
+  "aiMoved": "{place}: દિવસ {from} → દિવસ {to}",
+  "aiReordered": "દિવસ {n}: નવો ક્રમ",
+  "@aiMoved": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      },
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "@aiReordered": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  }
 }

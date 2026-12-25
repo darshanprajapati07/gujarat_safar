@@ -2857,5 +2857,8 @@
   "aiWhyLimit": "You've used today's {count} AI requests on this phone.",
   "aiWhyFailed": "The AI couldn't answer this time.",
   "aiThenUnchanged": "Your trip is unchanged; try again later.",
-  "aiThenNearest": "Showing the nearest places instead."
+  "aiThenNearest": "Showing the nearest places instead.",
+  "aiWhatChanged": "What changed",
+  "aiMoved": "{place}: Day {from} → Day {to}",
+  "aiReordered": "Day {n}: new order"
 }

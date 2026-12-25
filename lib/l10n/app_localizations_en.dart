@@ -7974,4 +7974,17 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aiThenNearest => 'Showing the nearest places instead.';
+
+  @override
+  String get aiWhatChanged => 'What changed';
+
+  @override
+  String aiMoved(String place, int from, int to) {
+    return '$place: Day $from → Day $to';
+  }
+
+  @override
+  String aiReordered(int n) {
+    return 'Day $n: new order';
+  }
 }

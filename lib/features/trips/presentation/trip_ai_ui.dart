@@ -383,6 +383,15 @@ Future<void> rearrangeTripWithAi(
                   if (split.stops.containsKey(s.id)) s.id,
               ],
           ],
+          fixedStops: <AiFixedStop>[
+            for (int d = 0; d < split.rest.length; d++)
+              for (final TripStop s in split.rest[d])
+                (
+                  day: d,
+                  name: _english(s.title),
+                  location: s.location == null ? null : _english(s.location!),
+                ),
+          ],
         ),
   );
   final AiPlan? plan = r.value;
@@ -424,6 +433,28 @@ Future<void> rearrangeTripWithAi(
   final int saved = kmBefore == null || kmAfter == null
       ? 0
       : (kmBefore - kmAfter).round();
+  // What really changed, worked out by the app (the AI's own summary can
+  // describe changes it didn't make).
+  int? dayOf(List<List<String>> days, String id) {
+    for (int d = 0; d < days.length; d++) {
+      if (days[d].contains(id)) return d;
+    }
+    return null;
+  }
+
+  final List<String> changes = <String>[
+    for (final String id in split.stops.keys)
+      if (dayOf(before, id) != null &&
+          dayOf(after, id) != null &&
+          dayOf(before, id) != dayOf(after, id))
+        l10n.aiMoved(name(id), dayOf(before, id)! + 1, dayOf(after, id)! + 1),
+    for (int d = 0; d < after.length; d++)
+      if (!sameDay(d) &&
+          d < before.length &&
+          (List<String>.of(before[d])..sort()).join(',') ==
+              (List<String>.of(after[d])..sort()).join(','))
+        l10n.aiReordered(d + 1),
+  ];
   final String verdict = unchanged
       ? l10n.aiRearrangeSame
       : saved >= 5
@@ -476,7 +507,21 @@ Future<void> rearrangeTripWithAi(
                     ],
                   ),
                 ),
-                if (plan.summary.isNotEmpty) ...<Widget>[
+                if (changes.isNotEmpty) ...<Widget>[
+                  Text(
+                    l10n.aiWhatChanged,
+                    style: AppTextStyles.body.copyWith(
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                  for (final String c in changes)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 2),
+                      child: Text('• $c', style: AppTextStyles.bodySmall),
+                    ),
+                  const SizedBox(height: AppSpacing.sm),
+                ] else if (unchanged && plan.summary.isNotEmpty) ...<Widget>[
+                  // Nothing changed: the AI's reason why the plan is good.
                   Text(plan.summary),
                   const SizedBox(height: AppSpacing.sm),
                 ],
