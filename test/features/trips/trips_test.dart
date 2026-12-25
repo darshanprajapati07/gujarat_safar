@@ -158,16 +158,27 @@ void main() {
     });
   });
 
-  test('Maps: one stop searches, several make a route in order', () {
-    expect(dayRouteUri(<TripStop>[_stop('a')]).path, '/maps/search/');
-    final Uri route = dayRouteUri(<TripStop>[
-      _stop('a'),
-      _stop('b', map: 'B Place'),
-      _stop('c'),
+  test('Maps: the whole day as a route from here, stop by stop', () {
+    final Uri one = dayRouteUri(<TripStop>[_stop('a')]);
+    expect(one.pathSegments, <String>['maps', 'dir', '', 'Test a, Village']);
+    final Uri route = dayRouteUri(
+      <TripStop>[_stop('a'), _stop('b', map: 'B Place'), _stop('c')],
+      points: <String, ({double lat, double lng})>{
+        'a': (lat: 23.2235, lng: 72.647),
+        'b': (lat: 1, lng: 1),
+      },
+    );
+    // Map points go as coordinates; the editors' own Maps text wins.
+    expect(route.pathSegments, <String>[
+      'maps',
+      'dir',
+      '',
+      '23.22350,72.64700',
+      'B Place',
+      'Test c, Village',
     ]);
-    expect(route.path, '/maps/dir/');
-    expect(route.queryParameters['waypoints'], 'Test a, Village|B Place');
-    expect(route.queryParameters['destination'], 'Test c, Village');
+    expect(route.toString(), startsWith('https://www.google.com/maps/dir//'));
+    expect(route.queryParameters['travelmode'], 'driving');
   });
 
   test('backup merge keeps the newer copy of a trip', () {

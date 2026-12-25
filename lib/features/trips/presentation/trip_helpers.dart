@@ -1,25 +1,43 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 
 import '../../../core/router/app_routes.dart';
 import '../../../core/utils/external_links.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/trip.dart';
+import '../application/stop_facts_provider.dart';
+import '../domain/trip_checks.dart';
 
-/// Maps directions through a day's stops, from wherever the user is.
-/// Google Maps accepts up to 9 waypoints, so the first 10 stops are used.
-Uri dayRouteUri(List<TripStop> stops) {
-  final List<String> q = stops
-      .take(10)
-      .map((TripStop s) => s.mapsText)
-      .toList();
-  if (q.length == 1) return mapsSearchUri(q.single);
-  return Uri.https('www.google.com', '/maps/dir/', <String, String>{
-    'api': '1',
-    'destination': q.last,
-    if (q.length > 1) 'waypoints': q.sublist(0, q.length - 1).join('|'),
-    'travelmode': 'driving',
-  });
+/// Google Maps directions from the user's location through all of a day's
+/// stops in order, so Maps shows the whole route with its distance and
+/// driving time. Uses the path form (`/maps/dir//A/B/C`), which the Maps app
+/// on phones follows stop by stop; the `waypoints=` form is often reduced to
+/// one place there. A stop with a map point goes as exact coordinates, the
+/// rest by name and town. Maps takes up to 10 stops, so the first 10 are used.
+Uri dayRouteUri(
+  List<TripStop> stops, {
+  Map<String, ({double lat, double lng})> points =
+      const <String, ({double lat, double lng})>{},
+}) {
+  String where(TripStop s) {
+    final ({double lat, double lng})? p = points[s.id];
+    if (p == null || s.mapQuery?.trim().isNotEmpty == true) return s.mapsText;
+    return '${p.lat.toStringAsFixed(5)},${p.lng.toStringAsFixed(5)}';
+  }
+
+  return Uri(
+    scheme: 'https',
+    host: 'www.google.com',
+    pathSegments: <String>[
+      'maps',
+      'dir',
+      // Empty: start from where the user is.
+      '',
+      for (final TripStop s in stops.take(10)) where(s),
+    ],
+    queryParameters: <String, String>{'travelmode': 'driving'},
+  );
 }
 
 String tripStopRoute(TripStop s) => switch (s.kind) {
@@ -182,13 +200,28 @@ class _TripNameDialogState extends State<_TripNameDialog> {
   }
 }
 
-/// Opens Maps for a day; shows a message if nothing can.
-Future<void> openDayRoute(BuildContext context, List<TripStop> stops) =>
-    openExternal(
-      context,
-      dayRouteUri(stops),
-      failedMessage: AppLocalizations.of(context).placeMapsFailed,
-    );
+/// Opens Maps with the whole day's route; shows a message if nothing can.
+Future<void> openDayRoute(BuildContext context, List<TripStop> stops) {
+  final Map<String, StopFacts> facts =
+      ProviderScope.containerOf(
+        context,
+        listen: false,
+      ).read(stopFactsProvider).value ??
+      const <String, StopFacts>{};
+  return openExternal(
+    context,
+    dayRouteUri(
+      stops,
+      points: <String, ({double lat, double lng})>{
+        for (final TripStop s in stops)
+          if (s.kind == TripStopKind.culture &&
+              (facts[s.id]?.hasPoint ?? false))
+            s.id: (lat: facts[s.id]!.lat!, lng: facts[s.id]!.lng!),
+      },
+    ),
+    failedMessage: AppLocalizations.of(context).placeMapsFailed,
+  );
+}
 
 /// Where a dated trip stands relative to [today].
 enum TripPhase { undated, upcoming, ongoing, finished }
