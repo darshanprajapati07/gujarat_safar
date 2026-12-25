@@ -158,26 +158,22 @@ void main() {
     });
   });
 
-  test('Maps: the whole day as a route from here, stop by stop', () {
-    final Uri one = dayRouteUri(<TripStop>[_stop('a')]);
-    expect(one.pathSegments, <String>['maps', 'dir', '', 'Test a, Village']);
-    final Uri route = dayRouteUri(
-      <TripStop>[_stop('a'), _stop('b', map: 'B Place'), _stop('c')],
-      points: <String, ({double lat, double lng})>{
-        'a': (lat: 23.2235, lng: 72.647),
-        'b': (lat: 1, lng: 1),
-      },
-    );
-    // Map points go as coordinates; the editors' own Maps text wins.
-    expect(route.pathSegments, <String>[
-      'maps',
-      'dir',
-      '',
-      '23.22350,72.64700',
-      'B Place',
-      'Test c, Village',
+  test('Maps: the whole day as a route, first stop to last', () {
+    expect(dayRouteUri(<TripStop>[_stop('a')]).path, '/maps/search/');
+    final Uri two = dayRouteUri(<TripStop>[_stop('a'), _stop('b')]);
+    expect(two.queryParameters['origin'], 'Test a, Village');
+    expect(two.queryParameters['destination'], 'Test b, Village');
+    expect(two.queryParameters.containsKey('waypoints'), isFalse);
+    final Uri route = dayRouteUri(<TripStop>[
+      _stop('a'),
+      _stop('b', map: 'B Place'),
+      _stop('c'),
+      _stop('d'),
     ]);
-    expect(route.toString(), startsWith('https://www.google.com/maps/dir//'));
+    expect(route.path, '/maps/dir/');
+    expect(route.queryParameters['origin'], 'Test a, Village');
+    expect(route.queryParameters['waypoints'], 'B Place|Test c, Village');
+    expect(route.queryParameters['destination'], 'Test d, Village');
     expect(route.queryParameters['travelmode'], 'driving');
   });
 
