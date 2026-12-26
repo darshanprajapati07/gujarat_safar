@@ -204,9 +204,22 @@ class TripAi {
       ),
       (String raw) {
         final AiPlan? p = parsePlan(raw, ids: ids, maxDays: days);
-        return p == null
-            ? null
-            : keepFarPlaces(p, places: places, month: month, maxDays: days);
+        if (p == null) return null;
+        final AiPlan kept = keepFarPlaces(
+          p,
+          places: places,
+          month: month,
+          maxDays: days,
+        );
+        if (!rearrange) return kept;
+        return balanceDays(
+          kept,
+          places: places,
+          fixedPerDay: <int>[
+            for (int d = 0; d < days; d++)
+              fixedStops.where((AiFixedStop f) => f.day == d).length,
+          ],
+        );
       },
     );
   }

@@ -424,6 +424,93 @@ AiPlan keepFarPlaces(
   );
 }
 
+/// Evens out the days after the AI's plan, as the AI does not always follow
+/// the balancing rule. While one day has at least 3 more stops than another
+/// ([fixedPerDay] counts the stops the AI can't move), the heavy day's place
+/// nearest the light day moves there: to its start when the light day comes
+/// later, else to its end. A move that would add more than 30 km of driving
+/// is not made. Changed days lose their AI note, which described the old
+/// day.
+AiPlan balanceDays(
+  AiPlan plan, {
+  required List<AiPlace> places,
+  List<int> fixedPerDay = const <int>[],
+}) {
+  final Map<String, StopFacts> facts = <String, StopFacts>{
+    for (final AiPlace p in places) p.id: p.facts,
+  };
+  final List<List<String>> days = <List<String>>[
+    for (final List<String> d in plan.days) List<String>.of(d),
+  ];
+  if (days.length < 2) return plan;
+  final Set<int> changed = <int>{};
+  int load(int d) =>
+      days[d].length + (d < fixedPerDay.length ? fixedPerDay[d] : 0);
+  double km(String a, String b) {
+    final StopFacts? fa = facts[a];
+    final StopFacts? fb = facts[b];
+    if (fa == null || fb == null || !fa.hasPoint || !fb.hasPoint) {
+      return double.infinity;
+    }
+    return kmBetween(fa.lat!, fa.lng!, fb.lat!, fb.lng!);
+  }
+
+  for (int round = 0; round < 20; round++) {
+    int heavy = 0;
+    int light = 0;
+    for (int d = 1; d < days.length; d++) {
+      if (load(d) > load(heavy)) heavy = d;
+      if (load(d) < load(light)) light = d;
+    }
+    if (load(heavy) - load(light) < 3 || days[heavy].length < 2) break;
+    // The heavy day's place nearest the light day (or its end nearest it,
+    // when the light day has no places with map points yet).
+    String? pick;
+    double best = double.infinity;
+    for (final String id in days[heavy]) {
+      double k = double.infinity;
+      for (final String other in days[light]) {
+        final double x = km(id, other);
+        if (x < k) k = x;
+      }
+      if (k < best) {
+        best = k;
+        pick = id;
+      }
+    }
+    pick ??= light > heavy ? days[heavy].last : days[heavy].first;
+    final List<List<String>> next = <List<String>>[
+      for (final List<String> d in days) List<String>.of(d),
+    ];
+    next[heavy].remove(pick);
+    if (light > heavy) {
+      next[light].insert(0, pick);
+    } else {
+      next[light].add(pick);
+    }
+    final double? before = planKm(days, facts);
+    final double? after = planKm(next, facts);
+    if (before != null && after != null && after > before + 30) break;
+    days
+      ..clear()
+      ..addAll(next);
+    changed
+      ..add(heavy)
+      ..add(light);
+  }
+  if (changed.isEmpty) return plan;
+  return AiPlan(
+    days: days,
+    notes: <String>[
+      for (int d = 0; d < days.length; d++)
+        changed.contains(d) || d >= plan.notes.length ? '' : plan.notes[d],
+    ],
+    skipped: plan.skipped,
+    // The AI's summary described the days before they were evened out.
+    summary: '',
+  );
+}
+
 /// Straight-line km of a plan, stop to stop and day to day (null when no
 /// two stops have map points).
 double? planKm(List<List<String>> days, Map<String, StopFacts> facts) {

@@ -340,6 +340,72 @@ void main() {
     expect(prompt, contains('"currentStopsPerDay":[3,0]'));
   });
 
+  test('balanceDays moves the place nearest the light day, and stops', () {
+    // Like the user's trip: Gandhinagar places and two fixed stops on Day 1,
+    // only Atal Bridge (Ahmedabad) on Day 2.
+    final List<AiPlace> places = <AiPlace>[
+      _p('akshardham', 23.2297, 72.6730),
+      _p('mahatma', 23.2235, 72.6470),
+      _p('adalaj', 23.1667, 72.5800),
+      _p('atal', 23.0225, 72.5714),
+    ];
+    final AiPlan plan = balanceDays(
+      const AiPlan(
+        days: <List<String>>[
+          <String>['akshardham', 'mahatma', 'adalaj'],
+          <String>['atal'],
+        ],
+        notes: <String>['old note 1', 'old note 2'],
+        summary: 'kept it',
+      ),
+      places: places,
+      fixedPerDay: const <int>[2, 0],
+    );
+    expect(plan.days, <List<String>>[
+      <String>['akshardham', 'mahatma'],
+      <String>['adalaj', 'atal'],
+    ]);
+    expect(plan.notes, <String>['', '']);
+    expect(plan.summary, '');
+  });
+
+  test('balanceDays leaves even days and far moves alone', () {
+    const AiPlan even = AiPlan(
+      days: <List<String>>[
+        <String>['a', 'b'],
+        <String>['c'],
+      ],
+    );
+    final List<AiPlace> near = <AiPlace>[
+      _p('a', 23.0, 72.5),
+      _p('b', 23.01, 72.5),
+      _p('c', 23.02, 72.5),
+    ];
+    expect(identical(balanceDays(even, places: near), even), isTrue);
+    // Day 1 is heavy and Day 3 light, but Day 2 lies 220 km away, so
+    // moving a Day 1 place to Day 3 would mean driving there and back.
+    const AiPlan far = AiPlan(
+      days: <List<String>>[
+        <String>['a', 'b', 'c', 'd'],
+        <String>['m', 'n'],
+        <String>['z'],
+      ],
+    );
+    final AiPlan out = balanceDays(
+      far,
+      places: <AiPlace>[
+        _p('a', 23.0, 72.5),
+        _p('b', 23.01, 72.5),
+        _p('c', 23.02, 72.5),
+        _p('d', 23.03, 72.5),
+        _p('m', 21.0, 72.5),
+        _p('n', 21.01, 72.5),
+        _p('z', 21.0, 72.6),
+      ],
+    );
+    expect(identical(out, far), isTrue);
+  });
+
   test('day notes disappear once the day changes', () async {
     final ProviderContainer c = await _container(null);
     final AiDayNotes notes = c.read(aiDayNotesProvider.notifier);
