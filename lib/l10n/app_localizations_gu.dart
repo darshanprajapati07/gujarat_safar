@@ -782,7 +782,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get journeyVisitedEmpty =>
-      'કોઈ સ્થળ ખોલો અને “મેં અહીં મુલાકાત લીધી છે” ટૅપ કરો — તે તમારી પ્રવાસ ડાયરીમાં ઉમેરાશે.';
+      'કોઈ સ્થળ ખોલો અને “મારા પાસપોર્ટમાં સિક્કો” દબાવો: તે તમારી પ્રવાસ ડાયરીમાં ઉમેરાશે.';
 
   @override
   String journeyVisitedCount(num count) {
@@ -1395,7 +1395,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get passportVisitsEmpty =>
-      'મુસાફરી દરમિયાન સ્થળ પર “મેં મુલાકાત લીધી” દબાવો અને ટપાલ-સિક્કો મેળવો.';
+      'સ્થળના પાના પર “મારા પાસપોર્ટમાં સિક્કો” દબાવો તો સિક્કો મળે.';
 
   @override
   String get passportArtisans => 'શોધેલા કારીગરો';
@@ -1865,7 +1865,8 @@ class AppLocalizationsGu extends AppLocalizations {
   String get travellerHowRegion => 'નવો પ્રદેશ શોધો';
 
   @override
-  String get travellerHowVisit => 'કોઈ સ્થળે જઈને “હું અહીં ગયો/ગઈ” દબાવો';
+  String get travellerHowVisit =>
+      'કોઈ સ્થળે જઈને “મારા પાસપોર્ટમાં સિક્કો” દબાવો';
 
   @override
   String get travellerHowCategory => 'નવી શ્રેણીની પહેલી પરંપરા ખોલો';
@@ -2013,7 +2014,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get journeyStartStep2 =>
-      'સ્થળે જાઓ ત્યારે “મેં અહીં મુલાકાત લીધી છે” દબાવો: પોઇન્ટ અને સિક્કા મળશે.';
+      'સ્થળે જાઓ ત્યારે “મારા પાસપોર્ટમાં સિક્કો” દબાવીને ચેક-ઇન કરો: સોનેરી સિક્કો મળશે.';
 
   @override
   String get journeyStartStep3 => 'પ્રદેશમાંથી એક ટેપમાં યાત્રા બનાવો.';
@@ -6965,7 +6966,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get yatraWantNote =>
-      'મુલાકાત લીધા પછી સ્થળ પર “મેં અહીં મુલાકાત લીધી છે” દબાવો, એટલે તે ડાયરીમાં જશે.';
+      'મુલાકાત પછી સ્થળ પર “મારા પાસપોર્ટમાં સિક્કો” દબાવો, એટલે તે ડાયરીમાં જશે.';
 
   @override
   String get yatraWantRemove => 'યાદીમાંથી કાઢો';
@@ -6995,7 +6996,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get yatraBeenEmpty =>
-      'પ્રવાસમાં કોઈ સ્થળ જુઓ ત્યારે તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો. અહીં તમારી ડાયરી બનશે: પોતાનો ફોટો અને નોંધ ઉમેરી શકશો, અને પાસપોર્ટમાં સિક્કો લાગશે.';
+      'પ્રવાસમાં કોઈ સ્થળ જુઓ ત્યારે તેના પાના પર “મારા પાસપોર્ટમાં સિક્કો” દબાવો. અહીં તમારી ડાયરી બનશે: પોતાનો ફોટો અને નોંધ ઉમેરી શકશો.';
 
   @override
   String get yatraDiaryOpen => 'ડાયરી ખોલો';
@@ -7095,7 +7096,7 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get passportEmptyVisits =>
-      'પાસપોર્ટ હજી ખાલી છે. ગુજરાતમાં કોઈ સ્થળની મુલાકાત લો અને તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો: પહેલો સિક્કો લાગશે.';
+      'પાસપોર્ટ હજી ખાલી છે. ગુજરાતમાં કોઈ સ્થળે તેના પાના પર “મારા પાસપોર્ટમાં સિક્કો” દબાવો: પહેલો સિક્કો લાગશે.';
 
   @override
   String get passportPlanYatra => 'યાત્રા ગોઠવો';
@@ -7528,8 +7529,7 @@ class AppLocalizationsGu extends AppLocalizations {
   String get todayUnsee => 'હજી જોયું નથી';
 
   @override
-  String get todaySeenSnack =>
-      'જોઈ લીધું, અને “મેં અહીં મુલાકાત લીધી છે”માં ઉમેર્યું';
+  String get todaySeenSnack => 'જોઈ લીધું, અને પાસપોર્ટમાં યાદથી ઉમેર્યું';
 
   @override
   String get todayAddNote => 'નોંધ લખો';

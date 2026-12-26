@@ -787,7 +787,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get journeyVisitedEmpty =>
-      'Open a place and tap “I\'ve been here” to add it to your travel diary.';
+      'Open a place and tap “Stamp my passport” to add it to your travel diary.';
 
   @override
   String journeyVisitedCount(num count) {
@@ -1409,7 +1409,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get passportVisitsEmpty =>
-      'Mark a place with “I\'ve been here” on your travels to get a postmark.';
+      'Tap “Stamp my passport” on a place\'s page to get a stamp.';
 
   @override
   String get passportArtisans => 'Artisans discovered';
@@ -1895,7 +1895,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get travellerHowRegion => 'Explore a new region';
 
   @override
-  String get travellerHowVisit => 'Visit a place and tap “I\'ve been here”';
+  String get travellerHowVisit => 'Visit a place and tap “Stamp my passport”';
 
   @override
   String get travellerHowCategory =>
@@ -2056,7 +2056,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get journeyStartStep2 =>
-      'When you visit a place, tap “I\'ve been here” to earn points and stamps.';
+      'When you visit a place, tap “Stamp my passport” and check in for a gold stamp.';
 
   @override
   String get journeyStartStep3 => 'Make a trip from any region in one tap.';
@@ -7044,7 +7044,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yatraWantNote =>
-      'After your visit, tap “I\'ve been here” on the place and it moves to your diary.';
+      'After your visit, tap “Stamp my passport” on the place and it moves to your diary.';
 
   @override
   String get yatraWantRemove => 'Remove from the list';
@@ -7074,7 +7074,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yatraBeenEmpty =>
-      'When you visit a place, tap “I\'ve been here” on its page. Your diary grows here: add your own photo and a note, and your passport gets a stamp.';
+      'When you visit a place, tap “Stamp my passport” on its page. Your diary grows here: add your own photo and a note.';
 
   @override
   String get yatraDiaryOpen => 'Open the diary';
@@ -7176,7 +7176,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get passportEmptyVisits =>
-      'Your passport is still empty. Visit a place in Gujarat and tap “I\'ve been here” on its page to get your first stamp.';
+      'Your passport is still empty. At a place in Gujarat, tap “Stamp my passport” on its page to get your first stamp.';
 
   @override
   String get passportPlanYatra => 'Plan a yatra';
@@ -7609,7 +7609,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get todayUnsee => 'Not seen yet';
 
   @override
-  String get todaySeenSnack => 'Seen, and added to “I\'ve been here”';
+  String get todaySeenSnack => 'Seen, and added to your passport from memory';
 
   @override
   String get todayAddNote => 'Add a note';

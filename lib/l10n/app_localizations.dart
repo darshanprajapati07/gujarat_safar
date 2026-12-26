@@ -1511,7 +1511,7 @@ abstract class AppLocalizations {
   /// No description provided for @journeyVisitedEmpty.
   ///
   /// In gu, this message translates to:
-  /// **'કોઈ સ્થળ ખોલો અને “મેં અહીં મુલાકાત લીધી છે” ટૅપ કરો — તે તમારી પ્રવાસ ડાયરીમાં ઉમેરાશે.'**
+  /// **'કોઈ સ્થળ ખોલો અને “મારા પાસપોર્ટમાં સિક્કો” દબાવો: તે તમારી પ્રવાસ ડાયરીમાં ઉમેરાશે.'**
   String get journeyVisitedEmpty;
 
   /// No description provided for @journeyVisitedCount.
@@ -2477,7 +2477,7 @@ abstract class AppLocalizations {
   /// No description provided for @passportVisitsEmpty.
   ///
   /// In gu, this message translates to:
-  /// **'મુસાફરી દરમિયાન સ્થળ પર “મેં મુલાકાત લીધી” દબાવો અને ટપાલ-સિક્કો મેળવો.'**
+  /// **'સ્થળના પાના પર “મારા પાસપોર્ટમાં સિક્કો” દબાવો તો સિક્કો મળે.'**
   String get passportVisitsEmpty;
 
   /// No description provided for @passportArtisans.
@@ -3335,7 +3335,7 @@ abstract class AppLocalizations {
   /// No description provided for @travellerHowVisit.
   ///
   /// In gu, this message translates to:
-  /// **'કોઈ સ્થળે જઈને “હું અહીં ગયો/ગઈ” દબાવો'**
+  /// **'કોઈ સ્થળે જઈને “મારા પાસપોર્ટમાં સિક્કો” દબાવો'**
   String get travellerHowVisit;
 
   /// No description provided for @travellerHowCategory.
@@ -3581,7 +3581,7 @@ abstract class AppLocalizations {
   /// No description provided for @journeyStartStep2.
   ///
   /// In gu, this message translates to:
-  /// **'સ્થળે જાઓ ત્યારે “મેં અહીં મુલાકાત લીધી છે” દબાવો: પોઇન્ટ અને સિક્કા મળશે.'**
+  /// **'સ્થળે જાઓ ત્યારે “મારા પાસપોર્ટમાં સિક્કો” દબાવીને ચેક-ઇન કરો: સોનેરી સિક્કો મળશે.'**
   String get journeyStartStep2;
 
   /// No description provided for @journeyStartStep3.
@@ -12137,7 +12137,7 @@ abstract class AppLocalizations {
   /// No description provided for @yatraWantNote.
   ///
   /// In gu, this message translates to:
-  /// **'મુલાકાત લીધા પછી સ્થળ પર “મેં અહીં મુલાકાત લીધી છે” દબાવો, એટલે તે ડાયરીમાં જશે.'**
+  /// **'મુલાકાત પછી સ્થળ પર “મારા પાસપોર્ટમાં સિક્કો” દબાવો, એટલે તે ડાયરીમાં જશે.'**
   String get yatraWantNote;
 
   /// No description provided for @yatraWantRemove.
@@ -12173,7 +12173,7 @@ abstract class AppLocalizations {
   /// No description provided for @yatraBeenEmpty.
   ///
   /// In gu, this message translates to:
-  /// **'પ્રવાસમાં કોઈ સ્થળ જુઓ ત્યારે તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો. અહીં તમારી ડાયરી બનશે: પોતાનો ફોટો અને નોંધ ઉમેરી શકશો, અને પાસપોર્ટમાં સિક્કો લાગશે.'**
+  /// **'પ્રવાસમાં કોઈ સ્થળ જુઓ ત્યારે તેના પાના પર “મારા પાસપોર્ટમાં સિક્કો” દબાવો. અહીં તમારી ડાયરી બનશે: પોતાનો ફોટો અને નોંધ ઉમેરી શકશો.'**
   String get yatraBeenEmpty;
 
   /// No description provided for @yatraDiaryOpen.
@@ -12329,7 +12329,7 @@ abstract class AppLocalizations {
   /// No description provided for @passportEmptyVisits.
   ///
   /// In gu, this message translates to:
-  /// **'પાસપોર્ટ હજી ખાલી છે. ગુજરાતમાં કોઈ સ્થળની મુલાકાત લો અને તેના પાના પર “મેં અહીં મુલાકાત લીધી છે” દબાવો: પહેલો સિક્કો લાગશે.'**
+  /// **'પાસપોર્ટ હજી ખાલી છે. ગુજરાતમાં કોઈ સ્થળે તેના પાના પર “મારા પાસપોર્ટમાં સિક્કો” દબાવો: પહેલો સિક્કો લાગશે.'**
   String get passportEmptyVisits;
 
   /// No description provided for @passportPlanYatra.
@@ -13049,7 +13049,7 @@ abstract class AppLocalizations {
   /// No description provided for @todaySeenSnack.
   ///
   /// In gu, this message translates to:
-  /// **'જોઈ લીધું, અને “મેં અહીં મુલાકાત લીધી છે”માં ઉમેર્યું'**
+  /// **'જોઈ લીધું, અને પાસપોર્ટમાં યાદથી ઉમેર્યું'**
   String get todaySeenSnack;
 
   /// No description provided for @todayAddNote.
