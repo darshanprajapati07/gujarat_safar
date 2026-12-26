@@ -76,6 +76,8 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Your location is checked once, on this phone only, to stamp your Gujarat passport when you are at a place. It is never saved or sent.</string>
 	<key>NSCameraUsageDescription</key>
 	<string>The camera scans a trip's QR code and takes photos for your yatra diary.</string>
 	<key>NSPhotoLibraryUsageDescription</key>

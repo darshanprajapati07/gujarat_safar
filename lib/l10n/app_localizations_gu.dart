@@ -7906,4 +7906,207 @@ class AppLocalizationsGu extends AppLocalizations {
   String aiReordered(int n) {
     return 'દિવસ $n: નવો ક્રમ';
   }
+
+  @override
+  String get stampButton => 'મારા પાસપોર્ટમાં સિક્કો';
+
+  @override
+  String get stampManageHint => 'આ સ્થળનો તમારો સિક્કો ખોલે છે';
+
+  @override
+  String stampCheckedInOn(String date) {
+    return 'અહીં પહોંચ્યા · $date';
+  }
+
+  @override
+  String stampRememberedOn(String date) {
+    return 'મુલાકાત · $date · યાદથી';
+  }
+
+  @override
+  String get stampSheetIntro =>
+      'અહીં હો ત્યારે ચેક-ઇન કરો તો સોનેરી સિક્કો મળે, અથવા જૂની મુલાકાત યાદથી ઉમેરો.';
+
+  @override
+  String get stampSheetGold =>
+      'તમે અહીં ચેક-ઇન કર્યું છે, તેથી આ સિક્કો સોનેરી છે.';
+
+  @override
+  String get stampSheetMemory =>
+      'આ સિક્કો યાદથી ઉમેરેલો છે. અહીં હો ત્યારે ચેક-ઇન કરીને તેને સોનેરી બનાવો.';
+
+  @override
+  String get stampCheckIn => 'અહીં ચેક-ઇન કરો';
+
+  @override
+  String get stampMakeGold => 'હમણાં ચેક-ઇન કરીને સોનેરી બનાવો';
+
+  @override
+  String stampCheckInSub(String km) {
+    return 'સોનેરી સિક્કો. સ્થળથી $km કિમીની અંદર ચાલે છે. તમારું સ્થાન ફક્ત આ ફોન પર એક વાર જોવાય છે, ક્યારેય સાચવાતું નથી.';
+  }
+
+  @override
+  String get stampNoPoint =>
+      'આ પાના પર હજી નકશાનું સ્થાન નથી, તેથી ચેક-ઇન થઈ શકતું નથી.';
+
+  @override
+  String get stampFromMemory => 'હું પહેલાં ગયો/ગઈ છું';
+
+  @override
+  String get stampFromMemorySub =>
+      'જૂની મુલાકાત માટે આછો સિક્કો. પછી ચેક-ઇન કરીને સોનેરી બનાવી શકો.';
+
+  @override
+  String get stampRemove => 'આ સિક્કો કાઢો';
+
+  @override
+  String get stampRemoveSub =>
+      'સ્થળને તમારા પાસપોર્ટ અને યાત્રા ડાયરીમાંથી કાઢે છે.';
+
+  @override
+  String get stampLocating => 'તમે ક્યાં છો તે શોધીએ છીએ…';
+
+  @override
+  String get stampTooFarTitle => 'હજી અહીં નથી';
+
+  @override
+  String stampTooFar(String km, String radius) {
+    return 'તમે લગભગ $km કિમી દૂર છો. ચેક-ઇન સ્થળથી $radius કિમીની અંદર ચાલે છે. અહીં આવો ત્યારે ફરી કરો, અથવા જૂની મુલાકાત યાદથી ઉમેરો.';
+  }
+
+  @override
+  String get stampOk => 'બરાબર';
+
+  @override
+  String get stampServiceOff => 'ચેક-ઇન કરવા ફોનમાં લોકેશન ચાલુ કરો.';
+
+  @override
+  String get stampDenied =>
+      'ચેક-ઇન માટે એક વાર તમારું સ્થાન જોઈએ. સોનેરી સિક્કા માટે મંજૂરી આપો.';
+
+  @override
+  String get stampDeniedForever =>
+      'આ એપ માટે લોકેશન બંધ છે. ચેક-ઇન માટે સેટિંગ્સમાં મંજૂરી આપો.';
+
+  @override
+  String get stampOpenSettings => 'સેટિંગ્સ';
+
+  @override
+  String get stampFailed =>
+      'તમારું સ્થાન મળ્યું નહીં. ખુલ્લામાં, ઊંચી દીવાલોથી દૂર ફરી પ્રયત્ન કરો.';
+
+  @override
+  String stampGoldDone(String place) {
+    return 'સોનેરી સિક્કો! તમે $place પર ચેક-ઇન કર્યું.';
+  }
+
+  @override
+  String stampMemoryDone(String place) {
+    return '$place તમારા પાસપોર્ટમાં યાદથી ઉમેરાયું.';
+  }
+
+  @override
+  String get stampKindGold => 'ચેક-ઇન';
+
+  @override
+  String get stampKindMemory => 'યાદથી';
+
+  @override
+  String get colUnesco => 'ગુજરાતનો યુનેસ્કો વિશ્વ વારસો';
+
+  @override
+  String get colStepwells => 'વાવ';
+
+  @override
+  String get colForts => 'કિલ્લા';
+
+  @override
+  String get colTemples => 'મંદિરો અને યાત્રાધામ';
+
+  @override
+  String get colWildlife => 'વન્યજીવ અને પક્ષી અભયારણ્ય';
+
+  @override
+  String get colBeaches => 'દરિયાકિનારા અને ટાપુ';
+
+  @override
+  String get colRoute => 'યાત્રા';
+
+  @override
+  String passportShareCard(int stamps, int regions) {
+    return 'મારો ગુજરાત સફર પાસપોર્ટ: 6માંથી $regions પ્રદેશમાં $stamps સિક્કા.';
+  }
+
+  @override
+  String passportShareDone(String name) {
+    return 'મેં મારા ગુજરાત સફર પાસપોર્ટમાં $name પૂરું કર્યું!';
+  }
+
+  @override
+  String get passportCompleted => 'પૂર્ણ';
+
+  @override
+  String get passportFigStamps => 'સિક્કા';
+
+  @override
+  String get passportFigGold => 'ચેક-ઇન';
+
+  @override
+  String get passportFigRegions => 'પ્રદેશ';
+
+  @override
+  String get passportFigSets => 'પૂરા સેટ';
+
+  @override
+  String get passportNext => 'તમારા માટે આગળના સિક્કા';
+
+  @override
+  String get passportNextSub =>
+      'જે સ્થળો સેટ પૂરો કરવાની સૌથી નજીક લઈ જાય, તમારા છેલ્લા સિક્કાથી નજીકનાં પહેલાં.';
+
+  @override
+  String get passportRegionsSub =>
+      'પ્રદેશનો વિઝા ત્યાંની પહેલી મુલાકાતે લાગે છે. આંકડો બતાવે છે કે ત્યાંનાં કેટલાં સ્થળોના સિક્કા તમારી પાસે છે.';
+
+  @override
+  String get passportCollections => 'સંગ્રહ';
+
+  @override
+  String get passportCollectionsSub =>
+      'એપનાં પાનાં પરથી બનેલા સેટ. સેટનાં બધાં સ્થળોના સિક્કા મેળવો તો તેની મહોર મળે.';
+
+  @override
+  String passportStampSplit(int gold, int memory) {
+    return '$gold ચેક-ઇન · $memory યાદથી';
+  }
+
+  @override
+  String get passportNoteStamps =>
+      'સોનેરી સિક્કા ચેક-ઇન છે: “અહીં ચેક-ઇન કરો” દબાવ્યું ત્યારે ફોન સ્થળની નજીક હતો. આછા સિક્કા યાદથી ઉમેરેલા છે. તમારું સ્થાન ફક્ત તે ક્ષણે, આ ફોન પર જોવાય છે; ક્યારેય સાચવાતું કે મોકલાતું નથી.';
+
+  @override
+  String get passportHowTitle => 'તમારો પાસપોર્ટ કેવી રીતે ચાલે છે';
+
+  @override
+  String get passportHowGold =>
+      'સ્થળ પર હો ત્યારે તેનું પાનું ખોલો અને “મારા પાસપોર્ટમાં સિક્કો” → “અહીં ચેક-ઇન કરો” દબાવો, સોનેરી સિક્કો મળશે.';
+
+  @override
+  String get passportHowMemory =>
+      'પહેલાં ક્યાંક ગયા છો? “હું પહેલાં ગયો/ગઈ છું”થી આછો સિક્કો ઉમેરો.';
+
+  @override
+  String get passportHowSets =>
+      'સિક્કા તમારા પ્રદેશ વિઝા અને વાવ કે યુનેસ્કો સ્થળો જેવા સંગ્રહ ભરે છે. એક પૂરો કરો તો શેર કરી શકાય તેવું પ્રમાણપત્ર મળે.';
+
+  @override
+  String passportNextFor(String set, int n, int total) {
+    return '$set · $totalમાંથી $n થશે';
+  }
+
+  @override
+  String passportVisaCount(int done, int total) {
+    return '$totalમાંથી $done સ્થળ';
+  }
 }

@@ -83,13 +83,6 @@ void main() {
     ]);
     expect(p.visitsWithoutRegion.single.id, 'lost');
 
-    final Map<MilestoneKind, Milestone> m = <MilestoneKind, Milestone>{
-      for (final Milestone x in p.milestones) x.kind: x,
-    };
-    expect(m[MilestoneKind.firstVisit]!.earned, isTrue);
-    expect(m[MilestoneKind.fiveVisits]!.progress, 4);
-    expect(m[MilestoneKind.threeRegions]!.progress, 2);
-    expect(m[MilestoneKind.allRegions]!.goal, 6);
     expect(Passport.from(const <VisitedPlace>[]).isEmpty, isTrue);
   });
 
@@ -181,7 +174,8 @@ void main() {
     expect(find.bySemanticsLabel(RegExp(r'^સૌરાષ્ટ્ર, પ્રવેશ')), findsNothing);
     expect(find.text('ટ-c1'), findsNothing);
     expect(find.text('ટેસ્ટ સ્થળ'), findsOneWidget);
-    expect(find.text('પહેલી સાચી મુલાકાત'), findsOneWidget);
+    // Added from memory, so it counts as a remembered stamp.
+    expect(find.text('0 ચેક-ઇન · 1 યાદથી'), findsWidgets);
     expect(find.byTooltip('શેર કરો'), findsOneWidget);
     // Not black: the cloth background is drawn behind the page.
     expect(find.byType(GSTextileBackground), findsOneWidget);

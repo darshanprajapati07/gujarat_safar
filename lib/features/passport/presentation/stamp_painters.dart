@@ -159,18 +159,23 @@ class VisitStampPainter extends CustomPainter {
     required this.color,
     required this.date,
     required this.seed,
+    this.remembered = false,
   });
 
   final Color color;
   final String date;
   final int seed;
 
+  /// Added from memory: faint ink and no cancel lines, so it reads as a
+  /// lighter stamp than a check-in.
+  final bool remembered;
+
   @override
   void paint(Canvas canvas, Size size) {
     final math.Random r = math.Random(seed);
     final Offset c = size.center(Offset.zero);
     final double R = size.shortestSide / 2 - 3;
-    final Color ink = color.withValues(alpha: 0.9);
+    final Color ink = color.withValues(alpha: remembered ? 0.42 : 0.9);
     canvas.saveLayer(Offset.zero & size, Paint());
     final Paint p = Paint()
       ..style = PaintingStyle.stroke
@@ -197,6 +202,11 @@ class VisitStampPainter extends CustomPainter {
       maxWidth: R * 1.4,
       spacing: 0.5,
     );
+    if (remembered) {
+      _wear(canvas, size, seed + 1);
+      canvas.restore();
+      return;
+    }
     // Cancel lines running off to the right.
     final Paint wave = Paint()
       ..style = PaintingStyle.stroke
@@ -217,7 +227,7 @@ class VisitStampPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(VisitStampPainter old) =>
-      old.color != color || old.date != date;
+      old.color != color || old.date != date || old.remembered != remembered;
 }
 
 /// A region's entry visa: a double-ruled box with the region's name, the

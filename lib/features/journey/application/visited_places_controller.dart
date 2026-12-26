@@ -87,6 +87,40 @@ class VisitedPlacesController extends Notifier<List<VisitedPlace>> {
     await _save(next);
   }
 
+  /// Adds a passport stamp for [id], or turns a remembered one into a
+  /// check-in. The first visit's date is kept. Returns whether the place
+  /// was new.
+  Future<bool> stamp(
+    String id, {
+    required LocalizedText title,
+    LocalizedText? location,
+    Region? region,
+    required bool checkedIn,
+  }) async {
+    final int i = state.indexWhere((VisitedPlace p) => p.id == id);
+    final List<VisitedPlace> next;
+    if (i >= 0) {
+      if (!checkedIn || state[i].checkedIn) return false;
+      next = List<VisitedPlace>.of(state)
+        ..[i] = state[i].copyWith(checkedIn: true);
+    } else {
+      next = <VisitedPlace>[
+        VisitedPlace(
+          id: id,
+          title: title,
+          location: location,
+          region: region,
+          visitedOn: DateTime.now(),
+          checkedIn: checkedIn,
+        ),
+        ...state,
+      ];
+    }
+    state = next;
+    await _save(next);
+    return i < 0;
+  }
+
   Future<void> clear() async {
     state = const <VisitedPlace>[];
     await ref.read(sharedPreferencesProvider).remove(storageKey);

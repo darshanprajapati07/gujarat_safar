@@ -12,6 +12,7 @@ class VisitedPlace {
     required this.visitedOn,
     this.location,
     this.region,
+    this.checkedIn = false,
   });
 
   final String id;
@@ -23,6 +24,19 @@ class VisitedPlace {
   /// visas. Null for marks made before regions were kept.
   final Region? region;
 
+  /// Stamped on the spot: the phone was near the place's map point when the
+  /// user checked in. Otherwise the visit was added from memory.
+  final bool checkedIn;
+
+  VisitedPlace copyWith({bool? checkedIn}) => VisitedPlace(
+    id: id,
+    title: title,
+    location: location,
+    visitedOn: visitedOn,
+    region: region,
+    checkedIn: checkedIn ?? this.checkedIn,
+  );
+
   Map<String, Object?> toJson() => <String, Object?>{
     'id': id,
     'gu': title.gu,
@@ -31,6 +45,7 @@ class VisitedPlace {
     if (location?.en != null) 'locEn': location!.en,
     'on': visitedOn.millisecondsSinceEpoch,
     if (region != null) 'r': region!.name,
+    if (checkedIn) 'ci': true,
   };
 
   /// Returns `null` for anything malformed, so bad stored data is dropped.
@@ -53,6 +68,7 @@ class VisitedPlace {
           : null,
       visitedOn: DateTime.fromMillisecondsSinceEpoch(on),
       region: Region.values.asNameMap()[json['r']],
+      checkedIn: json['ci'] == true,
     );
   }
 }

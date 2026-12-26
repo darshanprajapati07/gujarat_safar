@@ -7,7 +7,11 @@ import '../../../core/theme/app_motion.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/localized_text.dart';
 import '../../../models/region.dart';
+import '../../../models/heritage_info.dart';
+import '../../../models/place_info.dart';
 import '../../../models/visited_place.dart';
+import '../../passport/application/check_in.dart';
+import '../../passport/presentation/stamp_sheet.dart';
 import '../application/visited_places_controller.dart';
 import '../application/want_to_go_controller.dart';
 
@@ -30,12 +34,20 @@ class PlaceMarkButtons extends StatelessWidget {
     required this.title,
     this.location,
     this.region,
+    this.lat,
+    this.lng,
+    this.placeKind,
+    this.heritageKind,
   });
 
   final String placeId;
   final LocalizedText title;
   final LocalizedText? location;
   final Region? region;
+  final double? lat;
+  final double? lng;
+  final PlKind? placeKind;
+  final HerKind? heritageKind;
 
   @override
   Widget build(BuildContext context) => Wrap(
@@ -53,6 +65,10 @@ class PlaceMarkButtons extends StatelessWidget {
         title: title,
         location: location,
         region: region,
+        lat: lat,
+        lng: lng,
+        placeKind: placeKind,
+        heritageKind: heritageKind,
       ),
     ],
   );
@@ -118,8 +134,11 @@ class WantToGoButton extends ConsumerWidget {
   }
 }
 
-/// "I've been here" toggle. Marked places become the travel diary and the
-/// passport's stamps on the Yatra tab.
+/// "Stamp my passport" on place and heritage pages. A stamp is either a
+/// check-in, made on the spot when the phone is near the place's map point
+/// (gold), or a visit added from memory (outline). A remembered stamp can
+/// be turned gold later by checking in there. Stamped places become the
+/// travel diary and the passport's stamps on the Yatra tab.
 class VisitedButton extends ConsumerWidget {
   const VisitedButton({
     super.key,
@@ -127,12 +146,20 @@ class VisitedButton extends ConsumerWidget {
     required this.title,
     this.location,
     this.region,
+    this.lat,
+    this.lng,
+    this.placeKind,
+    this.heritageKind,
   });
 
   final String placeId;
   final LocalizedText title;
   final LocalizedText? location;
   final Region? region;
+  final double? lat;
+  final double? lng;
+  final PlKind? placeKind;
+  final HerKind? heritageKind;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -141,44 +168,49 @@ class VisitedButton extends ConsumerWidget {
         .watch(visitedPlacesProvider)
         .where((VisitedPlace p) => p.id == placeId)
         .firstOrNull;
-
-    Future<void> toggle() async {
-      await ref
-          .read(visitedPlacesProvider.notifier)
-          .toggle(placeId, title: title, location: location, region: region);
-      await ref.read(wantToGoProvider.notifier).remove(placeId);
-    }
+    final StampTarget target = StampTarget(
+      id: placeId,
+      title: title,
+      location: location,
+      region: region,
+      lat: lat,
+      lng: lng,
+      radiusKm: checkInRadiusKm(place: placeKind, heritage: heritageKind),
+    );
 
     return AnimatedSwitcher(
       duration: AppMotion.resolve(context, AppMotion.fast),
       child: visit == null
           ? OutlinedButton.icon(
-              key: const ValueKey<bool>(false),
-              onPressed: toggle,
-              icon: const Icon(Icons.flag_outlined),
-              label: Text(l10n.visitedMark),
+              key: const ValueKey<String>('none'),
+              onPressed: () => showStampSheet(context, ref, target),
+              icon: const Icon(Icons.approval_outlined),
+              label: Text(l10n.stampButton),
             )
           : Semantics(
-              hint: l10n.visitedRemoveHint,
+              hint: l10n.stampManageHint,
               child: FilledButton.icon(
-                key: const ValueKey<bool>(true),
-                onPressed: () async {
-                  final ScaffoldMessengerState? messenger =
-                      ScaffoldMessenger.maybeOf(context);
-                  await toggle();
-                  messenger
-                    ?..hideCurrentSnackBar()
-                    ..showSnackBar(
-                      SnackBar(content: Text(l10n.visitedRemoved)),
-                    );
-                },
+                key: ValueKey<String>(visit.checkedIn ? 'gold' : 'memory'),
+                onPressed: () => showStampSheet(context, ref, target),
                 style: FilledButton.styleFrom(
-                  backgroundColor: AppColors.green,
-                  foregroundColor: AppColors.warmWhite,
+                  backgroundColor: visit.checkedIn
+                      ? AppColors.gold
+                      : AppColors.green,
+                  foregroundColor: visit.checkedIn
+                      ? AppColors.deepBrown
+                      : AppColors.warmWhite,
                 ),
-                icon: const Icon(Icons.flag_rounded),
+                icon: Icon(
+                  visit.checkedIn ? Icons.verified_rounded : Icons.flag_rounded,
+                ),
                 label: Text(
-                  l10n.visitedOn(formatVisitDate(context, visit.visitedOn)),
+                  visit.checkedIn
+                      ? l10n.stampCheckedInOn(
+                          formatVisitDate(context, visit.visitedOn),
+                        )
+                      : l10n.stampRememberedOn(
+                          formatVisitDate(context, visit.visitedOn),
+                        ),
                 ),
               ),
             ),

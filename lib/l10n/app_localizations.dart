@@ -13615,6 +13615,336 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'દિવસ {n}: નવો ક્રમ'**
   String aiReordered(int n);
+
+  /// No description provided for @stampButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારા પાસપોર્ટમાં સિક્કો'**
+  String get stampButton;
+
+  /// No description provided for @stampManageHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ સ્થળનો તમારો સિક્કો ખોલે છે'**
+  String get stampManageHint;
+
+  /// No description provided for @stampCheckedInOn.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીં પહોંચ્યા · {date}'**
+  String stampCheckedInOn(String date);
+
+  /// No description provided for @stampRememberedOn.
+  ///
+  /// In gu, this message translates to:
+  /// **'મુલાકાત · {date} · યાદથી'**
+  String stampRememberedOn(String date);
+
+  /// No description provided for @stampSheetIntro.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીં હો ત્યારે ચેક-ઇન કરો તો સોનેરી સિક્કો મળે, અથવા જૂની મુલાકાત યાદથી ઉમેરો.'**
+  String get stampSheetIntro;
+
+  /// No description provided for @stampSheetGold.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે અહીં ચેક-ઇન કર્યું છે, તેથી આ સિક્કો સોનેરી છે.'**
+  String get stampSheetGold;
+
+  /// No description provided for @stampSheetMemory.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ સિક્કો યાદથી ઉમેરેલો છે. અહીં હો ત્યારે ચેક-ઇન કરીને તેને સોનેરી બનાવો.'**
+  String get stampSheetMemory;
+
+  /// No description provided for @stampCheckIn.
+  ///
+  /// In gu, this message translates to:
+  /// **'અહીં ચેક-ઇન કરો'**
+  String get stampCheckIn;
+
+  /// No description provided for @stampMakeGold.
+  ///
+  /// In gu, this message translates to:
+  /// **'હમણાં ચેક-ઇન કરીને સોનેરી બનાવો'**
+  String get stampMakeGold;
+
+  /// No description provided for @stampCheckInSub.
+  ///
+  /// In gu, this message translates to:
+  /// **'સોનેરી સિક્કો. સ્થળથી {km} કિમીની અંદર ચાલે છે. તમારું સ્થાન ફક્ત આ ફોન પર એક વાર જોવાય છે, ક્યારેય સાચવાતું નથી.'**
+  String stampCheckInSub(String km);
+
+  /// No description provided for @stampNoPoint.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ પાના પર હજી નકશાનું સ્થાન નથી, તેથી ચેક-ઇન થઈ શકતું નથી.'**
+  String get stampNoPoint;
+
+  /// No description provided for @stampFromMemory.
+  ///
+  /// In gu, this message translates to:
+  /// **'હું પહેલાં ગયો/ગઈ છું'**
+  String get stampFromMemory;
+
+  /// No description provided for @stampFromMemorySub.
+  ///
+  /// In gu, this message translates to:
+  /// **'જૂની મુલાકાત માટે આછો સિક્કો. પછી ચેક-ઇન કરીને સોનેરી બનાવી શકો.'**
+  String get stampFromMemorySub;
+
+  /// No description provided for @stampRemove.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ સિક્કો કાઢો'**
+  String get stampRemove;
+
+  /// No description provided for @stampRemoveSub.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળને તમારા પાસપોર્ટ અને યાત્રા ડાયરીમાંથી કાઢે છે.'**
+  String get stampRemoveSub;
+
+  /// No description provided for @stampLocating.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે ક્યાં છો તે શોધીએ છીએ…'**
+  String get stampLocating;
+
+  /// No description provided for @stampTooFarTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'હજી અહીં નથી'**
+  String get stampTooFarTitle;
+
+  /// No description provided for @stampTooFar.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમે લગભગ {km} કિમી દૂર છો. ચેક-ઇન સ્થળથી {radius} કિમીની અંદર ચાલે છે. અહીં આવો ત્યારે ફરી કરો, અથવા જૂની મુલાકાત યાદથી ઉમેરો.'**
+  String stampTooFar(String km, String radius);
+
+  /// No description provided for @stampOk.
+  ///
+  /// In gu, this message translates to:
+  /// **'બરાબર'**
+  String get stampOk;
+
+  /// No description provided for @stampServiceOff.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચેક-ઇન કરવા ફોનમાં લોકેશન ચાલુ કરો.'**
+  String get stampServiceOff;
+
+  /// No description provided for @stampDenied.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચેક-ઇન માટે એક વાર તમારું સ્થાન જોઈએ. સોનેરી સિક્કા માટે મંજૂરી આપો.'**
+  String get stampDenied;
+
+  /// No description provided for @stampDeniedForever.
+  ///
+  /// In gu, this message translates to:
+  /// **'આ એપ માટે લોકેશન બંધ છે. ચેક-ઇન માટે સેટિંગ્સમાં મંજૂરી આપો.'**
+  String get stampDeniedForever;
+
+  /// No description provided for @stampOpenSettings.
+  ///
+  /// In gu, this message translates to:
+  /// **'સેટિંગ્સ'**
+  String get stampOpenSettings;
+
+  /// No description provided for @stampFailed.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારું સ્થાન મળ્યું નહીં. ખુલ્લામાં, ઊંચી દીવાલોથી દૂર ફરી પ્રયત્ન કરો.'**
+  String get stampFailed;
+
+  /// No description provided for @stampGoldDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'સોનેરી સિક્કો! તમે {place} પર ચેક-ઇન કર્યું.'**
+  String stampGoldDone(String place);
+
+  /// No description provided for @stampMemoryDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'{place} તમારા પાસપોર્ટમાં યાદથી ઉમેરાયું.'**
+  String stampMemoryDone(String place);
+
+  /// No description provided for @stampKindGold.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચેક-ઇન'**
+  String get stampKindGold;
+
+  /// No description provided for @stampKindMemory.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાદથી'**
+  String get stampKindMemory;
+
+  /// No description provided for @colUnesco.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતનો યુનેસ્કો વિશ્વ વારસો'**
+  String get colUnesco;
+
+  /// No description provided for @colStepwells.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાવ'**
+  String get colStepwells;
+
+  /// No description provided for @colForts.
+  ///
+  /// In gu, this message translates to:
+  /// **'કિલ્લા'**
+  String get colForts;
+
+  /// No description provided for @colTemples.
+  ///
+  /// In gu, this message translates to:
+  /// **'મંદિરો અને યાત્રાધામ'**
+  String get colTemples;
+
+  /// No description provided for @colWildlife.
+  ///
+  /// In gu, this message translates to:
+  /// **'વન્યજીવ અને પક્ષી અભયારણ્ય'**
+  String get colWildlife;
+
+  /// No description provided for @colBeaches.
+  ///
+  /// In gu, this message translates to:
+  /// **'દરિયાકિનારા અને ટાપુ'**
+  String get colBeaches;
+
+  /// No description provided for @colRoute.
+  ///
+  /// In gu, this message translates to:
+  /// **'યાત્રા'**
+  String get colRoute;
+
+  /// No description provided for @passportShareCard.
+  ///
+  /// In gu, this message translates to:
+  /// **'મારો ગુજરાત સફર પાસપોર્ટ: 6માંથી {regions} પ્રદેશમાં {stamps} સિક્કા.'**
+  String passportShareCard(int stamps, int regions);
+
+  /// No description provided for @passportShareDone.
+  ///
+  /// In gu, this message translates to:
+  /// **'મેં મારા ગુજરાત સફર પાસપોર્ટમાં {name} પૂરું કર્યું!'**
+  String passportShareDone(String name);
+
+  /// No description provided for @passportCompleted.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂર્ણ'**
+  String get passportCompleted;
+
+  /// No description provided for @passportFigStamps.
+  ///
+  /// In gu, this message translates to:
+  /// **'સિક્કા'**
+  String get passportFigStamps;
+
+  /// No description provided for @passportFigGold.
+  ///
+  /// In gu, this message translates to:
+  /// **'ચેક-ઇન'**
+  String get passportFigGold;
+
+  /// No description provided for @passportFigRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get passportFigRegions;
+
+  /// No description provided for @passportFigSets.
+  ///
+  /// In gu, this message translates to:
+  /// **'પૂરા સેટ'**
+  String get passportFigSets;
+
+  /// No description provided for @passportNext.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારા માટે આગળના સિક્કા'**
+  String get passportNext;
+
+  /// No description provided for @passportNextSub.
+  ///
+  /// In gu, this message translates to:
+  /// **'જે સ્થળો સેટ પૂરો કરવાની સૌથી નજીક લઈ જાય, તમારા છેલ્લા સિક્કાથી નજીકનાં પહેલાં.'**
+  String get passportNextSub;
+
+  /// No description provided for @passportRegionsSub.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશનો વિઝા ત્યાંની પહેલી મુલાકાતે લાગે છે. આંકડો બતાવે છે કે ત્યાંનાં કેટલાં સ્થળોના સિક્કા તમારી પાસે છે.'**
+  String get passportRegionsSub;
+
+  /// No description provided for @passportCollections.
+  ///
+  /// In gu, this message translates to:
+  /// **'સંગ્રહ'**
+  String get passportCollections;
+
+  /// No description provided for @passportCollectionsSub.
+  ///
+  /// In gu, this message translates to:
+  /// **'એપનાં પાનાં પરથી બનેલા સેટ. સેટનાં બધાં સ્થળોના સિક્કા મેળવો તો તેની મહોર મળે.'**
+  String get passportCollectionsSub;
+
+  /// No description provided for @passportStampSplit.
+  ///
+  /// In gu, this message translates to:
+  /// **'{gold} ચેક-ઇન · {memory} યાદથી'**
+  String passportStampSplit(int gold, int memory);
+
+  /// No description provided for @passportNoteStamps.
+  ///
+  /// In gu, this message translates to:
+  /// **'સોનેરી સિક્કા ચેક-ઇન છે: “અહીં ચેક-ઇન કરો” દબાવ્યું ત્યારે ફોન સ્થળની નજીક હતો. આછા સિક્કા યાદથી ઉમેરેલા છે. તમારું સ્થાન ફક્ત તે ક્ષણે, આ ફોન પર જોવાય છે; ક્યારેય સાચવાતું કે મોકલાતું નથી.'**
+  String get passportNoteStamps;
+
+  /// No description provided for @passportHowTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'તમારો પાસપોર્ટ કેવી રીતે ચાલે છે'**
+  String get passportHowTitle;
+
+  /// No description provided for @passportHowGold.
+  ///
+  /// In gu, this message translates to:
+  /// **'સ્થળ પર હો ત્યારે તેનું પાનું ખોલો અને “મારા પાસપોર્ટમાં સિક્કો” → “અહીં ચેક-ઇન કરો” દબાવો, સોનેરી સિક્કો મળશે.'**
+  String get passportHowGold;
+
+  /// No description provided for @passportHowMemory.
+  ///
+  /// In gu, this message translates to:
+  /// **'પહેલાં ક્યાંક ગયા છો? “હું પહેલાં ગયો/ગઈ છું”થી આછો સિક્કો ઉમેરો.'**
+  String get passportHowMemory;
+
+  /// No description provided for @passportHowSets.
+  ///
+  /// In gu, this message translates to:
+  /// **'સિક્કા તમારા પ્રદેશ વિઝા અને વાવ કે યુનેસ્કો સ્થળો જેવા સંગ્રહ ભરે છે. એક પૂરો કરો તો શેર કરી શકાય તેવું પ્રમાણપત્ર મળે.'**
+  String get passportHowSets;
+
+  /// No description provided for @passportNextFor.
+  ///
+  /// In gu, this message translates to:
+  /// **'{set} · {total}માંથી {n} થશે'**
+  String passportNextFor(String set, int n, int total);
+
+  /// No description provided for @passportVisaCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{total}માંથી {done} સ્થળ'**
+  String passportVisaCount(int done, int total);
 }
 
 class _AppLocalizationsDelegate

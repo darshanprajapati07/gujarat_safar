@@ -7987,4 +7987,206 @@ class AppLocalizationsEn extends AppLocalizations {
   String aiReordered(int n) {
     return 'Day $n: new order';
   }
+
+  @override
+  String get stampButton => 'Stamp my passport';
+
+  @override
+  String get stampManageHint => 'Opens your stamp for this place';
+
+  @override
+  String stampCheckedInOn(String date) {
+    return 'Checked in · $date';
+  }
+
+  @override
+  String stampRememberedOn(String date) {
+    return 'Visited · $date · from memory';
+  }
+
+  @override
+  String get stampSheetIntro =>
+      'Check in when you are here for a gold stamp, or add a past visit from memory.';
+
+  @override
+  String get stampSheetGold => 'You checked in here, so this stamp is gold.';
+
+  @override
+  String get stampSheetMemory =>
+      'This stamp was added from memory. Check in when you are here to make it gold.';
+
+  @override
+  String get stampCheckIn => 'Check in here';
+
+  @override
+  String get stampMakeGold => 'Check in now to make it gold';
+
+  @override
+  String stampCheckInSub(String km) {
+    return 'Gold stamp. Works within $km km of the place. Your location is checked once, on this phone only, and never saved.';
+  }
+
+  @override
+  String get stampNoPoint =>
+      'This page has no map point yet, so check-in isn\'t possible.';
+
+  @override
+  String get stampFromMemory => 'I visited before';
+
+  @override
+  String get stampFromMemorySub =>
+      'A lighter stamp for a past visit. You can turn it gold later by checking in.';
+
+  @override
+  String get stampRemove => 'Remove this stamp';
+
+  @override
+  String get stampRemoveSub =>
+      'Takes the place off your passport and travel diary.';
+
+  @override
+  String get stampLocating => 'Finding where you are…';
+
+  @override
+  String get stampTooFarTitle => 'Not here yet';
+
+  @override
+  String stampTooFar(String km, String radius) {
+    return 'You are about $km km away. Check-in works within $radius km of the place. Come back when you are here, or add a past visit from memory.';
+  }
+
+  @override
+  String get stampOk => 'OK';
+
+  @override
+  String get stampServiceOff => 'Turn on location on your phone to check in.';
+
+  @override
+  String get stampDenied =>
+      'Check-in needs your location once. Allow it to get a gold stamp.';
+
+  @override
+  String get stampDeniedForever =>
+      'Location is turned off for this app. Allow it in Settings to check in.';
+
+  @override
+  String get stampOpenSettings => 'Settings';
+
+  @override
+  String get stampFailed =>
+      'Couldn\'t find your location. Try again in the open, away from tall walls.';
+
+  @override
+  String stampGoldDone(String place) {
+    return 'Gold stamp! You checked in at $place.';
+  }
+
+  @override
+  String stampMemoryDone(String place) {
+    return '$place added to your passport from memory.';
+  }
+
+  @override
+  String get stampKindGold => 'checked in';
+
+  @override
+  String get stampKindMemory => 'from memory';
+
+  @override
+  String get colUnesco => 'UNESCO World Heritage of Gujarat';
+
+  @override
+  String get colStepwells => 'Stepwells (vav)';
+
+  @override
+  String get colForts => 'Forts';
+
+  @override
+  String get colTemples => 'Temples and pilgrim places';
+
+  @override
+  String get colWildlife => 'Wildlife and bird sanctuaries';
+
+  @override
+  String get colBeaches => 'Beaches and islands';
+
+  @override
+  String get colRoute => 'Yatra';
+
+  @override
+  String passportShareCard(int stamps, int regions) {
+    return 'My Gujarat Safar passport: $stamps stamps in $regions of 6 regions.';
+  }
+
+  @override
+  String passportShareDone(String name) {
+    return 'I completed $name in my Gujarat Safar passport!';
+  }
+
+  @override
+  String get passportCompleted => 'COMPLETED';
+
+  @override
+  String get passportFigStamps => 'stamps';
+
+  @override
+  String get passportFigGold => 'checked in';
+
+  @override
+  String get passportFigRegions => 'regions';
+
+  @override
+  String get passportFigSets => 'sets done';
+
+  @override
+  String get passportNext => 'Next stamps for you';
+
+  @override
+  String get passportNextSub =>
+      'Places that bring you closest to finishing a set, nearest your latest stamp first.';
+
+  @override
+  String get passportRegionsSub =>
+      'A region\'s visa is stamped on your first visit there. The count shows how many of its places you have stamped.';
+
+  @override
+  String get passportCollections => 'Collections';
+
+  @override
+  String get passportCollectionsSub =>
+      'Sets made from the app\'s own pages. Stamp every place in a set to earn its seal.';
+
+  @override
+  String passportStampSplit(int gold, int memory) {
+    return '$gold checked in · $memory from memory';
+  }
+
+  @override
+  String get passportNoteStamps =>
+      'Gold stamps are check-ins: the phone was near the place when you tapped “Check in here”. Outline stamps were added from memory. Your location is checked only at that moment, on this phone, and is never saved or sent.';
+
+  @override
+  String get passportHowTitle => 'How your passport works';
+
+  @override
+  String get passportHowGold =>
+      'At a place, open its page and tap “Stamp my passport” → “Check in here” for a gold stamp.';
+
+  @override
+  String get passportHowMemory =>
+      'Been somewhere before? Add it with “I visited before” for a lighter stamp.';
+
+  @override
+  String get passportHowSets =>
+      'Stamps fill your region visas and collections like the stepwells or UNESCO sites. Finish one to get a certificate you can share.';
+
+  @override
+  String passportNextFor(String set, int n, int total) {
+    return '$set · would be $n of $total';
+  }
+
+  @override
+  String passportVisaCount(int done, int total) {
+    return '$done of $total places';
+  }
 }

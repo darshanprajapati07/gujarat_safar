@@ -4,6 +4,9 @@
          properly, and a restored sign-in or sync state on a new phone would
          not match the account. -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Passport check-in: location is read once, on the phone only, when the user taps "Check in here". -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
     <!-- Music keeps playing with the screen off, with lock-screen controls. -->
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>

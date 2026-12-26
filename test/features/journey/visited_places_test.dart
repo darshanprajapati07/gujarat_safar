@@ -142,14 +142,14 @@ void main() {
     expect(unknown?.category, isNull);
   });
 
-  testWidgets('place pages offer "I\'ve been here"; crafts do not', (
+  testWidgets('place pages offer "Stamp my passport"; crafts do not', (
     tester,
   ) async {
     await _pump(tester, const CultureDetailView(item: _craft));
-    expect(find.text('મેં અહીં મુલાકાત લીધી છે'), findsNothing);
+    expect(find.text('મારા પાસપોર્ટમાં સિક્કો'), findsNothing);
 
     await _pump(tester, const CultureDetailView(item: _place));
-    expect(find.text('મેં અહીં મુલાકાત લીધી છે'), findsOneWidget);
+    expect(find.text('મારા પાસપોર્ટમાં સિક્કો'), findsOneWidget);
   });
 
   testWidgets('marking a place shows the date and adds it to Yatra', (
@@ -159,9 +159,11 @@ void main() {
       tester,
       const CultureDetailView(item: _place),
     );
-    await tester.tap(find.text('મેં અહીં મુલાકાત લીધી છે'));
+    await tester.tap(find.text('મારા પાસપોર્ટમાં સિક્કો'));
     await tester.pumpAndSettle();
-    expect(find.textContaining('મુલાકાત લીધી ·'), findsOneWidget);
+    await tester.tap(find.text('હું પહેલાં ગયો/ગઈ છું'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('મુલાકાત ·'), findsOneWidget);
 
     final String stored = prefs.getString(VisitedPlacesController.storageKey)!;
     await _pump(tester, const YatraScreen(), <String, Object>{
@@ -174,11 +176,15 @@ void main() {
 
   testWidgets('tapping a visited place again removes it', (tester) async {
     await _pump(tester, const CultureDetailView(item: _place));
-    await tester.tap(find.text('મેં અહીં મુલાકાત લીધી છે'));
+    await tester.tap(find.text('મારા પાસપોર્ટમાં સિક્કો'));
     await tester.pumpAndSettle();
-    await tester.tap(find.textContaining('મુલાકાત લીધી ·'));
+    await tester.tap(find.text('હું પહેલાં ગયો/ગઈ છું'));
     await tester.pumpAndSettle();
-    expect(find.text('મેં અહીં મુલાકાત લીધી છે'), findsOneWidget);
+    await tester.tap(find.textContaining('મુલાકાત ·'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('આ સિક્કો કાઢો'));
+    await tester.pumpAndSettle();
+    expect(find.text('મારા પાસપોર્ટમાં સિક્કો'), findsOneWidget);
     expect(find.text('મુલાકાત લીધેલાં સ્થળોમાંથી કાઢ્યું'), findsOneWidget);
   });
 
@@ -205,7 +211,9 @@ void main() {
     );
 
     // Marking the visit takes it off the list, and the button goes away.
-    await tester.tap(find.text('મેં અહીં મુલાકાત લીધી છે'));
+    await tester.tap(find.text('મારા પાસપોર્ટમાં સિક્કો'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('હું પહેલાં ગયો/ગઈ છું'));
     await tester.pumpAndSettle();
     expect(prefs.getString(WantToGoController.storageKey), isNull);
     expect(find.text('જવું છે ✓'), findsNothing);

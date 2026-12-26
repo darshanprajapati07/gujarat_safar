@@ -2860,5 +2860,155 @@
   "aiThenNearest": "Showing the nearest places instead.",
   "aiWhatChanged": "What changed",
   "aiMoved": "{place}: Day {from} → Day {to}",
-  "aiReordered": "Day {n}: new order"
+  "aiReordered": "Day {n}: new order",
+  "stampButton": "Stamp my passport",
+  "stampManageHint": "Opens your stamp for this place",
+  "stampCheckedInOn": "Checked in · {date}",
+  "@stampCheckedInOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "stampRememberedOn": "Visited · {date} · from memory",
+  "@stampRememberedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "stampSheetIntro": "Check in when you are here for a gold stamp, or add a past visit from memory.",
+  "stampSheetGold": "You checked in here, so this stamp is gold.",
+  "stampSheetMemory": "This stamp was added from memory. Check in when you are here to make it gold.",
+  "stampCheckIn": "Check in here",
+  "stampMakeGold": "Check in now to make it gold",
+  "stampCheckInSub": "Gold stamp. Works within {km} km of the place. Your location is checked once, on this phone only, and never saved.",
+  "@stampCheckInSub": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "stampNoPoint": "This page has no map point yet, so check-in isn't possible.",
+  "stampFromMemory": "I visited before",
+  "stampFromMemorySub": "A lighter stamp for a past visit. You can turn it gold later by checking in.",
+  "stampRemove": "Remove this stamp",
+  "stampRemoveSub": "Takes the place off your passport and travel diary.",
+  "stampLocating": "Finding where you are…",
+  "stampTooFarTitle": "Not here yet",
+  "stampTooFar": "You are about {km} km away. Check-in works within {radius} km of the place. Come back when you are here, or add a past visit from memory.",
+  "@stampTooFar": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      },
+      "radius": {
+        "type": "String"
+      }
+    }
+  },
+  "stampOk": "OK",
+  "stampServiceOff": "Turn on location on your phone to check in.",
+  "stampDenied": "Check-in needs your location once. Allow it to get a gold stamp.",
+  "stampDeniedForever": "Location is turned off for this app. Allow it in Settings to check in.",
+  "stampOpenSettings": "Settings",
+  "stampFailed": "Couldn't find your location. Try again in the open, away from tall walls.",
+  "stampGoldDone": "Gold stamp! You checked in at {place}.",
+  "@stampGoldDone": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "stampMemoryDone": "{place} added to your passport from memory.",
+  "@stampMemoryDone": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "stampKindGold": "checked in",
+  "stampKindMemory": "from memory",
+  "colUnesco": "UNESCO World Heritage of Gujarat",
+  "colStepwells": "Stepwells (vav)",
+  "colForts": "Forts",
+  "colTemples": "Temples and pilgrim places",
+  "colWildlife": "Wildlife and bird sanctuaries",
+  "colBeaches": "Beaches and islands",
+  "colRoute": "Yatra",
+  "passportShareCard": "My Gujarat Safar passport: {stamps} stamps in {regions} of 6 regions.",
+  "@passportShareCard": {
+    "placeholders": {
+      "stamps": {
+        "type": "int"
+      },
+      "regions": {
+        "type": "int"
+      }
+    }
+  },
+  "passportShareDone": "I completed {name} in my Gujarat Safar passport!",
+  "@passportShareDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "passportCompleted": "COMPLETED",
+  "passportFigStamps": "stamps",
+  "passportFigGold": "checked in",
+  "passportFigRegions": "regions",
+  "passportFigSets": "sets done",
+  "passportNext": "Next stamps for you",
+  "passportNextSub": "Places that bring you closest to finishing a set, nearest your latest stamp first.",
+  "passportRegionsSub": "A region's visa is stamped on your first visit there. The count shows how many of its places you have stamped.",
+  "passportCollections": "Collections",
+  "passportCollectionsSub": "Sets made from the app's own pages. Stamp every place in a set to earn its seal.",
+  "passportStampSplit": "{gold} checked in · {memory} from memory",
+  "@passportStampSplit": {
+    "placeholders": {
+      "gold": {
+        "type": "int"
+      },
+      "memory": {
+        "type": "int"
+      }
+    }
+  },
+  "passportNoteStamps": "Gold stamps are check-ins: the phone was near the place when you tapped “Check in here”. Outline stamps were added from memory. Your location is checked only at that moment, on this phone, and is never saved or sent.",
+  "passportHowTitle": "How your passport works",
+  "passportHowGold": "At a place, open its page and tap “Stamp my passport” → “Check in here” for a gold stamp.",
+  "passportHowMemory": "Been somewhere before? Add it with “I visited before” for a lighter stamp.",
+  "passportHowSets": "Stamps fill your region visas and collections like the stepwells or UNESCO sites. Finish one to get a certificate you can share.",
+  "passportNextFor": "{set} · would be {n} of {total}",
+  "@passportNextFor": {
+    "placeholders": {
+      "set": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "passportVisaCount": "{done} of {total} places",
+  "@passportVisaCount": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
 }

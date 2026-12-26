@@ -1,9 +1,7 @@
-import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../../../core/router/app_routes.dart';
 import '../../../core/theme/app_colors.dart';
@@ -11,16 +9,18 @@ import '../../../core/theme/app_decorations.dart';
 import '../../../core/theme/app_radius.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
+import '../../../core/widgets/gs_network_image.dart';
 import '../../../core/widgets/gs_textile_background.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../models/region.dart';
-import '../../auth/application/auth_controller.dart';
+import '../../../models/trip.dart';
+import '../../trips/presentation/add_to_trip.dart';
 import '../../explore/presentation/region_presentation.dart';
 import '../../journey/presentation/journey_map_layout.dart';
-import '../../profile/application/profile_name_controller.dart';
-import '../../profile/application/user_profile_providers.dart';
 import '../application/passport_provider.dart';
 import '../domain/passport.dart';
+import 'passport_card.dart';
+import 'passport_holder.dart';
 import 'stamp_painters.dart';
 
 /// Ink colour for a region's visa. The map's gold is too light for ink.
@@ -47,39 +47,37 @@ class PassportScreen extends ConsumerWidget {
     final Locale locale = Localizations.localeOf(context);
     final Passport p = ref.watch(passportProvider);
 
-    void share() {
-      final List<String> regionNames = <String>[
-        for (final Region r in Region.values)
-          if (p.regions.containsKey(r)) r.label(l10n),
-      ];
-      SharePlus.instance.share(
-        ShareParams(
-          text: l10n.passportShareVisits(
-            p.visits.length,
-            p.regions.length,
-            regionNames.join(', '),
-          ),
-        ),
-      );
-    }
-
-    Widget section(String title, {String? trailing}) => Padding(
+    Widget section(String title, {String? trailing, String? sub}) => Padding(
       padding: const EdgeInsets.only(
         top: AppSpacing.xxl,
         bottom: AppSpacing.md,
       ),
       child: Semantics(
         header: true,
-        child: Row(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
-            Expanded(child: Text(title, style: AppTextStyles.heritageH2)),
-            if (trailing != null)
+            Row(
+              children: <Widget>[
+                Expanded(child: Text(title, style: AppTextStyles.heritageH2)),
+                if (trailing != null)
+                  Text(
+                    trailing,
+                    style: AppTextStyles.caption.copyWith(
+                      color: AppColors.mutedBrown,
+                    ),
+                  ),
+              ],
+            ),
+            if (sub != null) ...<Widget>[
+              const SizedBox(height: AppSpacing.xxs),
               Text(
-                trailing,
-                style: AppTextStyles.caption.copyWith(
+                sub,
+                style: AppTextStyles.bodySmall.copyWith(
                   color: AppColors.mutedBrown,
                 ),
               ),
+            ],
           ],
         ),
       ),
@@ -95,11 +93,13 @@ class PassportScreen extends ConsumerWidget {
               color: color,
               date: _stampDate(context, s.earnedOn),
               seed: stampSeed(s.id),
+              remembered: !s.checkedIn,
             ),
             tilt: stampTilt(s.id),
             semantics:
                 '${s.title.resolve(locale)}, '
-                '${_stampDate(context, s.earnedOn)}',
+                '${_stampDate(context, s.earnedOn)}, '
+                '${s.checkedIn ? l10n.stampKindGold : l10n.stampKindMemory}',
           ),
       ],
     );
@@ -114,7 +114,7 @@ class PassportScreen extends ConsumerWidget {
               IconButton(
                 tooltip: l10n.share,
                 icon: const Icon(Icons.share_outlined),
-                onPressed: share,
+                onPressed: () => showPassportCard(context),
               ),
           ],
         ),
@@ -127,31 +127,34 @@ class PassportScreen extends ConsumerWidget {
           ),
           children: <Widget>[
             _Cover(passport: p),
-            if (p.isEmpty) ...<Widget>[
-              const SizedBox(height: AppSpacing.lg),
-              Container(
-                padding: const EdgeInsets.all(AppSpacing.md),
-                decoration: AppDecorations.card(),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: <Widget>[
-                    Text(l10n.passportEmptyVisits, style: AppTextStyles.body),
-                    const SizedBox(height: AppSpacing.sm),
-                    FilledButton.icon(
-                      onPressed: () => context.go(AppRoutes.journey),
-                      icon: const Icon(Icons.route_outlined),
-                      label: Text(l10n.passportPlanYatra),
-                    ),
-                  ],
-                ),
-              ),
+            const SizedBox(height: AppSpacing.lg),
+            _HowItWorks(empty: p.isEmpty),
+            if (p.next.isNotEmpty) ...<Widget>[
+              section(l10n.passportNext, sub: l10n.passportNextSub),
+              for (final NextStamp n in p.next) _NextRow(next: n),
             ],
             section(
               l10n.passportRegions,
               trailing: '${p.regions.length} / ${Region.values.length}',
+              sub: l10n.passportRegionsSub,
             ),
             _Visas(passport: p),
-            section(l10n.passportVisits, trailing: '${p.visits.length}'),
+            if (p.collections.isNotEmpty) ...<Widget>[
+              section(
+                l10n.passportCollections,
+                trailing: '${p.completed.length} / ${p.collections.length}',
+                sub: l10n.passportCollectionsSub,
+              ),
+              for (final CollectionProgress c in p.collections)
+                _CollectionRow(progress: c),
+            ],
+            section(
+              l10n.passportVisits,
+              trailing: l10n.passportStampSplit(
+                p.checkedInCount,
+                p.stampCount - p.checkedInCount,
+              ),
+            ),
             if (p.visits.isEmpty)
               Text(
                 l10n.passportVisitsEmpty,
@@ -181,11 +184,9 @@ class PassportScreen extends ConsumerWidget {
               if (p.visitsWithoutRegion.isNotEmpty)
                 postmarks(p.visitsWithoutRegion, AppColors.green),
             ],
-            section(l10n.passportMilestones),
-            for (final Milestone m in p.milestones) _MilestoneRow(m: m),
             const SizedBox(height: AppSpacing.lg),
             Text(
-              l10n.passportNoteVisits,
+              l10n.passportNoteStamps,
               style: AppTextStyles.caption.copyWith(
                 color: AppColors.mutedBrown,
               ),
@@ -195,6 +196,275 @@ class PassportScreen extends ConsumerWidget {
       ),
     );
   }
+}
+
+/// What a stamp is and how to get one. Full when the passport is empty,
+/// a short reminder otherwise.
+class _HowItWorks extends StatelessWidget {
+  const _HowItWorks({required this.empty});
+
+  final bool empty;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    Widget step(IconData icon, String text) => Padding(
+      padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Icon(icon, color: AppColors.maroon, size: 22),
+          const SizedBox(width: AppSpacing.sm),
+          Expanded(child: Text(text, style: AppTextStyles.bodySmall)),
+        ],
+      ),
+    );
+    return Container(
+      padding: const EdgeInsets.all(AppSpacing.md),
+      decoration: AppDecorations.card(),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Text(
+            l10n.passportHowTitle,
+            style: AppTextStyles.body.copyWith(fontWeight: FontWeight.w700),
+          ),
+          const SizedBox(height: AppSpacing.sm),
+          step(Icons.my_location_rounded, l10n.passportHowGold),
+          step(Icons.history_edu_rounded, l10n.passportHowMemory),
+          if (empty) ...<Widget>[
+            step(Icons.workspace_premium_outlined, l10n.passportHowSets),
+            const SizedBox(height: AppSpacing.xs),
+            FilledButton.icon(
+              onPressed: () => context.go(AppRoutes.journey),
+              icon: const Icon(Icons.route_outlined),
+              label: Text(l10n.passportPlanYatra),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// A suggested next stamp: the place, the set it helps finish, and "Add to
+/// trip".
+class _NextRow extends ConsumerWidget {
+  const _NextRow({required this.next});
+
+  final NextStamp next;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final Locale locale = Localizations.localeOf(context);
+    final PassportPlace place = next.place;
+    final CollectionProgress c = next.progress;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+      child: Material(
+        color: AppColors.warmWhite,
+        borderRadius: AppRadius.cardBorder,
+        child: InkWell(
+          borderRadius: AppRadius.cardBorder,
+          onTap: () => context.push(AppRoutes.cultureItem(place.id)),
+          child: Padding(
+            padding: const EdgeInsets.all(AppSpacing.sm),
+            child: Row(
+              children: <Widget>[
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(10),
+                  child: SizedBox(
+                    width: 56,
+                    height: 56,
+                    child: place.image == null
+                        ? ColoredBox(
+                            color: AppColors.lightMaroon,
+                            child: Icon(
+                              collectionIcon(c.collection.kind),
+                              color: AppColors.maroon,
+                            ),
+                          )
+                        : GSNetworkImage(
+                            url: place.image!,
+                            fit: BoxFit.cover,
+                            decodeWidth: 168,
+                          ),
+                  ),
+                ),
+                const SizedBox(width: AppSpacing.md),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(
+                        place.title.resolve(locale),
+                        style: AppTextStyles.body.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        l10n.passportNextFor(
+                          collectionName(l10n, c.collection, locale),
+                          c.done + 1,
+                          c.total,
+                        ),
+                        style: AppTextStyles.caption.copyWith(
+                          color: AppColors.mutedBrown,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                IconButton(
+                  tooltip: l10n.tripAdd,
+                  icon: const Icon(
+                    Icons.add_location_alt_outlined,
+                    color: AppColors.maroon,
+                  ),
+                  onPressed: () => showAddToTrip(
+                    context,
+                    ref,
+                    TripStop(
+                      kind: TripStopKind.culture,
+                      id: place.id,
+                      title: place.title,
+                      isPlace: true,
+                      image: place.image,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// One collection: its progress, and a gold seal once it is complete. Opens
+/// the list of its places.
+class _CollectionRow extends StatelessWidget {
+  const _CollectionRow({required this.progress});
+
+  final CollectionProgress progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final AppLocalizations l10n = AppLocalizations.of(context);
+    final Locale locale = Localizations.localeOf(context);
+    final CollectionProgress c = progress;
+    final String name = collectionName(l10n, c.collection, locale);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+      child: Material(
+        color: AppColors.warmWhite,
+        borderRadius: AppRadius.cardBorder,
+        child: InkWell(
+          borderRadius: AppRadius.cardBorder,
+          onTap: () => _showCollection(context, c),
+          child: Padding(
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Row(
+              children: <Widget>[
+                Icon(
+                  c.complete
+                      ? Icons.workspace_premium_rounded
+                      : collectionIcon(c.collection.kind),
+                  color: c.complete ? AppColors.gold : AppColors.maroon,
+                  size: 30,
+                ),
+                const SizedBox(width: AppSpacing.md),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(
+                        name,
+                        style: AppTextStyles.body.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                      const SizedBox(height: AppSpacing.xxs),
+                      LinearProgressIndicator(
+                        value: c.total == 0 ? 0 : c.done / c.total,
+                        minHeight: 5,
+                        borderRadius: BorderRadius.circular(3),
+                        color: c.complete ? AppColors.gold : AppColors.maroon,
+                        backgroundColor: AppColors.lightMaroon,
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: AppSpacing.sm),
+                Text(
+                  c.complete
+                      ? l10n.passportEarned
+                      : l10n.passportProgress(c.done, c.total),
+                  style: AppTextStyles.caption.copyWith(
+                    color: AppColors.mutedBrown,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The places of a collection, stamped ones ticked.
+Future<void> _showCollection(BuildContext context, CollectionProgress c) {
+  final AppLocalizations l10n = AppLocalizations.of(context);
+  final Locale locale = Localizations.localeOf(context);
+  return showModalBottomSheet<void>(
+    context: context,
+    showDragHandle: true,
+    isScrollControlled: true,
+    builder: (BuildContext sheet) => FractionallySizedBox(
+      heightFactor: 0.8,
+      child: ListView(
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.lg,
+          0,
+          AppSpacing.lg,
+          AppSpacing.xl,
+        ),
+        children: <Widget>[
+          Text(
+            collectionName(l10n, c.collection, locale),
+            style: AppTextStyles.heritageH3,
+          ),
+          Text(
+            l10n.passportProgress(c.done, c.total),
+            style: AppTextStyles.caption.copyWith(color: AppColors.mutedBrown),
+          ),
+          const SizedBox(height: AppSpacing.sm),
+          for (final PassportPlace m in c.collection.members)
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: Icon(
+                c.stamped.contains(m.id)
+                    ? Icons.check_circle_rounded
+                    : Icons.radio_button_unchecked,
+                color: c.stamped.contains(m.id)
+                    ? AppColors.green
+                    : AppColors.border,
+              ),
+              title: Text(m.title.resolve(locale)),
+              subtitle: m.region == null ? null : Text(m.region!.label(l10n)),
+              onTap: () {
+                Navigator.of(sheet).pop();
+                context.push(AppRoutes.cultureItem(m.id));
+              },
+            ),
+        ],
+      ),
+    ),
+  );
 }
 
 /// The passport's cover: maroon cloth with a gold border, the holder's name
@@ -207,14 +477,7 @@ class _Cover extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final AppLocalizations l10n = AppLocalizations.of(context);
-    final User? user = ref.watch(currentUserProvider);
-    final String? local = ref.watch(profileNameProvider);
-    final String? profileName = ref.watch(userProfileProvider).value?.fullName;
-    final String name =
-        profileName ??
-        (user?.displayName?.isNotEmpty == true
-            ? user!.displayName!
-            : (local?.isNotEmpty == true ? local! : l10n.passportHolder));
+    final String name = passportHolderName(context, ref);
     return Container(
       padding: const EdgeInsets.all(6),
       decoration: const BoxDecoration(
@@ -253,6 +516,16 @@ class _Cover extends ConsumerWidget {
               l10n.passportStamps(passport.stampCount),
               style: AppTextStyles.body.copyWith(color: AppColors.lightGold),
             ),
+            if (!passport.isEmpty)
+              Text(
+                l10n.passportStampSplit(
+                  passport.checkedInCount,
+                  passport.stampCount - passport.checkedInCount,
+                ),
+                style: AppTextStyles.caption.copyWith(
+                  color: AppColors.lightGold,
+                ),
+              ),
           ],
         ),
       ),
@@ -275,14 +548,17 @@ class _Visas extends StatelessWidget {
       crossAxisCount: scale > 1.4 ? 1 : 2,
       mainAxisSpacing: AppSpacing.sm,
       crossAxisSpacing: AppSpacing.sm,
-      childAspectRatio: scale > 1.4 ? 2.6 : 1.55,
+      childAspectRatio: scale > 1.4 ? 2.2 : 1.3,
       children: <Widget>[
-        for (final Region r in Region.values)
+        for (final RegionVisa v in passport.visas)
           _Visa(
-            region: r,
-            date: passport.regions[r],
-            label: r.label(l10n),
+            region: v.region,
+            date: v.firstVisit,
+            label: v.region.label(l10n),
             entry: l10n.passportEntry,
+            count: v.total == 0
+                ? null
+                : l10n.passportVisaCount(v.stamped, v.total),
           ),
       ],
     );
@@ -295,6 +571,7 @@ class _Visa extends StatelessWidget {
     required this.date,
     required this.label,
     required this.entry,
+    this.count,
   });
 
   final Region region;
@@ -302,30 +579,53 @@ class _Visa extends StatelessWidget {
   final String label;
   final String entry;
 
+  /// "3 of 22 places", under the visa.
+  final String? count;
+
   @override
   Widget build(BuildContext context) {
     final String? when = date == null ? null : _stampDate(context, date!);
     final double tilt = date == null ? 0 : stampTilt(region.name) * 0.5;
     return Semantics(
       button: true,
-      label: when == null ? label : '$label, $entry, $when',
+      label: <String>[
+        label,
+        if (when != null) '$entry, $when',
+        ?count,
+      ].join(', '),
       child: InkWell(
         borderRadius: BorderRadius.circular(8),
         onTap: () => context.go(AppRoutes.exploreRegion(region)),
-        child: Transform.rotate(
-          angle: tilt,
-          child: ExcludeSemantics(
-            child: CustomPaint(
-              painter: VisaPainter(
-                color: visaInk(region),
-                name: label,
-                entryLabel: entry,
-                date: when,
-                seed: stampSeed(region.name),
+        child: Column(
+          children: <Widget>[
+            Expanded(
+              child: Transform.rotate(
+                angle: tilt,
+                child: ExcludeSemantics(
+                  child: CustomPaint(
+                    painter: VisaPainter(
+                      color: visaInk(region),
+                      name: label,
+                      entryLabel: entry,
+                      date: when,
+                      seed: stampSeed(region.name),
+                    ),
+                    child: const SizedBox.expand(),
+                  ),
+                ),
               ),
-              child: const SizedBox.expand(),
             ),
-          ),
+            if (count != null)
+              Padding(
+                padding: const EdgeInsets.only(top: 2),
+                child: Text(
+                  count!,
+                  style: AppTextStyles.caption.copyWith(
+                    color: AppColors.mutedBrown,
+                  ),
+                ),
+              ),
+          ],
         ),
       ),
     );
@@ -399,79 +699,6 @@ class _StampTile extends StatelessWidget {
               ],
             ),
           ),
-        ),
-      ),
-    );
-  }
-}
-
-class _MilestoneRow extends StatelessWidget {
-  const _MilestoneRow({required this.m});
-
-  final Milestone m;
-
-  @override
-  Widget build(BuildContext context) {
-    final AppLocalizations l10n = AppLocalizations.of(context);
-    final String title = switch (m.kind) {
-      MilestoneKind.firstVisit => l10n.msFirstVisit,
-      MilestoneKind.fiveVisits => l10n.msFiveVisits,
-      MilestoneKind.tenVisits => l10n.msTenVisits,
-      MilestoneKind.twentyFiveVisits => l10n.msTwentyFiveVisits,
-      MilestoneKind.threeRegions => l10n.msThreeVisitRegions,
-      MilestoneKind.allRegions => l10n.msAllVisitRegions,
-    };
-    return Padding(
-      padding: const EdgeInsets.only(bottom: AppSpacing.sm),
-      child: Container(
-        padding: const EdgeInsets.all(AppSpacing.md),
-        decoration: AppDecorations.card(),
-        child: Row(
-          children: <Widget>[
-            Icon(
-              m.earned
-                  ? Icons.workspace_premium
-                  : Icons.workspace_premium_outlined,
-              color: m.earned ? AppColors.gold : AppColors.border,
-              size: 30,
-            ),
-            const SizedBox(width: AppSpacing.md),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: <Widget>[
-                  Text(
-                    title,
-                    style: AppTextStyles.body.copyWith(
-                      fontWeight: FontWeight.w600,
-                      color: m.earned
-                          ? AppColors.deepBrown
-                          : AppColors.mutedBrown,
-                    ),
-                  ),
-                  if (!m.earned) ...<Widget>[
-                    const SizedBox(height: AppSpacing.xxs),
-                    LinearProgressIndicator(
-                      value: m.goal == 0 ? 0 : m.progress / m.goal,
-                      minHeight: 4,
-                      borderRadius: BorderRadius.circular(2),
-                      color: AppColors.maroon,
-                      backgroundColor: AppColors.lightMaroon,
-                    ),
-                  ],
-                ],
-              ),
-            ),
-            const SizedBox(width: AppSpacing.sm),
-            Text(
-              m.earned
-                  ? l10n.passportEarned
-                  : l10n.passportProgress(m.progress, m.goal),
-              style: AppTextStyles.caption.copyWith(
-                color: AppColors.mutedBrown,
-              ),
-            ),
-          ],
         ),
       ),
     );
