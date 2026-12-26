@@ -17,7 +17,10 @@ final exploreRepositoryProvider = Provider<ExploreRepository>((ref) {
   if (!ref.watch(firebaseAvailableProvider)) {
     return const EmptyExploreRepository();
   }
-  return FirestoreExploreRepository(ref.watch(firestoreProvider));
+  return FirestoreExploreRepository(
+    ref.watch(firestoreProvider),
+    ref.watch(sharedPreferencesProvider),
+  );
 });
 
 final categoryRepositoryProvider = Provider<CategoryRepository>((ref) {
