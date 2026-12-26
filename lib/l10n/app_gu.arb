@@ -4266,5 +4266,64 @@
         "type": "int"
       }
     }
-  }
+  },
+  "artisansHeroTitle": "ગુજરાતની કળા પાછળના હાથ",
+  "artisansStatMakers": "કારીગર",
+  "artisansStatCrafts": "કળા",
+  "artisansStatRegions": "પ્રદેશ",
+  "artisansSearchHint": "નામ, કળા કે ગામ શોધો",
+  "artisansWhy1": "બનતું જુઓ",
+  "artisansWhy1Body": "હાથથી વણાટ, છાપ કે રંગકામ થતું જુઓ.",
+  "artisansWhy2": "સીધું ખરીદો",
+  "artisansWhy2Body": "વચ્ચે દુકાન વિના સીધા કારીગરને પૈસા આપો.",
+  "artisansWhy3": "વાત સાંભળો",
+  "artisansWhy3Body": "પરિવારે કળા કેવી રીતે જીવંત રાખી તે જાણો.",
+  "artisansByCraft": "કળા અને તેના કારીગરો",
+  "artisansByCraftSub": "કોઈ કળા દબાવો તો ફક્ત તેના કારીગરો દેખાશે.",
+  "artisansMakerCount": "{count, plural, =0{કારીગર: {count}} other{કારીગર: {count}}}",
+  "@artisansMakerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisansFind": "કારીગર શોધો",
+  "artisansFilterShips": "આખા ભારતમાં મોકલે",
+  "artisansFilterWorks": "કૃતિઓ જોઈ શકાય",
+  "artisansClear": "સાફ કરો",
+  "artisansWorks": "{count, plural, =0{{count} કૃતિ} other{{count} કૃતિ}}",
+  "@artisansWorks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisansGenerations": "{count} પેઢીથી",
+  "@artisansGenerations": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisansYears": "{count} વર્ષથી આ કળામાં",
+  "@artisansYears": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisansVisitTitle": "કારીગરના ઘરે જતાં પહેલાં",
+  "artisansVisitSub": "મોટા ભાગની કાર્યશાળા પરિવારનું ઘર જ હોય છે. થોડી કાળજીથી મુલાકાત સૌ માટે સારી બને.",
+  "artisansTip1": "જતાં પહેલાં ફોન કે સંદેશો કરો, અને ક્યારે પહોંચશો તે જણાવો.",
+  "artisansTip2": "પરિવાર જ્યાં ચંપલ ઉતારે ત્યાં તમે પણ ઉતારો, અને કામ ચાલુ હોય તો મુલાકાત ટૂંકી રાખો.",
+  "artisansTip3": "લોકોના કે નવી ડિઝાઇનના ફોટા પાડતાં પહેલાં પૂછો.",
+  "artisansTip4": "હાથથી એક કૃતિ બનતાં દિવસો કે અઠવાડિયાં લાગે છે. ભાવ ઓછો કરાવવો હોય તો નમ્રતાથી.",
+  "artisansTip5": "નાની કાર્યશાળામાં ઘણી વાર ફક્ત રોકડ કે UPI ચાલે છે.",
+  "artisansAddTitle": "કોઈ કારીગરને ઓળખો છો? તમે પોતે કારીગર છો?",
+  "artisansAddBody": "અમને જણાવો. અમારી ટીમ પહેલાં કારીગરને પૂછે છે, અને તેમની સંમતિથી જ પ્રોફાઇલ મૂકાય છે.",
+  "artisansAddButton": "કારીગર સૂચવો"
 }

@@ -8109,4 +8109,123 @@ class AppLocalizationsGu extends AppLocalizations {
   String passportVisaCount(int done, int total) {
     return '$totalમાંથી $done સ્થળ';
   }
+
+  @override
+  String get artisansHeroTitle => 'ગુજરાતની કળા પાછળના હાથ';
+
+  @override
+  String get artisansStatMakers => 'કારીગર';
+
+  @override
+  String get artisansStatCrafts => 'કળા';
+
+  @override
+  String get artisansStatRegions => 'પ્રદેશ';
+
+  @override
+  String get artisansSearchHint => 'નામ, કળા કે ગામ શોધો';
+
+  @override
+  String get artisansWhy1 => 'બનતું જુઓ';
+
+  @override
+  String get artisansWhy1Body => 'હાથથી વણાટ, છાપ કે રંગકામ થતું જુઓ.';
+
+  @override
+  String get artisansWhy2 => 'સીધું ખરીદો';
+
+  @override
+  String get artisansWhy2Body => 'વચ્ચે દુકાન વિના સીધા કારીગરને પૈસા આપો.';
+
+  @override
+  String get artisansWhy3 => 'વાત સાંભળો';
+
+  @override
+  String get artisansWhy3Body => 'પરિવારે કળા કેવી રીતે જીવંત રાખી તે જાણો.';
+
+  @override
+  String get artisansByCraft => 'કળા અને તેના કારીગરો';
+
+  @override
+  String get artisansByCraftSub => 'કોઈ કળા દબાવો તો ફક્ત તેના કારીગરો દેખાશે.';
+
+  @override
+  String artisansMakerCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'કારીગર: $count',
+      zero: 'કારીગર: $count',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get artisansFind => 'કારીગર શોધો';
+
+  @override
+  String get artisansFilterShips => 'આખા ભારતમાં મોકલે';
+
+  @override
+  String get artisansFilterWorks => 'કૃતિઓ જોઈ શકાય';
+
+  @override
+  String get artisansClear => 'સાફ કરો';
+
+  @override
+  String artisansWorks(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count કૃતિ',
+      zero: '$count કૃતિ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String artisansGenerations(int count) {
+    return '$count પેઢીથી';
+  }
+
+  @override
+  String artisansYears(int count) {
+    return '$count વર્ષથી આ કળામાં';
+  }
+
+  @override
+  String get artisansVisitTitle => 'કારીગરના ઘરે જતાં પહેલાં';
+
+  @override
+  String get artisansVisitSub =>
+      'મોટા ભાગની કાર્યશાળા પરિવારનું ઘર જ હોય છે. થોડી કાળજીથી મુલાકાત સૌ માટે સારી બને.';
+
+  @override
+  String get artisansTip1 =>
+      'જતાં પહેલાં ફોન કે સંદેશો કરો, અને ક્યારે પહોંચશો તે જણાવો.';
+
+  @override
+  String get artisansTip2 =>
+      'પરિવાર જ્યાં ચંપલ ઉતારે ત્યાં તમે પણ ઉતારો, અને કામ ચાલુ હોય તો મુલાકાત ટૂંકી રાખો.';
+
+  @override
+  String get artisansTip3 => 'લોકોના કે નવી ડિઝાઇનના ફોટા પાડતાં પહેલાં પૂછો.';
+
+  @override
+  String get artisansTip4 =>
+      'હાથથી એક કૃતિ બનતાં દિવસો કે અઠવાડિયાં લાગે છે. ભાવ ઓછો કરાવવો હોય તો નમ્રતાથી.';
+
+  @override
+  String get artisansTip5 =>
+      'નાની કાર્યશાળામાં ઘણી વાર ફક્ત રોકડ કે UPI ચાલે છે.';
+
+  @override
+  String get artisansAddTitle => 'કોઈ કારીગરને ઓળખો છો? તમે પોતે કારીગર છો?';
+
+  @override
+  String get artisansAddBody =>
+      'અમને જણાવો. અમારી ટીમ પહેલાં કારીગરને પૂછે છે, અને તેમની સંમતિથી જ પ્રોફાઇલ મૂકાય છે.';
+
+  @override
+  String get artisansAddButton => 'કારીગર સૂચવો';
 }

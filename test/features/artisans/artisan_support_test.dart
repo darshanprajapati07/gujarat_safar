@@ -197,4 +197,52 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('આ પસંદગી સાથે કોઈ કારીગર નથી.'), findsOneWidget);
   });
+
+  testWidgets('directory: search, craft tiles and clearing filters', (
+    tester,
+  ) async {
+    await _pump(
+      tester,
+      const ArtisansScreen(),
+      items: <ArtisanItem>[
+        _a('1', region: Region.kutch),
+        _a('2', region: Region.kutch),
+        const ArtisanItem(
+          id: '3',
+          name: LocalizedText(gu: 'વણકર ત્રણ'),
+          craft: LocalizedText(gu: 'વણાટ', en: 'Weaving'),
+          location: LocalizedText(gu: 'ટેસ્ટ ગામ'),
+          generations: 4,
+        ),
+      ],
+    );
+    // Counts in the hero, and a tile for each craft with its makers.
+    expect(find.text('3'), findsOneWidget);
+    expect(find.bySemanticsLabel('ટેસ્ટ કળા, કારીગર: 2'), findsOneWidget);
+    expect(find.text('4 પેઢીથી'), findsOneWidget);
+
+    await tester.tap(find.bySemanticsLabel('વણાટ, કારીગર: 1'));
+    await tester.pumpAndSettle();
+    expect(find.text('1 કારીગર'), findsOneWidget);
+    expect(find.text('કારીગર 1'), findsNothing);
+    expect(find.text('વણકર ત્રણ'), findsOneWidget);
+
+    await tester.tap(find.text('સાફ કરો'));
+    await tester.pumpAndSettle();
+    expect(find.text('3 કારીગર'), findsOneWidget);
+
+    // Search matches the village too.
+    await tester.enterText(find.byType(TextField), 'ટેસ્ટ ગામ');
+    await tester.pumpAndSettle();
+    expect(find.text('વણકર ત્રણ'), findsOneWidget);
+    expect(find.text('કારીગર 2'), findsNothing);
+
+    // Visiting tips and the way to add a maker are always there.
+    await tester.scrollUntilVisible(
+      find.text('કારીગર સૂચવો'),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(find.text('કારીગર સૂચવો'), findsOneWidget);
+  });
 }

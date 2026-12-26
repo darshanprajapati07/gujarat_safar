@@ -13945,6 +13945,192 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'{total}માંથી {done} સ્થળ'**
   String passportVisaCount(int done, int total);
+
+  /// No description provided for @artisansHeroTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગુજરાતની કળા પાછળના હાથ'**
+  String get artisansHeroTitle;
+
+  /// No description provided for @artisansStatMakers.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર'**
+  String get artisansStatMakers;
+
+  /// No description provided for @artisansStatCrafts.
+  ///
+  /// In gu, this message translates to:
+  /// **'કળા'**
+  String get artisansStatCrafts;
+
+  /// No description provided for @artisansStatRegions.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get artisansStatRegions;
+
+  /// No description provided for @artisansSearchHint.
+  ///
+  /// In gu, this message translates to:
+  /// **'નામ, કળા કે ગામ શોધો'**
+  String get artisansSearchHint;
+
+  /// No description provided for @artisansWhy1.
+  ///
+  /// In gu, this message translates to:
+  /// **'બનતું જુઓ'**
+  String get artisansWhy1;
+
+  /// No description provided for @artisansWhy1Body.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાથથી વણાટ, છાપ કે રંગકામ થતું જુઓ.'**
+  String get artisansWhy1Body;
+
+  /// No description provided for @artisansWhy2.
+  ///
+  /// In gu, this message translates to:
+  /// **'સીધું ખરીદો'**
+  String get artisansWhy2;
+
+  /// No description provided for @artisansWhy2Body.
+  ///
+  /// In gu, this message translates to:
+  /// **'વચ્ચે દુકાન વિના સીધા કારીગરને પૈસા આપો.'**
+  String get artisansWhy2Body;
+
+  /// No description provided for @artisansWhy3.
+  ///
+  /// In gu, this message translates to:
+  /// **'વાત સાંભળો'**
+  String get artisansWhy3;
+
+  /// No description provided for @artisansWhy3Body.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરિવારે કળા કેવી રીતે જીવંત રાખી તે જાણો.'**
+  String get artisansWhy3Body;
+
+  /// No description provided for @artisansByCraft.
+  ///
+  /// In gu, this message translates to:
+  /// **'કળા અને તેના કારીગરો'**
+  String get artisansByCraft;
+
+  /// No description provided for @artisansByCraftSub.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ કળા દબાવો તો ફક્ત તેના કારીગરો દેખાશે.'**
+  String get artisansByCraftSub;
+
+  /// No description provided for @artisansMakerCount.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{કારીગર: {count}} other{કારીગર: {count}}}'**
+  String artisansMakerCount(int count);
+
+  /// No description provided for @artisansFind.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર શોધો'**
+  String get artisansFind;
+
+  /// No description provided for @artisansFilterShips.
+  ///
+  /// In gu, this message translates to:
+  /// **'આખા ભારતમાં મોકલે'**
+  String get artisansFilterShips;
+
+  /// No description provided for @artisansFilterWorks.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃતિઓ જોઈ શકાય'**
+  String get artisansFilterWorks;
+
+  /// No description provided for @artisansClear.
+  ///
+  /// In gu, this message translates to:
+  /// **'સાફ કરો'**
+  String get artisansClear;
+
+  /// No description provided for @artisansWorks.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{{count} કૃતિ} other{{count} કૃતિ}}'**
+  String artisansWorks(int count);
+
+  /// No description provided for @artisansGenerations.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count} પેઢીથી'**
+  String artisansGenerations(int count);
+
+  /// No description provided for @artisansYears.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count} વર્ષથી આ કળામાં'**
+  String artisansYears(int count);
+
+  /// No description provided for @artisansVisitTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગરના ઘરે જતાં પહેલાં'**
+  String get artisansVisitTitle;
+
+  /// No description provided for @artisansVisitSub.
+  ///
+  /// In gu, this message translates to:
+  /// **'મોટા ભાગની કાર્યશાળા પરિવારનું ઘર જ હોય છે. થોડી કાળજીથી મુલાકાત સૌ માટે સારી બને.'**
+  String get artisansVisitSub;
+
+  /// No description provided for @artisansTip1.
+  ///
+  /// In gu, this message translates to:
+  /// **'જતાં પહેલાં ફોન કે સંદેશો કરો, અને ક્યારે પહોંચશો તે જણાવો.'**
+  String get artisansTip1;
+
+  /// No description provided for @artisansTip2.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરિવાર જ્યાં ચંપલ ઉતારે ત્યાં તમે પણ ઉતારો, અને કામ ચાલુ હોય તો મુલાકાત ટૂંકી રાખો.'**
+  String get artisansTip2;
+
+  /// No description provided for @artisansTip3.
+  ///
+  /// In gu, this message translates to:
+  /// **'લોકોના કે નવી ડિઝાઇનના ફોટા પાડતાં પહેલાં પૂછો.'**
+  String get artisansTip3;
+
+  /// No description provided for @artisansTip4.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાથથી એક કૃતિ બનતાં દિવસો કે અઠવાડિયાં લાગે છે. ભાવ ઓછો કરાવવો હોય તો નમ્રતાથી.'**
+  String get artisansTip4;
+
+  /// No description provided for @artisansTip5.
+  ///
+  /// In gu, this message translates to:
+  /// **'નાની કાર્યશાળામાં ઘણી વાર ફક્ત રોકડ કે UPI ચાલે છે.'**
+  String get artisansTip5;
+
+  /// No description provided for @artisansAddTitle.
+  ///
+  /// In gu, this message translates to:
+  /// **'કોઈ કારીગરને ઓળખો છો? તમે પોતે કારીગર છો?'**
+  String get artisansAddTitle;
+
+  /// No description provided for @artisansAddBody.
+  ///
+  /// In gu, this message translates to:
+  /// **'અમને જણાવો. અમારી ટીમ પહેલાં કારીગરને પૂછે છે, અને તેમની સંમતિથી જ પ્રોફાઇલ મૂકાય છે.'**
+  String get artisansAddBody;
+
+  /// No description provided for @artisansAddButton.
+  ///
+  /// In gu, this message translates to:
+  /// **'કારીગર સૂચવો'**
+  String get artisansAddButton;
 }
 
 class _AppLocalizationsDelegate

@@ -3010,5 +3010,64 @@
         "type": "int"
       }
     }
-  }
+  },
+  "artisansHeroTitle": "The hands behind Gujarat's crafts",
+  "artisansStatMakers": "makers",
+  "artisansStatCrafts": "crafts",
+  "artisansStatRegions": "regions",
+  "artisansSearchHint": "Search a name, craft or village",
+  "artisansWhy1": "See it made",
+  "artisansWhy1Body": "Watch the weaving, printing or dyeing by hand.",
+  "artisansWhy2": "Buy direct",
+  "artisansWhy2Body": "Pay the maker, with no shop in between.",
+  "artisansWhy3": "Hear the story",
+  "artisansWhy3Body": "Learn how a family has kept a craft alive.",
+  "artisansByCraft": "Crafts and their makers",
+  "artisansByCraftSub": "Tap a craft to see only its makers.",
+  "artisansMakerCount": "{count, plural, =1{1 maker} other{{count} makers}}",
+  "@artisansMakerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisansFind": "Find a maker",
+  "artisansFilterShips": "Ships across India",
+  "artisansFilterWorks": "Has works to see",
+  "artisansClear": "Clear",
+  "artisansWorks": "{count, plural, =1{1 work} other{{count} works}}",
+  "@artisansWorks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisansGenerations": "{count} generations",
+  "@artisansGenerations": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisansYears": "{count} years at the craft",
+  "@artisansYears": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisansVisitTitle": "Visiting a workshop",
+  "artisansVisitSub": "Most workshops are family homes. A little care makes the visit good for everyone.",
+  "artisansTip1": "Call or message before you go, and say when you will arrive.",
+  "artisansTip2": "Take off your shoes where the family does, and keep the visit short if work is on.",
+  "artisansTip3": "Ask before photographing people or new designs.",
+  "artisansTip4": "A piece can take days or weeks by hand. Bargain gently, if at all.",
+  "artisansTip5": "Small workshops may take only cash or UPI.",
+  "artisansAddTitle": "Know a maker? Are you one?",
+  "artisansAddBody": "Tell us about them. Our team asks the artisan first, and a profile goes up only with their agreement.",
+  "artisansAddButton": "Suggest an artisan"
 }

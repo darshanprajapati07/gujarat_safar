@@ -8189,4 +8189,123 @@ class AppLocalizationsEn extends AppLocalizations {
   String passportVisaCount(int done, int total) {
     return '$done of $total places';
   }
+
+  @override
+  String get artisansHeroTitle => 'The hands behind Gujarat\'s crafts';
+
+  @override
+  String get artisansStatMakers => 'makers';
+
+  @override
+  String get artisansStatCrafts => 'crafts';
+
+  @override
+  String get artisansStatRegions => 'regions';
+
+  @override
+  String get artisansSearchHint => 'Search a name, craft or village';
+
+  @override
+  String get artisansWhy1 => 'See it made';
+
+  @override
+  String get artisansWhy1Body =>
+      'Watch the weaving, printing or dyeing by hand.';
+
+  @override
+  String get artisansWhy2 => 'Buy direct';
+
+  @override
+  String get artisansWhy2Body => 'Pay the maker, with no shop in between.';
+
+  @override
+  String get artisansWhy3 => 'Hear the story';
+
+  @override
+  String get artisansWhy3Body => 'Learn how a family has kept a craft alive.';
+
+  @override
+  String get artisansByCraft => 'Crafts and their makers';
+
+  @override
+  String get artisansByCraftSub => 'Tap a craft to see only its makers.';
+
+  @override
+  String artisansMakerCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count makers',
+      one: '1 maker',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get artisansFind => 'Find a maker';
+
+  @override
+  String get artisansFilterShips => 'Ships across India';
+
+  @override
+  String get artisansFilterWorks => 'Has works to see';
+
+  @override
+  String get artisansClear => 'Clear';
+
+  @override
+  String artisansWorks(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count works',
+      one: '1 work',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String artisansGenerations(int count) {
+    return '$count generations';
+  }
+
+  @override
+  String artisansYears(int count) {
+    return '$count years at the craft';
+  }
+
+  @override
+  String get artisansVisitTitle => 'Visiting a workshop';
+
+  @override
+  String get artisansVisitSub =>
+      'Most workshops are family homes. A little care makes the visit good for everyone.';
+
+  @override
+  String get artisansTip1 =>
+      'Call or message before you go, and say when you will arrive.';
+
+  @override
+  String get artisansTip2 =>
+      'Take off your shoes where the family does, and keep the visit short if work is on.';
+
+  @override
+  String get artisansTip3 => 'Ask before photographing people or new designs.';
+
+  @override
+  String get artisansTip4 =>
+      'A piece can take days or weeks by hand. Bargain gently, if at all.';
+
+  @override
+  String get artisansTip5 => 'Small workshops may take only cash or UPI.';
+
+  @override
+  String get artisansAddTitle => 'Know a maker? Are you one?';
+
+  @override
+  String get artisansAddBody =>
+      'Tell us about them. Our team asks the artisan first, and a profile goes up only with their agreement.';
+
+  @override
+  String get artisansAddButton => 'Suggest an artisan';
 }
