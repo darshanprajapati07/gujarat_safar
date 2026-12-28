@@ -796,7 +796,14 @@ class ArtisanCard extends StatelessWidget {
                                     child: Text(
                                       <String>[
                                         ?place,
-                                        if (item.region != null)
+                                        if (item.region != null &&
+                                            !(place ?? '')
+                                                .toLowerCase()
+                                                .contains(
+                                                  item.region!
+                                                      .label(l10n)
+                                                      .toLowerCase(),
+                                                ))
                                           item.region!.label(l10n),
                                       ].join(' · '),
                                       style: AppTextStyles.caption.copyWith(
