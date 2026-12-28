@@ -183,9 +183,13 @@ class _PatternCover extends StatelessWidget {
               ),
             ),
           ),
-          const Align(
+          // Below the status bar, so the whole toran shows.
+          Align(
             alignment: Alignment.topCenter,
-            child: GSToran(height: 26),
+            child: Padding(
+              padding: EdgeInsets.only(top: MediaQuery.paddingOf(context).top),
+              child: const GSToran(height: 26),
+            ),
           ),
           Center(
             child: SizedBox.square(
