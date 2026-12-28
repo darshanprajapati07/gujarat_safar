@@ -14131,6 +14131,78 @@ abstract class AppLocalizations {
   /// In gu, this message translates to:
   /// **'કારીગર સૂચવો'**
   String get artisansAddButton;
+
+  /// No description provided for @artisanAtGlance.
+  ///
+  /// In gu, this message translates to:
+  /// **'એક નજરે'**
+  String get artisanAtGlance;
+
+  /// No description provided for @artisanFactPlace.
+  ///
+  /// In gu, this message translates to:
+  /// **'ગામ'**
+  String get artisanFactPlace;
+
+  /// No description provided for @artisanFactRegion.
+  ///
+  /// In gu, this message translates to:
+  /// **'પ્રદેશ'**
+  String get artisanFactRegion;
+
+  /// No description provided for @artisanFactYears.
+  ///
+  /// In gu, this message translates to:
+  /// **'કળામાં'**
+  String get artisanFactYears;
+
+  /// No description provided for @artisanFactFamily.
+  ///
+  /// In gu, this message translates to:
+  /// **'પરિવાર'**
+  String get artisanFactFamily;
+
+  /// No description provided for @artisanFactWorks.
+  ///
+  /// In gu, this message translates to:
+  /// **'કૃતિઓ'**
+  String get artisanFactWorks;
+
+  /// No description provided for @artisanFactLanguages.
+  ///
+  /// In gu, this message translates to:
+  /// **'બોલે છે'**
+  String get artisanFactLanguages;
+
+  /// No description provided for @artisanForSale.
+  ///
+  /// In gu, this message translates to:
+  /// **'વેચાણ માટેની કૃતિઓ'**
+  String get artisanForSale;
+
+  /// No description provided for @artisanForSaleSub.
+  ///
+  /// In gu, this message translates to:
+  /// **'{count, plural, =0{હાટ બજારમાં ભાવ સાથે {count} કૃતિ.} other{હાટ બજારમાં ભાવ સાથે {count} કૃતિ.}}'**
+  String artisanForSaleSub(int count);
+
+  /// No description provided for @artisanAllInBazaar.
+  ///
+  /// In gu, this message translates to:
+  /// **'હાટ બજારમાં બધું જુઓ'**
+  String get artisanAllInBazaar;
+
+  /// No description provided for @artisanMoreWorks.
+  ///
+  /// In gu, this message translates to:
+  /// **'તેમની બીજી કૃતિઓ'**
+  String get artisanMoreWorks;
+
+  /// No description provided for @artisanMoreMakers.
+  ///
+  /// In gu, this message translates to:
+  /// **'બીજા કારીગરોને મળો'**
+  String get artisanMoreMakers;
 }
 
 class _AppLocalizationsDelegate

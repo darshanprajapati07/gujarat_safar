@@ -60,7 +60,7 @@ class _Craft {
   int makers = 0;
 }
 
-String _craftKey(ArtisanItem a) =>
+String craftKeyOf(ArtisanItem a) =>
     (a.craft?.en ?? a.craft?.gu ?? '').trim().toLowerCase();
 
 /// "Meet the artisans": every published maker, found by name, craft or
@@ -107,7 +107,7 @@ class _ArtisansScreenState extends ConsumerState<ArtisansScreen> {
   });
 
   bool _matches(ArtisanItem a) {
-    if (_craft != null && _craftKey(a) != _craft) return false;
+    if (_craft != null && craftKeyOf(a) != _craft) return false;
     if (_region != null && a.region != _region) return false;
     if (_visits && !a.offersVisits) return false;
     if (_orders && !a.takesOrders) return false;
@@ -181,7 +181,7 @@ class _ArtisansScreenState extends ConsumerState<ArtisansScreen> {
     final Locale locale = Localizations.localeOf(context);
     final Map<String, _Craft> crafts = <String, _Craft>{};
     for (final ArtisanItem a in artisans) {
-      final String k = _craftKey(a);
+      final String k = craftKeyOf(a);
       if (k.isEmpty || a.craft == null) continue;
       (crafts[k] ??= _Craft(
         k,
@@ -383,7 +383,7 @@ class _ArtisansScreenState extends ConsumerState<ArtisansScreen> {
               child: ArtisanCard(item: a),
             ),
           heading(l10n.artisansVisitTitle, sub: l10n.artisansVisitSub),
-          const Padding(padding: side, child: _VisitTips()),
+          const Padding(padding: side, child: WorkshopVisitTips()),
         ],
         const SizedBox(height: AppSpacing.lg),
         const Padding(padding: side, child: _AddMaker()),
@@ -759,7 +759,7 @@ class ArtisanCard extends StatelessWidget {
                     SizedBox.square(
                       dimension: _photo,
                       child: photo == null
-                          ? _Monogram(name: name, color: ink)
+                          ? ArtisanMonogram(name: name, color: ink)
                           : ClipOval(
                               child: GSNetworkImage(
                                 url: photo,
@@ -872,20 +872,26 @@ class ArtisanCard extends StatelessWidget {
 
 /// The first letter of a name in a ring of little mirrors, as on a
 /// Kutchi wall, for makers without a portrait.
-class _Monogram extends StatelessWidget {
-  const _Monogram({required this.name, required this.color});
+class ArtisanMonogram extends StatelessWidget {
+  const ArtisanMonogram({super.key, required this.name, required this.color});
 
   final String name;
   final Color color;
 
   @override
   Widget build(BuildContext context) => ExcludeSemantics(
-    child: CustomPaint(
-      painter: _MirrorRing(color),
-      child: Center(
-        child: Text(
-          name.characters.isEmpty ? '?' : name.characters.first,
-          style: AppTextStyles.heritageH2.copyWith(color: color, fontSize: 28),
+    child: LayoutBuilder(
+      builder: (BuildContext context, BoxConstraints c) => CustomPaint(
+        painter: _MirrorRing(color),
+        child: Center(
+          child: Text(
+            name.characters.isEmpty ? '?' : name.characters.first,
+            textScaler: TextScaler.noScaling,
+            style: AppTextStyles.heritageH2.copyWith(
+              color: color,
+              fontSize: c.biggest.shortestSide * 0.37,
+            ),
+          ),
         ),
       ),
     ),
@@ -911,7 +917,7 @@ class _MirrorRing extends CustomPainter {
     );
     canvas.drawCircle(
       c,
-      r - 12,
+      r - 12 * r / 38,
       Paint()
         ..style = PaintingStyle.stroke
         ..strokeWidth = 1
@@ -922,9 +928,10 @@ class _MirrorRing extends CustomPainter {
     const int n = 12;
     for (int i = 0; i < n; i++) {
       final double a = i * 2 * 3.14159265 / n;
-      final Offset p = c + Offset.fromDirection(a, r - 7);
-      canvas.drawCircle(p, 3, clay);
-      canvas.drawCircle(p, 1.3, mirror);
+      final double k = r / 38;
+      final Offset p = c + Offset.fromDirection(a, r - 7 * k);
+      canvas.drawCircle(p, 3 * k, clay);
+      canvas.drawCircle(p, 1.3 * k, mirror);
     }
   }
 
@@ -933,8 +940,8 @@ class _MirrorRing extends CustomPainter {
 }
 
 /// Plain advice for visiting a workshop.
-class _VisitTips extends StatelessWidget {
-  const _VisitTips();
+class WorkshopVisitTips extends StatelessWidget {
+  const WorkshopVisitTips({super.key});
 
   @override
   Widget build(BuildContext context) {

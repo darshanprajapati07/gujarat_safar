@@ -397,7 +397,7 @@ class ListingShelf extends StatelessWidget {
   Widget build(BuildContext context) {
     final double scale = MediaQuery.textScalerOf(context).scale(1);
     return SizedBox(
-      height: 168 / 1.1 + 3 + 16 + 104 * scale.clamp(1.0, 2.0),
+      height: 168 / 1.1 + 3 + 28 + 104 * scale.clamp(1.0, 2.0),
       child: ListView.separated(
         scrollDirection: Axis.horizontal,
         padding: padding,

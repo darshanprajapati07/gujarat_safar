@@ -8228,4 +8228,48 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get artisansAddButton => 'કારીગર સૂચવો';
+
+  @override
+  String get artisanAtGlance => 'એક નજરે';
+
+  @override
+  String get artisanFactPlace => 'ગામ';
+
+  @override
+  String get artisanFactRegion => 'પ્રદેશ';
+
+  @override
+  String get artisanFactYears => 'કળામાં';
+
+  @override
+  String get artisanFactFamily => 'પરિવાર';
+
+  @override
+  String get artisanFactWorks => 'કૃતિઓ';
+
+  @override
+  String get artisanFactLanguages => 'બોલે છે';
+
+  @override
+  String get artisanForSale => 'વેચાણ માટેની કૃતિઓ';
+
+  @override
+  String artisanForSaleSub(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'હાટ બજારમાં ભાવ સાથે $count કૃતિ.',
+      zero: 'હાટ બજારમાં ભાવ સાથે $count કૃતિ.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get artisanAllInBazaar => 'હાટ બજારમાં બધું જુઓ';
+
+  @override
+  String get artisanMoreWorks => 'તેમની બીજી કૃતિઓ';
+
+  @override
+  String get artisanMoreMakers => 'બીજા કારીગરોને મળો';
 }

@@ -4325,5 +4325,24 @@
   "artisansTip5": "નાની કાર્યશાળામાં ઘણી વાર ફક્ત રોકડ કે UPI ચાલે છે.",
   "artisansAddTitle": "કોઈ કારીગરને ઓળખો છો? તમે પોતે કારીગર છો?",
   "artisansAddBody": "અમને જણાવો. અમારી ટીમ પહેલાં કારીગરને પૂછે છે, અને તેમની સંમતિથી જ પ્રોફાઇલ મૂકાય છે.",
-  "artisansAddButton": "કારીગર સૂચવો"
+  "artisansAddButton": "કારીગર સૂચવો",
+  "artisanAtGlance": "એક નજરે",
+  "artisanFactPlace": "ગામ",
+  "artisanFactRegion": "પ્રદેશ",
+  "artisanFactYears": "કળામાં",
+  "artisanFactFamily": "પરિવાર",
+  "artisanFactWorks": "કૃતિઓ",
+  "artisanFactLanguages": "બોલે છે",
+  "artisanForSale": "વેચાણ માટેની કૃતિઓ",
+  "artisanForSaleSub": "{count, plural, =0{હાટ બજારમાં ભાવ સાથે {count} કૃતિ.} other{હાટ બજારમાં ભાવ સાથે {count} કૃતિ.}}",
+  "@artisanForSaleSub": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisanAllInBazaar": "હાટ બજારમાં બધું જુઓ",
+  "artisanMoreWorks": "તેમની બીજી કૃતિઓ",
+  "artisanMoreMakers": "બીજા કારીગરોને મળો"
 }

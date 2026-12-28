@@ -8308,4 +8308,48 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get artisansAddButton => 'Suggest an artisan';
+
+  @override
+  String get artisanAtGlance => 'AT A GLANCE';
+
+  @override
+  String get artisanFactPlace => 'Village';
+
+  @override
+  String get artisanFactRegion => 'Region';
+
+  @override
+  String get artisanFactYears => 'At the craft';
+
+  @override
+  String get artisanFactFamily => 'Family';
+
+  @override
+  String get artisanFactWorks => 'Works';
+
+  @override
+  String get artisanFactLanguages => 'Speaks';
+
+  @override
+  String get artisanForSale => 'Works for sale';
+
+  @override
+  String artisanForSaleSub(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pieces in the Haat bazaar, with their prices.',
+      one: '1 piece in the Haat bazaar, with its price.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get artisanAllInBazaar => 'See everything in the Haat bazaar';
+
+  @override
+  String get artisanMoreWorks => 'More of their works';
+
+  @override
+  String get artisanMoreMakers => 'More makers to meet';
 }

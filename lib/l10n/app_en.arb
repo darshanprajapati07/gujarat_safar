@@ -3069,5 +3069,24 @@
   "artisansTip5": "Small workshops may take only cash or UPI.",
   "artisansAddTitle": "Know a maker? Are you one?",
   "artisansAddBody": "Tell us about them. Our team asks the artisan first, and a profile goes up only with their agreement.",
-  "artisansAddButton": "Suggest an artisan"
+  "artisansAddButton": "Suggest an artisan",
+  "artisanAtGlance": "AT A GLANCE",
+  "artisanFactPlace": "Village",
+  "artisanFactRegion": "Region",
+  "artisanFactYears": "At the craft",
+  "artisanFactFamily": "Family",
+  "artisanFactWorks": "Works",
+  "artisanFactLanguages": "Speaks",
+  "artisanForSale": "Works for sale",
+  "artisanForSaleSub": "{count, plural, =1{1 piece in the Haat bazaar, with its price.} other{{count} pieces in the Haat bazaar, with their prices.}}",
+  "@artisanForSaleSub": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "artisanAllInBazaar": "See everything in the Haat bazaar",
+  "artisanMoreWorks": "More of their works",
+  "artisanMoreMakers": "More makers to meet"
 }
