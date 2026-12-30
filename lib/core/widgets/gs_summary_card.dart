@@ -6,6 +6,7 @@ import '../theme/app_radius.dart';
 import '../theme/app_spacing.dart';
 import '../theme/app_text_styles.dart';
 import 'gs_network_image.dart';
+import 'gs_pattern_placeholder.dart';
 
 /// Generic image + title + subtitle card for horizontal lists. Superseded by
 /// GSCulturalCard / GSArtisanCard / GSPlaceCard as those screens are built.
@@ -95,26 +96,13 @@ class GSSummaryCard extends StatelessWidget {
 
   Widget _image() {
     final String? url = imageUrl;
-    if (url == null) return const _ImagePlaceholder();
+    final Widget art = GSPatternPlaceholder(title: title);
+    if (url == null) return art;
 
     return GSNetworkImage(
       url: url,
       decodeWidth: _decodeWidth,
-      placeholder: const _ImagePlaceholder(),
-    );
-  }
-}
-
-class _ImagePlaceholder extends StatelessWidget {
-  const _ImagePlaceholder();
-
-  @override
-  Widget build(BuildContext context) {
-    return const ColoredBox(
-      color: AppColors.lightMaroon,
-      child: Center(
-        child: Icon(Icons.image_outlined, color: AppColors.mutedBrown),
-      ),
+      placeholder: art,
     );
   }
 }

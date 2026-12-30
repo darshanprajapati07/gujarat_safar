@@ -97,16 +97,23 @@ class FirestoreHomeRepository implements HomeRepository {
         .toList();
   }
 
-  /// Featured culture except places, which get their own section.
+  /// "Featured craft" shows crafts and local products only (heritage and
+  /// places were showing here before), featured ones first, topped up with
+  /// other published crafts so the shelf is never empty.
   Future<List<FeaturedItem>> _featuredCrafts() async {
     final QuerySnapshot<Map<String, dynamic>> snap = await _db
         .collection(FirestoreCollections.culture)
         .where('status', isEqualTo: 'verified')
-        .where('featured', isEqualTo: true)
-        .limit(_limit * 2)
+        .where('category', whereIn: <String>['crafts', 'localProducts'])
+        .limit(_limit * 4)
         .get();
-    return snap.docs
-        .where((d) => d.data()['category'] != 'places')
+    final List<QueryDocumentSnapshot<Map<String, dynamic>>> docs = snap.docs
+      ..sort((a, b) {
+        final bool fa = a.data()['featured'] == true;
+        final bool fb = b.data()['featured'] == true;
+        return fa == fb ? 0 : (fa ? -1 : 1);
+      });
+    return docs
         .map(_cultureSummary)
         .whereType<FeaturedItem>()
         .take(_limit)

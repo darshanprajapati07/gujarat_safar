@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+
+import '../../../core/widgets/gs_pattern_placeholder.dart';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -195,11 +198,9 @@ class _ItemRow extends StatelessWidget {
     final String? route = AppRoutes.featuredItem(item);
     final String? subtitle = item.subtitle?.resolve(locale);
     final String? image = item.imageUrl;
-    const Widget placeholder = ColoredBox(
-      color: AppColors.lightMaroon,
-      child: Center(
-        child: Icon(Icons.image_outlined, color: AppColors.mutedBrown),
-      ),
+    final Widget placeholder = GSPatternPlaceholder(
+      title: item.title.resolve(locale),
+      rows: 3,
     );
 
     return DecoratedBox(
