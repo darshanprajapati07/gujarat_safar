@@ -1,0 +1,231 @@
+{
+  "_about": "Publicly documented master artisans of Gujarat, researched on 30 Dec 2026. Every fact is taken from the sources listed on each entry (Wikipedia, Padma Awards and PIB government pages, Khamir, International Folk Art Market, Google Arts & Culture, EDII, PARI, The Week, The Better India). Where sources disagree (for example on generation counts), the figure is left out. No photos, phone numbers, addresses or visit/order details are included: those need the artisan's own agreement. Gujarati text is a translation for a verifier to check. Upload as unpublished drafts only.",
+  "artisans": [
+    {
+      "id": "abdul-gafur-khatri",
+      "name": { "gu": "અબ્દુલ ગફૂર ખત્રી", "en": "Abdul Gafur Khatri" },
+      "location": { "gu": "નિરોણા, કચ્છ", "en": "Nirona, Kutch" },
+      "craft": { "gu": "રોગાન કળા", "en": "Rogan art" },
+      "region": "kutch",
+      "about": {
+        "gu": "કચ્છના નિરોણા ગામના અબ્દુલ ગફૂર ખત્રી રોગાન કલાકારોના પરિવારમાં જન્મ્યા. રોગાન કળા માટે તેમને ૧૯૯૭માં રાષ્ટ્રીય પુરસ્કાર અને ૨૦૧૯માં પદ્મશ્રી મળ્યા.",
+        "en": "Abdul Gafur Khatri was born into a family of rogan artists in Nirona village, Kutch. He received the National Award in 1997 and the Padma Shri in 2019 for rogan art."
+      },
+      "crafts": ["lp-kutch-rogan"],
+      "references": [
+        "Wikipedia: Abdul Gafur Khatri - https://en.wikipedia.org/wiki/Abdul_Gafur_Khatri",
+        "Vajiram & Ravi: Padma awardees - Abdul Gafur Khatri - https://vajiramias.com/article/12-impt-padma-awardees-their-work-abdul-gafur-khatri/5c52bb761d5def7a8626035c"
+      ]
+    },
+    {
+      "id": "paresh-rathwa",
+      "name": { "gu": "પરેશ રાઠવા", "en": "Paresh Rathwa" },
+      "location": { "gu": "કવાંટ, છોટા ઉદેપુર", "en": "Kawant, Chhota Udaipur" },
+      "craft": { "gu": "પીઠોરા ચિત્રકળા", "en": "Pithora painting" },
+      "region": "eastGujarat",
+      "about": {
+        "gu": "છોટા ઉદેપુર જિલ્લાના કવાંટના પરેશ રાઠવા રાઠવા સમુદાયની પરંપરાગત પીઠોરા દીવાલ-ચિત્રકળાના કલાકાર છે. ૨૦૨૩માં તેમને પદ્મશ્રી મળ્યો.",
+        "en": "Paresh Rathwa of Kawant, Chhota Udaipur district, is a traditional Pithora painter, the ritual wall painting of the Rathwa community. He was awarded the Padma Shri in 2023."
+      },
+      "crafts": ["lp-pithora"],
+      "references": [
+        "Wikipedia: Paresh Rathwa - https://en.wikipedia.org/wiki/Paresh_Rathwa",
+        "New India Samachar (PIB), May 2023 - https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2023/May/1st/English/files/basic-html/page39.html"
+      ]
+    },
+    {
+      "id": "lavjibhai-parmar",
+      "name": { "gu": "લવજીભાઈ પરમાર", "en": "Lavjibhai Parmar" },
+      "location": { "gu": "સુરેન્દ્રનગર", "en": "Surendranagar" },
+      "craft": { "gu": "ટાંગલિયા વણાટ", "en": "Tangaliya weaving" },
+      "region": "saurashtra",
+      "about": {
+        "gu": "સુરેન્દ્રનગરના લવજીભાઈ પરમાર ડાંગસિયા સમુદાયના ટાંગલિયા વણાટના માસ્ટર વણકર છે. ચાર દાયકાથી વધુ આ કળાને આપનાર લવજીભાઈને ૧૯૯૦માં રાષ્ટ્રીય પુરસ્કાર, ૨૦૧૯માં સંત કબીર પુરસ્કાર અને ૨૦૨૫માં પદ્મશ્રી મળ્યા.",
+        "en": "Lavjibhai Parmar of Surendranagar, from the Dangasia community, is a master weaver of Tangaliya. He has given more than four decades to the craft and received the National Award in 1990, the Sant Kabir Award in 2019 and the Padma Shri in 2025."
+      },
+      "crafts": ["lp-tangaliya"],
+      "references": [
+        "Wikipedia: Lavjibhai Parmar - https://en.wikipedia.org/wiki/Lavjibhai_Parmar",
+        "Padma Awards 2025 citation - https://www.padmaawards.gov.in/Document/pdf/CitationsForTickets/2025/202598.pdf",
+        "DeshGujarat: Padma Awards 2025 - https://deshgujarat.com/2025/01/25/padma-awards-2025-suresh-soni-from-sabarkantha-lavji-parmar-from-surendranagar-among-awardees"
+      ]
+    },
+    {
+      "id": "gulamhusen-umar-khatri",
+      "name": { "gu": "ગુલામહુસેન ઉમર ખત્રી", "en": "Gulamhusen Umar Khatri" },
+      "location": { "gu": "ભુજ, કચ્છ", "en": "Bhuj, Kutch" },
+      "craft": { "gu": "બાંધણી", "en": "Bandhani" },
+      "region": "kutch",
+      "yearsActive": 31,
+      "about": {
+        "gu": "ભુજના ગુલામહુસેન ઉમર ખત્રી ખત્રી પરિવારમાં જન્મ્યા અને માતા પાસેથી બાંધણી બાંધતાં શીખ્યા. ૩૧ વર્ષથી વધુ અનુભવ ધરાવતા ગુલામહુસેનભાઈએ ૫૦થી વધુ યુવા કારીગરોને તાલીમ આપી છે. ૯ ડિસેમ્બર ૨૦૨૫ના રોજ નવી દિલ્હીમાં તેમને શિલ્પ ગુરુ પુરસ્કાર મળ્યો.",
+        "en": "Gulamhusen Umar Khatri of Bhuj was born into a Khatri family and learned to tie bandhani from his mother. With over 31 years at the craft, he has trained more than 50 young artisans. He received the Shilp Guru Award in New Delhi on 9 December 2025."
+      },
+      "crafts": ["lp-kutch-bandhani"],
+      "references": [
+        "International Folk Art Market: Gulamhusen Umar Khatri - https://folkartmarket.org/ifamartiststories/gulamhusen-umar-khatri",
+        "PIB, Ministry of Textiles: Shilp Guru Award to Gulamhusen Khatri - https://pib.gov.in/PressReleasePage.aspx?PRID=2204638"
+      ]
+    },
+    {
+      "id": "pabiben-rabari",
+      "name": { "gu": "પાબીબેન રબારી", "en": "Pabiben Rabari" },
+      "location": { "gu": "ભદ્રોઈ, અંજાર, કચ્છ", "en": "Bhadroi, Anjar, Kutch" },
+      "craft": { "gu": "હરી જરી ભરતકામ", "en": "Hari Jari embroidery" },
+      "region": "kutch",
+      "about": {
+        "gu": "અંજાર તાલુકાના ભદ્રોઈ ગામનાં પાબીબેન રબારીએ ભરતકામની નવી શૈલી 'હરી જરી' શોધી. તેમની 'પાબી બેગ' જાણીતી છે, અને તેમની ડિઝાઇન ફિલ્મોમાં પણ વપરાઈ છે.",
+        "en": "Pabiben Rabari of Bhadroi village, Anjar taluka, invented a new style of embroidery called Hari Jari. She is known for the Pabi Bag, and her designs have been used in films."
+      },
+      "crafts": ["lp-kutch-embroidery"],
+      "references": [
+        "Wikipedia: Pabiben Rabari - https://en.wikipedia.org/wiki/Pabiben_Rabari",
+        "The Better India: Pabiben Rabari - https://thebetterindia.com/startup/pabiben-rabari-hari-jari-craft-embroidery-brand-kutch-gujarat-12260232"
+      ]
+    },
+    {
+      "id": "salvi-family-patan",
+      "name": { "gu": "સાલવી પરિવાર (પાટણ પટોળા હેરિટેજ)", "en": "Salvi family (Patan Patola Heritage)" },
+      "location": { "gu": "પાટણ", "en": "Patan" },
+      "craft": { "gu": "પાટણનું પટોળું", "en": "Patan patola" },
+      "region": "northGujarat",
+      "about": {
+        "gu": "પાટણનો સાલવી પરિવાર ડબલ ઇકત પટોળાં વણે છે. ભરત, રોહિત, સાવન અને રાહુલ સાલવી સહિત પરિવાર શુદ્ધ શેતૂરના રેશમ અને ગળી, હળદર, મજીઠ, દાડમની છાલ અને ગલગોટા જેવા કુદરતી રંગો વાપરે છે. ૨૦૧૪માં પરિવારે પાટણ પટોળા હેરિટેજ શરૂ કર્યું.",
+        "en": "The Salvi family of Patan weaves double-ikat patola. The family, including Bharat, Rohit, Savan and Rahul Salvi, uses pure mulberry silk and natural dyes such as indigo, turmeric, madder, pomegranate skin and marigold. In 2014 the family set up Patan Patola Heritage."
+      },
+      "crafts": ["lp-patan-patola"],
+      "references": [
+        "The Better India: For 900 years this family has weaved Patan Patola - https://www.thebetterindia.com/241046/gujarat-patan-patola-india-traditonal-sari-saree-how-to-buy-cost-make-handmade-history-lakhs-india-gop94/"
+      ]
+    },
+    {
+      "id": "vankar-vishram-valji",
+      "name": { "gu": "વણકર વિશ્રામ વાલજી પરિવાર", "en": "Vankar Vishram Valji family" },
+      "location": { "gu": "ભુજોડી, કચ્છ", "en": "Bhujodi, Kutch" },
+      "craft": { "gu": "ઢાબળા વણાટ", "en": "Dhabla weaving" },
+      "region": "kutch",
+      "about": {
+        "gu": "ભુજોડીના વણકર સમુદાયના વિશ્રામ વાલજીને ઢાબળા વણાટ માટે ૧૯૭૪માં રાષ્ટ્રીય માસ્ટર કારીગર પુરસ્કાર મળ્યો. આજે તેમના પુત્ર શામજી વણકર પરિવારના વણાટ કામને આગળ ધપાવે છે.",
+        "en": "Vishram Valji, of the Vankar weaving community of Bhujodi, received the national master craftsman's award in 1974 for Dhabla weaving. Today his son Shamji Vankar leads the family's weaving."
+      },
+      "crafts": ["lp-kachchh-shawl"],
+      "references": [
+        "Google Arts & Culture: Heritage Textiles from Bhujodi, Gujarat - https://artsandculture.google.com/story/8AWxydXbzHybIw",
+        "Selvedge: Shamji Siju of Vankar Vishram Valji - https://selvedge.org/products/shamji-siju-of-vankar-vishram-valji-india"
+      ]
+    },
+    {
+      "id": "ismail-khatri",
+      "name": { "gu": "ડૉ. ઇસ્માઇલ ખત્રી", "en": "Dr Ismail Khatri" },
+      "location": { "gu": "અજરખપુર, કચ્છ", "en": "Ajrakhpur, Kutch" },
+      "craft": { "gu": "અજરખ છાપકામ", "en": "Ajrakh block printing" },
+      "region": "kutch",
+      "about": {
+        "gu": "ઇસ્માઇલ ખત્રી દેશના જાણીતા બ્લોક પ્રિન્ટરોમાંના એક છે. ધમડકામાં પિતા પાસેથી અજરખ શીખ્યા, અને ૨૦૦૧ના ભૂકંપ પછી અજરખપુર વસાવવામાં મદદ કરી. ૨૦૦૩માં લેસ્ટર (યુકે)ની ડી મોન્ટફોર્ટ યુનિવર્સિટીએ તેમને ડૉક્ટર ઓફ આર્ટ્સની માનદ પદવી આપી.",
+        "en": "Ismail Khatri is one of India's best-known block printers. He learned ajrakh from his father in Dhamadka, and after the 2001 earthquake helped build Ajrakhpur. In 2003 De Montfort University, Leicester, UK, gave him an honorary Doctor of Arts."
+      },
+      "crafts": ["lp-ajrakh"],
+      "references": [
+        "Bandhej: Dr. Ismail Khatri's story - https://bandhej.com/blogs/kutch/dr-ismail-khatri-s-story",
+        "Sindh Courier: Dr Ismail Khatri - https://sindhcourier.com/?p=1724",
+        "Google Arts & Culture: Ajrakh, Rhythm of Blues - https://artsandculture.google.com/exhibit/gRqWYI8I"
+      ]
+    },
+    {
+      "id": "abduljabbar-khatri",
+      "name": { "gu": "અબ્દુલજબ્બાર મોહમ્મદ ખત્રી", "en": "Abduljabbar Mohammad Khatri" },
+      "location": { "gu": "ધમડકા, કચ્છ", "en": "Dhamadka, Kutch" },
+      "craft": { "gu": "અજરખ છાપકામ", "en": "Ajrakh block printing" },
+      "region": "kutch",
+      "generations": 9,
+      "about": {
+        "gu": "ધમડકાના અબ્દુલજબ્બાર ખત્રી ત્યાં રહેતા અને કામ કરતા બ્લોક પ્રિન્ટર અને રંગરેજ પરિવારની નવમી પેઢી છે. ગળી અને મજીઠ જેવા કુદરતી રંગોથી અજરખ છાપવા માટે ૨૦૦૩માં ભારત સરકારે તેમને રાષ્ટ્રીય પુરસ્કાર આપ્યો. ભત્રીજા મુબીન સાથે તેઓ 'જબ્બાર એન્ડ મુબીન' ચલાવે છે.",
+        "en": "Abduljabbar Khatri is the ninth generation of his family to live and work in Dhamadka as a block printer and dyer. The Government of India gave him a National Craft Award in 2003 for ajrakh printed with natural dyes such as indigo and madder. With his nephew Mubin he runs Jabbar & Mubin."
+      },
+      "crafts": ["lp-ajrakh"],
+      "references": [
+        "Global InCH: Abduljabbar Khatri - https://globalinch.org/?p=178921",
+        "Global InCH: A Legacy of Ajrakh - Abdul Jabbar Mohammad Khatri - https://www.globalinch.org/article/a-legacy-of-ajrakh-abdul-jabbar-mohammad-khatri/",
+        "YourStory: Uncle-nephew duo Jabbar and Mubin - https://yourstory.com/socialstory/2023/05/uncle-nephew-duo-jabbar-mubin-ajrakh-work-handicraft-gujarat"
+      ]
+    },
+    {
+      "id": "aminaben-hassambhai-kumbhar",
+      "name": { "gu": "અમીનાબેન અને હસમભાઈ કુંભાર", "en": "Aminaben and Hassambhai Kumbhar" },
+      "location": { "gu": "લોડાઈ, કચ્છ", "en": "Lodai, Kutch" },
+      "craft": { "gu": "માટીકામ", "en": "Kutch pottery" },
+      "region": "kutch",
+      "about": {
+        "gu": "કુંભાર દંપતી અમીનાબેન અને હસમભાઈને ચંબુડ (પાણીનો લોટો) અને તાવડા માટે ૧૯૯૧માં રાષ્ટ્રીય પુરસ્કાર મળ્યો: અમીનાબેનને ચિત્રકામ માટે અને હસમભાઈને વાસણ ઘડવા માટે. લોડાઈ અમીનાબેનનું સાસરું છે.",
+        "en": "Potter couple Aminaben and Hassambhai Kumbhar received a National Award in 1991 for a chambhut (water jug) and a tavdo (pan): she for the painting and he for making the pot. Lodai is Aminaben's marital home."
+      },
+      "crafts": ["lp-khavda-pottery"],
+      "references": [
+        "Khamir Annual Exhibitions: Artisan vignettes, pottery - https://exhibitions-khamir.org/pottery-1"
+      ]
+    },
+    {
+      "id": "bhulabhai-chitara-family",
+      "name": { "gu": "ભૂલાભાઈ ચિતારા પરિવાર", "en": "Bhulabhai Chitara family" },
+      "location": { "gu": "વાસણા, અમદાવાદ", "en": "Vasna, Ahmedabad" },
+      "craft": { "gu": "માતાની પછેડી", "en": "Mata ni pachedi" },
+      "region": "centralGujarat",
+      "about": {
+        "gu": "ભૂલાભાઈ ચિતારા માતાની પછેડી માટે રાષ્ટ્રીય પુરસ્કાર મેળવનાર પ્રથમ કલાકાર હતા: ૧૯૬૧માં રાજ્ય પુરસ્કાર, ૧૯૭૧માં રાષ્ટ્રીય પુરસ્કાર અને ૨૦૦૩માં શિલ્પ ગુરુ. તેમના પુત્રો ચંદ્રકાંત અને કિરણને અનુક્રમે ૨૦૦૧ અને ૨૦૦૫માં રાષ્ટ્રીય પુરસ્કાર મળ્યા, અને પરિવાર આ કળા આગળ ધપાવે છે.",
+        "en": "Bhulabhai Chitara was the first artist to win a National Award for Mata ni pachedi: a State Award in 1961, the National Award in 1971 and the Shilp Guru award in 2003. His sons Chandrakant and Kiran won National Awards in 2001 and 2005, and the family carries the art on."
+      },
+      "crafts": ["lp-mata-ni-pachedi"],
+      "references": [
+        "The Week: Untold Stories, Chitaras' secret art of Mata Ni Pachedi - https://www.theweek.in/theweek/leisure/2024/11/02/mata-ni-pachedi-art-form-chitara-gujarat.html"
+      ]
+    },
+    {
+      "id": "mujakkir-sujniwala",
+      "name": { "gu": "મોહમ્મદ મુજક્કીર સુજનીવાલા", "en": "Mohammad Mujakkir Sujniwala" },
+      "location": { "gu": "ભરૂચ", "en": "Bharuch" },
+      "craft": { "gu": "સુજની વણાટ", "en": "Sujani weaving" },
+      "region": "southGujarat",
+      "generations": 5,
+      "about": {
+        "gu": "મોહમ્મદ મુજક્કીર મોહમ્મદ યાકુબ સુજનીવાલા ભરૂચની સુજની કળાની પાંચમી પેઢી છે. ૨૦૦૩થી પિતાને મદદ કરતાં તેઓ બીજા કારીગરોને તાલીમ આપે છે, અને શ્રી ભરૂચ જિલ્લા સુજની ઉત્પાદન અને વેચાણ સહકારી મંડળી સાથે જોડાયેલા છે. ૨૦૨૧માં તેમને રાજ્ય હાથશાળ અને હસ્તકળા પુરસ્કાર મળ્યો.",
+        "en": "Mohammad Mujakkir Mohammad Yakub Sujniwala is the fifth generation of Bharuch's Sujani craft. Since 2003 he has helped his father and trained other artisans, and works with the Shree Bharuch District Sujani Production and Sales Cooperative. He received the State Handloom and Handicraft Award in 2021."
+      },
+      "crafts": ["lp-sujani"],
+      "references": [
+        "EDII: Mohammad Mujakkir Mohammad Yakub Sujniwala - https://ediindia.org/?p=10174",
+        "Indian Masterminds: How an officer revived a dying ancient art of weaving of Bharuch - https://indianmasterminds.com/features/beyond-headlines/how-an-officer-revived-a-dying-ancient-art-of-weaving-of-bharuch"
+      ]
+    },
+    {
+      "id": "husen-luhar-family-nirona",
+      "name": { "gu": "લુહાર હુસેન પરિવાર", "en": "Luhar Husen family" },
+      "location": { "gu": "નિરોણા, કચ્છ", "en": "Nirona, Kutch" },
+      "craft": { "gu": "તાંબાના ઘંટ", "en": "Copper bells" },
+      "region": "kutch",
+      "generations": 8,
+      "about": {
+        "gu": "નિરોણાનો હુસેન પરિવાર આઠ પેઢીથી લોખંડ પર તાંબાનો ઢોળ ચડાવીને ઘંટ બનાવે છે. સલીમ, ઉમર અને ફારૂક લુહાર સહિતનો પરિવાર ઘંટ, મોરચંગ, ઝુમ્મર અને વિન્ડ ચાઇમ બનાવે છે.",
+        "en": "The Husen family of Nirona has made copper bells for eight generations. The family, including Salim, Umar and Faruk Luhar, makes bells, morchang, zummers and wind chimes."
+      },
+      "crafts": ["lp-copper-bells"],
+      "references": [
+        "Be On The Road: Family schooled sound engineers of Kutch - https://www.beontheroad.com/2018/03/family-schooled-sound-engineers-of-kutch.html"
+      ]
+    },
+    {
+      "id": "bhavik-vadha",
+      "name": { "gu": "ભાવિક ભચાયા વાઢા", "en": "Bhavik Bhachaya Vadha" },
+      "location": { "gu": "નિરોણા, નખત્રાણા, કચ્છ", "en": "Nirona, Nakhatrana, Kutch" },
+      "craft": { "gu": "લાખ કામ", "en": "Lacquer work" },
+      "region": "kutch",
+      "about": {
+        "gu": "નિરોણાના ભાવિક ભચાયા વાઢા વાઢા સમુદાયના લાખ કારીગર છે. તેમણે આ કળા પિતા ભચાયા ખમીશા વાઢા પાસેથી શીખી, જેમને લાખ કામ માટે રાજ્ય પુરસ્કાર મળ્યો હતો. નિરોણામાં વાઢા સમુદાયના આશરે ૧૫ લોકો જ હજુ આ કળા કરે છે.",
+        "en": "Bhavik Bhachaya Vadha of Nirona is a lacquer artisan of the Vadha community. He learned the craft from his father, Bhachaya Khamisha Vadha, who won a state award for lacquered wood work. Only about 15 people of the Vadha community in Nirona still practise it."
+      },
+      "crafts": ["lp-kutch-lacquer"],
+      "references": [
+        "PARI Education: Sustaining lacquered wood craft, layer by layer - https://pari.education/articles/sustaining-lacquered-wood-craft-layer-by-layer/"
+      ]
+    }
+  ]
+}
